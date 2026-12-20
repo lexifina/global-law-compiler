@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bfce04428d6ee9e77a0f6bc421c858c7",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "acts/law/2015/energy-act_6993",
+ "act_title": "Energy Act",
+ "provision": "acts/law/2015/energy-act_6993#art:185",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://cdn.climatepolicyradar.org/navigator/MNE/2015/energy-act_a735e6a8cfbbc63b7a9dd2bc1245e194.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cnr",
+ "provision_key": "p:01jgq6942",
+ "proof_ids": []
+}

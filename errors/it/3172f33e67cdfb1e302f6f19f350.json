@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3172f33e67cdfb1e302f6f19f350",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1992/28",
+ "act_title": "Istituzione del sistema bibliotecario regionale e nuove norme in materia di biblioteche regionali, comunali o di interesse locale. Abrogazione di leggi regionali.",
+ "provision": "acts/legge-regionale/1992/28#art:19",
+ "quoted_words": "1. Per il raggiungimento degli obiettivi di cui alla presente legge legge, la Giunta regionale adotta le iniziative necessarie e determina i finanziamenti per assicurare:",
+ "reason": "'legge legge': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1992/10/31/092R0694/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhna824",
+ "proof_ids": []
+}

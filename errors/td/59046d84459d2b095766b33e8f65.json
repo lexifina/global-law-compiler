@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59046d84459d2b095766b33e8f65",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1967/67-250-fixant-les-modalites-de-depot-du-cautionnement",
+ "act_title": "Décret n° 67-250 du 25 octobre 1967",
+ "provision": "decrets/1967/67-250-fixant-les-modalites-de-depot-du-cautionnement#art:1",
+ "quoted_words": "Soit à la caisse nationale d’épargne ou au trésor central du Tchad (dépôt en numéraire exclusivement ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-67-250-1967-10-25-pr-mtjs/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02282cd7a",
+ "proof_ids": []
+}

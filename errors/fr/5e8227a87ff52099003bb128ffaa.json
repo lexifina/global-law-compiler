@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e8227a87ff52099003bb128ffaa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l945-2",
+ "quoted_words": "capitaines de navire battant pavillon d'un autre Etat membre de l'Union européenne ou leurs représentants, de pêcher en infraction à l'article 17 du règlement (CE) n° 2371 / 2002 du Conseil du 20 décembre 2002 ou aux dispositions nationales définissant les modalités d'accès, dans les eaux maritimes",
+ "reason": "cites règlement (CE) n° 2371 / 2002, which is repealed since 2013-12-31 (replaced by CELEX 32013R1380)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7eyd1c",
+ "proof_ids": []
+}

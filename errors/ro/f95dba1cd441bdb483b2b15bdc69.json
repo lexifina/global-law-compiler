@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "f95dba1cd441bdb483b2b15bdc69",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/mediu/2016/389",
+ "act_title": "Ordinul nr. 389/2016 pentru aprobarea derogării în scop științific pentru specia Castor fiber",
+ "provision": "ordin/mediu/2016/389#art:2",
+ "quoted_words": "(1) Derogarea se stabilește de la data intrării în vigoare a prezentului ordin până la 31 iunie 2016.",
+ "reason": "'31 iunie 2016': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/176823",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020111b9a",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_39558401bf61feb2",
+  "pf-a05ca6f52d0b#date_2016_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

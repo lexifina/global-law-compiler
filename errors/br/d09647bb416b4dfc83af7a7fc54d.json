@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d09647bb416b4dfc83af7a7fc54d",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2015/2.833",
+ "act_title": "LEI N.º 2.833/2015",
+ "provision": "acts/lei/2015/2.833#art:2",
+ "quoted_words": "Parágrafo único. A transferência de recursos financeiros de que trata o caput deste artigo será de até R$ 20.000,00 (vinte mil reais), dividido em 08 (dez) parcelas mensais no valor de R$ 2.500,00 (dois mil e quinhentos reais), que serão depositadas até o 10º (décimo) dia útil do mês subsequente na",
+ "reason": "'08 (dez)': the words say 10, the figures 8",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f412b302-0906-4576-a026-49a7d3b19b86/resource/241e50fb-1e05-47ed-866c-75e6b006a33a/download/cigadados_publicacoes_2015_07_08.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006m5ssc5",
+ "proof_ids": []
+}

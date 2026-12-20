@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b07ddb869e5fbe0e0430bbaa4df7",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/5623-BWBR0034876",
+ "act_title": "Regeling NVWA-tarieven",
+ "provision": "ministeriele-regeling/2014/5623-BWBR0034876#art:2",
+ "quoted_words": "verordening (EU) nr. 576/2013: Verordening (EU) nr. 576/2013 van het Europees Parlement en de Raad van 12 juni 2013 betreffende het niet-commerciële verkeer van gezelschapsdieren en tot intrekking van Verordening (EG) nr. 998/2003 (PbEU 2013 L 178);",
+ "reason": "cites Verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034876",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvh08e4",
+ "proof_ids": []
+}

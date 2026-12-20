@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03ba49c9040d19a96bae9d7eb6c2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1995/decret-95-1276",
+ "act_title": "Décret n°95-1276 du 7 décembre 1995 concernant l'octroi d'une indemnité à l'abandon définitif total ou partiel de la production laitière",
+ "provision": "textes/decret/1995/decret-95-1276#art:3",
+ "quoted_words": "- les quantités de référence obtenues en vertu de l'article 3, paragraphe 2, alinéa 2, du règlement (CEE) n° 3950/92 susvisé ;",
+ "reason": "cites règlement (CEE) n° 3950/92, which is repealed since 2004-03-31 (replaced by CELEX 32003R1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9s9bc4",
+ "proof_ids": []
+}

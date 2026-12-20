@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:65dc0fa024d240839435eec9003dd8fc",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2020/BOE-A-2020-13663",
+ "act_title": "Orden PCM/1030/2020, de 30 de octubre, por la que se publica el Procedimiento de actuación contra la desinformación aprobado por el Consejo de Seguridad Nacional.",
+ "provision": "estatal/orden/2020/BOE-A-2020-13663#ai",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-13663",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hv0q72f",
+ "proof_ids": []
+}

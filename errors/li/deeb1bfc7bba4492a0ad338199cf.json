@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "deeb1bfc7bba4492a0ad338199cf",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-733-2-2003218000",
+ "act_title": "Gesetz vom 18. September 2003 über den Erdgasmarkt (Gasmarktgesetz; GMG)",
+ "provision": "lr-733-2-2003218000#art:11b",
+ "quoted_words": "2) Sie legen der Regulierungsbehörde für intelligente Messsysteme eine wirtschaftliche Bewertung und einen Einführungszeitplan in Übereinstimmung mit Anhang I Ziff. 2 der Richtlinie 2009/73/EG zur Genehmigung vor.",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "https://www.gesetze.li/konso/2003218000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbat0e6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6076229ba8a4d5fff785dd48179",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-04-583284",
+ "act_title": "Arrêté du 4 mai 2009 relatif à la réception des véhicules à moteur, de leurs remorques et des systèmes et équipements destinés à ces véhicules en application de la directive 2007/46/CE",
+ "provision": "textes/arrete/2009/arrete-2009-05-04-583284#art:22",
+ "quoted_words": "En alternative aux annexes 6 et 7, les modèles A2, B et C2 de certificat de conformité prévus à l'annexe 9 de la directive 2007/46/CE peuvent être utilisés. Ils portent en intitulé la mention : \"Certificat de conformité à une réception nationale de petite série au titre de l'article 23 de la directi",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzfpnac",
+ "proof_ids": []
+}

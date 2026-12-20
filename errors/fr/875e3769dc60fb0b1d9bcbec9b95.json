@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "875e3769dc60fb0b1d9bcbec9b95",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/11/arrete-2019-11-22-424526",
+ "act_title": "Arrêté du 22 novembre 2019 autorisant au titre de l'année 2020 l'ouverture d'un concours interne à caractère professionnel pour l'accès au corps des ingénieurs des ponts, des eaux et des forêts",
+ "provision": "2019/11/arrete-2019-11-22-424526#text",
+ "quoted_words": "La date de fin de saisie des inscriptions par internet est fixée au jeudi 31 janvier 2020, date de clôture des inscriptions. Jusqu'à cette date, les candidats déjà inscrits par internet peuvent modifier les données de leur dossier grâce à leur nom et à un code personnel qui leur est attribué lors de",
+ "reason": "'jeudi 31 janvier 2020': 2020-01-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00myx7rba",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_acbdb9d754b2914c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

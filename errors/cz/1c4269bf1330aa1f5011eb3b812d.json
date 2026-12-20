@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1c4269bf1330aa1f5011eb3b812d",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2004/256",
+ "act_title": "Zákon o podnikání na kapitálovém trhu",
+ "provision": "sb/2004/256#par:134a",
+ "quoted_words": "(9) Pravidla pro výpočet čisté pozice držené určitou osobou v komoditním derivátu a metodiku výpočtu limitů pozice vztahujících se na velikost této pozice pro účely odstavců 1 až 8 a § 134b až 134d upravují čl. 2 až 21 nařízení Komise v přenesené pravomoci (EU) 2017/591<sup>103</sup>).",
+ "reason": "cites nařízení Komise v přenesené pravomoci (EU) 2017/591, which is repealed since 2022-08-14 (replaced by CELEX 32022R1302)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2004/256",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dwxc1e3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2dd5ad42a4192a8308914e8b6cd3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/regio-decreto/1938/1269",
+ "act_title": "Approvazione del regolamento sugli studenti, i titoli accademici, gli esami di Stato e l'assistenza scolastica nelle Universita' o negli Istituti superiori. (038U1269)",
+ "provision": "normativa/regio-decreto/1938/1269#art:79",
+ "quoted_words": "I candidati possono portare con se', per le prove scritte e grafiche, soltanto i necessari oggetti di cancelleria e di disegno (eccetto la carta di qualsiasi tipo il regolo calcolatore ed i manuali di ingegneria o di calcoli numerici.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6qdq56",
+ "proof_ids": []
+}

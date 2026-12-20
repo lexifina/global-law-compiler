@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e77948ae8ed2e0b4823ee367f4db",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/agrstatg",
+ "act_title": "Gesetz über Agrarstatistiken",
+ "provision": "bund/gesetze/agrstatg#par:27",
+ "quoted_words": "a) nach der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f32hd4a",
+ "proof_ids": []
+}

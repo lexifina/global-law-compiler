@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:4c288ef399296061a5a827cb15aa",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2014/468",
+ "act_title": "REGULATION (EU) No 468/2014 OF THE EUROPEAN CENTRAL BANK",
+ "provision": "regulation/2014/468#art:3",
+ "quoted_words": "2013/36/EC",
+ "reason": "2013/36: 260/260 European mentions use EU, consistent with 2013 numbering. Held title: Directive 2013/36/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0468",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3yceb0",
+ "proof_ids": []
+}

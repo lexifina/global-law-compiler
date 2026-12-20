@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:d9388a653347606efb7771953c742c5e",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1907/1907-12-14-n1",
+ "act_title": "Règlement communal du 14 décembre 1907 sur la protection de la santé publique - Fouhren.",
+ "provision": "acts/rc/1907/1907-12-14-n1#text",
+ "quoted_words": "mercredi, 21 février 1909",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1907/12/14/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hs76w07",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_64e528b490ecd728",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

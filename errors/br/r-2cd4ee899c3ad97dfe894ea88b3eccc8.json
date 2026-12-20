@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2cd4ee899c3ad97dfe894ea88b3eccc8",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/7037",
+ "act_title": "DECRETO Nº 7037, DE 27 DE MARÇO DE 2018.",
+ "provision": "acts/decreto/2018/7037#art:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/83c2df6b-e878-4a3d-99ac-827227fcf007/resource/ee844136-8c4d-4f4f-8235-286fa98c4c0a/download/cigadados_publicacoes_2018_03_29.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008s4r057",
+ "proof_ids": []
+}

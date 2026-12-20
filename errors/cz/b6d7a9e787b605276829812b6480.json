@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "b6d7a9e787b605276829812b6480",
+ "country": "cz",
+ "kind": "Contradictions",
+ "act": "cz/sb/1995/247",
+ "act_title": "§48(2) assigns seats to the region by its total valid votes, including votes for parties later excluded under §49(2). §50(2) ",
+ "provision": "sb/1995/247#par:50",
+ "quoted_words": "(1) V prvním skrutiniu se rozdělují mandáty v rámci volebních krajů.\n\n(2) Součet platných hlasů odevzdaných ve volebním kraji pro volební strany, které postoupily do prvního skrutinia, se vydělí počtem mandátů, které byly tomuto volebnímu kraji přiděleny, zvětšeným o dvě; číslo takto vypočtené a zaokrouhlené na jednotky je krajským volebním číslem.\n\n(3) Celkový počet platných hlasů, který obdržela volební strana v rámci volebního kraje, se dělí krajským volebním číslem a volební straně se přikáže tolik mandátů, kolikrát je krajské volební číslo obsaženo v celkovém počtu platných hlasů, které tato volební strana získala.\n\n(4) Bylo-li takto rozděleno více mandátů, než se mělo přidělit podle § 48 odst. 2 a 3, odečtou se přebývající mandáty postupně těm volebním stranám, které ve volebním kraji vykázaly nejmenší zbytek dělení. Při stejném zbytku dělení se mandát odečte volební straně, která získala ve volebním kraji menší počet hlasů; je-li i tak počet platných hlasů stejný, rozhodne los.\n\n(5) V rámci jednotlivých volebních stran obdrží mandáty straně přikázané kandidáti podle pořadí, jak jsou uvedeni na hlasovacím lístku.\n\n(6) Jestliže však některý z kandidátů získal takový počet přednostních hlasů, který činí nejméně 5 procent z celkového počtu platných hlasů odevzdaných pro tuto volební stranu ve volebním kraji, připadne mandát přednostně tomuto kandidátovi.\n\n(7) V případě, že více kandidátů splnilo podmínku podle odstavce 6 a volební strana získala více mandátů, připadnou mandáty přednostně kandidátům, kteří splnili podmínku podle odstavce 6, a to postupně v pořadí podle nejvyššího počtu získaných přednostních hlasů; v případě rovnosti počtu přednostních hlasů je rozhodující pořadí kandidáta na hlasovacím lístku. Kandidátům, kteří nesplnili podmínku podle odstavce 6, připadnou mandáty v pořadí, jak jsou uvedeni na hlasovacím lístku.\n\n(8) Neměla-li některá volební strana tolik kandidátů na hlasovacím lístku, kolik jí podle výsledků prvního skrutinia přísluší mandátů, obdrží jen tolik mandátů, kolik osob kandidovalo.",
+ "reason": "§48(2) assigns seats to the region by its total valid votes, including votes for parties later excluded under §49(2). §50(2) then divides only the advancing parties' votes by \"počtem mandátů ... zvětšeným o dvě\" and rounds the result \"na jednotky\". With 2 votes and 6 seats this gives 2/8 rounded to 0, so §50(3)'s instruction to assign as many seats as \"kolikrát je krajské volební číslo obsaženo\" in a party's votes, and the remainders that §50(4) and §51 rely on, are undefined, and no provision shown supplies a fallback.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1995/247",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00dvtdvcc",
+ "proof_ids": [
+  "pf-5115574727e7"
+ ]
+}

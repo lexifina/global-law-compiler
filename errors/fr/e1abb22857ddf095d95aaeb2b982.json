@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e1abb22857ddf095d95aaeb2b982",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/04/decision-2014-0230-820248",
+ "act_title": "Décision n° 2014-0230 du 25 mars 2014 relative à la mise en place d'enquêtes annuelles et trimestrielles dans le secteur des communications électroniques",
+ "provision": "2014/04/decision-2014-0230-820248#art:5",
+ "quoted_words": "― le jeudi 16 janvier 2015 pour les informations relatives au quatrième trimestre 2014.",
+ "reason": "'jeudi 16 janvier 2015': 2015-01-16 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mk40421",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_0bfe37630f380514",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

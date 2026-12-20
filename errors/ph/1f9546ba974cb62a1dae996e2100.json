@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f9546ba974cb62a1dae996e2100",
+ "country": "ph",
+ "kind": "Language differences",
+ "act": "ph/constitution/constitution",
+ "act_title": "The English text bars depriving the Supreme Court of jurisdiction over \"cases enumerated in Section 5 hereof\", but the p",
+ "provision": "constitution/constitution#art:8/sec:2",
+ "quoted_words": "SECTION 2. The Congress shall have the power to define, prescribe, and apportion the jurisdiction of various courts but may not deprive the Supreme Court of its jurisdiction over cases enumerated in Section 5 hereof.\nNo law shall be passed reorganizing the Judiciary when it undermines the security of tenure of its Members.",
+ "reason": "The English text bars depriving the Supreme Court of jurisdiction over \"cases enumerated in Section 5 hereof\", but the promulgated Filipino text points to \"Sekyon 7 rito\". Section 7 is not the jurisdiction provision. No reconciling or precedence clause is shown, so the two official texts give inconsistent cross-references.",
+ "official_url": "https://www.officialgazette.gov.ph/constitutions/1987-constitution/",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01q6rk75a",
+ "proof_ids": []
+}

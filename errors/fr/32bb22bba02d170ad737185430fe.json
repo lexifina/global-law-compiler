@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "32bb22bba02d170ad737185430fe",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/12/decret-2004-1389-606257",
+ "act_title": "Décret n° 2004-1389 du 23 décembre 2004 portant convocation des électeurs sénatoriaux du département du Bas-Rhin",
+ "provision": "2004/12/decret-2004-1389-606257#art:3",
+ "quoted_words": "Les conseils municipaux du département du Bas-Rhin sont convoqués le jeudi 6 janvier 2004 afin de désigner leurs délégués et suppléants.",
+ "reason": "'jeudi 6 janvier 2004': 2004-01-06 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma8hm3a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_64b816d87fc279f8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

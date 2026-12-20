@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c7099dd19d5991be9403d286112d54b7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2014/37055_PLU_20140217",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Channay-sur-Lathan",
+ "provision": "acts/reglement/2014/37055_PLU_20140217#doc:2/title:5~12",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37055/5415b18e3b512dc7a426bc376d94d3a7/37055_reglement_20140217.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v3sc14",
+ "proof_ids": []
+}

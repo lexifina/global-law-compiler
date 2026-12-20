@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:82258c0350a2bcb3442552cbdcf7b64f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/200072064_PLUi_20220223_A",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC Val-de-Cher-Controis",
+ "provision": "acts/reglement/2022/200072064_PLUi_20220223_A#title:5~2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200072064_A/a8ce73633d06c81ebd469b076b0b863f/200072064_reglement_20220223_A.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v37bfd",
+ "proof_ids": []
+}

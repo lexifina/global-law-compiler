@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a7caebf69fa0290b9bb97a80d73",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-10-29-394730",
+ "act_title": "Arrêté du 29 octobre 2009 portant sur la réglementation prudentielle des établissements de paiement",
+ "provision": "textes/arrete/2009/arrete-2009-10-29-394730#art:2-1",
+ "quoted_words": "e de lutte contre le blanchiment de capitaux et le financement du terrorisme prévues au titre VI du livre V du code monétaire et financier et dans le règlement (UE) 2015/847 du Parlement européen et du Conseil ;\n\n7° Une description de l'organisation structurelle du demandeur, y compris, le cas échéa",
+ "reason": "cites règlement (UE) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv5tm5f",
+ "proof_ids": []
+}

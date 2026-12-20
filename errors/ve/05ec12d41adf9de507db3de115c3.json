@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05ec12d41adf9de507db3de115c3",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "leyes/2021/6658-ley-para-el-respeto-de-los-derechos-humanos-en-el-ejercicio-de-la-funcion-publica",
+ "act_title": "Ley para el Respeto de los Derechos Humanos en el Ejercicio de la Función Pública",
+ "provision": "leyes/2021/6658-ley-para-el-respeto-de-los-derechos-humanos-en-el-ejercicio-de-la-funcion-publica#art:22",
+ "quoted_words": "Artículo 22. El Ejecutivo Nacional a través del Ministerio del Poder Popular con competencia en la materia de comunicación e información articulará campañas de formación a fin de informar y educar a la población sobre sobre el contenido de esta Ley.",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "http://www.gacetaoficial.gob.ve/storage/2021/T028700037151-0-GOE_6.658-000.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028dt921f",
+ "proof_ids": []
+}

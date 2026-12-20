@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "162083e04f1f9b528279efbaef72",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/receita-federal/instrucoes-normativas/1996/instrucao-normativa-srf-28-de-1996",
+ "act_title": "Instrução Normativa SRF nº 28, de 10 de maio de 1996",
+ "provision": "reguladores/receita-federal/instrucoes-normativas/1996/instrucao-normativa-srf-28-de-1996#art:15",
+ "quoted_words": "I - emitir nota fiscal para o estabelecimento beneficiário, com o destaque do valor transferido, o período de apuração a que se refere e a seguinte declaração: \"Crédito transferido de acordo com Portaria MF nº 134, de 18 de de fevereiro de 1992\";",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009r6hb0f",
+ "proof_ids": []
+}

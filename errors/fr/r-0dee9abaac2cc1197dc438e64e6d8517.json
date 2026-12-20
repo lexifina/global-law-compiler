@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0dee9abaac2cc1197dc438e64e6d8517",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/13035_PLU_20250527",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Eyguières",
+ "provision": "acts/reglement/2025/13035_PLU_20250527#title:iii",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_13035/2d7e8faa096e2ca29c0958ce5b4257fb/13035_reglement_20250527.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v88a3f",
+ "proof_ids": []
+}

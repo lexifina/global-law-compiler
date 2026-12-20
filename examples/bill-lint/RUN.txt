@@ -1,0 +1,81 @@
+# Clean run of examples/bill-lint, 2026-12-17T12:33Z, in an empty folder on a Linux server
+
+$ python3 --version; git --version
+Python 3.12.3
+git version 2.43.0
+  [exit 0, 0.1 s]
+
+$ git clone -q --branch bill-lint-example /data/lint/glc-work/bill-lint glc && git -C glc log --oneline -1
+5218b50f Bill lint: one finding per failing citation, keyed by its place (an object id could be reused and hide a later citation)
+  [exit 0, 1.3 s]
+
+$ git clone -q --depth 1 --filter=blob:none --sparse https://github.com/lexifina/czechia-law
+  [exit 0, 16.0 s]
+
+$ git -C czechia-law sparse-checkout set sb sbms eu local data/czechvoc navrhy/data navrhy/snemovna/2025
+  [exit 0, 137.7 s]
+
+$ git -C czechia-law log -1 --format="%h %cd" --date=short; du -sh czechia-law
+ef2c0b671d 2026-12-10
+1.9G	czechia-law
+  [exit 0, 0.9 s]
+
+$ python3 glc/tools/lint_bill.py --country cz --law czechia-law --bill czechia-law/navrhy/snemovna/2025/376 --date 2026-12-17 --without-courts --out out/376
+Sněmovní tisk 376/0: 17 of 17 instructions read; 0 errors, 16 leads, 0 notes; 38.0 s -> out/376
+  [exit 0, 38.4 s]
+
+$ python3 glc/tools/lint_bill.py --country cz --law czechia-law --bill czechia-law/navrhy/snemovna/2025/376 --date 2026-12-17 --scope constitution --without-courts --out out/376-constitution
+Sněmovní tisk 376/0: 17 of 17 instructions read; 0 errors, 8 leads, 0 notes; 27.1 s -> out/376-constitution
+  [exit 0, 27.4 s]
+
+$ git -C czechia-law sparse-checkout add caselaw/nejvyssi-soud caselaw/ustavni-soud caselaw/nss; du -sh czechia-law
+5.0G	czechia-law
+  [exit 0, 358.8 s]
+
+$ python3 glc/tools/lint_bill.py --country cz --law czechia-law --bill czechia-law/navrhy/snemovna/2025/376 --date 2026-12-17 --out out/376-courts
+Sněmovní tisk 376/0: 17 of 17 instructions read; 0 errors, 19 leads, 13 notes; 98.7 s -> out/376-courts
+  [exit 0, 99.3 s]
+
+$ python3 glc/examples/bill-lint/control.py czechia-law/navrhy/snemovna/2025/376/t037600.md control-376.md
+planted 6
+  [exit 0, 0.1 s]
+
+$ python3 glc/tools/lint_bill.py --country cz --law czechia-law --bill control-376.md --date 2026-12-17 --without-courts --out out/control
+Sněmovní tisk 376/0: 17 of 17 instructions read; 5 errors, 19 leads, 0 notes; 41.9 s -> out/control
+  [exit 0, 42.2 s]
+
+$ ls out/*; head -12 out/376/report.txt
+out/376:
+findings.json
+report.html
+report.txt
+
+out/376-constitution:
+findings.json
+report.html
+report.txt
+
+out/376-courts:
+findings.json
+report.html
+report.txt
+
+out/control:
+findings.json
+report.html
+report.txt
+Bill lint report
+================
+Bill:          Sněmovní tisk 376/0, kterým se mění zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, a zákon č. 111/1994 Sb., o silniční dopravě, ve znění pozdějších předpisů
+Official text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392 (sent to members 2026-11-26)
+Law:           czechia-law at commit ef2c0b671d4b; record to 2026-11-13; shallow clone: latest texts, no history checks
+Date:          the law in force on 2026-12-17
+Scope:         all (levels: constitution, acts, secondary, regional, local); international: yes; courts: no
+Read:          17 of 17 amendment instructions understood; 14 of them match the text we hold; 4 articles
+Findings:      0 errors, 16 leads, 0 notes
+
+An error is a fault the texts themselves show. A lead is for a person to look at: a clash with higher law is
+always a lead until a court or parliament decides. A note is context.
+  [exit 0, 0.1 s]
+
+# end

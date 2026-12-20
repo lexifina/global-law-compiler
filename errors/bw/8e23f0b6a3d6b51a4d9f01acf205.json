@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8e23f0b6a3d6b51a4d9f01acf205",
+ "country": "bw",
+ "kind": "List numbering",
+ "act": "laws/cap-36.04-livestock-improvement",
+ "act_title": "Livestock Improvement (Cap. 36:04)",
+ "provision": "laws/cap-36.04-livestock-improvement#sec:12",
+ "quoted_words": "(2) The Board may delegate any of its powers, functions or duties under this Act to a committee appointed in terms of subsection (1).",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://elaws.gov.bw/principal-legislation/livestock-improvement/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00a5r36aa",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_02395d28d778a267",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

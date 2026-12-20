@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f2683deb7512ff757049a38f4fe",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-02-12-622925",
+ "act_title": "Arrêté du 12 février 1997 relatif aux parasites radioélectriques (compatibilité électromagnétique) produits par les véhicules à moteur",
+ "provision": "textes/arrete/1997/arrete-1997-02-12-622925#art:2",
+ "quoted_words": "Au sens du présent arrêté, on entend par véhicule tout véhicule à moteur complet ou incomplet ou toute remorque destinés à circuler sur route et couverts par la directive 70/156/CEE susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvxwy08",
+ "proof_ids": []
+}

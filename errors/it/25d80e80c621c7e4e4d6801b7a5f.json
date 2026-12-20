@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "25d80e80c621c7e4e4d6801b7a5f",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/legge/1961/1500",
+ "act_title": "Ratifica ed esecuzione dell'Accordo tra l'Italia e l'India per i servizi aerei con Annesso e scambio di Note, concluso a Roma il 16 luglio 1959.",
+ "provision": "normativa/legge/1961/1500#sig",
+ "quoted_words": "Data a Roma, addi' 31 novembre 1961",
+ "reason": "'31 novembre 1961': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cajes18",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1961_11_31",
+  "pf-7460665ea9f2#cal_4921da03dfe85b22",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

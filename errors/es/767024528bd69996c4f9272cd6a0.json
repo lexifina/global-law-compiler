@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "767024528bd69996c4f9272cd6a0",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2006/BOE-A-2006-9296",
+ "act_title": "Real Decreto 635/2006, de 26 de mayo, sobre requisitos mínimos de seguridad en los túneles de carreteras del Estado.",
+ "provision": "estatal/real-decreto/2006/BOE-A-2006-9296#art:3",
+ "quoted_words": "a) Red transeuropea de carreteras: la red de carreteras incluida en la Decisión n.º 1692/96/CE de la Unión Europea.",
+ "reason": "cites Decisión n.º 1692/96/CE, which is repealed since 2010-08-24 (replaced by CELEX 32010D0661)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-9296",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqxqxb8",
+ "proof_ids": []
+}

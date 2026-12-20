@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "083d7760bddc1dcb211691f86a86",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2004/256",
+ "act_title": "Zákon o podnikání na kapitálovém trhu",
+ "provision": "sb/2004/256#par:127d",
+ "quoted_words": "erém má emitent uvedený v odstavci 1 sídlo, srovnatelné s mezinárodními účetními standardy IAS 34 – Mezitímní účetní výkaznictví, který tvoří přílohu nařízení Komise (ES) č. 1126/2008, jakož i případy, za nichž lze tyto zásady považovat za srovnatelné s mezinárodními účetními standardy, vymezuje pří",
+ "reason": "cites nařízení Komise (ES) č. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2004/256",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dwxaq45",
+ "proof_ids": []
+}

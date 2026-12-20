@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2c51cd4bb71b10c7db710768d0a",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2025/sv135-70868",
+ "act_title": "Закон за изменување и дополнување на Законот за електронски документи, електронска идентификација и доверливи услуги",
+ "provision": "zakon/2025/sv135-70868#art:23",
+ "quoted_words": "(1) Давателите на доверливи услуги и издавачите на шеми за електронска идентификација кои се регистрирани во Регистарот на на даватели на доверливи услуги и на шеми за електронска идентификација, во согласност со Законот за електронски документи, електронска идентификација и доверливи услуги („Служб",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=70868",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k3pqg3d",
+ "proof_ids": []
+}

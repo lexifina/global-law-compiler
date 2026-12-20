@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4fa09acc51212493d05b80957a10",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/07/arrete-1999-06-23-760222",
+ "act_title": "Arrêté du 23 juin 1999 autorisant au titre de l'année 1999 l'ouverture d'un concours réservé pour l'accès au corps d'agents des services techniques d'administration centrale du ministère de l'emploi et de la solidarité",
+ "provision": "1999/07/arrete-1999-06-23-760222#text",
+ "quoted_words": "L'épreuve écrite aura lieu le vendredi 30 septembre 1999 à Paris et à Nantes.",
+ "reason": "'vendredi 30 septembre 1999': 1999-09-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00may7316",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_6c1c42c11c6b4b53",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

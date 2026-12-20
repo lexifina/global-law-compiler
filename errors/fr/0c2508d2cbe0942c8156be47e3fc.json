@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0c2508d2cbe0942c8156be47e3fc",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-09-08-251690",
+ "act_title": "Arrêté du 8 septembre 2025 autorisant au titre de l'année 2026 l'ouverture d'un concours interne de recrutement de professeurs certifiés à affectation locale en Guyane",
+ "provision": "textes/arrete/2025/arrete-2025-09-08-251690#art:7",
+ "quoted_words": "cat médical mentionné à l'article 2 dudit décret, mis à leur disposition dans leur espace candidat. Ce téléversement devra intervenir au plus tard le samedi 5 décembre 2025 avant minuit (la date de téléversement faisant foi).\n\nLe certificat médical, qui doit avoir été établi moins de six mois avant",
+ "reason": "'samedi 5 décembre 2025': 2025-12-05 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m8h4k2b",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_b81875aaa5e8846d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

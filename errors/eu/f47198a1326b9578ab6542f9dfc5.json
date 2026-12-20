@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f47198a1326b9578ab6542f9dfc5",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "decision/2019/785",
+ "act_title": "COMMISSION IMPLEMENTING DECISION (EU) 2019/785",
+ "provision": "decision/2019/785#art:2",
+ "quoted_words": "alues measured with a resolution of 15 degrees over a sphere around the UWB device (generic or vehicular use) or around the use case-related scenario (as indirect emissions for UWB devices determining materials;\n(j) 'onboard aircraft' means the use of radio links for communications purposes inside a",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019D0785",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4ycf71",
+ "proof_ids": []
+}

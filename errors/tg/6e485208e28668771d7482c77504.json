@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6e485208e28668771d7482c77504",
+ "country": "tg",
+ "kind": "Numbers and dates",
+ "act": "arretes/1950/802-50-f-portant-creation-d-une-caisse-d-avance",
+ "act_title": "Arrêté portant création d'une caisse d'avance",
+ "provision": "arretes/1950/802-50-f-portant-creation-d-une-caisse-d-avance#art:4",
+ "quoted_words": "te allocation correspond au temps de service effectué au Territoire par l'intéressé en qualité d'auxiliaire pendant la période du 1er janvier 1930 au 31 juin 1950 et est calculée conformément à l'article 1er alinéa b de l'arrêté n° 3559/P. du 7 octobre 1943, au prorata des sommes perçues par lui sur",
+ "reason": "'31 juin 1950': no such date",
+ "official_url": "https://new.jo.gouv.tg/texte/arrete-portant-creation-dune-caisse-davance-6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022aagx22",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_93995f065b40eb20",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

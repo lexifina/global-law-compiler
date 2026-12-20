@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:d5fa31d3d01b2a106244de494b90",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2014/906",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) No 906/2014",
+ "provision": "regulation/2014/906#art:3",
+ "quoted_words": "(EC) No 1308/2013",
+ "reason": "1308/2013: 520/522 European mentions use EU, consistent with 2013 numbering. Held title: Regulation (EU) No 1308/2013 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0906",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j40p929",
+ "proof_ids": []
+}

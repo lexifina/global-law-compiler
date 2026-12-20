@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ccbaf499b6933e93080304bea48",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/obec-beharov/2025/3",
+ "act_title": "OZV obce Běhařov, kterou se vydává požární řád obce",
+ "provision": "local/plzensky/obec-beharov/2025/3#par:2",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany z požárního poplachového plánu Plzeňského kraje kraje.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPS2APYLD6YJ6QE",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00ea9nvc9",
+ "proof_ids": []
+}

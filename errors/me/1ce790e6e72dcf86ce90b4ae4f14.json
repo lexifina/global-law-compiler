@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ce790e6e72dcf86ce90b4ae4f14",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/2016/337423",
+ "act_title": "Zakon o biocidnim proizvodima",
+ "provision": "zakon/2016/337423#art:50",
+ "quoted_words": "14) je Agencija obavještena i pribavljena saglasnost o uvozu biocida ili aktivne supstance za naučno istraživanje i razvoj na na propisan način;",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/337423",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jmfz4b6",
+ "proof_ids": []
+}

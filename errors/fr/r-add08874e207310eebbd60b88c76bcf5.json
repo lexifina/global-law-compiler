@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:add08874e207310eebbd60b88c76bcf5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/64125_PLU_20250621",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bidart",
+ "provision": "acts/reglement/2025/64125_PLU_20250621#chap:i~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_64125/33821b2d92bd1a7d97116e2479618084/64125_reglement_20250621.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tx5e63",
+ "proof_ids": []
+}

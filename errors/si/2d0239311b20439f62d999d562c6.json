@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d0239311b20439f62d999d562c6",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2005/ured3793",
+ "act_title": "Uredba o izvajanju uredb Sveta (ES) o uvedbi dodatnega varstvenega certifikata za zdravila in za fitofarmacevtska sredstva",
+ "provision": "acts/uredba/2005/ured3793#art:5",
+ "quoted_words": "(3) Urad ob upoštevanju prejšnjega odstavka zavrže prijavo za certifikat, če ta ali proizvod oziroma sredstvo, na katero se nanaša, ne izpolnjuje pogojev Uredbe 1768/92/ES oziroma Uredbe 1610/96/ES ali te uredbe.",
+ "reason": "cites Uredbe 1768/92/ES, which is repealed since 2009-07-05 (replaced by CELEX 32009R0469)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED3793",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021jtda4d",
+ "proof_ids": []
+}

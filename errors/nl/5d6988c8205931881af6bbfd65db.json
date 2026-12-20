@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d6988c8205931881af6bbfd65db",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR609119",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Groningen houdende regels omtrent SNL Subsidieregeling natuur- en landschapsbeheer Groningen",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR609119#sec:1.12",
+ "quoted_words": "collectief agrarisch natuurbeheer, en de in aanmerking komende oppervlakte wenst uit te breiden met sloten als bedoeld in artikel 34, tweede lid, van Verordening (EG) nr. 1122/2009 geeft dit aan:\n\na.\n\nin de aanvraag, alsmede\n\nb.\n\nin de aanvraag, bedoeld in artikel 4.1.1.6, tweede lid.\n\n2. Het eerste",
+ "reason": "cites Verordening (EG) nr. 1122/2009, which is repealed since 2014-12-31 (replaced by CELEX 32014R0640)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR609119/1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8p2f42",
+ "proof_ids": []
+}

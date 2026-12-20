@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4f2ddb9151612b38273f764eb906",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1978/22366-modifican-el-art-2o-del-decreto-ley-22300",
+ "act_title": "Decreto Ley N° 22366, Modifican el Art. 2º del Decreto Ley 22300",
+ "provision": "decretos-leyes/1978/22366-modifican-el-art-2o-del-decreto-ley-22300#text",
+ "quoted_words": "Contralmirante AP JORGE DU BOIS GERVASI, Ministro de de Industria, Comercio, Turismo e Integración.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22366.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01py66717",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf0e626d3918c4f5dba331ab3bde",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1969/arrete-1969-11-20-339673",
+ "act_title": "Arrêté du 20 novembre 1969 relatif aux rétroviseurs des véhicules",
+ "provision": "textes/arrete/1969/arrete-1969-11-20-339673#art:22e",
+ "quoted_words": "nnexes, ou d'un procès-verbal d'essais d'un laboratoire d'essais agréé, en ce qui concerne les rétroviseurs et leur montage, établi conformément à la directive 74/346/CEE modifiée 98/40/CE.\n\nA compter du 1er mars 2007, pour toute nouvelle réception par type de tracteur agricole ou forestier, seuls c",
+ "reason": "cites directive 74/346/CEE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0059)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2aye00",
+ "proof_ids": []
+}

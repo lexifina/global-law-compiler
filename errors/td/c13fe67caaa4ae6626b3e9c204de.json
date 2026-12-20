@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c13fe67caaa4ae6626b3e9c204de",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1963/63-014-reglementant-la-chasse-et-la-protection-de-la",
+ "act_title": "Ordonnance n° 63-014 du 28 mars 1963",
+ "provision": "ordonnances/1963/63-014-reglementant-la-chasse-et-la-protection-de-la#art:24",
+ "quoted_words": "Orycterope, Orycteropus afer Pallas) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-63-014-1963-03-28/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228v5x63",
+ "proof_ids": []
+}

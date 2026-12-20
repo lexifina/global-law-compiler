@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "83b6cfa879ccb7997a1776c6bc3d",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1946/n-1177-pour-le-13-octobre-1946-la-date-du-referendum-a",
+ "act_title": "Arrêté n° n° 1177 fixant pour le 13 octobre 1946 la date du referendum à la Côte francaise des Somalis.",
+ "provision": "arretes/1946/n-1177-pour-le-13-octobre-1946-la-date-du-referendum-a#art:1",
+ "quoted_words": "°. — Le dimanche 15 octobre 1946 il sera procédé à la Côte française des Somalis referendum prévu par l’article 3 de la loi du 2 novembre 1945.",
+ "reason": "'dimanche 15 octobre 1946': 1946-10-15 is not a dimanche",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-n-1177-fixant-pour-le-13-octobre-1946-la-date-du-referendum-a-la-cote-francaise-des-somalis/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f912d83",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_883e3975d6f1919f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

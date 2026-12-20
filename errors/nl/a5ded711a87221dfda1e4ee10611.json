@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5ded711a87221dfda1e4ee10611",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2014/494-BWBR0035917",
+ "act_title": "Wet langdurige zorg",
+ "provision": "wet/2014/494-BWBR0035917#art:1-1-1",
+ "quoted_words": "– verzekeraar: verzekeringsonderneming als bedoeld in richtlijn nr. 73/239/EEG van de Raad van de Europese Gemeenschappen van 24 juli 1973 tot coördinatie van de wettelijke en bestuursrechtelijke bepalingen betreffende de toegang tot het directe verzekeringsbedrijf, met uitzondering van de levensver",
+ "reason": "cites richtlijn nr. 73/239/EEG, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035917",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nvqe442",
+ "proof_ids": []
+}

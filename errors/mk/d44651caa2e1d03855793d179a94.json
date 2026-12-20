@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d44651caa2e1d03855793d179a94",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2016/sv039-40754",
+ "act_title": "Закон за изменување и дополнување на Законот за заштита на природата",
+ "provision": "zakon/2016/sv039-40754#art:3",
+ "quoted_words": "1) целта и намената на на истражувањето;",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=40754",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k29x148",
+ "proof_ids": []
+}

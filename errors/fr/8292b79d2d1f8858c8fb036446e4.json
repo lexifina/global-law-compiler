@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8292b79d2d1f8858c8fb036446e4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-12-08-628798",
+ "act_title": "Arrêté du 8 décembre 1999 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles à moteur en ce qui concerne le dispositif de protection contre une utilisation non autorisée ainsi que des dispositifs de protection contre une utilisation non autorisée destinés à être installés sur ces véhicules.",
+ "provision": "textes/arrete/1999/arrete-1999-12-08-628798#art:4",
+ "quoted_words": "ainsi qu'à tout type de dispositif de protection contre une utilisation non autorisée destiné à être monté sur ces véhicules, si les exigences de la directive 93/33/CEE, telle que modifiée par la directive 1999/23/CE, ne sont pas respectées.",
+ "reason": "cites directive 93/33/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nbcvd59",
+ "proof_ids": []
+}

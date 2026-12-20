@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8051d991c1172bcf92bc5a777f52",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2007",
+ "act_title": "",
+ "provision": "acts/reglamento/2007#scjn:55028",
+ "quoted_words": "El formato, manejo y demás características de las placas de circulación de vehículos serán determinadas por medio de resolución que al efecto dicte la Secretaría de Comunicaciones y Transportes de la Federación o la Secretaría de de (sic) Gobierno a través de la Dirección General.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01mg2pqa8",
+ "proof_ids": []
+}

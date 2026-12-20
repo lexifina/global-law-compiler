@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3b23cfdf583d191ae9ba8b75dac",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2006/1381",
+ "act_title": "Ustawa z dnia 22 września 2006 r. o uruchamianiu środków pochodzących z budżetu Unii Europejskiej przeznaczonych na finansowanie wspólnej polityki rolnej",
+ "provision": "ustawa/2006/1381#art:9a",
+ "quoted_words": "3. Poza informacjami określonymi w art. 1 ust. 1 rozporządzenia Komisji (WE) nr 259/2008 z dnia 18 marca 2008 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1290/2005 w zakresie publikowania informacji na temat beneficjentów środków pochodzących z Europejskiego Funduszu",
+ "reason": "cites rozporządzenia Komisji (WE) nr 259/2008, which is repealed since 2014-09-03 (replaced by CELEX 32014R0908)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2006/1381",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkdgs88",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4143f848a0d7ca061cf084ead9ef",
+ "country": "ve",
+ "kind": "Numbers and dates",
+ "act": "leyes/1984/3404-ley-organica-de-los-territorios-federales",
+ "act_title": "Ley Orgánica de los Territorios Federales",
+ "provision": "leyes/1984/3404-ley-organica-de-los-territorios-federales#art:51",
+ "quoted_words": "Artículo 51º Se deroga la Ley Orgánica del Territorio Federal Amazonas de 31 de junio de 1940, y la Ley Orgánica del Territorio Federal Delta Amacuro, de veintitrés de julio de 1940, reformadas con fecha 9 de agosto de 1948.",
+ "reason": "'31 de junio de 1940': no such date",
+ "official_url": "https://venezuela.justia.com/federales/leyes-organicas/ley-organica-de-los-territorios-federales/gdoc/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028deexa5",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_2969ea3bfb4605ea",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

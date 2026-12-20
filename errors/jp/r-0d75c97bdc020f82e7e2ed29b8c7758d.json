@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0d75c97bdc020f82e7e2ed29b8c7758d",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1968/law-1968-c2607-405035-17616101",
+ "act_title": "大刀洗町教育委員会の事務委任等に関する規則",
+ "provision": "acts/regulation/1968/law-1968-c2607-405035-17616101#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-405035-17616101&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d5ent42",
+ "proof_ids": []
+}

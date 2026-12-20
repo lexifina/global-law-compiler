@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cccc2da63ad2af44db5924e04e8d",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/m_nzg_2002",
+ "act_title": "Münzgesetz",
+ "provision": "bund/gesetze/m_nzg_2002#par:1",
+ "quoted_words": "Der Bund prägt Münzen (deutsche Euro-Münzen) gemäß der Verordnung (EG) Nr. 975/98 des Rates vom 3. Mai 1998 über die Stückelungen und die technischen Merkmale der für den Umlauf bestimmten Euro-Münzen (ABl. EG Nr. L 139 S. 6) in der jeweils geltenden Fassung aus.",
+ "reason": "cites Verordnung (EG) Nr. 975/98, which is repealed since 2014-07-21 (replaced by CELEX 32014R0729)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f7wt328",
+ "proof_ids": []
+}

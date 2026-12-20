@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:389d1fffdb796e849b03d3b2eccfc15f",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/2002/82-قانون-حماية-الملكية-الفكرية",
+ "act_title": "قانون حماية الملكية الفكرية",
+ "provision": "قوانين/2002/82-قانون-حماية-الملكية-الفكرية#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt4hj9c",
+ "proof_ids": []
+}

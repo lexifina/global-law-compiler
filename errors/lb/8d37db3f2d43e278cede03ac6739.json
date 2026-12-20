@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d37db3f2d43e278cede03ac6739",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2012/10/9079",
+ "act_title": "نقل من احتياطي سلفة الخزينة المعطاة الى وزارة المالية بموجب المرسوم رقم 8345 تاريخ 15/6/2012 الى رئاسة مجلس الوزراء - المجلس الاسلامي الشيعي الاعلى لعام 2012",
+ "provision": "المراسيم/2012/10/9079#art:1",
+ "quoted_words": "ا - الفقرة 9 - نفقات اخرى للمخصصات والرواتب والاجور وملحقاتها - النبذة 1 - احتياطي لتعبئة الملاكات 103.000.000/ل.ل فقط مائة وثلاثة ملايين ليرة لبنانية) الى: الجزء الاول - الباب 3 - رئاسة مجلس الوزراء - الفصل 7 - المجلس الاسلامي الشيعي الاعلى - الوظيفة 262 - الشؤون الدينية - البند 13 - المخصصات والرو",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=233343&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h43d994",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a66ec1f160b042a0776684158187",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "2003/03-7661",
+ "act_title": "Modification of Class E Airspace; Circleville, OH; Correction",
+ "provision": "2003/03-7661#text",
+ "quoted_words": "Federal Register Document 03-1124 published on Friday, January 27, 2003 (68 FR 2422), modified Class E airspace at Circleville, OH. The Docket contained an incorrect lat./long., and also contained a misspelled city name, both contained in the legal description. This action corrects these errors.",
+ "reason": "'Friday, January 27, 2003': 2003-01-27 is not a Friday",
+ "official_url": "",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:027cvz5da",
+ "proof_ids": []
+}

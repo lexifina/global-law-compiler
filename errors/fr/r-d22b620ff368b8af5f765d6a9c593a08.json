@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d22b620ff368b8af5f765d6a9c593a08",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/80333_PLU_20231003",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fort-Mahon-Plage",
+ "provision": "acts/reglement/2023/80333_PLU_20231003#chap:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_80333/cb6cbf3fb4684050741f40f14757e5a6/80333_reglement_20231003.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v8qk80",
+ "proof_ids": []
+}

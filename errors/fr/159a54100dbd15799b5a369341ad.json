@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "159a54100dbd15799b5a369341ad",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-19",
+ "quoted_words": "III. - Dans les cas mentionnés au II et au 8 de l'article 24 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 établissant les règles relatives aux paiements directs en faveur des agriculteurs au titre des régimes de soutien relevant de la politique agricole comm",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7awx0e",
+ "proof_ids": []
+}

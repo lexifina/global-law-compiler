@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba19b8cc0ca76f2300505b0d1638",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2020/12-2020-korm-rendelet",
+ "act_title": "12/2020. (II. 7.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2020/12-2020-korm-rendelet#art:281",
+ "quoted_words": "(2)[^469] A projektfeladatot a vizsgázó az akkreditált szakképzési szakképzési vizsgaközpont által a projektfeladathoz kapcsolódóan meghatározott segédanyagok használata mellett végzi.",
+ "reason": "'szakképzési szakképzési': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2020-12-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00srm9qb0",
+ "proof_ids": []
+}

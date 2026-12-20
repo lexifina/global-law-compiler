@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "823b444df0452fc4f34d7957a750",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2015/sv192-39293",
+ "act_title": "Закон за изменување и дополнување на Законот за животната средина",
+ "provision": "zakon/2015/sv192-39293#art:13",
+ "quoted_words": "5) од овој закон ако дозволат кандидатот да постапи спротивно на одредбите од членот 22-л ставови (2), (3) и (4) и членот 85-и ставови (2), (3) и (4) од од овој закон.\n(12) Глоба во износ од 100 до 200 евра во денарска противвредност ќе му се изрече на кандидатот кој постапува спротивно на одредбите",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=39293",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k27d9e3",
+ "proof_ids": []
+}

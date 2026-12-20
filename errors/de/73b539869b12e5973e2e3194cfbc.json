@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "73b539869b12e5973e2e3194cfbc",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/051110000000/ortsrecht/satzung-fuer-den-grossmarkt-der-landeshauptstadt-duesseldorf-grossmarktsatzung",
+ "act_title": "Satzung für den Großmarkt der Landeshauptstadt Düsseldorf (Großmarktsatzung)",
+ "provision": "kommunen/051110000000/ortsrecht/satzung-fuer-den-grossmarkt-der-landeshauptstadt-duesseldorf-grossmarktsatzung#par:12",
+ "quoted_words": "r Satzung über die Abwasserbeseitigung der Grundstücke im Stadtgebiet Düsseldorf (Abwassersatzung) vom 16.12.1980 Ddf. Amtsblatt Nr. 51 vom 20.12.1980) sind zu beachten.\n(3) Die städtischen Beleuchtungsanlagen des Großmarktes werden von der Marktverwaltung bedient. Jede Standinhaberin/jeder Standinh",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f4emp69",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f4c57f5a9f335ff2d8dc72e0582d",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2001/44",
+ "act_title": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+ "provision": "ustawa/2001/44#art:35",
+ "quoted_words": "- b) o którym mowa w art. 12 ust. 3 lit. a rozporządzenia wykonawczego Komisji (UE) nr 543/2011 z dnia 7 czerwca 2011 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1234/2007 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw (Dz. U.",
+ "reason": "cites rozporządzenia wykonawczego Komisji (UE) nr 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2001/44",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk8eve8",
+ "proof_ids": []
+}

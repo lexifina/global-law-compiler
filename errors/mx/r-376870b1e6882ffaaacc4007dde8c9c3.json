@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:376870b1e6882ffaaacc4007dde8c9c3",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2021/scjn-150956",
+ "act_title": "REGLAMENTO DEL CONSEJO DIRECTIVO DEL ORGANISMO REGULADOR DE TRANSPORTE DE LA CIUDAD DE MEXICO",
+ "provision": "acts/reglamento/2021/scjn-150956#pre",
+ "quoted_words": "miércoles 3 de septiembre de 2021",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=150956&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m14wsbf",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_740e5301dd6eab28",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

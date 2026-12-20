@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "59c7e24bdcc9bb59ac364e33eb2c",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/resolution/1998/resolucion-creg-35-1998",
+ "act_title": "Resolución 35 de 1998 CREG",
+ "provision": "acts/resolution/1998/resolucion-creg-35-1998#art:1",
+ "quoted_words": "arifaria establecida en el presente artículo, se aplicará en un 81% a partir del primero de marzo de 1998. A partir del 1 de julio de 1998 y hasta el 31 de septiembre de 1998, los grandes comercializadores, de común acuerdo, fijarán la fecha en la cual el resultado obtenido del cálculo de la fórmula",
+ "reason": "'31 de septiembre de 1998': no such date",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_0035_1998.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyc199b",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_c2078a2a14f6cd9c",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

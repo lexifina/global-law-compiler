@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5da757d86788b73f3eebf1c7ad59",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/08/arrete-2009-07-30-963550",
+ "act_title": "Arrêté du 30 juillet 2009 autorisant au titre de l'année 2010 l'ouverture d'un examen professionnel pour l'accès au grade d'adjoint administratif de 1re classe de la police nationale",
+ "provision": "2009/08/arrete-2009-07-30-963550#text",
+ "quoted_words": "L'épreuve unique d'admission aura lieu le jeudi 14 octobre 2009.",
+ "reason": "'jeudi 14 octobre 2009': 2009-10-14 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpz5j45",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_073b68a0cd2fe13b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

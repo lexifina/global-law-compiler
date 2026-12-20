@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e4ddb2cee87e17a2c9461a6cae86",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:292",
+ "quoted_words": "3. die Einschränkung gemäß Absatz 2 Nummer 3 richtet sich nach Artikel 20 Absatz 1 Buchstabe b bis h der Richtlinie 77/91/EWG.",
+ "reason": "cites Richtlinie 77/91/EWG, which is repealed since 2012-12-03 (replaced by CELEX 32012L0030)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6msy2e",
+ "proof_ids": []
+}

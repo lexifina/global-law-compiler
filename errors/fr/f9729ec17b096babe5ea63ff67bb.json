@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9729ec17b096babe5ea63ff67bb",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l665-5-4",
+ "quoted_words": "2° De ne pas respecter les engagements pris, dans des conditions prévues par décret en application des articles 2 et 4 du règlement délégué (UE) 2015/560 de la Commission du 15 décembre 2014, et mentionnés à l'annexe I, parties A et B et à l'annexe II, partie A, point 3, partie B, partie D et partie",
+ "reason": "cites règlement délégué (UE) 2015/560, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7e6hf1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b50d1d3c51f3d8750863fcc96723",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "acts/order/2023/20230508-AnuncioG0426-190423-0001",
+ "act_title": "ORDEN de 19 de abril de 2023 por la que se establecen las bases reguladoras para la concesión de ayudas a la apicultura y se convocan para el año 2023 (códigos de procedimiento MR506A y MR506B).",
+ "provision": "acts/order/2023/20230508-AnuncioG0426-190423-0001#art:18",
+ "quoted_words": "(CE) nº 2021/2115",
+ "reason": "2021/2115: 126/126 European mentions use EU, consistent with 2021 numbering. Held title: REGULATION (EU) 2021/2115 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2023/20230508/AnuncioG0426-190423-0001_es.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00ha18v3b",
+ "proof_ids": []
+}

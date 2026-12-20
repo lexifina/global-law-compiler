@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b69cd870d4ea1c151b77b1006e35",
+ "country": "ne",
+ "kind": "Numbers and dates",
+ "act": "lois/1998/98-01-portant-amnistie",
+ "act_title": "Loi n° 98-01 du 3 avril 1998, portant amnistie .................",
+ "provision": "lois/1998/98-01-portant-amnistie#sig",
+ "quoted_words": ") sont désignés par les préfets sur proposition des directeurs régionaux de l’éducation. Art. 9 - Le concours se déroulera le vendredi 3, samedi 4 et dimanche 4 juillet 1998.\nArt. 10 - Les copies sont acheminées à la direction des examens et de l’orientation immédiatement après le déroulement des ép",
+ "reason": "'dimanche 4 juillet 1998': 1998-07-04 is not a dimanche",
+ "official_url": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=58:loi-orientation-systeme-educatif-niger-jo-n-13-1998",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01n17s5cc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_128cacbc8540d9ee",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

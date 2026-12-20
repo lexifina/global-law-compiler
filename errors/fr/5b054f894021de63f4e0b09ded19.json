@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b054f894021de63f4e0b09ded19",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-12-17-257748",
+ "act_title": "Arrêté du 17 décembre 1998 portant transposition de la directive 96/35/CE du Conseil du 3 juin 1996 concernant la désignation ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport par route, par rail ou par voie navigable de marchandises dangereuses",
+ "provision": "textes/arrete/1998/arrete-1998-12-17-257748#art:5",
+ "quoted_words": "5. Toutefois, sont reconnus les certificats de modèle communautaire conformes à l'annexe III de la directive 96/35/CE susvisée, et délivrés ou renouvelés conformément aux dispositions de cette directive par l'autorité compétente d'un autre Etat membre de l'Union européenne ou par un organisme agréé",
+ "reason": "cites directive 96/35/CE, which is repealed since 2009-06-29 (replaced by CELEX 32008L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7tkg9d",
+ "proof_ids": []
+}

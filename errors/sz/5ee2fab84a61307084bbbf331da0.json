@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5ee2fab84a61307084bbbf331da0",
+ "country": "sz",
+ "kind": "List numbering",
+ "act": "acts/2018/police-service",
+ "act_title": "Police Service Act",
+ "provision": "acts/2018/police-service#sec:51",
+ "quoted_words": "(3) An officer arrested and detained under this section shall be informed as soon as reasonably practicable of the reasons for the arrest and detention and may not be detained for a period longer than is absolutely necessary and shall in any case not be detained for a period exceeding 48 hours.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "http://www.gov.sz/images/justice/acts/POLICE-SERVICE-ACT-2018.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:0226cry67",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_e25bcb0164ebc038",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

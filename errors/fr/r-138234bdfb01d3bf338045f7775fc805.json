@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:138234bdfb01d3bf338045f7775fc805",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-general-des-collectivites-territoriales",
+ "act_title": "Code général des collectivités territoriales",
+ "provision": "codes/code-general-des-collectivites-territoriales#art:l2511-13",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k5j1f91",
+ "proof_ids": []
+}

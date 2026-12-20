@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a6b0c421d5e2eb65302b9be9cf5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1452",
+ "act_title": "Décret n° 2009-1452 du 24 novembre 2009 fixant les règles d'éligibilité des dépenses des programmes de développement rural",
+ "provision": "textes/decret/2009/decret-2009-1452#art:2",
+ "quoted_words": "I. ― Sont éligibles au titre de l'un des programmes de développement rural adoptés en application du règlement (CE) n° 1698/2005 du 20 septembre 2005 susvisé les opérations prévues par ce programme qui contribuent aux objectifs du développement rural identifiés dans ledit programme et sont réalisées",
+ "reason": "cites règlement (CE) n° 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpyf3c2",
+ "proof_ids": []
+}

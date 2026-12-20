@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e02e9b32a34770aa5abecac75e8dddcc",
+ "country": "br",
+ "kind": "Punctuation",
+ "act": "acts/lei-complementar/2017/123",
+ "act_title": "LEI COMPLEMENTAR Nº 123/2017",
+ "provision": "acts/lei-complementar/2017/123#art:49",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a1e7f6c6-4c83-452b-b806-582b1567e545/resource/9b00d1a7-81ea-4fe8-9c00-c964d27e71c1/download/cigadados_publicacoes_2017_11_28.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00629hsf8",
+ "proof_ids": []
+}

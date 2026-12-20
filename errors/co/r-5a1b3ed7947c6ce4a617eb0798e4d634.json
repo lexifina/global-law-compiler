@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5a1b3ed7947c6ce4a617eb0798e4d634",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decree/2020/decreto-553-2020",
+ "act_title": "DECRETO <LEGISLATIVO> 553 DE 2020",
+ "provision": "acts/decree/2020/decreto-553-2020#pre",
+ "quoted_words": "cuarenta (43)",
+ "reason": "values disagree",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_0553_2020.html",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czmpx9c",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "54d029e7988a8b0be34a793d34d5",
+ "country": "md",
+ "kind": "Numbers and dates",
+ "act": "law/2023/113",
+ "act_title": "Legea nr. 113 din 12.05.2023 pentru modificarea Legii nr. 139/2018 cu privire la eficiența energetică",
+ "provision": "law/2023/113#art:ii",
+ "quoted_words": "l) din Legea nr. 139/2018 cu privire la eficiența energetică, va fi efectuată până la 31 iunie 2024. Rezultatele evaluării se prezintă organului central de specialitate al administrației publice în domeniul energeticii și se publică pe pagina web oficială a instituției publice de suport.",
+ "reason": "'31 iunie 2024': no such date",
+ "official_url": "https://monitorul.gov.md/ro/monitor/2722",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ro",
+ "provision_key": "p:01jfsge2f",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_b7da547fb7b72778",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

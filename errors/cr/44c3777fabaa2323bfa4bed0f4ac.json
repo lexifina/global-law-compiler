@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44c3777fabaa2323bfa4bed0f4ac",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2025/45059",
+ "act_title": "Decreto Ejecutivo 45059",
+ "provision": "decretos-ejecutivos/2025/45059#art:145",
+ "quoted_words": "de febrero de 1998 \"Reglamento de Calderas\", publicado en La Gaceta N° 65 del 2 de abril de 1998 y el Decreto Ejecutivo N° 40306-MTSS-S 13 de febrero del del 2017 \"Reformas al Decreto Ejecutivo Nº 26789-MTSS del 16 de febrero de 1998 \"Reglamento de Calderas\", publicado en Alcance N° 90 a La Gaceta N",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=104725&param2=146431&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d50jj91",
+ "proof_ids": []
+}

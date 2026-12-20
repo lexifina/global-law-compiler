@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bf0659bcceb585a40d9e82d6aac3",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1978/1978080401",
+ "act_title": "4 AOUT 1978. - Loi de réorientation économique.",
+ "provision": "loi/justel/1978/1978080401#art:154",
+ "quoted_words": "§ 4. Le Roi peut assurer, s'il y a lieu, l'application des dispositions prises en vertu du § 1er du présent article par des sanctions de nature administrative, civile et pénale, ces dernières ne pouvant excéder une peine d'emprisonnement de six mois et une amende de 100 000 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2009-01-23",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1978080401&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004cp9335",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bee498a501efabe9ce71ba12a6e4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-2110",
+ "act_title": "Real Decreto 97/2014, de 14 de febrero, por el que se regulan las operaciones de transporte de mercancías peligrosas por carretera en territorio español.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-2110#anejo:7",
+ "quoted_words": "a) Homologación del vehículo según Directiva 98/91/CE o Reglamento CEPE/ONU 105 o informe favorable del Laboratorio oficial en el que se evalúen las discrepancias con la citada directiva o reglamento, previa autorización del centro directivo competente del Ministerio de Industria, Turismo y Comercio",
+ "reason": "cites Directiva 98/91/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-2110",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsqg5a1",
+ "proof_ids": []
+}

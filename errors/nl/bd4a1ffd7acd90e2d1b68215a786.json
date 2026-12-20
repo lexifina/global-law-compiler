@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd4a1ffd7acd90e2d1b68215a786",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/1999/150",
+ "act_title": "Regeling KCB-tarieven certificaten",
+ "provision": "zbo/1999/150#art:2",
+ "quoted_words": "Voor een certificaat als bedoeld in artikel 5 van de Verordening (EG) nr. 1148/2001 wordt € 9,75 in rekening gebracht.",
+ "reason": "cites Verordening (EG) nr. 1148/2001, which is repealed since 2007-12-31 (replaced by CELEX 32007R1580)",
+ "official_url": "https://wetten.overheid.nl/BWBR0010491",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrx8z8a",
+ "proof_ids": []
+}

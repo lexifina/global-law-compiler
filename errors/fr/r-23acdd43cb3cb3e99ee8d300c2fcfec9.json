@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:23acdd43cb3cb3e99ee8d300c2fcfec9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/92051_PLU_20260630",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Neuilly-sur-Seine",
+ "provision": "acts/reglement/2026/92051_PLU_20260630#art:8",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_92051/371062839c5454a4c882393ec20337ad/92051_reglement_20260630.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzy548b",
+ "proof_ids": []
+}

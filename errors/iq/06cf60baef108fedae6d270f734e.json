@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "06cf60baef108fedae6d270f734e",
+ "country": "iq",
+ "kind": "Punctuation",
+ "act": "التشريعات/1938/قانون-33-تعديل-قانون-اللزمة-رقم-51-لسنة-1932",
+ "act_title": "قانون تعديل قانون اللزمة رقم 51 لسنة 1932 رقم (33) لسنة 1938",
+ "provision": "التشريعات/1938/قانون-33-تعديل-قانون-اللزمة-رقم-51-لسنة-1932#art:2",
+ "quoted_words": "وات من تاريخ الغرس . (على ان يؤخذ بنظر الاعتبار عمر الاشجار وعددها وانواعها حسبما ورد في المادة (11) من قانون التسوية) وعلى ان تخبر وزارة المالية بذلك) .",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://iraqld.hjc.iq/LoadLawBook.aspx?SC=290920059257511",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01ba53nb4",
+ "proof_ids": []
+}

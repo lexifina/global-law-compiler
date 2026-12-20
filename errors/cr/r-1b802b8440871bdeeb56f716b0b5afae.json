@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1b802b8440871bdeeb56f716b0b5afae",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1988/7099",
+ "act_title": "Préstamo del BID para Programa de Ciencia y Tecnología",
+ "provision": "leyes/1988/7099#art:1",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=12401&param2=13320&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d6jsba3",
+ "proof_ids": []
+}

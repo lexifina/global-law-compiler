@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:30889f3abfb4eeffb4fc2d7c4668a2c6",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/santo-domingo/2014/reglamento-interno-de-organizacion-y-funcionamiento-de-la-co",
+ "act_title": "Reglamento municipal (2014-12-01)",
+ "provision": "municipal/santo-domingo/2014/reglamento-interno-de-organizacion-y-funcionamiento-de-la-co#art:16",
+ "quoted_words": "Domingo, 9 de marzo del 2015",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=79322&param2=100297&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dhdpt18",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_501f02b70800b33d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

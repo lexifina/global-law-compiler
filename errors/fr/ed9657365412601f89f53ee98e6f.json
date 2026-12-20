@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed9657365412601f89f53ee98e6f",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1996/arrete-1996-01-24-620279",
+ "act_title": "Arrêté du 24 janvier 1996 relatif à la composition du dossier de demande d'agrément pris en application de l'article R. 20-5 du code des postes et télécommunications",
+ "provision": "textes/arrete/1996/arrete-1996-01-24-620279#art:1",
+ "quoted_words": "5. Les déclarations ou certificats de conformité aux exigences de sécurité électrique et en matière de protection électromagnétique, applicables en vertu de la législation en vigueur (actes de transposition des directives 73/23/CEE, 89/336/CEE et 91/263/CEE ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00khenj06",
+ "proof_ids": []
+}

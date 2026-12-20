@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ebe0313bd49b5f6891d7a69509ff",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/344",
+ "act_title": "Landbouwkwaliteitsbesluit 2007",
+ "provision": "amvb/2007/344#art:4",
+ "quoted_words": "2. Bananen worden slechts in de handel gebracht indien voldaan is aan artikel 1 van verordening (EU) 1333/2011, aan de voor bananen krachtens artikel 75, tweede en zesde lid, van verordening (EU) 1308/2013 vastgestelde voorschriften en de bij of krachtens dit besluit gestelde regels.",
+ "reason": "cites verordening (EU) 1333/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022535",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxp1ee",
+ "proof_ids": []
+}

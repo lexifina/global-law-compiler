@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a9e4cf1d39c128c500e70a7a3fb4",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/agricultura/2009/230",
+ "act_title": "Ordinul nr. 230/2009 privind modificarea și completarea anexei \"Modul de implementare, condițiile specifice și criteriile de eligibilitate pentru aplicarea schemelor de plăți naționale directe complementare în sectorul zootehnic, în acord cu reglementările comunitare în domeniu\" la Ordinul ministrului agriculturii, pădurilor și dezvoltării rurale nr. 295/2007 pentru stabilirea modului de implementare, a condițiilor specifice și a criteriilor de eligibilitate pentru aplicarea schemelor de plăți naționale directe complementare în sectorul zootehnic, în acord cu reglementările comunitare în domeniu",
+ "provision": "ordin/agricultura/2009/230#art:1",
+ "quoted_words": "ră întocmește și transmite Ministerului Agriculturii, Pădurilor și Dezvoltării Rurale, până în data de 1 august 2009 pentru bovine și până în data de 31 septembrie 2009 pentru ovine/caprine, centralizatorul cu efectivele eligibile la plata primelor pentru anul 2009.\n(2) Acordarea primelor de la buge",
+ "reason": "'31 septembrie 2009': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/105148",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zv9ktcb",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_d8e8060cf3069961",
+  "pf-a05ca6f52d0b#date_2009_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "157c185fe7b6910d4dd2f772f965",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/02/arrete-2015-02-06-212918",
+ "act_title": "Arrêté du 6 février 2015 autorisant au titre de l'année 2015 l'ouverture d'un examen professionnalisé réservé d'adjoint technique de 1re classe des administrations de l'Etat",
+ "provision": "2015/02/arrete-2015-02-06-212918#text",
+ "quoted_words": "Les candidats devront personnellement adresser leur dossier de reconnaissance des acquis de l'expérience professionnelle en cinq exemplaires avant le vendredi 21 avril 2015, à minuit, délai de rigueur, le cachet de la poste faisant foi.",
+ "reason": "'vendredi 21 avril 2015': 2015-04-21 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00maqw50a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_8bda34b3c88db5f1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f3d453ce4057affa4ebf0f69386",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-10-10-621921",
+ "act_title": "Arrêté du 10 octobre 1996 relatif aux installations spécialisées d'incinération et aux installations de coïncinération de certains déchets industriels spéciaux",
+ "provision": "textes/arrete/1996/arrete-1996-10-10-621921#art:17",
+ "quoted_words": "Pour les rejets dans les eaux conchylicoles, en application de la directive 79/923/CEE du 30 octobre 1979, relative à la qualité requise des eaux conchylicoles, en ce qui concerne les substances organohalogénées et les métaux (argent, arsenic, cadmium, chrome, cuivre, mercure, nickel, plomb, zinc),",
+ "reason": "cites directive 79/923/CEE, which is repealed since 2007-01-15 (replaced by CELEX 32000L0060, 32006L0113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mww7k7d",
+ "proof_ids": []
+}

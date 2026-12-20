@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a64daa93258ac0186c2461d13be5",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2018/BOE-A-2018-12837",
+ "act_title": "Real Decreto 1181/2018, de 21 de septiembre, relativo a la indicación del origen de la leche utilizada como ingrediente en el etiquetado de la leche y los productos lácteos.",
+ "provision": "estatal/real-decreto/2018/BOE-A-2018-12837#art:5",
+ "quoted_words": "i ésta procede enteramente del origen indicado y siempre que el nombre de dicha región o territorio no coincida con un nombre protegido en virtud del Reglamento (UE) 1151/2012, de 21 de noviembre de 2012, del Parlamento Europeo y del Consejo, para el mismo tipo de producto.\n\nLa información adicional",
+ "reason": "cites Reglamento (UE) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12837",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htn7r95",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1cc2f75c5e2a159053538c704678",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/2012/tdbg-2012",
+ "act_title": "",
+ "provision": "bundesgesetze/2012/tdbg-2012#par:39f",
+ "quoted_words": "- b) umfasst jene COVID19-Leistungen, die nach den maßgeblichen förderungsrechtlichen Bestimmungen aufgrund der rechtskräftigen Verhängung der Geldstrafe oder oder ersatzweise ausgesprochenen Freiheitsstrafe nach dem COVID19MG von einer Rückforderung betroffen sind und",
+ "reason": "'oder oder': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hm616b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9af0155f2231db925ce538b00ede",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2014/000189150",
+ "act_title": "ORDEN de 14 de julio de 2014, de la Consejera de Educación, Universidad, Cultura y Deporte, por la que se establece el currículo del título de Técnico Superior en Diseño y Gestión de la Producción Gráfica para la Comunidad Autónoma de Aragón.",
+ "provision": "acts/order/2014/000189150#art:7",
+ "quoted_words": "1. Este profesional ejerce su actividad en en empresas de artes gráficas, empresas de servicios gráficos integrales, en editoriales, prensa diaria o periódica, así como empresas dedicadas a la producción de envases, embalajes y packaging.",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/o/2014/07/14/(4)/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h181697",
+ "proof_ids": []
+}

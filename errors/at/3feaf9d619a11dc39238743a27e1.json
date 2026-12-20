@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3feaf9d619a11dc39238743a27e1",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:2",
+ "quoted_words": "§ 2. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist die zuständige österreichische Behörde für die Durchführung und Vollziehung der Verordnung (EU) Nr. 517/2014 und der weiteren nachstehenden Verordnungen,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmt932",
+ "proof_ids": []
+}

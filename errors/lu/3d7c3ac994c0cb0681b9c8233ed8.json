@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d7c3ac994c0cb0681b9c8233ed8",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1996/1996-01-08-n1",
+ "act_title": "Règlement ministériel du 8 janvier 1996 fixant les mesures de protection contre l'introduction et la propagation de la pourriture brune de la pomme de terre.",
+ "provision": "acts/rmin/1996/1996-01-08-n1#art:2",
+ "quoted_words": "Sans préjudice des dispositions prévues à l'article premier de la décision 95/506/CE de la Commission précitée, les dispositions suivantes doivent être respectées:",
+ "reason": "cites décision 95/506/CE, which is expired since 1999-08-20",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1996/01/08/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzf4r18",
+ "proof_ids": []
+}

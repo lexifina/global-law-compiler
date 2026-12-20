@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ffe991e5cda35d3a5e9c7262349c",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32008D0936(01).md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32008D0936(01).md#text",
+ "quoted_words": "The President of the Council is hereby authorised to designate the person(s) empowered, on behalf of the European Community, to sign the the Protocol.",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008D0936(01)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

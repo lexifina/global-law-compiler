@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2568a202f684e337bb87fc60516b",
+ "country": "gcc",
+ "kind": "Punctuation",
+ "act": "acts/small-vessel-safety",
+ "act_title": "لائحة السلامة الخاصة بالسفن ذات الحمولات الصغيرة التي لا تشملها المعاهدات البحرية الدولية في دول مجلس التعاون لدول الخليج العربية",
+ "provision": "acts/small-vessel-safety#art:58",
+ "quoted_words": "لآلات الرئيسية إلا من مكان الآلات الرئيسية أو من غرفة التحكم في الآلات الرئيسية. وينبغي أن يشمل هذا النظام وسائل تمنع حدوث أي تغيير كبير في دفع الرفاص) عند تحويل التحكم من موضع إلى آخر.\n\n٦- ينبغي أن يكون بالمستطاع التحكم في آلات الدفع في مواضعها حتى عند حدوث خلل في أي جزء من أجزاء التحكم من بعد.\n\n٧-",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://lloc.gov.bh/PDF/K1114.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "ar",
+ "provision_key": "p:00qsb8940",
+ "proof_ids": []
+}

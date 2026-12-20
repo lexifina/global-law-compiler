@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f76efb50e7e82bd427f6115e55b3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2004/decret-2004-892",
+ "act_title": "Décret n°2004-892 du 26 août 2004 relatif aux procédures d'examen des demandes d'autorisation à commercialiser des produits de l'agriculture biologique en provenance de pays tiers",
+ "provision": "textes/decret/2004/decret-2004-892#art:2",
+ "quoted_words": "mande d'autorisation à commercialiser des produits de l'agriculture biologique en provenance de pays tiers, au sens de l'article 11, paragraphe 6, du règlement européen (CEE) n° 2092/91 modifié, les importateurs de produits issus de l'agriculture biologique agissant en France qui ont notifié leur ac",
+ "reason": "cites règlement européen (CEE) n° 2092/91, which is repealed since 2008-12-31 (replaced by CELEX 32007R0834)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9cw783",
+ "proof_ids": []
+}

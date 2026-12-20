@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b77a2b4e8950d50974c1f60033d1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1990/04/decision-90-110-532464",
+ "act_title": "CONSEIL SUPERIEUR DE L'AUDIOVISUEL (CSA) Décision no 90-110 du 23 mars 1990 portant autorisation d'usage de fréquences à la société T.D.F. pour la diffusion du programme de la Société nationale de programme de télévision France Régions 3 (zones de Laroquebrou 2, Roannes-Saint-Mary, Saint-Clément, Accons 2, La Burbanche 1, Les Prés, Vercoiran et Maisey-le-Duc)",
+ "provision": "1990/04/decision-90-110-532464#pre",
+ "quoted_words": "- le tirage du <<Numéro pactole>> aura lieu le dimanche 29 mars 1990 et sera diffusé en direct, à 19 h 50, sur T.F.1.",
+ "reason": "'dimanche 29 mars 1990': 1990-03-29 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kdxjqf0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_57bba0a5fddf74a4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

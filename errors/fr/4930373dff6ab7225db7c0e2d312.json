@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4930373dff6ab7225db7c0e2d312",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/03/arrete-2010-02-22-889129",
+ "act_title": "Arrêté du 22 février 2010 fixant la date et les modalités des consultations du personnel organisées en vue de déterminer les organisations syndicales appelées à être représentées dans les comités techniques paritaires départementaux des préfectures",
+ "provision": "2010/03/arrete-2010-02-22-889129#art:6",
+ "quoted_words": "En l'absence de dépôt de candidatures par les organisations syndicales représentatives le lundi 22 mars 2010, la nouvelle date limite de dépôt des candidatures est fixée au lundi 19 avril 2010, à 17 heures, auprès du préfet concerné. Le scrutin a lieu le mardi 2 juin 2010.",
+ "reason": "'mardi 2 juin 2010': 2010-06-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kdheb0a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_161e1374051882ea",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

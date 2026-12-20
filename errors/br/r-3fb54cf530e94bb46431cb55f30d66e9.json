@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3fb54cf530e94bb46431cb55f30d66e9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/resolucao/2017/04",
+ "act_title": "RESOLUÇÃO Nº 04 2017",
+ "provision": "acts/resolucao/2017/04#pre",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/470b8e2d-5e47-4c97-b363-10124f1f50b2/resource/911eacde-e5a2-4392-8e0e-82ed1deb54d7/download/cigadados_publicacoes_2017_09_18.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00790se7a",
+ "proof_ids": []
+}

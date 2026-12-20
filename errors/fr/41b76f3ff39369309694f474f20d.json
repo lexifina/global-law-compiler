@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41b76f3ff39369309694f474f20d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2019/arrete-2019-07-18-995298",
+ "act_title": "Arrêté du 18 juillet 2019 relatif aux pneumatiques",
+ "provision": "textes/arrete/2019/arrete-2019-07-18-995298#art:1",
+ "quoted_words": "Les véhicules automobiles et leurs remorques visés à l'annexe II de la directive 2007/46/CE susvisée doivent être équipés de pneumatiques répondant aux dispositions du présent arrêté et conformes :",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ktq4y29",
+ "proof_ids": []
+}

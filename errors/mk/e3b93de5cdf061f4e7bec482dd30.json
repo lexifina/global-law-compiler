@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3b93de5cdf061f4e7bec482dd30",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2014/sv149-33975",
+ "act_title": "Закон за заштита и благосостојба на животните",
+ "provision": "zakon/2014/sv149-33975#art:66",
+ "quoted_words": "34) не ги исполнува условите од од членот 49 став (4) од овој закон;",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=33975",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1y6g76",
+ "proof_ids": []
+}

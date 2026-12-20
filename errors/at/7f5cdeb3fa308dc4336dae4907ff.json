@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f5cdeb3fa308dc4336dae4907ff",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:8",
+ "quoted_words": "§ 8. (1) Die Ausfuhr von Waren, die in den Anhängen der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, genannt sind, unterliegt einer allgemeinen Ausfuhrbewilligung, wenn diese Waren in das Gemeinschaftsgebiet verbracht worden sind und unverändert in das Versendungsland wieder ausg",
+ "reason": "cites Verordnung (EG) Nr. 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjpd23",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc4f4dfcb82444c5bc6414435622",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-17911",
+ "act_title": "Real Decreto 948/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de ayudas estatales destinadas a la ejecución de proyectos de inversión dentro del Plan de impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (III) en el marco del Plan de Recuperación, Transformación y Resiliencia.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-17911#art:1-11",
+ "quoted_words": "r las actuaciones acogidas a este programa será computado a efectos del cumplimiento de los objetivos de ahorro de energía final del artículo 7 de la Directiva 2012/27/UE, de 25 de octubre de 2012, de conformidad con lo dispuesto en la Ley 18/2014, de 15 de octubre. Este ahorro energético no podrá s",
+ "reason": "cites Directiva 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17911",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvef873",
+ "proof_ids": []
+}

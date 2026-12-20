@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8f946a2c10626f51c6b0f996b4d9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2003/12/arrete-2003-12-17-415945",
+ "act_title": "Arrêté du 17 décembre 2003 autorisant au titre de l'année 2004 l'ouverture de l'examen professionnel pour le recrutement de contrôleurs des travaux publics de l'Etat (femmes et hommes)",
+ "provision": "2003/12/arrete-2003-12-17-415945#text",
+ "quoted_words": "- soit déposé à la DDE adéquate (ou DREIF) au plus tard le vendredi 12 janvier 2004, à 16 h 30 ;",
+ "reason": "'vendredi 12 janvier 2004': 2004-01-12 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m17n5b2",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_2dc80d8f9e05eae3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

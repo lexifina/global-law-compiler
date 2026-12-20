@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5b87b7ac0fd93d4c2cfef4aab9d",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1964/242-currency",
+ "act_title": "Currency Act, 1964 (Act 242)",
+ "provision": "acts/1964/242-currency#sec:26",
+ "quoted_words": "(2) Any person who in contravention of an instrument made under this section circulates or attempts to circulate any coin or note specified in the instrument shall be guilty of an offence and liable on summary conviction to a fine not exceeding ¢2,000.00",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1964-05-22",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1796",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtx9k53",
+ "proof_ids": []
+}

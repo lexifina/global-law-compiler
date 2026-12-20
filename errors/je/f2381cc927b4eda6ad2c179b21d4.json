@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2381cc927b4eda6ad2c179b21d4",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:1",
+ "quoted_words": "(i) Commission Regulation (EC) No 1881/2006 of 19 December 2006 setting maximum levels for certain contaminants in foodstuffs (OJ L 364, 20.12.2006, p. 5);",
+ "reason": "cites Regulation (EC) No 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5t3e4",
+ "proof_ids": []
+}

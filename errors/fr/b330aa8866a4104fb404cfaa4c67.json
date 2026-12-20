@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b330aa8866a4104fb404cfaa4c67",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2005/09/arrete-2005-09-19-421113",
+ "act_title": "Arrêté du 19 septembre 2005 autorisant au titre de l'année 2006 l'ouverture d'un concours de recrutement d'inspecteurs de l'éducation nationale",
+ "provision": "2005/09/arrete-2005-09-19-421113#text",
+ "quoted_words": "Le registre d'inscription est ouvert du lundi 3 octobre au vendredi 10 novembre 2005 inclus, à minuit.",
+ "reason": "'vendredi 10 novembre 2005': 2005-11-10 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m00sq25",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8763325d465155a3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

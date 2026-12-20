@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "74d6de876f443692ad6bed0881c1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/08/arrete-2013-07-23-842793",
+ "act_title": "Arrêté du 23 juillet 2013 portant ouverture au titre de l'année 2014 de concours d'accès au grade de technicien territorial dans la spécialité « services et interventions techniques »",
+ "provision": "2013/08/arrete-2013-07-23-842793#text",
+ "quoted_words": "La date limite de dépôt des dossiers d'inscription au centre de gestion des Landes est fixée au jeudi 14 novembre 2014 (sur place au centre de gestion jusqu'à 17 heures et par voie postale jusqu'à minuit, le cachet de la poste faisant foi).",
+ "reason": "'jeudi 14 novembre 2014': 2014-11-14 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka04n12",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_12ac090fb4cb6ac6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

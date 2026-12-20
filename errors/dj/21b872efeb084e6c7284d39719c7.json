@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "21b872efeb084e6c7284d39719c7",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1942/492-lhoraire-des-bureau-administratifs-pour-la-saiso",
+ "act_title": "Décision n° 492 fixant l’horaire des bureau administratifs pour la saison d’hiver 1942.",
+ "provision": "decisions/1942/492-lhoraire-des-bureau-administratifs-pour-la-saiso#art:1",
+ "quoted_words": "— Pour compter du lundi 28 septembre 1912, l’horaire des bureaux est fixé comme suit :",
+ "reason": "'lundi 28 septembre 1912': 1912-09-28 is not a lundi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n-492-fixant-lhoraire-des-bureau-administratifs-pour-la-saison-dhiver-1942/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9emm26",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_517bb3c9811a35d1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

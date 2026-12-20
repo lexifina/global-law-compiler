@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:56ce1248ecadc75ede689ebd3c574d09",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/69132_PLU_20260720",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Meys",
+ "provision": "acts/reglement/2026/69132_PLU_20260720#doc:3/art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69132/69f0965087755e3dd4794370a119a04c/69132_reglement_20260720.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzez3fe",
+ "proof_ids": []
+}

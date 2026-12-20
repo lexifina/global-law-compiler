@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d1e7b3de036397c9593cdad5064f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1993/BOE-A-1993-13888",
+ "act_title": "Real Decreto 822/1993, de 28 de mayo, por el que se establecen los principios de buenas prácticas de laboratorio y su aplicación en la realización de estudios no clínicos sobre sustancias y productos químicos.",
+ "provision": "estatal/real-decreto/1993/BOE-A-1993-13888#art:1",
+ "quoted_words": "Los laboratorios que realicen ensayos sobre los productos químicos, de conformidad con la Directiva 67/548/CEE, observarán en la realización de estudios no clínicos sobre sustancias y productos químicos, con objeto de determinar sus efectos sobre el hombre, animales y medio ambiente, los principios",
+ "reason": "cites Directiva 67/548/CEE, which is repealed since 2015-05-31 (replaced by CELEX 32008R1272)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-13888",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnxc270",
+ "proof_ids": []
+}

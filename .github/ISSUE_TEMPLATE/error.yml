@@ -1,0 +1,126 @@
+name: "A new error"
+description: "One error in the law: where it is, the exact words, what is wrong and the official source."
+title: "[error] "
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: "Format: [docs/contributing](https://github.com/lexifina/global-law-compiler/blob/main/docs/contributing/README.md). What happens next: [pipeline](https://github.com/lexifina/global-law-compiler/blob/main/docs/contributing/pipeline.md). Do not include personal data about anyone."
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: "Jurisdiction"
+      description: "Country, region or body: an ISO code or the English name."
+      placeholder: "fr"
+    validations:
+      required: true
+  - type: input
+    id: act
+    attributes:
+      label: "Act"
+      description: "Its title as published."
+    validations:
+      required: true
+  - type: input
+    id: act_number
+    attributes:
+      label: "Act number"
+  - type: input
+    id: held_id
+    attributes:
+      label: "Our id for the act, if you know it"
+      description: "From our source repository or the Global law record. Leave empty if not."
+  - type: input
+    id: provision
+    attributes:
+      label: "Provision"
+      description: "Article, section or paragraph, as printed."
+      placeholder: "Article 12(3)"
+    validations:
+      required: true
+  - type: input
+    id: text_date
+    attributes:
+      label: "Date of the version you read"
+      description: "YYYY-MM-DD"
+      placeholder: "2026-12-01"
+  - type: input
+    id: language
+    attributes:
+      label: "Language of the text"
+      description: "ISO 639 code."
+      placeholder: "fr"
+  - type: textarea
+    id: quote
+    attributes:
+      label: "Exact words"
+      description: "Copy them from the official text, unchanged."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: what_is_wrong
+    attributes:
+      label: "What is wrong"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why it is an error"
+      description: "What you checked: other language versions, amendments, the official scan, rules that might resolve it."
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: "Official source"
+      description: "The official publisher's page or scan that shows these words."
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: other_text
+    attributes:
+      label: "For a clash: the other provision"
+      description: "Act, provision, the exact words and the official link, each on its own line."
+  - type: dropdown
+    id: proposed_kind
+    attributes:
+      label: "Proposed kind"
+      description: "Optional."
+      multiple: false
+      options: ["Repeated word", "Punctuation", "Dead references", "Numbers and dates", "Wording", "List numbering", "Outdated name", "Wrong references", "Contradictions", "Language differences", "Past expiry", "Gaps in coverage", "Unapplied change", "European rules", "Other"]
+  - type: dropdown
+    id: proposed_labels
+    attributes:
+      label: "Proposed labels"
+      description: "Optional."
+      multiple: true
+      options: ["Translation", "Text slip", "Drafting", "Amendment not applied", "Outdated", "Threshold or boundary", "Cross-reference", "Numbering", "Date or time", "Figures vs words", "Wording", "Punctuation", "Count or total", "Name or title", "Currency or unit", "Within one act", "Between acts", "EU or international and national", "Changes the outcome", "Cosmetic only"]
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Other evidence"
+      description: "Optional. One link per line, then a short note."
+  - type: dropdown
+    id: credit
+    attributes:
+      label: "How to credit you"
+      description: "Shown with the record of what you contributed."
+      multiple: false
+      options: ["My GitHub handle", "The name below", "Anonymous"]
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: "Name to credit"
+      description: "Only if you chose a name above."
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: "Licence"
+      options:
+        - label: "I dedicate this contribution to the public domain (CC0 1.0), like the rest of this repository."
+          required: true

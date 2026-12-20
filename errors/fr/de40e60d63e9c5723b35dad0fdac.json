@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de40e60d63e9c5723b35dad0fdac",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-03-08-632440",
+ "act_title": "Arrêté du 8 mars 2002 relatif à la distillation des vins dans la région délimitée \"Cognac\"",
+ "provision": "textes/arrete/2002/arrete-2002-03-08-632440#art:6",
+ "quoted_words": "Les viticulteurs dont le rendement agronomique des produits issus de cépages à double fin est supérieur à 120 hl/ha à la déclaration de récolte ne peuvent bénéficier pour ces produits ni de l'aide au stockage ni de l'aide à l'enrichissement prévues par le règlement (CE) n° 1493/99 susvisé.",
+ "reason": "cites règlement (CE) n° 1493/99, which is repealed since 2008-07-31 (replaced by CELEX 32008R0479)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1pzfb9",
+ "proof_ids": []
+}

@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "ccead07a63cbb330d7f93c99fd7b",
+ "country": "pl",
+ "kind": "Contradictions",
+ "act": "pl/ustawa/2011/112",
+ "act_title": "Art. 196 §1 admits only lists with \"co najmniej 5%\". The art. 198 fallback then admits only lists that \"otrzymały co najmniej",
+ "provision": "ustawa/2011/112#art:198",
+ "quoted_words": "Jeżeli warunku określonego w art. 196 § 1 lub 2 nie spełnią listy kandydatów na posłów żadnego komitetu wyborczego bądź któryś z wymienionych warunków spełniony zostanie przez listy kandydatów tylko jednego komitetu wyborczego, w podziale mandatów w okręgach wyborczych uwzględnia się listy kandydatów komitetów wyborczych, które otrzymały co najmniej 3% ważnie oddanych głosów w skali kraju. Listy koalicyjnych komitetów wyborczych uwzględnia się, jeżeli otrzymały co najmniej 5% ważnie oddanych głosów w skali kraju.",
+ "reason": "Art. 196 §1 admits only lists with \"co najmniej 5%\". The art. 198 fallback then admits only lists that \"otrzymały co najmniej 3% ważnie oddanych głosów w skali kraju\", and no further fallback is shown. With 34 equal ordinary committees each at about 2.94%, no list is \"uprawniona\" under art. 232 §1, yet art. 193 §1 requires that \"wybiera się 460 posłów\"; art. 237 only repeats the same allocation.",
+ "official_url": "https://eli.gov.pl/api/acts/DU/2011/112",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01y1kjsb5",
+ "proof_ids": [
+  "pf-f81de68f4751"
+ ]
+}

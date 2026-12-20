@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e39b9185a96ddd595ee82dd4a41c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:2",
+ "quoted_words": "- 1. eine genaue Beschreibung der Güter gemäß den Klassifizierungen der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung,",
+ "reason": "cites Verordnung (EG) Nr. 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjp74b",
+ "proof_ids": []
+}

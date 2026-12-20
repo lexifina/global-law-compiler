@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4b29fa19f2ee76c0e9355a46f7fd6e71",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/4.480",
+ "act_title": "DECRETO Nº 4.480, DE 15 DE JANEIRO DE 2026",
+ "provision": "acts/decreto/2026/4.480#par:2~47",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6a5743a6-c188-4e12-b0a5-0c27e36c9528/resource/028987ec-a5a6-4ac8-bc43-7dfb4ea47d73/download/cigadados_publicacoes_2026_01_15_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007thv39e",
+ "proof_ids": []
+}

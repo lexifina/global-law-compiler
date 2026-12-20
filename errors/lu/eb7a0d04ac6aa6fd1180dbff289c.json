@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb7a0d04ac6aa6fd1180dbff289c",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1993/08/05/n1",
+ "act_title": "",
+ "provision": "loi/1993/08/05/n1#art:14bis",
+ "quoted_words": "6. L'analyse coûts-avantages tient compte des principes repris à l'annexe IX, partie 2, de la directive 2012/27/UE du Parlement européen et du Conseil du 25 octobre 2012 relative à l'efficacité énergétique.",
+ "reason": "cites directive 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0vwz55",
+ "proof_ids": []
+}

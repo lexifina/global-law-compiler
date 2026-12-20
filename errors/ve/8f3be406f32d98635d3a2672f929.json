@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8f3be406f32d98635d3a2672f929",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "acts/constitucion-estadal/2001/constitucion",
+ "act_title": "Constitución del Estado Táchira",
+ "provision": "acts/constitucion-estadal/2001/constitucion#art:218",
+ "quoted_words": "generaciones presentes y futuras y prevenir las las consecuencias de las",
+ "reason": "'las las': the word is printed twice",
+ "official_url": "https://docs.venezuela.justia.com/estatales/tachira/constitucion/constitucion-del-estado-tachira-feb-9-2001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:028d36ffb",
+ "proof_ids": []
+}

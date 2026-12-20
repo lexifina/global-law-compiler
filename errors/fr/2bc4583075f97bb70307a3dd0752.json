@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2bc4583075f97bb70307a3dd0752",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/decret/2017/decret-2017-194",
+ "act_title": "Décret n° 2017-194 du 15 février 2017 modifiant plusieurs décrets portant statuts particuliers de corps d'ingénieurs de la fonction publique de l'Etat",
+ "provision": "textes/decret/2017/decret-2017-194#art:87",
+ "quoted_words": "ne situation, il conserve, à titre personnel, le bénéfice de cet indice brut antérieur, majoré du nombre de points prévu par le décret n° 2016-895 du 31 juin 2016 portant majoration du traitement de certains fonctionnaires de l'Etat bénéficiaires de la conservation de leur indice à titre personnel,",
+ "reason": "'31 juin 2016': no such date",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00myrrrcc",
+ "proof_ids": [
+  "pf-a8adc65b198a#date_2016_6_31",
+  "pf-ba3abca734e9#calendar_spec"
+ ]
+}

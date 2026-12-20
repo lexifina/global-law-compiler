@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "bbcbcd8eb9f391079bcf23aa5e4c",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihocesky/mesto-volary/2024/1",
+ "act_title": "Požární řád města Volary",
+ "provision": "local/jihocesky/mesto-volary/2024/1#art:7",
+ "quoted_words": "(4) Vlastník a provozovatel, popř. správce a uživatel zdroje vody je povinen:",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPQWYB46LQ3GZIE",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e9y4c16",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_a5eb9f49ba1e19ae",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

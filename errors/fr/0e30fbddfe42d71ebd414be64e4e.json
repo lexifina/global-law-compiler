@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e30fbddfe42d71ebd414be64e4e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r932-5",
+ "quoted_words": "ationale, européenne ou nationale, le producteur trie ou fait trier ses produits de la pêche maritime afin de se conformer aux mesures techniques des règlements (CE) n° 850/98 du Conseil du 30 mars 1998, (CE) 1967/2006 du Conseil du 21 décembre 2006 et (CE) n° 1224/2009 du Conseil du 20 novembre 200",
+ "reason": "cites règlements (CE) n° 850/98, which is repealed since 2019-08-13 (replaced by CELEX 32019R1241)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7k1f39",
+ "proof_ids": []
+}

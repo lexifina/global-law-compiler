@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7975b8d174ef0227003d03acc95f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:1",
+ "quoted_words": "d. beschikking 2007/777/EG: Beschikking van de Commissie van 29 november 2007 tot vaststelling van de veterinairrechtelijke en de gezondheidsvoorschriften en het model van de certificaten voor bepaalde uit derde landen ingevoerde vleesproducten en behandelde magen, blazen en darmen voor menselijke c",
+ "reason": "cites beschikking 2007/777/EG, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6mfe",
+ "proof_ids": []
+}

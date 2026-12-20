@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1af065f41485223fbca67ca8dd43",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1964/386",
+ "act_title": "Alcoholwet",
+ "provision": "wet/1964/386#art:1",
+ "quoted_words": "– wijn: de categorieën alcoholhoudende dranken als opgesomd in Bijlage IV van Verordening (EG) 479/2008;",
+ "reason": "cites Verordening (EG) 479/2008, which is repealed since 2009-07-31 (replaced by CELEX 32009R0491, 32014R1144)",
+ "official_url": "https://wetten.overheid.nl/BWBR0002458",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nqqtk23",
+ "proof_ids": []
+}

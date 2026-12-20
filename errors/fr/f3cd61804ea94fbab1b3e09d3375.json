@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3cd61804ea94fbab1b3e09d3375",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r622-7",
+ "quoted_words": "cle L. 313-1 procèdent au contrôle de l'identification et de l'enregistrement des animaux en vue du paiement des primes mentionnées à l'article 63 du règlement (CE) n° 1122/2009 de la Commission du 30 novembre 2009 fixant les modalités d'application du règlement (CE) n° 73/2009 du Conseil en ce qui",
+ "reason": "cites règlement (CE) n° 1122/2009, which is repealed since 2014-12-31 (replaced by CELEX 32014R0640)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h4kc1",
+ "proof_ids": []
+}

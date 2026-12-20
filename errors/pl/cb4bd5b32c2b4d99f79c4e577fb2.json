@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb4bd5b32c2b4d99f79c4e577fb2",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:45",
+ "quoted_words": "zów cieplarnianych oraz produktów i urządzeń zawierających fluorowane gazy cieplarniane lub od nich uzależnionych, określonych w art. 11 i art. 14-16 rozporządzenia (UE) nr 517/2014,\n\n  - c) kategoria 3 - bezpośrednie zanieczyszczenie środowiska spowodowane zaniedbaniami w postępowaniu z substancjam",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjb6d",
+ "proof_ids": []
+}

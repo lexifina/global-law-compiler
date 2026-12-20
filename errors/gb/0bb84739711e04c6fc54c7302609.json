@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0bb84739711e04c6fc54c7302609",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2015/1030",
+ "act_title": "The M25 Motorway (Junctions 16 – 17) (Temporary Prohibition of Traffic) Order 2015",
+ "provision": "acts/uksi/2015/1030#sec:2",
+ "quoted_words": "“a works period” means a period of 6 hours starting at 2200 hours on Monday 9th February 2015 or on any subsequent day other than a Friday, Saturday or Sunday, until Wednesday 6th August 2016;",
+ "reason": "'Wednesday 6th August 2016': 2016-08-06 is not a Wednesday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2015/1030",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qmmvpbc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_163690c182096694",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

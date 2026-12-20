@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "1ea7632a4308bc426f2b6e5134db",
+ "country": "ro",
+ "kind": "List numbering",
+ "act": "norma/finante/1995/14681",
+ "act_title": "Norma nr. 14.681/1995 de aplicare a prevederilor Ordonanței Guvernului nr. 34/1995 privind unele măsuri de reducere și de reglementare unitară a majorărilor de întârziere pentru neplata la termen a sumelor datorate bugetului de stat, bugetului asigurărilor sociale de stat, bugetelor locale, bugetelor fondurilor speciale, precum și a primelor de asigurare prin efectul legii",
+ "provision": "norma/finante/1995/14681#art:6",
+ "quoted_words": "(4) Procedurile și competentele de soluționare a cererilor de înlesnire la plata se stabilesc prin:",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/7651",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020fs2387",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_bcd229807c39e924",
+  "pf-a05ca6f52d0b#par_repeat_c55ed1907efc",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

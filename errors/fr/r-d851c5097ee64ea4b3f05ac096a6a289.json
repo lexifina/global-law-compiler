@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d851c5097ee64ea4b3f05ac096a6a289",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/33540_PLU_20251010",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vendays-Montalivet",
+ "provision": "acts/reglement/2025/33540_PLU_20251010#chap:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33540/b44fca5395ba6b2304385dd2eabc4f9b/33540_reglement_20251010.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6rtrb1",
+ "proof_ids": []
+}

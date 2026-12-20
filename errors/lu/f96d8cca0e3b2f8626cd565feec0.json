@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f96d8cca0e3b2f8626cd565feec0",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2010/12/17/n2",
+ "act_title": "",
+ "provision": "loi/2010/12/17/n2#art:2",
+ "quoted_words": "(5) Les biocarburants et les bioliquides au sens de la directive 2009/28/CE du Parlement européen et du Conseil du 23 avril 2009 qui respectent les critères de durabilité y prévus et utilisés à l’état pur, sont exonérés de l’accise.",
+ "reason": "cites directive 2009/28/CE, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0b1nf6",
+ "proof_ids": []
+}

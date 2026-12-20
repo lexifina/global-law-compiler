@@ -1,0 +1,26 @@
+## 7. Reference (`reference`): one row per citation found in the text, in legislation and in decisions
+> Truth for what was written (`from_key`, `span`) and for how it was read (`target_*`, `resolution`). One table serves both trees; table 16 lists the extra columns a decision's citation of another decision needs. Not stored: the cited node's key (found from the target address at the date wanted), the citation graph and counts of citations per act (derived tables), "dangling" (it is `resolution = not_found`). A reference inside a `quote` node belongs to the quoted act and is never counted as the quoting act's own. No copy of the cited words is stored: search reads the bytes through `span`, so removing the bytes removes the words everywhere.
+from_key|hash|R|The node whose words contain the citation.|§ 1 (3) of the Estonian Income Tax Act
+span|span|R|The exact bytes of the citation.|the bytes of "Paragrahvides 49–52 ja 54¹ ja 54⁵"
+target_instrument|instrument id|C|The instrument meant; empty when `resolution` is `ambiguous` or `out_of_scope`.|`gb/ukpga/1978/30` for "Interpretation Act 1978"
+target_path|address path|O|The part meant, in canonical labels.|`#par:49`; `#art:51` in "Article 51 of the Charter of the United Nations"
+range_end|address path|O|Last member when the citation is a range; the members are not expanded into rows.|`#par:52` for "49–52"; `#ust:7` for the Polish "ust. 3-7"
+relative|choice|O|`this`, `preceding`, `following`, `above`, `below`: a citation by position, resolved against the citing node at its date.|`this` for the Estonian "käesoleva paragrahvi lõikes 7"
+role|choice|R|Why the text cites: `citation` (plain mention), `legal_basis` (the power or basis the text is made under), `definition_by_reference` (a term takes its meaning from the target). Other roles are derived.|`legal_basis` for "Na podstawie art. 18 ust. 2 pkt 15 ustawy…" at the head of a Polish municipal resolution
+temporal_mode|choice|R|`ambulatory` (the cited text as amended from time to time), `static` (as at a date, given in `static_date`), `unstated`. The default of the legal system is set per family and marked as a default.|`static` for "as it had effect in the United Kingdom immediately before IP completion day" (Income Tax Act 2007; here the date is an event in words); `unstated` otherwise
+static_date|date|C|The date for `static`.|`2019-12-31`
+resolution|choice|R|`resolved`, `self` (inside the same instrument, resolved), `withdrawn` (the target is tombstoned, table 13), `not_found` (we hold the instrument and it has no such part: a possible fault), `not_held` (we do not hold the instrument: a coverage gap, never a fault), `resolved_to_gap` (the place exists but holds a repeal or reserved marker, or lies inside a range row: reported differently from a missing target), `ambiguous`, `out_of_scope` (not legislation or a decision).|`withdrawn` (the target is tombstoned, table 13), `not_found` today for "§-s 54²" because the index drops the superscript; `resolved` once labels follow the rule (the file is `para-054b2.md`); `ambiguous` for "Income Tax Act"
+successor_kind|choice|O|When the target no longer exists at the date wanted: `moved_to`, `replaced_by`, `repealed_without_successor`; read from the lineage table, stored here only when the citing text itself says so.|`replaced_by`
+successor_raw|span|O|The words that name a successor, where the citing or the repealing text prints one. The successor itself is read from the lineage table, never stored here.|"(now Regulation (EU) 2016/679)" (form only: not yet run on held data)
+grammar|text|R|The citation grammar and version that read it.|`et-cite/1`
+basis|choice|R|`rule`, `publisher_markup` (the source already links it), `reader_confirmed`.|`publisher_markup` in the 1,676 publisher-format files
+
+## 8. Definition (`definition`): one row per defined term
+> Truth. Not stored: the term as text (the bytes of `term_span`; a copy would outlive a deletion of the bytes), the definition's text (bytes of `definiens_span`), the list of places a term is used (a search, kept as a derived table), the address of the definition (derived: the enclosing node's address plus the step `def:<term>`).
+term_span|span|R|Its bytes in the text.|inside UK Income Tax Act 2007, section 19 (3)
+node|hash|R|The node that holds the definition.|`leg:gb/ukpga/2007/3#sec:19/sub:3`
+definiens_span|span|R|The words that give the meaning.|from "means" to the end of the sentence
+form|choice|R|`means`, `includes`, `by_reference` (meaning given in another act), `list_entry` (an entry of an alphabetical list), `parenthetical` ("... (the "operator")").|`means`
+scope_raw|span|O|The words that limit where the definition applies.|"In subsection (2)"
+scope|address|C|That limit resolved; empty means the whole instrument.|`leg:gb/ukpga/2007/3#sec:19/sub:2`
+basis|choice|R|`rule`, `publisher_markup`, `reader_confirmed`.|`rule`

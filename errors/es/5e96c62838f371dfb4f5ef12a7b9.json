@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e96c62838f371dfb4f5ef12a7b9",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-2251",
+ "act_title": "Real Decreto 180/2008, de 8 de febrero, por el que se establece el régimen de ayudas de los costes derivados de las labores de cese, abandono y rehabilitación de antiguas zonas de extracción de carbón.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-2251#art:6",
+ "quoted_words": "Las ayudas a que se refiere este real decreto, además de por lo previsto en el mismo, se regirán por lo establecido en el Reglamento (CE) n.º 1407/2002 del Consejo, de 23 de julio de 2002, sobre las ayudas estatales a la industria del carbón; así como en la Ley 38/2003, de 17 de noviembre, General d",
+ "reason": "cites Reglamento (CE) n.º 1407/2002, which is expired since 2010-12-31",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2251",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrb9qf4",
+ "proof_ids": []
+}

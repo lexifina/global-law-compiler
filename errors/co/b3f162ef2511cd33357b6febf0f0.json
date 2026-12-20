@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3f162ef2511cd33357b6febf0f0",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2014/resolucion-contaduria-414-2014",
+ "act_title": "Resolución 414 de 2014 CGN",
+ "provision": "acts/resolution/2014/resolucion-contaduria-414-2014#art:5o",
+ "quoted_words": "la misma metodología, por ejemplo, cuando se verifica el valor del inventario comprobando las variables (cantidades y costos), recalculando el saldo final final utilizando una misma suposición de flujo de costo (por ejemplo, el método primera entrada, primera salida).\n\nPuede suceder que no sea posi",
+ "reason": "'final final': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_contaduria_0414_2014.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyad2c0",
+ "proof_ids": []
+}

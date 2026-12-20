@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ea80dcae04123af4438663a3484dbf0c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/34204_PLU_20210217",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Plaissan",
+ "provision": "acts/reglement/2021/34204_PLU_20210217#ann:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34204/64484926f2ba90d72e20e61ce27b21b2/34204_reglement_20210217.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0nbc26",
+ "proof_ids": []
+}

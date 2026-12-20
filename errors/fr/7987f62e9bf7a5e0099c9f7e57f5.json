@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7987f62e9bf7a5e0099c9f7e57f5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625593",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des catadioptres des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625593#art:2",
+ "quoted_words": ", à l'exception des véhicules qui se déplacent sur rails, ainsi que des tracteurs agricoles ou forestiers et de toute machine mobile, couverts par la directive 70/156/CEE susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9d2fab",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff12bc054933cdada9c6200e4aa3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/7",
+ "act_title": "Norme per gli interventi regionali in agricoltura.",
+ "provision": "acts/legge-regionale/2000/7#art:13",
+ "quoted_words": "ione della Giunta regionale sono definiti i contenuti ed i requisiti della domanda di cui al comma 2; il regolamento regionale 27 dicembre 1994, n. 3 (Attuazione della legge regionale 31 gennaio 1992, n. 3 \"Disciplina regionale dell'agriturismo e valorizzazione del territorio rurale\" rimane in vigor",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/08/26/000R0274/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bj9b144",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f73b4b6556626ae65310683ef115319f",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2001",
+ "act_title": "",
+ "provision": "acts/reglamento/2001#scjn:24055",
+ "quoted_words": "miércoles 23 de octubre de 2001",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01mgpnwc9",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_a60d6743e86618d7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

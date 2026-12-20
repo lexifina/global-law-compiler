@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2c12bd689a2679e08e39db5172b",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/1994/94-003-instituant-la-participation-communautaire-aux",
+ "act_title": "Arrêté n° 94-003 du 5 janvier 1994",
+ "provision": "arretes/1994/94-003-instituant-la-participation-communautaire-aux#art:7",
+ "quoted_words": "Couvrir une partie des dépenses du fonctionnement (à l’exclusion des salaires du personnel au fur et à mesure que les recettes le permettent.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-94-003-1994-01-05-msp-dg/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02278hf72",
+ "proof_ids": []
+}

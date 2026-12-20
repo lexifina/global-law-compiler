@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:37c3ea90e867acd744c1e8fd4313fdbb",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/154",
+ "act_title": "DECRETO Nº 154/2019",
+ "provision": "acts/decreto/2019/154#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2eee333a-fb33-48ce-a9b5-229ba253b831/resource/ec8f5d8d-fd86-42e7-81b8-967777b52344/download/cigadados_publicacoes_2019_09_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0066e89d6",
+ "proof_ids": []
+}

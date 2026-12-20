@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "433e456f6dbdd47cbb37a2192df5",
+ "country": "no",
+ "kind": "Numbers and dates",
+ "act": "for-2004-06-01-922",
+ "act_title": "Forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (produktforskriften)",
+ "provision": "for-2004-06-01-922#chap:3/chap:1/chap:1",
+ "quoted_words": "7(c)-I | Elektriske og elektroniske komponenter som inneholder bly i glass eller keramikk, unntatt dielektrisk keramikk i kondensatorer, f.eks. piezoelektronisk utstyr, eller i glass- eller keramikkmatrisemateriale | Gjelder alle produktkategorier og utløper 31. juni 2027",
+ "reason": "'31. juni 2027': no such date",
+ "official_url": "https://lovdata.no/dokument/SF/forskrift/2004-06-01-922",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "nb",
+ "provision_key": "p:01p3fvzc8",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_1a05d755b3937f91",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

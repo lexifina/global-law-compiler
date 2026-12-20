@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a58a04022929d0454f6ba1ebdd5f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-22",
+ "quoted_words": "3. De minister betrekt de verklaring, bedoeld in het tweede lid, bij de overweging omtrent het instellen van bezwaar tegen een registratie of niet-minimale wijziging van een productdossier bij de Europese Commissie als bedoeld in artikel 51 van verordening (EU) nr. 1151/2012.",
+ "reason": "cites verordening (EU) nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8wf81",
+ "proof_ids": []
+}

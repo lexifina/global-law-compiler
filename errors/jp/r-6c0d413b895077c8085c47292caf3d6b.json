@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6c0d413b895077c8085c47292caf3d6b",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1981/law-1981-c2607-053619-14134341",
+ "act_title": "五城目町文化財保護条例",
+ "provision": "acts/ordinance/1981/law-1981-c2607-053619-14134341#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-053619-14134341&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1e9p36",
+ "proof_ids": []
+}

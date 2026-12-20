@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e0a50737689c1f5a3cf1e4329a3",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "decretos/2009/decreto-1626-sustituyase-el-articulo-95-por-el-siguiente",
+ "act_title": "PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA",
+ "provision": "decretos/2009/decreto-1626-sustituyase-el-articulo-95-por-el-siguiente#pre",
+ "quoted_words": "Que, mediante Decreto Ejecutivo Nº 110 de 13 de febrero febrero del mismo año, se expidió las reformas y se incorporó las disposiciones al Texto Unificado de la Legislación Secundaria del Ministerio de Desarrollo Urbano y Vivienda y del reglamento que norma el Sistema de Vivienda del Magisterio;",
+ "reason": "'febrero febrero': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00getny18",
+ "proof_ids": []
+}

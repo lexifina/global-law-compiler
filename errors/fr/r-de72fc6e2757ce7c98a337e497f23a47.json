@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:de72fc6e2757ce7c98a337e497f23a47",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/97401_PLU_20241206",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Les Avirons",
+ "provision": "acts/reglement/2024/97401_PLU_20241206#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97401/4ef0d90f5bb1ac3348e71f22bb260a84/97401_reglement_20241206.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jywkz29",
+ "proof_ids": []
+}

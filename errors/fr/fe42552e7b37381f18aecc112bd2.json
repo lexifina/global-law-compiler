@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe42552e7b37381f18aecc112bd2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-03-618465",
+ "act_title": "Arrêté du 3 avril 1995 relatif à la classification des suspensions des véhicules à moteur",
+ "provision": "textes/arrete/1995/arrete-1995-04-03-618465#art:2",
+ "quoted_words": "La suspension du ou des essieux moteurs de tout véhicule doit être classée dans l'une des deux catégories suivantes conformément aux dispositions de l'annexe III de la directive 85/3/CEE susvisée :",
+ "reason": "cites directive 85/3/CEE, which is repealed since 1997-09-17 (replaced by CELEX 31996L0053)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvnr9eb",
+ "proof_ids": []
+}

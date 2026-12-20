@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3bfd10b10795ae62cf0968628821",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/024",
+ "act_title": "DECRETO Nº 024/2019",
+ "provision": "acts/decreto/2019/024#art:1",
+ "quoted_words": "I – 20 (trinta) Horas:",
+ "reason": "'20 (trinta)': the words say 30, the figures 20",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9a761aec-cf19-4072-8c83-bfdeefb859fd/resource/905c6cfa-85b2-475e-b5d2-82c9eb159be4/download/cigadados_publicacoes_2019_02_11.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080we0bd",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6db2a4d33d9b300114116f1c05fef479",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1987/93",
+ "act_title": "Portaria n.º 93/87",
+ "provision": "legislacao/portaria/1987/93#art:8",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/93-1987-662936",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zgrx7eb",
+ "proof_ids": []
+}

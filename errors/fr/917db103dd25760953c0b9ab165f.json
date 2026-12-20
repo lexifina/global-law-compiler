@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "917db103dd25760953c0b9ab165f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/04/arrete-2011-04-19-915639",
+ "act_title": "Arrêté du 19 avril 2011 portant ouverture d'un concours d'accès au cadre d'emplois des éducateurs territoriaux des activités physiques et sportives",
+ "provision": "2011/04/arrete-2011-04-19-915639#text",
+ "quoted_words": "Les dossiers de candidature pourront être retirés par courrier du mardi 13 septembre 2011 au mardi 4 octobre 2012 inclus, et à l'accueil du CDG 13, boulevard de la Grande-Thumine, CS 10439, 13098 Aix-en-Provence Cedex 02 (téléphone : 04-42-54-40-60) du mardi 13 septembre 2011 au mercredi 12 octobre",
+ "reason": "'mardi 4 octobre 2012': 2012-10-04 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzn9096",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d484417fb57dd4ee",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

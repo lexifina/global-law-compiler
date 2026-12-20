@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1597155c4c1dfe00edcc5a11ab04",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2013/30",
+ "act_title": "Disposizioni di carattere finanziario.",
+ "provision": "acts/legge-regionale/2013/30#art:2",
+ "quoted_words": "Modifiche alla legge regionale 28 aprile 2008, n. 9 (Disposizioni per",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2014/02/08/14R00057/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm0h3d9",
+ "proof_ids": []
+}

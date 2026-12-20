@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "747ea78159c46d5a4fa4bc8a9e48",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/invekosdg_2015",
+ "act_title": "Gesetz über die Verarbeitung von Daten im Rahmen des Integrierten Verwaltungs- und Kontrollsystems nach den unionsrechtlichen Vorschriften für Agrarzahlungen",
+ "provision": "bund/gesetze/invekosdg_2015#par:2",
+ "quoted_words": "2. die die Angaben zu Zahlungsansprüchen bei der Basisprämie im Sinne des Anhangs I der Verordnung (EU) Nr. 1307/2013 umfassen,",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewdsn38",
+ "proof_ids": []
+}

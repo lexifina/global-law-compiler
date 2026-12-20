@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3c94368f13c9e09d217a51394a6",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2013/9697",
+ "act_title": "Besluit organisatie, mandaat, volmacht en machtiging ACM 2013",
+ "provision": "zbo/2013/9697#art:1",
+ "quoted_words": "i. verordening 715/2009: Verordening (EG) nr. 715/2009 van het Europees Parlement en de Raad van 13 juli 2009 betreffende de voorwaarden voor de toegang tot aardgastransmissienetten en tot intrekking van Verordening (EG) nr. 1775/2005 (PbEU L 211/36);",
+ "reason": "cites Verordening (EG) nr. 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://wetten.overheid.nl/BWBR0033508",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvchja5",
+ "proof_ids": []
+}

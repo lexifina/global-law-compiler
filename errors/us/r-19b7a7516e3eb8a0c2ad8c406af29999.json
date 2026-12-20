@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:19b7a7516e3eb8a0c2ad8c406af29999",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/bsc",
+ "act_title": "Business Corporation (BSC)",
+ "provision": "code/bsc#sec:912",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026bww4f7",
+ "proof_ids": []
+}

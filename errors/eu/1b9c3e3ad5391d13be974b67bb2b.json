@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b9c3e3ad5391d13be974b67bb2b",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2017/569",
+ "act_title": "Commission Delegated Regulation (EU) 2017/569 of 24 May 2016 supplementing Directive 2014/65/EU of the European Parliament and of the Council with regard to regulatory technical standards for the suspension and removal of financial instruments from trading (Text with EEA relevance. )",
+ "provision": "regulation/2017/569#art:1",
+ "quoted_words": "ator of a regulated market and an investment firm or market operator operating a multilateral trading facility (MTF) or an organised trading facility (OTF shall suspend or remove a derivative referred to in points 4 to 10 of Section C of Annex I to Directive 2014/65/EU from trading where that deriva",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0569",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4khc7a",
+ "proof_ids": []
+}

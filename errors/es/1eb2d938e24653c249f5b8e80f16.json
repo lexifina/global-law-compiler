@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1eb2d938e24653c249f5b8e80f16",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-3702",
+ "act_title": "Real Decreto 149/2021, de 9 de marzo, por el que se regula el programa de ayudas para la realización de actuaciones de eficiencia energética en explotaciones agropecuarias y se acuerda la concesión directa de las ayudas de este programa a las comunidades autónomas.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-3702#art:1",
+ "quoted_words": "s últimos, cuya finalidad es reducir el consumo de energía final en el sector agrícola para cumplir con los objetivos fijados por el artículo 7 de la Directiva 2012/27/UE, de 25 de octubre de 2012, mediante la realización de actuaciones de ahorro y eficiencia energética y la utilización de las energ",
+ "reason": "cites Directiva 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-3702",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvh2k12",
+ "proof_ids": []
+}

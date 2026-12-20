@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8861c87a5eceec17d5c4812a115",
+ "country": "ch",
+ "kind": "Repeated word",
+ "act": "152-04-kdsg",
+ "act_title": "Kantonales Datenschutzgesetz",
+ "provision": "152-04-kdsg#art:62",
+ "quoted_words": "7. Gesetz vom vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG),",
+ "reason": "'vom vom': the word is printed twice",
+ "official_url": "https://www.belex.sites.be.ch/app/de/texts_of_law/152.04",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ax5576e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "322c9f339371b1707aba2f0d9676",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanzas/2022/ordenanza-2022-37763",
+ "act_title": "Ordenanza 37763/2022",
+ "provision": "acts/ordenanzas/2022/ordenanza-2022-37763#doc:2/art:4",
+ "quoted_words": "que para el supuesto de incumplimiento y/o falta de suscripción del plan de de pago que",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/78043",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00218e37e",
+ "proof_ids": []
+}

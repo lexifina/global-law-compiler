@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:30d58b6ebb2c6e123abd3ef24bf122a3",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2025/acuerdo-de-concejo-269-2025-mph-cm",
+ "act_title": "Acuerdo de Concejo N.° 269-2025-MPH/CM.",
+ "provision": "acts/acuerdo-de-concejo/2025/acuerdo-de-concejo-269-2025-mph-cm#text",
+ "quoted_words": "lunes 05 de diciembre del\n2026",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/9275899/7610200-acm25n269.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp19n49",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b3b9972c934ad10d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

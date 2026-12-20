@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb9b93965d3d7fcc5c339ecf5684",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/12/19/n12",
+ "act_title": "",
+ "provision": "loi/2008/12/19/n12#art:2",
+ "quoted_words": "par un organisme de normalisation reconnu dans le cadre d'un mandat délivré par la Commission européenne, conformément à la procédure établie par la directive 98/34/CE du Parlement européen et du Conseil du 22 juin 1998 prévoyant une procédure d'information dans le domaine des normes et réglementat",
+ "reason": "cites directive 98/34/CE, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g2fa9",
+ "proof_ids": []
+}

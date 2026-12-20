@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e533a2c4cb55cf0ff480fbaef4b8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2018/02/arrete-2018-01-29-564573",
+ "act_title": "Arrêté du 29 janvier 2018 autorisant au titre de l'année 2018 l'ouverture de l'examen professionnel pour l'accès au grade de technicien supérieur principal du développement durable",
+ "provision": "2018/02/arrete-2018-01-29-564573#text",
+ "quoted_words": "Les inscriptions s'ouvriront à partir du mercredi 6 février 2018.",
+ "reason": "'mercredi 6 février 2018': 2018-02-06 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kamxp12",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_31d305bdde5d52e3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

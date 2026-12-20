@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c40dca30490292f4eb2dc3bf45fb",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-08-14-631541",
+ "act_title": "Arrêté du 14 août 2001 relatif aux conditions sanitaires requises pour les échanges intracommunautaires de bovins et de porcins",
+ "provision": "textes/arrete/2001/arrete-2001-08-14-631541#art:9",
+ "quoted_words": "- d'un certificat sanitaire d'exportation en cours de validité conforme, selon l'espèce, au modèle correspondant fixé par la directive 98/46/CE susvisée, délivré par les autorités vétérinaires du pays d'expédition et attestant des garanties visées aux articles 3, 5, 6 ou 7 du présent arrêté. Le cert",
+ "reason": "cites directive 98/46/CE, which is repealed since 2021-04-20",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpy9vcc",
+ "proof_ids": []
+}

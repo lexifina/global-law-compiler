@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01ada1a368a68bf4b390a300f732",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "decretos/2004/044-ley-electoraly-organizaciones-politicas",
+ "act_title": "Decreto 44-2004",
+ "provision": "decretos/2004/044-ley-electoraly-organizaciones-politicas#art:105",
+ "quoted_words": "Para lograr la participación efectiva de la mujer, se establece una base de treinta por ciento (30%) como mínimo, aplicable a los cargos de de dirección de los Partidos Políticos, Diputados propietarios y suplentes al Congreso Nacional, al Parlamento Centroamericano, Alcaldes, Vice Alcaldes y Regido",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "http://www.poderjudicial.gob.hn/CEDIJ/Leyes/Documents/LeyElectoralyOrganizacionesPoliticas.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00rdh7q36",
+ "proof_ids": []
+}

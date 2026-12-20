@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3b86fe8dac472bc73bcf39d67736",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2026/10/arrete-2026-09-30-938576",
+ "act_title": "Arrêté du 30 septembre 2026 modifiant l'arrêté du 22 septembre 2026 autorisant au titre de l'année 2027 l'ouverture du concours externe et du troisième concours d'accès à des listes d'aptitude aux fonctions de maître dans les établissements d'enseignement privés sous contrat du second degré (CAFEP-CAPES, CAFEP-CAPEPS CAFEP-CAPET, CAFEP-CAPLP, troisième CAFEP-CAPES)",
+ "provision": "2026/10/arrete-2026-09-30-938576#art:3",
+ "quoted_words": "P/CAPET : le mardi 9 et le mercredi 10 mars 2027 ; - CAFEP/CAPLP : le mardi 23 et le jeudi 24 mars 2027 ; - troisième CAFEP/CAPLP : le mardi 23 et le jeudi 24 mars 2027. »",
+ "reason": "'jeudi 24 mars 2027': 2027-03-24 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtdkt1b",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_cf5fd59abe100dfb",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

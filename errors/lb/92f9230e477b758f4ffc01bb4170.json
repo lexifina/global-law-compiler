@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92f9230e477b758f4ffc01bb4170",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2007/04/72-216745",
+ "act_title": "طلب وزارة الاتصالات الموافقة على إصدار طابع بريدي تذكاري يعبر عن العلاقات الودية الفرنسية ـ اللبنانية التي تربط البلدين",
+ "provision": "القرارات/2007/04/72-216745#text",
+ "quoted_words": "ـ قرار مجلس الوزراء رقم 10 تاريخ 9/6/1999 لا سيما البند 12 منه المتعلق بمسؤولية شركة ليبان بوست في إنتاج وحفظ الطوابع البريدية).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=216745&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2m7m49",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a534af87a1beb2f8047cd8fbd2835718",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/05061_PLU_20261201",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Gap",
+ "provision": "acts/reglement/2026/05061_PLU_20261201#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_05061/fb5fc9914e8095909d3879adbe4f6b1e/05061_reglement_20261201.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxqqd73",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b13e637981f7b43b82d3de6df023",
+ "country": "sm",
+ "kind": "Punctuation",
+ "act": "decreti/1982/123-regolamento-di-esercizio-della-funivia-borgo-san/testo",
+ "act_title": "DECRETO 22 dicembre 1982, n. 123 (pubblicato il 27 dicembre 1982)",
+ "provision": "decreti/1982/123-regolamento-di-esercizio-della-funivia-borgo-san/testo#art:7",
+ "quoted_words": "altre persone; segnalando immediatamente al (C.S.) o al (C.T.) (perchè ne riferisca eventualmente al",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:05jcr529d",
+ "proof_ids": []
+}

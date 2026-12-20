@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:56bab272f64f258f5626ba60b6d3e51a",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/aep/Cha1/3/4",
+ "act_title": "Alehouse Act 1627",
+ "provision": "acts/aep/Cha1/3/4#text",
+ "quoted_words": "for for",
+ "reason": "same token",
+ "official_url": "https://www.british-history.ac.uk/statutes-realm/vol5/pp26-27",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00pdnfy3a",
+ "proof_ids": []
+}

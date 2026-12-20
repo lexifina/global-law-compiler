@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "895b3ef9538d229e86165121db53",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1991-001",
+ "act_title": "Ley 1/1991, de 28 de enero, de Estadística de la Comunidad Autónoma de Canarias.",
+ "provision": "ley-1991-001#art:47",
+ "quoted_words": "a) Las infracciones leves se sancionarán con multa de hasta 50.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2014-11-11",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-7214",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4y0a6b",
+ "proof_ids": []
+}

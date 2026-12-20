@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc1a5f2947b65879c279fdb13c47",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2008/sv163-16218",
+ "act_title": "Правилник за поблиските услови, критериуми и начинот на остварување на правото на еднократна парична помош за новороденче и на правото на родителски додаток за дете",
+ "provision": "pravilnik/2008/sv163-16218#art:11",
+ "quoted_words": "16. потврда дека детето е запишано и редовно ја следи наставата во основно односно во средно училиште, издадена од установата во која е запишано - за трето и четврто дете по ред на раѓање, родено од 1 јануари 2009 година година;",
+ "reason": "'година година': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=16218",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k067r4f",
+ "proof_ids": []
+}

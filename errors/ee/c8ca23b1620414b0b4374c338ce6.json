@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8ca23b1620414b0b4374c338ce6",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2015/116082024004",
+ "act_title": "Teadmussiirde ja teavituse toetus",
+ "provision": "acts/maarus/2015/116082024004#par:19",
+ "quoted_words": "(6) Kui abi antakse komisjoni määruse (EL) nr 702/2014 alusel, peab ettevõtja, kellele antakse abi, esitama komisjoni määruse (EL) nr 702/2014 artikli 6 lõike 2 kohase abitaotluse toetuse saajale enne tegevuses osalemist.",
+ "reason": "cites määruse (EL) nr 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://www.riigiteataja.ee/akt/116082024004",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00gq7znc1",
+ "proof_ids": []
+}

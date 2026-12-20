@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "87015a488aaf589993c450d29cc1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/06/arrete-2014-05-26-009944",
+ "act_title": "Arrêté du 26 mai 2014 autorisant au titre de l'année 2014 l'ouverture d'un concours réservé pour l'accès au corps des professeurs de sport",
+ "provision": "2014/06/arrete-2014-05-26-009944#text",
+ "quoted_words": "La date de clôture des inscriptions est fixée au mardi 2 juillet 2014, à minuit, terme de rigueur.",
+ "reason": "'mardi 2 juillet 2014': 2014-07-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mfq9v30",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f4d9f38a05062a1e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

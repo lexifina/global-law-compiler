@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "322b16e2af8b81903fb62eb5b356",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2016/21532",
+ "act_title": "Meetcode gas LNB meting door aangeslotene",
+ "provision": "zbo/2016/21532#art:2-1-1",
+ "quoted_words": "end plaats vindt met een Elektronische Volume Herleidings Instrument (EVHI) dat voldoet aan de eisen volgens instrument specifieke bijlage MI-002 van Richtlijn 2004/22/EG 31 maart 2004 betreffende meetinstrumenten.",
+ "reason": "cites Richtlijn 2004/22/EG, which is repealed since 2016-04-20 (replaced by CELEX 32014L0032)",
+ "official_url": "https://wetten.overheid.nl/BWBR0037952",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw3t9be",
+ "proof_ids": []
+}

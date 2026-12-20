@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6a090150d6d6d27dc57dcecdad5",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/esaeg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/esaeg#par:10",
+ "quoted_words": "- 5. Einlagen von Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 1 der Richtlinie 2004/39/EG;",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdqcbc",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0dfacf0bb6773be3cb6f121b03aa",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/12/decret-2021-1931-792809",
+ "act_title": "Décret n° 2021-1931 du 30 décembre 2021 relatif au numéro national d'identification des médicaments et à la date d'entrée en vigueur de dispositions sur les vigilances relatives aux produits de santé",
+ "provision": "2021/12/decret-2021-1931-792809#pre",
+ "quoted_words": "Vu la notification n° 2021/624/F adressée le mercredi 28 septembre 2021 à la Commission européenne ;",
+ "reason": "'mercredi 28 septembre 2021': 2021-09-28 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdjcx6a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f31e5d366397a52c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e50f09bdc6ac6066ba11ababecfc",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-49",
+ "act_title": "Decreto 49/2026",
+ "provision": "acts/decretos/2026/decreto-2026-49#pre",
+ "quoted_words": "hecho al consignar los montos detallados en la la Solicitud de Pedido N° 3-707-189.",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/110803",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001yjpr20",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "22a51a0512725409024ed8b2cc5d",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "acts/legge-regionale/1999/9",
+ "act_title": "Disciplina delle sanzioni amministrative pecuniarie in materia di igiene e sanita' pubblica e di polizia veterinaria",
+ "provision": "acts/legge-regionale/1999/9#art:11",
+ "quoted_words": "1. Per quanto non previsto dalla presente legge, si fa riferimento alle disposizioni contenute nella legge 24 novembre 1981, n. 689 (modifiche al sistema penale) e nella legge regionale 31 marzo 1973, n. 8 successivamente modificata con legge regionale 31 novembre 1977, n. 36.",
+ "reason": "'31 novembre 1977': no such date",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1999/08/14/099R0307/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqm4td6",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_6db90545850e7c2e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

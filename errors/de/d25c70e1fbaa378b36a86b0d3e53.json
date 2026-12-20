@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d25c70e1fbaa378b36a86b0d3e53",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:32",
+ "quoted_words": "Abweichend von Satz 1 Nummer 1 darf die höchstzulässige Länge von 12,00 m überschritten werden, wenn die Überschreitung ausschließlich durch das verlängerte Führerhaus gemäß Verordnung (EU) Nr. 1230/2012 erfolgt.",
+ "reason": "cites Verordnung (EU) Nr. 1230/2012, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c7m02",
+ "proof_ids": []
+}

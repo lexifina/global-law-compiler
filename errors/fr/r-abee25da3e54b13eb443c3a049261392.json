@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:abee25da3e54b13eb443c3a049261392",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/1983/loi-83-675",
+ "act_title": "Loi n° 83-675 du 26 juillet 1983 relative à la démocratisation du secteur public",
+ "provision": "textes/loi/1983/loi-83-675#art:19",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00nj0wn39",
+ "proof_ids": []
+}

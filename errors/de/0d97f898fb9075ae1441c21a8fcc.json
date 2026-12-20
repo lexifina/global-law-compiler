@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d97f898fb9075ae1441c21a8fcc",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:30a",
+ "quoted_words": "Zweirädrige Kleinkrafträder und Krafträder müssen hinsichtlich der Maßnahmen gegen unbefugte Eingriffe den Vorschriften von Kapitel 7 der Richtlinie 97/24/EG des Europäischen Parlaments und des Rates vom 17. Juni 1997 über bestimmte Bauteile und Merkmale von zweirädrigen oder dreirädrigen Kraftfahrz",
+ "reason": "cites Richtlinie 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c7a56",
+ "proof_ids": []
+}

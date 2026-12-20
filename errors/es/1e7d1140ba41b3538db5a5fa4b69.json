@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e7d1140ba41b3538db5a5fa4b69",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1999-001",
+ "act_title": "Ley 1/1999, de 31 de marzo, de Tarifas Portuarias.",
+ "provision": "ley-1999-001#art:19",
+ "quoted_words": "olques, que como tales medios de transporte terrestre se embarquen o desembarquen, vacíos o no de mercancías, se les aplicará una tarifa única de 200 pesetas/tonelada o fracción, sin que les sea aplicable ninguna otra reducción o recargo.\n2. Al resto de la carga se le aplicarán las tarifas estableci",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2025-06-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-10811",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hjbpge9",
+ "proof_ids": []
+}

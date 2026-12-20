@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b492d38cca9437f5c12c671d8f1d2e1a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/66114_PLU_20240115",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montescot",
+ "provision": "acts/reglement/2024/66114_PLU_20240115#art:3au~14",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_66114/7b0172cc2d89eefd94cd2b2e94ab43a8/66114_reglement_20240115.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzm4bba",
+ "proof_ids": []
+}

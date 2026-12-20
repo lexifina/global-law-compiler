@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66abbad98c047ab244cc88083595",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/gwb",
+ "act_title": "Gesetz gegen Wettbewerbsbeschränkungen",
+ "provision": "bund/gesetze/gwb#par:47c",
+ "quoted_words": "b) Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36) und",
+ "reason": "cites Verordnung (EG) Nr. 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f4kch29",
+ "proof_ids": []
+}

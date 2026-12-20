@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0c5690b3290b6b3280cc5a28353274f7",
+ "country": "km",
+ "kind": "Repeated word",
+ "act": "acts/loi/2008/08-007-au",
+ "act_title": "Loi n°08-007/AU du 15 janvier 2008 porte sur les secteurs des Technologies de l’Information et de la Communication",
+ "provision": "acts/loi/2008/08-007-au#art:25",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://justice.gouv.km/texte/loi-n08-007-au-du-15-janvier-2008-porte-sur-les-secteurs-des-technologies-de-linformation-et-de-la-communication/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01ejd3a0b",
+ "proof_ids": []
+}

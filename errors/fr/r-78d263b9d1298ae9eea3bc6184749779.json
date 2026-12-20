@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:78d263b9d1298ae9eea3bc6184749779",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/37045_PLU_20211006",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Celle-Saint-Avant",
+ "provision": "acts/reglement/2021/37045_PLU_20211006#doc:2/title:5~9",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37045/9a7d992c8498a048d3a627cfb51343dd/37045_reglement_20211006.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vb86be",
+ "proof_ids": []
+}

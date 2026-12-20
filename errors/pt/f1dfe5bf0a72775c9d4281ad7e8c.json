@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1dfe5bf0a72775c9d4281ad7e8c",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-das-sociedades-comerciais",
+ "act_title": "Código das Sociedades Comerciais",
+ "provision": "codigos/codigo-das-sociedades-comerciais#art:207",
+ "quoted_words": "3 - O sócio que tiver efectuado algum pagamento nos termos deste artigo pode sub-rogar-se no direito que assiste à sociedade contra o excluído e seus antecessores, segundo o disposto no artigo artigo 206.º, a fim de obter o reembolso da quantia paga.",
+ "reason": "'artigo artigo': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1986-34443975",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01zm2kqe3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b0f61bff1176d26eb5cbf424f155",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/haarlem/regeling/2024/regeling-2024-CVDR715951",
+ "act_title": "Subsidieregeling verduurzaming woningbezit Woningcorporaties",
+ "provision": "acts/haarlem/regeling/2024/regeling-2024-CVDR715951#art:9",
+ "quoted_words": "indien de investering bestaat in de installatie of vervanging van slechts één type onderdeel van een gebouw in de zin van artikel 2, negende lid, van Richtlijn 2010/31/EU en het de installatie of vervanging van een onderdeel van de bouwschil ten behoeve van isolatie betreft, dan wel maximaal 30% van",
+ "reason": "cites Richtlijn 2010/31/EU, which is repealed since 2026-05-29 (replaced by CELEX 32024L1275)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR715951/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01ngvx9c5",
+ "proof_ids": []
+}

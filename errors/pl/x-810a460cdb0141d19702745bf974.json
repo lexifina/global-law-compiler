@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:810a460cdb0141d19702745bf974",
+ "country": "pl",
+ "kind": "Wrong references",
+ "act": "acts/DU/2021/129",
+ "act_title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 grudnia 2020 r. w sprawie ogłoszenia jednolitego tekstu ustawy o nasiennictwie",
+ "provision": "acts/DU/2021/129#art:66",
+ "quoted_words": "66/402/WE",
+ "reason": "66/402: 110/110 European mentions use EEC, consistent with 1966 numbering. Held title: Council Directive 66/402/EEC of 14 June 1966 on the marketing of cereal s. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eli.gov.pl/eli/DU/2021/129/ogl",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xthnsf3",
+ "proof_ids": []
+}

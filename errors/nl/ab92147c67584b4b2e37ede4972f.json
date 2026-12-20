@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab92147c67584b4b2e37ede4972f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-10",
+ "quoted_words": "– vloeistofmeetinstallatie voor melk: meetinstallatie als bedoeld in bijlage MI-005 bij richtlijn 2004/22/EG van het Europees Parlement en de Raad van 31 maart 2004 betreffende meetinstrumenten (PbEU 2004 L 135) bedoeld voor de meting van de bij melkveehouders in te nemen hoeveelheid melk;",
+ "reason": "cites richtlijn 2004/22/EG, which is repealed since 2016-04-20 (replaced by CELEX 32014L0032)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8w3fe",
+ "proof_ids": []
+}

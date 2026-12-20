@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f7e27b786680f2ac9868f0167800",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/obec-mysteves/2023/1",
+ "act_title": "ObecnObecně závazná vyhláška o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/kralovehradecky/obec-mysteves/2023/1#art:6",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo úlevu ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození nebo úlevu zaniká.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPPMNQPAAR37HI4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e9gba9e",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_cf1c0ed45dd4ab85",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

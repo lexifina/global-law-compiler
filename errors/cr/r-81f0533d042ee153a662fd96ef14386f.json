@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:81f0533d042ee153a662fd96ef14386f",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/san-jose/2020/lineamientos-para-el-analisis-de-denuncias-de-presuntos-hech",
+ "act_title": "Acuerdo municipal (2020-10-06)",
+ "provision": "municipal/san-jose/2020/lineamientos-para-el-analisis-de-denuncias-de-presuntos-hech#art:1",
+ "quoted_words": "lunes 11 de enero del 2009",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92790&param2=122951&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dmrgj50",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_a0d3609ee89277ab",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

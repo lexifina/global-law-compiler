@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "807fa01c05f679d95599369259ba",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2015/524",
+ "act_title": "Lov om alternativ tvistløsning i forbindelse med forbrugerklager (forbrugerklageloven)",
+ "provision": "lov/2015/524#par:3",
+ "quoted_words": "7) Onlineplatformen: Den europæiske platform for online tvistløsning, som er reguleret i Europa-Parlamentets og Rådets forordning (EU) nr. 524/2013 af 21. maj 2013 om onlinetvistbilæggelse i forbindelse med tvister på forbrugerområdet.",
+ "reason": "cites forordning (EU) nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2015/524",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fmv6r30",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "900969f33f7e1c4a42745b96ed05",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1998/12/23/n2",
+ "act_title": "",
+ "provision": "loi/1998/12/23/n2#art:2",
+ "quoted_words": "La Commission de surveillance du secteur financier est l’autorité compétente prévue par le règlement (CE) n° 2006/2004 du Parlement européen et du Conseil du 27 octobre 2004 relatif à la coopération entre autorités nationales chargées de veiller à l’application de la législation en matière de protec",
+ "reason": "cites règlement (CE) n° 2006/2004, which is repealed since 2020-01-16 (replaced by CELEX 32017R2394)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1mqj8f",
+ "proof_ids": []
+}

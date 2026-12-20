@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9ba89481bab35df9e5463753e9c",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bafg",
+ "act_title": "Gesetz über die Errichtung des Bundesaufsichtsamtes für Flugsicherung",
+ "provision": "bund/gesetze/bafg#par:1",
+ "quoted_words": "4. Verordnung (EG) Nr. 1315/2007 der Kommission vom 8. November 2007 über die Sicherheitsaufsicht im Bereich des Flugverkehrsmanagements und zur Änderung der Verordnung (EG) Nr. 2096/2005 der Kommission (ABl. EU Nr. L 291 S. 16).",
+ "reason": "cites Verordnung (EG) Nr. 1315/2007, which is repealed since 2011-11-06 (replaced by CELEX 32011R1034)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f311sc6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b91c8c91e00886607620b5355df2e056",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/arrete/2021/arrete-2021-05-07-292481",
+ "act_title": "Arrêté du 7 mai 2021 portant institution de régies d'avances et de recettes auprès de la gendarmerie nationale",
+ "provision": "textes/arrete/2021/arrete-2021-05-07-292481#art:4",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kx9gdfb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1da8cf72dce157a0e406ee581751caa8",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/aep/WillandMarSess2/2/1",
+ "act_title": "Act of the English Parliament 2 WillandMarSess2 c. 1",
+ "provision": "acts/aep/WillandMarSess2/2/1#sec:x",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.legislation.gov.uk/aep/WillandMarSess2/2/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00pdv873d",
+ "proof_ids": []
+}

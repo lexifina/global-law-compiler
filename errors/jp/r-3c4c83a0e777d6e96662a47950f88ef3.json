@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3c4c83a0e777d6e96662a47950f88ef3",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2005/law-2005-c2607-285854-11605909",
+ "act_title": "香美町介護保険事業基金条例",
+ "provision": "acts/ordinance/2005/law-2005-c2607-285854-11605909#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-285854-11605909&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dc9rt3c",
+ "proof_ids": []
+}

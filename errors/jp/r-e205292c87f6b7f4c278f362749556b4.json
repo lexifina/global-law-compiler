@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e205292c87f6b7f4c278f362749556b4",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2013/law-2013-c2607-402168-18904939",
+ "act_title": "小郡市道路構造の基準に関する条例",
+ "provision": "acts/ordinance/2013/law-2013-c2607-402168-18904939#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-402168-18904939&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d55s29a",
+ "proof_ids": []
+}

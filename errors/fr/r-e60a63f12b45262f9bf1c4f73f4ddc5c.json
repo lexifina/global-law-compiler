@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e60a63f12b45262f9bf1c4f73f4ddc5c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/11330_PLU_20260216",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rustiques",
+ "provision": "acts/reglement/2026/11330_PLU_20260216#ins:1/sec:2~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_11330/1b2dfd073b890ec7508ce3b6f19ad369/11330_reglement_20260216.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1gxx64",
+ "proof_ids": []
+}

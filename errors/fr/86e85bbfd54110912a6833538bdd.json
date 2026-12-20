@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86e85bbfd54110912a6833538bdd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2021/arrete-2021-03-03-242959",
+ "act_title": "Arrêté du 3 mars 2021 fixant les conditions de fourniture et de livraison du dispositif de vaporisation destiné à l'usage des formes inhalées des médicaments à base de cannabis utilisés pendant l'expérimentation de l'usage médical du cannabis",
+ "provision": "textes/arrete/2021/arrete-2021-03-03-242959#art:2",
+ "quoted_words": "Il doit également bénéficier d'un marquage CE au regard de la directive 93/42/CEE relative aux dispositifs médicaux ou du règlement 2017/745 du Parlement et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, en cours de validité, ou faire l'objet d'une procédure de certification, ou, en ra",
+ "reason": "cites directive 93/42/CEE, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kebffef",
+ "proof_ids": []
+}

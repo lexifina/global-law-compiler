@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6a1342d1bca624d2af8434f1d12d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/portaria/2016/131",
+ "act_title": "PORTARIA N° 131/2016-SEFAZ",
+ "provision": "acts/portaria/2016/131#art:23~2",
+ "quoted_words": "Art. 23-A Na hipótese em que o usuário da NFA-e, pessoa física ou ou pessoa jurídica, não obrigada à inscrição estadual, efetuar solicitação de cancelamento extemporâneo de NFA-e, dentro do período fixado no caput do artigo 17, mediante e-Process, ao processo pertinente será aplicado, no que couber,",
+ "reason": "'ou ou': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/c38081e6bdbcb1aa842580a000666b38?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081rt073",
+ "proof_ids": []
+}

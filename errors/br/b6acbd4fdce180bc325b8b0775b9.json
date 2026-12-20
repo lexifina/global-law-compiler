@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6acbd4fdce180bc325b8b0775b9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "São Paulo Decreto 57.558/2016",
+ "act_title": "São Paulo Decreto 57.558/2016",
+ "provision": "art. 44",
+ "quoted_words": "(Revogado pelo pelo Decreto nº 64.901",
+ "reason": "doubled 'pelo' in an editorial note",
+ "official_url": "https://legislacao.prefeitura.sp.gov.br",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "city",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

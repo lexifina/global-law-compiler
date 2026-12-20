@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0f947775e477d1443f4a1f31601",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1980/650",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Napoli.",
+ "provision": "normativa/dpr/1980/650#art:1",
+ "quoted_words": "La direzione della scuola e' affidata al professore di ruolo o fuori ruolo della stessa materia della specializzazione o, in carenza, al professore di ruolo o fuori ruolo) di materia affine.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm9e643",
+ "proof_ids": []
+}

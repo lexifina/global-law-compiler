@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9b9bf886f544d99a37729cd152d",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2006/1872",
+ "act_title": "Pravilnik o načinu izračuna kapitala, jamstvenog kapitala i adekvatnosti kapitala društava za osiguranje",
+ "provision": "pravilnik/2006/1872#art:6",
+ "quoted_words": "(5) Prije prijenosa kapitala iz jedne skupine skupine osiguranja u drugu, društvo iz stavka 4. ovog članka dužno je dostaviti nadzornom tijelu prijedlog odluke o namjeri prijenosa kapitala i ishoditi suglasnost iz članka 296. stavka 5. Zakona.",
+ "reason": "'skupine skupine': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/78/1872",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rp4we82",
+ "proof_ids": []
+}

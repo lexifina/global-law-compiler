@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "90d65273013b8e3d420b44e3df12",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wpg",
+ "act_title": "Gesetz für die Wärmeplanung und zur Dekarbonisierung der Wärmenetze",
+ "provision": "bund/gesetze/wpg#par:3",
+ "quoted_words": "2. Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG (ABl. L 211 vom 14.8.2009, S. 94) in der jeweils geltenden Fassung, sofern das in dieser Richtlinie in der jeweils g",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ex9h167",
+ "proof_ids": []
+}

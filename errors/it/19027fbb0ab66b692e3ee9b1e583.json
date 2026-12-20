@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19027fbb0ab66b692e3ee9b1e583",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/1428",
+ "act_title": "Autorizzazione all'Ente nazionale assistenza lavoratori (E.N.A.L.) ad acquistare un immobile, sito nel comune di Caslino d'Erba (Como).",
+ "provision": "normativa/dpr/1964/1428#art:1",
+ "quoted_words": "a sede del locale Circolo E.N.A.L., come da atto di compravendita datato 22 settembre 1954, registrato a Milano, Atti privati; al n. 21213, vol. 5145), e successivo atto di rettifica in data 5 gennaio 1956, registrato a Milano, Atti privati, al n. 60129, vol. 5292.\n\nVisto, il Guardasigilli: REALE",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgaf324",
+ "proof_ids": []
+}

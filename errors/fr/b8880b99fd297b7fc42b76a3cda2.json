@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b8880b99fd297b7fc42b76a3cda2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/12/arrete-1999-12-07-213488",
+ "act_title": "Arrêté du 7 décembre 1999 autorisant au titre de l'année 2000 l'ouverture de concours et d'un examen professionnel pour le recrutement de techniciens supérieurs de l'équipement",
+ "provision": "1999/12/arrete-1999-12-07-213488#text",
+ "quoted_words": "La date limite de dépôt des dossiers est fixée au vendredi 30 décembre 1999.",
+ "reason": "'vendredi 30 décembre 1999': 1999-12-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxx3bf4",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9b8e09821502545a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

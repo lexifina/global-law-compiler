@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:178b9215995373e448d1b67504f4a16d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/decret/2007/decret-2007-262",
+ "act_title": "Décret n° 2007-262 du 27 février 2007 relatif au régime de retraite des agents titulaires de la Banque de France",
+ "provision": "textes/decret/2007/decret-2007-262#ann",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gw3xtfd",
+ "proof_ids": []
+}

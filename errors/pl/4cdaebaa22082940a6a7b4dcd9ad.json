@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4cdaebaa22082940a6a7b4dcd9ad",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/963",
+ "act_title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "provision": "ustawa/2004/963#art:8j",
+ "quoted_words": "- 3) art. 9 rozporządzenia Rady (WE) nr 384/96 z dnia 22 grudnia 1995 r. w sprawie ochrony przed dumpingowym przywozem z krajów niebędących członkami Wspólnoty Europejskiej (Dz. Urz. WE L 56 z 06.03.1996), ostatnio zmienionego rozporządzeniem Rady (WE) nr 461/2004 z dnia 8 marca 2004 r. zmieniającym",
+ "reason": "cites rozporządzenia Rady (WE) nr 384/96, which is repealed since 2010-01-10 (replaced by CELEX 32009R1225)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbxwd8",
+ "proof_ids": []
+}

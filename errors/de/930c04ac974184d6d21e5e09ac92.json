@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "930c04ac974184d6d21e5e09ac92",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:20",
+ "quoted_words": "Unbeschadet der Nutzung anderer Verwendungsmöglichkeiten der nationalen Reserve für die Basisprämienregelung nach Artikel 30 Absatz 7 der Verordnung (EU) Nr. 1307/2013 wird die nationale Reserve zur Deckung des Bedarfs nach Artikel 51 Absatz 2 der Verordnung (EU) Nr. 1307/2013 verwendet. Die Verwend",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sste4",
+ "proof_ids": []
+}

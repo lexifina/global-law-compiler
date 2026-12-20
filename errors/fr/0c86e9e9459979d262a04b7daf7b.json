@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "0c86e9e9459979d262a04b7daf7b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2012/arrete-2012-09-01-288121",
+ "act_title": "Arrêté du 1er septembre 2012 fixant la liste des établissements de santé expérimentateurs de la facturation individuelle des prestations de soins hospitaliers aux caisses d'assurance maladie ainsi que le périmètre de facturation concerné par l'expérimentation pour chacun de ces établissements de santé",
+ "provision": "textes/arrete/2012/arrete-2012-09-01-288121#art:2",
+ "quoted_words": "Dès lors que la date des soins est postérieure au 31 septembre 2012, les données d'activité mentionnées au g de l'article 3 de l'arrêté du 23 janvier 2008 relatif aux modalités de versement des ressources des établissements publics de santé et des établissements mentionnés aux a, b et c de l'article",
+ "reason": "'31 septembre 2012': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kkydn1b",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_f88a73fd564329d6",
+  "pf-a8adc65b198a#date_2012_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

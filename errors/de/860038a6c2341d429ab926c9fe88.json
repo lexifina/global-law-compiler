@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "860038a6c2341d429ab926c9fe88",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-8",
+ "quoted_words": "chuldners befinden, im Wege der Zwangsvollstreckung durchzusetzen, so gilt für die Vollstreckbarerklärung im Inland Artikel 25 Abs. 1 Unterabs. 1 der Verordnung (EG) Nr. 1346/2000. Für die Verwertung von Gegenständen der Insolvenzmasse im Wege der Zwangsvollstreckung gilt Satz 1 entsprechend.\n(2)\n§",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnt5c",
+ "proof_ids": []
+}

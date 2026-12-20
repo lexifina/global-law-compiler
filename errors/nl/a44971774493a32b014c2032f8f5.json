@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a44971774493a32b014c2032f8f5",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/25028",
+ "act_title": "Regeling kinderbeveiligingsmiddelen 2014",
+ "provision": "ministeriele-regeling/2014/25028#art:1",
+ "quoted_words": "– Richtlijn 77/541/EEG: richtlijn 77/541/EEG van de Raad van 28 juni 1977 betreffende de onderlinge aanpassing van de wetgevingen der Lid-Staten inzake veiligheidsgordels en bevestigingssystemen in motorvoertuigen (PbEG 1977, L 220);",
+ "reason": "cites richtlijn 77/541/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035515",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvnz077",
+ "proof_ids": []
+}

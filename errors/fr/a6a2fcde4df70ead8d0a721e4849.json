@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a6a2fcde4df70ead8d0a721e4849",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-06-03-984162",
+ "act_title": "Arrêté du 3 juin 2008 relatif aux programmes d'exploitation de services aériens",
+ "provision": "textes/arrete/2008/arrete-2008-06-03-984162#art:2",
+ "quoted_words": "― « transporteur aérien communautaire » : tout transporteur aérien titulaire d'une licence d'exploitation délivrée par un Etat communautaire en application du règlement (CEE) n° 2407/92 susvisé ;",
+ "reason": "cites règlement (CEE) n° 2407/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdads4c",
+ "proof_ids": []
+}

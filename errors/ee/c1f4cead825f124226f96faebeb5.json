@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1f4cead825f124226f96faebeb5",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/tkindls",
+ "act_title": "Töötuskindlustuse seadus (TKindlS)",
+ "provision": "seadused/tkindls#para:19",
+ "quoted_words": "- 4) kohus või muu pädev organ on teises Euroopa Majanduspiirkonna lepinguriigis tunnistanud tööandja maksejõuetuks nõukogu määruse (EÜ) nr 1346/2000 maksejõuetusmenetluse kohta (EÜT L 160, 30.06.2000, lk 1–18) või Euroopa Parlamendi ja nõukogu määruse (EL) 2015/848 maksejõuetusmenetluse kohta (ELT",
+ "reason": "cites määruse (EÜ) nr 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "https://www.riigiteataja.ee/akt/121112026041",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqq2k59",
+ "proof_ids": []
+}

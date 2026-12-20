@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "38fa6f3c267323672ef4bce75ea8",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/resolution/2014/resolucion-creg-154-2014",
+ "act_title": "Resolución 154 de 2014 CREG",
+ "provision": "acts/resolution/2014/resolucion-creg-154-2014#pre",
+ "quoted_words": "el periodo de transición de un esquema de parque universal de cilindros a un parque marcado de cilindros propiedad de los distribuidores finalizó el 31 de junio de 2012, permitiendo así que en la actualidad la prestación del servicio se dé únicamente a través del esquema de marca por parte de los d",
+ "reason": "'31 de junio de 2012': no such date",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_0154_2014.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyen1a8",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_46102bcb52c5c8c7",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

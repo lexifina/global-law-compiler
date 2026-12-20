@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05f7162088a3eb042f607ca5fec4",
+ "country": "african",
+ "kind": "Repeated word",
+ "act": "acts/psc-pscprcomm-dccxxxiii",
+ "act_title": "Communique: Peace and Security Council 730th Meeting Addis Ababa, Ethiopia 07 November 2017",
+ "provision": "acts/psc-pscprcomm-dccxxxiii#text",
+ "quoted_words": "14.    Looks forward to the outcomes of the the forthcoming Sahel Conference to be held in",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://archives.au.int/bitstream/handle/123456789/8177/2017%20733%20COMM%20C1_E.pdf?sequence=1&isAllowed=y",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:0005qk3cf",
+ "proof_ids": []
+}

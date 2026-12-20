@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7fc0ad42b59bd331822b21e56f37",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/04/arrete-2015-04-16-509138",
+ "act_title": "Arrêté du 16 avril 2015 autorisant au titre de l'année 2015 l'ouverture d'un concours de sélection sur épreuves pour le recrutement des professeurs de sport réservé aux sportifs de haut niveau",
+ "provision": "2015/04/arrete-2015-04-16-509138#text",
+ "quoted_words": "Les dossiers de candidature par voie postale devront obligatoirement être transmis à l'adresse ci-dessous, au plus tard le mardi 27 mai 2015, à minuit, terme de rigueur, le cachet de la poste faisant foi :",
+ "reason": "'mardi 27 mai 2015': 2015-05-27 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ks5pv07",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_2e91ca026b73bbb3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

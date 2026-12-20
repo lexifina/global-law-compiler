@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:c28ac08f00b3480ec6b9a06fda47968a",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "dnu-320-2020",
+ "act_title": "",
+ "provision": "dnu-320-2020#art:6",
+ "quoted_words": "31 de abril de 2021",
+ "reason": "invalid date",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/335000-339999/335939/norma.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:002ankc3b",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_b701a8766f6c4ace",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9a998c13dadde072a2af6187d8d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2004/680",
+ "act_title": "Besluit Onderzoeksraad voor veiligheid",
+ "provision": "amvb/2004/680#art:8",
+ "quoted_words": "1. De raad stelt onverwijld een onderzoek in naar een zwaar ongeval als bedoeld in richtlijn nr. 96/82/EG van de Raad van de Europese Unie van 9 december 1996 betreffende de beheersing van de gevaren van zware ongevallen waarbij gevaarlijke stoffen zijn betrokken (PbEG L 010).",
+ "reason": "cites richtlijn nr. 96/82/EG, which is repealed since 2015-05-31 (replaced by CELEX 32012L0018)",
+ "official_url": "https://wetten.overheid.nl/BWBR0017681",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nserve4",
+ "proof_ids": []
+}

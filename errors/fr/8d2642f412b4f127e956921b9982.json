@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d2642f412b4f127e956921b9982",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-09-20-739665",
+ "act_title": "Arrêté du 20 septembre 2002 relatif aux installations d'incinération et de co-incinération de déchets non dangereux et aux installations incinérant des déchets d'activités de soins à risques infectieux",
+ "provision": "textes/arrete/2002/arrete-2002-09-20-739665#art:1",
+ "quoted_words": "7. Carcasses d'animaux relevant de la directive 90/667/CEE sans préjudice de ses modifications futures.",
+ "reason": "cites directive 90/667/CEE, which is repealed since 2003-04-29 (replaced by CELEX 32002R1774)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqc0x00",
+ "proof_ids": []
+}

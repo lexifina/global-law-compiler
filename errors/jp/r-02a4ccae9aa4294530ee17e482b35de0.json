@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:02a4ccae9aa4294530ee17e482b35de0",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1955/1955-06-04-32",
+ "act_title": "今別町特別職の職員の給与条例",
+ "provision": "acts/ordinance/1955/1955-06-04-32#text",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://huggingface.co/datasets/endomorphosis/ipfs_japan_municipal_laws/tree/f2d0d8c23194313bcf6cc68560e48d4cd81ebea5",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dd4ss18",
+ "proof_ids": []
+}

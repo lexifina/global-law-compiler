@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0b7b375fa58235645ce678ac8e0d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-11-04-733219",
+ "act_title": "Arrêté du 4 novembre 2008 relatif aux conditions de police sanitaire applicables aux animaux et aux produits d'aquaculture et relatif à la prévention de certaines maladies chez les animaux aquatiques et aux mesures de lutte contre ces maladies",
+ "provision": "textes/arrete/2008/arrete-2008-11-04-733219#art:3",
+ "quoted_words": "― « espèce vectrice » : espèce appartenant à la liste visée à l'article 17, paragraphe 2, de la directive 2006/88/CE qui n'est pas sensible à une maladie mais qui pourrait propager l'infection en transmettant des agents pathogènes d'une espèce hôte à une autre ;",
+ "reason": "cites directive 2006/88/CE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kn1b04d",
+ "proof_ids": []
+}

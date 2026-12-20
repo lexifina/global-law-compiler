@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc7e47e437511332a02b168c9a68",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "loi/chancellerie-premier-ministre/2016/2016021053",
+ "act_title": "17 juin 2016. - Loi relative aux marchés publics",
+ "provision": "loi/chancellerie-premier-ministre/2016/2016021053#art:25",
+ "quoted_words": "ission sécurisée de documents codés par voie électronique, les services de gestion des adresses et la transmission de courrier électronique recommandé);2° services financiers relevant des codes CPV sous les numéros de référence 66100000-1 à 66720000-3 et de l'article 28, § 1er, alinéa 1er, 5°, y com",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2016021053.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00530tm89",
+ "proof_ids": []
+}

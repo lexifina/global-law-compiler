@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98ec922dd38f8f01761b93716e4f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1957/476",
+ "act_title": "Istituzione di un posto di assistente ordinario convenzionato nell'Universita' degli studi di Roma.",
+ "provision": "normativa/dpr/1957/476#convenzione-istituzione:di/un-posto:di/assistente-presso-medicina-universita:di/art:2",
+ "quoted_words": "posto di assistente ordinario di cui all'art. 1, a decorrere dalla data di nomina del titolare del posto stesso, un contributo annuo di L. 1.400.000 (unmilionequattrocentomila, pari all'ammontare della spesa media prevista per un posto di assistente ordinario universitario.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5dzz5f",
+ "proof_ids": []
+}

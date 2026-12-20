@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a65d21f5bf63699a8c7b8eb8b480f91d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2012/92064_PLU_20120705",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Cloud",
+ "provision": "acts/reglement/2012/92064_PLU_20120705#title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_92064/ee784fc75d4f954c013645865614d460/92064_reglement_20120705.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fty41",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92856905f822f5c3b18880b21869",
+ "country": "bd",
+ "kind": "Dead references",
+ "act": "act/1898/5",
+ "act_title": "The Code of Criminal Procedure, 1898",
+ "provision": "act/1898/5#sec:348",
+ "quoted_words": "Provided that, if any Magistrate in the district has been invested with powers under section 30, the case may be transferred to him instead of being [^399][sent] to the Court of Session.",
+ "reason": "cites section 30, which this act holds only as repealed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "bn",
+ "provision_key": "p:003h00nc3",
+ "proof_ids": []
+}

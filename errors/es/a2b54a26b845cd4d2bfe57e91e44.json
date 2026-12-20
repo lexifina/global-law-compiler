@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2b54a26b845cd4d2bfe57e91e44",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2004/BOE-A-2004-10517",
+ "act_title": "Orden APA/1657/2004, de 31 de mayo, por la que se establece la norma técnica específica de la identificación de garantía nacional de producción integrada de cítricos.",
+ "provision": "estatal/orden/2004/BOE-A-2004-10517#si:4",
+ "quoted_words": "Se podrán emplear las sustancias activas incluidas en el Anexo I de la Directiva 91/414/CEE, de 15 de julio, relativa a la comercialización de productos fitosanitarios respetando siempre las restricciones impuestas, y siempre que se cumplan los requisitos propios de la producción integrada en el cul",
+ "reason": "cites Directiva 91/414/CEE, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-10517",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqd700a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f3b5664e2b5ecaaef1de7f38164",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1998/26831",
+ "act_title": "Decreto Ejecutivo 26831",
+ "provision": "decretos-ejecutivos/1998/26831#art:35",
+ "quoted_words": "tivos establecidos para la educación preescolar, I, II y III ciclos de la Educación General Básica en todas las asignaturas y con las adecuaciones de acceso acceso al currículo y curriculares necesarias.",
+ "reason": "'acceso acceso': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=53160&param2=57865&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00db78442",
+ "proof_ids": []
+}

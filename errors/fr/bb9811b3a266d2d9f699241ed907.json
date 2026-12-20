@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb9811b3a266d2d9f699241ed907",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-04-29-633055",
+ "act_title": "Arrêté du 29 avril 2002 portant suspension de la mise sur le marché et ordonnant le retrait de certaines matières fertilisantes et supports de culture",
+ "provision": "textes/arrete/2002/arrete-2002-04-29-633055#art:1",
+ "quoted_words": "3. Déchets animaux de mammifères, excepté ceux énumérés à l'annexe I du présent arrêté conformément aux a à i et l du point 3 de la décision 99/534/CE du 19 juillet 1999 susvisée, lorsqu'ils ne sont pas transformés conformément aux exigences prévues à l'annexe II du présent arrêté ;",
+ "reason": "cites décision 99/534/CE, which is repealed since 2003-04-29 (replaced by CELEX 32002R1774)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k6xpsbf",
+ "proof_ids": []
+}

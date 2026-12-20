@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "375bcf63a420b0befd7de42ca16e",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/ras",
+ "act_title": "Ruumiandmete seadus (RAS)",
+ "provision": "seadused/ras#para:78",
+ "quoted_words": "astruktuuri arendamise, ruumiandmekogumite pidamise ja ruumiandmeteenuste osutamise kohta esitavad teabevaldajad aruanded vastavalt Euroopa Komisjoni otsusele nr 2009/442/EÜ, millega rakendatakse Euroopa Parlamendi ja nõukogu direktiivi 2007/2/EÜ seoses järelevalve ja aruannete esitamisega (ELT L 14",
+ "reason": "cites otsusele nr 2009/442/EÜ, which is repealed since 2019-08-20 (replaced by CELEX 32019D1372)",
+ "official_url": "https://www.riigiteataja.ee/akt/111072026106",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gptkbb3",
+ "proof_ids": []
+}

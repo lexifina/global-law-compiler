@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0e40019c786baf9435ad74b498bd3f16",
+ "country": "lt",
+ "kind": "Punctuation",
+ "act": "kodeksai/civilinis-kodeksas",
+ "act_title": "Civilinis kodeksas",
+ "provision": "kodeksai/civilinis-kodeksas#art:3-172",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://publications.europa.eu/resource/cellar/18192f04-ffca-4f98-8c7b-fc098d0b427f.0001.01/DOC_1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hmf8r30",
+ "proof_ids": []
+}

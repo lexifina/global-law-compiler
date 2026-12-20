@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c6fafdddc693eb19b62c911f56c9276c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/74012_PLU_20250911",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Annemasse",
+ "provision": "acts/reglement/2025/74012_PLU_20250911#doc:2/art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74012/cf54dd63e8a7b9c7f8d886218429d422/74012_reglement_20250911.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jtr7c94",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a794a2f9d135ed63e1104f0040f2",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/region-wallonne/2004/2004201351",
+ "act_title": "22 avril 2004. - Arrêté du Gouvernement wallon modifiant l'arrêté de la Communauté française du 16 décembre 1988 réglant l'agrément des services d'aide aux familles et aux personnes âgées et l'octroi de subventions à ces services.",
+ "provision": "arrete/region-wallonne/2004/2004201351#art:3",
+ "quoted_words": "Par dérogation à l'aliéna précédent, le montant annuel est de 3.647,64 euros pour la période du 1er avril 2004 au 31 septembre 2004. § 2. Les subventions fixées au § 1er sont indexées conformément à l'article 10, § 2. § 3. La subvention fixée aux §§ 1er et 2 n'est octroyée en faveur d'un emploi que",
+ "reason": "'31 septembre 2004': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2004201351.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004t6hr67",
+ "proof_ids": [
+  "pf-1402003c310f#date_2004_9_31",
+  "pf-7460665ea9f2#cal_e45e0a1323fac2ed",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fe1377b17411a78f2be8229cdc78",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/2019/국립공원공단법 시행령",
+ "act_title": "",
+ "provision": "대통령령/2019/국립공원공단법 시행령#art:9",
+ "quoted_words": "법 제9조제12호에서 “대통령령으로 정하는 사업”",
+ "reason": "Act 9 item 12 concerns international cooperation concerning nature parks. Only Act 9 item 15 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=278501&efYd=20251001&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

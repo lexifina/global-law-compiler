@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7575edf2b2675a8ef63b344e393d",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo-reglamentario",
+ "act_title": "Código Reglamentario para el Municipio de Puebla (COREMUN)",
+ "provision": "codigo-reglamentario#art:776",
+ "quoted_words": "Artículo 776. Se complementarán las obras de recuperación, con un alumbrado público adecuado en plazas, calles y edificios ; los tendidos aéreos de de líneas de CFE de Electricidad, Teléfonos de Méxi co y Televisión por cable, preferentemente bajo la dirección de proyectos de iluminación para los mo",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://gobiernoabierto.pueblacapital.gob.mx/marco-normativo-del-h-ayuntamiento-de-puebla",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m6h5897",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "852c857c11e87fa4785164d3b377",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1965/742",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Firenze.",
+ "provision": "normativa/dpr/1965/742#sig",
+ "quoted_words": "SARAGAT GUI Visto, il Guardasigilli: REALE Registrato alla Corte dei conti, addi' 31 giugno 1965 Atti del Governo, registro n. 194, foglio n. 31. - VILLA",
+ "reason": "'31 giugno 1965': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckb7q7e",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_8b7e3e271e91390d",
+  "pf-6bae4d5da6de#date_1965_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

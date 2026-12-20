@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:530b7ecb08b5cee4803fa1869dcc0299",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2024/law-2024-cqlr-c-r-9-3-r-1-54feabf3",
+ "act_title": "Regulation respecting the application of the Act respecting the Pension Plan of Elected Municipal Officers",
+ "provision": "acts/regulation/2024/law-2024-cqlr-c-r-9-3-r-1-54feabf3#text",
+ "quoted_words": "under under",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahfwfd8",
+ "proof_ids": []
+}

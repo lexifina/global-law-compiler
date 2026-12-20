@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78e0e8783732410a1cae1684a13c",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/decret/2017/decret-2017-1820",
+ "act_title": "Décret n° 2017-1820 du 29 décembre 2017 établissant des modèles types de lettres de notification de licenciement",
+ "provision": "textes/decret/2017/decret-2017-1820#ann:v",
+ "quoted_words": "FR ROW 1: Lorsque le licenciement concerne plus de 10 salariés dans une même période de trente jours dans une entreprise de moins de 50 salariés || FR ROW 2: Lorsque le licenciement concerne moins de 10 salariés dans une même période de trente jours",
+ "reason": "Gap at 10: rows: 1 = letter not before 30 days after notification to the administrative authority; 2 = letter not less than 7 working days after the preliminary interview",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

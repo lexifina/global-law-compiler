@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5684e85e7ed94af4d6082997851e",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2024/17963",
+ "act_title": "Tarievenbesluit Ctgb aanpassing per 1 juli 2024",
+ "provision": "zbo/2024/17963#art:1",
+ "quoted_words": "d. Biocidenrichtlijn: Richtlijn 98/8/EG van het Europese Parlement en de Raad van 16 februari 1998 betreffende het op de markt brengen van biociden;",
+ "reason": "cites Richtlijn 98/8/EG, which is repealed since 2013-08-31 (replaced by CELEX 32012R0528)",
+ "official_url": "https://wetten.overheid.nl/BWBR0049780",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nxzt7a1",
+ "proof_ids": []
+}

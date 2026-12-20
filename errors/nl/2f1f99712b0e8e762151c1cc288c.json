@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f1f99712b0e8e762151c1cc288c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/1977/666",
+ "act_title": "Reglement zee- en kustvisserij 1977",
+ "provision": "amvb/1977/666#art:1",
+ "quoted_words": "vissersvaartuig: vaartuig als bedoeld in artikel 3, onderdeel c, van Verordening (EG) nr. 2371/2002 van de Raad van de Europese Unie van 20 december 2002 inzake de instandhouding en de duurzame exploitatie van de visbestanden in het kader van het gemeenschappelijk visserijbeleid (PbEG L 358) dat:",
+ "reason": "cites Verordening (EG) nr. 2371/2002, which is repealed since 2013-12-31 (replaced by CELEX 32013R1380)",
+ "official_url": "https://wetten.overheid.nl/BWBR0003144",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nqwy6d9",
+ "proof_ids": []
+}

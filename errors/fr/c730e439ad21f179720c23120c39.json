@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c730e439ad21f179720c23120c39",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2009/arrete-2009-12-28-686755",
+ "act_title": "Arrêté du 28 décembre 2009 fixant les sections et les modalités d'organisation des concours de l'agrégation",
+ "provision": "textes/arrete/2009/arrete-2009-12-28-686755#art:47",
+ "quoted_words": "thème oral improvisé et pouvant comporter l'explication de faits de langue. L'explication est suivie d'un entretien en langue étrangère avec le jury (durée de la préparation : trois heures ; durée de l'épreuve : une heure maximum [exposé : trente minutes maximum ; entretien : trente minutes maximum",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gtzv4a5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8309bc926bcc25c09f3261e4f8ab",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2016/icbf-resolucion-1513-2016",
+ "act_title": "RESOLUCIÓN 1513 2016 Por la cual se aprueba el lineamiento técnico para la atención de niños, las niñas y adolescentes, con derechos inobservados, amenazados o vulnerados, en situación de trabajo infantil.",
+ "provision": "acts/resolución/2016/icbf-resolucion-1513-2016#art:6o",
+ "quoted_words": "Atención de lunes a viernes, 4 horas diarias, jornada jornada contra escolar, con excepción de días festivos.",
+ "reason": "'jornada jornada': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-1513-de-2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyr9a93",
+ "proof_ids": []
+}

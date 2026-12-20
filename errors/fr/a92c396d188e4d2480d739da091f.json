@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a92c396d188e4d2480d739da091f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/03/arrete-2013-03-12-221975",
+ "act_title": "Arrêté du 12 mars 2013 modifiant l'arrêté du 8 janvier 2013 portant ouverture des concours externe, interne et du troisième concours sur épreuves pour le recrutement de rédacteurs territoriaux par le centre départemental de gestion de la Haute-Corse",
+ "provision": "2013/03/arrete-2013-03-12-221975#text",
+ "quoted_words": "Les épreuves orales d'admission se dérouleront à partir du lundi 10 décembre 2013 et se tiendront à Bastia (code postal : 20200).",
+ "reason": "'lundi 10 décembre 2013': 2013-12-10 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ky78p03",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f0fba80644d71ec8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

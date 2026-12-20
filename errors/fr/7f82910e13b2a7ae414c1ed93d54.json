@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f82910e13b2a7ae414c1ed93d54",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-03-26-583530",
+ "act_title": "Arrêté du 26 mars 1999 relatif aux dispositifs d'attelage mécanique des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1999/arrete-1999-03-26-583530#art:2",
+ "quoted_words": "L'installation sur des véhicules neufs d'un poids total autorisé en charge n'excédant pas 3,5 tonnes de dispositifs d'attelage mécanique non conformes aux dispositions de la directive 94/20/CE susvisée est interdite.",
+ "reason": "cites directive 94/20/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kt5236b",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "922d7a02272d28e7a423810130d5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/01/arrete-2019-12-26-799210",
+ "act_title": "Arrêté du 26 décembre 2019 portant ouverture par le centre de gestion des Bouches-du-Rhône pour le compte des centres de gestion de la région Provence-Alpes-Côte d'Azur des concours externe, interne et troisième concours d'attaché territorial (session 2020)",
+ "provision": "2020/01/arrete-2019-12-26-799210#text",
+ "quoted_words": "Les épreuves écrites d'admissibilité de ce concours se dérouleront le jeudi 17 novembre 2020 dans le département des Bouches-du-Rhône.",
+ "reason": "'jeudi 17 novembre 2020': 2020-11-17 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtks0b4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_582956f07bbfb1ad",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

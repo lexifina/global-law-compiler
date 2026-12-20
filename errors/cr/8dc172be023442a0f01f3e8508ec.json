@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8dc172be023442a0f01f3e8508ec",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1990/19658",
+ "act_title": "Decreto Ejecutivo 19658",
+ "provision": "decretos-ejecutivos/1990/19658#art:2",
+ "quoted_words": "seg£n las hojas cartogr ficas del del Instituto Geogr fico Nacional:",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=7642&param2=8193&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dgr2c9b",
+ "proof_ids": []
+}

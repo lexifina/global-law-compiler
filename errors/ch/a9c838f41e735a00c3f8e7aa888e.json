@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9c838f41e735a00c3f8e7aa888e",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "0-1-1-1",
+ "act_title": "Geschäftsordnung der Kindes- und Erwachsenenschutzbehörde Linth",
+ "provision": "0-1-1-1#art:11",
+ "quoted_words": "2 Die Zustellung an Dritte erfolgt in geeigneter Form und richtet sich nach Gesetz).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://rapperswil-jona.tlex.ch/app/de/texts_of_law/0.1-1.1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b6bfxf0",
+ "proof_ids": []
+}

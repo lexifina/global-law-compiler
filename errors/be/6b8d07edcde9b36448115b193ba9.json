@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b8d07edcde9b36448115b193ba9",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1971/1971031504",
+ "act_title": "15 MARS 1971. - Loi concernant les droits de navigation à percevoir sur les voies navigables administrées par l'Etat.",
+ "provision": "loi/justel/1971/1971031504#art:4",
+ "quoted_words": "§ 2. Pour les remorqueurs et pousseurs naviguant isolément, les droits de navigation sont fixés en fonction de la puissance du moteur (en chevaux-vapeur) et de la distance à parcourir (en kilomètres); leur taux ne peut excéder 75 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2022-06-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1971031504&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004c91df4",
+ "proof_ids": []
+}

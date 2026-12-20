@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8bb492d40b036332d7998175bf1d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/22",
+ "act_title": "Riordino delle funzioni e dei compiti amministrativi della regione e degli enti locali.",
+ "provision": "acts/legge-regionale/2000/22#art:4",
+ "quoted_words": "la, associativa o di cooperazione previste dalle disposizioni legislative sulle autonomie locali, possono essere esercitati dalle comunita' montane o (dalle province sulla base dell'apposita normativa regionale di settore adottata con le modalita' di cui all'art. 4 della legge n. 59/1997.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/07/28/001R0181/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqmp9de",
+ "proof_ids": []
+}

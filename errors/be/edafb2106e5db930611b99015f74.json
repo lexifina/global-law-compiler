@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "edafb2106e5db930611b99015f74",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/justice/2006/2006009255",
+ "act_title": "17 mars 2006. - Arrêté royal établissant le règlement particulier du tribunal de première instance de Furnes.",
+ "provision": "arrete/justice/2006/2006009255#art:10",
+ "quoted_words": "et au titre VIII, chapitre III, du livre II du Code pénal, à l'exception des infractions visées aux articles 391bis, 391ter, 431 et 432 du Code pénal); - les requêtes civiles (article 92, § 1er, 5°, du Code judiciaire); - les causes conformément à l'article 91, deuxième alinéa, du Code judiciaire,",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2006009255.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004verca2",
+ "proof_ids": []
+}

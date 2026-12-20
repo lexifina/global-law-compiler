@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5803aae62c666b0a0e5361f0e826",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1981/830",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Palermo.",
+ "provision": "normativa/dpr/1981/830#art:5",
+ "quoted_words": "clinica medica generale e terapia medica (quinquennale I.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm2r1b9",
+ "proof_ids": []
+}

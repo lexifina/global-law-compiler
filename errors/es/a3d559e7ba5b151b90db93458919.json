@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a3d559e7ba5b151b90db93458919",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "acts/ordenanza/2012/2012-01-12-bop-cordoba-7-11082",
+ "act_title": "Ordenanza Municipal sobre Medio Ambiente y Convivencia Ciudadana",
+ "provision": "acts/ordenanza/2012/2012-01-12-bop-cordoba-7-11082#art:43",
+ "quoted_words": "multas coercitivas sucesivas de hasta 50.000 pesetas cada una,",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2012-01-01",
+ "official_url": "https://bop.dipucordoba.es/visor-pdf/12-01-2012/BOP-A-2011-11082.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hdc7q83",
+ "proof_ids": []
+}

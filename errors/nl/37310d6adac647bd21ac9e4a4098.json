@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "37310d6adac647bd21ac9e4a4098",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1971/371",
+ "act_title": "Landbouwkwaliteitswet",
+ "provision": "wet/1971/371#art:1",
+ "quoted_words": "geografische aanduiding: geografische aanduiding als bedoeld in artikel 5, tweede lid, van verordening (EU) 1151/2012;",
+ "reason": "cites verordening (EU) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0002755",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nqv00fa",
+ "proof_ids": []
+}

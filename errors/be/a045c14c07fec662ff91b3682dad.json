@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a045c14c07fec662ff91b3682dad",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1971/1971031504",
+ "act_title": "15 MARS 1971. - Loi concernant les droits de navigation à percevoir sur les voies navigables administrées par l'Etat.",
+ "provision": "loi/justel/1971/1971031504#art:6",
+ "quoted_words": "Pour les voyageurs dont le point de départ est situé à l'étranger, les droits sont fixés en fonction du nombre de personnes transportées et de la distance à parcourir en territoire belge; leur taux ne peut excéder 15 francs par personne.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2022-06-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1971031504&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004c91ff5",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f7de24aed01e438af99b24d41516",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/brussels-capital/2007/2007031376",
+ "act_title": "24 mai 2007. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale portant communication des dates des vacances scolaires pour l'année 2007-2008.",
+ "provision": "arrete/brussels-capital/2007/2007031376#art:1",
+ "quoted_words": "évrier 2008 inclus (congé de Carnaval); - du lundi 24 mars 2008 au vendredi 4 avril 2008 inclus (vacances de printemps); - du lundi 2 juillet 2008 au vendredi 31 août 2008 inclus (vacances d'été).",
+ "reason": "'vendredi 31 août 2008': 2008-08-31 is not a vendredi",
+ "official_url": "https://etaamb.openjustice.be/fr/2007031376.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004wzmkec",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_3bb6988cca0c7b1d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

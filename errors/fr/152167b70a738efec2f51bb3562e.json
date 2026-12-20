@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "152167b70a738efec2f51bb3562e",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2024/arrete-2024-01-08-248382",
+ "act_title": "Arrêté du 8 janvier 2024 portant création de la spécialité « électricien » de brevet professionnel et fixant ses modalités de délivrance",
+ "provision": "textes/arrete/2024/arrete-2024-01-08-248382#legiarti:49248460",
+ "quoted_words": "- documents de fournisseurs (extraits de catalogues, tarifs etc. ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gw9dfe3",
+ "proof_ids": []
+}

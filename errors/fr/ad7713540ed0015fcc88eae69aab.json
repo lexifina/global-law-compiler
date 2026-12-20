@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ad7713540ed0015fcc88eae69aab",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/09/arrete-2010-09-23-862841",
+ "act_title": "Arrêté du 23 septembre 2010 portant création d'une zone interdite temporaire dans la région de Captieux",
+ "provision": "2010/09/arrete-2010-09-23-862841#art:5",
+ "quoted_words": "Du mercredi 28 septembre 2010 (22 heures) au lundi 11 octobre 2010 (21 h 59).",
+ "reason": "'mercredi 28 septembre 2010': 2010-09-28 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr2pnfb",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_42304a7be1475e6c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

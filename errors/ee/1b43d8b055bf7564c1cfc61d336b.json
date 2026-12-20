@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b43d8b055bf7564c1cfc61d336b",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/vs",
+ "act_title": "Veterinaarseadus (VS)",
+ "provision": "seadused/vs#para:46",
+ "quoted_words": "(2) Euroopa Parlamendi ja nõukogu määruse (EL) nr 576/2013 artikli 7 lõikes 1 sätestatud tingimustele vastavate lemmikloomade mittekaubanduslik liikumine Eestisse on lubatud sama määruse artikli 7 lõikes 2 sätestatud tingimustel.",
+ "reason": "cites määruse (EL) nr 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026047",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00greyh40",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a6fed64c0ecaf285408c2bbee775",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/12/decision-2025-12-05-005142",
+ "act_title": "Décision du 5 décembre 2025 autorisant au titre de l'année 2026 l'ouverture d'un examen professionnel pour l'accès au grade de technicien principal du corps des techniciens sanitaires et de sécurité sanitaire",
+ "provision": "2025/12/decision-2025-12-05-005142#art:2",
+ "quoted_words": "La date de clôture des inscriptions et de remise des dossiers de candidature est fixée au vendredi 5 février 2026, à minuit, terme de rigueur.",
+ "reason": "'vendredi 5 février 2026': 2026-02-05 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxzwk94",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_302bb699b3f4aef4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d0e62cdf19075e1ac65fe9621f07",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/tekst-jednolity/2023/1625",
+ "act_title": "Obwieszczenie nr 44/XXIX/2023 Rady Miejskiej w Elblągu z dnia 9 marca 2023 r. w sprawie ogłoszenia tekstu jednolitego uchwały w sprawie nadania Statutu Szpitalowi Miejskiemu św. Jana Pawła II w Elblągu",
+ "provision": "acts/tekst-jednolity/2023/1625#par:13",
+ "quoted_words": "4. Szpital gospodaruje posiadanym mieniem z zastrzeżeniem ust. 6 niniejszego paragrafu.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://edzienniki.olsztyn.uw.gov.pl/GetActPdf.ashx?year=2023&book=0&position=1625",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01r9s8c70",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_dddf6f75c114979f",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

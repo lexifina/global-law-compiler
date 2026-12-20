@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "2ed733d9ce4935acb526bf56bad7",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/autorite-flamande/2020/2020044669",
+ "act_title": "24 DECEMBRE 2020. - Arrêté ministériel portant des mesures complémentaires temporaires de conservation pour l'année 2021 des réserves de poisson en mer",
+ "provision": "arrete/autorite-flamande/2020/2020044669#art:24",
+ "quoted_words": "Pendant la période du 1er janvier 2021 jusqu'au 31 juin 2021 inclus, il est interdit dans la zone-C.I.E.M. VIId pour un navire de pêche du GSF, que les captures de raies dépassent par voyage en mer une quantité égale à 150 kg, multipliée par le nombre de jours de navigation réalisé au cours de ce vo",
+ "reason": "'31 juin 2021': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020044669&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004hd9r96",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_8d58592822b0c90a",
+  "pf-1402003c310f#date_2021_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

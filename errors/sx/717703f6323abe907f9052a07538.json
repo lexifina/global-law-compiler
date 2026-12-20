@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "717703f6323abe907f9052a07538",
+ "country": "sx",
+ "kind": "Punctuation",
+ "act": "acts/regeling/2020/31",
+ "act_title": "Regeling van de Minister-President van 29 mei 2020 tot het vaststellen van fase 3, zoals opgenomen in bijlage 3, en tot wijziging van bijlage 1, beide behorende bij het Landsbesluit van 10 mei 2020, no 2020/0324, tot verlenging van de uitzonderingstoestand afgekondigd bij Landsbesluit verlenging uitzonderingstoestand van 18 april 2020, no. 2020/ 0316, voor het gehele gebied van het land Sint Maarten.",
+ "provision": "acts/regeling/2020/31#art:iii",
+ "quoted_words": "to ([email address removed]. This also counts",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.sintmaartengov.org/Documents/Official%20Publications/AB%202020%2C%20no.%2031%20Regeling%20van%2029%20mei%202020%20tot%20het%20vaststellen%20van%20fase%203%20en%20wijziging%20bijlage%201.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:02253x874",
+ "proof_ids": []
+}

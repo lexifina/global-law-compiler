@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c30e6ae1e74606730750a91cd96c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/08/arrete-2014-08-11-374786",
+ "act_title": "Arrêté du 11 août 2014 autorisant au titre de l'année 2014 l'ouverture des concours externe et interne pour le recrutement de lieutenants de l'administration pénitentiaire pour les services pénitentiaires du territoire de Nouvelle-Calédonie",
+ "provision": "2014/08/arrete-2014-08-11-374786#text",
+ "quoted_words": "Les résultats des épreuves d'admission de ce concours pourront être consultés sur le site internet du ministère de la justice à l'adresse suivante : www.justice.gouv.fr rubrique : métiers, à partir du lundi 22 décembre 2015.",
+ "reason": "'lundi 22 décembre 2015': 2015-12-22 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxqfyba",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_a966126c56a0a321",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

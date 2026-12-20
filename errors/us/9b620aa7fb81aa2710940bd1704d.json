@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9b620aa7fb81aa2710940bd1704d",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "local/minneapolis/code/00935-385-40-restrictions-regarding-certain-aspects-of-use-of-unmanned-aircr",
+ "act_title": "385.40. Restrictions regarding certain aspects of use of unmanned aircraft.",
+ "provision": "local/minneapolis/code/00935-385-40-restrictions-regarding-certain-aspects-of-use-of-unmanned-aircr#text",
+ "quoted_words": "b. Tuesday July 16, 2018, to and including Tuesday, July 24, 2018; and",
+ "reason": "'Tuesday July 16, 2018': 2018-07-16 is not a Tuesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025y24a9a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b7bdfb5b515caeca",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

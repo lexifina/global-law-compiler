@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7085732e28e5700552975c15a09defe9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/107",
+ "act_title": "DECRETO N. 107/2020",
+ "provision": "acts/decreto/2020/107#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d21b1d7b-52ec-4b57-b846-0f2555dd7af4/resource/64122a78-61de-4a52-b2c1-50f084ca2a00/download/cigadados_publicacoes_2020_06_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0066e1d06",
+ "proof_ids": []
+}

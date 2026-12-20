@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "756dbd8a9df3b1afc6beda8e6375",
+ "country": "ua",
+ "kind": "Repeated word",
+ "act": "zakony/2023/3254-ix-kredytni-spilky",
+ "act_title": "Про кредитні спілки",
+ "provision": "zakony/2023/3254-ix-kredytni-spilky#rozdil:xi",
+ "quoted_words": "тру запису про переоформлення ліцензії ліцензії, що діяли на день введення в",
+ "reason": "The word “licence” appears twice.",
+ "official_url": "https://zakon.rada.gov.ua/laws/show/3254-20",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "uk",
+ "provision_key": "p:024e8yna0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:edb393c4b7e5f26cdb9bea841fcc96ab",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/2311",
+ "act_title": "DECRETO 2311/2026",
+ "provision": "acts/decreto/2026/2311#par:3~2",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f93a5030-ad3e-463d-ab26-4637102c9080/resource/379c8ce8-81ed-4738-bcfd-6921f22440f3/download/cigadados_publicacoes_2026_05_27_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007ge48a3",
+ "proof_ids": []
+}

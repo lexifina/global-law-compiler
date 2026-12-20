@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9a79e8a3b83ec0fabdc317a207ad518e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/97418_PLU_20251126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sainte-Marie",
+ "provision": "acts/reglement/2025/97418_PLU_20251126#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97418/3fe3fd7e85c27ce210c60b6058cabd0d/97418_reglement_20251126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2fzd69",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5c5bdb0decc0eddfe73e3f8ee41e8adf",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/31484_PLU_20220919",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Geniès-Bellevue",
+ "provision": "acts/reglement/2022/31484_PLU_20220919#doc:2/art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31484/52358d4b9fc18cb31ebd3a0f6eaa72e0/31484_reglement_20220919.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1qpe5a",
+ "proof_ids": []
+}

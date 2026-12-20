@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8984eb8c29d955f2be8dee3903ec",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-11-638405",
+ "act_title": "Arrêté du 11 décembre 2015 portant ouverture des concours d'admission au cycle de formation des élèves directeurs d'établissements sanitaires, sociaux et médico-sociaux",
+ "provision": "2015/12/arrete-2015-12-11-638405#text",
+ "quoted_words": "La quatrième épreuve écrite d'admissibilité se déroulera le vendredi 11 juin 2016, de 13 heures à 17 heures (heure de Paris).",
+ "reason": "'vendredi 11 juin 2016': 2016-06-11 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m81tz81",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_43c319eb098cedb1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

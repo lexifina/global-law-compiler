@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e878d5f226b609eb77c0523944ce",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-24-630637",
+ "act_title": "Arrêté du 24 janvier 2001 relatif à la réception communautaire (CE) des dispositifs de protection contre l'encastrement à l'avant des véhicules à moteur en ce qui concerne l'installation d'un dispositif de protection contre l'encastrement à l'avant et des véhicules à moteur en ce qui concerne leur protection contre l'encastrement à l'avant.",
+ "provision": "textes/arrete/2001/arrete-2001-01-24-630637#art:3",
+ "quoted_words": "t qu'entités techniques visée à l'article 1er du présent arrêté doit être effectuée conformément aux dispositions administratives et techniques de la directive 70/156/CEE modifiée et de la directive 2000/40/CE susvisées.\n\nLes réceptions communautaires (CE) sont délivrées aux véhicules et aux entités",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n40p42e",
+ "proof_ids": []
+}

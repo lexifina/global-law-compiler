@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae7c1051cebb5cad272261ca2285",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2005/12/23/n4",
+ "act_title": "",
+ "provision": "loi/2005/12/23/n4#art:7",
+ "quoted_words": "(6) Les \" biocarburants \", tels que définis à l'article 2 de la Directive 2003/30/CE du Parlement Européen et du Conseil du 8 mai 2003, lorsqu'ils sont ajoutés à l'essence ou au gasoil utilisés comme carburants, peuvent profiter d'un droit d'accise autonome réduit. Cette réduction ne pourra dépasser",
+ "reason": "cites Directive 2003/30/CE, which is repealed since 2011-12-31 (replaced by CELEX 32009L0028)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j016g4d",
+ "proof_ids": []
+}

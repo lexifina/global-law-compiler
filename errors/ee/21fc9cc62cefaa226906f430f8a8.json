@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "21fc9cc62cefaa226906f430f8a8",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:11",
+ "quoted_words": "3) looma ja toiduks mittekasutatava loomse saadusega on tema veol kuni sihtkohani kaasas EÜ Nõukogu direktiivi 90/425/EMÜ lisas A nimetatud asjakohases direktiivis ettenähtud sertifikaat või kaubasaadetisega kaasasolev muu dokument. Käesoleva seaduse § 10 lõikes 3 nimetatud loomade ja toiduks mittek",
+ "reason": "cites direktiivi 90/425/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32009L0156, 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsf22e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4becb92587d7d975aa83c7589405",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1991/arrete-1991-10-18-078203",
+ "act_title": "Arrêté du 18 octobre 1991 portant création d'un traitement automatisé d'informations relatives à la gestion du remboursement de la taxe intérieure sur les produits pétroliers (T.I.P.P.) aux commerçants sédentaires qui effectuent des ventes ambulantes",
+ "provision": "textes/arrete/1991/arrete-1991-10-18-078203#art:4",
+ "quoted_words": "Le droit d'accès prévu par l'article 34 de la loi n° 78-17 du 6 janvier 1978 s'exerce auprès de la direction générale des douanes et droits indirects (sous-direction des droits indirects et des laboratoires, bureau des produits pétroliers \"F/2\", 23 bis, rue de l'Université, 75700 Paris.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k541nca",
+ "proof_ids": []
+}

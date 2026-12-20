@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c698df2da0ce0e9d45cdfe36df05e9b9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/81101_PLU_20200224",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Garric",
+ "provision": "acts/reglement/2020/81101_PLU_20200224#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81101/a6295218330c4c419690cd9aae799986/81101_reglement_20200224.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyrf6bf",
+ "proof_ids": []
+}

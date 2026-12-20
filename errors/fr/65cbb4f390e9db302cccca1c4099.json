@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65cbb4f390e9db302cccca1c4099",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-09-30-633454",
+ "act_title": "Arrêté du 30 septembre 2002 relatif à la distillation des vins dans la région délimitée \"Cognac\"",
+ "provision": "textes/arrete/2002/arrete-2002-09-30-633454#art:6",
+ "quoted_words": "r hectare à la déclaration de récolte ne peuvent bénéficier pour ces produits ni de l'aide au stockage ni de l'aide à l'enrichissement prévues par le règlement (CE) n° 1493/99 susvisé.",
+ "reason": "cites règlement (CE) n° 1493/99, which is repealed since 2008-07-31 (replaced by CELEX 32008R0479)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nbr0b70",
+ "proof_ids": []
+}

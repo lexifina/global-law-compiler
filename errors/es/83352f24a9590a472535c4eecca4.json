@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83352f24a9590a472535c4eecca4",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1985/BOE-A-1985-26581",
+ "act_title": "Real Decreto 2362/1985, de 4 de diciembre, por el que se autoriza la comercialización de las mezclas de solubles de café con solubles de sucedáneos de café.",
+ "provision": "estatal/real-decreto/1985/BOE-A-1985-26581#art:3",
+ "quoted_words": "e la Reglamentación Técnico-Sanitana para la elaboración, almacenamiento, transporte y comercialización del café, aprobada por Real Decreto 664/1983, de de 2 de marzo: «Mezcla de solubles de café descafeinado (%) y achicoria (96)», «Mezcla de solubles de café descafeinado (%) y cereales tostados (96",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-26581",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hn9d1a9",
+ "proof_ids": []
+}

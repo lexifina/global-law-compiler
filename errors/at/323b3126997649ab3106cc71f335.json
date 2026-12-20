@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "323b3126997649ab3106cc71f335",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2008/wklg",
+ "act_title": "",
+ "provision": "bundesgesetze/2008/wklg#par:4",
+ "quoted_words": "Kraft-Wärme-Kopplung erfüllt oder die bei ausschließlich wärmeerzeugenden Kesselanlagen den Referenzwerten für die getrennte Wärmeerzeugung gemäß der Entscheidung 2007/74/EG entspricht oder\n\n- 2. es sich um ein Infrastrukturprojekt handelt, das nicht unter den Anwendungsbereich des Gemeinschaftsrahm",
+ "reason": "cites Entscheidung 2007/74/EG, which is repealed since 2011-12-20 (replaced by CELEX 32011D0877)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002het825",
+ "proof_ids": []
+}

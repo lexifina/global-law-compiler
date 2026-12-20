@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:1ea171dd599fb004533fa511c34807cf",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/1985/0013-aprueba-acuerdo-marco-cooperacion-economica-entre",
+ "act_title": "Ley 13 de 1985: POR LA CUAL SE APRUEBA EL ACUERDO MARCO DE COOPERACION ECONOMICA ENTRE LA REPUBLICA DE PANAMA Y LA COMISION DEL ACUERDO DE CARTAGENA.",
+ "provision": "leyes/1985/0013-aprueba-acuerdo-marco-cooperacion-economica-entre#art:6",
+ "quoted_words": "jueves 26 de diciembre de 1955",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/e347ec99-661a-4b61-ab88-10261250877c",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pmcbh4a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_a9f3b363269e9180",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48f177a37f324b2cdfb8f306bd96",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1359",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della gomma, dei cavi elettrici ed affini.",
+ "provision": "normativa/dpr/1960/1359#ccnl:10/febbraio:1959/part:ii/art:33",
+ "quoted_words": "accordi interconfederali preesistenti (30 marzo 1946 e 27 ottobre 1946 per il Nord, 23 maggio 1946 per il Centro-Sud, e' stato passato alle ex-categorie speciali antecedentemente alla data di applicazione della presente regolamentazione, la misura dell'indennita' di licenziamento di cui all'art. 48",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdxkc9d",
+ "proof_ids": []
+}

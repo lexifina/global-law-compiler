@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5ff4258b496d31902a004c0cf525",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "acts/legge-regionale/2006/16",
+ "act_title": "Disposizioni di adeguamento normativo per il funzionamento delle strutture e per la razionalizzazione della finanza regionale al fine di concorrere alla realizzazione degli obiettivi di finanza pubblica.",
+ "provision": "acts/legge-regionale/2006/16#art:1",
+ "quoted_words": "28. La lettera a) del comma 4 dell'Art. 36 della legge regionale n. 96/1996 e' sostituita dalla seguente: «al protrarsi dell'occupazione dello stesso nucleo familiare, per almeno un mese anteriore alla data del 31 aprile 2006».",
+ "reason": "'31 aprile 2006': no such date",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2006/10/28/006R0491/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpxpe47",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_c2fe30484c4df8e6",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "84971c87855ec3a38787e9ae1dec",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-09-25-619692",
+ "act_title": "Arrêté du 25 septembre 1995 relatif aux conditions sanitaires régissant les échanges intracommunautaires de certains produits d'origine animale",
+ "provision": "textes/arrete/1995/arrete-1995-09-25-619692#art:2",
+ "quoted_words": "g) Protéines animales transformées destinées à l'alimentation humaine : les cretons, la farine de viande et la couenne en poudre tels que visés à l'article 2, sous b, de la directive 77/99/CEE susvisée ;",
+ "reason": "cites directive 77/99/CEE, which is repealed since 2005-12-31 (replaced by CELEX 32004L0041)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2t8r04",
+ "proof_ids": []
+}

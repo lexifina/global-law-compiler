@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07f59566eeee5bdff857b3e9cb75",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-12-21-771587",
+ "act_title": "Arrêté du 21 décembre 2007 relatif à la réception des véhicules automobiles en ce qui concerne les systèmes de climatisation",
+ "provision": "textes/arrete/2007/arrete-2007-12-21-771587#art:3",
+ "quoted_words": "oncerne les émissions provenant des systèmes de climatisation doivent être effectuées conformément aux dispositions administratives et techniques des directives 70/156/CEE ou 2007/40/CE susvisées, de la directive 2006/40/CE et du règlement (CE) n° 706/2007 de la Commission susvisés.\n\nLes réceptions",
+ "reason": "cites directives 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mra0ddc",
+ "proof_ids": []
+}

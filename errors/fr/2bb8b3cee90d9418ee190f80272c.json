@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2bb8b3cee90d9418ee190f80272c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:2",
+ "quoted_words": "global des aides versées rapporté à la surface engagée de l'exploitation ne dépasse pas les seuils fixés au point 2 de l'article 24 du chapitre VI du règlement (CE) n° 1257/1999 susvisé (mesure f).\n\nLe niveau du soutien des actions cumulées tient compte également des pertes de revenus et des coûts a",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h2650",
+ "proof_ids": []
+}

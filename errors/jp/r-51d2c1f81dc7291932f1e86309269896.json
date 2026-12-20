@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:51d2c1f81dc7291932f1e86309269896",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1974/law-1974-c2607-016616-99319232",
+ "act_title": "釧路町スポーツ振興助成条例",
+ "provision": "acts/ordinance/1974/law-1974-c2607-016616-99319232#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-016616-99319232&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dj3hvee",
+ "proof_ids": []
+}

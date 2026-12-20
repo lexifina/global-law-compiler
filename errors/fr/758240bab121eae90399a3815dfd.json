@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "758240bab121eae90399a3815dfd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2005/arrete-2005-12-28-260041",
+ "act_title": "Arrêté du 28 décembre 2005 relatif aux redevances pour services rendus par l'Etat pour la sécurité et la sûreté de l'aviation civile et pris pour l'application des articles R. 611-3, R. 611-4 et R. 611-5 du code de l'aviation civile",
+ "provision": "textes/arrete/2005/arrete-2005-12-28-260041#art:11",
+ "quoted_words": "Approbation du programme de formation des qualifications exigées pour les aéronefs visés à l'article 4, paragraphe 4, du règlement (CE) n° 216/2008 susvisé",
+ "reason": "cites règlement (CE) n° 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqethc0",
+ "proof_ids": []
+}

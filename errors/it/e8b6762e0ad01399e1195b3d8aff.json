@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8b6762e0ad01399e1195b3d8aff",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/2176",
+ "act_title": "Trasferimento in proprieta' all'Ente per lo sviluppo dell'irrigazione e la trasformazione fondiaria in Puglia e Lucania - Sezione speciale per la riforma fondiaria - di terreni di proprieta' di Vitale Guglielmo di Gennaro, in comune di Stigliano (Matera).",
+ "provision": "normativa/dpr/1952/2176#art:1",
+ "quoted_words": "e Lucania - Sezione speciale per la riforma fondiaria - nei confronti di Vitale Guglielmo di Gennaro, per i terreni ricadenti nel comune di Stigliano (provincia di Matera, della superficie di ettari 177.35.86 specificamente descritti negli allegati numeri 1 e 2 al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgkgke4",
+ "proof_ids": []
+}

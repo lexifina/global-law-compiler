@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "915debc038043e82e2b2ac7bf69c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1999/notifg-1999",
+ "act_title": "",
+ "provision": "bundesgesetze/1999/notifg-1999#par:5",
+ "quoted_words": "- 6. die Art. 8 Abs. 1 der Richtlinie 92/59/EWG über die allgemeine Produktsicherheit, ABl. Nr. L 228 vom 11. August 1992 S 24, anwenden.",
+ "reason": "cites Richtlinie 92/59/EWG, which is repealed since 2004-01-14 (replaced by CELEX 32001L0095)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h61he3",
+ "proof_ids": []
+}

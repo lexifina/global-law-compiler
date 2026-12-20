@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:57068d5af385ee7852f07e3c9651cc29",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/962-2025-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 962/2025 - RESUELVE: ARTÍCULO 1°: SANCIONAR A NATURGY NOA S.A. EN LOS TÉRMINOS DEL CAPÍTULO X “RÉGIMEN DE PENALIDADES” DE LAS REGLAS BÁSICAS DE LA LICENCIA DE DISTRIBUCIÓN APROBADAS POR EL DECRETO N° 2255/92 CON UNA MULTA DE PESOS TRESCIENTOS MIL ($300.000) POR HABER INCURRIDO EN EL INCUMPLIMIENTO DE LO ESTABL",
+ "provision": "acts/resolucion/2025/962-2025-t9-r9#text",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=962&Ano=2025&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dgqr9d",
+ "proof_ids": []
+}

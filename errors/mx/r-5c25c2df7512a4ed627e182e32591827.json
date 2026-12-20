@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5c25c2df7512a4ed627e182e32591827",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2024/15686",
+ "act_title": "Reglamento Interno.",
+ "provision": "acts/reglamento/2024/15686#art:63",
+ "quoted_words": "VIERNES 01 DE OCTUBRE DE 2024",
+ "reason": "weekday",
+ "official_url": "https://periodicooficial.slp.gob.mx/api/publicacion/descargar/guest/15686/documento",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m9wpm2f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c5b147d31bbd2af6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

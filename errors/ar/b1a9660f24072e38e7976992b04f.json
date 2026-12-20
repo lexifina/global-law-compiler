@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b1a9660f24072e38e7976992b04f",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "ley-11660",
+ "act_title": "Ley 11.660: BOLETO DE FERROCARRIL",
+ "provision": "ley-11660#text",
+ "quoted_words": "'El Poder Ejecutivo podrá librar órdenes de pasajes hasta insumir la suma de treinta mil pesos moneda nacional ($ 30.000 m/n), hasta el 31 de Abril de 1933'.",
+ "reason": "'31 de Abril de 1933': no such date",
+ "official_url": "https://www.argentina.gob.ar/normativa/nacional/293671/texto",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:0023wxp5e",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_7c79050ded363735",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

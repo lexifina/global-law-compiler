@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "62bfcb4d4469989aad275a7a0cb3",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2003/163-2003-fixant-les-dates-des-examens-et-concours-relevant",
+ "act_title": "Arrêté n° 163/2003 du 9 janvier 2003 fixant les dates des examens et concours relevant de la Direction de l'enseignement du ministère de l'Enseignement secondaire et de l'Education de base pour l'année scolaire 2002-2003",
+ "provision": "arretes/2003/163-2003-fixant-les-dates-des-examens-et-concours-relevant#art:1",
+ "quoted_words": "Vendredi 11 juin 2003 à 18 heures",
+ "reason": "'Vendredi 11 juin 2003': 2003-06-11 is not a Vendredi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=163/2003#id=36763",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jv9ym77",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7a0fa55f86f8c231",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eeaf8407dfdb6459e73482cfe7a6",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/ustecky/mesto-vernerice/2019/3",
+ "act_title": "o zákazu používání alkoholických nápojů na vybraných veřejných prostranstvích",
+ "provision": "local/ustecky/mesto-vernerice/2019/3#art:4",
+ "quoted_words": "vený v čl. 3 této vyhlášky neplatí: a) pro prostor zahrádek a předzahrádek zařízení poskytujících hostinskou činnost, a to po dobu jejich provozu; b) prostor prostor a dobu konání veřejnosti přístupných prodejních, kulturních a jiných společenských akcí typu poutí, trhů a jarmarků.\n\nV ustanovení § 3",
+ "reason": "'prostor prostor': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPM7VTZOUI4A3XQ",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e8cfade",
+ "proof_ids": []
+}

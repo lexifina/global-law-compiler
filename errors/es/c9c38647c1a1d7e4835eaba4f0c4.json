@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9c38647c1a1d7e4835eaba4f0c4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2014/BOE-A-2014-8646",
+ "act_title": "Orden AAA/1505/2014, de 31 de julio, por la que regula la pesquería de arrastre de fondo, en aguas de la subzona IX del Consejo Internacional de Exploración del Mar sometidas a la soberanía o jurisdicción de Portugal.",
+ "provision": "estatal/orden/2014/BOE-A-2014-8646#art:1-5",
+ "quoted_words": "3. Las condiciones técnicas que deben cumplir los buques y las pesquerías serán las establecidas en el Reglamento (CE) 850/98 del Consejo, de 30 de marzo de 1998, para la conservación de los recursos pesqueros a través de medidas técnicas de protección de los juveniles de organismos marinos.",
+ "reason": "cites Reglamento (CE) 850/98, which is repealed since 2019-08-13 (replaced by CELEX 32019R1241)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-8646",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsw994b",
+ "proof_ids": []
+}

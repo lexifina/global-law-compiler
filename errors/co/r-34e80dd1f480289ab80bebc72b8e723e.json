@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:34e80dd1f480289ab80bebc72b8e723e",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decreto/1987/552",
+ "act_title": "Por el cual se crea la división de vivienda como dependencia orgánica de la Secretaría General de la Alcaldía y se dictan otras disposiciones.",
+ "provision": "acts/decreto/1987/552#art:3o",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://normagrama.cali.gov.co/compilacion/docs/d_alcacali_0552_1987.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00cx0eqc6",
+ "proof_ids": []
+}

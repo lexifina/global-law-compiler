@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "058f377ae1d94aea7dd30c278915",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2011/2601",
+ "act_title": "Zakon o zaštiti zraka",
+ "provision": "zakon/2011/2601#art:118",
+ "quoted_words": "(4) Modeliranje, procjenu ranjivosti i utjecaja te mjera prilagodbe provode središnja tijela tijela državne uprave i druga tijela javne vlasti nadležna za poslove meteorologije, zaštite okoliša, poljoprivrede, ribarstva, šumarstva, vodnoga gospodarstva, energetike, prostornog planiranja, zaštite pri",
+ "reason": "'tijela tijela': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/130/2601",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rr8swa7",
+ "proof_ids": []
+}

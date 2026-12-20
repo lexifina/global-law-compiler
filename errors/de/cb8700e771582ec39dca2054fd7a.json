@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb8700e771582ec39dca2054fd7a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:196",
+ "quoted_words": "nsgegenstände, für die Kreditaufnahme und die Kreditgewährung sowie für Leerverkäufe von Wertpapieren und Geldmarktinstrumenten den Anforderungen der Richtlinie 85/611/EWG gleichwertig sind,\n3. die Geschäftstätigkeit Gegenstand von Jahres- und Halbjahresberichten ist, die es erlauben, sich ein Urtei",
+ "reason": "cites Richtlinie 85/611/EWG, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6mp4ac",
+ "proof_ids": []
+}

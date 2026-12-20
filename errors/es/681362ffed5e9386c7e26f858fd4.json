@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "681362ffed5e9386c7e26f858fd4",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2022/BOE-A-2022-22685",
+ "act_title": "Real Decreto-ley 20/2022, de 27 de diciembre, de medidas de respuesta a las consecuencias económicas y sociales de la Guerra de Ucrania y de apoyo a la reconstrucción de la isla de La Palma y a otras situaciones de vulnerabilidad.",
+ "provision": "estatal/real-decreto-ley/2022/BOE-A-2022-22685#art:8-8",
+ "quoted_words": "ores que hubieran solicitado la suspensión de sus obligaciones o la prórroga de la misma en virtud de lo dispuesto en la disposición adicional cuarta del del Real Decreto-ley 20/2021, de 5 de octubre, por el que se adoptan medidas urgentes de apoyo para la reparación de los daños ocasionados por las",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvt1z96",
+ "proof_ids": []
+}

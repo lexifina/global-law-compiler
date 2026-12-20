@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5301031f5dc9e56c08575a4133f0",
+ "country": "ni",
+ "kind": "Repeated word",
+ "act": "decretos/1962/concesion-de-privilegios-para-industria-nueva/texto",
+ "act_title": "CONCESIÓN DE PRIVILEGIOS PARA INDUSTRIA NUEVA",
+ "provision": "decretos/1962/concesion-de-privilegios-para-industria-nueva/texto#text",
+ "quoted_words": "Arto. 5o. — Este Decreto comenzará a regir desde el 20 de Diciembre del año en curso y deberá ser publicado en La Gaceta. La mercadería que sea introducida al país antes del del 20 de Diciembre del corriente año, pagará sus derechos e impuestos conforme la tarifa que por este Decreto se otorga.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01n40yadb",
+ "proof_ids": []
+}

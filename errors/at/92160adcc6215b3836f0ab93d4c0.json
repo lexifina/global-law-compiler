@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92160adcc6215b3836f0ab93d4c0",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1996/sseg",
+ "act_title": "",
+ "provision": "bundesgesetze/1996/sseg#par:1",
+ "quoted_words": "- 8. „Klassifikationsgesellschaft“: eine Schiffsüberprüfungs- und -besichtigungsorganisation, die Sicherheitsüberprüfungen für die Behörde gemäß der Richtlinie 94/57/EG des Rates vom 22. November 1994 über gemeinsame Vorschriften für Schiffsüberprüfungs- und -besichtigungsorganisationen und die eins",
+ "reason": "cites Richtlinie 94/57/EG, which is repealed since 2009-06-16 (replaced by CELEX 32009L0015)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hkht3c",
+ "proof_ids": []
+}

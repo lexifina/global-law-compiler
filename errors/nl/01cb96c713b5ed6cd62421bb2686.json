@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01cb96c713b5ed6cd62421bb2686",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2018/293",
+ "act_title": "Besluit activiteiten leefomgeving",
+ "provision": "amvb/2018/293#art:19-1",
+ "quoted_words": "n. voor TCB: Richtlijn 90/415/EEG van de Raad van de Europese Gemeenschappen van 27 juli 1990 tot wijziging van bijlage II bij Richtlijn 86/280/EEG betreffende grenswaarden en kwaliteitsdoelstellingen voor lozingen van bepaalde onder lijst I van de bijlage bij Richtlijn 76/464/EEG vallende gevaarlij",
+ "reason": "cites Richtlijn 90/415/EEG, which is repealed since 2012-12-22",
+ "official_url": "https://wetten.overheid.nl/BWBR0041330",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwm6193",
+ "proof_ids": []
+}

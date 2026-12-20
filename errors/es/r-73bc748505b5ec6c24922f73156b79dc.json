@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:73bc748505b5ec6c24922f73156b79dc",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/1986/BOE-A-1986-12191",
+ "act_title": "Ley 19/1986, de 14 de mayo, de Reforma de los Procedimientos de Ejecución Hipotecaria.",
+ "provision": "estatal/ley/1986/BOE-A-1986-12191#asegundo",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-12191",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hnbha88",
+ "proof_ids": []
+}

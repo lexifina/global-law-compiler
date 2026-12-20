@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14f9b36799839c77e5f73516b54f",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/146120000000/ortsrecht/benutzungssatzung-der-staedtischen-bibliotheken-dresden",
+ "act_title": "Benutzungssatzung der Städtischen Bibliotheken Dresden",
+ "provision": "kommunen/146120000000/ortsrecht/benutzungssatzung-der-staedtischen-bibliotheken-dresden#par:2",
+ "quoted_words": "− per Selbstregistrierung mit gemeldeter Adresse in Dresden und Abschluss eines Abovertrages über den Online-Katalog (unter katalog.bibo-dresden.de",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00ewfvjde",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a0b8215518472d0dbafc2eb03fea",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2022/52178",
+ "act_title": "DECRETO Nº 52.178, DE 21 DE JANEIRO DE 2022.",
+ "provision": "acts/decreto/2022/52178#art:2",
+ "quoted_words": "c) de 1º de março de 2022 a 31 de novembro de 2029, renovação do incentivo, nos termos da Lei nº 11.675, de 11 de outubro de 1999; (AC)",
+ "reason": "'31 de novembro de 2029': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=61485&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008ebd676",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_f7c54bd1d28256c1",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

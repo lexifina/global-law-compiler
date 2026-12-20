@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2601468380ffdddade2810fa623dded0",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1979/rss-1978-c-s-8-66905be5",
+ "act_title": "The Saskatchewan Assistance Act",
+ "provision": "acts/statute/1979/rss-1978-c-s-8-66905be5#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahrwbd2",
+ "proof_ids": []
+}

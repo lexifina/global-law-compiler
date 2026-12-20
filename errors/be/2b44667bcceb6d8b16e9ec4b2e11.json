@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2b44667bcceb6d8b16e9ec4b2e11",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/finances/2008/2008003419",
+ "act_title": "9 octobre 2008. - Arrêté royal fixant les modalités du tirage spécial du Lotto, appelé \" Super Lotto \", et du tirage spécial du Joker, appelé \" Super Joker \", organisés le vendredi 31 décembre 2008.",
+ "provision": "arrete/finances/2008/2008003419#pre",
+ "quoted_words": "9 OCTOBRE 2008. - Arrêté royal fixant les modalités du tirage spécial du Lotto, appelé « Super Lotto », et du tirage spécial du Joker, appelé « Super Joker », organisés le vendredi 31 décembre 2008",
+ "reason": "'vendredi 31 décembre 2008': 2008-12-31 is not a vendredi",
+ "official_url": "https://etaamb.openjustice.be/fr/2008003419.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004x9wm82",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_256c7712a78824e5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:946fd41a22672887e25841ccbebaba2e",
+ "country": "kr",
+ "kind": "Repeated word",
+ "act": "법률/1965/조세특례제한법",
+ "act_title": "조세특례제한법",
+ "provision": "법률/1965/조세특례제한법#buchik:20161220-14390",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001584&ancYnChk=0",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ko",
+ "provision_key": "p:01gfdjc62",
+ "proof_ids": []
+}

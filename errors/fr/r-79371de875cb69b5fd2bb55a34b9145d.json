@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:79371de875cb69b5fd2bb55a34b9145d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/95091_PLU_20200116",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bouffémont",
+ "provision": "acts/reglement/2020/95091_PLU_20200116#doc:2/chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95091/3e3e458b488e1044e83506ee04afb903/95091_reglement_20200116.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a65358d",
+ "proof_ids": []
+}

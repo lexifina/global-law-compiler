@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e8b9a6cd73aa341b8420a6cdb197",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-10-22-422875",
+ "act_title": "Arrêté du 22 octobre 2025 autorisant au titre de l'année 2026 l'ouverture de l'examen professionnel de recrutement dans le corps des greffiers des services judiciaires",
+ "provision": "textes/arrete/2025/arrete-2025-10-22-422875#art:7",
+ "quoted_words": "Leur demande devra être adressée au plus tard le vendredi 29 avril 2026 par courriel au service organisateur des concours à l'adresse électronique suivante : [email address removed]",
+ "reason": "'vendredi 29 avril 2026': 2026-04-29 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m8areee",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_41ffc88d01cf4404",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

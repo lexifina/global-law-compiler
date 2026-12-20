@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5928965e06eeb34d1715a0556983",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2016/ured7345",
+ "act_title": "Uredba o začasnih izrednih ukrepih na trgu s svežim sadjem in zelenjavo",
+ "provision": "acts/uredba/2016/ured7345#art:8",
+ "quoted_words": "ci kmetijskih gospodarstev, ki želijo uveljavljati ukrep, morajo agencijo predhodno uradno obvestiti o načrtovanem umiku s trga v skladu z 78. členom Uredbe 543/2011/EU. Predhodno uradno obvestilo se vloži na agencijo v petih delovnih dneh od uveljavitve te uredbe na obrazcu iz priloge 1, ki je sest",
+ "reason": "cites Uredbe 543/2011/EU, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED7345",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021kcs045",
+ "proof_ids": []
+}

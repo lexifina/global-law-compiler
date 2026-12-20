@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3487c56d65a0359b93ac41391c12",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2002/01/arrete-2001-10-22-225672",
+ "act_title": "Arrêté du 22 octobre 2001 portant ouverture et fixant la date des épreuves des concours pour le recrutement des contrôleurs territoriaux de travaux (session 2002)",
+ "provision": "2002/01/arrete-2001-10-22-225672#text",
+ "quoted_words": "re soit déposés (avant 17 heures), soit postés à l'adresse de l'une des délégations régionales organisatrices mentionnées ci-dessous, au plus tard le jeudi 15 février 2002, date de clôture des inscriptions (le cachet de la poste faisant foi), accompagnés d'une enveloppe timbrée au tarif lettre en vi",
+ "reason": "'jeudi 15 février 2002': 2002-02-15 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdk220b",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_eba20f7b861c406e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

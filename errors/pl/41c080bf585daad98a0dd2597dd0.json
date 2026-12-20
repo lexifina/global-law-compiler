@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41c080bf585daad98a0dd2597dd0",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:10",
+ "quoted_words": "2. Nabywanie substancji kontrolowanej, o którym mowa w ust. 1, może mieć miejsce tylko w przypadku halonów wykorzystywanych do celów krytycznych lub w przypadku uzyskania odstępstwa, o którym mowa w art. 11 ust. 8 rozporządzenia (WE) nr 1005/2009.",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrh49d",
+ "proof_ids": []
+}

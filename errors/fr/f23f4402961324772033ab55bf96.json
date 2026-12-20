@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f23f4402961324772033ab55bf96",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2022/decret-2022-476",
+ "act_title": "Décret n° 2022-476 du 4 avril 2022 instituant une aide « coûts fixes consolidation association » visant à compenser les charges fixes non couvertes des entreprises sous forme associative dont l'activité est particulièrement affectée par l'épidémie de covid-19",
+ "provision": "textes/decret/2022/decret-2022-476#art:2",
+ "quoted_words": "Par dérogation, pour les petites entreprises au sens du règlement (CE) n° 70/2001 de la Commission du 12 janvier 2001 susvisé, le montant de l'aide s'élève à la somme de 90 % de l'opposé mathématique de l'excédent brut d'exploitation coûts fixes associatif calculé pour les mois éligibles de la pério",
+ "reason": "cites règlement (CE) n° 70/2001, which is expired since 2008-06-30",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k5787a3",
+ "proof_ids": []
+}

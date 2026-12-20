@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "79e2712f79446bdfb8da26237220",
+ "country": "mc",
+ "kind": "Numbers and dates",
+ "act": "arretes-ministeriels/2025/2025-192-reglementant-l-acces-aux-debits-de-boissons-et",
+ "act_title": "Arrêté ministériel n° 2025-192 du 16 avril 2025 réglementant l'accès aux débits de boissons et aux établissements de restauration et de loisirs situés sur la Darse Sud, les nuits des 2, 3 et 4 mai 2025 et des 22, 23, 24 et 25 mai 2025",
+ "provision": "arretes-ministeriels/2025/2025-192-reglementant-l-acces-aux-debits-de-boissons-et#art:1",
+ "quoted_words": "Du dimanche 25 mai à 20 heures 30 au lundi 25 mai 2025 à 5 heures :",
+ "reason": "'lundi 25 mai 2025': 2025-05-25 is not a lundi",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2025/04-16-2025-192@2025.04.19/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jerhs81",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_006d7bec38feccbb",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

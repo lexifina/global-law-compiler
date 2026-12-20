@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:13a0e5eff5069465f03dee43c74c81d5",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2011/decreto-de-alcaldia-2-2011-mdp",
+ "act_title": "Decreto de Alcaldía N.° 2-2011-MDP",
+ "provision": "acts/decreto-de-alcaldia/2011/decreto-de-alcaldia-2-2011-mdp#text",
+ "quoted_words": "los los",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3584000/D2011-2.pdf.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a7yyqaf",
+ "proof_ids": []
+}

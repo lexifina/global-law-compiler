@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:891aa433e82c37725e86df19cce521ce",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2023/acuerdo-de-concejo-088-2023-mps",
+ "act_title": "Acuerdo de Concejo N.° 088-2023/MPS",
+ "provision": "acts/acuerdo-de-concejo/2023/acuerdo-de-concejo-088-2023-mps#text",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/4834001/ACUERDO%20DE%20CONCEJO%20N%C2%B0%20088-2023-MPS.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pr2me61",
+ "proof_ids": []
+}

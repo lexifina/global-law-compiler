@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18103b3e3bb4faa7341e18536a41",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2015/72",
+ "act_title": "Nařízení vlády o podmínkách poskytování plateb pro oblasti s přírodními nebo jinými zvláštními omezeními",
+ "provision": "sb/2015/72#par:4",
+ "quoted_words": "(2) Seznam nezemědělských činností podle čl. 9 odst. 2 nařízení Evropského parlamentu a Rady (EU) č. 1307/2013 je uveden v příloze č. 2 k tomuto nařízení.",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2015/72",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dygzzd6",
+ "proof_ids": []
+}

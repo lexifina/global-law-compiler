@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5fa6ccba6e2263b858b5048d8d0d",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2010/sv007-18651",
+ "act_title": "Правилник за сметковниот план, содржината на одделните сметки во сметковниот план на отворените фондови, како и формата и содржината на финансиските извештаи на отворените фондови",
+ "provision": "pravilnik/2010/sv007-18651#art:39",
+ "quoted_words": "На сметката 622 - Нереализирани загуби од краткорочни должнички хартии од вредност котирани на берза во земјата, се евидентираат намалувањата на објективната вредност кај краткорочните должнички хартии хартии од вредност котирани на берза во земјата и кои сеуште не се продадени.",
+ "reason": "'хартии хартии': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=18651",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0dpzf0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b98a1f0c86779161862dca2467b5",
+ "country": "sk",
+ "kind": "Repeated word",
+ "act": "local/zilina/2003/1/text",
+ "act_title": "Všeobecne záväzné nariadenie č. 1 / 2003 (zrušené) o pravidlách hospodárenie s rozpočtovými prostriedkami mesta Žiliny a hospodárenia rozpočtových a príspevkových organizácií mesta",
+ "provision": "local/zilina/2003/1/text#par:2",
+ "quoted_words": ". Obsahuje príjmy a výdavky, v ktorých sú vyjadrené finančné vzťahy k právnickým a fyzickým osobám pôsobiacim na území mesta ako aj k občanom žijúcim na na území mesta a ktoré vyplývajú pre mesto zo všeobecne záväzných právnych predpisov, všeobecne záväzných nariadení mesta, alebo vyplývajú z uzatvo",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sk",
+ "provision_key": "p:021mymma9",
+ "proof_ids": []
+}

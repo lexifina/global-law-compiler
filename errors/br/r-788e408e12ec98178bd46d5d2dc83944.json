@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:788e408e12ec98178bd46d5d2dc83944",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2026/1.273",
+ "act_title": "LEI N. 1.273/2026 - AUTORIZA PARCLEMAENTO JUNTO AO INSS",
+ "provision": "acts/lei/2026/1.273#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f93a5030-ad3e-463d-ab26-4637102c9080/resource/2bc528d5-0f86-4b13-a4fe-3511aff50739/download/cigadados_publicacoes_2026_05_22_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0084qcsa5",
+ "proof_ids": []
+}

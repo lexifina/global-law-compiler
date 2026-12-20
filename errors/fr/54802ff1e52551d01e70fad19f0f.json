@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "54802ff1e52551d01e70fad19f0f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/02/arrete-2012-12-10-016748",
+ "act_title": "Arrêté du 10 décembre 2012 portant ouverture des concours interne, externe et troisième concours d'assistant territorial de conservation du patrimoine et des bibliothèques",
+ "provision": "2013/02/arrete-2012-12-10-016748#text",
+ "quoted_words": "Les dossiers de candidature pourront être retirés du mardi 30 avril au mercredi 13 juin 2013 inclus à l'adresse suivante : centre de gestion de la fonction publique territoriale du Var, Les Cyclades, 1766, chemin de la Planquette, BP 90130, 83957 La Garde, ou par courrier du mardi 30 avril au mercre",
+ "reason": "'mercredi 13 juin 2013': 2013-06-13 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvvkv07",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2b4ad0a1383f90b3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

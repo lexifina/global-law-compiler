@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e41df89e8a7d08395bb1a172a3c6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2005/BOE-A-2005-18264",
+ "act_title": "Real Decreto 1261/2005, de 21 de octubre, por el que se aprueba el Reglamento de protección de obtenciones vegetales.",
+ "provision": "estatal/real-decreto/2005/BOE-A-2005-18264#art:68",
+ "quoted_words": "1. Las denominaciones de las variedades deberán cumplir las disposiciones contenidas en el Reglamento (CE) n.º 930/2000, de la Comisión, de 4 de mayo de 2000, por el que se establecen disposiciones de aplicación referentes a la adecuación de las denominaciones de las variedades de las especies de pl",
+ "reason": "cites Reglamento (CE) n.º 930/2000, which is repealed since 2009-08-11 (replaced by CELEX 32009R0637)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-18264",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqmat9d",
+ "proof_ids": []
+}

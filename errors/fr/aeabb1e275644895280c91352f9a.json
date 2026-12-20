@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aeabb1e275644895280c91352f9a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-04-583957",
+ "act_title": "Arrêté du 4 mai 2009 relatif à la réception nationale par type de petite série des véhicules à moteur concernant les parasites radioélectriques (compatibilité électromagnétique)",
+ "provision": "textes/arrete/2009/arrete-2009-05-04-583957#art:1",
+ "quoted_words": "s séries, telle que définie à l' article 23 de la directive 2007/46/CE susvisée ou à la réception individuelle telle que définie à l'article 24 de la directive 2007/46/CE susvisée, des véhicules des catégories internationales M, N ou O en ce qui concerne leur compatibilité électromagnétique.",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mjbp4fb",
+ "proof_ids": []
+}

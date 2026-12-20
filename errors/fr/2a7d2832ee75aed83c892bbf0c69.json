@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2a7d2832ee75aed83c892bbf0c69",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/10/arrete-2022-10-28-503787",
+ "act_title": "Arrêté du 28 octobre 2022 portant ouverture du concours national de praticien hospitalier des établissements publics de santé (session 2022)",
+ "provision": "2022/10/arrete-2022-10-28-503787#text",
+ "quoted_words": "La période d'inscription au concours est fixée du mardi 2 novembre 2022 au vendredi 25 novembre 2022 inclus (au plus tard à minuit, heure de Paris).",
+ "reason": "'mardi 2 novembre 2022': 2022-11-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m3fa08e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_87ba01d5cd3caca0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

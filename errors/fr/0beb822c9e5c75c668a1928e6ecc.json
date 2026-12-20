@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0beb822c9e5c75c668a1928e6ecc",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625592",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des véhicules à moteur et de leurs remorques en ce qui concerne l'installation des dispositifs d'éclairage et de signalisation lumineuse",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625592#art:5",
+ "quoted_words": "- à partir du 10 juillet 2011, si les exigences de la directive 76/756/CEE telle que modifiée en dernier lieu par la directive 2007/35/CE ne sont pas respectées.",
+ "reason": "cites directive 76/756/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mx8cf79",
+ "proof_ids": []
+}

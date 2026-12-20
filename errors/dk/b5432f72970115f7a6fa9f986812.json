@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5432f72970115f7a6fa9f986812",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2002/227",
+ "act_title": "Lov om tjenester i informationssamfundet, herunder visse aspekter af elektronisk handel",
+ "provision": "lov/2002/227#par:2",
+ "quoted_words": "7) Lovreguleret erhverv: Ethvert erhverv som omhandlet i artikel 1, litra d, i direktiv 89/48/EØF om indførelse af en generel ordning for gensidig anerkendelse af eksamensbeviser for erhvervskompetencegivende videregående uddannelser af mindst tre års varighed eller artikel 1, litra f, i direktiv 92",
+ "reason": "cites direktiv 89/48/EØF, which is repealed since 2007-10-19 (replaced by CELEX 32005L0036)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2002/227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fcpqw32",
+ "proof_ids": []
+}

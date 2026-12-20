@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b11875942eb658b1a574b56731ea",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "riigikogu/seadused/2008/11-275-se",
+ "act_title": "MAAELU JA PÕLLUMAJANDUSTURU KORRALDAMISE SEADUS",
+ "provision": "riigikogu/seadused/2008/11-275-se#par:10",
+ "quoted_words": "(1) Grupierandiga hõlmatud riigiabiks käesoleva seaduse tähenduses loetakse nõukogu määruse (EÜ) nr 994/98, milles käsitletakse Euroopa Ühenduse asutamislepingu artiklite 92 ja 93 kohaldamist teatavate horisontaalse riigiabi liikide suhtes (EÜT L 142, 14.05.1998, lk 1–4), artiklis 1 nimetatud abi, m",
+ "reason": "cites määruse (EÜ) nr 994/98, which is repealed since 2015-10-13 (replaced by CELEX 32015R1588)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gn8zwd5",
+ "proof_ids": []
+}

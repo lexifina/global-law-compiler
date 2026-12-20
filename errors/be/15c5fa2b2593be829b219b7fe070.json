@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15c5fa2b2593be829b219b7fe070",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/french-community/1982/1982001159",
+ "act_title": "12 JUILLET 1982. - Arrêté de l'Exécutif relatif aux primes accordées en vue de la création ou de la modernisation dans les bâtiments existants, de gîtes ruraux, de gîtes à la ferme, de meublés de tourisme et de chambres d'hôte. -",
+ "provision": "arrete/french-community/1982/1982001159#art:3",
+ "quoted_words": "Le montant total des primes accordées pour un gîte rural, un gîte à la ferme et un meublé de tourisme ne peut dépasser 300 000 francs par période de dix ans, même s'il y a changement de propriétaire.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2005-01-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1982001159&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004cvn9cf",
+ "proof_ids": []
+}

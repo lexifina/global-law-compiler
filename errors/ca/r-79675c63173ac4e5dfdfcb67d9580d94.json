@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:79675c63173ac4e5dfdfcb67d9580d94",
+ "country": "ca",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2012/law-2012-cqlr-c-a-25-r-13-1f016755",
+ "act_title": "Regulation respecting the payment of income compensation entitlement in a single amount",
+ "provision": "acts/regulation/2012/law-2012-cqlr-c-a-25-r-13-1f016755#text",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahg1ta6",
+ "proof_ids": []
+}

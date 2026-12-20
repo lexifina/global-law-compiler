@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9bd5ac1d1b3a1a92b8292c997af",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2005/ured3822",
+ "act_title": "Uredba o omejevalnih ukrepih proti Mjanmaru (Burmi)",
+ "provision": "acts/uredba/2005/ured3822#art:4",
+ "quoted_words": "(2) Fizične osebe iz prejšnjega odstavka tega člena so navedene v prilogi I k Skupnemu stališču 2006/318/SZVP z vsemi spremembami.",
+ "reason": "cites 2006/318/SZVP, which is repealed since 2008-09-30 (replaced by CELEX 32007R1234)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED3822",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021jtgc18",
+ "proof_ids": []
+}

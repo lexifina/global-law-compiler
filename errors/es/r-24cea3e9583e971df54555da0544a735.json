@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24cea3e9583e971df54555da0544a735",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2010/BOE-A-2010-8228",
+ "act_title": "Real Decreto-ley 8/2010, de 20 de mayo, por el que se adoptan medidas extraordinarias para la reducción del déficit público.",
+ "provision": "estatal/real-decreto-ley/2010/BOE-A-2010-8228#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-8228",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrvsq99",
+ "proof_ids": []
+}

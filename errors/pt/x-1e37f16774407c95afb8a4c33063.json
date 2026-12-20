@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:1e37f16774407c95afb8a4c33063",
+ "country": "pt",
+ "kind": "Gaps in coverage",
+ "act": "legislacao/decreto-lei/2006/235",
+ "act_title": "Decreto-Lei n.º 235/2006",
+ "provision": "legislacao/decreto-lei/2006/235#art:17",
+ "quoted_words": "menos de 100000 habitantes são farmácias da zona todas as farmácias situadas no município.\n2 - Nos municípios com mais de 100000 habitantes",
+ "reason": "Do neighboring bands leave any feasible case unallocated? Is there another rule that covers it?",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2006-545461",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ywxj295",
+ "proof_ids": []
+}

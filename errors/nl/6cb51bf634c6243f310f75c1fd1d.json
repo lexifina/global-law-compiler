@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6cb51bf634c6243f310f75c1fd1d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2014/210",
+ "act_title": "Besluit houders van dieren",
+ "provision": "amvb/2014/210#art:3-25",
+ "quoted_words": "identificatiedocument: identificatiedocument als bedoeld in artikel 3, onderdeel f, van verordening (EU) nr. 576/2013.",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035217",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvkmd72",
+ "proof_ids": []
+}

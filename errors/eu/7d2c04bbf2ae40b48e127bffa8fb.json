@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d2c04bbf2ae40b48e127bffa8fb",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "acts/32022D1842",
+ "act_title": "Council Decision (EU) 2022/1842 of 20 September 2022 on the position to be taken on behalf of the European Union within the Ministerial Council of the Energy Community with regard to the incorporation of Regulation (EU) 2022/1032 of the European Parliament and of the Council on gas storage into the",
+ "provision": "acts/32022D1842#art:2",
+ "quoted_words": "Having regard to the the Energy Community Treaty, and in particular Articles 79, 24 and 25 thereof,",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://publications.europa.eu/resource/cellar/3192525e-42b5-11ed-92ed-01aa75ed71a1.0006.03/DOC_1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hye3y98",
+ "proof_ids": []
+}

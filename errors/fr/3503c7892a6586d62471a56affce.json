@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "3503c7892a6586d62471a56affce",
+ "country": "fr",
+ "kind": "List numbering",
+ "act": "textes/arrete/2015/arrete-2015-09-23-268139",
+ "act_title": "Arrêté du 23 septembre 2015 fixant les règles d'organisation générale, la nature des épreuves et la composition du jury du concours réservé pour l'accès au corps des maîtres-assistants des écoles nationales supérieures d'architecture",
+ "provision": "textes/arrete/2015/arrete-2015-09-23-268139#art:4",
+ "quoted_words": "3. Une note de cinq pages dactylographiées maximum développant les réflexions et les orientations du candidat sur l'enseignement de sa discipline ;",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n245878",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_023a5d710623efd1",
+  "pf-a8adc65b198a#par_repeat_229688a0c591",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

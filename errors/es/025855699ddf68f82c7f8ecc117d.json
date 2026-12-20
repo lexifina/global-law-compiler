@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "025855699ddf68f82c7f8ecc117d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2013/BOE-A-2013-9969",
+ "act_title": "Orden PRE/1717/2013, de 23 de septiembre, por la que se regula la autoliquidación de la tasa por controles oficiales de las importaciones de determinados piensos y alimentos de origen no animal.",
+ "provision": "estatal/orden/2013/BOE-A-2013-9969#ai:2",
+ "quoted_words": "Ámbito territorial: Todo el territorio español, excepto las Ciudades Autónomas de Ceuta y Melilla, donde no es de aplicación el Reglamento (CE) n.° 669/2009, de la Comisión Europea, de 24 de julio de 2009.",
+ "reason": "cites Reglamento (CE) n.° 669/2009, which is repealed since 2019-12-13 (replaced by CELEX 32019R1793)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-9969",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hskhdd3",
+ "proof_ids": []
+}

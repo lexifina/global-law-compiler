@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d1a5304d68b991b9e5b0c650372",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-1192",
+ "act_title": "Real Decreto 43/2021, de 26 de enero, por el que se desarrolla el Real Decreto-ley 12/2018, de 7 de septiembre, de seguridad de las redes y sistemas de información.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-1192#art:1-2",
+ "quoted_words": "ón a los proveedores de servicios digitales en tanto que no se regule de modo diferente en los actos de ejecución previstos en el artículo 16.9 de la Directiva (UE) 2016/1148 del Parlamento Europeo y del Consejo, de 6 de julio de 2016, relativa a las medidas destinadas a garantizar un elevado nivel",
+ "reason": "cites Directiva (UE) 2016/1148, which is repealed since 2024-10-17 (replaced by CELEX 32022L2555)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-1192",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvbjp4d",
+ "proof_ids": []
+}

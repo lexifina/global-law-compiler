@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ba88cb5df20945611d96ea0180c1da75",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2013/decreto-2013-178",
+ "act_title": "Decreto 178/2013 (Boletín Oficial 681)",
+ "provision": "acts/decretos/2013/decreto-2013-178#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_681.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05fzxp0dc",
+ "proof_ids": []
+}

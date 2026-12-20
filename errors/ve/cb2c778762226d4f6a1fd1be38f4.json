@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb2c778762226d4f6a1fd1be38f4",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "leyes/2011/39741-ley-organica-de-deporte-actividad-fisica-y-educacion-fisica",
+ "act_title": "Ley Orgánica de Deporte, Actividad Física y Educación Física",
+ "provision": "leyes/2011/39741-ley-organica-de-deporte-actividad-fisica-y-educacion-fisica#art:17",
+ "quoted_words": "entrenadores, entrenadoras, jueces, juezas, árbitros o árbitras que ejerzan el voto activo en Tepresentación de algunos de estos colectivos, gozarán de de estabilidad en el ejercicio de sus funciones y en su puesto de trabajo, hasta transcurrido un año después de la realización del proceso eleccion",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.asambleanacional.gob.ve/storage/documentos/leyes/ley-organi-20220117135304.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028dh99b8",
+ "proof_ids": []
+}

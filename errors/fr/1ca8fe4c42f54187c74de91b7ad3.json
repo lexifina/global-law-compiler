@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ca8fe4c42f54187c74de91b7ad3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2005/decret-2005-967",
+ "act_title": "Décret n°2005-967 du 9 août 2005 relatif à la répartition de l'enveloppe de flexibilité nationale octroyée au titre des bovins pour la campagne 2005",
+ "provision": "textes/decret/2005/decret-2005-967#art:2",
+ "quoted_words": "Un paiement supplémentaire à la prime à l'abattage telle que définie à l'article 130 du règlement (CE) n° 1782/2003 susvisé est octroyé pour les femelles d'au moins huit mois à la date de l'abattage ou de l'exportation, abattues dans l'Union européenne ou exportées vers un pays tiers, quelle que soi",
+ "reason": "cites règlement (CE) n° 1782/2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nds5805",
+ "proof_ids": []
+}

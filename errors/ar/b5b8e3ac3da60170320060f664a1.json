@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5b8e3ac3da60170320060f664a1",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/enacom-resolucion-2018-r83409",
+ "act_title": "Resolución 5044 ENACOM/18",
+ "provision": "acts/resolucion/2018/enacom-resolucion-2018-r83409#pre",
+ "quoted_words": "de de que se trata, en la localidad de MBURUCUYÁ, provincia de CORRIENTES, estableció los",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2018/res5044.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027wt41a",
+ "proof_ids": []
+}

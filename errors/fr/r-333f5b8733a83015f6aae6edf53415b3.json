@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:333f5b8733a83015f6aae6edf53415b3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/57240_PLU_20260302",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Freyming-Merlebach",
+ "provision": "acts/reglement/2026/57240_PLU_20260302#chap:vi",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57240/1c6fe8865f1fe4ec88fcf3a3e68086cf/57240_reglement_20251208.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v8wde2",
+ "proof_ids": []
+}

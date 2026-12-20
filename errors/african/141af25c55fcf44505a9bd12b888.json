@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "141af25c55fcf44505a9bd12b888",
+ "country": "african",
+ "kind": "Repeated word",
+ "act": "acts/psc-pscprcomm-cclv",
+ "act_title": "Communique",
+ "provision": "acts/psc-pscprcomm-cclv#text",
+ "quoted_words": "strengthening of of the capacity of the CAR defense and security forces and, more generally, to",
+ "reason": "'of of': the word is printed twice",
+ "official_url": "https://archives.au.int/bitstream/handle/123456789/2397/2010_255_COMM_C1E.pdf?sequence=1&isAllowed=y",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:0005qe389",
+ "proof_ids": []
+}

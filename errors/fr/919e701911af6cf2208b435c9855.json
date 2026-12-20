@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "919e701911af6cf2208b435c9855",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1911/decret-1911-05-03-328769",
+ "act_title": "Décret du 3 mai 1911 portant organisation du corps militaire des marins-pompiers",
+ "provision": "textes/decret/1911/decret-1911-05-03-328769#art:8",
+ "quoted_words": "uxiliaires qui ont terminé leur premier lien au service, puis parmi les pompiers du régiment des sapers-pompiers de Paris âgés de moins de trente ans (soit par voie de changement de corps, soit pour ceux qui auraient terminé leur lien avec le département de la guerre, par voie d'engagement, et, à dé",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzqctee",
+ "proof_ids": []
+}

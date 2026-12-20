@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a36581c0e6d36fc0b4a82f4731af",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/53247",
+ "act_title": "DECRETO Nº 53.247, DE 22 DE JULHO DE 2022.",
+ "provision": "acts/decreto/2022/53247#art:1",
+ "quoted_words": "ina-se à implantação de Ramal condominial (fundo de lote) R 5-3 da bacia A, do sistema de Esgotamento Sanitário do Município de Sanharó e encontra-se descrita descrita em planta integrante do projeto técnico específico, arquivada na Companhia Pernambucana de Saneamento – COMPESA.",
+ "reason": "'descrita descrita': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=67003&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008epnv4b",
+ "proof_ids": []
+}

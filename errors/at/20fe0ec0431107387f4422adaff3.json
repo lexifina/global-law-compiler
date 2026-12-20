@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "20fe0ec0431107387f4422adaff3",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:6b",
+ "quoted_words": "§ 6b. Die in Anhang III der Verordnung (EU) Nr. 517/2014 angeführten Erzeugnisse dürfen nicht angeboten oder verkauft werden, wenn durch den Anbieter oder Verkäufer nicht nachgewiesen werden kann, dass sie vor dem jeweils festgelegten Datum des Verbots erstmals in Verkehr gebracht worden sind.",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmte91",
+ "proof_ids": []
+}

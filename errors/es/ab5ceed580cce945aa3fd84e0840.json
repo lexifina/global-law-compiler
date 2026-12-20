@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab5ceed580cce945aa3fd84e0840",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-1396",
+ "act_title": "Real Decreto 66/2010, de 29 de enero, sobre la aplicación en el año 2010 y 2011 de los pagos directos a la agricultura y a la ganadería.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-1396#pr",
+ "quoted_words": "iente corrector, España puede conceder una ayuda nacional, parte de la cual es conveniente que se realice con cargo a los presupuestos del Ministerio de de Medio Ambiente y Medio Rural y Marino. Por su parte, las comunidades autónomas podrán conceder una ayuda con cargo a sus presupuestos. No obstan",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1396",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrpcf40",
+ "proof_ids": []
+}

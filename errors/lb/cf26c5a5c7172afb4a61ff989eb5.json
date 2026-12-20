@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf26c5a5c7172afb4a61ff989eb5",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1999/12/1821",
+ "act_title": "نقل اعتماد من احتياطي الموازنة الى موازنة وزارة المالية مديرية المالية العامة لعام 1999",
+ "provision": "المراسيم/1999/12/1821#art:1",
+ "quoted_words": "الفقرة 1 ـ فوائد على القروض الداخلية النبذة 9 ـ فوائد على قروض داخلية أخرى (دعم فوائد القروض الإنمائية: زراعية ـ سياحية ـ صناعية). /15000000000/ل.ل. (فقط خمسة عشر مليار ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=201336&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h108q9c",
+ "proof_ids": []
+}

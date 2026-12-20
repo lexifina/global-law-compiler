@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3329a373168bc669d41a5b4ab49c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2007/23",
+ "act_title": "Disciplina in materia di istituzioni pubbliche di assistenza e beneficenza operanti nel Molise.",
+ "provision": "acts/legge-regionale/2007/23#art:7",
+ "quoted_words": "di trasparenza dell'azione amministrativa. Le ASP possono assumere in proprio iniziative di liberalita' e di solidarieta' locale e di internazionale (cooperazione e sviluppo senza nessuna autorizzazione regionale. 10. Alle ASP si applica quanto previsto dall'art. 4, comma 7, del decreto legislativo",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2007/11/24/007R0591/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqbj16b",
+ "proof_ids": []
+}

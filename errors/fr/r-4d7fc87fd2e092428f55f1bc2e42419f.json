@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4d7fc87fd2e092428f55f1bc2e42419f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/33274_PLU_20261119",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Martillac",
+ "provision": "acts/reglement/2026/33274_PLU_20261119#art:1au~6",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33274/2487d679f322000d7409fca82cd95a9d/33274_reglement_20261119.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz8gk86",
+ "proof_ids": []
+}

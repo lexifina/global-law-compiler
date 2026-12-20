@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "264dd98cc43c1769da242fb11ba5",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2002/18",
+ "act_title": "Istituzione, organizzazione e funzionamento del comitato regionale per le comunicazioni (Co.Re.Com.).",
+ "provision": "acts/legge-regionale/2002/18#art:14",
+ "quoted_words": "2) monitoraggio delle trasmissioni radiotelevisive, di cui all'Art. 1, comma 6 lettera lettera b), n. 13;",
+ "reason": "'lettera lettera': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/01/25/002R0624/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq9kt02",
+ "proof_ids": []
+}

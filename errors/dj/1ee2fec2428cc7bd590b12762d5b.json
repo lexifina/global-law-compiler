@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1ee2fec2428cc7bd590b12762d5b",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1950/463-date-douverture-de-la-session-ordinaire-du-conse",
+ "act_title": "Arrêté n° 463 fixant la date d’ouverture de la session ordinaire du Conseil représentatif.",
+ "provision": "arretes/1950/463-date-douverture-de-la-session-ordinaire-du-conse#art:1",
+ "quoted_words": "— La première session du Conseil représentatif de la Côte française des Somalis et dépendances s’ouvrira le vendredi 23 avril 1950 à 8 h. 30 dans la grande salle -de l’Ecole professionnelle (nouveau bâtiment).",
+ "reason": "'vendredi 23 avril 1950': 1950-04-23 is not a vendredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-463-fixant-la-date-douverture-de-la-session-ordinaire-du-conseil-representatif/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8q292d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f735258aa4ce6d7c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f308a6b1464e42f22079a4ac1468",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/04/arrete-2021-03-26-360147",
+ "act_title": "Arrêté du 26 mars 2021 portant homologation des prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer",
+ "provision": "2021/04/arrete-2021-03-26-360147#art:1",
+ "quoted_words": "prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer, annexée au présent arrêté, entre en vigueur le lundi 1er mai 2021. La liste des prix est consultable sur le site internet de la direction générale des douanes et droits indirectes dans la rubrique",
+ "reason": "'lundi 1er mai 2021': 2021-05-01 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7xzj4e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7fd9d3bc54e6a656",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

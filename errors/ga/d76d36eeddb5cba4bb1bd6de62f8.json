@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d76d36eeddb5cba4bb1bd6de62f8",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/2010/07/0474-pr-completant-le-decret-n-0256-pr-du-25-juin-2010",
+ "act_title": "Décret N° 0474/PR du 05/07/2010 complétant le décret n°0256/PR du 25 juin 2010 portant ouverture et clôture d'une session extraordinaire du Parlement",
+ "provision": "decrets/2010/07/0474-pr-completant-le-decret-n-0256-pr-du-25-juin-2010#art:3",
+ "quoted_words": "La session extraordinaire du Parlement sera close le mercredi 20 juillet 2010.",
+ "reason": "'mercredi 20 juillet 2010': 2010-07-20 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nrb6x08",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_84630db69cfbdfd5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

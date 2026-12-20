@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "407cf8a95051be31659762290546",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "riigikogu/seadused/2008/11-275-se",
+ "act_title": "MAAELU JA PÕLLUMAJANDUSTURU KORRALDAMISE SEADUS",
+ "provision": "riigikogu/seadused/2008/11-275-se#par:20",
+ "quoted_words": "(2) Põllumajandusliku vähese tähtsusega abi andja jälgib, et ta uue vähese tähtsusega abi andmisel ei ületaks komisjoni määruses (EÜ) nr 1535/2007 põllumajandustootja kohta sätestatud abi ülemmäära.",
+ "reason": "cites määruses (EÜ) nr 1535/2007, which is expired since 2013-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gn90748",
+ "proof_ids": []
+}

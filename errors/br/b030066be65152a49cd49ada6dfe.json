@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b030066be65152a49cd49ada6dfe",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/3958",
+ "act_title": "DECRETO N. 3958/2018",
+ "provision": "acts/decreto/2018/3958#art:6",
+ "quoted_words": "g) 04 (cinco) sanduicheiras;",
+ "reason": "'04 (cinco)': the words say 5, the figures 4",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3b0ec9c-c35c-4ca4-b058-d253f41c2fc6/resource/73e287c6-af49-454f-b32a-0f365821a3b1/download/cigadados_publicacoes_2018_12_11.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009hyjzbc",
+ "proof_ids": []
+}

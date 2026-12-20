@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6fc7de9a712708732440728a907d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/10/arrete-2008-10-03-672631",
+ "act_title": "Arrêté du 3 octobre 2008 autorisant au titre de l'année 2009 l'ouverture et fixant la date des épreuves écrites des concours pour le recrutement de contrôleurs des transports terrestres",
+ "provision": "2008/10/arrete-2008-10-03-672631#text",
+ "quoted_words": "2. La période d'inscription débutera le lundi 1er décembre 2008 et se clôturera le lundi 2 janvier 2009.",
+ "reason": "'lundi 2 janvier 2009': 2009-01-02 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mbt4k78",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4c54cab2c87f845f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

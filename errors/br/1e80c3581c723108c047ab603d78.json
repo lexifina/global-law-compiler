@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e80c3581c723108c047ab603d78",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/005",
+ "act_title": "DECRETO Nº 005/2019 - ESTABELECE HORÁRIO DE ATENDIMENTO NOS SERVIÇOS DE AGUAGEM DE RUA NO MUNICÍPIO DE BENEDITO NOVO E DÁ OUTRAS PROVIDÊNCIAS",
+ "provision": "acts/decreto/2019/005#art:2",
+ "quoted_words": "Art. 2º - Igualmente fica atribuída a carga horária de 40 (vinte) quarenta horas semanais dos servidores que desempenham suas funções no servido de aguagem de rua mencionado o Art. 1º deste Decreto.",
+ "reason": "'40 (vinte)': the words say 20, the figures 40",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9a761aec-cf19-4072-8c83-bfdeefb859fd/resource/cf49b204-aa8d-437c-9b74-daf92196a022/download/cigadados_publicacoes_2019_02_12.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006ecbk28",
+ "proof_ids": []
+}

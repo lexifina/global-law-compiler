@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50fe1ad1de5d7c77eb466fec92e9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/statuto/2004/bur-2004-189161",
+ "act_title": "Statuto comunale approvato con provvedimento consiliare n. 10 dell'8 Aprile 2004",
+ "provision": "acts/statuto/2004/bur-2004-189161#art:15",
+ "quoted_words": "vità del Consiglio si svolge in sessioni ordinarie e straordinarie. Sono sessioni ordinarie quelle convocate per l'esame e l'approvazione dei bilanci (preventivo e consuntivo, dei piani e di ricognizione sullo stato di attuazione dei programmi previsti dall'art. 193 dei DIgs. 18.08.2000 n. 267.\n\n7.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioAttoEntiVari.aspx?id=189161",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bsgg966",
+ "proof_ids": []
+}

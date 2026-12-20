@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a15ce85acf50de1ca7fcd90a9bc1",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- k) entgegen den Bestimmungen des Art. 14 der Verordnung (EU) Nr. 517/2014 Kälteanlagen, Klimaanlagen und Wärmepumpen, die mit teilfluorierten Kohlenwasserstoffen befüllt sind, außerhalb des Rahmens des Quotensystems in Verkehr bringt oder nicht der Pflicht zur Erstellung, Vorlage und Aufbewahrun",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

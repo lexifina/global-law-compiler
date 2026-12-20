@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7d9f23a27ada9999d7a520aa8f7",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2012/03/7681",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة المالية - مديرية الماليه العامة لعام 2012 على أساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2012/03/7681#art:1",
+ "quoted_words": "ت الطارئة والاستثنائية الفقرة 1 - احتياطي لنفقات طارئة النبذة 1 - احتياطي لتغذية مختلف بنود الموازنة /3.000.000.000/ل.ل فقط ثلاثة مليارات ليرة لبنانية) الى: الباب 8 - وزارة المالية الفصل 2 - مديرية المالية العامة الوظيفة 113 - الادارة المالية وادارة الخدمات الاحصائية البند 12 - خدمات استهلاكية الفقر",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=231287&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h3x5r7d",
+ "proof_ids": []
+}

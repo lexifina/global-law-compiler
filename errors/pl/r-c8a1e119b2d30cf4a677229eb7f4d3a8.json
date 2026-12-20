@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c8a1e119b2d30cf4a677229eb7f4d3a8",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1939/351",
+ "act_title": "Ustawa z dnia 20 czerwca 1939 r. o dodatkowych kredytach na rok 1939/40.",
+ "provision": "ustawa/1939/351#art:3",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1939/351",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0k8tad",
+ "proof_ids": []
+}

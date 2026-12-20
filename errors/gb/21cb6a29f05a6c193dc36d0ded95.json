@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "21cb6a29f05a6c193dc36d0ded95",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/nisr/2026/102",
+ "act_title": "The Road Races (Loughgall Stages Rally) Order (Northern Ireland) 2026",
+ "provision": "acts/nisr/2026/102#text",
+ "quoted_words": "promoter for motor races on Saturday 4th July 2024 during the times specified in the Schedules.",
+ "reason": "'Saturday 4th July 2024': 2024-07-04 is not a Saturday",
+ "official_url": "https://www.legislation.gov.uk/nisr/2026/102/pdfs/nisr_20260102_en.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00nvvb4eb",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7bd1a588e903e19e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:59155bcf4b366ae82023146e637edd31",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/la-union/2020/reglamento-para-el-uso-de-estacionamientos-autorizados-de-la",
+ "act_title": "Reglamento municipal (2020-06-11)",
+ "provision": "municipal/la-union/2020/reglamento-para-el-uso-de-estacionamientos-autorizados-de-la#art:1",
+ "quoted_words": "martes 21 de marzo del 2020",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=91701&param2=121192&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dmhm1d5",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_be60ffdfc1172985",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

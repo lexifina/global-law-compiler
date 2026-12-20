@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b0cd37b603a9363350f333539df04390",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/515-2025-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 515/2025 - RESUELVE: ARTÍCULO 1°: SANCIONAR A DIRGAS S.A. EN LOS TÉRMINOS DEL CAPÍTULO X “RÉGIMEN DE PENALIDADES” DE LAS REGLAS BÁSICAS DE LA LICENCIA DE DISTRIBUCIÓN APROBADAS POR EL DECRETO N° 2255/92 APLICABLES A LOS SUBDISTRIBUIDORES EN VIRTUD DEL PUNTO 15 DE LA RESOLUCIÓN ENARGAS N° 35/93 CON UNA MULTA DE",
+ "provision": "acts/resolucion/2025/515-2025-t9-r9#text",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=515&Ano=2025&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dfsg43",
+ "proof_ids": []
+}

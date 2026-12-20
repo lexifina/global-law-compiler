@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f010da78e0c7391d16a1ed77aaa3",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/01/11/n1",
+ "act_title": "",
+ "provision": "loi/2008/01/11/n1#art:3",
+ "quoted_words": "(3) Lorsque l’émetteur doit établir des comptes consolidés conformément à la septième directive 83/349/CEE du Conseil du 13 juin 1983 concernant les comptes consolidés, à la directive 86/635/CEE du Conseil du 8 décembre 1986 concernant les comptes annuels et les comptes consolidés des banques et aut",
+ "reason": "cites directive 83/349/CEE, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1ktkc0",
+ "proof_ids": []
+}

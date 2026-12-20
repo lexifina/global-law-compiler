@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ba05a08e0005f6454cac19178bb1",
+ "country": "cr",
+ "kind": "Gaps in coverage",
+ "act": "acuerdos/2002/normas-del-seguro-de-riesgos-del-trabajo",
+ "act_title": "Acuerdo (2002-04-17)",
+ "provision": "acuerdos/2002/normas-del-seguro-de-riesgos-del-trabajo#art:1",
+ "quoted_words": "menos de 50 trabajadores:\nIDP(%) = (Fp1 +Fp2 +Fp3+ Fp4+ Fp5+ Fp6+Fp7+Fp8+Fp9) x 100\n__________________________________________\n150\nc) Empresas de más de 50 trabajadores",
+ "reason": "Do neighboring bands leave any feasible case unallocated? Is there another rule that covers it?",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=71427&param2=86697&param3=1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dfe1hf8",
+ "proof_ids": []
+}

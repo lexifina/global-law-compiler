@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "923c00a48fa62f118a20487c3834",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2021/42911",
+ "act_title": "Decreto Ejecutivo 42911",
+ "provision": "decretos-ejecutivos/2021/42911#art:1",
+ "quoted_words": "El FONATT se financia con la recaudación de US$1,00 en el impuesto de salida del país y corresponde corresponde a la Comisión Técnica Permanente de Gestión de Proyectos, según artículos 61, 62 de la Ley n° 9095, ente desidor, y directríz vinculante, remitir una recomendación técnica a la CONATT para",
+ "reason": "'corresponde corresponde': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=94879&param2=126493&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dnb6cba",
+ "proof_ids": []
+}

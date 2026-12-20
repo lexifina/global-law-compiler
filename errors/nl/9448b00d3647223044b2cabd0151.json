@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9448b00d3647223044b2cabd0151",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25324",
+ "act_title": "Regeling sturing van en toezicht op de Luchtverkeersleiding Nederland",
+ "provision": "ministeriele-regeling/2012/25324#art:1",
+ "quoted_words": "common requirements: uitvoeringsverordening (EU) nr. 1035/2011 van de Commissie tot vaststelling van de gemeenschappelijke eisen voor de verlening van luchtvaartnavigatiediensten en tot wijziging van de Verordeningen (EG) nr. 482/2008 en (EU) nr. 691/2010 (PbEU L271);",
+ "reason": "cites uitvoeringsverordening (EU) nr. 1035/2011, which is repealed since 2020-01-01 (replaced by CELEX 32016R1377, 32017R0373)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032483",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv93va6",
+ "proof_ids": []
+}

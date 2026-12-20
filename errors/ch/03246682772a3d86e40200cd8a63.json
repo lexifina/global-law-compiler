@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03246682772a3d86e40200cd8a63",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "acts/ordinanza/2022/2.11.3",
+ "act_title": "Ordinanza sull'Accademia per pompieri professionisti di lingua italiana del 31 marzo 2022",
+ "provision": "acts/ordinanza/2022/2.11.3#art:31",
+ "quoted_words": "collaboratori della Città di Lugano del 12 novembre 2018 (ROCC e",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.lugano.ch/law/16371933/2-11-3-Ordinanza-sull-Accademia-per-pompieri-professionisti-di-lingua-italiana-del-31-marzo-2022",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:00b4dfy10",
+ "proof_ids": []
+}

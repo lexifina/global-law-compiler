@@ -1,0 +1,22 @@
+{
+ "record": "error",
+ "key": "36e0feab175892522a0e7d5f3a57",
+ "country": "mt",
+ "kind": "Contradictions",
+ "act": "mt/sl/9.22",
+ "act_title": "Reg 13(2) joins items (a)–(d), each worded negatively (\"has not been convicted…\", \"is not a public officer…\"), with \"or\", but",
+ "provision": "sl/9.22#art:13",
+ "quoted_words": "(1) The Minister may appoint an authorised server for the purpose of carrying out duties in or connected with the delivery of summons and, or other judicial acts, which duties shall be carried out in accordance with the conditions listed in the authorisation appointing the authorised server therewith.\n(2) The Minister shall verify that the person who is to be appointed as an authorised server and any person who is employed with the authorised server and who has the effective control of the services to be provided by the person who is to be appointed as the authorised server:\n(a) has not been convicted in Malta or elsewhere of any crime of wilful homicide or of grievous bodily harm or any crime against property aggravated by an amount exceeding two thousand and four hundred (€2,400) or by violence or any crime against public trust or any other serious crime; or\n(b) has not been declared bankrupt or his financial position is precarious or otherwise renders the applicant unsuitable; or\n(c) has not been discharged from the Police or armed forces or the prison services because of any offence or other misbehaviour; or\n(d) is not a public officer other than one who belongs to a grade or category as may be prescribed by the Minister, or a member of the Police, or armed forces, or the prison services; or\n(e) has been convicted in Malta or elsewhere of a crime against the person or against property and the application is made within five years from the commission of the crime.\n(3) No person shall operate, act or offer his services as an authorised server, unless such person is authorised in accordance with the provisions of these regulations. Nor may such person employ, engage or permit the use of the service of a server unless such service is provided by a qualified server. For the purpose of these regulations, \"server\" shall mean an individual whose services are rendered in the provision of authorised server services.\n(4) It shall not be lawful to employ, engage or permit the use of the service of a server unless the server is operating through the authorised server duly authorised in accordance with these regulations.",
+ "reason": "Reg 13(2) joins items (a)–(d), each worded negatively (\"has not been convicted…\", \"is not a public officer…\"), with \"or\", but (e) is worded positively: \"has been convicted … and the application is made within five years\". Read disjunctively, (e) admits a recently convicted violent offender whom (a) is meant to exclude; read cumulatively, a never-convicted applicant can never pass. The Maltese text has the same structure, so Constitution art 74 offers no corrective version.",
+ "official_url": "https://legislation.mt/eli/sl/9.22/eng",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01kczs9b9",
+ "proof_ids": [
+  "pf-704afb06b624",
+  "pf-ab0fcd662d65",
+  "pf-f8e147f66064"
+ ]
+}

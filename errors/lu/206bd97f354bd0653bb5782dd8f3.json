@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "206bd97f354bd0653bb5782dd8f3",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2010/12/17/n9",
+ "act_title": "",
+ "provision": "loi/2010/12/17/n9#art:43",
+ "quoted_words": "Les sociétés qui sont regroupées aux fins de la consolidation des comptes, au sens de la directive 83/349/CEE ou conformément aux règles comptables internationales reconnues, sont considérées comme une seule entité pour le calcul des limites prévues dans le présent article.",
+ "reason": "cites directive 83/349/CEE, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1xakd5",
+ "proof_ids": []
+}

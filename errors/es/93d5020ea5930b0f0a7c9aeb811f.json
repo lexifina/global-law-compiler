@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93d5020ea5930b0f0a7c9aeb811f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-8563",
+ "act_title": "Real Decreto 547/2013, de 19 de julio, por el que se establecen normas básicas en cuanto al establecimiento de circunscripciones económicas y la extensión de normas en el sector de frutas y hortalizas.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-8563#art:10",
+ "quoted_words": "Para el cálculo de la representatividad mencionada en el apartado 3 del artículo 125 septies del Reglamento (CE) n.º 1234/2007, del Consejo, de 22 de octubre de 2007, la cual deberá basarse en el censo establecido en el artículo 9 del presente real decreto, y en virtud de lo dispuesto en dicho prece",
+ "reason": "cites Reglamento (CE) n.º 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8563",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsk2qd0",
+ "proof_ids": []
+}

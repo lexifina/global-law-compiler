@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24451f675ebf49303801adda3b34",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-2842",
+ "act_title": "Decreto 2842/2026",
+ "provision": "acts/decretos/2026/decreto-2026-2842#art:1",
+ "quoted_words": "Del 24/02 al 11/03/2026, por por encontrarse la docente BAKMAN Antonella Nieves – LP 36420 en uso de licencia",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/114510",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001z7av47",
+ "proof_ids": []
+}

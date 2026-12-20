@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0e8df7d282f0b81f5ebe57ef42166ac5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/60141_PLU_20250619",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chantilly",
+ "provision": "acts/reglement/2025/60141_PLU_20250619#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60141/266a1bd30cc4cd393e855c81974183e7/60141_reglement_20250619.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwnnb5c",
+ "proof_ids": []
+}

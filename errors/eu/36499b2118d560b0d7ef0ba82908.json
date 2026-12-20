@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36499b2118d560b0d7ef0ba82908",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "decision/1994/256",
+ "act_title": "94/256/ECSC: Commission Decision of 12 April 1994 concerning aid to be granted by Germany to the steel company EKO Stahl AG, Eisenhüttenstadt (Only the German text is authentic)",
+ "provision": "decision/1994/256#art:1",
+ "quoted_words": "3. The new owner of EKO Stahl shall not receive any supplementary aid support (but social aid under Decision No 3855/91/ECSC in connection with the related closure of its production facilities at Hennigsdorf.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31994D0256",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j1bhc2c",
+ "proof_ids": []
+}

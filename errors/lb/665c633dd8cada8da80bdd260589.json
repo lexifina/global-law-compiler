@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "665c633dd8cada8da80bdd260589",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/2020/6",
+ "act_title": "الموازنة العامة والموازنات الملحقة للعام 2020",
+ "provision": "القوانين/2020/6#art:32",
+ "quoted_words": "2- ينحصر الإنفاق بالرواتب والأجور ومتمماتها وبالإدارة والتشغيل والتطوير الضروري والصيانة اللازمة، وتمنع كل أشكال التوظيف المؤقت والدائم فيها، إلا ما كان بديلا عن التقاعد والصرف من الخدمة).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=285688&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h7arje0",
+ "proof_ids": []
+}

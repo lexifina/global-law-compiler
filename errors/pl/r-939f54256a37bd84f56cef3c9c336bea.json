@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:939f54256a37bd84f56cef3c9c336bea",
+ "country": "pl",
+ "kind": "Numbers and dates",
+ "act": "acts/uchwala/2011/181",
+ "act_title": "Uchwała nr II/13/10 Rady Powiatu Wysokomazowieckiego z dnia 22 grudnia 2010r. w sprawie zwolnienia z opłat osób obowiązanych do ubiegania się o wydanie nowego prawa jazdy oraz nowego dowodu rejestracyjnego pojazdu z powodu zmiany administracyjnej",
+ "provision": "acts/uchwala/2011/181#par:2",
+ "quoted_words": "31 czerwca\n2011",
+ "reason": "invalid date",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2011&book=12&position=181",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01x95x1ff",
+ "proof_ids": []
+}

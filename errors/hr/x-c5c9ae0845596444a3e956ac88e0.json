@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:c5c9ae0845596444a3e956ac88e0",
+ "country": "hr",
+ "kind": "Wrong references",
+ "act": "zakon/2018/2170",
+ "act_title": "Zakon o izmjenama i dopunama Zakona o osiguranju",
+ "provision": "zakon/2018/2170#art:383",
+ "quoted_words": "(EZ) br. 2016/679",
+ "reason": "2016/679: 190/190 European mentions use EU, consistent with 2016 numbering. Held title: Regulation (EU) 2016/679 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/112/2170",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rvb6qa6",
+ "proof_ids": []
+}

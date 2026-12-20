@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa1eada91875ab0691d9a5faf753",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2024/2",
+ "act_title": "Modificazioni della legge provinciale 11 luglio 2018, n. 9 (Attuazione dell'articolo 16 della direttiva 92/43/CEE del Consiglio, del 21 maggio 1992, relativa alla conservazione degli habitat naturali e seminaturali e della flora e della fauna selvatiche: tutela del sistema alpicolturale).",
+ "provision": "acts/legge-provinciale/2024/2#art:1",
+ "quoted_words": "9 (Attuazione dell'art. 16 della direttiva 92/43/CEE del Consiglio,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2024/07/13/24R00151/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0tbx94",
+ "proof_ids": []
+}

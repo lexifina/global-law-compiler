@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e00fc8d19ceac16b3e2b2100f36",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/2003/bfg-2004",
+ "act_title": "",
+ "provision": "bundesgesetze/2003/bfg-2004#art:10",
+ "quoted_words": "ESF-Mittel/Ziel 3) (geb. Post) und Bildungsmaßnahmen der EU (ESF-Mittel-Ziel 3/Nat. Anteil)), sowie für Prozesskosten und außergerichtliche Vergleiche), 1/14038 (für laufenden klinischen Mehraufwand), 1/14048 (für klinischen Mehraufwand und VAMED), 1/14138, 1/14146, 1/14166, 1/14168, 1/14176, 1/1417",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gvgjb3",
+ "proof_ids": []
+}

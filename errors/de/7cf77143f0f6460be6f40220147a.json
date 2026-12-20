@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7cf77143f0f6460be6f40220147a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:8",
+ "quoted_words": "9. ein von der zuständigen Stelle nach der Verordnung (EG) Nr. 2042/2003 der Kommission vom 20. November 2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Pe",
+ "reason": "cites Verordnung (EG) Nr. 2042/2003, which is repealed since 2015-01-05 (replaced by CELEX 32014R1321)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28em35",
+ "proof_ids": []
+}

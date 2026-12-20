@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6a36e8b66d36b039482005dc18de5678",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/35165_PLU_20260312",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Marcillé-Robert",
+ "provision": "acts/reglement/2026/35165_PLU_20260312#doc:2/chap:ii",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_35165/af334d6d443ee485fbd59f7676c10a01/35165_reglement_20260312.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vegba6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29bf6eeb055e46ec47f84133c1e2",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/1994/BOE-A-1994-17900",
+ "act_title": "Orden de 26 de julio de 1994 sobre el régimen, abanderamiento y matriculación de las embarcaciones del servicio marítimo de la Guardia Civil.",
+ "provision": "estatal/orden/1994/BOE-A-1994-17900#fi",
+ "quoted_words": "Excmos. Sres. Ministros de Justicia e Interior, de Defensa y de de Obras Públicas, Transportes y Medio Ambiente.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-17900",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hp01177",
+ "proof_ids": []
+}

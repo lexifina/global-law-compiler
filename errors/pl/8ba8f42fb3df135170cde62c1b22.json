@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8ba8f42fb3df135170cde62c1b22",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2019/110",
+ "act_title": "Uchwała nr II/5/2018 Rady Gminy Łopiennik Górny z dnia 30 listopada 2018 r. w sprawie Statutu Gminy Łopiennik Górny",
+ "provision": "acts/uchwala/2019/110#par:66",
+ "quoted_words": "8) ochrony zdrowia i pomocy społecznej, przeciwdziałania patologiom społecznym,",
+ "reason": "two subdivisions of one list are designated (8)",
+ "official_url": "https://edziennik.lublin.uw.gov.pl/GetActPdf.ashx?year=2019&book=0&position=110",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01svtngb8",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_f5cbadbf34c3cab4",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

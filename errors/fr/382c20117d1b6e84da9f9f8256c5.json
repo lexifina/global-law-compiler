@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "382c20117d1b6e84da9f9f8256c5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/10/arrete-2022-10-06-432215",
+ "act_title": "Arrêté du 6 octobre 2022 autorisant au titre de l'année 2023 l'ouverture des concours externes, des concours internes et des troisièmes concours du certificat d'aptitude au professorat du second degré (CAPES) et du certificat d'aptitude au professorat de l'enseignement technique (CAPET) pour le recrutement de professeurs certifiés",
+ "provision": "2022/10/arrete-2022-10-06-432215#text",
+ "quoted_words": "- troisième concours : du lundi 20 mars au jeudi 31 mars 2023.",
+ "reason": "'jeudi 31 mars 2023': 2023-03-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kcyvsdc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3cac54a2f22d1fca",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

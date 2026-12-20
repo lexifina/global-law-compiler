@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d41228b052e3cf087704ceabc4e",
+ "country": "iq",
+ "kind": "Repeated word",
+ "act": "acts/statute/2004/24-3205",
+ "act_title": "قانون رقم (24) لسنة 2004 قانون سريان نفاذ قانون الأحوال الشخصية رقم (188) لسنة 1959 المعدل في اقليم كوردستان ــ العراق",
+ "provision": "acts/statute/2004/24-3205#art:2",
+ "quoted_words": "يعتبر القانون المذكورفي المادة الأولى بمثابة القانون الخاص باقليم كوردستان ــالعراق في حالة نفاذ قرار مجلس الحكم رقم (137) الصادر في 29/12/2003 أو أي قرار أو أو قانون يؤدي الى الغائة صراحة أو ضمناً.",
+ "reason": "'أو أو': the word is printed twice",
+ "official_url": "https://legislation.krd/law-detail/?id=3205&lang=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "ar",
+ "provision_key": "p:01b9d7684",
+ "proof_ids": []
+}

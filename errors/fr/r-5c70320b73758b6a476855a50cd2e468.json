@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5c70320b73758b6a476855a50cd2e468",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/60119_PLU_20170213",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cambronne-lès-Ribécourt",
+ "provision": "acts/reglement/2017/60119_PLU_20170213#doc:2/chap:2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60119/1e1c40c17eedd88d971e6f34e8e89402/60119_reglement_20170213.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a65k8b1",
+ "proof_ids": []
+}

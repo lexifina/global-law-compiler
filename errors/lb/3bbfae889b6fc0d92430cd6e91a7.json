@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3bbfae889b6fc0d92430cd6e91a7",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1996/10/9477",
+ "act_title": "تحديد تعويض الحضور لرئيس واعضاء مجلس ادارة مصلحة استثمار مرفأ صيدا ومديرها ومفوض الحكومة لديها",
+ "provision": "المراسيم/1996/10/9477#art:1",
+ "quoted_words": "40,000 ل.ل. (اربعون الف ليرة لبنانية للعضو.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=200565&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h0xphca",
+ "proof_ids": []
+}

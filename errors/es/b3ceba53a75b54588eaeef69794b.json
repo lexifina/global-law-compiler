@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3ceba53a75b54588eaeef69794b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-942",
+ "act_title": "Real Decreto 6/2001, de 12 de enero, sobre fomento de la forestación de tierras agrícolas.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-942#art:1",
+ "quoted_words": "eto tiene por objeto establecer un régimen de ayudas para fomentar la forestación de tierras agrícolas, conforme a lo dispuesto en el artículo 31 del Reglamento (CE) 1257/1999, del Consejo, de 17 de mayo, sobre la ayuda al desarrollo rural a cargo del Fondo Europeo de Orientación y de Garantía Agrar",
+ "reason": "cites Reglamento (CE) 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-942",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq073c2",
+ "proof_ids": []
+}

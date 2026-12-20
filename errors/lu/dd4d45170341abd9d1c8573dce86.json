@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd4d45170341abd9d1c8573dce86",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1994/12/08/n2",
+ "act_title": "",
+ "provision": "loi/1994/12/08/n2#art:95",
+ "quoted_words": "3. Le présent article ne s’applique pas aux entreprises d’assurances dont les valeurs mobilières sont admises à la négociation sur un marché au sens de l'article 4, paragraphe (1), point 14, de la directive 2004/39/CE.",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0amh22",
+ "proof_ids": []
+}

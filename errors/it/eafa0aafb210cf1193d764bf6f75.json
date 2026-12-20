@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eafa0aafb210cf1193d764bf6f75",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1996/45",
+ "act_title": "Autorizzazione di maggiore spesa per l'attuazione della legge regionale 26 gennaio 1993, n. 4 (Interventi per la riqualificazione e lo sviluppo dell'area industriale \"Cogne\" di Aosta) e sottoscrizione di quote del capitale sociale di Struttura Valle d'Aosta s.r.l.",
+ "provision": "acts/legge-regionale/1996/45#art:3",
+ "quoted_words": "b) Industria ed energia - Iniziative per lo sviluppo energetico (B 2.4. - lire 700.000.000.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1997/09/20/097R0599/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhrvx1d",
+ "proof_ids": []
+}

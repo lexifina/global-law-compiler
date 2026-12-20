@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf1461ee31ade6ba355348d73999",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-07-29-624079",
+ "act_title": "Arrêté du 29 juillet 1997 relatif à la protection des occupants des véhicules à moteur en cas de collision latérale",
+ "provision": "textes/arrete/1997/arrete-1997-07-29-624079#art:2",
+ "quoted_words": "end par véhicule à moteur tout véhicule appartenant aux catégories internationales M 1 (voitures particulières) et N 1 (camionnettes) définies par la directive 70/156/CEE susvisée et satisfaisant aux conditions énoncées au paragraphe 1 de l'annexe II de la directive 96/27/CE susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcpjrdc",
+ "proof_ids": []
+}

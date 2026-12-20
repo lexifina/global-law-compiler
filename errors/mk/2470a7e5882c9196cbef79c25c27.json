@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2470a7e5882c9196cbef79c25c27",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2016/sv039-40760",
+ "act_title": "Закон за изменување и дополнување на Законот за шумите",
+ "provision": "zakon/2016/sv039-40760#art:7",
+ "quoted_words": "(2) Глоба во износ од 25 до 50 евра во денарска противвредност ќе му се изрече изрече за прекршок на овластеното службено лице од надлежниот јавен орган од кој се побарани доказите, ако не ги достави бараните докази во рокот утврден во членовите 65-в став (4) и 70-а став (9) од овој закон.",
+ "reason": "'изрече изрече': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=40760",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k29y62c",
+ "proof_ids": []
+}

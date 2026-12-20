@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef6e9d9b09f214e684287a615e46",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/c2216bedb9e87a275098",
+ "act_title": "Disposizioni in materia di accertamenti della sicurezza degli impianti di utenza a gas",
+ "provision": "acts/c2216bedb9e87a275098#doc:3/art:9",
+ "quoted_words": "-    in aggiunta all’esito dell’accertamento documentale, per i soli impianti di utenza nuovi (di cui",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/14/040-14",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cq00zbe",
+ "proof_ids": []
+}

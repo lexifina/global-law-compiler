@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "04181382dae96f32f29f82b451f7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1393",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle acque e bevande gassate per l'Alta Italia.",
+ "provision": "normativa/dpr/1960/1393#ccnl:18/marzo:1958/per:i/art:3",
+ "quoted_words": "L'Associazione che richiede l'intervento, ne da' notizia all'Associazione corrispondente a mezzo raccomandata, comunicando gli estremi della vertenza ed il nominativi) della persona da essa prescelta a far parte del Collegio Tecnico.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbeb4ea",
+ "proof_ids": []
+}

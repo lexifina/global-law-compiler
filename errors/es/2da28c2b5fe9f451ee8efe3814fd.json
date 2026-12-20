@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2da28c2b5fe9f451ee8efe3814fd",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-12054",
+ "act_title": "Real Decreto 989/2015, de 30 de octubre, por el que se aprueba el Reglamento de artículos pirotécnicos y cartuchería.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-12054#art:19",
+ "quoted_words": "5. El modelo que habrá de utilizarse para el marcado CE será el dispuesto en la ITC número 7, excepto para los artículos pirotécnicos utilizados en la marina como señales de socorro que disponen de su propio marcado, según lo dispuesto en la Directiva 96/98/CE.",
+ "reason": "cites Directiva 96/98/CE, which is repealed since 2016-09-17 (replaced by CELEX 32014L0090)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12054",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht1dd62",
+ "proof_ids": []
+}

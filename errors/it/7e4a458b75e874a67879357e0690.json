@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e4a458b75e874a67879357e0690",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1956/1547",
+ "act_title": "Soppressione del Consolato di la categoria in Charleroi (Belgio) ed istituzione, nella stessa localita', di un Consolato generale di 1 categoria.",
+ "provision": "normativa/dpr/1956/1547#art:3",
+ "quoted_words": "Il presente decreto ha effetto a (decorrere dalla data della sua pubblicazione nella Gazzetta Ufficiale.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cc97qe3",
+ "proof_ids": []
+}

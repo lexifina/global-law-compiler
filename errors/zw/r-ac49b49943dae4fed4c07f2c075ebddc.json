@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ac49b49943dae4fed4c07f2c075ebddc",
+ "country": "zw",
+ "kind": "Numbers and dates",
+ "act": "subsidiary/2022/132-collective-bargaining-agreement-ferro-alloy-industry-in-zimb",
+ "act_title": "Collective Bargaining Agreement Ferro Alloy Industry in Zimbabwe",
+ "provision": "subsidiary/2022/132-collective-bargaining-agreement-ferro-alloy-industry-in-zimb#pre",
+ "quoted_words": "31ST OF JUNE, 2022",
+ "reason": "invalid date",
+ "official_url": "https://www.veritaszim.net/node/5793",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:028x0yk3c",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_a945a955d7b98200",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

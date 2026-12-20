@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ebbc3e263391f47037d11b3a1595",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/zoning-regulation/2025/barnard-2025-06-17",
+ "act_title": "Unified Zoning and Subdivision Regulations",
+ "provision": "acts/zoning-regulation/2025/barnard-2025-06-17#art:5",
+ "quoted_words": "representations shall be removed within one hundred eight (180) days of cessation of",
+ "reason": "'one hundred eight (180)': the words say 108, the figures 180",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Barnard_Adopted_UnifiedDevelopmentRegulations_June_2025.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274qaa04",
+ "proof_ids": []
+}

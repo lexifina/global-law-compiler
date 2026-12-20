@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "17fcb6613ea70aeb13c20d2ec07c",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "autre/brussels-capital/2006/2006031447",
+ "act_title": "29 août 2006. - Elections communales du 8 octobre 2006. - Numéros d'ordre attribués aux affiliation de listes avec mention de leur sigle",
+ "provision": "autre/brussels-capital/2006/2006031447#text",
+ "quoted_words": "ifiant la loi électorale communale, le Ministre-Président du Gouvernement de la Région de Bruxelles-Capitale porte à la connaissance du public que le lundi 29 août 2006 les propositions indiquées ci-après ont été régulièrement déposées et que les numéros d'ordre suivants seront attribués aux listes",
+ "reason": "'lundi 29 août 2006': 2006-08-29 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2006031447.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004vyhfc9",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_cd7354126b346d09",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

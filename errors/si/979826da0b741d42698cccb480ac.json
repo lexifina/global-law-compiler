@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "979826da0b741d42698cccb480ac",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2010/prav9926",
+ "act_title": "Pravilnik o zaščiti rejnih živali",
+ "provision": "acts/pravilnik/2010/prav9926#art:52",
+ "quoted_words": "(4) V sklopu nadzora, ki se izvaja po Uredbi Evropskega parlamenta in Sveta (ES) št. 854/2004 z dne 29. aprila 2004 o določitvi posebnih predpisov za organizacijo uradnega nadzora proizvodov živalskega izvora, namenjenih za prehrano ljudi (UL L št. 139 z dne 30. 4. 2004, str. 206), zadnjič spremenje",
+ "reason": "cites Uredbi Evropskega parlamenta in Sveta (ES) št. 854/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV9926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021j3v97d",
+ "proof_ids": []
+}

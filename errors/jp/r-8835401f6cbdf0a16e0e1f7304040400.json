@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8835401f6cbdf0a16e0e1f7304040400",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2015/law-2015-c2607-173240-26160781",
+ "act_title": "川北町教育長の勤務時間、休暇等に関する条例",
+ "provision": "acts/ordinance/2015/law-2015-c2607-173240-26160781#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-173240-26160781&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dg1e828",
+ "proof_ids": []
+}

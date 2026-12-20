@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a6e06f4237a043d0f94fbc8dbb45",
+ "country": "cis",
+ "kind": "Punctuation",
+ "act": "acts/cis-ipa-model-hydrometeorology-1997",
+ "act_title": "Модельный закон «О гидрометеорологической деятельности»",
+ "provision": "acts/cis-ipa-model-hydrometeorology-1997#art:24",
+ "quoted_words": "Гидрометеорологическая деятельность в особых условиях (стихийных",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.cawater-info.net/library/rus/048.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "ru",
+ "provision_key": "p:00bjb7fe8",
+ "proof_ids": []
+}

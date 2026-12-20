@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b40f4bab902292a6e9f1197cc52",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2025/45343",
+ "act_title": "Decreto Ejecutivo 45343",
+ "provision": "decretos-ejecutivos/2025/45343#art:1",
+ "quoted_words": "II.- Que la Asociación Administradora del Acueducto y Alcantarillado Rural de San Pedro de Santa Cruz de Guanacaste, cédula jurídica número número tres- cero cero dos- ciento noventa y tres mil novecientos veinte, se inscribió en el Registro de Asociaciones del Registro Público el treinta de mayo de",
+ "reason": "'número número': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107415&param2=151687&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d5zs77e",
+ "proof_ids": []
+}

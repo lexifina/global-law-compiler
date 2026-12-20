@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5f6287de7a3d42777d3d0039c9d3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/05/arrete-2021-05-07-501371",
+ "act_title": "Arrêté du 7 mai 2021 autorisant l'ouverture au titre de l'année 2022 d'un examen professionnel pour l'avancement au grade d'attaché principal au ministère de la justice",
+ "provision": "2021/05/arrete-2021-05-07-501371#text",
+ "quoted_words": "ons seront enregistrées sur le portail intranet du secrétariat général du ministère de la justice et sur le site internet « lajusticerecrute.fr », du lundi 1er juin 2021 à partir de 10 heures jusqu'au vendredi 2 juillet 2021 à 17 heures, heure de Paris, au plus tard. Il est recommandé aux candidats",
+ "reason": "'lundi 1er juin 2021': 2021-06-01 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxez99e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3f86f2f4cf424e15",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

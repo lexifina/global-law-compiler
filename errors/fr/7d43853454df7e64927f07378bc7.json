@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7d43853454df7e64927f07378bc7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/12/arrete-2014-12-23-993000",
+ "act_title": "Arrêté du 23 décembre 2014 autorisant au titre de l'année 2015 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire administratif de classe normale relevant des ministres chargés des affaires sociales",
+ "provision": "2014/12/arrete-2014-12-23-993000#text",
+ "quoted_words": "Les formulaires d'inscription par voie postale devront obligatoirement être transmis à l'adresse ci-dessous, au plus tard le lundi 5 février 2015, à minuit (le cachet de la poste faisant foi) :",
+ "reason": "'lundi 5 février 2015': 2015-02-05 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k83ywc1",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_89c4609e08b0ad51",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

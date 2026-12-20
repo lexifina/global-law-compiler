@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93890b7dce9594c4d44bfbd039d1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2011/225",
+ "act_title": "Besluit toegankelijkheid van het openbaar vervoer",
+ "provision": "amvb/2011/225#art:1",
+ "quoted_words": "h. hulpmiddel: een persoonlijk middel dat in het bijzonder is bestemd voor het zichzelf voortbewegen of door een ander doen voortbewegen van personen met een functiebeperking en de afmetingen van een rolstoel als bedoeld in richtlijn 2001/85/EG niet overschrijdt;",
+ "reason": "cites richtlijn 2001/85/EG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029974",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ntzmwfc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c99c8f56e108f42ddd66534b7e89",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2012/decret-2012-845",
+ "act_title": "Décret n° 2012-845 du 30 juin 2012 relatif aux dispositions générales organisant la prévention, la surveillance et la lutte contre les dangers sanitaires de première et deuxième catégorie",
+ "provision": "textes/decret/2012/decret-2012-845#art:7",
+ "quoted_words": "― les organismes nuisibles listés au 2° mentionnés, à la date de publication du présent décret, dans les annexes de la directive européenne 2000/29/CE du Conseil du 8 mai 2000 susvisée, dans des mesures d'urgence prises par décision de la Commission européenne ou dans la liste d'alerte de l'Organisa",
+ "reason": "cites directive européenne 2000/29/CE, which is repealed since 2022-12-13 (replaced by CELEX 32016R2031)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc7qa92",
+ "proof_ids": []
+}

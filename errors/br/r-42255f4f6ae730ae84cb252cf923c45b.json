@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:42255f4f6ae730ae84cb252cf923c45b",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-municipal/2016/4188",
+ "act_title": "LEI MUNICIPAL Nº 4188",
+ "provision": "acts/lei-municipal/2016/4188#par:2~10",
+ "quoted_words": "2 (dez)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/20d77b16-ca2f-4cd7-8d55-01a0f7064566/resource/cad0b139-43ee-4454-8c74-95acdae378c4/download/cigadados_publicacoes_2016_04_05.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007wa7c9d",
+ "proof_ids": []
+}

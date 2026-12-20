@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c8a988284098458467627d8a6a97",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/527",
+ "act_title": "DECRETO 527/2018",
+ "provision": "acts/decreto/2018/527#pre",
+ "quoted_words": "DECRETO Nº 527/2018 DE 31 DE JUNHO DE 2018.",
+ "reason": "'31 DE JUNHO DE 2018': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/752a870b-78e1-4ebb-b4c5-0f54b96b0fe3/resource/a7ef2d1a-cf2a-46ed-9476-b011cb112b56/download/cigadados_publicacoes_2018_08_07.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008kwvfba",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_fe3a0b6c18b828eb",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

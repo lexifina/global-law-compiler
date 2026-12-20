@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a37631ace1c3530fdeb2bab2145f",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1993/118",
+ "act_title": "Portaria n.º 118/93",
+ "provision": "legislacao/portaria/1993/118#art:22",
+ "quoted_words": "2 - O volume de construção a considerar inclui eventuais pisos e meios pisos em cave e semicave, excepto quando e na parte em que estes forem exclusivamente afectados a estacionamento automóvel ou ou a áreas técnicas.",
+ "reason": "'ou ou': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/118-1993-599767",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zb2y901",
+ "proof_ids": []
+}

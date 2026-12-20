@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "466d9f682617650fd9de0719bdb6",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1951/1829",
+ "act_title": "Nuova regolamentazione per l'esercizio della pesca nel lago di Garda, suoi affluenti e suo emissario.",
+ "provision": "normativa/dpr/1951/1829#art:8",
+ "quoted_words": "Salvo le eccezioni previste nel presente regolamento ed in quello per la pesca fluviale e lacuale, approvato con regio (decreto 22 novembre 1914, n. 1486, e' vietata la pesca dei seguenti animali:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ch0q574",
+ "proof_ids": []
+}

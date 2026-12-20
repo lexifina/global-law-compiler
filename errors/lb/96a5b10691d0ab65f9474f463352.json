@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96a5b10691d0ab65f9474f463352",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2004/08/8828",
+ "act_title": "ممارسة عمل المصارف الاسلامية في لبنان",
+ "provision": "القرارات/2004/08/8828#art:1",
+ "quoted_words": "2 - بالإضافة الى الشروط المذكورة في البند (1) من المقطع «ثانيا) هذا، يجب أن يتضمن عقد الوديعة المتلقاة وفقا لأحكام البند (2) من المقطع «أولا» من هذه المادة، بندا صريحا يشير إلى أن النسبة المقتطعة لتكوين كل من حساب «احتياطي مخاطر الإستثمار» وحساب «احتياطي معدل الأرباح» هي على سبيل التبرع.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=258099&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h679dbe",
+ "proof_ids": []
+}

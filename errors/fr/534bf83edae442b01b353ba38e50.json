@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "534bf83edae442b01b353ba38e50",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-05-18-775963",
+ "act_title": "Arrêté du 18 mai 2004 relatif à la protection des piétons et autres usagers vulnérables de la route en cas de collision avec un véhicule à moteur.",
+ "provision": "textes/arrete/2004/arrete-2004-05-18-775963#art:3",
+ "quoted_words": "és à l'article 2 du présent arrêté doit être effectuée, sous réserve de l'application éventuelle des dispositions de l'article 8, paragraphe 2, de la directive 70/156/CEE, conformément aux dispositions administratives et techniques des directives 70/156/CEE et 2003/102/CE susvisées. Les prescription",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n674xc3",
+ "proof_ids": []
+}

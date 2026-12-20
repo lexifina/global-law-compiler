@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:a629689adefc2a9c4bde3b4a3834",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "title-33-part-0100",
+ "act_title": "Title 33 of the Code of Federal Regulations (Navigation and Navigable Waters), Part 100",
+ "provision": "title-33-part-0100#sec:119",
+ "quoted_words": "071°20′87″ W",
+ "reason": "Does the printed location break the usual notation for latitude and longitude? Discount rounding, bearings and alternative conventions. Do not guess an intended point.",
+ "official_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title33-vol1/xml/CFR-2024-title33-vol1-sec100-119.xml",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0284mnt62",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3f142a66f577699742c1e4b0f89",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1957/1390",
+ "act_title": "Istituzione di un Istituto tecnico agrario statale in Palmi.",
+ "provision": "normativa/dpr/1957/1390#art:1",
+ "quoted_words": "I posti di ruolo e quelli da conferirsi per incarico presso l'Istituto stesso sono indicati nella tabella annessa al presente decreto, firmata, (d'ordine del Presidente della Repubblica, dal Ministro per la pubblica istruzione e da quello per il tesoro.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01caqkda9",
+ "proof_ids": []
+}

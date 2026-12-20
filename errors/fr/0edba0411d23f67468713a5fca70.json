@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0edba0411d23f67468713a5fca70",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625596",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des feux de marche arrière des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625596#art:5",
+ "quoted_words": "A partir du 1er octobre 1999, les dispositions de la directive 77/539/CEE, modifiée par la directive 97/32/CE, sont applicables :",
+ "reason": "cites directive 77/539/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mv7v965",
+ "proof_ids": []
+}

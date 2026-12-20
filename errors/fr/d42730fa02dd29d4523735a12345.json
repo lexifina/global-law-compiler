@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d42730fa02dd29d4523735a12345",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/08/arrete-1999-07-13-212334",
+ "act_title": "Arrêté du 13 juillet 1999 autorisant au titre de l'année 1999 l'ouverture d'un concours de recrutement de professeurs de sport réservé à certains agents non titulaires exerçant des fonctions d'enseignement ou d'éducation dans les services ou les établissements publics de la jeunesse et des sports (femmes et hommes)",
+ "provision": "1999/08/arrete-1999-07-13-212334#text",
+ "quoted_words": "- soit confiées aux services postaux en temps utile pour que l'enveloppe d'expédition soit timbrée au plus tard le vendredi 30 septembre 1999 à minuit (le cachet de la poste faisant foi).",
+ "reason": "'vendredi 30 septembre 1999': 1999-09-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz666b4",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_0d2603a38419e239",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

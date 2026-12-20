@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52a0ab6a3c78f6577d5371d18342",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2017/2017040623",
+ "act_title": "Besluit van het Politiek College van de Vlaams-Nederlandse Scheldecommissie van 30 juni 2017 inzake de realisatie en het beheer en onderhoud van de Nieuwe Sluis Terneuzen",
+ "provision": "arrete/autorite-flamande/2017/2017040623#art:7",
+ "quoted_words": "De in dit Politiek Besluit vermelde mogelijke verrekeningen met de Vlaamse bijdrage in het infrastructureel beheer en onderhoud (paragrafen 3f, 6c, 7d, 7f, 7g van dit Besluit zijn nog niet afgetrokken van dit bedrag.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1028570&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0048bwbf6",
+ "proof_ids": []
+}

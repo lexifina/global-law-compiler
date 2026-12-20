@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e43c825d522d9799bd33aa16f184",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2006/sd-0409-regulation-of-traffic-tt-races-one-way-mountain-road-no-1-order-2006",
+ "act_title": "Regulation of Traffic (TT Races) (One-Way Mountain Road) (No 1) Order 2006",
+ "provision": "statutory-documents/2006/sd-0409-regulation-of-traffic-tt-races-one-way-mountain-road-no-1-order-2006#pre",
+ "quoted_words": "Thursday 1 June 2005 onwards and all races, no person shall drive or cause or permit any",
+ "reason": "'Thursday 1 June 2005': 2005-06-01 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00w1a93ed",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_bf417d57fbb4bc37",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

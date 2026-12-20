@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "abd35b52ec5a67f2c27d005ff99b",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/2015/07/n-0340-pr-mispid-decret-n-0340-pr-mispid-du-03-juillet-2015-fixant",
+ "act_title": "Décret N° n°0340/PR/MISPID du 03/07/2015 Décret n°0340/PR/MISPID du 03 juillet 2015 fixant la date limite de dépôt des déclarations de candidature pour les élections partielles d’un député à l’Assemblée Nationale et de sénateurs au Sénat",
+ "provision": "decrets/2015/07/n-0340-pr-mispid-decret-n-0340-pr-mispid-du-03-juillet-2015-fixant#art:1",
+ "quoted_words": "et de sénateurs au Sénat dans la commune de Lébamba, Province de la Ngounié et dans le département du Haut-Como, Province du Woleu- Ntem est fixée au jeudi 02 août 2015 à 18heures 00.",
+ "reason": "'jeudi 02 août 2015': 2015-08-02 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nqvjm11",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_128a1fede6cf7049",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

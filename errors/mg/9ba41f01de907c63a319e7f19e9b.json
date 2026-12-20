@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9ba41f01de907c63a319e7f19e9b",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2019/4904-2019-fixant-les-dates-des-examens-nationaux-de-la",
+ "act_title": "Arrêté n° 4904/2019 du 19 mars 2019 fixant les dates des examens nationaux de la Formation Professionnelle Qualifiante, de courte durée de l’Enseignement Technique et Professionnel pour l’année 2019",
+ "provision": "arretes/2019/4904-2019-fixant-les-dates-des-examens-nationaux-de-la#art:2",
+ "quoted_words": "Vendredi 26 Octobre 2019 à 16 heures.",
+ "reason": "'Vendredi 26 Octobre 2019': 2019-10-26 is not a Vendredi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=4904/2019#id=46736",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jygy24a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8abf64837a4c6b1d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

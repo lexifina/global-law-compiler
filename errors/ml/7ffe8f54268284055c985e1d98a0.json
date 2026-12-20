@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7ffe8f54268284055c985e1d98a0",
+ "country": "ml",
+ "kind": "Numbers and dates",
+ "act": "decrets/2007/2007-039-portant-convocation-du-college-electoral-et",
+ "act_title": "Décret n°07-039/P-RM du 31 janvier 2007 portant convocation du college electoral et ouverture et cloture de la campagne electorale a l’occasion de l’election des deputes a l’assemblee nationale",
+ "provision": "decrets/2007/2007-039-portant-convocation-du-college-electoral-et#art:2",
+ "quoted_words": "La campagne électorale à l’occasion du premier tour est ouverte le dimanche 09 juin 2007 à zéro heure.",
+ "reason": "'dimanche 09 juin 2007': 2007-06-09 is not a dimanche",
+ "official_url": "https://sgg-mali.ml/JO/2007/mali-jo-2007-02-sp.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01k588x4f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_15690231e6b71e3d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

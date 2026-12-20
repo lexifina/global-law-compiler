@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:922bbcd1159cdae44a08e7b3c154b4cb",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2022/557",
+ "act_title": "Por el cual se modifica “el plan parcial de renovación urbana ciudadela de la justicia”, adoptado por el decreto municipal No. 411.20.0363 de 2014, y modificado por el decreto municipal no. 4112.010.20.0070 de 2019",
+ "provision": "acts/decreto/2022/557#pre",
+ "quoted_words": "viernes 29 de junio de 2022",
+ "reason": "weekday",
+ "official_url": "https://normagrama.cali.gov.co/compilacion/docs/d_alcacali_0557_2022.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00cx0hma2",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_bc87106fb9e77063",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

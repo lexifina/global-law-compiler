@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18bcca8efe877c977654ead2065a",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قرارات-رئيس-الجمهورية/1971/2420-قرار-رئيس-الجمهورية-بتنظيم-الجهاز-الحكومى",
+ "act_title": "قرار رئيس جمهورية مصر العربية رقم 2420 لسنة 1971 بتنظيم الجهاز الحكومى",
+ "provision": "قرارات-رئيس-الجمهورية/1971/2420-قرار-رئيس-الجمهورية-بتنظيم-الجهاز-الحكومى#art:14",
+ "quoted_words": "ويتبعها هيئات فرعية محلية فى المحافظات، تتكون من أجهزة المؤسسة العلاجية والتأمين الصحى والمجالس العلاجية بالمحافظة) - تضم الهيئة المحلية بكل من محافظتى القاهرة والاسكندرية المؤسسة العلاجية وجهاز التأمين الصحى بها.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=32172&Type=6&NID=39001",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00gw2tb9b",
+ "proof_ids": []
+}

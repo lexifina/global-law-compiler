@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:86e135505ab64448ccab535a4ddebe68",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/34336_PLU_20260715",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Villeneuve-lès-Béziers",
+ "provision": "acts/reglement/2026/34336_PLU_20260715#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34336/d449580c13f5b4ccc1843478a86c3d93/34336_reglement_20260715.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3y2825",
+ "proof_ids": []
+}

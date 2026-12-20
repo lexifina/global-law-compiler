@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bf80f6b9219d6185d1d4411e2ca",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-07-10-505199",
+ "act_title": "Arrêté du 10 juillet 2010 relatif à la mise en œuvre d'un plan de sortie de flotte pour les navires pêchant l'anguille",
+ "provision": "textes/arrete/2010/arrete-2010-07-10-505199#art:9",
+ "quoted_words": "En application de l'article 56 du règlement (CE) n° 1198/2006 du Conseil du 27 juillet 2006 relatif au Fonds européen pour la pêche, une entreprise en redressement ou liquidation judiciaire ne peut être éligible au présent plan de sortie de flotte.",
+ "reason": "cites règlement (CE) n° 1198/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0508)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00msgg1d7",
+ "proof_ids": []
+}

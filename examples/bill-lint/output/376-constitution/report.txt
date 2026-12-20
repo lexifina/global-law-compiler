@@ -1,0 +1,117 @@
+Bill lint report
+================
+Bill:          Sněmovní tisk 376/0, kterým se mění zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, a zákon č. 111/1994 Sb., o silniční dopravě, ve znění pozdějších předpisů
+Official text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392 (sent to members 2026-11-26)
+Law:           czechia-law at commit ef2c0b671d4b; record to 2026-11-13; shallow clone: latest texts, no history checks
+Date:          the law in force on 2026-12-17
+Scope:         constitution (levels: constitution); international: yes; courts: no
+Read:          17 of 17 amendment instructions understood; 0 of them match the text we hold; 4 articles
+Findings:      0 errors, 8 leads, 0 notes
+
+An error is a fault the texts themselves show. A lead is for a person to look at: a clash with higher law is
+always a lead until a court or parliament decides. A note is context.
+
+COLLISIONS
+----------
+
+[1] LEAD  pendingBillSameUnit
+    Print 2025/7 (pending: 1. čtení (last step 2025-12-17)) also changes § 88 (Čl. XI bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=265064
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[2] LEAD  pendingBillSameUnit
+    Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=267623
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[3] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[4] LEAD  pendingBillSameUnit
+    Print 2025/213 (pending: 3. čtení (last step 2026-12-04)) also changes § 88 (Čl. XI bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271314
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[5] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 283 (Čl. I bod 10, Čl. I bod 11, Čl. I bod 9). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 12, Čl. I bod 13
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[6] LEAD  pendingBillSameUnit
+    Print 2025/216 (pending: Garanční výbor (last step 2026-12-01)) also changes § 283 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 12, Čl. I bod 13
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271414
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[7] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 73a (Čl. II bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. II bod 1
+    Provision: § 73a 141/1961 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[8] LEAD  pendingBillSameUnit
+    Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88a (Čl. II bod 3). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. II bod 2
+    Provision: § 88a 141/1961 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=267623
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+INSTRUCTIONS
+------------
+- Čl. I bod 1 (sb/2009/40.md): replace; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 2 (sb/2009/40.md): after; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 3 (sb/2009/40.md): unit_insert; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 4 (sb/2009/40.md): append; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 5 (sb/2009/40.md): replace; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 6 (sb/2009/40.md): after; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 7 (sb/2009/40.md): unit_insert; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 8 (sb/2009/40.md): delete, after, append; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 9 (sb/2009/40.md): delete; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 10 (sb/2009/40.md): after; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 11 (sb/2009/40.md): unit_append; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 12 (sb/2009/40.md): unit_replace; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. I bod 13 (sb/2009/40.md): renumber, unit_insert; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. II bod 1 (sb/1961/141.md): replace; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. II bod 2 (sb/1961/141.md): after; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. II bod 3 (sb/1961/141.md): after; read; not checked against the text (level 'acts' is outside the scope)
+- Čl. III (sb/1994/111.md): after; read; not checked against the text (level 'acts' is outside the scope)
+
+NOT CHECKED
+-----------
+- Čl. I: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- Čl. II: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- Čl. III: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- detector module checks/modules/refs.py: not loaded: its data file refs_keys.json.gz is held separately
+- detector module checks/modules/cross.py: not loaded: its data file cross_pt.json.gz is held separately
+- Čl. I: amendment, reference and term findings: the act it amends is at level 'acts', outside --scope/--levels; its changes still feed the higher-law and court checks
+- Čl. II: amendment, reference and term findings: the act it amends is at level 'acts', outside --scope/--levels; its changes still feed the higher-law and court checks
+- Čl. III: amendment, reference and term findings: the act it amends is at level 'acts', outside --scope/--levels; its changes still feed the higher-law and court checks
+- court decisions: --without-courts
+- texts on another date than the record's latest: shallow clone: the record's latest text is used; fragments not yet in force are read from their '(účinnost od …)' marks
+
+NOTES
+-----
+- Pending bills: 152 bills of term 2025 are not law in our record; 152 of them have a main text we hold and were read.
+- Consequential references: 3272 held files of the chosen levels read, 3 contain a citation of an amended act (9.4 s).
+- 141/1961 Sb. transposes 35 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- 111/1994 Sb. transposes 24 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- 40/2009 Sb. transposes 55 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- Commencement: Čl. IV takes effect on 2028-01-01 (bill sent to members on 2026-11-26).
+- The record ends on 2026-11-13; law published after that day is not seen.
+
+Timing (seconds): slips 0.08, amendments 0.41, pending_bills 5.51, references 9.43, terms 11.15, higher_law 0.52, courts 0.0, total 27.13
+lint_bill 0.1.0; text and links from the official publishers; nothing here decides what the law is.

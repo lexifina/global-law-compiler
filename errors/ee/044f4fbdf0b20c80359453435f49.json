@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "044f4fbdf0b20c80359453435f49",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:30",
+ "quoted_words": "(2) Dokumentide kontroll käesoleva seaduse tähenduses on EÜ Nõukogu direktiivi 91/496/EMÜ, mis kehtestab imporditavate loomade üle teostatava veterinaarkontrolli põhimõtted (EÜT L 268, 24.09.1991, lk 56–68), artikli 2 lõike 2 punktis a ja EÜ Nõukogu direktiivi 97/78/EMÜ, mis kehtestab imporditavate",
+ "reason": "cites direktiivi 91/496/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32009L0156, 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfqcc",
+ "proof_ids": []
+}

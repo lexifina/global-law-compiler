@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f4caf69b8cac1602abf5d116d7d",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1932/1932080450",
+ "act_title": "4 AOUT 1932. - Loi électorale communale. (Egalement désignée comme code électoral communal bruxellois.)",
+ "provision": "loi/justel/1932/1932080450#art:15",
+ "quoted_words": "Sera puni d'une amende de 50 à 200 francs le président, l'assesseur ou l'assesseur suppléant qui n'aura pas fait connaître ses motifs d'empêchement dans le délai fixé ou qui, après avoir accepté ces fonctions, s'abstiendra sans cause légitime de les remplir.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2020-01-31",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1932080450&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bcqqb6",
+ "proof_ids": []
+}

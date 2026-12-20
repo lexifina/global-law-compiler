@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4c807645a341aa30e26d7b4831e",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2000/314",
+ "act_title": "Wet personenvervoer 2000",
+ "provision": "wet/2000/314#art:34a",
+ "quoted_words": "ijk wordt gecoördineerd teneinde bij een ernstige verstoring van de dienstverlening bijstand te verlenen aan passagiers als bedoeld in artikel 18 van verordening 1371/2007/EG.",
+ "reason": "cites verordening 1371/2007/EG, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011470",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrzt9e8",
+ "proof_ids": []
+}

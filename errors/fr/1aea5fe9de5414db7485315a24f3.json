@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1aea5fe9de5414db7485315a24f3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/09/arrete-2024-09-24-279520",
+ "act_title": "Arrêté du 24 septembre 2024 autorisant au titre de l'année 2025 l'ouverture de premiers concours internes pour l'accès à l'échelle de rémunération des professeurs des écoles des maîtres contractuels et agréés des établissements d'enseignement privés sous contrat",
+ "provision": "2024/09/arrete-2024-09-24-279520#text",
+ "quoted_words": "Le certificat médical doit être transmis par le candidat au plus tard le lundi 13 février 2025 avant minuit au service académique chargé des inscriptions suivant les modalités fixées par celui-ci.",
+ "reason": "'lundi 13 février 2025': 2025-02-13 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m49r48a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_24baccea3b8f8b27",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0d38d66f8d96c58acfef177ff220",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1966/10/331-pr-mi-ca-portant-convocation-des-colleges-electoraux-le-20",
+ "act_title": "Décret N° 331/PR/MI-CA du 14/10/1966 portant convocation des Collèges Electoraux le 20 novembre 1966 pour l'élection partielle de Députés à l'Assemblée Nationale et fixant les dates de la Campagne Electorale, des dépôts des candidatures et le cautionnement",
+ "provision": "decrets/1966/10/331-pr-mi-ca-portant-convocation-des-colleges-electoraux-le-20#art:1",
+ "quoted_words": "-Les collèges Electoraux des Districts de : PORT-GENTIL, BOUE,BITAM, NDJOLE ainsi que ceux des communes de Bitam et Port-Gentil sont convoqués le DIMANCHE 20 NOVEMBRE 1996 en vue de procéder à l'élection partielle de Députés à l'Assemblée Nationale.",
+ "reason": "'DIMANCHE 20 NOVEMBRE 1996': 1996-11-20 is not a DIMANCHE",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nsm16e3",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_22d88b4908682580",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

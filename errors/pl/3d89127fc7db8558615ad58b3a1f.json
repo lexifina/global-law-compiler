@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d89127fc7db8558615ad58b3a1f",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2024/731",
+ "act_title": "Ustawa z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze",
+ "provision": "ustawa/2024/731#art:20",
+ "quoted_words": "- 4) rozporządzeniu Komisji (UE) nr 454/2011 z dnia 5 maja 2011 r. w sprawie technicznej specyfikacji interoperacyjności odnoszącej się do podsystemu „Aplikacje telematyczne dla przewozów pasażerskich” transeuropejskiego systemu kolei (Dz. Urz. UE L 123 z 12.05.2011, str. 11, z późn. zm.) ,",
+ "reason": "cites rozporządzeniu Komisji (UE) nr 454/2011, which is repealed since 2026-03-01 (replaced by CELEX 32026R0253)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2024/731",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xmdzh18",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a224f772472f92a8c802a89c76bf",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/01/arrete-2010-12-15-336598",
+ "act_title": "Arrêté du 15 décembre 2010 portant ouverture du concours d'accès au grade de rédacteur territorial, session 2011",
+ "provision": "2011/01/arrete-2010-12-15-336598#text",
+ "quoted_words": "La date limite de dépôt des dossiers de candidature est fixée au mardi 21 avril 2011, de 8 h 30 à 12 heures et de 14 heures à 17 heures, au centre de gestion de la Haute-Garonne, ou par voie postale, minuit (le cachet de la poste faisant foi).",
+ "reason": "'mardi 21 avril 2011': 2011-04-21 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kw2hm42",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_532717c5dbe7b7c9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

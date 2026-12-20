@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c04a24f24cd08275b3dab665d674",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2006/233",
+ "act_title": "Nadere regeling gedragstoezicht financiële ondernemingen Wft",
+ "provision": "zbo/2006/233#art:1-1",
+ "quoted_words": "2°. richtlijn nr. 2002/83/EG van het Europees Parlement en de Raad van de Europese Unie van 5 november 2002 betreffende levensverzekering (PbEG L 345/1);",
+ "reason": "cites richtlijn nr. 2002/83/EG, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020540",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nssfyfc",
+ "proof_ids": []
+}

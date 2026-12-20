@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b51d3120708a2235676325a77825",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2009/384",
+ "act_title": "Lov om tjenesteydelser i det indre marked",
+ "provision": "lov/2009/384#par:1",
+ "quoted_words": "d) direktiv nr. 2002/22/EF af 7. marts 2002 om forsyningspligt og brugerrettigheder i forbindelse med elektroniske kommunikationsnet og -tjenester og",
+ "reason": "cites direktiv nr. 2002/22/EF, which is repealed since 2020-12-20 (replaced by CELEX 32018L1972)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2009/384",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fetr363",
+ "proof_ids": []
+}

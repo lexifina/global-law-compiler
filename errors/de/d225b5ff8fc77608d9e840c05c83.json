@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d225b5ff8fc77608d9e840c05c83",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "kommunen/034030000000/ortsrecht/betriebssatzung-fuer-den-abfallwirtschaftsbetrieb-stadt-oldenburg",
+ "act_title": "Betriebssatzung für den Abfallwirtschaftsbetrieb Stadt Oldenburg",
+ "provision": "kommunen/034030000000/ortsrecht/betriebssatzung-fuer-den-abfallwirtschaftsbetrieb-stadt-oldenburg#par:4",
+ "quoted_words": "(1) Der Rat bildet nach § 140 Absatz 2 NKomVG in Verbindung mit mit § 3 der EigBetrVO und § 110 des Niedersächsischen Personalvertretungsgesetzes einen Betriebsausschuss. Für die Bildung und das Verfahren des Betriebsausschusses gelten die Vorschriften der §§ 71 bis 73 NKomVG sowie die Geschäftsordn",
+ "reason": "'mit mit': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f1jwb51",
+ "proof_ids": []
+}

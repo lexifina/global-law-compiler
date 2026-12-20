@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0220aadccd09737a18f88cc1b27c",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/12/19/n12",
+ "act_title": "",
+ "provision": "loi/2008/12/19/n12#art:2",
+ "quoted_words": "- (7) «déchets dangereux»: tout déchet couvert par l'article 1er, paragraphe 4, de la directive 91/689/CEE du Conseil du 12 décembre 1991 relative aux déchets dangereux;",
+ "reason": "cites directive 91/689/CEE, which is repealed since 2010-12-11 (replaced by CELEX 32008L0098)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g2fa9",
+ "proof_ids": []
+}

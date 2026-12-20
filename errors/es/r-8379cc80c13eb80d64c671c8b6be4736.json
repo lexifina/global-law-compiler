@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8379cc80c13eb80d64c671c8b6be4736",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "ley-2006-008",
+ "act_title": "Ley 8/2006, de 18 de octubre, de transporte interurbano por carretera de La Rioja.",
+ "provision": "ley-2006-008#art:21",
+ "quoted_words": "por por",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20004",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hgma2de",
+ "proof_ids": []
+}

@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "245361b50309f33123f2ca5ddc1b",
+ "country": "nf",
+ "kind": "Wrong references",
+ "act": "nf-norfolk-island-continued/acts/act/2006/C2015Q00084",
+ "act_title": "Subsection (2) opens with \"Notwithstanding subsection (2)\", so it overrides itself. The intended reference is evidently ",
+ "provision": "acts/act/2006/C2015Q00084#sec:110",
+ "quoted_words": "110. Allowances in respect of maintenance of bankrupts, etc, and for services\n\n(1) With the consent of —\n\n(a) the creditors testified by a resolution passed in general meeting; or\n\n(b) the committee of inspection,\n\nthe trustee may, from time to time during the bankruptcy, make out of the estate such allowance to the bankrupt as is approved by the creditors or committee of inspection —\n\n(c) for the support of the bankrupt and his or her family; or\n\n(d) if he or she is engaged in winding-up his or her estate — in consideration of his or her services.\n\n(2) Notwithstanding subsection (2) the trustee must, if funds are available after allowing for the costs of administration, effect payment of child support payments due by a bankrupt after the date of determination of bankruptcy.",
+ "reason": "Subsection (2) opens with \"Notwithstanding subsection (2)\", so it overrides itself. The intended reference is evidently subsection (1). The text as written is a circular cross-reference that no rule of interpretation removes from the wording.",
+ "official_url": "https://www.legislation.gov.au/C2015Q00084/latest/text",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01n2jfj21",
+ "proof_ids": [
+  "pf-fafdbbfcec61"
+ ]
+}

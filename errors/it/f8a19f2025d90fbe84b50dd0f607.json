@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f8a19f2025d90fbe84b50dd0f607",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1304",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della birra e del malto.",
+ "provision": "normativa/dpr/1960/1304#ccnl-industria-della-birra-e-malto-parte:i/art:21",
+ "quoted_words": "Qualora le donne vengono destinate a (compiere lavori che tradizionalmente sono compiuti da maestranze maschili, a, parita' di condizioni di lavoro e di rendimento qualitativo e quantitativo sara' corrisposta la paga contrattuale prevista per l'uomo.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ccpvwef",
+ "proof_ids": []
+}

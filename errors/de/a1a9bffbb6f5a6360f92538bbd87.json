@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a1a9bffbb6f5a6360f92538bbd87",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:18",
+ "quoted_words": "Die Ermächtigung nach Satz 1 Nummer 1 gilt bei Flächen der in Artikel 46 Absatz 2 Buchstabe j der Verordnung (EU) Nr. 1307/2013 bezeichneten Flächenart für Kriterien hinsichtlich des Einsatzes von Düngemitteln sowie von Pflanzenschutzmitteln mit der Maßgabe, dass nur Regelungen für die vorbezeichnet",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0ssqa5",
+ "proof_ids": []
+}

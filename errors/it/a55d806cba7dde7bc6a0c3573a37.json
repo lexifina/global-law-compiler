@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a55d806cba7dde7bc6a0c3573a37",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1972/1214",
+ "act_title": "Istituzione di un istituto professionale di Stato per l'industria e",
+ "provision": "normativa/dpr/1972/1214#art:2",
+ "quoted_words": "elettricista installatore ed elettromeccanico (triennale n. 1 sezione.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckdvv7a",
+ "proof_ids": []
+}

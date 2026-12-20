@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d9f9984444211e6476e9f990974",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2020/decret-2020-1291",
+ "act_title": "Décret n° 2020-1291 du 23 octobre 2020 relatif à l'aide en faveur des investissements de transformation vers l'industrie du futur des PME et ETI industrielles",
+ "provision": "textes/decret/2020/decret-2020-1291#art:4",
+ "quoted_words": "2° Pour les autres entreprises, de 10 % sous réserve du respect de la limite de 200 000 € prévue par le règlement (UE) n° 1407/2013 susvisé. Cette limite est portée à 800 000 € en cas d'éligibilité à l'article 2.6.1 du régime-cadre temporaire SA. 56985 susvisé.",
+ "reason": "cites règlement (UE) n° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwfbt6b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "378a5a8a0b129d506654244f7e63",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1986/7040",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1986/7040#art:37",
+ "quoted_words": "21.-Se autoriza a la Municipalidad de Valverde Vega para que el giro de de gobierno número 840596777, para iluminar le Estadio Eliécer Pérez, pueda ser invertido en obras varias en el mismo estadio, y en gastos del equipo.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=17048&param2=90678&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d71ey91",
+ "proof_ids": []
+}

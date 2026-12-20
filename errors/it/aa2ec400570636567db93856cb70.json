@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa2ec400570636567db93856cb70",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2007/18",
+ "act_title": "Disciplina della raccolta, della coltivazione e della commercializzazione dei tartufi e valorizzazione del patrimonio tartufigeno regionale.",
+ "provision": "acts/legge-regionale/2007/18#art:10",
+ "quoted_words": "e, e pecuniarie di cui al presente articolo sono affidate agli Enti delegati che vi provvedono ai sensi della legge regionale 2 dicembre 1982, n. 45, (norme per l'applicazione delle sanzioni amministrative pecuniarie di competenza della Regione o di enti da essa individuati, delegati o subdelegati.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2007/07/21/007R0394/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkx1s5b",
+ "proof_ids": []
+}

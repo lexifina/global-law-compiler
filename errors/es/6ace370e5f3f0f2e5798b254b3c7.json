@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ace370e5f3f0f2e5798b254b3c7",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-legislativo/1987/BOE-A-1987-12636",
+ "act_title": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado.",
+ "provision": "estatal/real-decreto-legislativo/1987/BOE-A-1987-12636#art:51",
+ "quoted_words": "ispuesto en el siguiente párrafo, por las normas recogidas en los capítulos primero y tercero y en los correspondientes artículos del capítulo cuarto de de este título.\n\nLa base reguladora de estas pensiones será la fijada al efecto en la Ley de Presupuestos Generales del Estado en cada ejercicio ec",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hneqt50",
+ "proof_ids": []
+}

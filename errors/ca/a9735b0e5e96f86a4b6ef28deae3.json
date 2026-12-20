@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9735b0e5e96f86a4b6ef28deae3",
+ "country": "ca",
+ "kind": "Dead references",
+ "act": "F-11.6",
+ "act_title": "Firearms Act (F-11.6)",
+ "provision": "F-11.6#sec:2",
+ "quoted_words": "- authorization to import means an authorization referred to in section 46; (autorisation d’importation)",
+ "reason": "cites section 46, which this act holds only as repealed",
+ "official_url": "https://laws-lois.justice.gc.ca/eng/acts/F-11.6/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "en",
+ "provision_key": "p:00angg88f",
+ "proof_ids": []
+}

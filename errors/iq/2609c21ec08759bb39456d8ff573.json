@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2609c21ec08759bb39456d8ff573",
+ "country": "iq",
+ "kind": "Punctuation",
+ "act": "التشريعات/1961/قانون-13-تنظيم-شؤون-النفط",
+ "act_title": "قانون تنظيم شؤون النفط رقم (13) لسنة 1961",
+ "provision": "التشريعات/1961/قانون-13-تنظيم-شؤون-النفط#art:8",
+ "quoted_words": "3 – تكون الميزانيات والملاكات السنوية التي يقرها المجلس وفق الفقرة (39 من المادة الخامسة تابعة لمصادقة وزير المالية اذا كانت المصلحة مدينة للحكومة او للبنك المركزي العراقي.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://iraqld.hjc.iq/LoadLawBook.aspx?SC=071120057157846",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01b9pna4d",
+ "proof_ids": []
+}

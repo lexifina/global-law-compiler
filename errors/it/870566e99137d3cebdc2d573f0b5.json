@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "870566e99137d3cebdc2d573f0b5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1378",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione del cemento, amianto-cemento e la produzione promiscua di cemento, calce e gesso.",
+ "provision": "normativa/dpr/1960/1378#ccnl:24/ottobre:1958/art:32",
+ "quoted_words": "La concessione (dell'alloggio avra' termine in ogni caso, senza che sia all'uopo necessaria formale disdetta, allo atto della cessazione del rapporto - per qualsiasi causa - o all'atto del trasferimento del lavoratore ad in caso di licenziamento che non sia dovuto a provvedimento disciplina ai sensi",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c699815",
+ "proof_ids": []
+}

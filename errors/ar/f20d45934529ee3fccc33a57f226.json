@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f20d45934529ee3fccc33a57f226",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley-25565",
+ "act_title": "Ley 25.565: PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL EJERCICIO 2002 - APROBACION",
+ "provision": "ley-25565#art:81",
+ "quoted_words": "ARTICULO 81. — Los tributos nacionales ingresados en LECOP serán distribuidos de acuerdo acuerdo a la proporción que le corresponde a la Nación, a las Provincias, al GOBIERNO DE LA CIUDAD DE BUENOS AIRES y a la Seguridad Social, en concepto de Coparticipación Federal de Impuestos y demás regímenes e",
+ "reason": "'acuerdo acuerdo': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/73048/norma.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:002becbd2",
+ "proof_ids": []
+}

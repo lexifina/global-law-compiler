@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "21f9cc9fecbf85eeb933b41c550c",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/057540008008/ortsrecht/satzung-der-stadt-guetersloh-ueber-die-foerderung-von-kindern-in-der-kindertagespflege",
+ "act_title": "Satzung der Stadt Gütersloh über die Förderung von Kindern in der Kindertagespflege",
+ "provision": "kommunen/057540008008/ortsrecht/satzung-der-stadt-guetersloh-ueber-die-foerderung-von-kindern-in-der-kindertagespflege#par:10",
+ "quoted_words": "fremden Kindern erteilt werden (§ 22 Absatz) 2 KiBiz NRW). Abweichungen aufgrund gesetzlicher Regelungen (§ 22 Absatz 2 Satz 3 KiBiz NRW) bleiben unberührt.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f3m3w00",
+ "proof_ids": []
+}

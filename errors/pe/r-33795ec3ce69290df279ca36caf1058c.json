@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:33795ec3ce69290df279ca36caf1058c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1962/13836-declarando-de-utilidad-publica-y-de-preferente-interes-nacional",
+ "act_title": "Ley N° 13836, Declarando de utilidad pública y de preferente interés nacional, las industrias de construcción, rehabilitación y reparación de embarcaciones",
+ "provision": "leyes/1962/13836-declarando-de-utilidad-publica-y-de-preferente-interes-nacional#sig",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/13836.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxdvf9c",
+ "proof_ids": []
+}

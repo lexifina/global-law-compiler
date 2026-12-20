@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c078f7e2ff71fb3516fc731b8e7d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:1",
+ "quoted_words": "e. verordening (EG) 798/2008: Verordening (EG) nr. 798/2008 van de Commissie van 8 augustus 2008 tot vaststelling van een lijst van derde landen, gebieden, zones of compartimenten waaruit pluimvee en pluimveeproducten mogen worden ingevoerd in en doorgevoerd door de Gemeenschap, en van de voorschrif",
+ "reason": "cites Verordening (EG) nr. 798/2008, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6mfe",
+ "proof_ids": []
+}

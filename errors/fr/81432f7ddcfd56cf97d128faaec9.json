@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "81432f7ddcfd56cf97d128faaec9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/05/arrete-2004-04-29-614746",
+ "act_title": "Arrêté du 29 avril 2004 portant ouverture de la sélection professionnelle permettant aux agents civils des services hospitaliers qualifiés du service de santé des armées de suivre une formation d'aide-soignant au titre de l'année 2006",
+ "provision": "2004/05/arrete-2004-04-29-614746#text",
+ "quoted_words": "L'épreuve écrite se déroulera à Paris le lundi 9 septembre 2004.",
+ "reason": "'lundi 9 septembre 2004': 2004-09-09 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kt0ks72",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_d3e1855435a72b00",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

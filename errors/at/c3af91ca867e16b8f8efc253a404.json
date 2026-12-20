@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3af91ca867e16b8f8efc253a404",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- b) Rückgewinnungstätigkeiten an Anlagen und Einrichtungen im Sinne des Art. 8 der Verordnung (EU) Nr. 517/2014 durchführt, ohne das jeweils erforderliche Personalzertifikat im Sinne des § 3 Abs. 1 Z 1 bis 4 oder eine nach § 3 Abs. 1 Z 5 erforderliche Ausbildungsbescheinigung zu besitzen, oder",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4060e1ac44d4dd3f1d62f0d4aba9",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "kommunen/092620000000/ortsrecht/satzung-zur-regelung-von-fragen-des-oertlichen-kommunalverfassungsrechts-der-stadt-passau-pa-kvr",
+ "act_title": "Satzung zur Regelung von Fragen des örtlichen Kommunalverfassungsrechts der Stadt Passau (PA- KVR)",
+ "provision": "kommunen/092620000000/ortsrecht/satzung-zur-regelung-von-fragen-des-oertlichen-kommunalverfassungsrechts-der-stadt-passau-pa-kvr#par:6",
+ "quoted_words": "ung zur Regelung von Fragen des örtlichen Kommunalverfassungsrechts der Stadt Passau (PA-KVR) vom 06.05.2020, zuletzt geändert durch Änderungssatzung vom vom 30.01.2025 (Amtsblatt Nr. 5 vom 12.02.2025, außer Kraft.\nVorstehende Satzung wurde vom Stadtrat am 06.05.2026 beschlossen. Sie wird hiermit au",
+ "reason": "'vom vom': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f3zdd2d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2012823228ffd6af3cb3f429bf4e",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2019/enacom-resolucion-2019-r85862",
+ "act_title": "Resolución 211 ENACOM/19",
+ "provision": "acts/resolucion/2019/enacom-resolucion-2019-r85862#text",
+ "quoted_words": "Que, conforme fuera establecido por el artículo 84 del Reglamento de Procedimientos Administrativos, aprobado por el el Decreto",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2019/res211.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027zzq23",
+ "proof_ids": []
+}

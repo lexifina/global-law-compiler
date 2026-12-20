@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "28ba753d2f19f425f0325e08d1f0",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-08-20-635049",
+ "act_title": "Arrêté du 20 août 2003 relatif aux engagements agroenvironnementaux",
+ "provision": "textes/arrete/2003/arrete-2003-08-20-635049#art:9",
+ "quoted_words": "5. Les soutiens accordés sur la base des animaux sont contrôlés conformément aux articles 36, 38 et 40 du règlement (CE) n° 2419/2001 susvisé.",
+ "reason": "cites règlement (CE) n° 2419/2001, which is repealed since 2004-05-06 (replaced by CELEX 32004R0796)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kcv18e7",
+ "proof_ids": []
+}

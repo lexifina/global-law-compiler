@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a1fc6854eb562212802234927ec9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/07/arrete-1999-07-13-211953",
+ "act_title": "Arrêté du 13 juillet 1999 autorisant au titre de l'année 1999 l'ouverture d'un concours de recrutement de conseillers d'éducation populaire et de jeunesse réservé à certains agents non titulaires exerçant des fonctions d'enseignement ou d'éducation dans les services ou les établissements publics de la jeunesse et des sports (femmes et hommes)",
+ "provision": "1999/07/arrete-1999-07-13-211953#text",
+ "quoted_words": "- soit déposées dans les centres d'inscription au plus tard le vendredi 30 septembre 1999, à 17 heures ;",
+ "reason": "'vendredi 30 septembre 1999': 1999-09-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4d6c8e",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_3d7218bfb4e179dd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2f5286207279813385f6d082dc3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2011/20",
+ "act_title": "Abrogazione dell'istituto dell'assegno vitalizio e modificazioni alla legge regionale 15 gennaio 1973, n. 8 (Norme sulla previdenza dei consiglieri regionali) e alla legge regionale 14 gennaio 1985, n. 2 (Soppressione del premio di reinserimento ed istituzione delle indennita' di fine mandato per i consiglieri regionali).",
+ "provision": "acts/legge-regionale/2011/20#art:8",
+ "quoted_words": "1. Al comma 1, dell'art. 9, della legge regionale 15 gennaio 1973, n. 8 (Norme sulla previdenza dei consiglieri regionali, le parole: \"sessantesimo anno di eta'\" sono sostituite con: \"il requisito d'eta'\".",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2012/02/11/012R0033/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bnf3t4e",
+ "proof_ids": []
+}

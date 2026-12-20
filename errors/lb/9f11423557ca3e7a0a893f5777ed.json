@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9f11423557ca3e7a0a893f5777ed",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2005/06/14729",
+ "act_title": "نظام الدروس والامتحانات المؤدية الى الاجازة اللبنانية في الحقوق في الفرع الثاني من كلية الحقوق والعلوم السياسية والادارية في الجامعة اللبنانية (اي كلية الحقوق والعلوم السياسية في جامعة القديس يوسف)",
+ "provision": "المراسيم/2005/06/14729#art:12",
+ "quoted_words": "1 ـ يحق للطالب أن يتسجل في مواد المجموعة التي تعلو مباشرة مجموعة من الفئة ذاتها (الف أو باء أو جيم إذا تابع كل مواد المجموعة الادنى من هذه الفئة وذلك مع مراعاة أحكام المادة الثالثة ـ فقرة 2 ـ من هذا المرسوم لجهة الزامية الحضور.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=211364&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h260bb6",
+ "proof_ids": []
+}

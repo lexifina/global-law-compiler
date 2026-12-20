@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "458e9a0c91cde944357432b9fa39",
+ "country": "sv",
+ "kind": "Repeated word",
+ "act": "decreto/2008/0712",
+ "act_title": "CÓDIGO PROCESAL CIVIL Y MERCANTIL (Decreto N° 712 de 2008)",
+ "provision": "decreto/2008/0712#art:387",
+ "quoted_words": "El juez citará al perito para el día y hora de de la audiencia probatoria.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.asamblea.gob.sv/leyes-y-decretos/view/4119",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:0222qqs03",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "738b5987caf548a433bb4fd88a9a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1958/arrete-1958-12-19-780093",
+ "act_title": "Arrêté du 19 décembre 1958 relatif à l'aménagement des véhicules automobiles.",
+ "provision": "textes/arrete/1958/arrete-1958-12-19-780093#art:10-10",
+ "quoted_words": "Toutefois, les véhicules à moteur dont le poids total autorisé en charge n'excède pas 7,5 tonnes peuvent ne respecter que l'exigence d'une garde au sol de 400 millimètres prévue par la directive 2000/40/CE et le règlement UNECE n° 93.",
+ "reason": "cites directive 2000/40/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1h3b9e",
+ "proof_ids": []
+}

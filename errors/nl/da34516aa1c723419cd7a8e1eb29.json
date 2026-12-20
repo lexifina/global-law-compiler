@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da34516aa1c723419cd7a8e1eb29",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:1",
+ "quoted_words": "a. beschikking 2000/572/EG: Beschikking 2000/572/EG van de Commissie van 8 september 2000 houdende vaststelling van veterinairrechtelijke voorschriften, gezondheidsvoorschriften en voorschriften inzake de veterinaire certificering voor de invoer in de Gemeenschap van vleesbereidingen uit derde lande",
+ "reason": "cites beschikking 2000/572/EG, which is repealed since 2021-04-20 (replaced by CELEX 32020R2235)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6mfe",
+ "proof_ids": []
+}

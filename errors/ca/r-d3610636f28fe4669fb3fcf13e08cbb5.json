@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d3610636f28fe4669fb3fcf13e08cbb5",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2014/nb-reg-2014-93-494169f7",
+ "act_title": "Goods and Services",
+ "provision": "acts/regulation/2014/nb-reg-2014-93-494169f7#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00addfxb3",
+ "proof_ids": []
+}

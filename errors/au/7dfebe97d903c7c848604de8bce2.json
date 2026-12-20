@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7dfebe97d903c7c848604de8bce2",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B10893",
+ "act_title": "AD/JETSTREAM/25 - Electrical Power",
+ "provision": "acts/instrument/2006/F2006B10893#text",
+ "quoted_words": "Part B by 31 September 1988.",
+ "reason": "'31 September 1988': no such date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B10893',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00355by30",
+ "proof_ids": []
+}

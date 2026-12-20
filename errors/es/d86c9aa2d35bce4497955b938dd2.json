@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d86c9aa2d35bce4497955b938dd2",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-15766",
+ "act_title": "Real Decreto 837/2002, de 2 de agosto, por el que se regula la información relativa al consumo de combustible y a las emisiones de CO2 de los turismos nuevos que se pongan a la venta o se ofrezcan en arrendamiento financiero en territorio español.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-15766#art:2",
+ "quoted_words": "c) Certificado de conformidad: El certificado a que se refiere el artículo 6 de la Directiva 70/156/CEE.",
+ "reason": "cites Directiva 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-15766",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1ek2b",
+ "proof_ids": []
+}

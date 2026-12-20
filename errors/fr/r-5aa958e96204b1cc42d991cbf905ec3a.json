@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5aa958e96204b1cc42d991cbf905ec3a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/decret/1968/decret-68-299",
+ "act_title": "Décret n°68-299 du 29 mars 1968 PORTANT MODIFICATION DES LIMITES D'AGE DU PERSONNEL DE LA BANQUE DE FRANCE",
+ "provision": "textes/decret/1968/decret-68-299#art:2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nev8xad",
+ "proof_ids": []
+}

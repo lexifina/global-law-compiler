@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "9d4df3b2364b366aa1fa885ff18f",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/mediu/2002/279",
+ "act_title": "Ordinul nr. 279/2002 privind înființarea Secretariatului tehnic pentru gestiunea și controlul compușilor desemnați, în cadrul Direcției de gestiune a deșeurilor și substanțelor chimice periculoase",
+ "provision": "ordin/mediu/2002/279#ann:1/text",
+ "quoted_words": "toarele atribuții și responsabilități: 1. centralizează datele furnizate de inspectoratele teritoriale de protecție a mediului; 2. întocmește până la 31 septembrie 2002 Inventarul național al echipamentelor și materialelor ce conțin compuși desemnați, denumit în continuare Inventarul național.\na) In",
+ "reason": "'31 septembrie 2002': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/36927",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020b99yf5",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_aa11ddc041b8a14e",
+  "pf-a05ca6f52d0b#date_2002_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

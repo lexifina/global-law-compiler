@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb0e54d2240e9a896aa90cf65537",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1988/1988-06-28-n8",
+ "act_title": "Règlement ministériel du 28 juin 1988 déterminant, pour la carrière du rédacteur, le programme détaillé du cours sur les marchés publics, ainsi que la nature et les critères d'appréciation des épreuves prévues pour l'examen de fin de stage sanctionnant la formation générale à l'Institut de formation administrative.",
+ "provision": "acts/rmin/1988/1988-06-28-n8#art:1",
+ "quoted_words": "5°Directive 71/305/CEE du 26 juillet 1971 portant coordination des procédures de passation des marchés publics de travaux",
+ "reason": "cites Directive 71/305/CEE, which is repealed since 1993-07-05 (replaced by CELEX 31993L0037)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1988/06/28/n8/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzcdk28",
+ "proof_ids": []
+}

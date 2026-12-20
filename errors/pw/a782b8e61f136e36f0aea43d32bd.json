@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a782b8e61f136e36f0aea43d32bd",
+ "country": "pw",
+ "kind": "Numbers and dates",
+ "act": "acts/constitution/constitution-pau-en",
+ "act_title": "Ongdibel era Uchetemel a Llach ra beluu era Ngerard",
+ "provision": "acts/constitution/constitution-pau-en#art:v",
+ "quoted_words": "nor shall be held on Tuesday, January 7, 1987, and upon",
+ "reason": "'Tuesday, January 7, 1987': 1987-01-07 is not a Tuesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:01zmgxkf7",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_2d0243e27c822260",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

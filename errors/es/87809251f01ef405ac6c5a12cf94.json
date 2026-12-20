@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "87809251f01ef405ac6c5a12cf94",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2011/BOE-A-2011-11604",
+ "act_title": "Ley 17/2011, de 5 de julio, de seguridad alimentaria y nutrición.",
+ "provision": "estatal/ley/2011/BOE-A-2011-11604#art:17",
+ "quoted_words": "1. De conformidad con lo establecido en el Reglamento (CE) n.º 882/2004, las auditorías realizadas por las Administraciones públicas con el fin de validar la eficacia de los controles oficiales, serán objeto de un examen independiente.",
+ "reason": "cites Reglamento (CE) n.º 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-11604",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrxjj20",
+ "proof_ids": []
+}

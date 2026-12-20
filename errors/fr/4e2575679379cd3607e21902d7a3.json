@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4e2575679379cd3607e21902d7a3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/03/reglement-2019-03-13-224421",
+ "act_title": "Additif temporaire au règlement de l'offre de paris sportifs à cotes de La Française des jeux proposée en points de vente et au règlement des jeux « Loto Foot 7&15 » relatif à l'opération dénommée « BAV Loto Foot 7&15 - mars 2019 »",
+ "provision": "2019/03/reglement-2019-03-13-224421#art:3",
+ "quoted_words": "3.1. Les bons de réduction émis à compter du lundi 14 mars 2019 sont valables dès le lendemain de leur émission et jusqu'à la date indiquée sur le bon de réduction.",
+ "reason": "'lundi 14 mars 2019': 2019-03-14 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mhtsj28",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_1ecf1aed20d1576f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

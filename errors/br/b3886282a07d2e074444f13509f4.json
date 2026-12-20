@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3886282a07d2e074444f13509f4",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2015/2.163",
+ "act_title": "LEI Nº 2.163/2015",
+ "provision": "acts/lei/2015/2.163#par:2",
+ "quoted_words": "§ 2o O repasse será efetivado em 12 (dez) parcelas mensais e sucessivas, a contar do mês de janeiro do ano de 2016, findando-se no mês de dezembro do mesmo ano.",
+ "reason": "'12 (dez)': the words say 10, the figures 12",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/11d46046-2265-4a17-a3c1-cc7a8ea98f05/resource/c4fad384-b1e2-4575-8f04-abfa00b41b2c/download/cigadados_publicacoes_2015_12_16.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0098dbt62",
+ "proof_ids": []
+}

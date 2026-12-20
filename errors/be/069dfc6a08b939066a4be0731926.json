@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "069dfc6a08b939066a4be0731926",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/securite-sociale/2007/2007023218",
+ "act_title": "26 juillet 2007. - Arrêté royal portant exécution de la loi coordonnée réalisant l'unification et l'harmonisation des régimes de capitalisation institués dans le cadre des lois relatives à l'assurance en vue de la vieillesse et du décès prématuré.",
+ "provision": "arrete/securite-sociale/2007/2007023218#pre",
+ "quoted_words": "Vu l'arrêté royal du 9 octobre 1981 portant exécution des articles 20, 27, 28 et 38 de la loi de redressement du 10 février 1981 relative aux pensions du secteur social, modifié par les arrêtés royaux des 29 février 1982, 23 juin 1982 et 12 décembre 1997;",
+ "reason": "'29 février 1982': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2007023218.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004wvaqbe",
+ "proof_ids": [
+  "pf-1402003c310f#date_1982_2_29",
+  "pf-7460665ea9f2#cal_12d701f1efe8341a",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ebcbb4032f574744100f56051fcf",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/1908",
+ "act_title": "DECRETO N° 1908/20",
+ "provision": "acts/decreto/2020/1908#art:1",
+ "quoted_words": "Art. 1º Fica prorrogado até 31 de novembro de 2020 o prazo para pagamento das parcelas relativas aos meses de abril, maio e junho dos parcelamentos em curso na data de publicação do Decreto nº 1884, de 2020, além daqueles celebrados durante o período de vigência do estado de emergência.",
+ "reason": "'31 de novembro de 2020': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c307e887-3354-49ba-b001-adb2fdd3cc21/resource/f894b83d-c0e0-4f1f-9a10-cb6f960ab982/download/cigadados_publicacoes_2020_04_14.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006y1c776",
+ "proof_ids": []
+}

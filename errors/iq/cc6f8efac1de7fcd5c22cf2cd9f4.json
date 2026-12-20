@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc6f8efac1de7fcd5c22cf2cd9f4",
+ "country": "iq",
+ "kind": "Punctuation",
+ "act": "الوقائع-العراقية/2021/4641/04-قانون-26",
+ "act_title": "تمويل العجز المالي",
+ "provision": "الوقائع-العراقية/2021/4641/04-قانون-26#text",
+ "quoted_words": "(400000000) الف دينار (اربعمائة مليار دينار الى مشروع بناء ميناء الفاو",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://moj.gov.iq/uploaded/4641.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "",
+ "proof_ids": []
+}

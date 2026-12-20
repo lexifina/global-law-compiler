@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11fe8716ca824d0ea4d3b6cb322b",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2002/612-bank-ghana",
+ "act_title": "Bank of Ghana Act, 2002 (Act 612)",
+ "provision": "acts/2002/612-bank-ghana#sec:41",
+ "quoted_words": "(a) five thousand cedis in the case of coins of denominations of one hundred, two hundred and five hundred cedis;",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2002-01-24",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtvvy59",
+ "proof_ids": []
+}

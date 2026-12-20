@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "57839945670236735a9027f77e8c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2021/vgg",
+ "act_title": "",
+ "provision": "bundesgesetze/2021/vgg#par:1",
+ "quoted_words": "- 9. digitale Inhalte, die gemäß der Richtlinie 2003/98/EG über die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 345 vom 31.12.2003 S. 90, von öffentlichen Stellen bereitgestellt werden,",
+ "reason": "cites Richtlinie 2003/98/EG, which is repealed since 2021-07-16 (replaced by CELEX 32019L1024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjfjc7",
+ "proof_ids": []
+}

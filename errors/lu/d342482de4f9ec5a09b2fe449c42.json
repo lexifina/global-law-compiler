@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d342482de4f9ec5a09b2fe449c42",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2007/08/01/n14",
+ "act_title": "",
+ "provision": "loi/2007/08/01/n14#art:14bis",
+ "quoted_words": "Le ministre est l’autorité compétente en vertu du règlement (UE) n° 994/2010 du Parlement européen et du Conseil du 20 octobre 2010 concernant des mesures visant à garantir la sécurité de l’approvisionnement en gaz naturel et assure la mise en oeuvre des mesures prévues par ce règlement.",
+ "reason": "cites règlement (UE) n° 994/2010, which is repealed since 2017-10-31 (replaced by CELEX 32017R1938)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01hzvrnc2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:23b07f867262d095280b62fb6c9da5b7",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2004/law-2004-c2607-342149-45373548",
+ "act_title": "安芸高田市芸術農園「四季の里」芸術施設設置及び管理条例",
+ "provision": "acts/ordinance/2004/law-2004-c2607-342149-45373548#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-342149-45373548&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d4fm100",
+ "proof_ids": []
+}

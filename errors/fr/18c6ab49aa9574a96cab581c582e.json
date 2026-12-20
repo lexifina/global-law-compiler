@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18c6ab49aa9574a96cab581c582e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1963/decret-63-528",
+ "act_title": "Décret n° 63-528 du 25 mai 1963 relatif à certaines infractions en matière de transports ferroviaires et routiers.",
+ "provision": "textes/decret/1963/decret-63-528#art:2",
+ "quoted_words": "écution d'un transport routier international de personnes pour compte propre sans attestation de transport, en violation du point 3 de l'article 9 du règlement (CE) n° 2121/98 de la Commission du 2 octobre 1998 portant modalités d'application des règlements (CEE) n° 684/92 et (CE) n° 12/98 du Consei",
+ "reason": "cites règlement (CE) n° 2121/98, which is repealed since 2014-04-29 (replaced by CELEX 32014R0361)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzhj97c",
+ "proof_ids": []
+}

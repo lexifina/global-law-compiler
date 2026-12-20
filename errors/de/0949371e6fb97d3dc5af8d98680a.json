@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0949371e6fb97d3dc5af8d98680a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/milog",
+ "act_title": "Gesetz zur Regelung eines allgemeinen Mindestlohns",
+ "provision": "bund/gesetze/milog#par:17",
+ "quoted_words": "3. den Arbeitsvertrag oder gleichwertige Unterlagen im Sinne des Artikels 3 Absatz 1 der Richtlinie 91/533/EWG des Rates vom 14. Oktober 1991 über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen (AB",
+ "reason": "cites Richtlinie 91/533/EWG, which is repealed since 2022-07-31 (replaced by CELEX 32019L1152)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00exa9705",
+ "proof_ids": []
+}

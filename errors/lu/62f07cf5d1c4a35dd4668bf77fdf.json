@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62f07cf5d1c4a35dd4668bf77fdf",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/rgd/1999/1999-12-06-n1",
+ "act_title": "Règlement grand-ducal du 6 décembre 1999 fixant les critères de classement des organismes génétiquement modifiés et de leurs utilisations et définissant les mesures de sécurité et les modalités de confinement relatives à ces utilisations.",
+ "provision": "acts/rgd/1999/1999-12-06-n1#art:5",
+ "quoted_words": "b)les vecteurs et les inserts (provenant de l’organisme donneur ou d’origine synthétique sont bien caractérisés de façon à ce que d’après une évaluation de risque préalable, l’organisme génétiquement modifié ne dépasse pas la potentialité de danger des organismes de la groupe 2 et ne donne pas lieu",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1999/12/06/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxpp303",
+ "proof_ids": []
+}

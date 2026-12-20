@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd47904038bc422cc3d313bf84d3",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "decretos/2023/021-sumario",
+ "act_title": "Decreto 21-2023",
+ "provision": "decretos/2023/021-sumario#art:1",
+ "quoted_words": "El componente 2 (acceso a financiamiento) comprende dos subcomponentes (acceso a crédito y garantía) cuyos recursos serán administrados por por la SAG que transferirá los recursos a BANHPROVI y de allí a las entidades intermediarias seleccionadas para su colocación con los productores y mipymes eleg",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital/20230503-36218/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00rebqcda",
+ "proof_ids": []
+}

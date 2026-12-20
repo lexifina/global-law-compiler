@@ -1,0 +1,20 @@
+{
+ "schema": "glc-contribution/1",
+ "type": "error",
+ "title": "Example only: a word printed twice in Article 4(2)",
+ "contributor": {"credit_as": "github", "github": "example-handle"},
+ "licence": "CC0-1.0",
+ "jurisdiction": "Example",
+ "level": "national",
+ "language": "en",
+ "act": {"title": "Example Act 2020", "number": "2020/1", "official_url": "https://www.example.gov/acts/2020/1"},
+ "provision": "Article 4(2)",
+ "text_date": "2026-12-01",
+ "quote": "shall be be notified",
+ "what_is_wrong": "The word \"be\" is printed twice.",
+ "why": "The same paragraph in the other official language has the verb once, the 2019 version had it once, and no amendment changed these words.",
+ "source_url": "https://www.example.gov/acts/2020/1#art4",
+ "proposed_kind": "Repeated word",
+ "proposed_labels": ["Text slip", "Wording", "Within one act", "Cosmetic only"],
+ "evidence": [{"url": "https://www.example.gov/acts/2020/1/fr#art4", "note": "The other language version, with the verb once."}]
+}

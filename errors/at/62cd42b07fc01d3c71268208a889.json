@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62cd42b07fc01d3c71268208a889",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/vbv-2011",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/vbv-2011#par:10",
+ "quoted_words": "§ 10. (1) Die Bereitstellung auf dem Markt von Behältern gemäß § 1 Abs. 1 Z 6 und 7 liegt im Anwendungsbereich der Verordnung (EG) Nr. 764/2008 zur Festlegung von Verfahren im Zusammenhang mit der Anwendung bestimmter nationaler technischer Vorschriften für Produkte, die in einem anderen Mitgliedsta",
+ "reason": "cites Verordnung (EG) Nr. 764/2008, which is repealed since 2020-04-18 (replaced by CELEX 32019R0515)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5ad5f",
+ "proof_ids": []
+}

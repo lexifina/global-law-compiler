@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ba380fb1cc7610ee80594a79f1f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1069",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese dell'alimentazione dolciaria.",
+ "provision": "normativa/dpr/1960/1069#ccnl-lavoratori-dell-alimentazione-dolciaria-parte:ii/art:8",
+ "quoted_words": "Il lavoratore intermedio che abbia una anzianita' di servizio di 12 mesi consecutivi presso la stessa azienda ha diritto, per ogni anno, ad un periodo di ferie con decorrenza della retribuzione (paga mensile e contingenza non inferiore a:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cghyz2a",
+ "proof_ids": []
+}

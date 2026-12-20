@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "793b6b100e7e6366a9eba9395a00",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2014/38-companies-act-2014",
+ "act_title": "Companies Act 2014",
+ "provision": "acts/2014/38-companies-act-2014#sec:1571",
+ "quoted_words": "(a) Commission Implementing Decision (EU) 2016/1156 of 14 July 2016 on the adequacy of the competent authorities of the United States of America pursuant to Directive 2006/43/EC of the European Parliament and of the Council, or",
+ "reason": "cites Decision (EU) 2016/1156, which is expired since 2022-07-31",
+ "official_url": "https://www.irishstatutebook.ie/eli/2014/act/38/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvz3152",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c68e310348b4a9da605cb0dc663",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2022/BOE-A-2022-4136",
+ "act_title": "Real Decreto-ley 4/2022, de 15 de marzo, por el que se adoptan medidas urgentes de apoyo al sector agrario por causa de la sequía.",
+ "provision": "estatal/real-decreto-ley/2022/BOE-A-2022-4136#disp-adicional:2",
+ "quoted_words": "Lo dispuesto en en este real decreto-ley se entenderá sin menoscabo de las medidas previstas en el Real Decreto 1/2016, de 8 de enero, por el que se aprueba la revisión de los Planes Hidrológicos de las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Ceuta, Melilla, Segura y Júc",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4136",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvw1462",
+ "proof_ids": []
+}

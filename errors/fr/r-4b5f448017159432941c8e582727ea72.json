@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4b5f448017159432941c8e582727ea72",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/80598_PLU_20181112",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Nouvion",
+ "provision": "acts/reglement/2018/80598_PLU_20181112#chap:iii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_80598/05717fa10587e7d5085e6b8bfc9f230e/80598_reglement_20181112.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6bc935",
+ "proof_ids": []
+}

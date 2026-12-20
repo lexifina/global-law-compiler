@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29d73554abfc32f81f07284cf34a",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1964/17199",
+ "act_title": "الجمعيات التعاونية",
+ "provision": "القوانين/1964/17199#art:50",
+ "quoted_words": "5- تطبق في التصفية أحكام المواد 926 و927 و928 (ما عدا فقرتها الاخيرة التي تنص \"مراعاة القرارات التي يتخذها الشركاء بالاجماع اثناء التصفية\" و929 و930 و931 و932 من قانون الموجبات والعقود.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244931&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h5nkqe7",
+ "proof_ids": []
+}

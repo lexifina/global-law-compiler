@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17d8413a7cf854078afab95fc254",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2019/1037",
+ "act_title": "LEI Nº 1037 DE 24 DE DEZEMBRO DE 2019",
+ "provision": "acts/lei/2019/1037#art:1",
+ "quoted_words": "XXXVI – Matrícula 12.738 de 10.10.2014: Lote Urbano número 38 (trinta e cinco), quadra 02 (dois), com área de 270 (duzentos e setenta metros quadrados), sem acessões, situado na Rua das Camélias, Loteamento Primavera, Município de Princesa.",
+ "reason": "'38 (trinta e cinco)': the words say 35, the figures 38",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/82f0b240-4de9-4fc5-abf5-24098cddd5b4/resource/ff1ecd43-5869-4370-9b24-a2f385e5eed8/download/cigadados_publicacoes_2019_12_26.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008p5c0e3",
+ "proof_ids": []
+}

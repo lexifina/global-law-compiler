@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e4a768c31497b95fcaed86c5cbc",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2021/sv055-55400",
+ "act_title": "Правилник за дополнување на Правилникот за формата и содржината на барањето, потребната документација и образецот на решението за изведување на градбите односно поставување на опремата за кои не е потребно одобрение за градење",
+ "provision": "pravilnik/2021/sv055-55400#art:1",
+ "quoted_words": "- доказ дека изградбата на модуларната градба или група од модуларни градби е финансирана со средства од од Буџетот на Република Северна Македонија или со средства од Европската унија односно друга меѓународна организација.“",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=55400",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k30x232",
+ "proof_ids": []
+}

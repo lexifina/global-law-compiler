@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79cbf107df66b248b149d7d57fc3",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2005/2005-04-29-n3",
+ "act_title": "Règlement grand-ducal du 29 avril 2005 fixant certaines modalités d'application des régimes de soutien communautaires en faveur des producteurs de protéagineux, de fruits à coque et de cultures énergétiques.",
+ "provision": "acts/rgd/2005/2005-04-29-n3#art:13",
+ "quoted_words": "Le premier transformateur doit tenir un registre qui comprend au moins les éléments énumérés à l'article 49 du règlement (CE) n° 2237/2003, dont les inscriptions se font au moins mensuellement et qui fait état des quantités brutes de matières premières livrées par chaque producteur ainsi que des qua",
+ "reason": "cites règlement (CE) n° 2237/2003, which is repealed since 2004-12-31 (replaced by CELEX 32004R1973)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2005/04/29/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxxkk64",
+ "proof_ids": []
+}

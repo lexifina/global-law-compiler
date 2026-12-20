@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:14930b193fcec86b58ad9584be80ea34",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/37132_PLU_20261009",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Loches",
+ "provision": "acts/reglement/2026/37132_PLU_20261009#text",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37132/0f49bc7444eed94a0cee2d5967e3983d/37132_reglement_20261009.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz0dc5c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ca6e5a5f7ae13c8bcf4a5e6777ae",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/1995/농지법시행규칙",
+ "act_title": "",
+ "provision": "부령/1995/농지법시행규칙#art:63",
+ "quoted_words": "법 제54조제2항에서 “일정기간 내에 제8조에 따른 농지취득자격증명이 발급된 농지 등 농림축산식품부령으로 정하는 농지”",
+ "reason": "Act 54(2) concerns requests for documents or statements from landholders. Only Act 54(3) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292765&efYd=20261217&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

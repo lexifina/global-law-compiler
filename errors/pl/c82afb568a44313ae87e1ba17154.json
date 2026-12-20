@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c82afb568a44313ae87e1ba17154",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2023/1228",
+ "act_title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o organizacji rynku mleka i przetworów mlecznych",
+ "provision": "acts/DU/2023/1228#art:65",
+ "quoted_words": "8)   rozporządzenie Komisji (WE) nr 826/2008 z dnia 20 sierpnia 2008 r. ustanawiające wspólne zasady dotyczące przy-",
+ "reason": "cites rozporządzenie Komisji (WE) nr 826/2008, which is repealed since 2016-08-05 (replaced by CELEX 32016R1238)",
+ "official_url": "https://eli.gov.pl/eli/DU/2023/1228/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xv6t589",
+ "proof_ids": []
+}

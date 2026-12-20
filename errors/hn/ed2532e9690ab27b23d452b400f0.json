@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed2532e9690ab27b23d452b400f0",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/20221029-36063-p1-1",
+ "act_title": "Decreto 72-2022 (Congreso Nacional)",
+ "provision": "acts/decreto/2022/20221029-36063-p1-1#art:1",
+ "quoted_words": "en áreas áreas seleccionadas bajo el Proyecto.",
+ "reason": "'áreas áreas': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rbts528",
+ "proof_ids": []
+}

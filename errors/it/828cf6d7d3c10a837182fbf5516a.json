@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "828cf6d7d3c10a837182fbf5516a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2021/17",
+ "act_title": "L.R. 23 giugno 2021, n. 17: Disposizioni urgenti in materia di trasporti.",
+ "provision": "lr/2021/17#art:2",
+ "quoted_words": "Art. 2. (Modifiche all' articolo 19 della legge regionale 4 gennaio 2000 , n.1",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2021;17",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhg9gad",
+ "proof_ids": []
+}

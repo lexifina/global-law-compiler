@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "250f678e13eff8bb925561f22cb9",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihocesky/obec-vidov/2019/1",
+ "act_title": "Stanovení úhrady vodného a stočného ve dvousložkové formě",
+ "provision": "local/jihocesky/obec-vidov/2019/1#art:2",
+ "quoted_words": "Pevná složka vodného a stočného se stanoví podle podle kapacity vodoměru [§ 32 odst. 1 písm. a)], vyhlášky č. 428/2001 Sb., kterou se provádí zákon č. 274/2001 Sb., o vodovodech a kanalizacích).",
+ "reason": "'podle podle': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPGM3FMNAKWQQAA",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e6h1pe2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "28270e56c4cb3fce25fcd354fc5c",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1939/بلا-رقم-187177",
+ "act_title": "يختص بمشروع توزيع القوة الكهربائية في قرى كفرمتى - عبيه عين كسور وغيرها",
+ "provision": "القوانين/1939/بلا-رقم-187177#art:1",
+ "quoted_words": "وبزه, جمهور, بسوس , كحاله, عاريا, شويت , عبادية, هلاليه, بعلشميه, (طبقا للخريطة المربوطة) (1) رويسة البلوط, حارة حمزه, عين الجديده, راس الحرف , القريه).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=187177&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01gz93c3f",
+ "proof_ids": []
+}

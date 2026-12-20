@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c032ca3d48ce1022f3db57cffac",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1877/decreto-6581-de-1877",
+ "act_title": "Decreto nº 6.581, de 25/05/1877",
+ "provision": "decreto/1877/decreto-6581-de-1877#art:20",
+ "quoted_words": "10. Os numeros desse jornal, assim assim como todos os documentos publicados pela secretaria internacional, serão distribuidos ás administrações da União, na proporção do numero das unidades contributivas mencionadas no § 4º. Os exemplares e documentos supplementares que forem reclamados serão pagos",
+ "reason": "'assim assim': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009ref5b4",
+ "proof_ids": []
+}

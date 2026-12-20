@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8037efcf116a0d2f85346a7f5f3e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/11/arrete-2023-11-03-347173",
+ "act_title": "Arrêté du 3 novembre 2023 portant approbation du règlement de l'édition 2024 du concours général agricole",
+ "provision": "2023/11/arrete-2023-11-03-347173#art:2",
+ "quoted_words": "• trophées du meilleur pointeur par espèce (caprine, équine et ovine), du samedi 24 février au dimanche 3 mars 2023 ;",
+ "reason": "'dimanche 3 mars 2023': 2023-03-03 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4w8k06",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f6a7816f9d962302",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

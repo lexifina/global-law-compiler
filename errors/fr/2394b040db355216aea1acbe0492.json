@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2394b040db355216aea1acbe0492",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d641-57-7",
+ "quoted_words": "1° Les poules pondeuses sont élevées selon le mode de production biologique ou selon les dispositions du 1 de l'annexe II du règlement (CE) n° 589/2008 portant modalités d'application du règlement (CE) n° 1234/2007 du Conseil en ce qui concerne les normes de commercialisation applicables aux œufs pe",
+ "reason": "cites règlement (CE) n° 589/2008, which is repealed since 2023-11-27 (replaced by CELEX 32023R2465)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b1719",
+ "proof_ids": []
+}

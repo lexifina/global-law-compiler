@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "41b176ab701dc070da691fceea88",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2007/610/610-10124-sanctions-administratives-et-mesures-destinees-a",
+ "act_title": "",
+ "provision": "ordonnances/2007/610/610-10124-sanctions-administratives-et-mesures-destinees-a#art:1-2",
+ "quoted_words": "Proclamation des résultats et Recours. • Du jeudi le 31 juillet 2008 au dimanche le 31 août 2008 : Grandes vacances. • Du lundi 1er septembre 2008 au vendredi 12 octobre 2008 : Ouverture de la 2ème session, Passation d'examens, Délibération , Proclama-tion des résultats et Recours. vendredi le 19 se",
+ "reason": "'vendredi 12 octobre 2008': 2008-10-12 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005msvq97",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_740543284c38dee6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

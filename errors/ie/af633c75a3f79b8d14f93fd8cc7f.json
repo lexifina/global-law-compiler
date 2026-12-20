@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af633c75a3f79b8d14f93fd8cc7f",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2013/26-central-bank-supervision-and-enforcement-act-2013",
+ "act_title": "Central Bank (Supervision and Enforcement) Act 2013",
+ "provision": "acts/2013/26-central-bank-supervision-and-enforcement-act-2013#sec:88",
+ "quoted_words": "(b) FVCs, within the meaning of Article 1 of Regulation (EC) No 24/2009 of the European Central Bank of 19 December 2008 concerning statistics on the assets and liabilities of financial vehicle corporations engaged in securitisation transactions.",
+ "reason": "cites Regulation (EC) No 24/2009, which is repealed since 2014-12-31 (replaced by CELEX 32013R1075)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2013/act/26/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvv3z31",
+ "proof_ids": []
+}

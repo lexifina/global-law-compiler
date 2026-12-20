@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb23cd567e98d67e66d3d9448fbb",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "acts/law/2005/law-on-environment_2977",
+ "act_title": "Law on Environment",
+ "provision": "acts/law/2005/law-on-environment_2977#art:26",
+ "quoted_words": "responsible for the affairs of the environment shall inform the public on the the",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://cdn.climatepolicyradar.org/navigator/MKD/2005/law-on-environment_8f4f8989c4987d2bb6241ba96756b938.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01jzpf7e3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17c39a4da483c4ee1c1b7ee82596",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:39",
+ "quoted_words": "4) loomse toiduga on kaasas sertifikaat, veterinaarkontrolli tegemist tõendav dokument ja Euroopa Komisjoni otsuse 2000/571/EÜ, mis kehtestab veterinaarkontrolli korra vabatsooni, vabalattu või tollilattu ja väljaspool Euroopa Liidu territoriaalvett rahvusvahelisi vedusid teostavate laevade varustam",
+ "reason": "cites otsuse 2000/571/EÜ, which is repealed since 2019-12-13 (replaced by CELEX 32019R2124)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsg09b",
+ "proof_ids": []
+}

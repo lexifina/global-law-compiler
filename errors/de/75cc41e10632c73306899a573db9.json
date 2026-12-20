@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75cc41e10632c73306899a573db9",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:41",
+ "quoted_words": "1. nach Abschnitt 1.1.2 des Anhangs II der Richtlinie 71/320/EWG des Rates vom 26. Juli 1971 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Bremsanlagen bestimmter Klassen von Kraftfahrzeugen und deren Anhängern (ABl. L 202 vom 6.9.1971, S. 37), die zuletzt durch die Richtlinie",
+ "reason": "cites Richtlinie 71/320/EWG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8j66",
+ "proof_ids": []
+}

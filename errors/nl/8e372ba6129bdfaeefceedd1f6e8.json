@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e372ba6129bdfaeefceedd1f6e8",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2013/25449",
+ "act_title": "Warmteregeling",
+ "provision": "ministeriele-regeling/2013/25449#art:7a",
+ "quoted_words": "d. de mate waarin het warmtenet voldoet aan de definitie voor efficiënte stadsverwarming en -koeling volgend uit artikel 2, lid 41, van Richtlijn 2012/27/EU van het Europees Parlement en de Raad van 25 oktober 2012 betreffende energie-efficiëntie, tot wijziging van Richtlijnen 2009/125/EG en 2010/30",
+ "reason": "cites Richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0033862",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvdyya8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d67c788668224f5cc4ae6548a7e",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/regio-decreto/1902/226",
+ "act_title": "Che approva il Regolamento per la fabbricazione dei pesi, delle misure e degli strumenti per pesare e misurare. (002U0226)",
+ "provision": "normativa/regio-decreto/1902/226#art:35",
+ "quoted_words": "da oltre 1400 fino a 2800 litri all'ora (20 becchi), di due in in due litri almeno;",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7kse2b",
+ "proof_ids": []
+}

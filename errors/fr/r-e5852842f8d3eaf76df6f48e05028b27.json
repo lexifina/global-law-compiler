@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e5852842f8d3eaf76df6f48e05028b27",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/17385_PLU_20251209",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Pierre-d'Oléron",
+ "provision": "acts/reglement/2025/17385_PLU_20251209#doc:2/title:2",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17385/2cf7de03c5b52e071a357abd65bd4503/17385_reglement_20251209.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6k8zeb",
+ "proof_ids": []
+}

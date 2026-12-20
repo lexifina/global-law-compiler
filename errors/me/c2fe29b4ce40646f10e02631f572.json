@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c2fe29b4ce40646f10e02631f572",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "zakon/2026/395607",
+ "act_title": "Zakon o homologaciji vozila, sistema, sastavnih djelova vozila i posebnih tehničkih jedinica",
+ "provision": "zakon/2026/395607#art:44",
+ "quoted_words": "(6) Proizvođači stavljaju na raspolaganje tehničkoj službi odgovornoj za sprovođenje ispitivanja za EU homologaciju tipa motor koji je u skladu sa tipom motora ili, kada je riječ o porodici motora, sa karakteristikama osnovnog motora navedenim u opisnoj mapi iz člana 45 ovog zakona.",
+ "reason": "two subdivisions of one list are designated (6)",
+ "official_url": "https://www.sluzbenilist.me/propisi/395607",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01js2tk00",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_dc6e77af484f0b35",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c7f17432babc91304a55b396930",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l214-23",
+ "quoted_words": "6° Peuvent accéder, sur les véhicules soumis à l'obligation d'en être équipés, au chrono-tachygraphe mentionné par le règlement (CEE) n° 3821/85 et au système de navigation satellite prévu par le règlement (CE) n° 1/2005, et à toutes leurs composantes afin d'en vérifier l'intégrité ou de copier par",
+ "reason": "cites règlement (CEE) n° 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7cxp68",
+ "proof_ids": []
+}

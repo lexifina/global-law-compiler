@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c33ba4992874a699d0ada29b268",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "ley-general-servicios-electricos",
+ "act_title": "Ley General de Servicios Eléctricos",
+ "provision": "ley-general-servicios-electricos#art:47",
+ "quoted_words": "En particular, el informe de la Comisión, que el el Ministerio de Energía deberá tener presente, indicará si la transferencia de concesión en cuestión genera o no pérdidas de eficiencia en el sistema de distribución afectado. Se entenderá que existe pérdida de eficiencia en el sistema de distribució",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=258171",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bmcmdda",
+ "proof_ids": []
+}

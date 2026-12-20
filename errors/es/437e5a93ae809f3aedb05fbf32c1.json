@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "437e5a93ae809f3aedb05fbf32c1",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-318",
+ "act_title": "Real Decreto 4/2014, de 10 de enero, por el que se aprueba la norma de calidad para la carne, el jamón, la paleta y la caña de lomo ibérico.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-318#art:15",
+ "quoted_words": "as en la presente norma, la verificación será llevada a cabo por los organismos o autoridades competentes de control que se reconocen en el marco del Reglamento (UE) N.º 1151/2012 del Parlamento Europeo y del Consejo de 21 de noviembre de 2012 sobre los regímenes de calidad de los productos agrícola",
+ "reason": "cites Reglamento (UE) N.º 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-318",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsr2c0e",
+ "proof_ids": []
+}

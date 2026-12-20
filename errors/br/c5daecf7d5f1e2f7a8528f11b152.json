@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5daecf7d5f1e2f7a8528f11b152",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/2025/133",
+ "act_title": "LEI COMPLEMENTAR Nº 133/2025, DE 25 DE AGOSTO DE 2025",
+ "provision": "acts/lei-complementar/2025/133#art:9",
+ "quoted_words": "· Manter atualizado arquivo de documentos, analisando conteúdo e processando sua classificação, catalogação e registro para para subsidiar pesquisas legislativas;",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/288d969f-1301-4d5f-b3d7-83e6e497320a/resource/ee7351eb-c5f1-42ae-a1fd-92e57c9175dc/download/cigadados_publicacoes_2025_08_28_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007qa6p75",
+ "proof_ids": []
+}

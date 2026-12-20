@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10b4074149372bdda3944f71319f",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1967/arrete-1967-04-17-071726",
+ "act_title": "Arrêté du 17 avril 1967 relatif aux transferts de droits de replantation de vignes",
+ "provision": "textes/arrete/1967/arrete-1967-04-17-071726#art:1",
+ "quoted_words": "Vins du Bugey (et Roussette du Bugey : Tursan, côtes du Marmandais.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nak43ad",
+ "proof_ids": []
+}

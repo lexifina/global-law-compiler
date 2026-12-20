@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ef2301b8bbf5b47bb169858dd61b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/10/arrete-2024-10-16-395309",
+ "act_title": "Arrêté du 16 octobre 2024 autorisant au titre de l'année 2025 l'ouverture d'un concours interne pour le recrutement d'élèves ingénieurs des travaux publics de l'Etat",
+ "provision": "2024/10/arrete-2024-10-16-395309#text",
+ "quoted_words": "La date d'ouverture des inscriptions est fixée au lundi 12 novembre 2024.",
+ "reason": "'lundi 12 novembre 2024': 2024-11-12 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kx317ce",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_fb34de5b4c8db901",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

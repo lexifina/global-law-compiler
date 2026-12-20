@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:53a77406cbf2daec39f277d166396862",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2022/493-2022-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 493/2022 - ARTÍCULO 1º: APROBAR LA MODIFICACIÓN DEL SUBPUNTO C.2. DEL PUNTO “C.- CONDICIONES PARTICULARES” DEL “PROCEDIMIENTO PARA LA CONVERSIÓN REVISIÓN ANUAL MODIFICACIÓN DESMONTAJE BAJA O REINSTALACIÓN DE EQUIPOS COMPLETOS PARA GAS NATURAL COMPRIMIDO (GNC) EN AUTOMOTORES” ARTÍCULO 2º: SUSTITUIR EL SUBPUNTO",
+ "provision": "acts/resolucion/2022/493-2022-t9-r9#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=493&Ano=2022&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dc6vd3",
+ "proof_ids": []
+}

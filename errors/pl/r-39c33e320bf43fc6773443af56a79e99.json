@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:39c33e320bf43fc6773443af56a79e99",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1924/57",
+ "act_title": "Ustawa z dnia 19 grudnia 1923 r. w przedmiocie ratyfikacji projektu konwencji o prawie zrzeszania się i koalicji pracowników rolnych, uchwalonego na III międzynarodowej konferencji pracy w Genewie w 1921 roku.",
+ "provision": "ustawa/1924/57#art:1",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1924/57",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xjzyn80",
+ "proof_ids": []
+}

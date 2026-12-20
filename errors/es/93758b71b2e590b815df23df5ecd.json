@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93758b71b2e590b815df23df5ecd",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-940",
+ "act_title": "Real Decreto 4/2001, de 12 de enero, por el que se establece un régimen de ayudas a la utilización de métodos de producción agraria compatibles con el medio ambiente.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-940#art:1-8",
+ "quoted_words": "eguir asumiendo los compromisos suscritos, debido a causa de fuerza mayor, conforme a los supuestos establecidos en el apartado 2 del artículo 11 del Reglamento (CEE) 3887/92, la Comunidad Autónoma adoptará las medidas necesarias para adaptar los compromisos a la nueva situación de la explotación. S",
+ "reason": "cites Reglamento (CEE) 3887/92, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-940",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq05h07",
+ "proof_ids": []
+}

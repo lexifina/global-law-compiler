@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "701527164bbb629ee9378f5eb2a7",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2014/sv166-34398",
+ "act_title": "Закон за изменување и дополнување на Законот за внатрешната пловидба",
+ "provision": "zakon/2014/sv166-34398#art:2",
+ "quoted_words": "о Капетанијата пред стручна комисија, која на предлог на капетанот на Капетанијата ја формира министерот за транспорт и врски. Комисијата е составена од од претседател и четири члена. Претседател и член на испитната комисија може да биде лице со соодветна стручност согласно со тематските области од",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=34398",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1yps1d",
+ "proof_ids": []
+}

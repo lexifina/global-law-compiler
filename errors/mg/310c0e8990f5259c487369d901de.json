@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "310c0e8990f5259c487369d901de",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2004/13877-2004-portant-organisation-du-concours-de-recrutement",
+ "act_title": "Arrêté n° 13877/2004 du 21 juillet 2004 portant organisation du concours de recrutement des élèves-officiers d'active de la XXXlè promotion de l'Académie Militaire d'Antsirabe",
+ "provision": "arretes/2004/13877-2004-portant-organisation-du-concours-de-recrutement#art:3",
+ "quoted_words": "La rentré officielle aura lieu probablement le jeudi 25 octobre 2004.",
+ "reason": "'jeudi 25 octobre 2004': 2004-10-25 is not a jeudi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=13877/2004#id=37784",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jv4mv69",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7c5702df0bd3c391",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

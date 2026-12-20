@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "6de4a4ce62a2fac576f1a9e2901a",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/cncan/2016/137",
+ "act_title": "Ordinul nr. 137/2016 privind aprobarea Listei cuprinzând organismele de dozimetrie individuală acreditate, desemnate de Comisia Națională pentru Controlul Activităților Nucleare",
+ "provision": "ordin/cncan/2016/137#art:1",
+ "quoted_words": "etrie individuală, telefon/fax 021 457 42 62, posedă Certificatul de acreditare nr. ODA 886/2016, emis la data de 18 mai 2016, care expiră la data de 31 noiembrie 2017;\nd) Societatea Comercială MEDICALCONSULT - S.A. din Lisabona, str. Campo Grande nr. 56, et. 8-A, 1700-093 Portugalia, e-mail info@me",
+ "reason": "'31 noiembrie 2017': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/180940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:0201cfr04",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_1b31af21382ea096",
+  "pf-a05ca6f52d0b#date_2017_11_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ccb5aba2a32ca98d6cc9f31291d",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "ul/1946/855",
+ "act_title": "Vyhláška ministra průmyslu o znárodnění podniku v průmyslu kovodělném, strojírenském, elektrotechnickém, jemné mechaniky a optiky.",
+ "provision": "ul/1946/855#text",
+ "quoted_words": "Zároveň s podnikem se znárodňují v rozsahu plynoucím z ustanovení § 4, odst. 2 dekretu dekretu i veškeré pomocné podniky a pomocné závody, náležící vlastníku podniku, jakož i veškeré podniky a závody, které tvoří s podnikem znárodněným nerozlučný hospodářský celek.",
+ "reason": "'dekretu dekretu': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1946/855",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e0xx5e8",
+ "proof_ids": []
+}

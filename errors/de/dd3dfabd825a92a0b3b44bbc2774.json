@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd3dfabd825a92a0b3b44bbc2774",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/vag_2016",
+ "act_title": "Gesetz über die Beaufsichtigung der Versicherungsunternehmen",
+ "provision": "bund/gesetze/vag_2016#par:93",
+ "quoted_words": "1. Kreditbriefe und Garantien, die von einem unabhängigen Treuhänder als Treuhand für die Versicherungsgläubiger gehalten und von gemäß der Richtlinie 2006/48/EG zugelassenen Kreditinstituten bereitgestellt wurden, und",
+ "reason": "cites Richtlinie 2006/48/EG, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez5sw31",
+ "proof_ids": []
+}

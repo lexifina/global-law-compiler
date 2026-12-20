@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:c6d467f2b78ec72c1318ad70fc08",
+ "country": "ie",
+ "kind": "Wrong references",
+ "act": "acts/statutory-instrument/2012/51",
+ "act_title": "S.I. No. 51/2012 - European Communities (Control of Foot and mouth Disease) Regulations 2012.",
+ "provision": "acts/statutory-instrument/2012/51#text",
+ "quoted_words": "90/425/EC",
+ "reason": "90/425: 79/79 European mentions use EEC, consistent with 1990 numbering. Held title: Council Directive 90/425/EEC of 26 June 1990 concerning veterinary and zo. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.irishstatutebook.ie/eli/2012/si/51/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vvtbh22",
+ "proof_ids": []
+}

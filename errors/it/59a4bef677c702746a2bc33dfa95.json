@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59a4bef677c702746a2bc33dfa95",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2022/10",
+ "act_title": "Adempimenti per i soggetti beneficiari di contributi a carico del bilancio regionale e disposizioni di carattere finanziario.",
+ "provision": "acts/legge-regionale/2022/10#art:3",
+ "quoted_words": "Modifiche alla legge regionale 29 dicembre 2021, n. 22 (Disposizioni",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2022/12/03/22R00481/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm41f04",
+ "proof_ids": []
+}

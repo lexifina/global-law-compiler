@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c3b2ff552c07f9df642c4beb314",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-11879",
+ "act_title": "Real Decreto 1178/2008, de 11 de julio, por el que se establecen las bases reguladoras de las ayudas destinadas a las explotaciones ganaderas, las industrias agroalimentarias y establecimientos de gestión de subproductos para la mejora de la capacidad técnica de gestión de subproductos de origen animal no destinados al consumo humano.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-11879#art:4",
+ "quoted_words": "humano generados en la explotación, distintos de los animales muertos en la explotación ganadera, y que se encuentren en el ámbito de aplicación del Reglamento (CE) n.º 1774/2002, de 3 de octubre de 2002.\n\nb) Construcción, adquisición y mejora de equipamientos para la mejora de las condiciones ambi",
+ "reason": "cites Reglamento (CE) n.º 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-11879",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr83t4c",
+ "proof_ids": []
+}

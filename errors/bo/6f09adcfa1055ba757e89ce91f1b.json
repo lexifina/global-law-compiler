@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f09adcfa1055ba757e89ce91f1b",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1958/sn-0913-cooperativas",
+ "act_title": "Ley de Cooperativas, 13 de septiembre de 1958",
+ "provision": "decretos-leyes/1958/sn-0913-cooperativas#art:16",
+ "quoted_words": "Artículo 16°.- Lo Estatutos a que se refiere esta Ley, son aquellos normas establecidas por los miembros de una sociedad cooperativa, con el el objeto de conformarse a su tipo particular de organización y que han tenido la aprobación legal.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-DL-19580913.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005w6yhc8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ea5bcd9028a3f07cacb32a7c620",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1955/arrete-1955-08-18-297813",
+ "act_title": "Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles",
+ "provision": "textes/arrete/1955/arrete-1955-08-18-297813#art:66",
+ "quoted_words": "e 71/320/CEE modifiée sous réserve que les performances de freinage pour les freins de stationnement, de service et secours, telles que fixées par la directive 71/320/CEE modifiée, soient respectées.\n\n(iv) Lors de la réception, pour l'évaluation de la conformité d'un véhicule aux dispositions de cet",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7xqpa5",
+ "proof_ids": []
+}

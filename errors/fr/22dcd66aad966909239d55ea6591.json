@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22dcd66aad966909239d55ea6591",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:110-13",
+ "quoted_words": "En outre, en application du règlement d'exécution (UE) n° 2015/1962 modifiant le règlement d'exécution (UE) n° 404/2011 portant modalités d'application du règlement (CE) n° 1224/2009 instituant un régime communautaire de contrôle afin d'assurer le respect des règles de la politique commune de la pêc",
+ "reason": "cites règlement d'exécution (UE) n° 2015/1962, which is repealed since 2026-01-09",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njk3d4a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:699e6ba9842b0730a06f53df6202cb81",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/68045_PLU_20231030",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bourbach-le-Bas",
+ "provision": "acts/reglement/2023/68045_PLU_20231030#chap:v",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68045/111708a6d2d0588140ee68b8f1b9d4cf/68045_reglement_20231030.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mrwr9e",
+ "proof_ids": []
+}

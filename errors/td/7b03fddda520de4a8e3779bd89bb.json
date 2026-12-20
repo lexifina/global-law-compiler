@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b03fddda520de4a8e3779bd89bb",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1987/87-020-autorisant-le-gouvernement-a-contracter-un",
+ "act_title": "Ordonnance n° 87-020 du 6 août 1987",
+ "provision": "ordonnances/1987/87-020-autorisant-le-gouvernement-a-contracter-un#art:1",
+ "quoted_words": "éparation d’un projet éducatif unité de compte étant définie à l’article 1°, alinéa 1, de l’accord portant création du Fonds Africain de Développement) pour financer la totalité des coûts en devises et une partie en monnaie locale afférents à l’étude de préparation d’un projet éducatif et ce auprès",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-87-020-1987-08-06-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228ykncd",
+ "proof_ids": []
+}

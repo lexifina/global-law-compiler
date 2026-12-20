@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a43195bee027442f79bfe4a3711",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:11",
+ "quoted_words": "is darf die Bezeichnung „Ausbruch“ nicht angegeben werden. Der Gehalt an flüchtiger Säure darf im Sinn von Anhang I C Z 3 lit. a zweiter Anstrich der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologisc",
+ "reason": "cites Verordnung (EG) Nr. 606/2009, which is repealed since 2019-12-06 (replaced by CELEX 32019R0934)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9db5f",
+ "proof_ids": []
+}

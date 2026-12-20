@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a20aa98968630b558d6842e6b3ca",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2020/230",
+ "act_title": "DECRETO 230/2020, de 23 de diciembre, por el que se establece la estructura orgánica de la Vicepresidencia Segunda y Consellería de Economía, Empresa e Innovación.",
+ "provision": "acts/decree/2020/230#art:12",
+ "quoted_words": "El Servicio de de Coordinación General y Recursos Humanos ejercerá las siguientes funciones:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2021/20210111/AnuncioG0596-301220-0003_es.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h9he68a",
+ "proof_ids": []
+}

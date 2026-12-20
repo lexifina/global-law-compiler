@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f98de691fd72aeafc1ec1853aedf",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2021/law-2021-regolamento-per-l-istituzione-e-la-disciplina-del-canone-unico-patrimoniale-di-cui-alla-legge-160-2019-con-decorrenza-dal-1-gennaio-2021-dfb9ddea",
+ "act_title": "Regolamento per l'istituzione e la disciplina del canone unico patrimoniale di cui alla legge 160/2019 con decorrenza dal 1° gennaio 2021",
+ "provision": "acts/regolamento/2021/law-2021-regolamento-per-l-istituzione-e-la-disciplina-del-canone-unico-patrimoniale-di-cui-alla-legge-160-2019-con-decorrenza-dal-1-gennaio-2021-dfb9ddea#art:6",
+ "quoted_words": "(SUAP) di cui all’art. 16 sexies della L.P. 23/1992).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.cavizzana.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-per-l-istituzione-e-la-disciplina-del-canone-unico-patrimoniale-di-cui-alla-legge-160-2019-con-decorrenza-dal-1-gennaio-2021",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01btpa144",
+ "proof_ids": []
+}

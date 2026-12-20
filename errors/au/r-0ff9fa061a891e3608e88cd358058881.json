@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0ff9fa061a891e3608e88cd358058881",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2008/F2008B00668",
+ "act_title": "Threat Abatement Plan for Predation by Feral Cats",
+ "provision": "acts/instrument/2008/F2008B00668#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2008B00668',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035b7yb0",
+ "proof_ids": []
+}

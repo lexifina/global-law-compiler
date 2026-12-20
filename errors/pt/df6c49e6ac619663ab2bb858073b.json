@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df6c49e6ac619663ab2bb858073b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1964/45xxx/45573",
+ "act_title": "Decreto n.º 45573",
+ "provision": "legislacao/decreto/1964/45xxx/45573#text",
+ "quoted_words": "Paços do Governo da República, 24 de Fevereiro de 1964. - AMÉRICO DEUS RODRIGUES THOMAZ - António de de Oliveira Salazar - António Augusto Peixoto Correia.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/45573-1964-469846",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

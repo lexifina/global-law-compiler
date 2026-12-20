@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "446662cd30e62e39dd6e4c1a5a28",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2013/sv058-28185",
+ "act_title": "Правилник за потребната документација и начинот за стекнување квалификувано учество во друштво за осигурување, осигурително брокерско друштво и друштво за застапување во осигурување",
+ "provision": "pravilnik/2013/sv058-28185#art:3",
+ "quoted_words": "(2) Доколку лицето кое има намера да стекне квалификувано учество во во осигурително брокерско друштво, односно друштво за застапување во осигурување е правно лице, кон барањето од став (1) на овој член ја доставува следната документација:",
+ "reason": "'во во': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=28185",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1ggv86",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8314fb700e1a82e4c5259b4485f5c311",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/38451_PLU_20250218",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Romain-de-Jalionas",
+ "provision": "acts/reglement/2025/38451_PLU_20250218#art:240",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38451/5872c58acdd8f1b7c224b1f0d93f0432/38451_reglement_20250218.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2azb8a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9b39eab2a9b4a229ae45688e83a6",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/1998/ro-9313-motor-vehicles-construction-and-use-order",
+ "act_title": "Motor Vehicles (Construction and Use) (Jersey) Order 1998",
+ "provision": "regulations-and-orders/1998/ro-9313-motor-vehicles-construction-and-use-order#art:74",
+ "quoted_words": "(ii) in any case, in sections 3 and 4 of the Annex to Community Directive 78/507/EEC;",
+ "reason": "cites Directive 78/507/EEC, which is repealed since 2014-10-31",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_9313",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw9ng2d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b39cbd40de031ac707ba12c17bc",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/enacom-resolucion-2025-r95537",
+ "act_title": "Resolución 1387 ENACOM/25",
+ "provision": "acts/resolucion/2025/enacom-resolucion-2025-r95537#pre",
+ "quoted_words": "norma de CELL BROADCASTING (CB), como tecnología para para la implementación de sistema de alarma",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2025/res1387ok.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0028btb41",
+ "proof_ids": []
+}

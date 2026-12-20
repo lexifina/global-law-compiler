@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0035191eae0bf8e6d61b2e93ce7e",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1973/1973-01-23-n1",
+ "act_title": "Règlement ministériel du 23 janvier 1973 relatif à la présentation et la transmission des demandes de concours du Fonds social européen.",
+ "provision": "acts/rmin/1973/1973-01-23-n1#art:5",
+ "quoted_words": "2.contribue à faire face à une situation visée à l'article 5 de la décision du 1er février 1971; dans ce cas la demande fera ressortir que l'opération envisagée répond aux conditions particulières énumérées à l'article 1er du règlement (CEE) n° 2396/71 du Conseil du 8 novembre 1971.",
+ "reason": "cites règlement (CEE) n° 2396/71, which is repealed since 1983-10-23 (replaced by CELEX 31983R2950)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1973/01/23/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hz7t102",
+ "proof_ids": []
+}

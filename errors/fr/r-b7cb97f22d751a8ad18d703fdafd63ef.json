@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b7cb97f22d751a8ad18d703fdafd63ef",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/04066_PLU_20260126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Curbans",
+ "provision": "acts/reglement/2026/04066_PLU_20260126#art:5",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_04066/f1cef5073f35bbf86c3fe973987bf5a4/04066_reglement_20260126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx6ak8b",
+ "proof_ids": []
+}

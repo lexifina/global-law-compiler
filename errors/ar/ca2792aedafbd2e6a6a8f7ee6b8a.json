@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca2792aedafbd2e6a6a8f7ee6b8a",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r65834",
+ "act_title": "Resolución 1441 -E ENACOM/17",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r65834#text",
+ "quoted_words": "VALOR AGREGADO (I.V.A) incluido, en la facturación de la la firma ABELSON S.A.",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res1441.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00275z344",
+ "proof_ids": []
+}

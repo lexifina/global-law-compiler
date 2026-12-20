@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50037fd9197e61faed57b11130ae",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2021/sv147-56401",
+ "act_title": "Правилник за престанување на важењето на Правилникот за формата и содржината на барањето за донесување на решение од директорот на Центарот за социјална работа",
+ "provision": "pravilnik/2021/sv147-56401#pre",
+ "quoted_words": "Врз основа на член 55 став (1) од од Законот за организација и работа на органите на државната управа („Службен весник на Република Македонија“ бр. 58/00, 44/02, 82/08, 167/10, 51/11 и „Службен весник на Република Северна Македонија“ бр.96/19 и 110/19), министерот за труд и социјална политика донесе",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=56401",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k32ez07",
+ "proof_ids": []
+}

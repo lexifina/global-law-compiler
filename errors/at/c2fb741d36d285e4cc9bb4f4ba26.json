@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2fb741d36d285e4cc9bb4f4ba26",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2018/zadig-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2018/zadig-2018#par:25",
+ "quoted_words": "ften dieses Bundesgesetzes, der §§ 4 bis 17, 19 Abs. 2, 20 bis 24, 29 und 40 Abs. 1 FM-GwG sowie der Verpflichtungen des Zahlungsinstitutes gemäß der Verordnung (EU) 2015/847 sind von einem Abschlussprüfer zu prüfen. Diese Prüfung umfasst die Organisationsstruktur und die Verwaltungs-, Rechnungs- un",
+ "reason": "cites Verordnung (EU) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gj452d",
+ "proof_ids": []
+}

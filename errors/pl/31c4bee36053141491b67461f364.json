@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "31c4bee36053141491b67461f364",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2025/1683",
+ "act_title": "Obwieszczenie Ministra Finansów i Gospodarki z dnia 18 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju i Finansów w sprawie urzędów celno-skarbowych oraz podległych im oddziałów celnych, w których są dokonywane czynności przewidziane przepisami prawa celnego w zależności od rodzaju towarów lub procedur celnych, którymi mogą być obejmowane towary",
+ "provision": "acts/DU/2025/1683#par:3",
+ "quoted_words": "z procedury przewidzianej w art. 34 rozporządzenia Komisji (WE) nr 612/2009 z dnia 7 lipca 2009 r. ustanawiającego",
+ "reason": "cites rozporządzenia Komisji (WE) nr 612/2009, which is repealed since 2023-12-27 (replaced by CELEX 32023R2835)",
+ "official_url": "https://eli.gov.pl/eli/DU/2025/1683/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xwazqc5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:533acc5ef7db0cd102ab05f04d3b",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/ordinance/1995/1995-03-13-q325RG00000100",
+ "act_title": "職員の勤務時間、休暇等に関する条例",
+ "provision": "acts/ordinance/1995/1995-03-13-q325RG00000100#text",
+ "quoted_words": "月の翌日の初日",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_honbun/q325RG00000100.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dvez8f2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f51c33fa80741d1adf0e6fc6fd79",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-04-583284",
+ "act_title": "Arrêté du 4 mai 2009 relatif à la réception des véhicules à moteur, de leurs remorques et des systèmes et équipements destinés à ces véhicules en application de la directive 2007/46/CE",
+ "provision": "textes/arrete/2009/arrete-2009-05-04-583284#art:31",
+ "quoted_words": "En application de l'article 44 de la directive 2007/46/CE susvisée, des réceptions nationales au titre de l'article R321-15 du code de la route continuent d'être accordées pour :",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzfpz61",
+ "proof_ids": []
+}

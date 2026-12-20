@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58eeca2e24a2900da1715c78f52f",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/agd/1916/1916-09-05-n3",
+ "act_title": "Arrêté grand-ducal du 5 septembre 1916 portant interdiction d'employer des céréales, des pommes de terre et des fruits dans la fabrication d'eau-de-vie.",
+ "provision": "acts/agd/1916/1916-09-05-n3#art:1",
+ "quoted_words": "ent, seigle, méteil, sarrasin, orge, avoine, maïs, légumes secs, farine de ces substances), des pommes de terre y compris la farine de pommes de terre), des fruits, du vin, du cidre et du poiré.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/agd/1916/09/05/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnt1c15",
+ "proof_ids": []
+}

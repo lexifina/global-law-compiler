@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9201dc66af0263682485e0341faf",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1958/decret-58-873",
+ "act_title": "Décret n°58-873 du 16 septembre 1958 déterminant le classement des cours d'eau en deux catégories",
+ "provision": "textes/decret/1958/decret-58-873#art:26",
+ "quoted_words": "2° Le ruisseau de Lhaut, en amont du pont de la R.N. n° 437 Pontarlier-Saint-Claude, par Mouthe) ; le Drugeon, le Teverot ou ruisseau de Grand-Combe-Châteleu, le ruisseau de Cornabey, le ruisseau de la Tanche, en amont du pont du chemin de fer dit du Disque sur la voie ferrée de Morteau à Villers-le",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8smdd8",
+ "proof_ids": []
+}

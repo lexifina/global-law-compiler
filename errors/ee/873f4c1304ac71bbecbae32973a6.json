@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "873f4c1304ac71bbecbae32973a6",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:8",
+ "quoted_words": "(1) Importimisel kuuluvad veterinaar- ja zootehnilise kontrolli alla Euroopa Komisjoni otsuse 2002/349/EÜ, millega kehtestatakse piiripunktis veterinaarkontrolli alla kuuluvate kaupade loetelu (EÜT L 121 08.05.2002, lk 6–30), lisas loetletud loomad ja loomsed saadused ning Euroopa Komisjoni määruse",
+ "reason": "cites otsuse 2002/349/EÜ, which is repealed since 2007-06-03 (replaced by CELEX 32007D0275)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsh359",
+ "proof_ids": []
+}

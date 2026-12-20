@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb294192ebde0008720db03bdeb1",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1999/notifg-1999",
+ "act_title": "",
+ "provision": "bundesgesetze/1999/notifg-1999#par:1",
+ "quoted_words": "(4) Auf Vorschriften, die von geregelten Märkten im Sinne der Richtlinie 93/22/EWG über Wertpapierdienstleistungen, ABl. Nr. L 141 vom 11. Juni 1993 S 27, anderen Märkten oder Stellen, die auf diesem Gebiet Clearing- oder Abrechnungsaufgaben wahrnehmen, erlassen werden oder für diese gelten, ist nur",
+ "reason": "cites Richtlinie 93/22/EWG, which is repealed since 2007-10-31 (replaced by CELEX 31997L0009, 32004L0039)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h619d5",
+ "proof_ids": []
+}

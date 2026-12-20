@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3b377f4be68c23341d50753291ae",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "ustawa/1924/740",
+ "act_title": "Ustawa z dnia 16 lipca 1924 r. w przedmiocie zmiany niektórych postanowień ustawy z dnia 26 września 1922 r., dotyczącej kwalifikacji zawodowych do nauczania w szkołach średnich ogólno-kształcących i seminarjach nauczycielskich państwowych.",
+ "provision": "ustawa/1924/740#art:9",
+ "quoted_words": "” zastępuje się wyrazami: „Nauczyciele czynni przed wejściem w życie ustawy, którzy przed 1 lipca 1925 r.”; po wyrazach: „artykułami 5, 6 i 8” dodaje się się zdanie: „Minister Wyznań Religijnych i Oświecenia Publicznego może wyjątkowo w ważnych wypadkach załatwić podania, wniesione po powyższym term",
+ "reason": "'się się': the word is printed twice",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1924/740",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0exge9",
+ "proof_ids": []
+}

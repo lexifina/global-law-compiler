@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:4cb4a899f1f2fc03700ab397929877a3",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2014/7.541",
+ "act_title": "DECRETO Nº 7.541, DE 26 DE NOVEMBRO DE 2014",
+ "provision": "acts/decreto/2014/7.541#par:2",
+ "quoted_words": "31 setembro de 2009",
+ "reason": "invalid date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c2244dab-d9e1-4bd3-8a48-e17077a657fd/resource/116471c3-162f-4b91-b8db-c43139f3e3c1/download/cigadados_publicacoes_2014_12_15.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006hw7na8",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_34ae6b7323bf014c",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

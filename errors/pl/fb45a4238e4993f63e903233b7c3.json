@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb45a4238e4993f63e903233b7c3",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2018/349",
+ "act_title": "Rozporządzenie Ministra Finansów z dnia 29 stycznia 2018 r. w sprawie warunków wykonywania kontroli celno-skarbowej przestrzegania przepisów prawa celnego oraz innych przepisów związanych z przywozem i wywozem towarów",
+ "provision": "rozporzadzenie/2018/349#par:32",
+ "quoted_words": "Kontrola miejsca przeznaczonego do wykorzystania cielęciny i wołowiny do produkcji konserw kwalifikujących się do refundacji na podstawie rozporządzenia Komisji (WE) nr 1731/2006 z dnia 23 listopada 2006 r. w sprawie szczególnych zasad stosowania refundacji wywozowych w odniesieniu do niektórych kon",
+ "reason": "cites rozporządzenia Komisji (WE) nr 1731/2006, which is repealed since 2023-12-27 (replaced by CELEX 32023R2835)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2018/349",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkztrb9",
+ "proof_ids": []
+}

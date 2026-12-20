@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba3f0735d13f1235d422aa075eab",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17174",
+ "act_title": "Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17174#art:14",
+ "quoted_words": "1. En cumplimiento del artículo 118 septvicies, apartado 2, letra a), del Reglamento (CE) n.º 1234/2007 del Consejo, de 22 de octubre de 2007, se establece que los vinos varietales deberán someterse a un procedimiento de certificación, aprobación y control, que cada comunidad autónoma deberá regular",
+ "reason": "cites Reglamento (CE) n.º 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs1tc68",
+ "proof_ids": []
+}

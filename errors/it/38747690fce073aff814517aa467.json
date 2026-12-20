@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38747690fce073aff814517aa467",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2023/3",
+ "act_title": "L.R. 9 marzo 2023, n. 3: Legge annuale di riordino dell'ordinamento regionale. Anno 2022.",
+ "provision": "lr/2023/3#art:59",
+ "quoted_words": "Art. 59. (Disposizioni in merito alla costruzione ed esercizio degli impianti fotovoltaici",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2023;3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhhaf56",
+ "proof_ids": []
+}

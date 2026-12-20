@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0fb4dbea789bd6b846769f9c4b1b",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1992/04/28/n1",
+ "act_title": "",
+ "provision": "loi/1992/04/28/n1#art:2",
+ "quoted_words": "La directive 89/48/CEE du 21 décembre 1988 relative à un système général de reconnaissance des diplômes d’enseignement supérieur qui sanctionnent des formations professionnelles d’une durée minimale de trois ans est applicable pour l’admissibilité des candidats au concours réglant l’accès à la fonct",
+ "reason": "cites directive 89/48/CEE, which is repealed since 2007-10-19 (replaced by CELEX 32005L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j256vf7",
+ "proof_ids": []
+}

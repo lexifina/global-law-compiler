@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c42b2d20b935eea4aca3ebcd8827",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/03/arrete-2023-03-01-254473",
+ "act_title": "Arrêté du 1er mars 2023 autorisant au titre de l'année 2023 l'ouverture de l'examen professionnel pour l'accès au grade de technicien supérieur du développement durable",
+ "provision": "2023/03/arrete-2023-03-01-254473#text",
+ "quoted_words": "L'épreuve orale se déroulera à partir du vendredi 4 décembre 2023.",
+ "reason": "'vendredi 4 décembre 2023': 2023-12-04 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kdx93fb",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_fcb1d25a1f9fc28f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

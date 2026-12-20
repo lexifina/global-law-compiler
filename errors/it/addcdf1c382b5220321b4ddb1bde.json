@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "addcdf1c382b5220321b4ddb1bde",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2017/29",
+ "act_title": "Disposizioni collegate alla legge di stabilita' per l'anno 2018.",
+ "provision": "acts/legge-regionale/2017/29#art:30",
+ "quoted_words": "Modifica alla legge regionale 27 dicembre 2011, n. 37 (Disposizioni",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2018/08/11/18R00059/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm2j41c",
+ "proof_ids": []
+}

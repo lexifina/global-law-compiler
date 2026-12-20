@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "260b546648290a7829e316d1e277",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "decision/1999/280",
+ "act_title": "1999/280/EC: Council Decision of 22 April 1999 regarding a Community procedure for information and consultation on crude oil supply costs and the consumer prices of petroleum products",
+ "provision": "decision/1999/280#art:2",
+ "quoted_words": "4. 'crude oil produced in a Member State' shall mean all crude oil produced and refined in a Member State, where such such production represents more than 15 % on an annual basis of the total crude oil supply of that Member State;",
+ "reason": "'such such': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31999D0280",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j1mkm49",
+ "proof_ids": []
+}

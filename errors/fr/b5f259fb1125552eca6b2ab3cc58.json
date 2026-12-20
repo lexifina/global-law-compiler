@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5f259fb1125552eca6b2ab3cc58",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624258",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des véhicules à moteur à trois roues et des quadricycles à moteur en ce qui concerne leurs saillies extérieures",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624258#art:3",
+ "quoted_words": "Le laboratoire de l'Union technique de l'automobile, du motocycle et du cycle (UTAC), autodrome de Linas-Montlhéry, 91310 Linas-Montlhéry, est chargé des essais et inspections permettant le contrôle des prescriptions du chapitre 3 de la directive 97/24/CE susvisée.",
+ "reason": "cites directive 97/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr0rpc6",
+ "proof_ids": []
+}

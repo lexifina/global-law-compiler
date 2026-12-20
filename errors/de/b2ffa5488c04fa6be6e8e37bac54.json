@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2ffa5488c04fa6be6e8e37bac54",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bvlg",
+ "act_title": "Gesetz über die Errichtung eines Bundesamtes für Verbraucherschutz und Lebensmittelsicherheit",
+ "provision": "bund/gesetze/bvlg#par:2",
+ "quoted_words": "7. Wahrnehmung der Funktion eines gemeinschaftlichen und nationalen Referenzlabors für Rückstände nach der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der",
+ "reason": "cites Richtlinie 96/23/EG, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f2y497e",
+ "proof_ids": []
+}

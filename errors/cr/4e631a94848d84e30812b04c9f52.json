@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e631a94848d84e30812b04c9f52",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1989/7138",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1989/7138#art:80",
+ "quoted_words": "exoneración de de determinado tributo, dado que se utiliza, al referirse",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=34518&param2=80895&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8j1j4b",
+ "proof_ids": []
+}

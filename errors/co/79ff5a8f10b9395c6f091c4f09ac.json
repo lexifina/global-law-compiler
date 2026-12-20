@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79ff5a8f10b9395c6f091c4f09ac",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2007/icbf-resolucion-2365-2007",
+ "act_title": "RESOLUCIÓN 2365 2007 “Por la cual se actualiza el Lineamiento Técnico – Administrativo de Hogares Sustitutos”",
+ "provision": "acts/resolución/2007/icbf-resolucion-2365-2007#art:3o",
+ "quoted_words": "En este sentido, se entiende por pérdida de la calidad de Hogar Sustituto, al acto de de retiro de los niños, niñas o adolescentes del hogar y la clausura del mismo.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-2365-de-2007",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyss671",
+ "proof_ids": []
+}

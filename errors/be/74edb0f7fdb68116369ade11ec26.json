@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "74edb0f7fdb68116369ade11ec26",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2009/2009029278",
+ "act_title": "19 mars 2009. - Arrêté du Gouvernement de la Communauté française modifiant l'arrêté royal du 23 octobre 1967 portant règlement général des universités et des centres universitaires de l'Etat",
+ "provision": "arrete/french-community/2009/2009029278#pre",
+ "quoted_words": "Le Gouvernement de la Communauté française, Vu la loi du 28 avril 1953 sur l'organisation de l'enseignement universitaire par l'Etat, notamment les articles 35 et 64, modifiés par les lois du 9 avril 1965 et du 28 mai 1971 et le décret du 31 avril 2004;",
+ "reason": "'31 avril 2004': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2009029278.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004ycz595",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_c9ad15802154df58",
+  "pf-1402003c310f#date_2004_4_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

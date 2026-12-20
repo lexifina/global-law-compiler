@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5d37741670f9cd30a54043d000202a0c",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/code-of-criminal-procedure",
+ "act_title": "Texas Code of Criminal Procedure",
+ "provision": "code/code-of-criminal-procedure#sec:102-11",
+ "quoted_words": "by by",
+ "reason": "same token",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/CR/htm/CR.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026yx39a7",
+ "proof_ids": []
+}

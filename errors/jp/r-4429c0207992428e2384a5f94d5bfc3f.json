@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4429c0207992428e2384a5f94d5bfc3f",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2005/law-2005-c2607-193461-17051585",
+ "act_title": "市川三郷町特定家庭用機器再商品化法に係る手数料徴収条例",
+ "provision": "acts/ordinance/2005/law-2005-c2607-193461-17051585#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-193461-17051585&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d3x8b02",
+ "proof_ids": []
+}

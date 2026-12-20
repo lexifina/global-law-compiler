@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6dd3c1bd992181da190fe2733d5",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/1991/1991-05-30-n2",
+ "act_title": "Règlement grand-ducal du 30 mai 1991 fixant des règles communes pour les transports de voyageurs effectués par autobus et par autocars immatriculés dans un pays du Benelux.",
+ "provision": "acts/rgd/1991/1991-05-30-n2#art:6",
+ "quoted_words": "2)par dérogation aux articles 13, paragraphes 3 et 4, 14 et 16 du règlement (CEE) n° 516/72, l'autorisation pour les services de navette visés à l'article 1er, deuxième tiret, du présent règlement et répondant aux conditions de l'article 6 du règlement (CEE) n° 516/72 sans l'intervention et sans inf",
+ "reason": "cites règlement (CEE) n° 516/72, which is repealed since 1992-06-01 (replaced by CELEX 31992R0684)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1991/05/30/n2/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxd5ned",
+ "proof_ids": []
+}

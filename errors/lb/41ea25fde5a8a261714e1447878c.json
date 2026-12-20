@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41ea25fde5a8a261714e1447878c",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/2001/291",
+ "act_title": "الاجازة للحكومة ابرام اتفاقية قرض بين الجمهورية اللبنانية والصندوق الكويتي للتنمية الاقتصادية العربية",
+ "provision": "القوانين/2001/291#art:1",
+ "quoted_words": "مبلغ يوازي خمسة ملايين دينار كويتي/5.000.000/ د. ك وذلك للمساهمة في تمويل مشروع مدخل بيروت الساحلي الشمالي- طريق ضبية- انطلياس مع وصلة النقاش- الرابية) الموقعة في بيروت بتاريخ 15/10/1999, والمرفقة ربطا.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=8060&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h8egb39",
+ "proof_ids": []
+}

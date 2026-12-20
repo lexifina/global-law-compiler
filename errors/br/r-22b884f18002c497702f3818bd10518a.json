@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22b884f18002c497702f3818bd10518a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/5.119",
+ "act_title": "DECRETO Nº 5.119/2019",
+ "provision": "acts/decreto/2019/5.119#art:2",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/b66d7917-1a15-4490-846e-2968d97be28b/resource/1734a281-e040-4c8e-99e7-44fd0e0dd169/download/cigadados_publicacoes_2019_03_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006z19e37",
+ "proof_ids": []
+}

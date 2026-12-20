@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b77ed64bbf53ff85f11e6fdf8609",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2010/000153767",
+ "act_title": "DECRETO 174/2010, de 21 de septiembre, del Gobierno de Aragón, por el que se aprueba el reglamento de la estructura y funcionamiento de las áreas y sectores del Sistema de Salud de Aragón.",
+ "provision": "acts/decree/2010/000153767#art:62",
+ "quoted_words": "o.-Promover la participación comunitaria en el seno del Sector Sanitario, prestando especial atención a la constitución y funcionamiento de de los Consejos de Salud de Zona.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/d/2010/09/21/174/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h0ww524",
+ "proof_ids": []
+}

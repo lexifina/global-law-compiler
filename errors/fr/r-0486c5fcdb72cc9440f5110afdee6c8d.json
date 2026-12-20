@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0486c5fcdb72cc9440f5110afdee6c8d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/34325_PLU_20221209",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Valros",
+ "provision": "acts/reglement/2022/34325_PLU_20221209#art:10",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34325/06426c626a6df7102841c7a5caeb2646/34325_reglement_20221209.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3net5f",
+ "proof_ids": []
+}

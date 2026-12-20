@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eba2b45045a66cfb2ef8a33ac096",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1997-004",
+ "act_title": "Ley 4/1997, de 10 de julio, de Cajas de Ahorro de Castilla-La Mancha.",
+ "provision": "ley-1997-004#art:84",
+ "quoted_words": "Además por la comisión de infracciones muy graves o graves podrán imponerse las sanciones de multa de hasta 1.000.000 de pesetas, y de hasta 500.000 pesetas, respectivamente. Por la comisión de infracciones leves podrá imponerse la sanción de amonestación privada o la de multa por importe de hasta",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2010-05-22",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-21911",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4nem4e",
+ "proof_ids": []
+}

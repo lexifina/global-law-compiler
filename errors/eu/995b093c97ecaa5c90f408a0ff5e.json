@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "995b093c97ecaa5c90f408a0ff5e",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "member-states-agreement/2000/0922-08",
+ "act_title": "The Schengen acquis - Agreement on the Accession of the Kingdom of Denmark to the Convention implementing the Schengen Agreement of 14 June 1985 on the gradual abolition of checks at the common borders signed at Schengen on 19 June 1990",
+ "provision": "member-states-agreement/2000/0922-08#art:2",
+ "quoted_words": "(a) Politijenestemaend hos lokale politimestre og hos Rigspolitichefen (police officers working for local Chief Constables and for the Office of the Commissioner of Police;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:42000A0922(08",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j6zjx45",
+ "proof_ids": []
+}

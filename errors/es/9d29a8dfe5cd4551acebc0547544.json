@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d29a8dfe5cd4551acebc0547544",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2009/BOE-A-2009-6070",
+ "act_title": "Real Decreto 360/2009, de 23 de marzo, por el que se establecen las bases del programa coordinado de lucha, control y erradicación de la enfermedad de Aujeszky.",
+ "provision": "estatal/real-decreto/2009/BOE-A-2009-6070#art:1-2",
+ "quoted_words": "5. Los movimientos para vida dentro y hacia regiones del territorio nacional incluidas en el anexo II de la Decisión 2008/185/CE, de la Comisión, de 21 de febrero de 2008, se regirán por lo previsto en el artículo 9 y por las garantías suplementarias recogidas en el anexo VII.",
+ "reason": "cites Decisión 2008/185/CE, which is repealed since 2021-04-20 (replaced by CELEX 32021R0620)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-6070",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrjmd72",
+ "proof_ids": []
+}

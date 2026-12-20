@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6b5d209e60f70e780a981c71192c5438",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-du-travail",
+ "act_title": "Code du travail",
+ "provision": "codes/code-du-travail#art:l2232-8",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n0r7568",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab482165da9d092ab8202c6d4c1f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:230-4-5",
+ "quoted_words": "Conformément au règlement (CE) N° 2037/2000 du Parlement européen et du Conseil du 29 juin 2000, tel qu'amendé, relatif à des substances qui appauvrissent la couche d'ozone, l'utilisation de halons comme gaz d'extinction est interdite sur tout navire neuf ou existant.",
+ "reason": "cites règlement (CE) N° 2037/2000, which is repealed since 2009-12-31 (replaced by CELEX 32009R1005)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njmty3a",
+ "proof_ids": []
+}

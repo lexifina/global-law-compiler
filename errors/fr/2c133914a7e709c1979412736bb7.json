@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c133914a7e709c1979412736bb7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-12-08-627125",
+ "act_title": "Arrêté du 8 décembre 1998 relatif à la réception des véhicules à moteur et de leurs remorques en ce qui concerne le freinage",
+ "provision": "textes/arrete/1998/arrete-1998-12-08-627125#art:1",
+ "quoted_words": "Aux fins du présent arrêté, on entend par \" véhicule \" tout véhicule défini à l'article 1er de la directive 71/320/CEE susvisée.",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8b6fcc",
+ "proof_ids": []
+}

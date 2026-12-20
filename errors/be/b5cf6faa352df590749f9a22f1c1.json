@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b5cf6faa352df590749f9a22f1c1",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "loi/finances/1998/1998003158",
+ "act_title": "22 février 1998. - Loi fixant le statut organique de la Banque Nationale de Belgique.",
+ "provision": "loi/finances/1998/1998003158#art:38",
+ "quoted_words": "Annales parlementaires. - Discussion générale : 29 février 1998. - Vote sur l'ensemble : 12 février 1998.",
+ "reason": "'29 février 1998': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/1998003158.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004jxrw8c",
+ "proof_ids": [
+  "pf-1402003c310f#date_1998_2_29",
+  "pf-ba3abca734e9#calendar_spec"
+ ]
+}

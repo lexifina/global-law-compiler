@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b7940d9185e99a98c83d66175d4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-16407",
+ "act_title": "Real Decreto 809/2021, de 21 de septiembre, por el que se aprueba el Reglamento de equipos a presión y sus instrucciones técnicas complementarias.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-16407#art:4-7",
+ "quoted_words": "de las disposiciones recogidas en esta instrucción técnica, deberán contar con un etiquetado de conformidad con lo establecido en el artículo 12 del Reglamento (UE) 517/2014, de 16 de abril de 2014, sobre gases fluorados de efecto invernadero y su Reglamento de ejecución (UE) 2015/2068 de la Comisi",
+ "reason": "cites Reglamento (UE) 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-16407",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvdzpa7",
+ "proof_ids": []
+}

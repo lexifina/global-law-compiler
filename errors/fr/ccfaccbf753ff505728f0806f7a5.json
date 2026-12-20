@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ccfaccbf753ff505728f0806f7a5",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1997/arrete-1997-05-06-623693",
+ "act_title": "Arrêté du 6 mai 1997 relatif aux prescriptions générales applicables aux installations classées pour la protection de l'environnement soumises à déclaration sous la rubrique n° 1419 (emploi ou stockage des oxydes d'éthylène et de propylène)",
+ "provision": "textes/arrete/1997/arrete-1997-05-06-623693#art:1",
+ "quoted_words": "ues nos 4720 ou 4721, la quantité totale susceptible d'être présente dans l'installation étant supérieure ou égale à 500 kg mais inférieure à 5 tonnes) sont soumises aux dispositions de l'annexe I . Les présentes dispositions s'appliquent sans préjudice des autres législations.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8fed92",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7adc69d7df12d65b9a87adc258be3caa",
+ "country": "gr",
+ "kind": "Repeated word",
+ "act": "acts/statute/2020/law-2020-4763-complete",
+ "act_title": "Εθνικό Σύστημα Επαγγελματικής Εκπαίδευσης, Κατάρτισης και Διά Βίου Μ",
+ "provision": "acts/statute/2020/law-2020-4763-complete#doc:2/art:167",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://api.et.gr/apiLAW/1/2020/4763/pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "el",
+ "provision_key": "p:02abnmg3d",
+ "proof_ids": []
+}

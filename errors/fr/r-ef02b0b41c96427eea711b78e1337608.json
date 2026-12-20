@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ef02b0b41c96427eea711b78e1337608",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "acts/arrete/2026/2026-12-02-pm2026-236",
+ "act_title": "Règlementation de la circulation et du stationnement à l'occasion de la manifestation",
+ "provision": "acts/arrete/2026/2026-12-02-pm2026-236#text",
+ "quoted_words": "dimanche 14 décembre 2026",
+ "reason": "weekday",
+ "official_url": "https://www.fonsorbes.fr/wp-content/uploads/2026/12/PM-2026-236-Reglementation-circu-station.-parking-Grand-Trepade.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxm2f0a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e96f0a897304276b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1810ee9c1611a8be0a98000cd3e06876",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/77296_PLU_20251215",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Moissy-Cramayel",
+ "provision": "acts/reglement/2025/77296_PLU_20251215#doc:2/art:8~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77296/29fa09e00b9d5bcb7fba5d79c0f01d8d/77296_reglement_20251215.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzgm8e3",
+ "proof_ids": []
+}

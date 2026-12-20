@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1c74dd288c73526bfc34072fc472",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/brussels-capital/2001/2001031351",
+ "act_title": "26 septembre 2001. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale portant communication des dates des vacances scolaires pour l'année scolaire 2001-2002.",
+ "provision": "arrete/brussels-capital/2001/2001031351#art:1",
+ "quoted_words": "janvier 2002 inclus (congé de Noël); - du lundi 11 février 2002 au vendredi 15 février 2002 inclus (congé de Carnaval); - du lundi 1er avril 2002 au lundi 12 avril 2002 inclus (vacances de Pâques); - du lundi 1er juillet 2002 au dimanche 31 août 2002 inclus (vacances d'été);",
+ "reason": "'lundi 12 avril 2002': 2002-04-12 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2001031351.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004pjmp37",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4b4719ed725d9e71",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

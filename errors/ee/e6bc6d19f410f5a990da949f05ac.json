@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6bc6d19f410f5a990da949f05ac",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/129062014094",
+ "act_title": "Välisõhu kaitse seadus",
+ "provision": "acts/seadus/2004/129062014094#par:106",
+ "quoted_words": "Osoonikihti kahandavad ained on käesoleva seaduse tähenduses ained, mis on nimetatud Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1005/2009 osoonikihti kahandavate ainete kohta (ELT L 286, 31.10.2009, lk 1–30) I ja II lisas.",
+ "reason": "cites määruse (EÜ) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://www.riigiteataja.ee/akt/129062014094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr7rs3a",
+ "proof_ids": []
+}

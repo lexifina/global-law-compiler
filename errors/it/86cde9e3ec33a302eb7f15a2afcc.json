@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86cde9e3ec33a302eb7f15a2afcc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/decreto-del-presidente-della-provincia/2003/140",
+ "act_title": "Regolamento concernente la raccolta della Cicerbita alpina, il divieto di asportazione di bonsai naturali e la rideterminazione dell'elenco delle specie protette in attuazione dell'Art. 3, secondo comma, della legge provinciale 25 luglio 1973, n. 17 (Protezione della flora alpina).",
+ "provision": "acts/decreto-del-presidente-della-provincia/2003/140#art:1",
+ "quoted_words": ", della legge provinciale 25 luglio 1973, n. 17 (Protezione della flora alpina), pone le limitazioni per la raccolta della Cicerbita alpina L. Wallr, (radicchio d'orso e ridetermina l'elenco delle specie del patrimonio floristico naturale per le quali vige il divieto di raccolta e di detenzione stab",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/12/06/003R0795/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0hz12b",
+ "proof_ids": []
+}

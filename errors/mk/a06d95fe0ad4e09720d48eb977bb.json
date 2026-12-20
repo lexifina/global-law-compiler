@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a06d95fe0ad4e09720d48eb977bb",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2009/sv104-17666",
+ "act_title": "Закон за Собранието на Република Македонија",
+ "provision": "zakon/2009/sv104-17666#art:20",
+ "quoted_words": "(1) Надзорна расправа се одржува со цел да се добијат информации и стручни мислења за прашањата од делокруг на матичното работно тело во врска со со утврдувањето и спроведувањето на политиката, извршувањето на законите и другите активности на Владата и на органите на државната управа.",
+ "reason": "'со со': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=17666",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k0ar0ce",
+ "proof_ids": []
+}

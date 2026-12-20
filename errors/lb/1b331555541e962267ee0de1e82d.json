@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b331555541e962267ee0de1e82d",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2011/10/6500",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة رئاسة الجمهورية لعام 2011 على أساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2011/10/6500#art:1",
+ "quoted_words": "المجموع /997.750.000/ل.ل تسعماية وسبعة وتسعون مليونا وسبعماية وخمسون ألف ليرة لبنانية). الى: الجزء الثاني (أ) الباب 1 - رئاسة الجمهورية الفصل 1 - رئاسة الجمهورية الوظيفة 112 - السلطات العامة البند 226 - تجهيزات الفقرة 1 - أثاث ومفروشات وتجهيزات مكتبية النبذة 1 - أثاث ومفروشات وتجهيزات مكتبية /150.00",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=229553&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h3q9vbf",
+ "proof_ids": []
+}

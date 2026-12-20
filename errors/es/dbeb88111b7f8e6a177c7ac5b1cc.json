@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbeb88111b7f8e6a177c7ac5b1cc",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-8647",
+ "act_title": "Real Decreto 739/2015, de 31 de julio, sobre declaraciones obligatorias en el sector vitivinícola.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-8647#art:8",
+ "quoted_words": "2. Además de lo dispuesto en el apartado 1 también serán de aplicación, cuando proceda, las penalizaciones establecidas en el artículo 18 del Reglamento (CE) n.º 436/2009 de la Comisión, de 26 de mayo de 2009.",
+ "reason": "cites Reglamento (CE) n.º 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8647",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htae11c",
+ "proof_ids": []
+}

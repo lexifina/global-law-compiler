@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "909322c1aefbe7fa64589f2f1a5b",
+ "country": "caricom",
+ "kind": "Numbers and dates",
+ "act": "ccj-2022-12-aj",
+ "act_title": "",
+ "provision": "ccj-2022-12-aj#text",
+ "quoted_words": "video conference on Sunday, 14 May 2018. The CCJ allowed the appeal, setting",
+ "reason": "'Sunday, 14 May 2018': 2018-05-14 is not a Sunday",
+ "official_url": "https://ccj.org/wp-content/uploads/2022/07/2022-CCJ-12-AJ.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:00aqch99e",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_adaf4ac0d6091ce6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

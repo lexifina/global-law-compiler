@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a405286ac861704e8db706c3864928b3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/09209_PLU_20210911",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montjoie-en-Couserans",
+ "provision": "acts/reglement/2021/09209_PLU_20210911#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_09209/9b8365d9a060e7338bc2a2bb269c6c53/09209_reglement_20210911.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jznf2b3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51f20f7f9550ffa3a3f298bdefd4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-32",
+ "quoted_words": "I.-Les obligations liées au paiement mentionné à l'article D. 615-31 et prévues au 3 de l'article 43 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 sont regardées comme satisfaites si elles sont exécutées dans le cadre d'un schéma de certification d'équivalenc",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7axb57",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d698f305481bdbe3fc9b3cf8b1b",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2019/089-eu-legislation-wild-aquatic-animals-food-and-feed-regulation",
+ "act_title": "EU Legislation (Wild Aquatic Animals - Food and Feed) (Jersey) Regulations 2019",
+ "provision": "regulations-and-orders/2019/089-eu-legislation-wild-aquatic-animals-food-and-feed-regulation#reg:2",
+ "quoted_words": "(j) Commission Regulation (EC) No 1881/2006 of 19 December 2006 setting maximum levels for certain contaminants in foodstuffs (OJ L 364, 20.12.2006, p. 5);",
+ "reason": "cites Regulation (EC) No 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_89_2019",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw9beaa",
+ "proof_ids": []
+}

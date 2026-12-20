@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cefc1e6886e3199105089d772456",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-04-08-627914",
+ "act_title": "Arrêté du 8 avril 1999 fixant la liste des objectifs nutritionnels particuliers des aliments diététiques pour animaux",
+ "provision": "textes/arrete/1999/arrete-1999-04-08-627914#art:1",
+ "quoted_words": "cernés et les mentions particulières d'étiquetage, prévues à l'article 18-1 du décret du 15 septembre 1986 susvisé, sont fixées dans l'annexe I de la directive 2008/38/CE du Parlement européen et du Conseil du 8 mars 2008 établissant une liste des destinations des aliments pour animaux visant des ob",
+ "reason": "cites directive 2008/38/CE, which is repealed since 2020-12-24 (replaced by CELEX 32020R0354)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4kq123",
+ "proof_ids": []
+}

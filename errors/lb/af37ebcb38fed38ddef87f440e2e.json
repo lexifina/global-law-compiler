@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af37ebcb38fed38ddef87f440e2e",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم-الاشتراعية/1967/36",
+ "act_title": "غرف التجارة والصناعة",
+ "provision": "المراسيم-الاشتراعية/1967/36#art:8",
+ "quoted_words": "1 - تصديق الفواتير واعطاء الشهادة اللازمة بصحة اسعار البضائع (ويعني بالبضائع في هذا المرسوم الاشتراعي جميع المنتجات الزراعية والمواد الطبيعية والسلع الصناعية المصدرة.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=203220&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h173bdf",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "acf2d3831fda170c6eb00c1f1a14",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihocesky/mesto-veseli-nad-luznici/2005/7",
+ "act_title": "o zřízení Městské policie Veselí nad Lužnicí",
+ "provision": "local/jihocesky/mesto-veseli-nad-luznici/2005/7#art:2",
+ "quoted_words": "(2) Úkoly městské policie vykonávají strážníci městské policie.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPESD5V5WUNVUPS",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5xd39b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_5e22450f4016126d",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

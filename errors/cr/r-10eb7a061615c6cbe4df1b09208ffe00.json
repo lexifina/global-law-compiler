@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:10eb7a061615c6cbe4df1b09208ffe00",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2005/32633",
+ "act_title": "Decreto Ejecutivo 32633",
+ "provision": "decretos-ejecutivos/2005/32633#art:113",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=55518&param2=60834&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dbqv54b",
+ "proof_ids": []
+}

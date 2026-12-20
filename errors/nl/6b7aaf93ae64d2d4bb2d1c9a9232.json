@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b7aaf93ae64d2d4bb2d1c9a9232",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2006/72",
+ "act_title": "Beleidsregel ontheffingverlening LZV 2006",
+ "provision": "zbo/2006/72#art:3",
+ "quoted_words": "s. De stuurinrichting van trekkende eenheden is aan de linkerzijde in de cabine aangebracht, bedoeld in bijlage I, punt 1.3, van richtlijn nr. 70/311/EEG.",
+ "reason": "cites richtlijn nr. 70/311/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0019724",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsndr0e",
+ "proof_ids": []
+}

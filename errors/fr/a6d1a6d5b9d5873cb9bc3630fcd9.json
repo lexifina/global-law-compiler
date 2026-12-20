@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a6d1a6d5b9d5873cb9bc3630fcd9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2003/05/arrete-2003-04-29-228757",
+ "act_title": "Arrêté du 29 avril 2003 portant ouverture de la sélection professionnelle permettant aux agents civils des services hospitaliers qualifiés du service de santé des armées de suivre une formation d'aide-soignant au titre de l'année 2005",
+ "provision": "2003/05/arrete-2003-04-29-228757#text",
+ "quoted_words": "L'épreuve écrite se déroulera à Paris le lundi 8 septembre 2203.",
+ "reason": "'lundi 8 septembre 2203': 2203-09-08 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwehea1",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_ba772a9089978c5b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

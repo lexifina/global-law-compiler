@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc530bd394bda564c2ab5e12e7bf",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1400",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese conciarie.",
+ "provision": "normativa/dpr/1960/1400#ccnl:12/marzo:1959/part:iii/art:39",
+ "quoted_words": "Lo stesso trattamento verra' usato agli impiegati che, qualunque sia l'anzianita' di servizio, diano le (dimissioni dopo aver superato, se uomini, gli anni 60 e, se donne, gli anni 55 di eta'.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6tb2a5",
+ "proof_ids": []
+}

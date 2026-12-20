@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6331e575abed34bd24c0e77aa9fd",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2018/1480",
+ "act_title": "Ustawa z dnia 5 lipca 2018 r. o tachografach",
+ "provision": "ustawa/2018/1480#art:48",
+ "quoted_words": "2. Dane pobrane z tachografu cyfrowego i karty kierowcy podmiot, o którym mowa w ust. 1, przechowuje w oryginalnym formacie, zgodnym z dodatkiem 7 do załącznika 1B do rozporządzenia Rady (EWG) nr 3821/85 albo dodatkiem 7 do załącznika 1C do rozporządzenia (UE) 2016/799.",
+ "reason": "cites rozporządzenia Rady (EWG) nr 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2018/1480",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkydscb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e0c7d5556369ca86c47e6c8bfb5",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2024/1694",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 listopada 2024 r. w sprawie wysokości opłaty związanej z wydaniem paszportu dla przemieszczanych w celach niehandlowych zwierząt domowych towarzyszących podróżnym",
+ "provision": "rozporzadzenie/2024/1694#par:1",
+ "quoted_words": "Określa się wysokość opłaty za wydanie paszportu, o którym mowa w art. 21 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 576/2013 z dnia 12 czerwca 2013 r. w sprawie przemieszczania o charakterze niehandlowym zwierząt domowych oraz uchylającego rozporządzenie (WE) nr 998/2003 (Dz. Urz. UE L",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1694",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xmcsd60",
+ "proof_ids": []
+}

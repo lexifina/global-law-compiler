@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e14032ffdc883ee00ed943e71e79",
+ "country": "sm",
+ "kind": "Punctuation",
+ "act": "sostegno-allo-sviluppo-economico/legge-2013-71",
+ "act_title": "LEGGE 27 GIUGNO 2013 N.71",
+ "provision": "sostegno-allo-sviluppo-economico/legge-2013-71#art:36",
+ "quoted_words": "degli integratori alimentari, dei prodotti della salute e del benessere fisico)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:021tcp7e5",
+ "proof_ids": []
+}

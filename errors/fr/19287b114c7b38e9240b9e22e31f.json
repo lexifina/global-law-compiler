@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19287b114c7b38e9240b9e22e31f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-06-23-635007",
+ "act_title": "Arrêté du 23 juin 2003 fixant les mesures de lutte contre la peste porcine classique",
+ "provision": "textes/arrete/2003/arrete-2003-06-23-635007#art:2",
+ "quoted_words": "à 800 animaux au km2 ; l'exploitation en question doit être située soit dans une région telle que définie à l'article 2, paragraphe 2, point p, de la directive 64/432/CEE modifiée du Conseil, dans laquelle la densité de porcs détenus dans des exploitations est supérieure à 300 animaux au km2, soit à",
+ "reason": "cites directive 64/432/CEE, which is repealed since 2021-04-20 (replaced by CELEX 31972L0462, 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m80m0e9",
+ "proof_ids": []
+}

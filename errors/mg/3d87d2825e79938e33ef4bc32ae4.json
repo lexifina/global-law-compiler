@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3d87d2825e79938e33ef4bc32ae4",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "decrets/2013/2013-155-fixant-les-conditions-d-application-de-la-loi",
+ "act_title": "Décret n° 2013-155 du 12 mars 2013 fixant les conditions d'application de la loi organique n° 2012-016 du 01 août 2012 relative aux premières élections législatives de la Quatrième République",
+ "provision": "decrets/2013/2013-155-fixant-les-conditions-d-application-de-la-loi#art:50",
+ "quoted_words": "Transition fixe également, par décision, le siège et la composition de l’organe de vérification et d’enregistrement des candidatures au plus tard le jeudi 05 avril 2013. Ses membres sont nommés par décision de la Commission Electorale de District au plus tard le mardi 09 avril 2013.",
+ "reason": "'jeudi 05 avril 2013': 2013-04-05 is not a jeudi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2013-155#id=41976",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jwbq24f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dc33cd1abf89de12",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

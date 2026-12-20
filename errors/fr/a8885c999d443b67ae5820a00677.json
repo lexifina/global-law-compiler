@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a8885c999d443b67ae5820a00677",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/06/arrete-2021-06-08-673113",
+ "act_title": "Arrêté du 8 juin 2021 autorisant l'ouverture au ministère de la justice au titre de l'année 2022 de l'examen professionnel pour l'accès au corps interministériel des attachés d'administration de l'Etat",
+ "provision": "2021/06/arrete-2021-06-08-673113#text",
+ "quoted_words": "Les candidats admissibles devront transmettre par voie postale, en 2 exemplaires et au plus tard le lundi 16 mars 2022, un dossier de reconnaissance des acquis de leur expérience professionnelle (RAEP) à l'adresse suivante : ministère de la justice, SRH/ SDPP/ BRFP/section du recrutement, examen pro",
+ "reason": "'lundi 16 mars 2022': 2022-03-16 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mjwts58",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dea50fb4c23e4a0b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

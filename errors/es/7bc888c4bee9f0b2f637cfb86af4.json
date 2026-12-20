@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7bc888c4bee9f0b2f637cfb86af4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-7656",
+ "act_title": "Real Decreto 627/2014, de 18 de julio, de asistencia a las víctimas de accidentes ferroviarios y sus familiares.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-7656#art:15",
+ "quoted_words": "relación con el accidente, incluyendo los detalles sobre los seguros suscritos y los pagos adelantados que procedan de conformidad con lo previsto en Reglamento (CE) 1371/2007 del Parlamento Europeo y del Consejo, de 23 de octubre de 2007, sobre los derechos y las obligaciones de los viajeros de fer",
+ "reason": "cites Reglamento (CE) 1371/2007, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7656",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hstyg72",
+ "proof_ids": []
+}

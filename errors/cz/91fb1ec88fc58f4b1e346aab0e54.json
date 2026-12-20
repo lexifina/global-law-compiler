@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "91fb1ec88fc58f4b1e346aab0e54",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "sb/2009/416",
+ "act_title": "Zákon o urychlení výstavby dopravní infrastruktury",
+ "provision": "sb/2009/416#par:2n",
+ "quoted_words": "(4) Strategickou investiční stavbu lze v územně plánovací dokumentaci vymezit jako veřejně prospěšnou stavbu podle stavebního zákona.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/416",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dxpwzab",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3b341a69389236f7",
+  "pf-930d342b7ba2#par_repeat_c55ed1907efc",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

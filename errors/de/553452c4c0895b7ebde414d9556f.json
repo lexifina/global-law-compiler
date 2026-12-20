@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "553452c4c0895b7ebde414d9556f",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/051110000000/ortsrecht/satzung-ueber-kostenersatz-fuer-einsaetze-und-ueber-gebuehren-fuer-die-durchfuehrung-von-brandverhuetungsschau",
+ "act_title": "Satzung über Kostenersatz für Einsätze und über Gebühren für die Durchführung von Brandverhütungsschauen der Feuerwehr der Landeshauptstadt Düsseldorf",
+ "provision": "kommunen/051110000000/ortsrecht/satzung-ueber-kostenersatz-fuer-einsaetze-und-ueber-gebuehren-fuer-die-durchfuehrung-von-brandverhuetungsschau#par:3",
+ "quoted_words": "(3) Unberührt bleibt das Recht anderer Behörden z.B. Bauaufsicht) zur Erhebung von Gebühren aufgrund besonderer Vorschriften, wenn sie in eigener Zuständigkeit an der Durchführung der Brandverhütungsschau teilgenommen haben oder nach Durchführung der Brandverhütungsschau tätig geworden sind.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f2smq90",
+ "proof_ids": []
+}

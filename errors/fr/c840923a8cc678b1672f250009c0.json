@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c840923a8cc678b1672f250009c0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/09/arrete-2022-09-15-299330",
+ "act_title": "Arrêté du 15 septembre 2022 relatif à l'avis de vacances d'emplois d'attaché d'administration hospitalière réservés aux seuls élèves attachés hospitaliers (promotion EHESP 2022)",
+ "provision": "2022/09/arrete-2022-09-15-299330#text",
+ "quoted_words": "Les propositions de candidatures retenues des directeurs d'établissements doivent être adressées, par voie électronique à l'adresse de courriel suivante : [email address removed] au plus tard le jeudi 7 octobre 2022.",
+ "reason": "'jeudi 7 octobre 2022': 2022-10-07 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mfahwf3",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_8a67beea464c9dc4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

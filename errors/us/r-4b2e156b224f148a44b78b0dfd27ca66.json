@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4b2e156b224f148a44b78b0dfd27ca66",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/health-and-safety-code",
+ "act_title": "Texas Health and Safety Code",
+ "provision": "code/health-and-safety-code#sec:247-459",
+ "quoted_words": "by by",
+ "reason": "same token",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026zzzy65",
+ "proof_ids": []
+}

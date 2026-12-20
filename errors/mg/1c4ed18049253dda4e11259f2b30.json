@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1c4ed18049253dda4e11259f2b30",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2006/18410-2006-portant-ouverture-d-n-concours-professionnel-et-d",
+ "act_title": "Arrêté n° 18410/2006 du 26 octobre 2006 portant ouverture d'n concours professionnel et d'un concours direct pour le recrutement de 30 élèves-Percepteurs Principaux des Finances",
+ "provision": "arretes/2006/18410-2006-portant-ouverture-d-n-concours-professionnel-et-d#art:4",
+ "quoted_words": "Journée du Samedi 05 Janvier 2007",
+ "reason": "'Samedi 05 Janvier 2007': 2007-01-05 is not a Samedi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=18410/2006#id=38862",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jvet3e0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_6084daa56feeb379",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

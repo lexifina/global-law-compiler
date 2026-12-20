@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "726fc5a8bd07b824f616c3785c2a",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2024/BOE-A-2024-10235",
+ "act_title": "Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
+ "provision": "estatal/real-decreto-ley/2024/BOE-A-2024-10235#pr",
+ "quoted_words": "isposiciones finales modificativas, concurre en la medida en que son ajustes necesarios e imprescindibles para cumplir el objetivo de la modificación del del texto refundido de la Ley General de la Seguridad Social en materia de protección por desempleo en su nivel asistencial.\n\nPor otra parte, resp",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-10235",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hw7fm81",
+ "proof_ids": []
+}

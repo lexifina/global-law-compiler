@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "125dca047e1c2e6735066b3dca4a",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/lenns",
+ "act_title": "Lennundusseadus (LennS)",
+ "provision": "seadused/lenns#para:50b-2",
+ "quoted_words": "- 1) marsruudil või terminalis osutatavate lennuliiklusteenuste eest komisjoni määruse (EÜ) nr 1794/2006, milles sätestatakse aeronavigatsiooniteenuste ühine maksustamiskava (ELT L 341, 7.12.2006, lk 3–16), kohaselt;",
+ "reason": "cites määruse (EÜ) nr 1794/2006, which is repealed since 2014-12-31 (replaced by CELEX 32013R0391)",
+ "official_url": "https://www.riigiteataja.ee/akt/109072026069",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gph8625",
+ "proof_ids": []
+}

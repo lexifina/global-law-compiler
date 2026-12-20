@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4868f56072413b8bf55060ffbd07",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/sgb_8",
+ "act_title": "Sozialgesetzbuch (SGB) - Achtes Buch (VIII) - Kinder- und Jugendhilfe - (Artikel 1 des Gesetzes v. 26. Juni 1990, BGBl. I S. 1163)",
+ "provision": "bund/gesetze/sgb_8#par:42b",
+ "quoted_words": "3. dessen Zusammenführung mit einer verwandten Person kurzfristig erfolgen kann, zum Beispiel aufgrund der Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines",
+ "reason": "cites Verordnung (EU) Nr. 604/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1351)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3cep2d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9c0138a7a8f4eaab9da39a23c67",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17174",
+ "act_title": "Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17174#art:2",
+ "quoted_words": "3. Por otra parte, en el marco del Reglamento (CE) n.º 436/2009 de la Comisión, de 26 de mayo de 2009, el artículo 11 es de aplicación a los productos del sector vitivinícola que se almacenen, a granel, en España.",
+ "reason": "cites Reglamento (CE) n.º 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs1tkf6",
+ "proof_ids": []
+}

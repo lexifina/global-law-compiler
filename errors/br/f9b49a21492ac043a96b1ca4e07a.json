@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9b49a21492ac043a96b1ca4e07a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2006/29079",
+ "act_title": "DECRETO Nº 29.079, DE 29 DE MARÇO DE 2006.",
+ "provision": "acts/decreto/2006/29079#art:2",
+ "quoted_words": "Superavit Financeiro do exercício de 2005, apurado na posição financeira do Tribunal de Justiça, no valor de de R$ 11.010.000,00 (onze milhões e dez mil reais).",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=42352&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008cevz63",
+ "proof_ids": []
+}

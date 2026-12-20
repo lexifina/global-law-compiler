@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "16b721d2af776833811a7f9dcacd",
+ "country": "td",
+ "kind": "Numbers and dates",
+ "act": "decrets/2002/02-296-portant-declaration-dune-journee-de-deuil-national",
+ "act_title": "Décret n° 02-296 du 5 juillet 2002",
+ "provision": "decrets/2002/02-296-portant-declaration-dune-journee-de-deuil-national#art:1",
+ "quoted_words": "Suite aux décès tragiques de nos seize (16) compatriotes survenus dans le crash du Boeing 707 de la compagnie prestige Airline le lundi 4 juillet 2002 en République Centrafricaine, la journée du lundi 8 juillet 2002 est déclarée journée de Deuil National.",
+ "reason": "'lundi 4 juillet 2002': 2002-07-04 is not a lundi",
+ "official_url": "https://legitchad.org/textes/decrets/decret-02-296-2002-07-05-pr-pm-02/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0227d6dcc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_18e12829b4c960e7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

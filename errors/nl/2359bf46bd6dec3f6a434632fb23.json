@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2359bf46bd6dec3f6a434632fb23",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-10",
+ "quoted_words": "– verordening (EG) nr. 543/2008: verordening (EG) nr. 543/2008 van de Commissie van 16 juni 2008 houdende uitvoeringsbepalingen voor Verordening (EG) nr. 1234/2007 van de Raad wat betreft de handelsnormen voor vlees van pluimvee (Pb EU 2008, L 157).",
+ "reason": "cites verordening (EG) nr. 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8w3fe",
+ "proof_ids": []
+}

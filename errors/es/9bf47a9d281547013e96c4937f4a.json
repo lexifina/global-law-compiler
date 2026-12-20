@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9bf47a9d281547013e96c4937f4a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-14245",
+ "act_title": "Real Decreto 1780/2004, de 30 de julio, sobre el desarrollo y seguimiento de las campañas de determinados cítricos enviados a la transformación.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-14245#art:4",
+ "quoted_words": "1. Las organizaciones de productores que deseen participar en este régimen de ayudas, celebrando contratos, lo comunicarán a la autoridad competente dentro del plazo previsto en el artículo 13 del Reglamento (CE) n.º 2111/2003.",
+ "reason": "cites Reglamento (CE) n.º 2111/2003, which is expired since 2014-03-12",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-14245",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqdsqb7",
+ "proof_ids": []
+}

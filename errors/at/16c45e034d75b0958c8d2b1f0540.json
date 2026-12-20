@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16c45e034d75b0958c8d2b1f0540",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1968/tuberkulosegesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1968/tuberkulosegesetz#par:12a",
+ "quoted_words": "(2) Das Bundesministerium für Gesundheit ist verpflichtet, die in Abs. 1 genannten Angaben der Europäischen Kommission und den zuständigen Behörden der Mitgliedstaaten über das in Art. 8 des Beschlusses Nr. 1082/2013/EU vorgesehene Schnellwarnsystem umgehend zu übermitteln.",
+ "reason": "cites Beschlusses Nr. 1082/2013/EU, which is repealed since 2022-12-25 (replaced by CELEX 32022R2371)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hade0a",
+ "proof_ids": []
+}

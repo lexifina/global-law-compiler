@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f8a567a93db48483cb08c6c352c",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2010/787",
+ "act_title": "Rozporządzenie Ministra Rozwoju z dnia 9 czerwca 2010 r. w sprawie udzielania pomocy na rewitalizację w ramach regionalnych programów operacyjnych",
+ "provision": "rozporzadzenie/2010/787#par:19",
+ "quoted_words": "- 2) kryteria, o których mowa w art. 65 lit. a rozporządzenia Rady (WE) nr 1083/2006 .",
+ "reason": "cites rozporządzenia Rady (WE) nr 1083/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1303)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2010/787",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkgtd39",
+ "proof_ids": []
+}

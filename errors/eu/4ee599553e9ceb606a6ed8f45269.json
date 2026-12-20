@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ee599553e9ceb606a6ed8f45269",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive (EU) 2018/1673 (money laundering by criminal law)",
+ "act_title": "\"Criminal activity\" covers offences with \"a maximum of more than one year\" (English and four others) but \"cel puțin un a",
+ "provision": "Art. 2(1), maximum threshold",
+ "quoted_words": "EN: by deprivation of liberty or a detention order for a maximum of more than one year || RO: se pedepsește cu privarea de libertate sau cu o măsură de siguranță privativă de libertate a cărei limită superioară este de cel puțin un an",
+ "reason": "\"Criminal activity\" covers offences with \"a maximum of more than one year\" (English and four others) but \"cel puțin un an\" in Romanian, which adds every offence with a one-year maximum.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1673 | https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32018L1673",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, ro",
+ "provision_key": "",
+ "proof_ids": []
+}

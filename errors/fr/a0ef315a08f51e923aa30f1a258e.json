@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a0ef315a08f51e923aa30f1a258e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-education",
+ "act_title": "Code de l'éducation",
+ "provision": "codes/code-de-l-education#art:d754-3",
+ "quoted_words": "2° Ecole nationale d'administration pénitentiaire (ENAP) : décret n° 2000-1328 du 26 décembre 2000.",
+ "reason": "cites textes/decret/2000/decret-2000-1328, which is repealed since 2022-05-01",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00ngp9h01",
+ "proof_ids": []
+}

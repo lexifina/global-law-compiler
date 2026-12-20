@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "97df9c4f3d564985a6aecc5710e7",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/agd/1945/1945-06-16-n4",
+ "act_title": "Arrêté grand-ducal du 16 juin 1945, portant modification des art. 60 et 61 de l'arrêté grand-ducal du 21 décembre 1861, sur l'amélioration de la race des chevaux, des bêtes à cornes et des porcs.",
+ "provision": "acts/agd/1945/1945-06-16-n4#art:60",
+ "quoted_words": "1°ceux qui ont fait servir à la monte des animaux d'autrui une bête mâle non admise conformément au règlement sur la matière, ou qui a été réformée ou interdite en suite des art. 10, 11, 12, 14 ou 15 du règlement du 29 février 1945;",
+ "reason": "'29 février 1945': no such date",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/agd/1945/06/16/n4/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hp44v6a",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_9f7cc17135e9b7b9",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "083810d0bf64b50deafb156b07b0",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanzas/2017/ordenanza-2017-35540",
+ "act_title": "Ordenanza 35540/2017",
+ "provision": "acts/ordenanzas/2017/ordenanza-2017-35540#art:3",
+ "quoted_words": "convienen en celebrar un convenio específico de de colaboración que se regirá por las",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/35622",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0020kdv7a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2204b97f1081aaa5d95e1a544f4957e3",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/413",
+ "act_title": "DECRETO Nº 413/2024",
+ "provision": "acts/decreto/2024/413#art:9",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6317b737-4a69-4add-9194-bf7b6541d676/resource/88354451-c0fd-4ee9-964c-4951fd67c9ee/download/cigadados_publicacoes_2024_06_05_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008h93h01",
+ "proof_ids": []
+}

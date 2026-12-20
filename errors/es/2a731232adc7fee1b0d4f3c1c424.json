@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a731232adc7fee1b0d4f3c1c424",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16090",
+ "act_title": "Real Decreto 1614/2008, de 3 de octubre, relativo a los requisitos zoosanitarios de los animales y de los productos de la acuicultura, así como a la prevención y el control de determinadas enfermedades de los animales acuáticos.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16090#art:14",
+ "quoted_words": "3. Estarán sujetos a notificación con arreglo al sistema informático veterinario integrado TRACES, establecido por la Decisión 2003/623/CE, de la Comisión, de 19 de agosto de 2003, los siguientes movimientos:",
+ "reason": "cites Decisión 2003/623/CE, which is repealed since 2019-12-13 (replaced by CELEX 32019R1715)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16090",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr8w20f",
+ "proof_ids": []
+}

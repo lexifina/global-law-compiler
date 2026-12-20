@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bff5a9cd48803d46f439029d1c3b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-7707",
+ "act_title": "Real Decreto 912/2012, de 8 de junio, por el que se establece el título de Técnico Deportivo Superior en Esgrima y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-7707#ai:15",
+ "quoted_words": "– La asistencia en situación de colaboración-oposición de las acciones de de ataque simples (diagonales por abajo con pronación, con supinación y en punta), de los ataques sobre la preparación (con fondo y con flecha de sable), de las acciones contraofensivas compuestas (la finta en tiempo), y de la",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-7707",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsbf008",
+ "proof_ids": []
+}

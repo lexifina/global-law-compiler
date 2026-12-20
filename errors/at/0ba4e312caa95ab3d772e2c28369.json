@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ba4e312caa95ab3d772e2c28369",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2018/festlegung-einheitlicher-standards-beim",
+ "act_title": "",
+ "provision": "bundesgesetze/2018/festlegung-einheitlicher-standards-beim#par:4",
+ "quoted_words": "erneuert worden sind, müssen mindestens den technischen Spezifikationen gemäß Anhang II Nummer 1.1 (Normalladepunkte) und 1.2 (Schnellladepunkte) der Richtlinie 2014/94/EU entsprechen. Kabellos oder induktiv betriebene Ladepunkte sind davon ausgenommen.\n\n(2) Öffentlich zugängliche Wasserstofftankste",
+ "reason": "cites Richtlinie 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gd59a1",
+ "proof_ids": []
+}

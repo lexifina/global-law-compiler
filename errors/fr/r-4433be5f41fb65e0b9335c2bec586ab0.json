@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4433be5f41fb65e0b9335c2bec586ab0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/51187_PLU_20231212",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Courlandon",
+ "provision": "acts/reglement/2023/51187_PLU_20231212#ann:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_51187/b05be7989661276b7077bcb585f306ae/51187_reglement_20231212.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx2r542",
+ "proof_ids": []
+}

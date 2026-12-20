@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6a1be0b6ab73ed4a250dcb5136fa",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1907/apog",
+ "act_title": "",
+ "provision": "bundesgesetze/1907/apog#par:67a",
+ "quoted_words": "- 7. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Sc",
+ "reason": "cites Richtlinie 2011/95/EU, which is repealed since 2026-06-11 (replaced by CELEX 32024R1347)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hvrpd8",
+ "proof_ids": []
+}

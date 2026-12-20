@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0782426d4533608798fbaff6df74",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2020/BOE-A-2020-9273",
+ "act_title": "Real Decreto 737/2020, de 4 de agosto, por el que se regula el programa de ayudas para actuaciones de rehabilitación energética en edificios existentes y se regula la concesión directa de las ayudas de este programa a las comunidades autónomas y ciudades de Ceuta y Melilla.",
+ "provision": "estatal/real-decreto/2020/BOE-A-2020-9273#art:1",
+ "quoted_words": "las energías renovables, contribuyendo a alcanzar con ello los objetivos de reducción del consumo de energía final que establece el artículo 7 de la Directiva 2012/27/UE, de 25 de octubre de 2012, conforme a las condiciones establecidas en este real decreto y lo que se disponga por las respectivas",
+ "reason": "cites Directiva 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9273",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvakj1e",
+ "proof_ids": []
+}

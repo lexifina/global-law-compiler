@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7eec36773f71a605dd6b3b841dd5",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:10",
+ "quoted_words": "nd Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Kontrolle von Qualitätswein den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 zu entsprechen.",
+ "reason": "cites Verordnung (EG) Nr. 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9dad2",
+ "proof_ids": []
+}

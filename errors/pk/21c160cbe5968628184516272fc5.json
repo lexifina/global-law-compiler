@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "21c160cbe5968628184516272fc5",
+ "country": "pk",
+ "kind": "Numbers and dates",
+ "act": "acts/rules/2016/2016-bfd66dd3",
+ "act_title": "Health Care Commission Conduct of Business Regulations 2016 (Financial Regulations)",
+ "provision": "acts/rules/2016/2016-bfd66dd3#text",
+ "quoted_words": "PESHAWAR, MONDAY, 12TH JULY, 2016",
+ "reason": "'MONDAY, 12TH JULY, 2016': 2016-07-12 is not a MONDAY",
+ "official_url": "https://kpcode.kp.gov.pk/uploads/Health_Care_Commission_Conduct_of_Business_Regulations_2016_(Financial_Regulations).pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:01q6xw31d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c8d8f2fac07f0436",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

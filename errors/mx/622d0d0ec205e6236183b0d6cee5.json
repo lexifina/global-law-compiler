@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "622d0d0ec205e6236183b0d6cee5",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/5792302",
+ "act_title": "Decreto por el que se expide el Reglamento del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.",
+ "provision": "acts/decreto/2026/5792302#art:13",
+ "quoted_words": "d) Normas para la operación de los servicios de atención de incidentes, emergencias y denuncia anónima, así como para para su correcta interconexión con el Sistema Nacional de Información;",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/docFuente/5792302",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mv8f170",
+ "proof_ids": []
+}

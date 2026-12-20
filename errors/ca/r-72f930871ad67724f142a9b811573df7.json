@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:72f930871ad67724f142a9b811573df7",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2025/law-2025-cqlr-c-q-2-r-16-1-e1b38ef6",
+ "act_title": "Regulation respecting the development, implementation and financial support of a deposit-refund system for certain containers",
+ "provision": "acts/regulation/2025/law-2025-cqlr-c-q-2-r-16-1-e1b38ef6#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahfz2c4",
+ "proof_ids": []
+}

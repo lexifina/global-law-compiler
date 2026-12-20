@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b57f3e2e1dcb27102bfbb3fcd3a2",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/aes",
+ "act_title": "Äriseadustik (ÄS)",
+ "provision": "seadused/aes#para:433b-1",
+ "quoted_words": "janduspiirkonna lepinguriigi (edaspidi lepinguriik) õiguse alusel asutatud piiratud vastutusega äriühinguga, mis vastab Euroopa Parlamendi ja nõukogu direktiivi 2005/56/EÜ piiratud vastutusega äriühingute piiriülese ühinemise kohta (ELT L 310, 25.11.2005, lk 1–9) artikli 2 punktis 1 sätestatud nõuet",
+ "reason": "cites direktiivi 2005/56/EÜ, which is repealed since 2017-07-19 (replaced by CELEX 32017L1132)",
+ "official_url": "https://www.riigiteataja.ee/akt/106072023131",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpa0855",
+ "proof_ids": []
+}

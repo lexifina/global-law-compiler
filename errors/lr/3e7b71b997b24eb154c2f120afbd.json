@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3e7b71b997b24eb154c2f120afbd",
+ "country": "lr",
+ "kind": "Numbers and dates",
+ "act": "regulations/2016/regulations-on-payment-of-inbound-money-transfers",
+ "act_title": "Regulations on Payment of Inbound Money Transfers",
+ "provision": "regulations/2016/regulations-on-payment-of-inbound-money-transfers#text",
+ "quoted_words": "VOL. X               WEDNESDAY, NOVEMBER 15, 2016                       NO. 83",
+ "reason": "'WEDNESDAY, NOVEMBER 15, 2016': 2016-11-15 is not a WEDNESDAY",
+ "official_url": "https://www.cbl.org.lr/sites/default/files/documents/inbound.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2db444d47ca9b10a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

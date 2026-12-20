@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b09dcb7fdcf05391bad78c6be0db",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2007/BOE-A-2007-93",
+ "act_title": "Orden ITC/4037/2006, de 21 de diciembre, por la que se establecen las especificaciones técnicas que deben cumplir ciertos espejos u otros dispositivos de visión indirecta a instalar por determinados autobuses utilizados en el transporte escolar y de menores.",
+ "provision": "estatal/orden/2007/BOE-A-2007-93#art:1",
+ "quoted_words": "En los casos a) y b) anteriores, alternativamente al retrovisor, podrá utilizarse un dispositivo de visión indirecta u otro sistema de visión que cumpla con las prescripciones de clase, según la citada Directiva 2003/97/CE.",
+ "reason": "cites Directiva 2003/97/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-93",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr7mpd5",
+ "proof_ids": []
+}

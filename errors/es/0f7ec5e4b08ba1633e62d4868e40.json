@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f7ec5e4b08ba1633e62d4868e40",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/1994/BOE-A-1994-13633",
+ "act_title": "Orden de 20 de mayo de 1994 por la que se dictan normas de desarrollo del Real Decreto 323/1994, de 25 de febrero, sobre los documentos que acompañan el transporte de productos vitivinícolas y los registros que se deben llevar en el sector vitivinícola.",
+ "provision": "estatal/orden/1994/BOE-A-1994-13633#art:1",
+ "quoted_words": "pientes de volumen nominal inferior o igual a 5 litros, provistos de algunos de los dispositivos de cierre reconocidos contemplados en el anexo I del Reglamento (CEE) 2238/93, el documento de garantía y control adherido a los mismos, ya se trate de contraetiqueta o precinto, emitido por el Consejo R",
+ "reason": "cites Reglamento (CEE) 2238/93, which is repealed since 2001-04-24 (replaced by CELEX 32001R0884)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-13633",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnzjzae",
+ "proof_ids": []
+}

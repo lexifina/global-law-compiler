@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fc5df72b6ac939383cc20e0bbf1f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/475",
+ "act_title": "Besluit etikettering energiegebruik personenauto's",
+ "provision": "amvb/2000/475#art:1",
+ "quoted_words": "e. personenauto: een motorvoertuig van categorie M1, zoals gedefinieerd in bijlage II bij richtlijn 2007/46/EG, met uitzondering van voertuigen die onder richtlijn 2002/24/EG vallen en voertuigen voor speciale doelen als omschreven in artikel 9, eerste lid, onder b, van richtlijn 2007/46/EG;",
+ "reason": "cites richtlijn 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns0qx34",
+ "proof_ids": []
+}

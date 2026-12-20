@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bf189a806fcdfd926cee1de715be",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/vag_2016",
+ "act_title": "Gesetz über die Beaufsichtigung der Versicherungsunternehmen",
+ "provision": "bund/gesetze/vag_2016#par:286",
+ "quoted_words": "Ist ein Versicherungsunternehmen mit Sitz im Inland mit einem Versicherungsunternehmen, einem Kreditinstitut im Sinne der Richtlinie 2006/48/EG oder einer Wertpapierfirma im Sinne der Richtlinie 2004/39/EG in einem anderen Mitglied- oder Vertragsstaat unmittelbar oder mittelbar verbunden oder hat es",
+ "reason": "cites Richtlinie 2006/48/EG, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez5mr63",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6bd97d90f0129561701daaa42f4365cd",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/874-2025-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 874/2025 - RESUELVE: ARTÍCULO 1°.- RECHAZAR EL RECURSO DE RECONSIDERACIÓN INTERPUESTO POR TRANSPORTADORA DE GAS DEL NORTE S.A. Y CONFIRMAR EN TODOS SUS TÉRMINOS LA MEDIDA CAUTELAR DICTADA MEDIANTE LA PROVIDENCIA PV-2025-65432838-APN-DIRECTORIO#ENARGAS DEL 17 DE JUNIO DE 2025 ARTÍCULO 2°.- ELEVAR EL EXPEDIENTE",
+ "provision": "acts/resolucion/2025/874-2025-t9-r9#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=874&Ano=2025&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dgffa9",
+ "proof_ids": []
+}

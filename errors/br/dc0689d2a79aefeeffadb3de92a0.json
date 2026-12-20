@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc0689d2a79aefeeffadb3de92a0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/56423",
+ "act_title": "DECRETO Nº 56.423, DE 15 DE SETEMBRO DE 2015",
+ "provision": "acts/decreto/2015/56423#text",
+ "quoted_words": "a ementa do do Decreto nº 56.293",
+ "reason": "doubled 'do'",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=17483&TipArq=1",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00948wzd2",
+ "proof_ids": []
+}

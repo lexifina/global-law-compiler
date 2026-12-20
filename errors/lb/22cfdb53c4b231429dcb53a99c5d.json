@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22cfdb53c4b231429dcb53a99c5d",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2007/10/113-218172",
+ "act_title": "طلب وزارة المالية الموافقة على تمديد مهلة الترخيص المعطاة لأشخاص من التابعية الكويتية لتشييد أبنية للاستثمار السياحي والسكن في منطقة قبيع العقارية ـ قضاء بعبدا مدة خمس سنوات إضافية",
+ "provision": "القرارات/2007/10/113-218172#text",
+ "quoted_words": "ـ المرسوم رقم 8923 تاريخ 19/10/2002 (الترخيص بتملك حقوق عينية عقارية في منطقة قبيع العقارية ـ قضاء بعبدا.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=218172&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2qesf0",
+ "proof_ids": []
+}

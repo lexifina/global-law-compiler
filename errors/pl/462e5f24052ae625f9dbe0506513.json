@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "462e5f24052ae625f9dbe0506513",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2012/953",
+ "act_title": "Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 7 sierpnia 2012 r. w sprawie wymagań, jakie powinny spełniać statki powietrzne ze względu na ochronę środowiska",
+ "provision": "rozporzadzenie/2012/953#par:4",
+ "quoted_words": "Do statków powietrznych objętych nadzorem EASA stosuje się wymagania określone w rozporządzeniu Komisji nr 1702/2003/WE z dnia 24 września 2003 r. ustanawiającym zasady wykonawcze dla certyfikacji statków powietrznych i związanych z nimi wyrobów, części i wyposażenia w zakresie zdatności do lotu i o",
+ "reason": "cites rozporządzeniu Komisji nr 1702/2003/WE, which is repealed since 2012-09-09 (replaced by CELEX 32012R0748)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/953",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkkcj98",
+ "proof_ids": []
+}

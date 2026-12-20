@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3cc90a40c2d8380e614ee7426f18",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2016/resolucion-creg-64-2016",
+ "act_title": "Resolución 64 de 2016 CREG",
+ "provision": "acts/resolution/2016/resolucion-creg-64-2016#art:1o",
+ "quoted_words": "PARÁGRAFO 1o. Durante el período de ejecución de los contratos resultantes de una OPC original, podrán hacerse OPC adicionales para para períodos de entrega entre un mes y el plazo máximo de la OPC definido en el literal d) de este artículo, sin exceder en todo caso los periodos de ejecución de dich",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_0064_2016.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyctvbb",
+ "proof_ids": []
+}

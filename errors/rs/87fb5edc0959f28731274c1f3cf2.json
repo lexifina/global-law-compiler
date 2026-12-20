@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "87fb5edc0959f28731274c1f3cf2",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2012/119-38",
+ "act_title": "Уредба о утврђивању Просторног плана подручја посебне намене магистралног гасовода граница Бугарске - граница Мађарске",
+ "provision": "uredba/2012/119-38#zz:2",
+ "quoted_words": "Напајање потрошача и објеката у саставу гасовода (мерне станице, блок станице станице, станице катодне заштите и др.) обезбедиће се са дистрибутивне средњенапонске и нисконапонске мреже преко трансформаторских станица 10-20/0,4 kV по условима надлежних електродистрибуција и по посебном пројекту. При",
+ "reason": "'станице станице': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/0fb130ce-750d-4211-a026-947a0cfc25da",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020k48q08",
+ "proof_ids": []
+}

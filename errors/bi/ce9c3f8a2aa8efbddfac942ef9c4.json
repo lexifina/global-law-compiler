@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ce9c3f8a2aa8efbddfac942ef9c4",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2021/610/610-1189-calendrier-academique-2021-2022-de-l-universite",
+ "act_title": "",
+ "provision": "ordonnances/2021/610/610-1189-calendrier-academique-2021-2022-de-l-universite#pre",
+ "quoted_words": "nniversaire des massacres des étudiants de l’Université du Burundi Lundi 21 juin 2022 Début des inscriptions des étudiants aux examens du semestre II Mardi 22 juin 2022 3ème Session du Conseil d’Administration Jeudi 30 juin 2022 Fin des enseignements du second semestre 2021-2022 Vendredi 1er Juillet",
+ "reason": "'Mardi 22 juin 2022': 2022-06-22 is not a Mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005p32y2e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_616f7a8c70d8ce98",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c0caea4676286e081985ad12797",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2021/02/05/a96",
+ "act_title": "",
+ "provision": "loi/2021/02/05/a96#art:6",
+ "quoted_words": "L’aide en capital est subordonnée à la validation du plan d’entreprise établi en conformité avec l’article 18, paragraphe 4, lettre b), du règlement (UE) n° 702/2014 précité.",
+ "reason": "cites règlement (UE) n° 702/2014, which is expired since 2025-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j13k551",
+ "proof_ids": []
+}

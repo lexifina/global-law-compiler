@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:f956b1afad3a4389d68b04f58d6a",
+ "country": "hr",
+ "kind": "Wrong references",
+ "act": "zakon/2013/3151",
+ "act_title": "Zakon o izmjenama i dopunama Zakona o veterinarstvu",
+ "provision": "zakon/2013/3151#art:13",
+ "quoted_words": "(EZ) br. 142/2011",
+ "reason": "142/2011: 58/58 European mentions use EU, consistent with 2011 numbering. Held title: COMMISSION REGULATION (EU) No 142/2011. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/148/3151",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rs7twad",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fd110fb87dc51eb117828a446a38ba91",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2002/law-2002-c2607-215031-33888960",
+ "act_title": "川辺町立の学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例",
+ "provision": "acts/ordinance/2002/law-2002-c2607-215031-33888960#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-215031-33888960&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dft20b8",
+ "proof_ids": []
+}

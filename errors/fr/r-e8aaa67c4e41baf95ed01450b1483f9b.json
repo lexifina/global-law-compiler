@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e8aaa67c4e41baf95ed01450b1483f9b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/2A004_PLU_20260625",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ajaccio",
+ "provision": "acts/reglement/2026/2A004_PLU_20260625#ann:6",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_2A004/ff9d5ee6f1c26be68db5c98d9dd4bbbd/2A004_reglement_20260625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jtmw3fc",
+ "proof_ids": []
+}

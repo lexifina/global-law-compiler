@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd82b3cca53a215fe7b2dde63f10",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2015/02/decret-2015-127-199354",
+ "act_title": "Décret n° 2015-127 du 5 février 2015 portant approbation des statuts de la communauté d'universités et établissements « Université de Lyon »",
+ "provision": "2015/02/decret-2015-127-199354#art:5",
+ "quoted_words": "La communauté d'universités et établissements (COMUE) « Université de Lyon » de Lyon Saint-Etienne est une université confédérale avec un statut d'établissement public à caractère scientifique, culturel et professionnel (EPCSCP régi par les articles L. 718-7 à L. 718-15 du code de l'éducation.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mv1qdea",
+ "proof_ids": []
+}

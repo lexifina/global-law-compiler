@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "025d2dc417c51d442e4034604109",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-11-09-420220",
+ "act_title": "Arrêté du 9 novembre 2023 relatif à l'identification des chiens, chats et furets, l'agrément de leur matériel d'identification et fixant les modalités de mise en œuvre du fichier national d'identification des chiens, chats et furets",
+ "provision": "textes/arrete/2023/arrete-2023-11-09-420220#art:15",
+ "quoted_words": "Le propriétaire présente les documents prévus aux articles 3 et 4 du règlement (UE) 577/2013 susvisé au vétérinaire. Dans le cadre de cette procédure, après vérification de l'identification de l'animal et en application de l'article 16, le vétérinaire enregistre dans le fichier national susvisé le n",
+ "reason": "cites règlement (UE) 577/2013, which is repealed since 2026-04-21 (replaced by CELEX 32026R0705)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00km2kg36",
+ "proof_ids": []
+}

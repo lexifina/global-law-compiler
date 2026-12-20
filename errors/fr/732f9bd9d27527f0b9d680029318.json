@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "732f9bd9d27527f0b9d680029318",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-41",
+ "quoted_words": "En application de l'article 52 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 et de l'article 52 du règlement délégué (UE) n° 639/2014 de la Commission du 11 mars 2014, sont mises en place les mesures de soutien couplé en faveur de certaines productions animal",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7axpbb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d1c5ba1c8e716d164f3ea20743285903",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2022/law-2022-c2607-133612-58462540",
+ "act_title": "大島町選挙公報発行条例",
+ "provision": "acts/ordinance/2022/law-2022-c2607-133612-58462540#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-133612-58462540&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dr6ze6a",
+ "proof_ids": []
+}

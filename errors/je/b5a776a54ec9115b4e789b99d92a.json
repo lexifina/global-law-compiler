@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5a776a54ec9115b4e789b99d92a",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "laws/1995/31-medicines",
+ "act_title": "Medicines (Jersey) Law 1995",
+ "provision": "laws/1995/31-medicines#art:8",
+ "quoted_words": "(v) additives for animal feeding stuffs to which Council Directive 70/524/EEC applies.",
+ "reason": "cites Directive 70/524/EEC, which is repealed since 2010-08-31 (replaced by CELEX 32003R1831, 32009R0767)",
+ "official_url": "https://www.jerseylaw.je/laws/current/l_31_1995",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01cvx143b",
+ "proof_ids": []
+}

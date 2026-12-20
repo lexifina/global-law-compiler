@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39bf7a8ba076c97da91145589edb",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2019/arrete-2019-03-22-321243",
+ "act_title": "Arrêté du 22 mars 2019 relatif à la signature électronique des contrats de la commande publique",
+ "provision": "textes/arrete/2019/arrete-2019-03-22-321243#art:3",
+ "quoted_words": "Les formats de signature sont XAdES, CAdES ou PAdES tels que mentionnés aux articles 1 et 2 de la décision d'exécution (UE) n° 2015/1506 de la Commission du 8 septembre 2015 susvisée.",
+ "reason": "cites décision d'exécution (UE) n° 2015/1506, which is repealed since 2026-02-22 (replaced by CELEX 32026R0248)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kw8yf0c",
+ "proof_ids": []
+}

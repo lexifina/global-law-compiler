@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "94043928580cbbfb52cdd0b6c740",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/10/arrete-2023-09-22-132994",
+ "act_title": "Arrêté du 22 septembre 2023 autorisant au titre de l'année 2024 l'ouverture de concours externes, de concours externes spéciaux (langues régionales), de seconds concours internes, de seconds concours internes spéciaux et de troisièmes concours d'accès à l'échelle de rémunération des professeurs des écoles des établissements d'enseignement privés sous contrat",
+ "provision": "2023/10/arrete-2023-09-22-132994#text",
+ "quoted_words": "Les épreuves d'admissibilité de ces concours auront lieu les mercredi 3 et jeudi 4 mars 2024, en même temps et sur les mêmes sujets que les épreuves d'admissibilité des concours correspondants de l'enseignement public.",
+ "reason": "'jeudi 4 mars 2024': 2024-03-04 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2b96b0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dc3dff5aa62d324d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

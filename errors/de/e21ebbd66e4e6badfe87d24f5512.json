@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e21ebbd66e4e6badfe87d24f5512",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/051190000000/ortsrecht/gebuehrensatzung-fuer-den-oeffentlichen-gesundheitsdienst-der-stadt-oberhausen",
+ "act_title": "Gebührensatzung für den öffentlichen Gesundheitsdienst der Stadt Oberhausen",
+ "provision": "kommunen/051190000000/ortsrecht/gebuehrensatzung-fuer-den-oeffentlichen-gesundheitsdienst-der-stadt-oberhausen#par:15",
+ "quoted_words": "Bestattungsgesetz NRW (betr.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00eydw93c",
+ "proof_ids": []
+}

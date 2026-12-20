@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6dbb94c53f96485f7683c7e299a2",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/ktks",
+ "act_title": "Kalandusturu korraldamise seadus (KTKS)",
+ "provision": "seadused/ktks#para:61",
+ "quoted_words": "(3) Vähese tähtsusega abi võib anda konkurentsiseaduses sätestatud alustel ja korras, kui see vastab komisjoni määruses (EL) nr 1407/2013, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist vähese tähtsusega abi suhtes (ELT L 352, 24.12.2013, lk 1–8), sätestatud tin",
+ "reason": "cites määruses (EL) nr 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.riigiteataja.ee/akt/121102026005",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqnfd70",
+ "proof_ids": []
+}

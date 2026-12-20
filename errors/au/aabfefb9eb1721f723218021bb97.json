@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aabfefb9eb1721f723218021bb97",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B08537",
+ "act_title": "AD/CHA/11 Amdt 3 - Undercarriage Attachments",
+ "provision": "acts/instrument/2006/F2006B08537#text",
+ "quoted_words": "For Para. 4 - At next major inspection after 31 June 1979.",
+ "reason": "'31 June 1979': no such date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B08537',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00353jw22",
+ "proof_ids": []
+}

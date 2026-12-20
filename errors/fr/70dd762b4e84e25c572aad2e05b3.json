@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70dd762b4e84e25c572aad2e05b3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1452",
+ "act_title": "Décret n° 2009-1452 du 24 novembre 2009 fixant les règles d'éligibilité des dépenses des programmes de développement rural",
+ "provision": "textes/decret/2009/decret-2009-1452#art:1",
+ "quoted_words": "a) Des aides à l'installation des jeunes agriculteurs mentionnées à l'article 22 du règlement (CE) n° 1698/2005 du 20 septembre 2005 susvisé ;",
+ "reason": "cites règlement (CE) n° 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpyet5f",
+ "proof_ids": []
+}

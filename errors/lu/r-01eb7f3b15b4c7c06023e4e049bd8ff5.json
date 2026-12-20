@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:01eb7f3b15b4c7c06023e4e049bd8ff5",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/a/1921/1921-06-06-n1",
+ "act_title": "Arrêté du 6 juin 1921 concernant la composition de la Commission pour l'examen de technicien aux cours techniques supérieurs annexés à l'Ecole d'artisans de l'Etat.",
+ "provision": "acts/a/1921/1921-06-06-n1#art:4",
+ "quoted_words": "vendredi, 1er juillet 1920",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1921/06/06/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnc2x34",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_af4c01998ed81ad2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

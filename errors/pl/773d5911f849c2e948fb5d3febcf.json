@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "773d5911f849c2e948fb5d3febcf",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2026/1399",
+ "act_title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 października 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o bezpieczeństwie żywności i żywienia",
+ "provision": "acts/DU/2026/1399#art:3",
+ "quoted_words": "(Dz. Urz. UE L 93 z 31.03.2006, str. 1) lub rozporządzeniem Rady (WE) nr 510/2006 z dnia 20 marca 2006 r.",
+ "reason": "cites rozporządzeniem Rady (WE) nr 510/2006, which is repealed since 2013-01-02 (replaced by CELEX 32012R1151)",
+ "official_url": "https://eli.gov.pl/eli/DU/2026/1399/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xx0qc79",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "478f7906524ace2a9b496f551745",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:7",
+ "quoted_words": "- 2. die Einfuhr von Waren, die nach Titel I und III der Verordnung (EWG) Nr. 918/83 über das gemeinschaftliche System der Zollbefreiungen, ABl. EG Nr. L 105 vom 23.04.1983 S. 1, in der jeweils geltenden Fassung, abgabenfrei eingeführt werden können, und",
+ "reason": "cites Verordnung (EWG) Nr. 918/83, which is repealed since 2009-12-31 (replaced by CELEX 31992R2913, 32009R1186)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjpc0b",
+ "proof_ids": []
+}

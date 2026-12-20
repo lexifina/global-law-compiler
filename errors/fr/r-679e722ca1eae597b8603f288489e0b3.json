@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:679e722ca1eae597b8603f288489e0b3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/decret/1983/decret-83-1052",
+ "act_title": "Décret n°83-1052 du 25 novembre 1983 relatif à certaines modalités de recrutement de professeurs certifiés",
+ "provision": "textes/decret/1983/decret-83-1052#art:1",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ne6d4db",
+ "proof_ids": []
+}

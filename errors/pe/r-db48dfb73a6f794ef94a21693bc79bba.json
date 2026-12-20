@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:db48dfb73a6f794ef94a21693bc79bba",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2011/acuerdo-de-concejo-029-2011-mps",
+ "act_title": "Acuerdo de Concejo N.° 029-2011/MPS",
+ "provision": "acts/acuerdo-de-concejo/2011/acuerdo-de-concejo-029-2011-mps#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2350427/ACUERDO%20DE%20CONCEJO%20N%C2%B0%20029-2011/MPS.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pr0w565",
+ "proof_ids": []
+}

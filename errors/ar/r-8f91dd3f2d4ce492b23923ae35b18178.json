@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8f91dd3f2d4ce492b23923ae35b18178",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2024/478-2024-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 478/2024 - ARTÍCULO 1°. - RECHAZAR EL RECURSO DE RECONSIDERACIÓN INTERPUESTO POR CAMUZZI GAS PAMPEANA S.A. CONTRA LA RESOLUCIÓN N° RESOL-2023-465-APN-DIRECTORIO#ENARGAS DEL DEL 26 DE SEPTIEMBRE DE 2023 CONFORME SURGE DE LOS CONSIDERANDOS DEL PRESENTE ACTO. 2°. - NOTIFICAR LA PRESENTE RESOLUCIÓN A CAMUZZI GAS P",
+ "provision": "acts/resolucion/2024/478-2024-t9-r9#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=478&Ano=2024&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002de6106",
+ "proof_ids": []
+}

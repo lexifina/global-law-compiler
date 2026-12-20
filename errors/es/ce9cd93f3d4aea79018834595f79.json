@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce9cd93f3d4aea79018834595f79",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1998-011",
+ "act_title": "Ley 11/1998, de 14 de diciembre, sobre el Régimen Específico de Tasas de la Comunidad Autónoma de las Islas Baleares.",
+ "provision": "ley-1998-011#art:69",
+ "quoted_words": "Poblaciones de hasta 3.000 habitantes: 765 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2025-07-25",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-2944",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hbyja72",
+ "proof_ids": []
+}

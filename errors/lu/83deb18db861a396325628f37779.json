@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83deb18db861a396325628f37779",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1995/03/06/n1",
+ "act_title": "",
+ "provision": "loi/1995/03/06/n1#art:1/er",
+ "quoted_words": "- du règlement (CEE) no 3975/87 du Conseil, du 14 décembre 1987, déterminant les modalités d'application des règles de concurrence applicables aux entreprises de transports aériens, sont effectuées, sous l'autorité du Ministre des Transports, par les fonctionnaires de la carrière supérieure ansi que",
+ "reason": "cites règlement (CEE) no 3975/87, which is repealed since 2004-04-30 (replaced by CELEX 32004R0411)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j017xf8",
+ "proof_ids": []
+}

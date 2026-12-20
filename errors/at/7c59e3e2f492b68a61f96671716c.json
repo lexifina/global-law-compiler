@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c59e3e2f492b68a61f96671716c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2018/zadig-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2018/zadig-2018#par:117",
+ "quoted_words": "- 1. Verordnung (EU) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;",
+ "reason": "cites Verordnung (EU) Nr. 45/2001, which is repealed since 2018-12-10 (replaced by CELEX 32018R1725)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gj3ja6",
+ "proof_ids": []
+}

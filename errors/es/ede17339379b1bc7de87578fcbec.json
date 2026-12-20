@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ede17339379b1bc7de87578fcbec",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-7540",
+ "act_title": "Real Decreto 506/2013, de 28 de junio, sobre productos fertilizantes.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-7540#art:7",
+ "quoted_words": "Con independencia de los «abonos CE» incluidos en el anexo I del Reglamento (CE) n.º 2003/2003, del Parlamento Europeo y del Consejo, de 13 de octubre de 2003, solamente podrán ponerse en el mercado con la denominación de abono, fertilizante o enmienda los productos pertenecientes a alguno de los ti",
+ "reason": "cites Reglamento (CE) n.º 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-7540",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsjcp1b",
+ "proof_ids": []
+}

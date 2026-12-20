@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "694db45750d423f0a0836ad2ba54",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "act/2000/codigo-de-procedimiento-penal",
+ "act_title": "Código de Procedimiento Penal de 2000 (Ley 600 de 2000)",
+ "provision": "act/2000/codigo-de-procedimiento-penal#art:372",
+ "quoted_words": "io judicial competente comunicará esa orden a la entidad en la cual se halle depositada la caución o multa para que proceda a cumplirla dentro de los diez (19) días siguientes.",
+ "reason": "'diez (19)': the words say 10, the figures 19",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0600_2000.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d0med81",
+ "proof_ids": []
+}

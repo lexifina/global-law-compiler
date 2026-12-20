@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a5ad17018b286ae754c9f9589a950ea0",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2023/F2023L01526",
+ "act_title": "Vehicle Standard (Australian Design Rule 109/01 – Electric Power Train Safety Requirements) 2023",
+ "provision": "acts/instrument/2023/F2023L01526#ann:8",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2023L01526',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035yb2ee",
+ "proof_ids": []
+}

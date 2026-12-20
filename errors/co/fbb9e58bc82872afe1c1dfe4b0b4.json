@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fbb9e58bc82872afe1c1dfe4b0b4",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2010/decreto-126-2010",
+ "act_title": "DECRETO 126 DE 2010",
+ "provision": "acts/decree/2010/decreto-126-2010#art:9o",
+ "quoted_words": "icamentos y de dispositivos médicos, deberán suministrar la información particular sobre precios, márgenes y canales de comercialización que requiera la la Comisión Nacional de precios de Medicamentos y Dispositivos Médicos –CNPMD– o el Ministerio de Comercio, Industria y Turismo, para el desarrollo",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_0126_2010.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czgas55",
+ "proof_ids": []
+}

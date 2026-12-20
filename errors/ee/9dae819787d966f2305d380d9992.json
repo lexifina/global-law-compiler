@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9dae819787d966f2305d380d9992",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2008/104112020083",
+ "act_title": "Erisööda kasutusotstarvete ja nende saavutamiseks vajalike kasutusviiside loetelu ning nõuded erisööda märgistamisel avaldatava teabe kohta",
+ "provision": "acts/maarus/2008/104112020083#par:2",
+ "quoted_words": "(3) Kui direktiivi 2008/38/EÜ lisa 1 osa B tabeli veerus 2 või 4 on märgitud söödalisandi rühm, peab erisöödas kasutatav söödalisand vastama asjaomase erisööda põhiomadusele ning olema lubatud Euroopa Parlamendi ja nõukogu määrusega (EÜ) nr 1831/2003 loomasöötades kasutatavate söödalisandite kohta (",
+ "reason": "cites direktiivi 2008/38/EÜ, which is repealed since 2020-12-24 (replaced by CELEX 32020R0354)",
+ "official_url": "https://www.riigiteataja.ee/akt/104112020083",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00gp2ff2c",
+ "proof_ids": []
+}

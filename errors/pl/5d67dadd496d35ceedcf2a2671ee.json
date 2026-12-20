@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d67dadd496d35ceedcf2a2671ee",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2015/883",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 czerwca 2015 r. w sprawie wskazania instytutu realizującego programy zbierania danych niezbędnych do realizacji wspólnej polityki rybołówstwa Unii Europejskiej",
+ "provision": "rozporzadzenie/2015/883#par:1",
+ "quoted_words": "- 2) program monitorowania przypadkowych połowów waleni, o którym mowa w rozporządzeniu Rady (WE) nr 812/2004 z dnia 26 kwietnia 2004 r. ustanawiającym środki dotyczące przypadkowych odłowów waleni na łowiskach i zmieniającym rozporządzenie (WE) nr 88/98 (Dz. Urz. UE L 150 z 30.04.2004, str. 12, z p",
+ "reason": "cites rozporządzeniu Rady (WE) nr 812/2004, which is repealed since 2019-08-13 (replaced by CELEX 32019R1241)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/883",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkrk78c",
+ "proof_ids": []
+}

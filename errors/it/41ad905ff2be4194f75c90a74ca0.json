@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41ad905ff2be4194f75c90a74ca0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1962/2169",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e le attivita' marinare in Salerno.",
+ "provision": "normativa/dpr/1962/2169#art:6",
+ "quoted_words": "I periodi di lezioni, di esercitazioni e di vacanze vengono determinati, caso per caso, dal preside, d'accordo col (Consiglio di presidenza, in relazione alle particolari esigenze degli insegnamenti e degli allievi.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6gqtbc",
+ "proof_ids": []
+}

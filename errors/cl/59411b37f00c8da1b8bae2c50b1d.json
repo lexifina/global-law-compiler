@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59411b37f00c8da1b8bae2c50b1d",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "dl-3063",
+ "act_title": "Decreto Ley 3.063 de 1979, Ley de Rentas Municipales",
+ "provision": "dl-3063#art:42",
+ "quoted_words": "Las ordenanzas a que se refiere este artículo se publicarán en el Diario Oficial o en la página web de la municipalidad respectiva o en en un diario regional de entre los tres de mayor circulación de la respectiva comuna, en el mes de octubre del año anterior a aquel en que comenzarán a regir, salvo",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=18967",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bm3an4e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "183f957a394aafd14bf64b597042",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2005/arrete-2005-07-06-052543",
+ "act_title": "Arrêté du 6 juillet 2005 relatif aux modalités de téléchargement des données de conduite en matière de transport par route.",
+ "provision": "textes/arrete/2005/arrete-2005-07-06-052543#art:1",
+ "quoted_words": "L'intervalle de temps entre deux collections en entreprise des feuilles ad hoc dont la constitution est obligatoire au titre de l'article 16-2, alinéa 1, du règlement (CEE) n° 3821/85 modifié ne doit pas excéder 28 jours. Ces feuilles sont conservées au sein de l'entreprise pendant 365 jours.",
+ "reason": "cites règlement (CEE) n° 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00naszp9e",
+ "proof_ids": []
+}

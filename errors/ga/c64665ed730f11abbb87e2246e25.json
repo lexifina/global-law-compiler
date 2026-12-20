@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c64665ed730f11abbb87e2246e25",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1992/12/2139-pr-portant-ouverture-et-cloture-d-une-session",
+ "act_title": "Décret N° 2139/PR du 17/12/1992 portant ouverture et clôture d'une session extraordinaire de l'Assemblée nationale.",
+ "provision": "decrets/1992/12/2139-pr-portant-ouverture-et-cloture-d-une-session#art:1",
+ "quoted_words": "Conformément à l'article 43 de la Constitution, une session extraordinaire de l'Assemblée nationale, sera ouverte le vendredi 19 décembre 1992.",
+ "reason": "'vendredi 19 décembre 1992': 1992-12-19 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nqxgy2b",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c5425cd468e94fbd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

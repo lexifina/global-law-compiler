@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e98ec8e2361bc86f712f5b57292",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-de-la-educacion-boliviana",
+ "act_title": "Código de la Educación Boliviana, 20 de enero de 1955",
+ "provision": "codigos/codigo-de-la-educacion-boliviana#art:167",
+ "quoted_words": "Artículo 167°.- La apertura y funcionamiento de locales, los planes cie estudio, dos régimen interno, etc., de dichos establecimientos, requieren aprobación del del Ministerio del ramo, previo informe motivado de la Dirección General de Educación.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-DL-19550120.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005w6hkf4",
+ "proof_ids": []
+}

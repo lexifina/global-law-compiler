@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f2f64fe742ec46f83e246ee8014a8f21",
+ "country": "ec",
+ "kind": "Numbers and dates",
+ "act": "resoluciones/2016/resolucion-no-arcsa-de-002-2016-modifica-la-resolucion-no",
+ "act_title": "Considerando:",
+ "provision": "resoluciones/2016/resolucion-no-arcsa-de-002-2016-modifica-la-resolucion-no#art:424",
+ "quoted_words": "Viernes 26 de enero de 2016",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gd842df",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_ffd67a9d4fc8d708",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

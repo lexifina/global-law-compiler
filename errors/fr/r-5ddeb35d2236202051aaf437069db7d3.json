@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5ddeb35d2236202051aaf437069db7d3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/43041_PLU_20211122",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Brives-Charensac",
+ "provision": "acts/reglement/2021/43041_PLU_20211122#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_43041/dffb8397f6d5f64b3a3163dff7c2ccbe/43041_reglement_20211122.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aawn061",
+ "proof_ids": []
+}

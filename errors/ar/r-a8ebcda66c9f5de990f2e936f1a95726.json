@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a8ebcda66c9f5de990f2e936f1a95726",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2021/decreto-2021-3864",
+ "act_title": "Decreto 3864/2021",
+ "provision": "acts/decretos/2021/decreto-2021-3864#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/67689",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g3q0vb4",
+ "proof_ids": []
+}

@@ -1,0 +1,265 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/lexifina/global-law-compiler/contributions/schema/error.schema.json",
+ "title": "A new error",
+ "description": "One error in the law: where it is, the exact words, what is wrong and why, and the official source.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "type",
+  "title",
+  "contributor",
+  "licence",
+  "jurisdiction",
+  "act",
+  "provision",
+  "quote",
+  "what_is_wrong",
+  "why",
+  "source_url"
+ ],
+ "properties": {
+  "schema": {
+   "const": "glc-contribution/1"
+  },
+  "type": {
+   "const": "error"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 5,
+   "maxLength": 140
+  },
+  "contributor": {
+   "$ref": "#/$defs/contributor"
+  },
+  "licence": {
+   "const": "CC0-1.0",
+   "description": "You dedicate the contribution to the public domain, as the rest of this repository."
+  },
+  "jurisdiction": {
+   "type": "string",
+   "minLength": 2,
+   "maxLength": 80,
+   "description": "ISO 3166 code or English name of the country, region or body."
+  },
+  "level": {
+   "enum": [
+    "national",
+    "regional",
+    "local",
+    "international",
+    "eu",
+    "court"
+   ]
+  },
+  "language": {
+   "type": "string",
+   "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})?$"
+  },
+  "act": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "title"
+   ],
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 2,
+     "maxLength": 300
+    },
+    "number": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 80
+    },
+    "date": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "held_id": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "description": "The act's id in our source repository or Global law record, if you know it."
+    },
+    "official_url": {
+     "type": "string",
+     "maxLength": 2000,
+     "pattern": "^https?://[^\\s]+$"
+    }
+   }
+  },
+  "provision": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 200,
+   "description": "Article, section or paragraph as printed."
+  },
+  "text_date": {
+   "type": "string",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+   "description": "Date of the version you read."
+  },
+  "quote": {
+   "type": "string",
+   "minLength": 1,
+   "maxLength": 2000,
+   "description": "The exact words, copied from the official text."
+  },
+  "what_is_wrong": {
+   "type": "string",
+   "minLength": 10,
+   "maxLength": 2000
+  },
+  "why": {
+   "type": "string",
+   "minLength": 10,
+   "maxLength": 4000
+  },
+  "source_url": {
+   "type": "string",
+   "maxLength": 2000,
+   "pattern": "^https?://[^\\s]+$",
+   "description": "The official publisher's page or scan showing the words."
+  },
+  "other_text": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "act",
+    "provision",
+    "quote",
+    "source_url"
+   ],
+   "properties": {
+    "act": {
+     "type": "string",
+     "minLength": 2,
+     "maxLength": 300
+    },
+    "provision": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "quote": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 2000
+    },
+    "source_url": {
+     "type": "string",
+     "maxLength": 2000,
+     "pattern": "^https?://[^\\s]+$"
+    }
+   },
+   "description": "For a clash: the other provision, quoted."
+  },
+  "proposed_kind": {
+   "enum": [
+    "Repeated word",
+    "Punctuation",
+    "Dead references",
+    "Numbers and dates",
+    "Wording",
+    "List numbering",
+    "Outdated name",
+    "Wrong references",
+    "Contradictions",
+    "Language differences",
+    "Past expiry",
+    "Gaps in coverage",
+    "Unapplied change",
+    "European rules",
+    "Other"
+   ]
+  },
+  "proposed_labels": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "Translation",
+     "Text slip",
+     "Drafting",
+     "Amendment not applied",
+     "Outdated",
+     "Threshold or boundary",
+     "Cross-reference",
+     "Numbering",
+     "Date or time",
+     "Figures vs words",
+     "Wording",
+     "Punctuation",
+     "Count or total",
+     "Name or title",
+     "Currency or unit",
+     "Within one act",
+     "Between acts",
+     "EU or international and national",
+     "Changes the outcome",
+     "Cosmetic only"
+    ]
+   },
+   "minItems": 0,
+   "maxItems": 6,
+   "uniqueItems": true
+  },
+  "evidence": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "url"
+    ],
+    "properties": {
+     "url": {
+      "type": "string",
+      "maxLength": 2000,
+      "pattern": "^https?://[^\\s]+$"
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+     }
+    }
+   },
+   "minItems": 0,
+   "maxItems": 20
+  }
+ },
+ "$defs": {
+  "contributor": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "credit_as"
+   ],
+   "properties": {
+    "credit_as": {
+     "enum": [
+      "name",
+      "github",
+      "anonymous"
+     ],
+     "description": "How the record credits you."
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 120,
+     "description": "The name to credit, if credit_as is name."
+    },
+    "github": {
+     "type": "string",
+     "pattern": "^[A-Za-z0-9-]{1,39}$",
+     "description": "Your GitHub handle, without @."
+    }
+   }
+  }
+ }
+}

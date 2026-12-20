@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8090f71b3c092f3e3a064aa4aa969d0a",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "acts/peraturan-daerah/2013/1",
+ "act_title": "BANGUNAN GEDUNG",
+ "provision": "acts/peraturan-daerah/2013/1#art:46~2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://jdih.bintankab.go.id/upload/peraturan/13pdbintan001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00t7tb5d8",
+ "proof_ids": []
+}

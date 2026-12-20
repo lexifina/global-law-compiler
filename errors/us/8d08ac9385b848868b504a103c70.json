@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d08ac9385b848868b504a103c70",
+ "country": "us",
+ "kind": "Past expiry",
+ "act": "code/krs-chapter-341",
+ "act_title": "Kentucky Revised Statutes, Chapter 341: Unemployment Compensation",
+ "provision": "code/krs-chapter-341#sec:341-127",
+ "quoted_words": "(5) This section expires on January 31, 2026.",
+ "reason": "limited to 2026-01-31 by its own words; that date has passed and the text is still printed as in force",
+ "official_url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38902",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025n6h239",
+ "proof_ids": []
+}

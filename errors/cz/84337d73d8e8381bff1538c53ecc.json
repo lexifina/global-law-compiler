@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "84337d73d8e8381bff1538c53ecc",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2016/134",
+ "act_title": "Zákon o zadávání veřejných zakázek",
+ "provision": "sb/2016/134#par:37a",
+ "quoted_words": "b) potraviny splňující certifikovaná schémata kvality nařízení Evropského parlamentu a Rady (EU) č. 1151/2012 o režimech jakosti zemědělských produktů a potravin<sup>53</sup>), nebo",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2016/134",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dyhshe0",
+ "proof_ids": []
+}

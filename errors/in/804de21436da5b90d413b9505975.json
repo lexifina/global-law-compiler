@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "804de21436da5b90d413b9505975",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "acts",
+ "act_title": "",
+ "provision": "acts#notifications:1bb-96b-9c-245",
+ "quoted_words": "Naharlagun, Tuesday, June 4, 2020, vide File no. GST/23/2017Nol-I,  dated the 23rd April,",
+ "reason": "'Tuesday, June 4, 2020': 2020-06-04 is not a Tuesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00w2887eb",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_532e2aabb584bed5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

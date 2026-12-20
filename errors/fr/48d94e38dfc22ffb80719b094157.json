@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48d94e38dfc22ffb80719b094157",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:l1112-1",
+ "quoted_words": "Sans préjudice des règlements (UE) n° 454/2011 de la Commission du 5 mai 2011 relatif à la spécification technique d'interopérabilité concernant le sous-système “ applications télématiques au service des voyageurs ” du système ferroviaire transeuropéen et (UE) n° 1300/2014 de la Commission du 18 nov",
+ "reason": "cites règlements (UE) n° 454/2011, which is repealed since 2026-03-01 (replaced by CELEX 32026R0253)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwcps78",
+ "proof_ids": []
+}

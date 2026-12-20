@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55d5aa040f403a9e06dca5dbb160",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r641-22",
+ "quoted_words": "L'opposition déposée dans les conditions prévues à l'article 51 du règlement (UE) n° 1151/2012 du 21 novembre 2012 est adressée, par écrit, à l'Institut national de l'origine et de la qualité dans le délai d'opposition prévu par cet article.",
+ "reason": "cites règlement (UE) n° 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h6xdc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:becff1bd6f288a3a2192fdd84cf049f6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/51058_PLU_20250315",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bezannes",
+ "provision": "acts/reglement/2025/51058_PLU_20250315#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_51058/69ef02d1c4801729fdf11229d4f34001/51058_reglement_20250315.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvdry32",
+ "proof_ids": []
+}

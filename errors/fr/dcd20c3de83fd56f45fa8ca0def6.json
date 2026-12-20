@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dcd20c3de83fd56f45fa8ca0def6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-09-19-144927",
+ "act_title": "Arrêté du 19 septembre 2007 relatif à l'application des dispositions législatives et réglementaires du code rural relatives à la santé publique vétérinaire et à la sécurité sanitaire des aliments au sein des établissements et organismes relevant du ministère de la défense",
+ "provision": "textes/arrete/2007/arrete-2007-09-19-144927#art:6",
+ "quoted_words": "Pour l'application des dispositions de l'article L. 231-2-1 du code rural et de la pêche maritime et conformément l'article 3 du règlement (CE) n° 882 / 2004 du 29 avril 2004 susvisé, les contrôles officiels effectués par les vétérinaires des armées et les techniciens vétérinaires sont réalisés sans",
+ "reason": "cites règlement (CE) n° 882 / 2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mg65p7c",
+ "proof_ids": []
+}

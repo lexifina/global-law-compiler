@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "93011e556aea5d5644c68bec7d72",
+ "country": "tt",
+ "kind": "Numbers and dates",
+ "act": "acts/order/1982/140",
+ "act_title": "Traffic Restriction (Christmas Race Meeting) (Temporary Provisions) Order",
+ "provision": "acts/order/1982/140#text",
+ "quoted_words": "Saturday, 1st January, 1982; and",
+ "reason": "'Saturday, 1st January, 1982': 1982-01-01 is not a Saturday",
+ "official_url": "https://laws.gov.tt/ttdll-web/revision/download/120302?type=amendment",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:023ygw9cc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f3b052051aa5aa5d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

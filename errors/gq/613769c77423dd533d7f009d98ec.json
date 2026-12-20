@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "613769c77423dd533d7f009d98ec",
+ "country": "gq",
+ "kind": "Repeated word",
+ "act": "leyes/1948/0-constitution-of-the-republic-of-equatorial-guinea",
+ "act_title": "Constitution of the Republic of Equatorial Guinea",
+ "provision": "leyes/1948/0-constitution-of-the-republic-of-equatorial-guinea#art:118",
+ "quoted_words": "- Llevar un registro de la deuda pública de la Nación de de las entidades locales.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.constituteproject.org/constitution/Equatorial_Guinea_2012?lang=es",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00qyy1e49",
+ "proof_ids": []
+}

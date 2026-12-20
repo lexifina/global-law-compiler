@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce879f2ee4edfa7c5d0ee4e930af",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1991/91-003-portant-organisation-du-commissariat-aux-travaux",
+ "act_title": "Décret n° 91-003 du 15 janvier 1991",
+ "provision": "decrets/1991/91-003-portant-organisation-du-commissariat-aux-travaux#art:28",
+ "quoted_words": "la planification et la répartition urbaine des activités équipements collectifs, industrie, commerces, artisanat et services) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/decrets/decret-91-003-1991-01-15-pce-ctpt/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0228684a1",
+ "proof_ids": []
+}

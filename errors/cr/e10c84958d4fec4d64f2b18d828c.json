@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "e10c84958d4fec4d64f2b18d828c",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "leyes/1994/7472",
+ "act_title": "Ley de Promoción de la Competencia y Defensa Efectiva del Consumidor",
+ "provision": "leyes/1994/7472#art:73",
+ "quoted_words": "j) La Ley de Protección al Consumidor, No.5665 del 29 de febrero de 1975.",
+ "reason": "'29 de febrero de 1975': no such date",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=26481&param2=153085&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d7v3s3f",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_0a5d36106f228f2f",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-d4787a81bcb4#date_1975_2_29",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

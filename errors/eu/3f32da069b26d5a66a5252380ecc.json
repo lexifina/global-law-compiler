@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f32da069b26d5a66a5252380ecc",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement-body-act/2001/0111-03",
+ "act_title": "Decision of the EEA Joint Committee No 88/2000 of 27 October 2000 amending Annex VII (mutual recognition of professional qualifications) to the EEA Agreement",
+ "provision": "agreement-body-act/2001/0111-03#art:3",
+ "quoted_words": "- point 29 Council Directive 75/369/EEC),",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22001D0111(03",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hz6swb3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e0c377750948ee627c10cf5fb1c",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgc/1986/1986-06-20-n1",
+ "act_title": "Règlement du Gouvernement en Conseil du 20 juin 1986 concernant l'octroi d'une subvention aux particuliers pour la promotion des véhicules à moteurs moins polluants.",
+ "provision": "acts/rgc/1986/1986-06-20-n1#art:8",
+ "quoted_words": "2)A ces fins, le requérant est tenu de produire une copie certifiée conforme au titre de réception établi pour le type de véhicule par les autorités d'un Etat membre des Communautés Européennes en exécution de la directive 70/220/CEE du Conseil du 20 mars 1970 précitée.",
+ "reason": "cites directive 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgc/1986/06/20/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hwqqd60",
+ "proof_ids": []
+}

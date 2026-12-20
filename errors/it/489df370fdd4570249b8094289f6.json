@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "489df370fdd4570249b8094289f6",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1325",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese fabbricanti maglierie e calzetterie.",
+ "provision": "normativa/dpr/1960/1325#ccnl-aziende-fabbricanti-maglierie-e-calzetterie-parte:ii/categorie-speciali:oi/art:13",
+ "quoted_words": "Quanto sopra, salvo (diverse disposizioni di legge speciali piu' favorevoli all'intermedio.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cea7zde",
+ "proof_ids": []
+}

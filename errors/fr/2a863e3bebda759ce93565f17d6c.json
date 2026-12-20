@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a863e3bebda759ce93565f17d6c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-29-624493",
+ "act_title": "Arrêté du 29 septembre 1997 portant publication des références des normes réputées permettre de satisfaire aux règles techniques définies par les articles R. 233-84 et R. 233-151 du code du travail et les annexes qu'ils prévoient",
+ "provision": "textes/arrete/1997/arrete-1997-09-29-624493#art:1",
+ "quoted_words": "le Comité européen de normalisation électrotechnique, sur mandat de la Commission des Communautés européennes, respectivement pour l'application des directives 89/392/CEE et 89/686/CEE modifiées susvisées.\n\nLes références de ces normes ont été publiées au Journal officiel des Communautés européenne",
+ "reason": "cites directives 89/392/CEE, which is repealed since 1998-08-11 (replaced by CELEX 31998L0037)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kh1ya1d",
+ "proof_ids": []
+}

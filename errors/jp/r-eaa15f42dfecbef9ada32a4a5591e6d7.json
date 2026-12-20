@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eaa15f42dfecbef9ada32a4a5591e6d7",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2000/law-2000-c2607-194425-02124335",
+ "act_title": "小菅村介護保険条例等施行規則",
+ "provision": "acts/regulation/2000/law-2000-c2607-194425-02124335#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-194425-02124335&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dhgxv5d",
+ "proof_ids": []
+}

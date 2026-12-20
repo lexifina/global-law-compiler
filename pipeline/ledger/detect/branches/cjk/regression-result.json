@@ -1,0 +1,85 @@
+{
+ "mo": {
+  "provisions": [
+   28522,
+   28522
+  ],
+  "current": 258,
+  "cjk": 258,
+  "lost": 0,
+  "added": 0,
+  "added_by": [],
+  "added_non_cjk": 0,
+  "examples": []
+ },
+ "li": {
+  "provisions": [
+   40062,
+   40062
+  ],
+  "current": 7578,
+  "cjk": 7578,
+  "lost": 0,
+  "added": 0,
+  "added_by": [],
+  "added_non_cjk": 0,
+  "examples": []
+ },
+ "tw": {
+  "provisions": [
+   150200,
+   150200
+  ],
+  "current": 2,
+  "cjk": 8,
+  "lost": 0,
+  "added": 6,
+  "added_by": [
+   [
+    "par",
+    "zh",
+    "unmatched",
+    6
+   ]
+  ],
+  "added_non_cjk": 0,
+  "examples": [
+   {
+    "k": "par",
+    "rule": "unmatched",
+    "words": "）",
+    "anchor": "）"
+   },
+   {
+    "k": "par",
+    "rule": "unmatched",
+    "words": "（",
+    "anchor": "（"
+   },
+   {
+    "k": "par",
+    "rule": "unmatched",
+    "words": "）",
+    "anchor": "）"
+   },
+   {
+    "k": "par",
+    "rule": "unmatched",
+    "words": "）",
+    "anchor": "）"
+   },
+   {
+    "k": "par",
+    "rule": "unmatched",
+    "words": "）",
+    "anchor": "）"
+   },
+   {
+    "k": "par",
+    "rule": "unmatched",
+    "words": "）",
+    "anchor": "）"
+   }
+  ]
+ }
+}

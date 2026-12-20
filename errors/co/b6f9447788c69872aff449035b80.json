@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6f9447788c69872aff449035b80",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2025/decreto-108-2025",
+ "act_title": "DECRETO <LEGISLATIVO> 108 DE 2025",
+ "provision": "acts/decree/2025/decreto-108-2025#pre",
+ "quoted_words": ", aunque existe un programa especial de adquisición y adjudicación de tierras a favor de la a población reincorporada a la vida civil (art. 2.14.16.1 del del decreto 1071 de 2015), la adquisición de predios para esta población se da fundamentalmente a través de la compra voluntaria. En caso de que l",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_0108_2025.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czfy4ff",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7719759b2124fb91112b9eaee1bb",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/1993/4727218",
+ "act_title": "REGLAMENTO Interno de la SECRETARIA de Comercio y Fomento Industrial.",
+ "provision": "acts/reglamento/1993/4727218#art:33",
+ "quoted_words": "XVI.- Asistir técnicamente a las unidades administrativas y entidades paraestatales de la Administración Pública Federal y Estatal, en en las investigaciones instruidas en y por otros países sobre subsidios para la adecuada defensa de los interes nacionales.",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/4727218",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mqm2we6",
+ "proof_ids": []
+}

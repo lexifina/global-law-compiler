@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:30ad671be201c16f5eb7e2262ae82f59",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2014/86116_PLU_20140203",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Jazeneuil",
+ "provision": "acts/reglement/2014/86116_PLU_20140203#art:8",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_86116/3459c2308e192ab1f8ae44361d402b79/86116_reglement_20140203.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy4b520",
+ "proof_ids": []
+}

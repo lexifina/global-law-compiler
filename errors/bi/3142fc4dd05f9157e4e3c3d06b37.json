@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3142fc4dd05f9157e4e3c3d06b37",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2020/610/610-1688-calendrier-academique-2020-2021-de-l-universite",
+ "act_title": "",
+ "provision": "ordonnances/2020/610/610-1688-calendrier-academique-2020-2021-de-l-universite#art:4",
+ "quoted_words": "tre 2020-2021 Mardi 14 septembre 2021 : Début des Grandes vacances Mercredi 13 octobre 2021 : Commémoration de l’assassinat du Prince Louis RWAGASORE Mardi 20 octobre 2021 :4ème Session du Conseil d’Administration Jeudi 21 octobre 2021 : Commémoration de l’assassinat du Président NDADAYE Melchior Lu",
+ "reason": "'Mardi 20 octobre 2021': 2021-10-20 is not a Mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005p1n6bd",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_a4329c462fd3b6b3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

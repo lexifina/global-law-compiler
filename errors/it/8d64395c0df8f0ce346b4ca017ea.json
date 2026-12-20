@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d64395c0df8f0ce346b4ca017ea",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1959/882",
+ "act_title": "Tramutamento della destinazione originaria del posto di professore di ruolo convenzionato per l'insegnamento di tecnica commerciale delle imprese di navigazione e di assicurazione, in quello di diritto della navigazione nell'Istituto universitario navale di Napoli.",
+ "provision": "normativa/dpr/1959/882#art:1",
+ "quoted_words": "in tutte le cinque deliberazioni e' concordemente stabilito, alla stipulazione dell'atto di appendice per la sostituzione della materia su ricordata (tecnica commerciale delle imprese di navigazione e di assicurazione con il \"diritto della navigazione\".\n\nE' cio' mediante l'accettazione dei patti ch",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cezs528",
+ "proof_ids": []
+}

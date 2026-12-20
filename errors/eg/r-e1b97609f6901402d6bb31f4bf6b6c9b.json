@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e1b97609f6901402d6bb31f4bf6b6c9b",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1929/25-قانون-خاص-بشان-بعض-احكام-الاحوال-الشخصية-ال",
+ "act_title": "قانون خاص بشان بعض احكام الاحوال الشخصية – القانون رقم 25 لسنة 1929",
+ "provision": "قوانين/1929/25-قانون-خاص-بشان-بعض-احكام-الاحوال-الشخصية-ال#art:11",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt8aha7",
+ "proof_ids": []
+}

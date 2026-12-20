@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2c880e1bcfd68688e62337e20323ede7",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/disposicion/2010/13-2010-t2-r1",
+ "act_title": "Disposición GA ENARGAS N° 13/2010 - dispone: aprobar la convocatoria a contratacion directa nº 22/2010 iniciad para la compra de cortinas tipo roller con las caracteristicas indicadas en las especificaciones tecnicas contenidas en el pliego de bases y condiciones particulares que regira en esta contratacion directa .",
+ "provision": "acts/disposicion/2010/13-2010-t2-r1#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=2&Numero=13&Ano=2010&Reparticion=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cgbv99",
+ "proof_ids": []
+}

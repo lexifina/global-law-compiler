@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:563b4deb9ad798fecf5b9b31356134fb",
+ "country": "ca",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1986/snl-1986-c-42-sch-d-283b0b7d",
+ "act_title": "Rules of the Supreme Court, 1986",
+ "provision": "acts/regulation/1986/snl-1986-c-42-sch-d-283b0b7d#rule:20a",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00addj0d7",
+ "proof_ids": []
+}

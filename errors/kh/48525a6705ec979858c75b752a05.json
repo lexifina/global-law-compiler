@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48525a6705ec979858c75b752a05",
+ "country": "kh",
+ "kind": "Numbers and dates",
+ "act": "laws/2009/ns-rkm-1109-022-criminal-code/en",
+ "act_title": "Criminal Code",
+ "provision": "laws/2009/ns-rkm-1109-022-criminal-code/en#art:488",
+ "quoted_words": "a fine from 1,000,000 (one million) Riels to 4,000,000 (million) Riels.",
+ "reason": "'4,000,000 (million)': the words say 1000000, the figures 4000000",
+ "official_url": "https://data.opendevelopmentcambodia.net/laws_record/criminal-code",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01eh8bq0b",
+ "proof_ids": []
+}

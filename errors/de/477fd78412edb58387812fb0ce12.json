@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "477fd78412edb58387812fb0ce12",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:22a",
+ "quoted_words": "der Typ eines Fahrzeugs, eines Systems, eines Bauteils oder einer selbstständigen technischen Einheit die einschlägigen technischen Anforderungen der Richtlinie 70/156/EWG des Rates vom 6. Februar 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis für Kraftfah",
+ "reason": "cites Richtlinie 70/156/EWG, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c7596",
+ "proof_ids": []
+}

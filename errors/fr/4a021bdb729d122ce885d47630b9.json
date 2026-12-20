@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4a021bdb729d122ce885d47630b9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1990/10/arrete-1990-09-27-352301",
+ "act_title": "Arrêté du 27 septembre 1990 fixant la date et les modalités d'organisation des épreuves des concours pour le recrutement de délégués des services extérieurs du secrétariat d'Etat chargé des anciens combattants et des victimes de guerre",
+ "provision": "1990/10/arrete-1990-09-27-352301#text",
+ "quoted_words": "Les épreuves écrites des concours dont l'ouverture est autorisée par arrêté du 6 août 1990 pour le recrutement de délégués des services extérieurs du secrétariat d'Etat chargé des anciens combattants et des victimes de guerre auront lieu les mardi 10 et mercredi 11 avril 1991.",
+ "reason": "'mercredi 11 avril 1991': 1991-04-11 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtzkde7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fb969dbca91ca0ca",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

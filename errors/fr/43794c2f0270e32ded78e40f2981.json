@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "43794c2f0270e32ded78e40f2981",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/12/arrete-2024-12-11-771323",
+ "act_title": "Arrêté du 11 décembre 2024 autorisant au titre de l'année 2025 l'ouverture de concours sur épreuves pour le recrutement d'élèves administrateurs des affaires maritimes",
+ "provision": "2024/12/arrete-2024-12-11-771323#text",
+ "quoted_words": "IV. - La date d'ouverture des inscriptions est fixée au lundi 16 décembre 2025 à 12 heures (heure de Paris).",
+ "reason": "'lundi 16 décembre 2025': 2025-12-16 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00me2xj3d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_3ce1fd6c395f2082",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

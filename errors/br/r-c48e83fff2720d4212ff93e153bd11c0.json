@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c48e83fff2720d4212ff93e153bd11c0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/3211",
+ "act_title": "DECRETO Nº 3211 DE 24 DE OUTUBRO 2025",
+ "provision": "acts/decreto/2025/3211#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a53230b8-61c9-4d91-b1a3-9babed289ec7/resource/2aa4540a-b171-42d2-9eb0-2390b21b4f2d/download/cigadados_publicacoes_2025_10_31_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009gse429",
+ "proof_ids": []
+}

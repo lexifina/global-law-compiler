@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86af1818cae32173bb869c50433f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2007/BOE-A-2007-3524",
+ "act_title": "Orden EHA/339/2007, de 16 de febrero, por la que se desarrollan determinados preceptos de la normativa reguladora de los seguros privados.",
+ "provision": "estatal/orden/2007/BOE-A-2007-3524#art:7",
+ "quoted_words": "en mercados regulados del ámbito de la Organización para la Cooperación y el Desarrollo Económico (OCDE) que cumplan las condiciones exigidas por la Directiva 2004/39/CE del Parlamento Europeo y del Consejo, de 21 de abril, relativa a los mercados de instrumentos financieros, deberán garantizar la",
+ "reason": "cites Directiva 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-3524",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr5tkd8",
+ "proof_ids": []
+}

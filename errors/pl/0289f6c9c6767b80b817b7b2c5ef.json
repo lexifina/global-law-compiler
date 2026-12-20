@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0289f6c9c6767b80b817b7b2c5ef",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2018/349",
+ "act_title": "Rozporządzenie Ministra Finansów z dnia 29 stycznia 2018 r. w sprawie warunków wykonywania kontroli celno-skarbowej przestrzegania przepisów prawa celnego oraz innych przepisów związanych z przywozem i wywozem towarów",
+ "provision": "rozporzadzenie/2018/349#par:29",
+ "quoted_words": "- 5) towar wyprowadzany z magazynu dostarczany jest zgodnie z przeznaczeniem do miejsc wskazanych w art. 37 ust. 1 rozporządzenia Komisji (WE) nr 612/2009 z dnia 7 lipca 2009 r. ustanawiającego wspólne szczegółowe zasady stosowania systemu refundacji wywozowych do produktów rolnych (Dz. Urz. UE L 18",
+ "reason": "cites rozporządzenia Komisji (WE) nr 612/2009, which is repealed since 2023-12-27 (replaced by CELEX 32023R2835)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2018/349",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkztm2f",
+ "proof_ids": []
+}

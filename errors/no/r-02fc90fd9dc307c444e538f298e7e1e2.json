@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:02fc90fd9dc307c444e538f298e7e1e2",
+ "country": "no",
+ "kind": "Repeated word",
+ "act": "acts/forskrift/1953/ncc-625",
+ "act_title": "Forskrift om grenseregulering, Stavanger og Hetland kommener, Rogaland",
+ "provision": "acts/forskrift/1953/ncc-625#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htvtf72",
+ "proof_ids": []
+}

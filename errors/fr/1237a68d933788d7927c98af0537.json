@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1237a68d933788d7927c98af0537",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/03/arrete-2009-02-05-337608",
+ "act_title": "Arrêté du 5 février 2009 portant ouverture de concours pour le recrutement des ingénieurs en chef territoriaux et fixant la liste des centres d'épreuves écrites (session 2009)",
+ "provision": "2009/03/arrete-2009-02-05-337608#text",
+ "quoted_words": "Les candidats pourront également se préinscrire à ces concours sur le site internet du CNFPT (www.cnfpt.fr), du lundi 4 mai 2008 au vendredi 29 mai 2009. Les candidats devront ensuite imprimer leur dossier d'inscription ainsi rempli, le signer, le compléter des pièces justificatives demandées et fai",
+ "reason": "'lundi 4 mai 2008': 2008-05-04 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdg2626",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_831967062c69c550",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

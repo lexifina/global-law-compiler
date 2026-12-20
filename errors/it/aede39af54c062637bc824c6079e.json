@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aede39af54c062637bc824c6079e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento-regionale/2013/1",
+ "act_title": "Decreto legislativo 10 settembre 2003, n. 276, art. 7 - Regolamento per l'accreditamento dei servizi per il lavoro della Regione Molise.",
+ "provision": "acts/regolamento-regionale/2013/1#art:9",
+ "quoted_words": "olo 4, qualora attestino, anche mediante dichiarazioni sostitutive rese ai sensi della vigente normativa, l'iscrizione all'albo di cui all'art. 4 del (decreto legislativo n. 276/2003.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2013/09/14/13R00449/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqd2f19",
+ "proof_ids": []
+}

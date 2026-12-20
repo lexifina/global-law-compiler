@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d0cf22060c4f5fce58247a060007",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/11/arrete-2019-11-22-424526",
+ "act_title": "Arrêté du 22 novembre 2019 autorisant au titre de l'année 2020 l'ouverture d'un concours interne à caractère professionnel pour l'accès au corps des ingénieurs des ponts, des eaux et des forêts",
+ "provision": "2019/11/arrete-2019-11-22-424526#text",
+ "quoted_words": "La clôture des inscriptions est fixée au jeudi 31 janvier 2020, terme de rigueur.",
+ "reason": "'jeudi 31 janvier 2020': 2020-01-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00myx7rba",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_7dcb0cb1975623c7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

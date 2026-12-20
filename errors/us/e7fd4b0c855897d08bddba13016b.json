@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e7fd4b0c855897d08bddba13016b",
+ "country": "us",
+ "kind": "List numbering",
+ "act": "title-2",
+ "act_title": "Title 2",
+ "provision": "title-2#sec:6634",
+ "quoted_words": "- (3) Agency contributions for employees of Senate Hair Care Services shall be paid from the appropriations account for \"Salaries, Officers and Employees\".",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:027qqp622",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_9a6d18ef7545d7a0",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

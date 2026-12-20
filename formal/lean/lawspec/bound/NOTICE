@@ -1,0 +1,20 @@
+Private research, no distribution. See ../NOTICE and ../LICENSE for the
+inherited code, including the modified Apache 2.0 checker ../src/Audit.lean.
+No new adaptation from the external software. Generated instance proofs,
+input, output and test edits here reuse small selections of held text.
+
+Contains public sector information licensed under the Open Government Licence
+v3.0. Incubator for AI, UK Cabinet Office, Lex experimental export 2026-12-13,
+derived from legislation.gov.uk, The National Archives. See UK-LICENSE.
+© European Union, https://eur-lex.europa.eu, 1998-2026. Publications Office,
+Cellar, retrieved 2 November 2026. See EU-LICENSE (including authenticity and
+non-liability notice). US Code of Federal Regulations: Office of the Federal
+Register and Government Publishing Office; see CFR-LICENSE.
+
+Per-file attribution, exact selected strings and byte locations: data.jsonl
+(UK: uksi orders, EU: decisions 2010/137 and 2017/1540, USA: 47 CFR 90.619).
+Extraction: sources.py; offsets in held exports, not in printed editions.
+Original title, publication and surrounding text not reproduced here. A subset
+of references and numerical controls derives from the internal proof-audit
+panel (pinned in sources.py). Test edits are artificial. No endorsement or
+claim of accuracy, legal effect or independent transcription.

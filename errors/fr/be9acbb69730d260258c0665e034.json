@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "be9acbb69730d260258c0665e034",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2005/12/arrete-2005-11-29-787950",
+ "act_title": "Arrêté du 29 novembre 2005 autorisant au titre de l'année 2006 l'ouverture de concours pour le recrutement d'ingénieurs-élèves du génie rural, des eaux et des forêts",
+ "provision": "2005/12/arrete-2005-11-29-787950#text",
+ "quoted_words": "Les entretiens d'admission se dérouleront les mercredi 23 et jeudi 24 mai 2006 à l'ENGREF, centre de Paris.",
+ "reason": "'jeudi 24 mai 2006': 2006-05-24 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mwdxy10",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_50f99217f519bc01",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c6d3617f87c82d1be60be1bcf18",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2011/1311",
+ "act_title": "Rozporządzenie Ministra Zdrowia z dnia 29 września 2011 r. w sprawie trybu zawierania umów w celu realizacji zadań z zakresu ochrony zdrowia publicznego przed zakażeniami i chorobami zakaźnymi oraz sposobu ich finansowania",
+ "provision": "rozporzadzenie/2011/1311#par:4",
+ "quoted_words": "icznego przed zakażeniami i chorobami zakaźnymi, o których mowa w art. 42 ust. 2 ustawy, które są usługami medycznymi w rozumieniu załącznika II B do dyrektywy 2004/18/WE Parlamentu Europejskiego i Rady z dnia 31 marca 2004 r. w sprawie koordynacji procedur udzielania zamówień publicznych na roboty",
+ "reason": "cites dyrektywy 2004/18/WE, which is repealed since 2016-04-18 (replaced by CELEX 32014L0024)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2011/1311",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkh32f5",
+ "proof_ids": []
+}

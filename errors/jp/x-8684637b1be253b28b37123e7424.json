@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:8684637b1be253b28b37123e7424",
+ "country": "jp",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/2011/law-2011-c2607-142115-42768328",
+ "act_title": "秦野市屋外広告物条例施行規則",
+ "provision": "acts/regulation/2011/law-2011-c2607-142115-42768328#text",
+ "quoted_words": "面積は0.5メートル",
+ "reason": "Does the unit contradict the quantity? Rule out a second dimension, a table, a divisor and an area marker on the next line.",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d3nzve9",
+ "proof_ids": []
+}

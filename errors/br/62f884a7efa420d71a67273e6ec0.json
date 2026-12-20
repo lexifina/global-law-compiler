@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62f884a7efa420d71a67273e6ec0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2013/39099",
+ "act_title": "DECRETO Nº 39.099, DE 30 DE JANEIRO DE 2013.",
+ "provision": "acts/decreto/2013/39099#ann:único",
+ "quoted_words": "oram calculados no plano de projeção UTM. Inicia-se a descrição deste perímetro no vértice S - 538, de coordenadas N 9,102,567.660m e E 264,898.668m, situado situado em Moreno - PE deste, segue confrontando com , com os seguintes azimutes e distâncias: 103°01'31\" e 480.07 m até o vértice S-539, de c",
+ "reason": "'situado situado': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=15518&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0088rbd32",
+ "proof_ids": []
+}

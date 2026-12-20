@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ef31fcecb2f313d6e583cfd4c113fad7",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2010/1129-2010-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1129/2010 - RESUELVE: APROBAR EL ANEXO I QUE CONTIENE LA INFORMACION NECESARIA PARA EFECTUAR LA REVISION PREVISTA EN EL PUNTO 4.3 DEL ACTA ACUERDO DE ADECUACION DEL CONTRATO DE LICENCIA DE DISTRIBUCION DE GAS NATURAL DE LITORAL GAS S.A.",
+ "provision": "acts/resolucion/2010/1129-2010-t0-r9#art:2",
+ "quoted_words": "los los",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1129&Ano=2010&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cfjg2d",
+ "proof_ids": []
+}

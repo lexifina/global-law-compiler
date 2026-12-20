@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "122237730b95cf797cd3d77099ed",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/ddg",
+ "act_title": "Digitale-Dienste-Gesetz",
+ "provision": "bund/gesetze/ddg#par:5",
+ "quoted_words": "5. soweit der Dienst angeboten oder erbracht wird in Ausübung eines Berufs im Sinne von Artikel 1 Buchstabe d der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (ABl",
+ "reason": "cites Richtlinie 89/48/EWG, which is repealed since 2007-10-19 (replaced by CELEX 32005L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f7dxj9b",
+ "proof_ids": []
+}

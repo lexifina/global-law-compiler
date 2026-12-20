@@ -1,0 +1,117 @@
+--- /dev/null
++++ b/compiler/tests/glcv/structure_review.py
+@@ -0,0 +1,114 @@
++"""Optional source triage after identity, text binding and replay, never credit.
++
++Pass verify5.structure.review explicitly. Check every candidate in context.
++The signatures are narrow; zero candidates is not a finding of correct structure.
++This input profile requires a single whole root extent per text (whitespace
++excepted) and nonblank bytes tiled by disjoint own pieces. Unsupported coverage
++needs separate review, not a zero in the candidate column.
++"""
++from collections import defaultdict
++from hashlib import sha256
++from . import checks as C
++
++
++def _bounds(a, b, length):
++    return type(a) is int and type(b) is int and 0 <= a < b <= length
++
++
++def _marks(ix):
++    by_doc = defaultdict(list)
++    for row in ix.b.rows('notread'):
++        span = row.get('span')
++        if (row.get('reason') in C.spec.ENUMS['notread.reason']
++                and isinstance(span, (list, tuple)) and len(span) == 3):
++            tx, a, b = span
++            by_doc[row.get('document'), tx].append((a, b))
++    return by_doc
++
++
++def _inputs(ix, tid, root, by_doc):
++    texts, pieces, kinds, unread = {}, defaultdict(list), {}, set()
++    for tx, a, b in ix.extent(root):
++        data = ix.text_bytes(tx)
++        if (tx in texts or tx not in ix.texts or not isinstance(data, bytes)
++                or sha256(data).hexdigest() != C.bare(tx) or not data.strip()
++                or not _bounds(a, b, len(data)) or data[:a].strip() or data[b:].strip()):
++            raise ValueError((tid, tx, 'expected a verified whole text'))
++        data.decode('utf-8')
++        texts[tx] = data, a, b
++    if not texts:
++        raise ValueError((tid, 'missing root extent'))
++    for node in ix.tree_nodes.get(tid, ()):
++        key, kind = node.get('node_key'), node.get('kind')
++        if (not key or not kind or key in kinds or key == tid or ix.by_key.get(key) is not node
++                or node.get('tree_id') != tid):
++            raise ValueError((tid, key, 'owner binding'))
++        kinds[key] = kind
++        if kind == 'unparsed' or node.get('quality') in ('parse_partial', 'span_only', 'unread'):
++            unread.add(key)
++        for tx, a, b in ix.own_pieces(node):
++            if tx not in texts:
++                raise ValueError((tid, tx, 'text outside root'))
++            pieces[tx].append((tx, a, b, key))
++    if root['node_key'] not in kinds:
++        raise ValueError((tid, 'no root in tree'))
++    for tx, (data, left, right) in texts.items():
++        intervals = sorted(pieces[tx])
++        pos = left
++        # A mark must fit one unread owner's own piece. Never let a tree
++        # mark spanning a structured sibling silence that sibling.
++        allowed = defaultdict(list)
++        for _, a, b, key in intervals:
++            if not _bounds(a, b, right) or a < pos or data[pos:a].strip():
++                raise ValueError((tid, tx, key, 'bad ownership interval'))
++            pos = b
++            if key in unread:
++                allowed[key].append((a, b))
++                allowed[tid].append((a, b))
++        if not intervals or data[pos:right].strip():
++            raise ValueError((tid, tx, 'incomplete ownership'))
++        marks = set()
++        for doc, ranges in allowed.items():
++            j = 0
++            for a, b in sorted((a, b) for a, b in by_doc.get((doc, tx), ())
++                               if _bounds(a, b, right)):
++                while j < len(ranges) and ranges[j][1] <= a:
++                    j += 1
++                if j < len(ranges) and ranges[j][0] <= a and b <= ranges[j][1]:
++                    marks.add((tx, a, b))
++        yield tx, data, intervals, kinds, sorted(marks)
++
++
++def collect(sm, review):
++    """Return byte witnesses per sampled shard/tree/text, not per acquisition."""
++    seen, marks, candidates, count = set(), {}, [], 0
++    for item, rows in sm.items:
++        if not rows:
++            raise ValueError((item, 'not mapped'))
++        for row in rows:
++            shard, tid = row.get('shard'), row.get('tree_id')
++            ix, tree, root = sm.tree(row)
++            if (not shard or not tid or not tree or tree.get('tree_id') != tid
++                    or not root or root.get('tree_id') != tid or root.get('parent_key')
++                    or ix.dup_keys or row.get('id') != item):
++                raise ValueError((item, shard, tid, 'tree binding'))
++            if (shard, tid) in seen:
++                continue
++            seen.add((shard, tid))
++            if shard not in marks:
++                marks[shard] = _marks(ix)
++            for args in _inputs(ix, tid, root, marks[shard]):
++                tx, data, _, kinds, _ = args
++                hits = review(*args)
++                if not isinstance(hits, list):
++                    raise ValueError((tid, tx, 'missing review result'))
++                count += 1
++                for hit in hits:
++                    h = hit.anchor
++                    if hit.key not in kinds or not _bounds(h.start, h.end, len(data)):
++                        raise ValueError((tid, tx, 'unbound candidate'))
++                    candidates.append(dict(shard=shard, tree=tid, key=hit.key, text=tx,
++                                           number=h.number, start=h.start, end=h.end))
++    if not count:
++        raise ValueError('no sampled text')
++    return dict(status='review', texts=count, candidates=candidates)

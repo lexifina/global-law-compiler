@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5eaecd8300249bc3241dc5f36984",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1999/9",
+ "act_title": "Norme per la tutela della flora in via di estinzione e di quella autoctona ed incentivi alla coltivazione delle piante del sottobosco e officinali",
+ "provision": "acts/legge-regionale/1999/9#art:4",
+ "quoted_words": "Euphrasia (Euphrasia stricta e tutte le altre specie del genere:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1999/08/07/099R0349/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq87g40",
+ "proof_ids": []
+}

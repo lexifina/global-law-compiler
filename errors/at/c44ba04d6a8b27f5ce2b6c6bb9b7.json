@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c44ba04d6a8b27f5ce2b6c6bb9b7",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/vbv-2011",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/vbv-2011#par:13",
+ "quoted_words": "(5) Die Prüfungen von Reparaturen, die einen Einfluss auf die drucktragenden Wandungen, wie in Abs. 3 festgelegt, ausüben, sind von für die Richtlinie 97/23/EG notifizierten Stellen, deren Akkreditierung den Entwurf und die Fertigung von Behältern einschließt, durchzuführen.",
+ "reason": "cites Richtlinie 97/23/EG, which is repealed since 2016-07-18 (replaced by CELEX 32014L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5ag62",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e554cea65a5067a4291fac2378a8",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/23695",
+ "act_title": "Regeling gevaarlijke stoffen in elektrische en elektronische apparatuur",
+ "provision": "ministeriele-regeling/2012/23695#art:1",
+ "quoted_words": "x. medisch hulpmiddel: medisch hulpmiddel in de zin van artikel 1, tweede lid, onder a, van Richtlijn 93/42/EEG van de Raad van 14 juni 1993 betreffende medische hulpmiddelen (PbEG 1993, L 169), dat ook elektrische en elektronische apparatuur is;",
+ "reason": "cites Richtlijn 93/42/EEG, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032405",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8pbd2",
+ "proof_ids": []
+}

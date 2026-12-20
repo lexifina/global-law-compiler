@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f50dc8f79a628f6862026febeec7",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-3251",
+ "act_title": "Real Decreto 164/2014, de 14 de marzo, por el que se establecen normas complementarias para la producción, designación, presentación y etiquetado de determinadas bebidas espirituosas.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-3251#art:3",
+ "quoted_words": "1.A los efectos de lo establecido en el artículo 5.1.e) del Reglamento (CE) n.º 110/2008, de 15 de enero, la legislación particular nacional sobre redondeo del sabor final del brandy es la siguiente:",
+ "reason": "cites Reglamento (CE) n.º 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3251",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsr7q33",
+ "proof_ids": []
+}

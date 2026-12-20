@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:87c8db6f04fa1c691f89cdd2138c8fb0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/83095_PLU_20241113",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pontevès",
+ "provision": "acts/reglement/2024/83095_PLU_20241113#doc:2/title:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83095/14c4bc39a4dd0c6b696645ccc86bc494/83095_reglement_20241113.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6cq629",
+ "proof_ids": []
+}

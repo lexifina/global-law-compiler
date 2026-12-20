@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:606412e2752ee2865a98af0bb047915c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/21555_PLU_20260214",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Julien",
+ "provision": "acts/reglement/2026/21555_PLU_20260214#art:i~12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_21555/8e6e37efb83e7a40d5799c4be5232514/21555_reglement_20260214.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1yh852",
+ "proof_ids": []
+}

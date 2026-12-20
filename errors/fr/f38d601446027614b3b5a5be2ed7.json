@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f38d601446027614b3b5a5be2ed7",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/1965/arrete-1965-03-23-271908",
+ "act_title": "Arrêté du 23 mars 1965 portant approbation du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP)",
+ "provision": "textes/arrete/1965/arrete-1965-03-23-271908#art:ct24",
+ "quoted_words": "FR ROW 1: Etablissements recevant plus de 500 personnes : six mois || FR ROW 2: Etablissements recevant moins de 500 personnes : un an",
+ "reason": "Gap at 500: rows: 1 = six-month compliance deadline; 2 = one-year compliance deadline",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

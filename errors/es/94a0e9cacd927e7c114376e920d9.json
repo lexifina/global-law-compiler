@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94a0e9cacd927e7c114376e920d9",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2021/20211129-AnuncioG0595-261121-0002",
+ "act_title": "ORDEN de 26 de noviembre de 2021 por la que se dictan normas para garantizar los servicios esenciales durante la huelga convocada para el día 30 de noviembre de 2021.",
+ "provision": "acts/order/2021/20211129-AnuncioG0595-261121-0002#text",
+ "quoted_words": "En el el año 2017 se inauguró el Centro Integrado de Atención a las Emergencias 112 Galicia, en la localidad de A Estrada-Pontevedra. Con esta apuesta, la Xunta de Galicia da respuesta a la necesidad de realizar una gestión integrada de las emergencias, involucrando a todos los organismos implicados",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2021/20211129/AnuncioG0595-261121-0002_es.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h9sv038",
+ "proof_ids": []
+}

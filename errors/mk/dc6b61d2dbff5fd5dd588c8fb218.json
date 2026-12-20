@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc6b61d2dbff5fd5dd588c8fb218",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2013/sv184-30291",
+ "act_title": "Закон за аудио и аудиовизуелни медиумски услуги",
+ "provision": "zakon/2013/sv184-30291#art:42",
+ "quoted_words": "- утврдува дека со предложените промени на сопственичката структура би се создала недозволена медиумска концентрација, односно дека истите се спротивни на забраната од од членовите 34, 35 став (2) или 38 од овој закон и",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=30291",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1qdv24",
+ "proof_ids": []
+}

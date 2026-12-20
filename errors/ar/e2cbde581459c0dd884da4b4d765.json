@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2cbde581459c0dd884da4b4d765",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2022/619-dd159643f423",
+ "act_title": "Resolución N° 619/2022",
+ "provision": "acts/resolution/2022/619-dd159643f423#pre",
+ "quoted_words": "Que la SUBSECRETARÍA DE TRANSPORTE AUTOMOTOR dependiente de la la SECRETARÍA DE GESTIÓN DE TRANSPORTE del MINISTERIO DE TRANSPORTE ha tomado la intervención de su competencia.",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://biblioteca.arca.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:619%7Co:456%7Ca:2022%7Cf:19/09/2022",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:0026ttk47",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "044e1c0ee5e5eab2b3d10d1eb075",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/communaute-flamande/2004/2005035041",
+ "act_title": "17 décembre 2004. - Arrêté du Gouvernement flamand relatif au projet \" Huis van het Nederlands \" (Maison du néerlandais) (TRADUCTION).",
+ "provision": "arrete/communaute-flamande/2004/2005035041#art:7",
+ "quoted_words": "é transmis à la Division de l'Education des Adultes; 2° le solde lorsqu'il apparaît du rapport final, soumis par le porteur du projet au plus tard le 31 avril 2005, que la mission a été complètement réalisée.",
+ "reason": "'31 avril 2005': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2005035041.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004v3k783",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_bd7bb89682af730a",
+  "pf-1402003c310f#date_2005_4_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

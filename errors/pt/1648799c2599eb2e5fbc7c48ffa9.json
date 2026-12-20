@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1648799c2599eb2e5fbc7c48ffa9",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/2007/29",
+ "act_title": "Portaria n.º 29/2007",
+ "provision": "legislacao/portaria/2007/29#text",
+ "quoted_words": "A concessionária requereu agora a anexação à referida zona de caça de vários prédios prédios rústicos sitos no município de Santiago do Cacém, com a área de 17 ha.",
+ "reason": "'prédios prédios': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/29-2007-262331",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zdsc2d5",
+ "proof_ids": []
+}

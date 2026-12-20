@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6961d6e56194b46820827ec040640ebf",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200070753_PLUi_20261001",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CA Riom Limagne et Volcans",
+ "provision": "acts/reglement/2026/200070753_PLUi_20261001#art:2-2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200070753/dbcfb3d45a68c572ec761a850757401d/200070753_reglement_20261001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvvrs52",
+ "proof_ids": []
+}

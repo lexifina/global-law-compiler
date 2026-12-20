@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7aa2a749a862efda8a24fe511c34977f",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1981/96",
+ "act_title": "Decreto n.º 96/81",
+ "provision": "legislacao/decreto/1981/96#art:10~2",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/96-1981-579690",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z7vb659",
+ "proof_ids": []
+}

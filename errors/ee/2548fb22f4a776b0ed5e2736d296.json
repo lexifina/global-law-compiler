@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2548fb22f4a776b0ed5e2736d296",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/elts",
+ "act_title": "Elektrituruseadus (ELTS)",
+ "provision": "seadused/elts#para:92b-5",
+ "quoted_words": "misseadme abil toodetavast energiast, mida arvestatakse koostööprojektis osaleva teise Euroopa Liidu liikmesriigi jaoks Euroopa Parlamendi ja nõukogu direktiivi 2009/28/EÜ I lisas sätestatud eesmärkide saavutamise hindamisel;\n\n- 5) võimaluse korral käesoleva lõike punktis 2 nimetatud teise Euroopa L",
+ "reason": "cites direktiivi 2009/28/EÜ, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grdtm1b",
+ "proof_ids": []
+}

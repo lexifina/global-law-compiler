@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:82c69a35dc5aa716320a24ac60090f2b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/02186_PLU_20210419",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chézy-sur-Marne",
+ "provision": "acts/reglement/2021/02186_PLU_20210419#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_02186/37615d8b7f52c75a53fb41b92ef445c5/02186_reglement_20210419.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwsx6b7",
+ "proof_ids": []
+}

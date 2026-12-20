@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15d13b5d371f8914988f44fa68b7",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2017/boerseg-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/boerseg-2018#par:155",
+ "quoted_words": "(4) Bei Aufschub der Veröffentlichung von Insiderinformationen gemäß Art. 17 Abs. 4 der Verordnung (EU) Nr. 569/2014 hat der Emittent die FMA unmittelbar nach Offenlegung der Insiderinformation über den Aufschub zu informieren und der FMA auf Verlangen schriftlich zu erläutern, inwieweit die Vorauss",
+ "reason": "cites Verordnung (EU) Nr. 569/2014, which is expired since 2017-12-05",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jtm6d8",
+ "proof_ids": []
+}

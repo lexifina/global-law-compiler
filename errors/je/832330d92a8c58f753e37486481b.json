@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "832330d92a8c58f753e37486481b",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:2",
+ "quoted_words": "(3) The Minister is the competent authority in respect of Jersey for the purposes of Directive 2006/88/EC, Commission Regulation 1251/2008 and the relevant EU instruments.",
+ "reason": "cites Directive 2006/88/EC, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5te84",
+ "proof_ids": []
+}

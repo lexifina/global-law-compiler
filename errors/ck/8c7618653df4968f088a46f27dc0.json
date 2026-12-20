@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c7618653df4968f088a46f27dc0",
+ "country": "ck",
+ "kind": "Punctuation",
+ "act": "acts/land-agents-registration-act-2009",
+ "act_title": "LAND AGENTS REGISTRATION ACT 2009",
+ "provision": "acts/land-agents-registration-act-2009#sec:21",
+ "quoted_words": "(3) An order of suspension made pursuant to subsection (1)(d) shall not take effect on the date of the Board's decision or on such later date (being a date not later than 21 days after the making of the Board's decision.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00bjstqb7",
+ "proof_ids": []
+}

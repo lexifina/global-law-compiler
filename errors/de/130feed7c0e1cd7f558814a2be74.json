@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "130feed7c0e1cd7f558814a2be74",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:69a",
+ "quoted_words": "6a. als Halter gegen eine Vorschrift des § 57a Absatz 3 Satz 2 in Verbindung mit Artikel 14 der Verordnung (EWG) Nr. 3821/85 über die Aushändigung, Aufbewahrung oder Vorlage von Schaublättern verstößt,",
+ "reason": "cites Verordnung (EWG) Nr. 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3caf9d",
+ "proof_ids": []
+}

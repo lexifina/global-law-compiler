@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9f0115e6de69c53ca5244e61df41",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:24",
+ "quoted_words": "rtpapierfirmen“ als „OGAW-Kapitalverwaltungsgesellschaft“ beziehungsweise „OGAW-Kapitalverwaltungsgesellschaften“ zu verstehen; der in Artikel 15 der Richtlinie 2004/39/EG genannte Ausdruck „Erbringung von Wertpapierdienstleistungen“ ist als „Erbringung von Dienstleistungen“ zu verstehen.",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6mqnaa",
+ "proof_ids": []
+}

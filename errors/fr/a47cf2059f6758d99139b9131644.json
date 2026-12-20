@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a47cf2059f6758d99139b9131644",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1999/arrete-1999-06-01-628317",
+ "act_title": "Arrêté du 1 juin 1999 fixant le programme et le régime des examens pour l'obtention du brevet d'ingénieur navigant d'essais",
+ "provision": "textes/arrete/1999/arrete-1999-06-01-628317#legiarti:6893767",
+ "quoted_words": "Conduite d'un programme militaire : fiches caractéristiques, exigences contractuelles, qualification, réception).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n93t536",
+ "proof_ids": []
+}

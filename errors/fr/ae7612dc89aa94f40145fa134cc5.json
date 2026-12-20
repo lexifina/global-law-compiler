@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae7612dc89aa94f40145fa134cc5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-route",
+ "act_title": "Code de la route",
+ "provision": "codes/code-de-la-route#art:l314-1",
+ "quoted_words": "e fixe les modalités d'application du présent article, et notamment les dispositifs inamovibles et amovibles antidérapants requis, dans le respect du règlement (CE) n° 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l'homologation relatives à la sécu",
+ "reason": "cites règlement (CE) n° 661/2009, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n3gt2e2",
+ "proof_ids": []
+}

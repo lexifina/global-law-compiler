@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6293558f18f75fdda1fda9ff168",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1389",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese idro-termali (terme ed imbottigliamento).",
+ "provision": "normativa/dpr/1960/1389#ccnl:28/luglio:1952/per:i/art:23",
+ "quoted_words": "ali dei lavoratori di optare in forma complessiva per le predette concessioni in atto entro il termine perentorio di 60 giorni dalla data della firma (del presente contratto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cg59m55",
+ "proof_ids": []
+}

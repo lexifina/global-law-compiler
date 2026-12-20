@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc3e201658ef063e43540113d539",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625594",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des feux d'encombrement, des feux de position avant, des feux de position arrière, des feux stop, des feux de circulation diurne et des feux de position latéraux des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625594#art:3",
+ "quoted_words": "La réception des véhicules et des feux visés à l'article 2 du présent arrêté doit être effectuée conformément aux dispositions administratives et techniques des directives 70/156/CEE et 76/758/CEE susvisées.",
+ "reason": "cites directives 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mp7541e",
+ "proof_ids": []
+}

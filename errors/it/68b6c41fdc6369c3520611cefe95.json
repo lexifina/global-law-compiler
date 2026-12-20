@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68b6c41fdc6369c3520611cefe95",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2003/12",
+ "act_title": "Modifiche alla legge regionale 30 novembre 2001, n. 42 (istituzione del distretto agricolo florovivaistico del Ponente).",
+ "provision": "acts/legge-regionale/2003/12#text",
+ "quoted_words": "E' fatto fatto obbligo a chiunque spetti di osservarla e farla osservare come legge della Regione Liguria.",
+ "reason": "'fatto fatto': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/09/13/003R0639/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkvq721",
+ "proof_ids": []
+}

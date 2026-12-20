@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e61e37520510b0ca4f2018994b09fddb",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/mcf",
+ "act_title": "Medical Care Facilities Finance Agency 392/73 (MCF)",
+ "provision": "code/mcf#sec:9",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026bxjt10",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e1f2ff4e16e7a7ac5b603ff8e11f",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2012/610/610-1951-revision-du-calendrier-academique-2011-2012-de",
+ "act_title": "",
+ "provision": "ordonnances/2012/610/610-1951-revision-du-calendrier-academique-2011-2012-de#art:1",
+ "quoted_words": "elchior NDADAYE. Vendredi 26 octobre 2012 : 4ème Session du Conseil d’Administration de l’Université. Jeudi 1er novembre 2012 : Fête de la Toussaint. Lundi 18 décembre 2012 : Fin du 2ème semestre. Mercredi 26 décembre 2012 : Inscriptions à la deuxième session. Lundi 31 décembre 2012 : Début de la de",
+ "reason": "'Lundi 18 décembre 2012': 2012-12-18 is not a Lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005pfr3e4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_81fd57f1e06c85c7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

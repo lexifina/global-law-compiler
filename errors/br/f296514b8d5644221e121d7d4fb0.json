@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f296514b8d5644221e121d7d4fb0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/1985/3770",
+ "act_title": "LEI Nº 3 770",
+ "provision": "acts/lei/1985/3770#art:12",
+ "quoted_words": ") anos exposto a agente nocivo à saúde, em uma das condições previstas no artigo 1º, e será calculada com base no percentual correspondente, definido pela pela Comissão Permanente de Medicina do Trabalho.\n\nParágrafo único - O funcionário que tenha ficado exposto ao risco de saúde por prazo inferior",
+ "reason": "'pela pela': the word is printed twice",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7142996",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0074432db",
+ "proof_ids": []
+}

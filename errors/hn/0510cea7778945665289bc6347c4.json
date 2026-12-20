@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0510cea7778945665289bc6347c4",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/20160613-34058-p1-1",
+ "act_title": "Decreto 76-2015 (Congreso Nacional)",
+ "provision": "acts/decreto/2015/20160613-34058-p1-1#art:3",
+ "quoted_words": "Central, en el el Salón de Sesiones del Congreso Nacional, a los",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rcafkdb",
+ "proof_ids": []
+}

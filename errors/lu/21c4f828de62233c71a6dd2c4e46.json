@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "21c4f828de62233c71a6dd2c4e46",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/01/11/n1",
+ "act_title": "",
+ "provision": "loi/2008/01/11/n1#art:1/er",
+ "quoted_words": "- 11) «marché réglementé»: un marché au sens de l’article 4, paragraphe 1, point 14) de la directive 2004/39/CE du Parlement européen et du Conseil du 21 avril 2004 concernant les marchés d’instruments financiers, c’est-à-dire: un système multilatéral, exploité et/ou géré par un opérateur de marché,",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1ksx4f",
+ "proof_ids": []
+}

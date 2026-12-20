@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:3e6c6b6faad842f07f5443c5efb0fe04",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "lei/1952/lei-1713-de-1952",
+ "act_title": "Lei nº 1.713, de 29/10/1952",
+ "provision": "lei/1952/lei-1713-de-1952#text",
+ "quoted_words": "32 de dezembro de 1949",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009nkgc62",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_e83ab73bdaec79b8",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

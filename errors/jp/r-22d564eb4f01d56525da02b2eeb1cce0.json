@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22d564eb4f01d56525da02b2eeb1cce0",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2005/law-2005-c2607-232211-57019025",
+ "act_title": "新城市西部福祉会館の設置及び管理に関する条例",
+ "provision": "acts/ordinance/2005/law-2005-c2607-232211-57019025#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-232211-57019025&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dtvm4de",
+ "proof_ids": []
+}

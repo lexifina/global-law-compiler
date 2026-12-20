@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8e62ea15ce1a7af43dc7043cfcff",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-11-06-083040",
+ "act_title": "Arrêté du 6 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours externe sur titres pour le recrutement d'éducateurs de la protection judiciaire de la jeunesse",
+ "provision": "textes/arrete/2026/arrete-2026-11-06-083040#art:2",
+ "quoted_words": "L'ensemble du dossier comporte dix pages au plus. Ce dossier est à adresser en 1 exemplaire dématérialisé au plus tard le lundi 8 janvier 2027 à 23 h 59 (heure de Paris) à l'adresse électronique de la direction interrégionale de la protection judiciaire de la jeunesse d'inscription.",
+ "reason": "'lundi 8 janvier 2027': 2027-01-08 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m29wd6d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_74c5863d75728c07",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

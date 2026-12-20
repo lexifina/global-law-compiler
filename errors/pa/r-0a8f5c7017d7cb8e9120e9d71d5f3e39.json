@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:0a8f5c7017d7cb8e9120e9d71d5f3e39",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/2024/0460-modifica-articulos-codigo-penal",
+ "act_title": "Ley 460 de 2024: Que modifica artículos del Código Penal",
+ "provision": "leyes/2024/0460-modifica-articulos-codigo-penal#art:1",
+ "quoted_words": "jueves 16 de mayo de 2016",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/2c6bc09d-226f-4fe4-94fb-f0edfedefc77",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pjzw834",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_b2b91b3c8bea5f79",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

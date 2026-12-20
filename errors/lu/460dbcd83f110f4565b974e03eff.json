@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "460dbcd83f110f4565b974e03eff",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/a/1916/1916-10-17-n1",
+ "act_title": "Arrêté du 17 octobre 1916 portant défense d'exportation de certains produits et objets.",
+ "provision": "acts/a/1916/1916-10-17-n1#art:1",
+ "quoted_words": "1°graisse alimentaire artificielle n° 45 du relevé publié à l'art. 1er de l'arrêté du 4 août 1916 susdit);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1916/10/17/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hn8keb5",
+ "proof_ids": []
+}

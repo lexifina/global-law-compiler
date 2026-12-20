@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22f298a9f1e526c1bbcf0b031e96",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1999/02/177",
+ "act_title": "تعيين قضاة في ملاك ديوان المحاسبة",
+ "provision": "المراسيم/1999/02/177#art:2",
+ "quoted_words": "ظيفة 132 ـ الشؤون القضائية البند 13 ـ المخصصات والرواتب والأجور وملحقاتها الفقرة 1 ـ مخصصات ورواتب النبذة 2 ـ رواتب الموظفين الدائمين /136800000/ل.ل. (فقط ماية وستة وثلاثون مليوناً وثمانماية ألف ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=203925&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h1atp80",
+ "proof_ids": []
+}

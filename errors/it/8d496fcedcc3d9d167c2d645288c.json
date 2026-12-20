@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d496fcedcc3d9d167c2d645288c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1342",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese produttrici di materiali dielettrici.",
+ "provision": "normativa/dpr/1960/1342#ccnl:22/ottobre:1958/art:40",
+ "quoted_words": "Salvo speciale permesso, non e' consentito al lavoratore sia (di entrare, sia di trattenersi nello stabilimento in ore fuori del proprio orario di lavoro.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7p3q39",
+ "proof_ids": []
+}

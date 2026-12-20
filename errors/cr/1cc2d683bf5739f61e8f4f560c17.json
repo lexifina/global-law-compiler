@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1cc2d683bf5739f61e8f4f560c17",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2026/45481",
+ "act_title": "Decreto Ejecutivo 45481",
+ "provision": "decretos-ejecutivos/2026/45481#art:7",
+ "quoted_words": "Artículo 7.- Sesiones. Las sesiones de la Junta de Relaciones Laborales del del Instituto sobre Alcoholismo y Farmacodependencia serán de dos tipos: ordinarias y extraordinarias. En las sesiones ordinarias se analizarán los asuntos que figuran en el orden del día y en las extraordinarias, todos aque",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=106398&param2=149884&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d5kka3b",
+ "proof_ids": []
+}

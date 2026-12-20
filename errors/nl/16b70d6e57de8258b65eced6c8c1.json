@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16b70d6e57de8258b65eced6c8c1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2011/225",
+ "act_title": "Besluit toegankelijkheid van het openbaar vervoer",
+ "provision": "amvb/2011/225#art:10a",
+ "quoted_words": "richtlijn 2008/57: Richtlijn 2008/57/EG van het Europees Parlement en de Raad van 17 juni 2008 betreffende de interoperabiliteit van het spoorwegsysteem in de Gemeenschap (PbEG 2008, L 191);",
+ "reason": "cites Richtlijn 2008/57/EG, which is repealed since 2020-10-30 (replaced by CELEX 32016L0797, 32016L0798)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029974",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ntzmycf",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "435d2b14a03fb9b5a461c3c9f606",
+ "country": "lt",
+ "kind": "List numbering",
+ "act": "istatymai/antstoliu-istatymas-ix-876",
+ "act_title": "Antstolių įstatymas",
+ "provision": "istatymai/antstoliu-istatymas-ix-876#art:2",
+ "quoted_words": "3. Antstolių skaičius antstolių veiklos teritorijose nustatomas pagal teisingumo ministro tvirtinamą antstolių skaičiaus nustatymo metodiką, atsižvelgiant į gyventojų skaičių tam tikroje antstolių veiklos teritorijoje ir praėjusių trejų kalendorinių metų antstolio pajamų medianą toje teritorijoje. L",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://github.com/Yiin/lt-teises-aktai/blob/3481e81fdc4620df405132fbff8d950edd96df04/istatymai/TAR.94F5702CA0F1.md",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hkzvfd1",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_4989604e86e9b59e",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

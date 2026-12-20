@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ce9e34a8dd852f8862774a1a656",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "545n",
+ "act_title": "Organisationsreglement Institut für Marketing und Analytics (IMA)",
+ "provision": "545n#art:1",
+ "quoted_words": "4 Soweit dieses Reglement keine Bestimmungen enthält, gilt das Rahmenreglement für die Institute, Zentren und Akademien der Fakultäten der Universität Luzern).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://srl.lu.ch/app/de/texts_of_law/545n",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b43n5f9",
+ "proof_ids": []
+}

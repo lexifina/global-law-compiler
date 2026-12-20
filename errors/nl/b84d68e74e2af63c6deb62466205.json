@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b84d68e74e2af63c6deb62466205",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/2975",
+ "act_title": "Regeling afgedankte elektrische en elektronische apparatuur",
+ "provision": "ministeriele-regeling/2014/2975#art:1",
+ "quoted_words": "a. actief implanteerbaar medisch hulpmiddel: actief implanteerbaar medisch hulpmiddel in de zin van artikel 1, tweede lid, onder c, van richtlijn 90/385/EEG van de Raad van 20 juni 1990 betreffende de onderlinge aanpassing van de wetgevingen van de lidstaten inzake actieve implanteerbare medische hu",
+ "reason": "cites richtlijn 90/385/EEG, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034782",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvgnqff",
+ "proof_ids": []
+}

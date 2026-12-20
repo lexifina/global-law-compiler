@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "553a61c02672e53d9f6317dc8b9a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/111",
+ "act_title": "Regeling boorduitrusting",
+ "provision": "ministeriele-regeling/2001/111#art:3",
+ "quoted_words": "a. een VHF-zend/ontvangstinstallatie die voldoet aan de eisen, bedoeld in artikel 5, eerste, tweede en vierde lid, van Verordening (EU) nr. 1079/2012;",
+ "reason": "cites Verordening (EU) nr. 1079/2012, which is repealed since 2023-10-04 (replaced by CELEX 32023R1770)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012538",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns3d535",
+ "proof_ids": []
+}

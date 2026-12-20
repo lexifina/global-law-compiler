@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e899f0a21b78916af1b10c7f1aa3",
+ "country": "mg",
+ "kind": "Repeated word",
+ "act": "Décret n° 2026-942 du 13-04-2026 (refonte des listes électorales)",
+ "act_title": "Décret n° 2026-942 du 13-04-2026 (refonte des listes électorales)",
+ "provision": "Article 26",
+ "quoted_words": "numéro de de la carte nationale d’identité",
+ "reason": "doubled de in official PDF",
+ "official_url": "https://cnlegis.gov.mg/uploads/D2026-942-VF.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jxndf9b",
+ "proof_ids": []
+}

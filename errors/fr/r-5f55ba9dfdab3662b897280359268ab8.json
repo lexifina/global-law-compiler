@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5f55ba9dfdab3662b897280359268ab8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2014/60400_PLU_20140701",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Mesnil-sur-Bulles",
+ "provision": "acts/reglement/2014/60400_PLU_20140701#doc:2/title:v~7",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60400/7d7741977f2dd36a140206415054cccd/60400_reglement_20140701.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029n0qn13",
+ "proof_ids": []
+}

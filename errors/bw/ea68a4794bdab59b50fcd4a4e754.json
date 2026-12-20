@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ea68a4794bdab59b50fcd4a4e754",
+ "country": "bw",
+ "kind": "List numbering",
+ "act": "laws/cap-42.01-companies",
+ "act_title": "Companies (Cap. 42:01)",
+ "provision": "laws/cap-42.01-companies#sec:506",
+ "quoted_words": "(2) An auditor of a company shall for the purposes of this section be deemed to be an officer of the company.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://elaws.gov.bw/principal-legislation/companies/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00a63v3ae",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_edb13b27520d3e74",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

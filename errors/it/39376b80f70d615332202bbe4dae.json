@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39376b80f70d615332202bbe4dae",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2023/law-2023-regolamento-di-contabilita-7460975c",
+ "act_title": "Regolamento di contabilità",
+ "provision": "acts/regolamento/2023/law-2023-regolamento-di-contabilita-7460975c#art:58",
+ "quoted_words": "esaurisce al momento dell’utilizzo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.moena.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-di-contabilita",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bxnyz21",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4755c1bd86b6234b858ec8c1cfb",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1999-016",
+ "act_title": "Ley 16/1999, de 29 de abril, de Comercio Interior de la Comunidad de Madrid.",
+ "provision": "ley-1999-016#art:48",
+ "quoted_words": "a) Las infracciones leves se sancionarán con apercibimiento, o multa de hasta 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2013-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-17589",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00he0yd62",
+ "proof_ids": []
+}

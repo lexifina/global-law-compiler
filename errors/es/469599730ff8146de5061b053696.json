@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "469599730ff8146de5061b053696",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-4730",
+ "act_title": "Real Decreto 330/2008, de 29 de febrero, por el que se adoptan medidas de control a la importación de determinados productos respecto a las normas aplicables en materia de seguridad de los productos.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-4730#art:6",
+ "quoted_words": "direcciones territoriales y provinciales de Comercio solicitará a la aduana de despacho la adopción de las medidas contempladas en el artículo 6 del Reglamento (CEE) n.º 339/93 del Consejo, de 8 de febrero de 1993, la cual determinará el destino aduanero que proceda entre los contemplados en el Cód",
+ "reason": "cites Reglamento (CEE) n.º 339/93, which is repealed since 2009-12-31 (replaced by CELEX 32008R0765)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-4730",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrcjed3",
+ "proof_ids": []
+}

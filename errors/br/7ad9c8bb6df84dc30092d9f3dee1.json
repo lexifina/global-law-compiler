@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ad9c8bb6df84dc30092d9f3dee1",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-ordinaria/2009/13909",
+ "act_title": "Lei Ordinária n° 13.909",
+ "provision": "acts/lei-ordinaria/2009/13909#ann:i",
+ "quoted_words": "ao ESTADO, neste ato, um mútuo na importância correspondente a R$ _________________ (___________________), destinado à recobra das ações da COMPESA, de de titularidade do ESTADO, e prometidas à venda em favor da CAIXA, operando-se a liquidação do débito de que trata a cláusula anterior.\n\nCLÁUSULA T",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=3704&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008bk8za3",
+ "proof_ids": []
+}

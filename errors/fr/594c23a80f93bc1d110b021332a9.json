@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "594c23a80f93bc1d110b021332a9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-04-583284",
+ "act_title": "Arrêté du 4 mai 2009 relatif à la réception des véhicules à moteur, de leurs remorques et des systèmes et équipements destinés à ces véhicules en application de la directive 2007/46/CE",
+ "provision": "textes/arrete/2009/arrete-2009-05-04-583284#art:19",
+ "quoted_words": "u'une réception nationale par type de petites séries d'un véhicule perd sa validité du fait des dispositions prévues au point 1 de l'article 17 de la directive 2007/46/CE susvisée, le constructeur le notifie au service en charge des réceptions qui en informe le Centre national de réception des véhic",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzfph7d",
+ "proof_ids": []
+}

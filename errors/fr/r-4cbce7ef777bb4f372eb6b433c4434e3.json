@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4cbce7ef777bb4f372eb6b433c4434e3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/28386_PLU_20260605",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Thimert-Gâtelles",
+ "provision": "acts/reglement/2026/28386_PLU_20260605#art:7~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_28386/0a7cc7943db1b3480b0357400129e693/28386_reglement_20260605.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2y8r48",
+ "proof_ids": []
+}

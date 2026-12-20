@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae030307ad1ff279c02c27f4a420",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- c) entgegen den Verpflichtungen des Art. 5 der Verordnung (EU) Nr. 517/2014 Leckage-Erkennungssysteme nicht einrichtet oder diese nicht vorschriftsgemäß kontrollieren lässt,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

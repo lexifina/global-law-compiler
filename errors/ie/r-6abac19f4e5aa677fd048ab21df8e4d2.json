@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6abac19f4e5aa677fd048ab21df8e4d2",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/statutory-instrument/1981/39",
+ "act_title": "S.I. No. 39/1981 - Packaged Goods (Quantity Control) Regulations, 1981.",
+ "provision": "acts/statutory-instrument/1981/39#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/1981/si/39/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vsm0077",
+ "proof_ids": []
+}

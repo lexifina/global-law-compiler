@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b02cb6e5614bf4ea7c54cf6cbc60",
+ "country": "tg",
+ "kind": "Numbers and dates",
+ "act": "arretes/1963/16-mf-portant-prorogation-des-credits-exercice-1962",
+ "act_title": "Arrêté n° 16/MF du 23 janvier 1963 portant prorogation des crédits exercice 1962",
+ "provision": "arretes/1963/16-mf-portant-prorogation-des-credits-exercice-1962#art:3",
+ "quoted_words": "La dépense correspondante n'est consentie qu'à titre d'avance à l'ORSTOM et elle devra être remboursée avant le 31 juin 1963.",
+ "reason": "'31 juin 1963': no such date",
+ "official_url": "https://new.jo.gouv.tg/texte/arrete-n-16mf-du-23-janvier-1963-portant-prorogation-des-credits-exercice-1962",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022a10ha3",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_a8d497e21ca1a5b0",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

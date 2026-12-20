@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cbc039bf7bb369a93095bf393edd",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1996/10-waste-management-act-1996",
+ "act_title": "Waste Management Act 1996",
+ "provision": "acts/1996/10-waste-management-act-1996#sec:2",
+ "quoted_words": "Council Directive 89/369/EEC of 8 June, 1989 on the prevention of air pollution from new municipal waste incineration plants",
+ "reason": "cites Directive 89/369/EEC, which is repealed since 2000-12-27 (replaced by CELEX 32000L0076)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1996/act/10/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vteea5a",
+ "proof_ids": []
+}

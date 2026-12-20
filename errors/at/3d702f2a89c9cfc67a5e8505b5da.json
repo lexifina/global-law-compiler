@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d702f2a89c9cfc67a5e8505b5da",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:2",
+ "quoted_words": "Nr. L 159 vom 30.06.2000 S. 1, in der jeweils geltenden Fassung, angeführt sind, oder die der Allgemeinen Ausfuhrgenehmigung gemäß Art. 6 Abs. 1 der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, oder einer allgemeinen Ausfuhrbewilligung gemäß § 8 Abs. 1 unterliegen, haben vor der",
+ "reason": "cites Verordnung (EG) Nr. 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjp74b",
+ "proof_ids": []
+}

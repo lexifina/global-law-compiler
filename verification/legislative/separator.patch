@@ -1,0 +1,36 @@
+--- a/compiler/tests/glcv/checks.py
++++ b/compiler/tests/glcv/checks.py
+@@ -556,6 +556,20 @@
+             bad.append((r.get("node_key"), "root ord not 1"))
+     return Result("C03_ord", den - len(bad), den, bad)
+ 
++# The text layer is UTF-8 (c01_text_hash). Only an entire inter-node
++# separator qualifies. Always append the original bytes in replay_tree.
++_WHITE_SPACE = frozenset((*range(9, 14), 0x20, 0x85, 0xA0, 0x1680,
++                          *range(0x2000, 0x200B), 0x2028, 0x2029,
++                          0x202F, 0x205F, 0x3000))
++
++
++def _separator(g):
++    try:
++        return bool(g) and all(ord(c) in _WHITE_SPACE for c in g.decode('utf-8', 'strict'))
++    except UnicodeDecodeError:
++        return False
++
++
+ def replay_tree(ix, root):
+     """Rebuild the root's bytes from the tree alone: each node's own pieces and its children's
+     rebuilt bytes in position order, with the gaps between pieces taken from the text. Returns
+@@ -576,9 +590,11 @@
+         data = ix.text_bytes(t) or b""
+         buf, pos = [], s0
+         for s, e in sorted(pieces[t]):
++            if s == e:
++                continue  # an empty span is not a separator boundary
+             if s > pos:
+                 g = data[pos:s]
+-                if g.strip():
++                if g.strip() and not (pos > s0 and s < e0 and _separator(g)):
+                     gaps.append((t, pos, s))
+                 buf.append(g)
+             if e > pos:

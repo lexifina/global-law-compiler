@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac9c39b9f51ed092694b5ad06747",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "ley-1989-013",
+ "act_title": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña.",
+ "provision": "ley-1989-013#art:5",
+ "quoted_words": "3. Son altos cargos de la Administración de la Generalidad los los Secretarios generales y los Directores generales.",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h5txk5f",
+ "proof_ids": []
+}

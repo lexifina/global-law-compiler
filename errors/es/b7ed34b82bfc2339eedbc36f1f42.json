@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b7ed34b82bfc2339eedbc36f1f42",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1998-023",
+ "act_title": "Ley 23/1998, de 30 de diciembre, de Estadística de Cataluña.",
+ "provision": "ley-1998-023#art:60",
+ "quoted_words": "1. Las infracciones leves se sancionan con una multa de 10.000 pesetas hasta 50.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2017-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-2519",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h5wa1a9",
+ "proof_ids": []
+}

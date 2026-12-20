@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30a583061bce85d0c588ac82e71f",
+ "country": "andean",
+ "kind": "Punctuation",
+ "act": "acts/sg-resolution-1352",
+ "act_title": "RESOLUCION 1352 — NORMA SANITARIA ANDINA PARA EL COMERCIO O LA MOVILIZACIÓN INTRASUBREGIONAL Y CON TERCEROS PAÍSES DE BOVINOS Y SUS PRODUCTOS",
+ "provision": "acts/sg-resolution-1352#art:156",
+ "quoted_words": "HUESOS Y NÚCLEOS CÓRNEOS EN BRUTO, DESGRASADOS, SIMPLEMENTE PREPARADOS, PERO SIN CORTAR EN FORMA DETERMINADA),",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comunidadandina.org/normativa-files/uploads/Gace1870_3a549b80da.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "es",
+ "provision_key": "p:000dt26c9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe71269f3d65c12064706ae5cd10",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/1836",
+ "act_title": "DECRETO Nº. 1836/2016",
+ "provision": "acts/decreto/2016/1836#pre",
+ "quoted_words": "O Senhor Marcelo Morche, prefeito em exercício do município de Arabutã, usando de suas atribuições que lhe são conferidas pela lei, em especial as disposições do artigo artigo 137, § 1º, da Lei Complementar nº159 de 29 de dezembro de 2014, etc.",
+ "reason": "'artigo artigo': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/b069ef14-4c25-4a1c-8efe-4fb9cdb20fbe/resource/343bc881-460a-4877-964c-4d7f0708062e/download/cigadados_publicacoes_2016_01_28.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0068jrj69",
+ "proof_ids": []
+}

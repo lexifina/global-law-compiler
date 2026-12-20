@@ -1,0 +1,13 @@
+# The lint engine (lawlint) revision the front ends import: a clean export of this commit, never the live working
+# tree. Read by compiler/frontends/lint_engine.py; GLC_LINT_ENGINE overrides it. Move the pin only together with a
+# green tools/run_tests.sh, in its own commit.
+commit=58b6862489dcfea04bba9f6c7258278ff14e579e
+tree=7cf49f2398442a1fa32118b90bd5d426a66cb582
+# branch textdrop-fixed-w1 of /data/lint/engine (18 Dec 2026): engine main 20def68 + the text-drop fix (K5 6c86152:
+# split_text keeps the text under a structure heading no unit follows, and footnote 'Cl. N' lines no longer replace
+# § units; textdrop D1 3a718c4..9fe87bd: a sentence under a heading is text, the byte-coverage gate) + W1 58b6862: plain
+# article lines numbered from 1 stay the articles over § paragraph headings (K5's rule had turned pl art:1, art:2 into
+# par:1, par:2, par:1). The front ends drop the engine's structure chunks (lint_engine.provision_chunks): they place
+# that text themselves, as they did before the fix.
+repo=/data/lint/engine
+paths=lawlint SPEC.md

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "017276c6c9e6825a9aa3bb759604",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/economie-pme-classes-moyennes-energie/2003/2003011303",
+ "act_title": "15 mai 2003. - Arrêté ministériel fixant les prix maximaux pour la fourniture d'électricité aux clients protégés résidentiels à revenus modestes ou à situation précaire.",
+ "provision": "arrete/economie-pme-classes-moyennes-energie/2003/2003011303#art:3",
+ "quoted_words": "/an (+ 3,50 NE /an par KvA complémentaire au-dessus de 10 KvA) + [8,26 NE + 1,698 NC] c euro /Kwh le jour + [3,627 NE + 1,396 NC] c euro /Kwh la nuit) L'octroi du prix de nuit est basé sur une durée de 9 heures par nuit, le choix des heures limites étant laissé au fournisseur et clairement mentionn",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2003011303.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004r7s634",
+ "proof_ids": []
+}

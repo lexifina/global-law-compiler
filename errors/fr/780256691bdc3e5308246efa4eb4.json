@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "780256691bdc3e5308246efa4eb4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r641-21-1",
+ "quoted_words": "nés à l'article R. 641-11 doit être conforme aux dispositions précisées par leur cahier des charges, dans le respect des dispositions prévues par les règlements (CE) n° 110/2008 du Parlement européen et du Conseil du 15 janvier 2008, (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novemb",
+ "reason": "cites règlements (CE) n° 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h6wd7",
+ "proof_ids": []
+}

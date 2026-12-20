@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "86c7da5e83e4e474d3036efdd47b",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/stredocesky/obec-petrikov/2022/4",
+ "act_title": "Obecně závazná vyhláška obce Petříkov o místním poplatku za užívání veřejného prostranství",
+ "provision": "local/stredocesky/obec-petrikov/2022/4#art:7",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození zaniká.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPQ5VI43KJO5WAE",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e9p02b9",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_bae0ea6c68cbd0e1",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

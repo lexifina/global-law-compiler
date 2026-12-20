@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ede9153f1fb751e5b680ff6c8370",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-10-10-681568",
+ "act_title": "Arrêté du 10 octobre 2011 relatif aux conditions de police sanitaire régissant les échanges de volailles et d'œufs à couver au sein de l'Union européenne",
+ "provision": "textes/arrete/2011/arrete-2011-10-10-681568#art:10",
+ "quoted_words": "destination de la Finlande et de la Suède sont soumis à un test microbiologique par échantillonnage dans l'établissement d'origine, conformément à la décision 95/410/CE du Conseil du 22 juin 1995 fixant les règles concernant le test microbiologique par échantillonnage dans l'établissement d'origine",
+ "reason": "cites décision 95/410/CE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mr8cyb8",
+ "proof_ids": []
+}

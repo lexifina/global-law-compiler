@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d41b4074d085471efe85a91a0c5e",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2008/sd-0456-temporary-suspenston-of-parrilng-places-order-2008",
+ "act_title": "(TEMPORARY SUSPENSTON OF pARrilNG PLACES) ORDER 2008",
+ "provision": "statutory-documents/2008/sd-0456-temporary-suspenston-of-parrilng-places-order-2008#text",
+ "quoted_words": "order 2008 and shall come into operation at 7.00pm on Thursday 7 June 2008.",
+ "reason": "'Thursday 7 June 2008': 2008-06-07 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5a436fc3e6d3d5f9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

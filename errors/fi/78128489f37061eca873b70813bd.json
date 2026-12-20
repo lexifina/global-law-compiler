@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "78128489f37061eca873b70813bd",
+ "country": "fi",
+ "kind": "Numbers and dates",
+ "act": "saadoskokoelma/2023/1xxx/1129",
+ "act_title": "1129/2023 Laki metsätalouden määräaikaisesta kannustejärjestelmästä annetun lain muuttamisesta",
+ "provision": "saadoskokoelma/2023/1xxx/1129#par:58",
+ "quoted_words": "lain voimaantultua aloitettuun toimenpiteeseen. Taimikon ja nuoren metsän tukea voidaan myöntää toimenpiteelle, joka on saatettu loppuun viimeistään 31 päivänä syyskuuta 2029.\n\nTämä laki tulee voimaan 1 päivänä tammikuuta 2024.\n\nHE 16/2023\n\nMmVM 1/2023\n\nEV 15/2023\n\nHelsingissä 15.12.2023\n\nTasavalla",
+ "reason": "'31 päivänä syyskuuta 2029': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fi",
+ "provision_key": "p:00jcjr9bf",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-c8c3b6cae5a0#date_2029_9_31"
+ ]
+}

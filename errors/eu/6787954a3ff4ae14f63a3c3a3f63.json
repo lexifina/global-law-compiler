@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6787954a3ff4ae14f63a3c3a3f63",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "decision/1973/109",
+ "act_title": "73/109/EEC: Commission Decision of 2 January 1973 relating to proceedings under Articles 85 and 86 of the EEC Treaty (IV/26 918 - European sugar industry)",
+ "provision": "decision/1973/109#art:3",
+ "quoted_words": "(o) on Süddeutsche Zucker AG, a fine of 700 000 hundred thousand) units of account, that is DM 2 562 000 (two million five hundred and sixty-two thousand);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31973D0109",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j0y3nfc",
+ "proof_ids": []
+}

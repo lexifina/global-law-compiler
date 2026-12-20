@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:85eddf779fbaaa0869fbbd19f5dea20d",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/santo-domingo/2009/regula-licencias-temporales-de-explotacion-de-licor",
+ "act_title": "Acuerdo municipal (2009-07-16)",
+ "provision": "municipal/santo-domingo/2009/regula-licencias-temporales-de-explotacion-de-licor#art:1",
+ "quoted_words": "Domingo, 16 de julio del 2009",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=65945&param2=77303&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00de6s380",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_7a7e30f20db6edfe",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

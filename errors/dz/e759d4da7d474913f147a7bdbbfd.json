@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "e759d4da7d474913f147a7bdbbfd",
+ "country": "dz",
+ "kind": "Contradictions",
+ "act": "dz/decret-executif/2020/20-199",
+ "act_title": "For an institution of under 100 officials, art 80 fixes the staff side at \"deux (2) membres titulaires et deux (2) membres su",
+ "provision": "decret-executif/2020/20-199#art:96",
+ "quoted_words": "La liste des candidats aux comités techniques, est établie par arrêté ou décision, selon le cas, de l’autorité ayant pouvoir de nomination concernée et affichée sur les lieux de travail et par tout autre moyen approprié, au moins, (15) jours, avant la date fixée pour le scrutin.\nLa liste précitée doit comprendre autant de noms qu’il y a de sièges de représentants titulaires et suppléants à pourvoir, conformément aux dispositions de l’article 80 ci-dessus.",
+ "reason": "For an institution of under 100 officials, art 80 fixes the staff side at \"deux (2) membres titulaires et deux (2) membres suppléants\". Art 96 then requires the list to contain \"autant de noms qu'il y a de sièges de représentants titulaires et suppléants à pourvoir\", i.e. four names. But art 95 makes eligible only \"les représentants des fonctionnaires, élus en qualité de titulaire, au sein des commissions administratives paritaires concernées\", and a single 10–20 official CAP has only two such titulaires under art 7, so no shown provision (savings, common committee under art 77 being optional, art 103 instruction not shown) lets the mandatory four-name list be drawn up.",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2020/F2020044.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00g9kn898",
+ "proof_ids": [
+  "pf-464fafce001e"
+ ]
+}

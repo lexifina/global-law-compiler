@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3d3ea8883303e5cef5cd7d8e34d",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2012/1-8",
+ "act_title": "Правилник о методологији и процедури реализације пројеката од значаја за Републику Србију",
+ "provision": "pravilnik/2012/1-8#art:5",
+ "quoted_words": "Претходни радови обављају се у складу са Законом и прописом донетим на основу Закона којим се ближе уређује садржина и обим претходних радова, претходне студије студије оправданости и студије оправданости, као и другим прописима којима се уређује планирање и изградња објеката.",
+ "reason": "'студије студије': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48bbb4d6-a43e-4909-834e-a54cfdc8b78b",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020m50j0c",
+ "proof_ids": []
+}

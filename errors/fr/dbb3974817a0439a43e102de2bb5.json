@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbb3974817a0439a43e102de2bb5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-04-29-978754",
+ "act_title": "Arrêté du 29 avril 2011 relatif au contrôle de la pêcherie d'anchois (Engraulis encrasicolus) dans les zones CIEM VIII, VII e et h",
+ "provision": "textes/arrete/2011/arrete-2011-04-29-978754#art:3",
+ "quoted_words": "Sans préjudice des dispositions prévues par le règlement (CE) n° 850/98 du Conseil du 30 mars 1998 susvisé, la taille minimale de capture de l'anchois est de 12 cm dans les zones CIEM VIII et VII. Les prises accidentelles d'anchois ne respectant pas la taille minimale sont autorisées dans la limite",
+ "reason": "cites règlement (CE) n° 850/98, which is repealed since 2019-08-13 (replaced by CELEX 32019R1241)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ke9y86b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "45cdd0ef1fab2ccac1adaff6a169",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/53",
+ "act_title": "DECRETO 53/2018",
+ "provision": "acts/decreto/2018/53#art:2",
+ "quoted_words": "Art. 2º. Fica autorizada a contratação direta, a preços comuns praticados no mercado dos cargos e/ou aqueles definidos em Lei Municipal e aqui consignado, pelo prazo de 120 (noventa) dias:",
+ "reason": "'120 (noventa)': the words say 90, the figures 120",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/acc5eec5-8f47-4d8b-aa06-80ab1a8c42ab/resource/b55dd26f-7a79-446e-82ac-19bc070fd876/download/cigadados_publicacoes_2018_10_22.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006hn4553",
+ "proof_ids": []
+}

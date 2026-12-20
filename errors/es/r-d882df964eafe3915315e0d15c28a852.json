@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d882df964eafe3915315e0d15c28a852",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2000/BOE-A-2000-1546",
+ "act_title": "Real Decreto 1971/1999, de 23 de diciembre, de procedimiento para el reconocimiento, declaración y calificación del grado de minusvalía.",
+ "provision": "estatal/real-decreto/2000/BOE-A-2000-1546#c:2",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-1546",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpr5zdd",
+ "proof_ids": []
+}

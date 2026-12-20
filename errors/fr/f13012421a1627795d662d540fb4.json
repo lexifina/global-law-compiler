@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f13012421a1627795d662d540fb4",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/1979/arrete-1979-01-25-074187",
+ "act_title": "Arrêté du 25 janvier 1979 fixant les dispositions prises pour l'application des articles 5 et 6 du décret n° 78-109 du 1er février 1978 fixant les mesures destinées à rendre accessibles aux personnes handicapées à mobilité réduite les installations neuves ouvertes au public.",
+ "provision": "textes/arrete/1979/arrete-1979-01-25-074187#art:2",
+ "quoted_words": "FR ROW 1: lorsqu'elles désservent un local pouvant recevoir plus de cent personnes || FR ROW 2: locaux pouvant recevoir moins de cent personnes est de 0,90 mètre",
+ "reason": "Gap at 100: rows: 1 = minimum door width 1.40 m; 2 = minimum door width 0.90 m",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "006d1fa4ee005a055169e58701cf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-08-14-631541",
+ "act_title": "Arrêté du 14 août 2001 relatif aux conditions sanitaires requises pour les échanges intracommunautaires de bovins et de porcins",
+ "provision": "textes/arrete/2001/arrete-2001-08-14-631541#art:2",
+ "quoted_words": "q) Etat membre ou région officiellement indemne de leucose bovine enzootique : Etat membre ou région satisfaisant aux exigences fixées à l'annexe D, chapitre Ier, sections E et F, de la directive 64/432/CEE susvisée ;",
+ "reason": "cites directive 64/432/CEE, which is repealed since 2021-04-20 (replaced by CELEX 31972L0462, 32016R0429)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpy9j46",
+ "proof_ids": []
+}

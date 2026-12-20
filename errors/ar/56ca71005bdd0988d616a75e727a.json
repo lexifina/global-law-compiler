@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56ca71005bdd0988d616a75e727a",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r68659",
+ "act_title": "Resolución 3443 -E ENACOM/17",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r68659#text",
+ "quoted_words": "1.010 de de fecha 24 de noviembre 2015.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res3443.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027b3g72",
+ "proof_ids": []
+}

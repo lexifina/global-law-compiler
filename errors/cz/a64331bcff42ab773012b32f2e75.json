@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a64331bcff42ab773012b32f2e75",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "sb/2011/427",
+ "act_title": "Zákon o doplňkovém penzijním spoření",
+ "provision": "sb/2011/427#par:23",
+ "quoted_words": "(6) Pojišťovna je povinna oznámit účastníkovi, zdravotní pojišťovně podle odstavce 8 a České správě sociálního zabezpečení nejpozději v den vyplacení první splátky den zahájení vyplácení doživotní penze nebo penze na přesně stanovenou dobu s přesně stanovenou výší důchodu a nejpozději v den vyplacen",
+ "reason": "two subdivisions of one list are designated (6)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2011/427",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dxxf948",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_58fa4ec7860998f8",
+  "pf-930d342b7ba2#par_repeat_12534d05a61d",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

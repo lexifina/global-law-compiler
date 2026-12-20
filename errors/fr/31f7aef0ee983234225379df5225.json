@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "31f7aef0ee983234225379df5225",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2002/12/arrete-2002-11-27-600518",
+ "act_title": "Arrêté du 27 novembre 2002 autorisant au titre de l'année 2003 l'ouverture d'un concours pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2002/12/arrete-2002-11-27-600518#text",
+ "quoted_words": "rôle et de sécurité, bureau CS 1, concours « officiers de port ajdoints »), tour Pascal B, 92055 La Défense Cedex, puisse être oblitérée à la date du lundi 30 janvier 2003 au plus tard (le cachet de la poste faisant foi).\n\nTout dossier déposé après cette date ou parvenant au bureau CS 1 dans une env",
+ "reason": "'lundi 30 janvier 2003': 2003-01-30 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka43gfe",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_eeecaefc4ebc2e94",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

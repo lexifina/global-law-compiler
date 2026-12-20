@@ -1,0 +1,8 @@
+name = "proofbulkreplay"
+version = "0.1.0"
+defaultTargets = ["ProofBulkReplay"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofBulkReplay"
+roots = ["Fan", "Run"]

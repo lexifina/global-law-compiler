@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c78d48afd5109f4a131728c65a7",
+ "country": "ca",
+ "kind": "Dead references",
+ "act": "G-11.55",
+ "act_title": "Greenhouse Gas Pollution Pricing Act (G-11.55)",
+ "provision": "G-11.55#sec:52",
+ "quoted_words": "- (c) if the rebate is payable under section 47 in respect of an annual net fuel adjustment for a particular calendar year, is filed with the Minister in prescribed manner",
+ "reason": "cites section 47, which this act holds only as repealed",
+ "official_url": "https://laws-lois.justice.gc.ca/eng/acts/G-11.55/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "en",
+ "provision_key": "p:00ank082a",
+ "proof_ids": []
+}

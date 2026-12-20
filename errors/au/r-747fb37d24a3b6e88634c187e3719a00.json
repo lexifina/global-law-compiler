@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:747fb37d24a3b6e88634c187e3719a00",
+ "country": "au",
+ "kind": "Wording",
+ "act": "acts/statute/2004/C2004A04945",
+ "act_title": "Transport Legislation Amendment Act 1995",
+ "provision": "acts/statute/2004/C2004A04945#sch:2~9",
+ "quoted_words": "on",
+ "reason": "missing",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2004A04945',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0033gy6d1",
+ "proof_ids": []
+}

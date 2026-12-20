@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c39c77c9bb0631ac1a63028cbdf6",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2012/2781",
+ "act_title": "Uchwała nr XVIII/103/12 Rady Powiatu w Mońkach z dnia 25 września 2012r. w sprawie ustalenia trybu udzielania i rozliczania dotacji dla szkół i placówek niepublicznych wpisanych do ewidencji prowadzonej przez Starostę Monieckiego oraz trybu i zakresu kontroli prawidłowości ich wykorzystania",
+ "provision": "acts/uchwala/2012/2781#par:10",
+ "quoted_words": "4) wykreślenia z ewidencji szkoły lub placówki na podstawie art. 83 ustawy;",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2012&book=0&position=2781",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01t8beg17",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_be0bd94e590bcde1",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

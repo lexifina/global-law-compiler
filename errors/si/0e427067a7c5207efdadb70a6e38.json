@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e427067a7c5207efdadb70a6e38",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2007/prav7933",
+ "act_title": "Pravilnik o licencah za opravljanje prevozov v cestnem prometu",
+ "provision": "acts/pravilnik/2007/prav7933#art:19",
+ "quoted_words": "ja mednarodni prevoz blaga v cestnem prometu na podlagi izdane licence Skupnosti, mora imeti med vožnjo v vozilu tudi potrdilo za voznike, v skladu z Uredbo Sveta 92/881/EGS z dne 26. marca 1992 o dostopu na trg znotraj Skupnosti pri cestnem prevozu blaga na ozemlju države članice ali z njega ali pr",
+ "reason": "cites Uredbo Sveta 92/881/EGS, which is repealed since 2011-12-03 (replaced by CELEX 32009R1072)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV7933",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021hxpd73",
+ "proof_ids": []
+}

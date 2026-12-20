@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d67b6316e9f9ff836644a702f9bc",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/57550",
+ "act_title": "DECRETO Nº 57.550, DE 25 DE OUTUBRO DE 2024.",
+ "provision": "acts/decreto/2024/57550#art:1",
+ "quoted_words": "4.40.90; fonte alimentação - NCM 8504.40.90; conversores estáticos - NCM 8504.40.90; indutor - NCM 8504.50.00; placa de rede - NCM 8504.90.40; partes de de conversores estáticos - NCM 8504.90.40; conversores estáticos - NCM 8504.90.40; inversores - NCM 8504.90.40; imã permanentes e artefatos para to",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=80759&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008fyvmc8",
+ "proof_ids": []
+}

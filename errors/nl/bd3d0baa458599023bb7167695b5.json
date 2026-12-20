@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd3d0baa458599023bb7167695b5",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/horst-aan-de-maas/zoning-plans/2020/NL.IMRO.1507.HOSTEINHAGENSTR52-BPV1",
+ "act_title": "Steinhagenstraat 52 Sevenum",
+ "provision": "acts/horst-aan-de-maas/zoning-plans/2020/NL.IMRO.1507.HOSTEINHAGENSTR52-BPV1#art:9",
+ "quoted_words": "h. het gebruik van de gronden gronden en opstallen voor een seksinrichting;",
+ "reason": "'gronden gronden': the word is printed twice",
+ "official_url": "https://plannen.horstaandemaas.nl/NL.IMRO.1507.HOSTEINHAGENSTR52-BPV1/r_NL.IMRO.1507.HOSTEINHAGENSTR52-BPV1.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nn0a3e7",
+ "proof_ids": []
+}

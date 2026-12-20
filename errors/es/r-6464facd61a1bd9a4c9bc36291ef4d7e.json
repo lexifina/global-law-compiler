@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6464facd61a1bd9a4c9bc36291ef4d7e",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-12011",
+ "act_title": "Real Decreto 1547/2004, de 25 de junio, por el que se establecen normas de ordenación de las explotaciones cunícolas.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-12011#art:4",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-12011",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqdh5b4",
+ "proof_ids": []
+}

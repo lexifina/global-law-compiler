@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d12def2780683e169c77fe3e89a1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-12-08-628799",
+ "act_title": "Arrêté du 8 décembre 1999 relatif à la réception communautaire (CE) des dispositifs de retenue pour passagers des véhicules à moteur à deux roues.",
+ "provision": "textes/arrete/1999/arrete-1999-12-08-628799#art:1",
+ "quoted_words": "- des véhicules à moteur à deux roues définis à l'article 1er de la directive 92/61/CEE susvisée en ce qui concerne le dispositif de retenue pour passagers ;",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n37vr20",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b02fdb267e4b2a43b3629e1cc762",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1970/331-liquor-licensing",
+ "act_title": "Liquor Licensing Act, 1970 (Act 331)",
+ "provision": "acts/1970/331-liquor-licensing#sch:4",
+ "quoted_words": "[Section 6] Duty per Gallon {¢400,000] The duty on part of a gallon shall be in proportion for any part of a gallon. The strength of the spirits shall be determined by the Sykes’ hydrometer.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1970-07-02",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2586",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv4hd7e",
+ "proof_ids": []
+}

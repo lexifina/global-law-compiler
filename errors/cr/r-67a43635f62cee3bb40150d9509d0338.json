@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:67a43635f62cee3bb40150d9509d0338",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/santa-barbara/2018/reglamento-para-el-tramite-ante-la-auditoria-interna-de-la-m",
+ "act_title": "Reglamento municipal (2018-11-19)",
+ "provision": "municipal/santa-barbara/2018/reglamento-para-el-tramite-ante-la-auditoria-interna-de-la-m#art:1",
+ "quoted_words": "jueves 19 de noviembre del 2018",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=88107&param2=115196&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dknmydb",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ccec250da097b913",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

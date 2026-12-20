@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fee812c716383c0078e4844f7a7c209e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/12096_PLU_20250929",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Espalion",
+ "provision": "acts/reglement/2025/12096_PLU_20250929#text",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_12096/7fc12e33256cf2f40c15b7d79a844a2c/12096_reglement_20250929.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxf5z77",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e0c9a0099b1e854d0958ad8e65ab",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/01/arrete-2019-12-20-772228",
+ "act_title": "Arrêté du 20 décembre 2019 portant ouverture de l'examen professionnel de promotion interne d'ingénieur territorial pour l'interrégion du Grand Ouest (Bretagne, Normandie et Pays de la Loire) - session 2020 organisé par le centre de gestion de la fonction publique territoriale de Loire-Atlantique",
+ "provision": "2020/01/arrete-2019-12-20-772228#text",
+ "quoted_words": "La période de retrait des dossiers est fixée du mardi 21 janvier au mercredi 12 mars 2020 sur internet en utilisant la procédure de préinscription du site du centre de gestion de Loire-Atlantique www.cdg44.fr.",
+ "reason": "'mercredi 12 mars 2020': 2020-03-12 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwc11fb",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_edd42075a0c4ce3f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

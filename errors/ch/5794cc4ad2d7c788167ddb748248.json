@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5794cc4ad2d7c788167ddb748248",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "160-2",
+ "act_title": "Kirchenorganisation der Evangelisch-reformierten Kirchgemeinde Obwalden (alter Kantonsteil)",
+ "provision": "160-2#art:20",
+ "quoted_words": "6. der Erlass und die Abänderung der Kirchenorganisation unter Vorbehalt der Genehmigung durch den Kantonsrat (Art. 4 Abs. 3 der Kantonsverfassung;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://gdb.ow.ch/app/de/texts_of_law/160.2",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b63g524",
+ "proof_ids": []
+}

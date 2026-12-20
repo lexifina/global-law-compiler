@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "85d32d141dc668b73e448dddd785",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2015/arrete-2015-08-26-128340",
+ "act_title": "Arrêté du 26 août 2015 relatif au plan de compétitivité et d'adaptation des exploitations agricoles mis en œuvre dans le cadre des programmes de développement rural",
+ "provision": "textes/arrete/2015/arrete-2015-08-26-128340#art:2",
+ "quoted_words": "- activité agricole : article 4 du règlement (UE) n° 1307/2013 susvisé sauf précisions complémentaires ;",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6s9g68",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2e46b818925eb72dd178ef78e660",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/wallonia-service/2024/2024011582",
+ "act_title": "28 novembre 2024. - Arrêté du Gouvernement wallon arrêtant le calendrier des opérations électorales en vue du renouvellement intégral du conseil communal de Celles",
+ "provision": "arrete/wallonia-service/2024/2024011582#art:1",
+ "quoted_words": "La notification au conseil communal de la décision Conseil des élections locales étant intervenue le 26 novembre 2024, l'élection pour le renouvellement intégral du conseil communal de Celles se tiendra le dimanche 12 janvier 2024.",
+ "reason": "'dimanche 12 janvier 2024': 2024-01-12 is not a dimanche",
+ "official_url": "https://etaamb.openjustice.be/fr/2024011582.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0056ybf2f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8fa92d7f46789b32",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "46eb62f7ea17a4fab6d061b43e27",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2015/sv010-35299",
+ "act_title": "Закон за изменување и дополнување на Законот за здравствената заштита",
+ "provision": "zakon/2015/sv010-35299#art:17",
+ "quoted_words": "процедури и соодветен третман што ќе го презентира пред испитната комисија. Комисијата од став (2) на овој член го оценува полагањето на третиот дел на на интермедијалниот испит со оценка „положил“ или „не положил“.\n(8) Базата на прашања за првиот и вториот дел од интермедијален испит содржи најмал",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=35299",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k209ydf",
+ "proof_ids": []
+}

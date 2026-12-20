@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:05ee059960e3acde4f2b22398344",
+ "country": "si",
+ "kind": "Wrong references",
+ "act": "acts/pravilnik/2015/prav12485",
+ "act_title": "Pravilnik o spremembi Pravilnika o omejevanju uporabe določenih nevarnih snovi v električni in elektronski opremi",
+ "provision": "acts/pravilnik/2015/prav12485#art:1",
+ "quoted_words": "2011/65/ES",
+ "reason": "2011/65: 99/99 European mentions use EU, consistent with 2011 numbering. Held title: Directive 2011/65/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV12485",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021gw2a34",
+ "proof_ids": []
+}

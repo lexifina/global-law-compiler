@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a05a46004e55c0bd6949e444c79c1277",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/34032_PLU_20260707",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Béziers",
+ "provision": "acts/reglement/2026/34032_PLU_20260707#doc:2/art:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34032/00ad6978a9b56bd44b3362bbaafdc07e/34032_reglement_20260707.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvdsede",
+ "proof_ids": []
+}

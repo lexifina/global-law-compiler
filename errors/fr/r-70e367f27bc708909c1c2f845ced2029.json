@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:70e367f27bc708909c1c2f845ced2029",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/97307_PLU_20240712",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Matoury",
+ "provision": "acts/reglement/2024/97307_PLU_20240712#doc:3/art:5",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97307/503d8f3ad860ece7793f46076eb34c37/97307_reglement_20240712.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz9a719",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cc1539de144327af295f4e3d7e7",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/2002/gesg",
+ "act_title": "",
+ "provision": "bundesgesetze/2002/gesg#par:8",
+ "quoted_words": "(7) Die Agentur kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung der Aufgaben gemäß gemäß §§ 6, 6a, 6c und gemäß Abs. 1 bis 6 sowie § 9a zulässt, gegenüber Dritten gegen ein zumindest den marktüblichen Preisen entsprechendes Entgelt einschlägige Leistungen erbringen. Im Bereich",
+ "reason": "'gemäß gemäß': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j4yr6f",
+ "proof_ids": []
+}

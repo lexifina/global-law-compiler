@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "874c8a0a00653f1ea5130c2dd7d4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2019/arrete-2019-07-18-995298",
+ "act_title": "Arrêté du 18 juillet 2019 relatif aux pneumatiques",
+ "provision": "textes/arrete/2019/arrete-2019-07-18-995298#art:2",
+ "quoted_words": "Les pneumatiques destinés à être montés sur les véhicules automobiles et leurs remorques visés à l'annexe II de la directive 2007/46/CE susvisée doivent porter les inscriptions prévues au point 3 des règlements n° 30 et n° 54 ainsi qu'au point 4 du règlement n° 117 susvisés. Dans le cas de pneumatiq",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ktq5019",
+ "proof_ids": []
+}

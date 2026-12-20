@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9784c33f1ecda97ae3eb8d4389be",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1984/decret-84-1032",
+ "act_title": "Décret n°84-1032 du 20 novembre 1984 relatif à la liste des forêts et terrains à boiser ou à restaurer appartenant à l'Etat, dont la gestion et l'équipement sont confiés à l'office national des forêts",
+ "provision": "textes/decret/1984/decret-84-1032#art:1",
+ "quoted_words": ", Paris (9e), à l'office national des forêts, 2 avenue de Saint-Mandé, Paris (12e), et enfin à la direction des services fiscaux de chaque département).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8axzcc",
+ "proof_ids": []
+}

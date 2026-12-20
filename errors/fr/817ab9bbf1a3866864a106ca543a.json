@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "817ab9bbf1a3866864a106ca543a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/05/arrete-2017-04-28-566093",
+ "act_title": "Arrêté du 28 avril 2017 portant création d'une zone interdite temporaire dans la région du Bourget (Seine-Saint-Denis), identifiée ZIT Rouge, dans la région d'information de vol de Paris et modifiant les services de la circulation aérienne rendus dans la TMA Paris",
+ "provision": "2017/05/arrete-2017-04-28-566093#art:7",
+ "quoted_words": "Du lundi 19 juin 2017 au dimanche 25 juin 2015, de 6 heures à 17 h 30.",
+ "reason": "'dimanche 25 juin 2015': 2015-06-25 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m40gy57",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_0347c9e2a90ba190",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

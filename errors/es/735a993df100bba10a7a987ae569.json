@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "735a993df100bba10a7a987ae569",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2017/BOE-A-2017-1935",
+ "act_title": "Real Decreto 125/2017, de 24 de febrero, por el que se establecen los requisitos técnicos y las normas de actuación que deben cumplir los centros técnicos de tacógrafos.",
+ "provision": "estatal/real-decreto/2017/BOE-A-2017-1935#ai",
+ "quoted_words": "s de instalación colocadas por centros técnicos de los tipos I o II o por instaladores o centros técnicos de otros países, si cumplen lo dispuesto en el el Reglamento de ejecución (UE) 2016/799 de la Comisión, de 18 de marzo de 2016, por el que se ejecuta el Reglamento (UE) n.º 165/2014 del Parlamen",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1935",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htgw154",
+ "proof_ids": []
+}

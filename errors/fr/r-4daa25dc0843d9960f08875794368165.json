@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4daa25dc0843d9960f08875794368165",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/77216_PLU_20191115",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Grez-sur-Loing",
+ "provision": "acts/reglement/2019/77216_PLU_20191115#title:iv~9",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77216/3dafe5f8743076e41720785ebf7cda28/77216_reglement_20191115.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v9erd5",
+ "proof_ids": []
+}

@@ -1,0 +1,30 @@
+diff --git a/compiler/tests/glcv/bundle.py b/compiler/tests/glcv/bundle.py
+--- a/compiler/tests/glcv/bundle.py
++++ b/compiler/tests/glcv/bundle.py
+@@ -17,17 +17,24 @@
+ 
+     @classmethod
+     def load(cls, path):
++        # Plain reader only. A missing or damaged sidecar does not turn a
++        # compressed shard into an empty plain one. Reject mixed layouts too.
++        tdir = os.path.join(path, "tables")
++        bdir = os.path.join(path, "blobs")
++        if (os.path.lexists(os.path.join(path, "PACKED.json")) or
++                os.path.lexists(os.path.join(bdir, "blobs.tar.gz"))):
++            raise ValueError("packed bundle: verify and unpack into a new directory before loading")
+         with open(os.path.join(path, "manifest.json"), encoding="utf-8") as f:
+             man = json.load(f)
+         tables = {}
+-        tdir = os.path.join(path, "tables")
+         for fn in sorted(os.listdir(tdir)):
++            if fn.endswith(".jsonl.gz"):
++                raise ValueError("packed tables: verify and unpack into a new directory before loading")
+             if fn.endswith(".jsonl"):
+                 with open(os.path.join(tdir, fn), encoding="utf-8") as f:
+                     tables[fn[:-6]] = [json.loads(l) for l in f if l.strip()]
+         blobs = {}
+-        bdir = os.path.join(path, "blobs")
+         if os.path.isdir(bdir):
+             for fn in os.listdir(bdir):
+                 with open(os.path.join(bdir, fn), "rb") as f:
+                     blobs[fn] = f.read()

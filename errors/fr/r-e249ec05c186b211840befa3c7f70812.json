@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e249ec05c186b211840befa3c7f70812",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/82132_PLU_20230404",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montricoux",
+ "provision": "acts/reglement/2023/82132_PLU_20230404#art:13",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_82132/125b14ad76770a7ff0ef5818ae1fb152/82132_reglement_20230404.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzr851c",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8a9be77f63fc41390179d056ea7d",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rmin/2002/2002-04-03-n1",
+ "act_title": "Règlement ministériel du 3 avril 2002 fixant les calendriers des vacances et congés scolaires pour les années scolaires 2002/2003, 2003/2004, 2004/2005.",
+ "provision": "acts/rmin/2002/2002-04-03-n1#art:1",
+ "quoted_words": "9.Les vacances d'été commencent le vendredi 16 juillet 2004 et finissent le jeudi 14 septembre 2004.",
+ "reason": "'jeudi 14 septembre 2004': 2004-09-14 is not a jeudi",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/2002/04/03/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzgp2c5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_474b4988195e19b1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

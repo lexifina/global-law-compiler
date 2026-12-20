@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3765aa157c3c8fd0db45c9047b9d",
+ "country": "ee",
+ "kind": "List numbering",
+ "act": "riigikogu/seadused/2001/9-651-se",
+ "act_title": "EELNÕU",
+ "provision": "riigikogu/seadused/2001/9-651-se#par:33",
+ "quoted_words": "2) töötukassa tegevuskulude eelarve;",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:05fa4cz56",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_1dab82cdf3396207",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

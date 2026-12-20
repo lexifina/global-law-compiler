@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f1610a6732f9a555f2a1219a024c24ef",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/44178_PLU_20251204",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Mars-de-Coutais",
+ "provision": "acts/reglement/2025/44178_PLU_20251204#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44178/71f7ccada2a2429a886fce156f340327/44178_reglement_20251204.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k21t182",
+ "proof_ids": []
+}

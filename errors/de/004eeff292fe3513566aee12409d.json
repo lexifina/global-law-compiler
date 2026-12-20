@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "004eeff292fe3513566aee12409d",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/tiergesbu_g",
+ "act_title": "Gesetz zur Durchsetzung tiergesundheitsrechtlicher und bestimmter kontrollrechtlicher Vorschriften der Europäischen Union",
+ "provision": "bund/gesetze/tiergesbu_g#par:2",
+ "quoted_words": "b) Artikel 10 Absatz 2 in Verbindung mit Artikel 34 Absatz 3 in Verbindung mit einer Rechtsverordnung nach Absatz 2 in Verbindung mit Artikel 13 Absatz 1 in Verbindung mit Anhang II Teil 1 der Durchführungsverordnung (EU) Nr. 577/2013",
+ "reason": "cites Durchführungsverordnung (EU) Nr. 577/2013, which is repealed since 2026-04-21 (replaced by CELEX 32026R0705)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f342x22",
+ "proof_ids": []
+}

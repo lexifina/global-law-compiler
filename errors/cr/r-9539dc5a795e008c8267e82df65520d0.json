@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:9539dc5a795e008c8267e82df65520d0",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/leon-cortes/2003/la-municipalidad-de-leon-cortes-aprueba-y-aplica-el-manual-d",
+ "act_title": "Acuerdo municipal (2003-02-06)",
+ "provision": "municipal/leon-cortes/2003/la-municipalidad-de-leon-cortes-aprueba-y-aplica-el-manual-d#art:1",
+ "quoted_words": "martes 23 de marzo 2003",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=56852&param2=62352&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dc14fbe",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_64f7b8d21b682b3d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ec893f21264f1b8cb43ca4f1b05",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "laender/baden-wuerttemberg/gvbl/2008/018",
+ "act_title": "Gesetzblatt für Baden-Württemberg 2008 Nr. 18",
+ "provision": "laender/baden-wuerttemberg/gvbl/2008/018#ann:4",
+ "quoted_words": "Auf Grund von § 22 a Abs.1 des Kirchensteuergesetzes (KiStG) in der Fassung vom vom 15. Juli 1978 (GBl. S. 370), eingefügt durch Gesetz vom 14. Oktober 2008 (GBl. S. 335) wird verordnet:",
+ "reason": "'vom vom': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ejfwrca",
+ "proof_ids": []
+}

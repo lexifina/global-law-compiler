@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f4f2fba52aae837fa228d9f8361d",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/moravskoslezsky/mesto-bruntal/2026/1",
+ "act_title": "o nočním klidu",
+ "provision": "local/moravskoslezsky/mesto-bruntal/2026/1#art:3",
+ "quoted_words": "3) Informace o konkrétním termínu konání akcí uvedených v odst. 1 a 2 této obecně závazné vyhlášky bude zveřejněna MěÚ Bruntál na úřední desce minimálně 10 dnů před datem konání.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP62A4KGVONJO4O",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e3kpn9b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_89efc2df860cec2f",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

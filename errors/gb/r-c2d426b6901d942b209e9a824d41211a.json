@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c2d426b6901d942b209e9a824d41211a",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "history/ssi/2012/1",
+ "act_title": "The Children’s Hearings (Scotland) Act 2011 (Commencement No. 3) Order 2012",
+ "provision": "history/ssi/2012/1#art:2~2",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.legislation.gov.uk/ssi/2012/1/made",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00p3mwv97",
+ "proof_ids": []
+}

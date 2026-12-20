@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9b35c46e76bfc9e5a1a31aee9d81a4b5",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1982/226",
+ "act_title": "Decreto-Lei n.º 226/82",
+ "provision": "legislacao/decreto-lei/1982/226#art:3",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-1982-395766",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ywn3a3c",
+ "proof_ids": []
+}

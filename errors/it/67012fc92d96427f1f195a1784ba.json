@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "67012fc92d96427f1f195a1784ba",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-1981-014",
+ "act_title": "Legge regionale 7 maggio 1981, n. 14 - Disposizioni per la formazione del bilancio annuale della Regione per l'esercizio finanziario 1981 (legge finanziaria).",
+ "provision": "lr-1981-014#art:40",
+ "quoted_words": "egionale delle disponibilità esistenti presso il fondo di rotazione istituito dalla legge regionale 29 dicembre 1950, n. 74, capitolo di entrata 31513) e quanto a lire 4.000.000.000, col trasferimento allo stesso bilancio regionale di un pari importo di interessi attivi maturati al 31 dicembre 1980",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://leggiregionali.regione.sardegna.it/1981-05-07/14",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01br62v44",
+ "proof_ids": []
+}

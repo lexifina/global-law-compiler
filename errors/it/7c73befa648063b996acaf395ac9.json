@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c73befa648063b996acaf395ac9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/statuto/2001/statuto-2001-230-b1e56e0063d1",
+ "act_title": "Modifiche allo STATUTO PROVINCIALE pubblicato nel B.U. n. 230 suppl. del 16.12.91",
+ "provision": "acts/statuto/2001/statuto-2001-230-b1e56e0063d1#art:99bis",
+ "quoted_words": "e dei Dirigenti e dei Direttivi (Funzionari e Istruttori direttivi della pianta organica vigente ed al di fuori di",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://burp.regione.puglia.it/documents/20135/41446/AMMINISTRAZIONE+PROVINCIALE+DI+TARANTO+%28id+5386134%29.pdf/e8a04eae-81ac-6dd8-6c12-02fa553a0483?version=1.0&t=1622040323949",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c087ac3",
+ "proof_ids": []
+}

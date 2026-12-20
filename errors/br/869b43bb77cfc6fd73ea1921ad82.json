@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "869b43bb77cfc6fd73ea1921ad82",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2018/350",
+ "act_title": "Lei Complementar Nº 350, de 31 de julho 2018",
+ "provision": "acts/lei-complementar/2018/350#text",
+ "quoted_words": "Rio Branco, 31 de junho de 2018, 130º da República, 116º do Tratado de Petrópolis e 57º do Estado do Acre.",
+ "reason": "'31 de junho de 2018': no such date",
+ "official_url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/6760",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0061q1dcc",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_71748a9198458ffb",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

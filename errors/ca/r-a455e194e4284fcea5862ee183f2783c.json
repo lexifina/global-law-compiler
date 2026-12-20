@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a455e194e4284fcea5862ee183f2783c",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2024/law-2024-cqlr-c-c-81-d4c11187",
+ "act_title": "Public Curator Act",
+ "provision": "acts/statute/2024/law-2024-cqlr-c-c-81-d4c11187#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahjhc0c",
+ "proof_ids": []
+}

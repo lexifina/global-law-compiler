@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07681f510f0f94d1597eeba2e401",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022545",
+ "act_title": "Regeling gewasbeschermingsmiddelen en biociden",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022545#art:1-1",
+ "quoted_words": "richtlijn 2000/29/EG: richtlijn nr. 2000/29/EG van de Raad van 8 mei 2000 betreffende de beschermende maatregelen tegen het binnenbrengen en de verspreiding in de Gemeenschap van voor planten en voor plantaardige producten schadelijke organismen (PbEG 2000, L 169);",
+ "reason": "cites richtlijn nr. 2000/29/EG, which is repealed since 2022-12-13 (replaced by CELEX 32016R2031)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022545",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxq215",
+ "proof_ids": []
+}

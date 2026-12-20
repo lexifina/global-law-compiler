@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "225dd90b8f5ae4bb3739c9aad0b7",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet-bes/2010/514",
+ "act_title": "Wet op de justitiële documentatie en op de verklaringen omtrent het gedrag BES",
+ "provision": "wet-bes/2010/514#art:2",
+ "quoted_words": "3. Met veroordeling wordt mede gelijkgesteld het in artikel 41 van het Wetboek van Strafrecht BES bedoelde bevel van de rechter, dat de schuldige ter beschikking van de Regering zal worden gesteld, hetzij zonder toepassing van straf, hetzij",
+ "reason": "cites artikel 41 van het Wetboek van Strafrecht BES bedoelde bevel van de rechter, which Wetboek van Strafrecht BES holds only as repealed",
+ "official_url": "https://wetten.overheid.nl/BWBR0028258",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01ntevc73",
+ "proof_ids": []
+}

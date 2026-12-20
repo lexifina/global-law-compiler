@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ed36ec94e4cc301f851122a2b72b4d56",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/30344_PLU_20260219",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vergèze",
+ "provision": "acts/reglement/2026/30344_PLU_20260219#art:2au~7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_30344/09bd6d84f665ea298675b05d65c48cfa/30344_reglement_20260219.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3s7301",
+ "proof_ids": []
+}

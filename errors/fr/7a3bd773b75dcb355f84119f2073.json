@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a3bd773b75dcb355f84119f2073",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/loi/2010/loi-2010-729",
+ "act_title": "LOI n° 2010-729 du 30 juin 2010 tendant à suspendre la commercialisation de biberons produits à base de bisphénol A (1)",
+ "provision": "textes/loi/2010/loi-2010-729#art:2",
+ "quoted_words": "ésence de bisphénol A, aux femmes enceintes, aux femmes allaitantes et aux nourrissons et enfants en bas âge, au sens des a et b de l'article 2 de la directive 2006/141/CE de la Commission du 22 décembre 2006 précitée.",
+ "reason": "cites directive 2006/141/CE, which is repealed since 2022-02-21 (replaced by CELEX 32013R0609)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00ktq266e",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "75118ae9624dca69d0b604205f2a",
+ "country": "bg",
+ "kind": "List numbering",
+ "act": "naredba/2004/dv072-19203",
+ "act_title": "Наредба № 9 от 9 юни 2004 г. за техническата експлоатация на електрически централи и мрежи",
+ "provision": "naredba/2004/dv072-19203#art:674",
+ "quoted_words": "(3) Не се допуска работата в асинхронен режим без възбуждане на хидрогенератори и турбогенератори, роторите на които не са монолитни (изготвени от набор на ламарина).",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=19203",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005cf0ddc",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_75d7babe41e133ce",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

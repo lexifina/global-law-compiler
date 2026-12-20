@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:675134dc3910a88ff2f3cf8be9f0dbb6",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2009",
+ "act_title": "",
+ "provision": "acts/reglamento/2009#scjn:68300",
+ "quoted_words": "domingo 31 de marzo de 2009",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01khhvc57",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e90a1fd9c7adb0a8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

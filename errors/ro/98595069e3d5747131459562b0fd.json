@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98595069e3d5747131459562b0fd",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/transporturi/2024/892",
+ "act_title": "Ordinul nr. 892/2024 pentru aprobarea Reglementării Aeronautice Civile Române RACR-ATS \"Serviciile de Trafic Aerian\", ediția 4/2024",
+ "provision": "ordin/transporturi/2024/892#ann:1/text",
+ "quoted_words": "Acolo unde se emit mesaje de informare a zborurilor integrate operațional aeronavelor, acestea se emit transmit cu conținutul și, unde se specifică, secvența indicată, pentru faze diferite ale zborului zborului.",
+ "reason": "'zborului zborului': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/281644",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:0208ehpb0",
+ "proof_ids": []
+}

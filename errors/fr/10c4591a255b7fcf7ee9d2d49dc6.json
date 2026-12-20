@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10c4591a255b7fcf7ee9d2d49dc6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618573",
+ "act_title": "Arrêté du 20 avril 1995 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles en ce qui concerne l'installation des dispositifs d'éclairage et de signalisation lumineuse",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618573#art:1",
+ "quoted_words": "Les dispositions du présent arrêté s'appliquent aux véhicules à moteur à deux ou trois roues et aux quadricycles tels que définis à l'article 1er de la directive 92/61/CEE susvisée.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nbqdq30",
+ "proof_ids": []
+}

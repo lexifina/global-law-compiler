@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a516961025876cde6bf47f4f8ce7",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/4641",
+ "act_title": "DECRETO Nº 4641-R, DE 29 DE ABRIL DE 2020",
+ "provision": "acts/decreto/2020/4641#art:6",
+ "quoted_words": "§ 1º Antes do encaminhamento dos nomes mais votados pela Comissão, será feita a verificação do atendimento das condições previstas previstas no § 1º do art. 4º pelo Presidente da Comissão.",
+ "reason": "'previstas previstas': the word is printed twice",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7075467",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:00736gk72",
+ "proof_ids": []
+}

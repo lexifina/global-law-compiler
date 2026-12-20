@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d7ca0828e897f219e1b76b1e65f0",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "leyes/1953/1581",
+ "act_title": "Estatuto de Servicio Civil",
+ "provision": "leyes/1953/1581#art:111",
+ "quoted_words": "n propiedad en sus cargos, de conformidad con esta ley, y quienes gocen del derecho de estabilidad, a que se refiere el artículo 98.",
+ "reason": "cites artículo 98., which this act holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=32708&param2=148455&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8dat8e",
+ "proof_ids": []
+}

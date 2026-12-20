@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2678293ccd03f9dd437b793e584a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d361-30",
+ "quoted_words": "Par dérogation, le seuil de pertes à la culture est fixé à 42 % pour les productions végétales continuant à bénéficier d'une aide couplée au titre du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 et du règlement délégué (UE) n° 639/2014 de la Commission du 11 ma",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7a9m4f",
+ "proof_ids": []
+}

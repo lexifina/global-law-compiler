@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6573800c2cfdb8283179d0de02a",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1997/10",
+ "act_title": "Interventi per l'insediamento dei giovani in agricoltura.",
+ "provision": "acts/legge-regionale/1997/10#art:1",
+ "quoted_words": "d) assicurare priorita' a quelle domande di aiuti per il prepensionamento in agricoltura, che prevedono l'assunzione da parte di giovani agricoltori rilevatari, con piano di miglioramento materiale delle delle terre cedute;",
+ "reason": "'delle delle': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1997/08/09/097R0374/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bjk4b89",
+ "proof_ids": []
+}

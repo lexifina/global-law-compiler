@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5087b0d40a6bc79f44ec6446ac46",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:49",
+ "quoted_words": "3. mit dem Markenzeichen „e“ und dem Kennzeichen des Landes, das die Bauartgenehmigung erteilt hat, nach Kapitel 9 Anhang III Nummer 2.3.2.2 der Richtlinie 97/24/EG in der in Nummer 2 genannten Fassung oder",
+ "reason": "cites Richtlinie 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9243",
+ "proof_ids": []
+}

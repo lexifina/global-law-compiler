@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0792669b2c72f28778c2fc252b8d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1968/1250",
+ "act_title": "Istituzione di un Istituto d'arte in Nardo'.",
+ "provision": "normativa/dpr/1968/1250#statuto-dell-istituto:d/arte:di/art:5",
+ "quoted_words": "rico del proprio bilancio, in base ai provvedimenti ministeriali relativi al personale stesso, disposti ai sensi delle leggi sul trattamento economico) e di carriera degli istituti e scuole d'arte o, in mancanza di norme specifiche, ai sensi delle leggi riguardanti i dipendenti civili dello Stato.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjxjka1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1225d6e45e6048edb50821c9910",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1996/76-1995",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1996/76-1995#parecer",
+ "quoted_words": "Sobre esta matéria, veja-se o Parecer do Conselho Consultivo da Procuradoria-geral da República, nº 23/95, de 8 de de Junho de 1995, e JOSÉ AUGUSTO SACADURA GARCIA MARQUES, \"Informática e Liberdades\",",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/8883",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmg6see",
+ "proof_ids": []
+}

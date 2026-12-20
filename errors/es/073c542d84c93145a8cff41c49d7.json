@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "073c542d84c93145a8cff41c49d7",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2023/13087",
+ "act_title": "Ordenanza de Accesibilidad del Municipio de Zaragoza",
+ "provision": "acts/ordenanza/2023/13087#art:69",
+ "quoted_words": "- 2º Un bucle de inducción magnética para para facilitar la audición por las personas con discapacidad auditiva severa, que deberá estar claramente identificado y señalizado, con explicaciones sobre su uso. Estos bucles deberán ser bidireccionales de tal manera que sean efectivos tanto para la ciuda",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.zaragoza.es/sede/servicio/normativa/eli/es-ar-01502973/odnz/2023/04/20/(1)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hksxyc8",
+ "proof_ids": []
+}

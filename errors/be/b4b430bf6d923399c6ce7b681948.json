@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4b430bf6d923399c6ce7b681948",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/justel/1969/1969042901",
+ "act_title": "29 AVRIL 1969. - Arrêté royal portant règlement général en matière de revenu garanti aux personnes âgées. -",
+ "provision": "arrete/justel/1969/1969042901#art:35",
+ "quoted_words": "n de l'article 5, § 1er, de la loi, il est porté en compte pour le calcul des ressources le total des revenus cadastraux de ces biens diminué de 1.200 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-01-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1969042901&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004c5dy7d",
+ "proof_ids": []
+}

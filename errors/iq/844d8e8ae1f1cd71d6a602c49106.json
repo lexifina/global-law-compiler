@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "844d8e8ae1f1cd71d6a602c49106",
+ "country": "iq",
+ "kind": "Punctuation",
+ "act": "الوقائع-العراقية/2026/4888/02-نظام-4",
+ "act_title": "نظام خطوط تحميل السفن \\\"الصادر بقرار مجلس الوزراء رقم (619) لسنة 2026 \\",
+ "provision": "الوقائع-العراقية/2026/4888/02-نظام-4#art:12",
+ "quoted_words": "الى اعلى حافة في خط تحميلها) الاحكام الواردة في الاتفاقية والمعتمدة",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://moj.gov.iq/upload/pdf/772662db92b3a7eb_4888_compressed.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01b9h2z90",
+ "proof_ids": []
+}

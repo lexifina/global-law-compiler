@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9e451ae45f868ae13192fcc716d5",
+ "country": "caricom",
+ "kind": "Numbers and dates",
+ "act": "ccj-2025-12-aj",
+ "act_title": "",
+ "provision": "ccj-2025-12-aj#text",
+ "quoted_words": "[Thursday February 21st, 2018; Thursday September 24th, 2020; Tuesday",
+ "reason": "'Thursday February 21st, 2018': 2018-02-21 is not a Thursday",
+ "official_url": "https://ccj.org/wp-content/uploads/2025/10/2025_CCJ_12_AJ_LC.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:00aqcr405",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_dc132be92eea6c35",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

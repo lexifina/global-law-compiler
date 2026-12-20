@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:1fa4c39479e18da5d23cf441cc36854b",
+ "country": "ec",
+ "kind": "Numbers and dates",
+ "act": "leyes/2022/ley-organica-de-carrera-sanitaria",
+ "act_title": "",
+ "provision": "leyes/2022/ley-organica-de-carrera-sanitaria#disp-transitoria:5",
+ "quoted_words": "Jueves 19 de septiembre de 2022",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00gf67md6",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_70c813aa830bda61",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

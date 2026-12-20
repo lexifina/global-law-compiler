@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e155f5f0bc50b6886d0e77ace7a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/7099",
+ "act_title": "Regeling toegankelijkheid van het openbaar vervoer",
+ "provision": "ministeriele-regeling/2012/7099#art:1-1-1",
+ "quoted_words": "e. richtlijn 2008/57/EG: Richtlijn van het Europees Parlement en de Raad van 17 juni 2008 betreffende de interoperabiliteit van het spoorwegsysteem in de Gemeenschap (PbEU, L 191).",
+ "reason": "cites richtlijn 2008/57/EG, which is repealed since 2020-10-30 (replaced by CELEX 32016L0797, 32016L0798)",
+ "official_url": "https://wetten.overheid.nl/BWBR0031452",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv4p294",
+ "proof_ids": []
+}

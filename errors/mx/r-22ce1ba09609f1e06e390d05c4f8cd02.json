@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22ce1ba09609f1e06e390d05c4f8cd02",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/decree/2008/5056541",
+ "act_title": "Decreto Promulgatorio del Protocolo por el que se adicionan disposiciones en",
+ "provision": "acts/decree/2008/5056541#ann:3-20",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://sidof.segob.gob.mx/notas/docFuente/5056541",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mtrad4f",
+ "proof_ids": []
+}

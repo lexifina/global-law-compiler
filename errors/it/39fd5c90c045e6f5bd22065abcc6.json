@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39fd5c90c045e6f5bd22065abcc6",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-2024-002",
+ "act_title": "L.R. 5 aprile 2024, n. 2: Misure di programmazione strategica per lo sviluppo del sistema territoriale regionale in materia di infrastrutture e territorio.",
+ "provision": "lr-2024-002#art:87",
+ "quoted_words": "m) l'articolo 11 della legge regionale 11 agosto 2009, n. 16 Norme per la costruzione in zona sismica e per la tutela fisica del territorio);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2024&legge=2&lista=0&fx=",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkjqpea",
+ "proof_ids": []
+}

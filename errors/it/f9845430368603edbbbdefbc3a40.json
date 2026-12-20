@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9845430368603edbbbdefbc3a40",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1995/43",
+ "act_title": "Norme in materia di valorizzazione delle risorse idriche e di tutela delle acque dall'inquinamento",
+ "provision": "acts/legge-regionale/1995/43#art:3",
+ "quoted_words": "3. Le province provvedono all'esercizio delle funzioni di cui ai commi 1 e 2 anche ai sensi dell'art. 19 del decreto legislativo 30 dicembre 1992 n. 504 (riordino delle finanze degli enti territoriali a norma dell'art. 4 della legge 23 ottobre 1992 n. 421.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1996/04/13/095R1286/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkrb0d4",
+ "proof_ids": []
+}

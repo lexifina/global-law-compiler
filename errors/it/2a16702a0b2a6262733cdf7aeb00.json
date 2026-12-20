@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a16702a0b2a6262733cdf7aeb00",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1443",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della carta e del cartone, della cellulosa, pasta legno, fibra vulcanizzata e presfibra.",
+ "provision": "normativa/dpr/1960/1443#ccnl-del:28/marzo:1958/part:iv",
+ "quoted_words": "ello preposto alla direzione tecnica od amministrativa dell'azienda o di un reparto di essa con la diretta responsabilita' dell'andamento dei servizi\"(personale che, sia pure in casi eccezionali, puo' non identificarsi con quello avente la qualifica di 1° categoria.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01che36a6",
+ "proof_ids": []
+}

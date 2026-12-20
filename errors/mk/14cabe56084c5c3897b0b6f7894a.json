@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "14cabe56084c5c3897b0b6f7894a",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2013/sv153-29785",
+ "act_title": "Правилник за посебните услови за градба и одржување на падобрани",
+ "provision": "pravilnik/2013/sv153-29785#art:24",
+ "quoted_words": "(4) Падобраните на кои наведените податоци не можат да се утврдат, се сметаат за неисправни.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=29785",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1p5naf",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d262890232fe2ff2",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "97f48ed19621568f0d564d5757a5",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2011/114",
+ "act_title": "Wet uitvoering EU-handelingen energie-efficiëntie",
+ "provision": "wet/2011/114#art:1",
+ "quoted_words": "i. energie-audit: energie-audit als bedoeld in artikel 2 van richtlijn 2012/27/EU;",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029672",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01ntyvt12",
+ "proof_ids": []
+}

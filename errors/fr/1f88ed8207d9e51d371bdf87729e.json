@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1f88ed8207d9e51d371bdf87729e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/02/arrete-2025-01-30-107822",
+ "act_title": "Arrêté du 30 janvier 2025 autorisant au titre de l'année 2025 l'ouverture de concours pour le recrutement de chargés de recherche du développement durable de classe normale",
+ "provision": "2025/02/arrete-2025-01-30-107822#text",
+ "quoted_words": "La date d'ouverture des inscriptions est fixée au lundi 11 février 2025 à 12 heures (heure de Paris).",
+ "reason": "'lundi 11 février 2025': 2025-02-11 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m03vk02",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8109832c26518cb1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

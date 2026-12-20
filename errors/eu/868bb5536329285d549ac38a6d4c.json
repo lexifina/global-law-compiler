@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "868bb5536329285d549ac38a6d4c",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2017/747",
+ "act_title": "Commission Delegated Regulation (EU) 2017/747 of 17 December 2015 supplementing Regulation (EU) No 806/2014 of the European Parliament and the Council with regard to the criteria relating to the calculation of ex ante contributions, and on the circumstances and conditions under which the payment of extraordinary ex post contributions may be partially or entirely deferred (Text with EEA relevance. )",
+ "provision": "regulation/2017/747#art:4",
+ "quoted_words": "(a) the minimum of the number of years required to reach the target level referred to in Article 69(1) of Regulation EU No 806/2014 subject to annual contributions not exceeding two times the average annual contributions over the initial period);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0747",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4mare0",
+ "proof_ids": []
+}

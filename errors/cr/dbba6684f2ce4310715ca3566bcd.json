@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbba6684f2ce4310715ca3566bcd",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1975/4858",
+ "act_title": "Decreto Ejecutivo 4858",
+ "provision": "decretos-ejecutivos/1975/4858#art:39",
+ "quoted_words": "b) Cumplir con las condiciones mecánicas y de funcionamiento estipuladas en en los artículos siguientes del presente ordenamiento; y",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=17617&param2=18801&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d73509b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ddeb25d47960c0d324d6cf8c053",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2007/238-BWBR0022971",
+ "act_title": "Besluit Tarieven Ctgb 2007",
+ "provision": "zbo/2007/238-BWBR0022971#art:16",
+ "quoted_words": "Voor het in behandeling nemen van een aanvraag tot plaatsing van een (nieuwe) werkzame stof op Bijlage I van Richtlijn 98/8/EG is het volgende bedrag verschuldigd: € 11.165,–.",
+ "reason": "cites Richtlijn 98/8/EG, which is repealed since 2013-08-31 (replaced by CELEX 32012R0528)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022971",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsyw882",
+ "proof_ids": []
+}

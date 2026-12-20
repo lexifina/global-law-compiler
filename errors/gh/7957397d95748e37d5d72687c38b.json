@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7957397d95748e37d5d72687c38b",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2006/708-insolvency",
+ "act_title": "Insolvency Act, 2006 (Act 708)",
+ "provision": "acts/2006/708-insolvency#sec:9",
+ "quoted_words": "(1) A petition may be presented in respect of a debtor by any one or more of the creditors, if the indebtedness of the debtor to the petitioner, or the petitioners collectively, in liquidated sums of money payable immediately amounts to at least one hundred million cedis and if,",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2006-04-18",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1870",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzhk04",
+ "proof_ids": []
+}

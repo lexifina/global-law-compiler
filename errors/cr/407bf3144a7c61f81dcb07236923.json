@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "407bf3144a7c61f81dcb07236923",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2026/45793",
+ "act_title": "Decreto Ejecutivo 45793",
+ "provision": "decretos-ejecutivos/2026/45793#art:28",
+ "quoted_words": "A tal efecto, la AI, debe realizar realizar el examen del grado de apoyo u oposición sobre la base de la información que debe presentar la RPN, junto con la solicitud, a saber:",
+ "reason": "'realizar realizar': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107131&param2=151197&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d5wr7e4",
+ "proof_ids": []
+}

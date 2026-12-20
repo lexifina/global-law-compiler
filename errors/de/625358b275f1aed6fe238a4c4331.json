@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "625358b275f1aed6fe238a4c4331",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/gefahrgutg",
+ "act_title": "Gesetz über die Beförderung gefährlicher Güter",
+ "provision": "bund/gesetze/gefahrgutg#par:6",
+ "quoted_words": "1. Eisenbahn- oder Straßenfahrzeugen im Rahmen des Artikels 6 der Richtlinie 96/49/EG des Rates vom 23. Juli 1996 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter und des Artikels 6 der Richtlinie 94/55/EG des Rates vom 21. November 1994 zur",
+ "reason": "cites Richtlinie 96/49/EG, which is repealed since 2009-06-29 (replaced by CELEX 32008L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ew92yad",
+ "proof_ids": []
+}

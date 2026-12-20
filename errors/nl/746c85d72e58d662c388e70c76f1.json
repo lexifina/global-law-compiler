@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "746c85d72e58d662c388e70c76f1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2013/34150",
+ "act_title": "Regeling marktordening zuivel",
+ "provision": "ministeriele-regeling/2013/34150#art:1-1",
+ "quoted_words": "Verordening 1234/2007: Verordening (EU) nr. 1234/2007 houdende een gemeenschappelijke ordening van de landbouwmarkten en specifieke bepalingen voor een aantal landbouwproducten ('integrale-GMO-verordening') (PbEU 2007, L 299);",
+ "reason": "cites Verordening (EU) nr. 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034303",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvf294e",
+ "proof_ids": []
+}

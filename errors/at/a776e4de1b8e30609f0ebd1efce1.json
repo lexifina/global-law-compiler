@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a776e4de1b8e30609f0ebd1efce1",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/eu-quadg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/eu-quadg#par:4",
+ "quoted_words": "- 1. für Kontrollaufgaben der Verordnungen (EU) Nr. 1151/2012, (EU) 2018/848 und (EU) 2019/787:",
+ "reason": "cites Verordnungen (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hyxt5a",
+ "proof_ids": []
+}

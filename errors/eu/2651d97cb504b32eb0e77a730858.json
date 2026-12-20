@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2651d97cb504b32eb0e77a730858",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2018/1039",
+ "act_title": "Commission Implementing Regulation (EU) 2018/1039 of 23 July 2018 concerning the authorisation of Copper(II) diacetate monohydrate, Copper(II) carbonate dihydroxy monohydrate, Copper(II) chloride dihydrate, Copper(II) oxide, Copper(II) sulphate pentahydrate, Copper(II) chelate of amino acids hydrate, Copper(II) chelate of protein hydrolysates, Copper(II) chelate of glycine hydrate (solid) and Copper(II) chelate of glycine hydrate (liquid) as feed additives for all animal species and amending Regulations (EC) No 1334/2003, (EC) No 479/2006 and (EU) No 349/2010 and Implementing Regulations (EU) No 269/2012, (EU) No 1230/2014 and (EU) 2016/2261 (Text with EEA relevance.)",
+ "provision": "regulation/2018/1039#art:8",
+ "quoted_words": "Other animals: 25 (total'.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1039",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4vep67",
+ "proof_ids": []
+}

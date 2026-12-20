@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d3d57606b5c35d7171fc40f01ff",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/uchwala/2024/455",
+ "act_title": "Uchwała nr XLVII/406/23 Rady Miejskiej w Siedliszczu z dnia 6 grudnia 2023 r. w sprawie uchwalenia miejscowego planu zagospodarowania przestrzennego dla terenów eksploatacji kopalin położonych w obrębie ewidencyjnym Lechówka, gmina Siedliszcze",
+ "provision": "acts/uchwala/2024/455#par:1",
+ "quoted_words": "1) rozstrzygnięcie o sposobie rozpatrzenia uwag wniesionych do do projektu planu, stanowiące załącznik nr 2;",
+ "reason": "'do do': the word is printed twice",
+ "official_url": "https://edziennik.lublin.uw.gov.pl/GetActPdf.ashx?year=2024&book=0&position=455",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01vpq0562",
+ "proof_ids": []
+}

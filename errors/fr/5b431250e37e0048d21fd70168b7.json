@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5b431250e37e0048d21fd70168b7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/10/arrete-2023-10-23-249691",
+ "act_title": "Arrêté du 23 octobre 2023 autorisant au titre de l'année 2024 l'ouverture de l'examen professionnel pour l'accès au corps interministériel des attachés d'administration de l'Etat",
+ "provision": "2023/10/arrete-2023-10-23-249691#text",
+ "quoted_words": "La clôture des inscriptions et la date limite de dépôt des dossiers de candidatures sont fixées au mardi 11 janvier 2024 à minuit, terme de rigueur.",
+ "reason": "'mardi 11 janvier 2024': 2024-01-11 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k7aa5e7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_1e4c319f248429b2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

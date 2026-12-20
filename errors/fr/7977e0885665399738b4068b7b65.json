@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7977e0885665399738b4068b7b65",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:r511-16",
+ "quoted_words": "est soit celle des actifs à la juste valeur par le biais du compte de résultat définis par la norme comptable internationale IAS 39 mentionnée par le règlement (CE) n° 1126/2008 de la Commission du 3 novembre 2008, soit, lorsque l'établissement n'est pas soumis aux normes comptables internationales,",
+ "reason": "cites règlement (CE) n° 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7mv4bf",
+ "proof_ids": []
+}

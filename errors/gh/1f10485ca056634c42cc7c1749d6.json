@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f10485ca056634c42cc7c1749d6",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1993/451-electoral-commission",
+ "act_title": "Electoral Commission Act, 1993 (Act 451)",
+ "provision": "acts/1993/451-electoral-commission#sec:12",
+ "quoted_words": "(2) Regulations made under subsection (1) of this section may prescribe for the contravention of any provision of the regulations a fine not exceeding ¢500,000.00 or a term of imprisonment not exceeding six months or both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1993-07-06",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1810",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtxf086",
+ "proof_ids": []
+}

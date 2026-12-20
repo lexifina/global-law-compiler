@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "29885bc44b3ce4c8c1354dc53fc0",
+ "country": "bw",
+ "kind": "List numbering",
+ "act": "laws/cap-42.01-companies",
+ "act_title": "Companies (Cap. 42:01)",
+ "provision": "laws/cap-42.01-companies#sec:367",
+ "quoted_words": "(2) If a contributory becomes insolvent or assigns his estate under the law relating to insolvent estates, either before or after he has been placed on the list of contributories, then-",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://elaws.gov.bw/principal-legislation/companies/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00a63pac4",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d5193894c8abb805",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

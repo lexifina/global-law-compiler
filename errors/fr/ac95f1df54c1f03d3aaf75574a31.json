@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ac95f1df54c1f03d3aaf75574a31",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/01/arrete-2024-01-08-911101",
+ "act_title": "Arrêté du 8 janvier 2024 autorisant au titre de l'année 2024 l'ouverture d'un examen professionnel de vérification d'aptitude aux fonctions de programmeur du ministère de la transition écologique et de la cohésion des territoires",
+ "provision": "2024/01/arrete-2024-01-08-911101#text",
+ "quoted_words": "Les épreuves orales se dérouleront à partir du lundi 2 avril 2024.",
+ "reason": "'lundi 2 avril 2024': 2024-04-02 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m1bsv1c",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_34d376d1a6023de1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

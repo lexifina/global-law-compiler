@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62699d0455ca2761098ddb274974",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2019/619",
+ "act_title": "Rozporządzenie Ministra Infrastruktury z dnia 27 grudnia 2018 r. w sprawie struktury polskiej przestrzeni powietrznej oraz szczegółowych warunków i sposobu korzystania z tej przestrzeni",
+ "provision": "rozporzadzenie/2019/619#par:29",
+ "quoted_words": "kiem powietrznym według wskazań przyrządów (IFR) w strefie zintegrowanego systemu wstępnego przetwarzania planu lotu w rozumieniu art. 2 ust. 2 pkt 6 rozporządzenia Komisji (WE) nr 1033/2006 z dnia 4 lipca 2006 r. ustanawiającego wymogi dla procedur w zakresie przetwarzania planów lotu w fazie poprz",
+ "reason": "cites rozporządzenia Komisji (WE) nr 1033/2006, which is repealed since 2023-10-04 (replaced by CELEX 32023R1772)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2019/619",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xm2vzd7",
+ "proof_ids": []
+}

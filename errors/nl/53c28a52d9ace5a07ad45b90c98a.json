@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53c28a52d9ace5a07ad45b90c98a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2002/33",
+ "act_title": "Vuurwerkbesluit",
+ "provision": "amvb/2002/33#art:1-1-1",
+ "quoted_words": "Richtlijn 2007/23/EG: Richtlijn 2007/23/EG van het Europees Parlement en de Raad van 23 mei 2007 betreffende het in de handel brengen van pyrotechnische artikelen (PbEU L 154);",
+ "reason": "cites Richtlijn 2007/23/EG, which is repealed since 2015-06-30 (replaced by CELEX 32013L0029)",
+ "official_url": "https://wetten.overheid.nl/BWBR0013360",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns66778",
+ "proof_ids": []
+}

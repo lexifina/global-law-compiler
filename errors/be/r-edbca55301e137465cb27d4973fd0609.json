@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:edbca55301e137465cb27d4973fd0609",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/mobilite-transports/2011/2011014030",
+ "act_title": "28 avril 2011. - Arrêté royal modifiant les catégories du permis de conduire, le modèle du permis de conduire et les conditions pour les examinateurs, conformément à la Directive 2006/126/CE du Parlement européen et du Conseil du 20 décembre 2006 relative au permis de conduire",
+ "provision": "arrete/mobilite-transports/2011/2011014030#ann:vi",
+ "quoted_words": "00 février 2011",
+ "reason": "invalid date",
+ "official_url": "https://etaamb.openjustice.be/fr/2011014030.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004zh639b",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_1e2c9f03d83998a2",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

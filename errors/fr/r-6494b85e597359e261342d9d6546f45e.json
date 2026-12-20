@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6494b85e597359e261342d9d6546f45e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/17140_PLU_20251215",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Dolus-d'Oléron",
+ "provision": "acts/reglement/2025/17140_PLU_20251215#art:9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17140/d8a81d05feb4e6c1295ad96c01bb1955/17140_reglement_20251215.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx9h040",
+ "proof_ids": []
+}

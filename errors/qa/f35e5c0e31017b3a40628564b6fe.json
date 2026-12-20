@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f35e5c0e31017b3a40628564b6fe",
+ "country": "qa",
+ "kind": "Punctuation",
+ "act": "board-decision/2008/board-decision-2008-1",
+ "act_title": "قرار مجلس إدارة هيئة قطر للأسواق المالية رقم (1) لسنة 2008 بإصدار لائحة الهيئة",
+ "provision": "board-decision/2008/board-decision-2008-1#art:97",
+ "quoted_words": "2- أي مدقق لشركة مرخصة معين وفقا للمادة (95/1 من هذه اللائحة له الحق في:-",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://almeezan.qa/legislations/board-decision/2008/1/general",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01zq9tfd9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2767a35df1cbf19a2324b78bc5f",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1992/16-regional-technical-colleges-act-1992",
+ "act_title": "Regional Technical Colleges Act 1992",
+ "provision": "acts/1992/16-regional-technical-colleges-act-1992#sec:8",
+ "quoted_words": "(3) The remuneration, if any, of every person appointed under subsection (2) shall be paid out of moneys provided by the Oireachtas under section 15 of this Act.",
+ "reason": "cites section 15 of this Act, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1992/act/16/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vt774c2",
+ "proof_ids": []
+}

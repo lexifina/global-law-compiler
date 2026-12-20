@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dac21f0cf92e25e8fe6778b4c15d",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1971/4695",
+ "act_title": "Ley del Registro Judicial de Delincuentes",
+ "provision": "leyes/1971/4695#art:11",
+ "quoted_words": "solicitudes que se hagan de acuerdo con el presente artículo deberán indicar el asunto de que se trata y serán firmadas, necesariamente, por el jefe de de la oficina respectiva, quien debe cuidar, bajo su responsabilidad, de que no se pida la certificación para fines distintos a los aquí señalados.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=35578&param2=37515&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8mm10a",
+ "proof_ids": []
+}

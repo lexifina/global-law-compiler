@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fe8fe27f2a6ee322b04cb8d0af0",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:44",
+ "quoted_words": "2. ein Zeugnis nach Artikel 8a der Verordnung (EG) Nr. 216/2008 in der jeweils geltenden Fassung in Verbindung mit Anhang II ADR.AR.C.035 der Verordnung (EU) Nr. 139/2014 der Europäischen Kommission vom 12. Februar 2014 zur Festlegung von Anforderungen und Verwaltungsverfahren in Bezug auf Flugplätz",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28dbf7",
+ "proof_ids": []
+}

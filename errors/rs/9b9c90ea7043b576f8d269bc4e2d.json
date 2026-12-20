@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9b9c90ea7043b576f8d269bc4e2d",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd-stari-grad/2025/43-31",
+ "act_title": "Одлука о консолидованом завршном рачуну буџета Градске општине Стари град за 2024. годину",
+ "provision": "local/beograd-stari-grad/2025/43-31#art:7",
+ "quoted_words": "рва, функционална класификација 160, економска класификација 499121 у износу од 236.551,00 динар (извор 01). Одобрава се употреба средстава буџета са раздела раздела 4 – Управа градске општине, програм 15, програмска активност 0602-0009 Текућа буџетска резерва, функционална класификација 160, економ",
+ "reason": "'раздела раздела': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2025/43-2025.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020j8a6f4",
+ "proof_ids": []
+}

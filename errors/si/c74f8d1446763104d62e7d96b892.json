@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c74f8d1446763104d62e7d96b892",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2016/ured7345",
+ "act_title": "Uredba o začasnih izrednih ukrepih na trgu s svežim sadjem in zelenjavo",
+ "provision": "acts/uredba/2016/ured7345#art:17",
+ "quoted_words": "(8) Pri sankciji iz točke (b) prvega odstavka 120. člena Uredbe 543/2011/EU se vrednost prejetega pridelka in s tem povezani stroški sortiranja, pakiranja in prevoza izračunajo v skladu s 6. členom te uredbe.",
+ "reason": "cites Uredbe 543/2011/EU, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED7345",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021kcrpd9",
+ "proof_ids": []
+}

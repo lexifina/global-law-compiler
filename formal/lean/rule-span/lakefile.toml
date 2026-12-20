@@ -1,0 +1,8 @@
+name = "proofrulespan"
+version = "0.1.0"
+defaultTargets = ["ProofRuleSpan"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofRuleSpan"
+roots = ["AttacksS", "AttacksV", "Consumer", "ConsumerV", "MaskProof", "MaskV", "Packet", "PacketV", "Permit", "PermitProof", "RuleSpan", "SpanProof"]

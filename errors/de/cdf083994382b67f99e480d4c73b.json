@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cdf083994382b67f99e480d4c73b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:13",
+ "quoted_words": "sbetrag je Hektar für die Zahlung für dem Klima- und Umweltschutz förderliche Landbewirtschaftungsmethoden nach Artikel 43 Absatz 9 Unterabsatz 2 der Verordnung (EU) Nr. 1307/2013 für jedes Jahr jeweils im Bundesanzeiger bekannt.\n(2)\nDie zuständigen Behörden teilen dem Bundesministerium für Ernährun",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sshcb",
+ "proof_ids": []
+}

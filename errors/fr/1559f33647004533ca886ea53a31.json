@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1559f33647004533ca886ea53a31",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-commerce",
+ "act_title": "Code de commerce",
+ "provision": "codes/code-de-commerce#art:r522-16",
+ "quoted_words": "sans préjudice des droits du service des douanes lorsqu'ils sont établis dans des locaux placés sous les régimes des entrepôts douaniers prévu par le règlement (CEE) n° 2913/92 du Conseil du 12 octobre 1992 établissant le code des douanes communautaire, et du règlement (CEE) n° 2454/93 de la Commiss",
+ "reason": "cites règlement (CEE) n° 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwvwr7b",
+ "proof_ids": []
+}

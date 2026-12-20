@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "767c1f24a4f6663f69b55e2ee0b1",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "acts/hotarare/2020/6",
+ "act_title": "Privind : aprobarea Regulamentului de Organizare şi Funcţionare a Consiliului Local al Comunei Strejeşti",
+ "provision": "acts/hotarare/2020/6#pre",
+ "quoted_words": "- Raportul comisiei de specialitate a Consiliului local nr. 10/2020, privind privind aprobarea",
+ "reason": "'privind privind': the word is printed twice",
+ "official_url": "https://padp.dc-tech.ro/portal-administratie-publica/strejesti/monitorul-oficial-local/hotararile-autoritatii-deliberative/63/hotararea-nr-6-din-27.11.2020",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ro",
+ "provision_key": "p:01zsqje11",
+ "proof_ids": []
+}

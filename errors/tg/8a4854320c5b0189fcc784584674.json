@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8a4854320c5b0189fcc784584674",
+ "country": "tg",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/1985/3-85-portant-fixation-des-dates-d-audience-pour-le-jugement-d-aff",
+ "act_title": "ORDONNANCE portant fixation des dates d'audience pour le jugement d'affaires de détournement de deniers publics devant le Tribunal Spécial",
+ "provision": "ordonnances/1985/3-85-portant-fixation-des-dates-d-audience-pour-le-jugement-d-aff#text",
+ "quoted_words": "Le mercredi 16 août 1985 à 10 heures, il sera procédé au bornage contradictoire d'un immeuble situé à Tokoin, commune de Lomé, consistant en un terrain ayant la forme d'un quadrilatère irrégulier, d'une contenance de 6 a 1 ca, connu sous le nom de Dodbéavou et borné au nord par le lot n° 1271, au su",
+ "reason": "'mercredi 16 août 1985': 1985-08-16 is not a mercredi",
+ "official_url": "https://new.jo.gouv.tg/texte/ordonnance-portant-fixation-des-dates-daudience-pour-le-jugement-daffaires-de-detournement-de-deniers-publics-devant-le-tribunal-special",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0229566ae",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_173064d78b9d04ae",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

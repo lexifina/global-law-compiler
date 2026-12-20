@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:361473ccf2bc9c737d341f063c44dbbf",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/3.693",
+ "act_title": "DECRETO Nº 3.693, DE 05 DE JUNHO DE 2025",
+ "provision": "acts/decreto/2025/3.693#art:14",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9dfa1ef7-518c-41cd-b9f8-6a71c99800c5/resource/dd65612a-7070-481e-ac5c-9408364ab309/download/cigadados_publicacoes_2025_06_13_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0085k2363",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1e5b54a060749561b97ace033f4",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2001/26-1",
+ "act_title": "Закон о порезима на имовину",
+ "provision": "zakon/2001/26-1#zz:2",
+ "quoted_words": "ђену имовину која је предмет опорезивања порезом на имовину на територији те јединице локалне самоуправе, за коју су обвезници поднели и за коју нису поднели поднели пореску пријаву.\nЧлан 37.\nОбвезници пореза на имовину који не воде пословне књиге којима је за пољопривредно, односно шумско земљиште,",
+ "reason": "'поднели поднели': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4aa3e2f1-47c7-4b20-b83f-c52d5a5c6b11",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020m5sg00",
+ "proof_ids": []
+}

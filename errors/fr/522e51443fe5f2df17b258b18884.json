@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "522e51443fe5f2df17b258b18884",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2001/decret-2001-442",
+ "act_title": "Décret n°2001-442 du 21 mai 2001 relatif à l'aide à la restructuration et à la reconversion du vignoble",
+ "provision": "textes/decret/2001/decret-2001-442#art:2",
+ "quoted_words": "- en application de l'article 79 du règlement (CE) n° 1493/1999 susvisé, les conditions relatives aux rendements à respecter par les exploitations pour pouvoir bénéficier de l'aide ;",
+ "reason": "cites règlement (CE) n° 1493/1999, which is repealed since 2008-07-31 (replaced by CELEX 32008R0479)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8ahmdf",
+ "proof_ids": []
+}

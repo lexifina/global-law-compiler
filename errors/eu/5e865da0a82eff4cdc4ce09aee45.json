@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e865da0a82eff4cdc4ce09aee45",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32011D1004(01).md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32011D1004(01).md#text",
+ "quoted_words": "U classified information, laid down in the Annex to Commission Decision 2001/844/EC, ECSC, Euratom (). Should they fail to respect these obligations, the the Director General of Internal Market may take all appropriate measures.\n7. The meetings of the group or subgroup(s) shall be held on Commission",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011D1004(01)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ab1a13c6c944d4e261d0f3761bf",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:48",
+ "quoted_words": "- 5) niezapewnienie sprawdzenia pod względem wycieków stacjonarnych urządzeń chłodniczych, klimatyzacyjnych i pomp ciepła zawierających substancje kontrolowane oraz ich obiegów w terminach, o których mowa w art. 23 ust. 2 rozporządzenia (WE) nr 1005/2009;",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrje7b",
+ "proof_ids": []
+}

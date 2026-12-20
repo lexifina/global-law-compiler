@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0a3c93a997f7ee3f87cd2f72546",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihomoravsky/mesto-kunstat/2002/1",
+ "act_title": "Obecně závazná vyhláška 1/2002 o zajištění požární ochrany ve městě",
+ "provision": "local/jihomoravsky/mesto-kunstat/2002/1#text",
+ "quoted_words": "ní požárů a podmínky pro zajištění jejich trvalé použitelnosti 1.3.11 zmožňuje dislokaci jednotek hasičského záchranného sboru v katastru území města podle podle nařízení kraje a přispívá na provoz a vybavení těchto  jednotek 1.3.12 spolupracuje se sousedními obcemi a městy při plnění úkolů k zabezp",
+ "reason": "'podle podle': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPKD2XFPSAVMNA4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e7r4q0b",
+ "proof_ids": []
+}

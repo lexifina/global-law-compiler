@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6a27625f3dc5f7c7c7e10c2a99d02d73",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/042",
+ "act_title": "DECRETO Nº. 042, DE 02 DE AGOSTO DE 2018.",
+ "provision": "acts/decreto/2018/042#par:4~4",
+ "quoted_words": "2 (cinco)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/752a870b-78e1-4ebb-b4c5-0f54b96b0fe3/resource/c5a8365b-e6ff-40e4-87ae-1dd9de02d57a/download/cigadados_publicacoes_2018_08_06.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007fyhbda",
+ "proof_ids": []
+}

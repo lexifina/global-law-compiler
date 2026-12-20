@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2742efe485f59804882d3358e205",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/58-2018-t8-r9",
+ "act_title": "Resolución FC ENARGAS N° 58/2018 - RESUELVE: 1°: ESTABLECER EL HORARIO DE ATENCIÓN PRESENCIAL DE CONSULTAS Y RECLAMOS POR LA GERENCIA DE REGULACIÓN DE GESTIÓN COMERCIAL DEL ENARGAS O LA QUE EN EL FUTURO LA REEMPLACE PARA LOS DÍAS HÁBILES ADMINISTRATIVOS DEL PERÍODO DE INVIERNO COMPRENDIDO ENTRE EL 1° DE JUNIO Y EL 30 DE SEPTIEMBRE DE",
+ "provision": "acts/resolucion/2018/58-2018-t8-r9#pre",
+ "quoted_words": "dicha Gerencia, o la que en el futuro la reemplace, para para los días hábiles administrativos del período de",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=8&Numero=58&Ano=2018&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002d8ca18",
+ "proof_ids": []
+}

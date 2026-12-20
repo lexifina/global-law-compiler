@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "27b06f5de7f95e9eea4e6a70614d",
+ "country": "fr",
+ "kind": "List numbering",
+ "act": "textes/arrete/2012/arrete-2012-12-14-828222",
+ "act_title": "Arrêté du 14 décembre 2012 portant délégation de pouvoirs du ministre de l'intérieur en matière d'administration et de gestion du personnel militaire de la gendarmerie nationale",
+ "provision": "textes/arrete/2012/arrete-2012-12-14-828222#art:14",
+ "quoted_words": "13. Les décisions portant agrément d'une demande de maintien en service au-delà de la limite d'âge ou de la durée des services prévues aux articles L. 4139-17 et R. 4139-72 du code de la défense.",
+ "reason": "two subdivisions of one list are designated (13)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00khjqgef",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_69083dbc07274236",
+  "pf-a8adc65b198a#par_repeat_a5c7634c3906",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

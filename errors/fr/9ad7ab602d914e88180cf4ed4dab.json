@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ad7ab602d914e88180cf4ed4dab",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-26",
+ "quoted_words": "En application du 2 de l'article 30 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013, il est constitué deux réserves régionales, correspondant aux régions telles que définies à l'article D. 615-20.",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7ax452",
+ "proof_ids": []
+}

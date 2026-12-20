@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:95862a38cff3068910fa1e7c49a0",
+ "country": "nl",
+ "kind": "Wrong references",
+ "act": "amvb/1997/60",
+ "act_title": "Arbeidsomstandighedenbesluit",
+ "provision": "amvb/1997/60#art:1-35",
+ "quoted_words": "94/33/EEG",
+ "reason": "94/33: 8/8 European mentions use EC, consistent with 1994 numbering. Held title: Council Directive 94/33/EC of 22 June 1994 on the protection of young p. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://wetten.overheid.nl/BWBR0008498",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrpmpfd",
+ "proof_ids": []
+}

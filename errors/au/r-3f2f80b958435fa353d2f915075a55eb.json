@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3f2f80b958435fa353d2f915075a55eb",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2018/F2018L01694",
+ "act_title": "Australian Radiation Protection and Nuclear Safety Regulations 2018",
+ "provision": "acts/regulation/2018/F2018L01694#sch:1",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2018L01694',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035pwt31",
+ "proof_ids": []
+}

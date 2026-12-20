@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63662bc86c57f7946cbd67666462",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2020/020-eu-legislation-plant-health-regulations",
+ "act_title": "EU Legislation (Plant Health) (Jersey) Regulations 2020",
+ "provision": "regulations-and-orders/2020/020-eu-legislation-plant-health-regulations#reg:2",
+ "quoted_words": "(b) Commission Decision 2002/757/EC on provisional emergency phytosanitary measures to prevent the introduction into and the spread within the Community of Phytophthora ramorum Werres, De Cock & Man in ‘t Veld sp. Nov. (OJ L 252, 20.9.2002, p.37);",
+ "reason": "cites Decision 2002/757/EC, which is repealed since 2022-04-10 (replaced by CELEX 32021R2285)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_20_2020",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw4gt96",
+ "proof_ids": []
+}

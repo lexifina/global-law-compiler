@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0667946469897033a197115ef4f2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:2",
+ "quoted_words": "3. Une aide relative à la planification environnementale peut être attribuée au titre de l'article 22 du règlement (CE) n° 1257/1999 susvisé (mesure f), en complément d'une aide relevant de ce même article. L'aide versée ne peut excéder 15,24 euros par hectare et par an, sur une durée de cinq ans. E",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h2650",
+ "proof_ids": []
+}

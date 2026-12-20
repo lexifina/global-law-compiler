@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8cd2a3adc9a155b6de06507153a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-10-16-624533",
+ "act_title": "Arrêté du 16 octobre 1997 relatif à la protection des occupants des véhicules à moteur en cas de collision frontale",
+ "provision": "textes/arrete/1997/arrete-1997-10-16-624533#art:7",
+ "quoted_words": "Les constructeurs des véhicules conformes aux dispositions techniques de la directive 96/79/CE susvisée peuvent, le cas échéant, demander à bénéficier des procédures prévues à l'article 5 de l'arrêté du 16 septembre 1994 susvisé, si les systèmes de retenue, ou les ancrages équipant les véhicules, so",
+ "reason": "cites directive 96/79/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqgew00",
+ "proof_ids": []
+}

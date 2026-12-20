@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf327bffbce45fb6f245a861bc2d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-09-25-115558",
+ "act_title": "Arrêté du 25 septembre 2009 portant agrément de l'Office de développement de l'économie agricole d'outre-mer comme organisme payeur de dépenses financées par les fonds de financement des dépenses agricoles",
+ "provision": "textes/arrete/2009/arrete-2009-09-25-115558#art:1",
+ "quoted_words": "L'Office de développement de l'économie agricole d'outre-mer est agréé comme organisme payeur au sens du règlement (CE) n° 1290/2005 du Conseil pour les paiements qui relèvent de son champ de compétence, à savoir les paiements relatifs :",
+ "reason": "cites règlement (CE) n° 1290/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1306)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m81mr7b",
+ "proof_ids": []
+}

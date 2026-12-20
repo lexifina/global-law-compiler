@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "43131b40b411175dd929eeb3a933",
+ "country": "ml",
+ "kind": "Punctuation",
+ "act": "codes/code-penal",
+ "act_title": "Code pénal (Loi n°2024-027 du 13 décembre 2024)",
+ "provision": "codes/code-penal#livre:2/art:243-51",
+ "quoted_words": "3°) tout agent public étranger ou un fonctionnaire d’une organisation internationale publique, qui sollicite ou accepte une rétribution en espèces ou en nature, pour lui-même ou pour un tiers, en rémunération d’un acte de sa fonction déjà accompli).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://sgg-mali.ml/JO/2024/mali-jo-2024-21-sp.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01k791232",
+ "proof_ids": []
+}

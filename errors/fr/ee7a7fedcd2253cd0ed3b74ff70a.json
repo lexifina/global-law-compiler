@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ee7a7fedcd2253cd0ed3b74ff70a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/03/arrete-2006-03-13-818968",
+ "act_title": "Arrêté du 13 mars 2006 autorisant au titre de l'année 2006 l'ouverture et fixant la date des épreuves écrites des concours pour le recrutement d'inspecteurs des affaires maritimes, option technique (femmes et hommes)",
+ "provision": "2006/03/arrete-2006-03-13-818968#text",
+ "quoted_words": "La période d'inscription se clôturera le lundi 18 avril 2006.",
+ "reason": "'lundi 18 avril 2006': 2006-04-18 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mamv958",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_117bc5a01f55db77",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

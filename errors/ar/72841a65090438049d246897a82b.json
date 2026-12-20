@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72841a65090438049d246897a82b",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-2414",
+ "act_title": "Decreto 2414/2026",
+ "provision": "acts/decretos/2026/decreto-2026-2414#pre",
+ "quoted_words": "Que con fecha 15 de abril de 2026 la la Dirección de Compras y Licitaciones presta conformidad para hacer uso de la",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/113934",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001z4q5b0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "790abf75123f608f3ed8a0d81d23",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "leyes/2002/37570-ley-general-de-marinas-y-actividades-conexas",
+ "act_title": "Ley general de marinas y actividades conexas",
+ "provision": "leyes/2002/37570-ley-general-de-marinas-y-actividades-conexas#art:30",
+ "quoted_words": "30. Todo buque de arqueo bruto mayor de ciento cincuenta unidades (150 AB), inscrito en el Registro Naval Venezolano, debe tener a bordo; un ejemplar de de esta Ley y las demás leyes, reglamentos y convenios internacionales que, dependiendo de su destinación, les señale la ley; un Diario de Navegaci",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://faolex.fao.org/en/documents/LEX-FAOC055091/ley-general-de-marinas-y-actividades-conexas-ven-2002",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028dm58d0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5f568b238df5e1881136fcc5a51",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/instruction-criminelle/livre-1",
+ "act_title": "Code d'instruction criminelle, livre premier (17 novembre 1808)",
+ "provision": "code/instruction-criminelle/livre-1#art:90quater",
+ "quoted_words": "des personnes qui peuvent les assister dans une liste établie séparément pour chaque dossier selon les modalités fixées par le Roi, après avis de la Commission pour la protection de la vie privée. Si ces personnes sont chargées de l'exécution de l'ordonnance visée à l'article 90ter, § 1er, alinéa 3",
+ "reason": "names 'Commission pour la protection de la vie privée', a body renamed 'la Commission de contrôle' (2018-05-25), in text in force from 2024-09-01",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1808/11/17/1808111701/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040ep0d5",
+ "proof_ids": []
+}

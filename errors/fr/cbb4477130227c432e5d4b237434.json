@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cbb4477130227c432e5d4b237434",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1958/arrete-1958-12-19-780093",
+ "act_title": "Arrêté du 19 décembre 1958 relatif à l'aménagement des véhicules automobiles.",
+ "provision": "textes/arrete/1958/arrete-1958-12-19-780093#art:10-2",
+ "quoted_words": "ication émanant de l'administration compétente d'un Etat membre des communautés européennes et attestant la conformité du type aux dispositions de la directive 70/221/CEE telle que modifiée par la directive 81/333/CEE ou 97/19/CE ou 2000/8/CE ou 2006/20/CE ou aux véhicules équipés d'un dispositif de",
+ "reason": "cites directive 70/221/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1h3c74",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:1afedd5770bb37ca6c291270dacb3fda",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/santo-domingo/2006/reforma-reglamento-del-regimen-de-dedicacion-exclusiva",
+ "act_title": "Reglamento municipal (2006-05-29)",
+ "provision": "municipal/santo-domingo/2006/reforma-reglamento-del-regimen-de-dedicacion-exclusiva#art:1",
+ "quoted_words": "Domingo, 6 de junio del 2006",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=57445&param2=63016&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dc5h527",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_a7c251811ee03095",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

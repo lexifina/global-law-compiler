@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a49a8eec17f7b7c172d97c15ec83b01c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-077-2012-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 077-2012-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-077-2012-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2133209/am077-2012.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a80rre8",
+ "proof_ids": []
+}

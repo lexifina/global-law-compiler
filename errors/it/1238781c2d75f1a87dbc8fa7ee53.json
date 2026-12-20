@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1238781c2d75f1a87dbc8fa7ee53",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1978/66",
+ "act_title": "Riconoscimento, agli effetti civili, della erezione della parrocchia di S. Giuseppe, in Cologno Monzese.",
+ "provision": "normativa/dpr/1978/66#art:1",
+ "quoted_words": "agli effetti civili, il decreto dell'ordinario diocesano di Milano 9 marzo 1976, integrato con due dichiarazioni datate 11 marzo 1976 e 20 aprile 1977) relativo all'erezione della parrocchia di S. Giuseppe, in Cologno Monzese (Milano).\n\nVisto, il Guardasigilli: BONIFACIO\n\nRegistrato alla Corte dei c",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01caztn8c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "996fbb3995f18cb4062fe495ed63",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:8",
+ "quoted_words": "3) käesolevas lõikes nimetatud kaup veetakse piiripunktist käesoleva lõike punktis 1 nimetatud ettevõttesse tolli järelevalve alla Euroopa Komisjoni määruses 2454/93/EMÜ, millega kehtestatakse rakendussätted EL Nõukogu määrusele 2913/1992/EMÜ, millega kehtestatakse ühenduse tolliseadustik (EÜT L 253",
+ "reason": "cites määruses 2454/93/EMÜ, which is repealed since 2016-04-30 (replaced by CELEX 32008R1192, 32013R1099, 32016R0481)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsh359",
+ "proof_ids": []
+}

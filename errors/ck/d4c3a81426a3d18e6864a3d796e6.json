@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d4c3a81426a3d18e6864a3d796e6",
+ "country": "ck",
+ "kind": "Punctuation",
+ "act": "acts/international-companies-act-1981-82",
+ "act_title": "INTERNATIONAL COMPANIES ACT 1981-82",
+ "provision": "acts/international-companies-act-1981-82#sec:249a",
+ "quoted_words": "(iv) any other body corporate formed or incorporated in the Cook Islands (except a body incorporated or registered this Company, the International Trusts Act 1984 or the International Partnership Act 1984 or the Limited Liability Companies Act 2008:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00bjr1a0b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e964662c4e3032f0539c4b35ca9c",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2026/07/arrete-2026-07-07-436196",
+ "act_title": "Arrêté du 7 juillet 2026 modifiant l'arrêté du 25 juin 2026 agréant le gestionnaire de la base de données nationale de traçabilité des porcins et fixant les modalités de gestion et de fonctionnement de ladite base",
+ "provision": "2026/07/arrete-2026-07-07-436196#art:2",
+ "quoted_words": "- 600 organismes (chambres d'agriculture, directions départementales et directions régionales en charge de l'alimentation, de l'agriculture et de la forêt ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc89ae4",
+ "proof_ids": []
+}

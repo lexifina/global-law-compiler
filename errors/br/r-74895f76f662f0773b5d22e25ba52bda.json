@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:74895f76f662f0773b5d22e25ba52bda",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/001",
+ "act_title": "DECRETO Nº 001/2025",
+ "provision": "acts/decreto/2025/001#par:3~35",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ec4b10a8-e6c7-460d-b9d2-dfd683b0c5cb/resource/bfff4db4-5967-47dc-b1a9-b8d89d884ce2/download/cigadados_publicacoes_2025_01_07_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007z4kb61",
+ "proof_ids": []
+}

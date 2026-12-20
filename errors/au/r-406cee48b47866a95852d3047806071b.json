@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:406cee48b47866a95852d3047806071b",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/statute/2004/C2004A04475",
+ "act_title": "Migration Reform Act 1992",
+ "provision": "acts/statute/2004/C2004A04475#pre",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2004A04475',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0033ggcd6",
+ "proof_ids": []
+}

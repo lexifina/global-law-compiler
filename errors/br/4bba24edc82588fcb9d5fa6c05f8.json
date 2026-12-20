@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4bba24edc82588fcb9d5fa6c05f8",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2011/36926",
+ "act_title": "DECRETO Nº 36.926, DE 08 DE AGOSTO DE 2011.",
+ "provision": "acts/decreto/2011/36926#ann:único",
+ "quoted_words": "nsão de 57,16 m, fechando assim o polígono acima descrito, abrangendo uma área de 11.168.030,375 m² ou 1.116,8030 ha ou 461,4889 Alqs. e um perímetro de de 20.451,302 m.\n\nConfrontações:\n\nDo vértice 1 ao vértice 129 limita-se por divisa com Estrada, confrontando com MANGUE; Do vértice 129 ao vértice",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=17508&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:00893pc54",
+ "proof_ids": []
+}

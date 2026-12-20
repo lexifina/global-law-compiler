@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "82677123a7accb0698f274ce44ae",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2014/BOE-A-2014-7064",
+ "act_title": "Real Decreto-ley 8/2014, de 4 de julio, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia.",
+ "provision": "estatal/real-decreto-ley/2014/BOE-A-2014-7064#pre",
+ "quoted_words": "Asimismo, a través de este Real Decreto-ley se procede a autorizar la la formalización a Presupuesto de los anticipos efectuados en el año 2013 para atender las aportaciones a la Unión Europea por recurso Renta Nacional Bruta (RNB) y pendientes de aplicar a 31 de diciembre de 2013.",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7064",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hstng0e",
+ "proof_ids": []
+}

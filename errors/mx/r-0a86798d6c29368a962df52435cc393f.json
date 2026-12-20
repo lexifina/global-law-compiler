@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:0a86798d6c29368a962df52435cc393f",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2008/AGU-reglamento-de-la-comision-de-honor-y-justicia-de-la-64210",
+ "act_title": "REGLAMENTO DE LA COMISION DE HONOR Y JUSTICIA DE LA DIRECCION DE SEGURIDAD PUBLICA Y VIALIDAD DEL MUNICIPIO DE ASIENTOS, AGUASCALIENTES",
+ "provision": "acts/reglamento/2008/AGU-reglamento-de-la-comision-de-honor-y-justicia-de-la-64210#pre",
+ "quoted_words": "miércoles 6 de octubre de 2008",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=64210&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01khd5y02",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_755411c4cd5819d3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

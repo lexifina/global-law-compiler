@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3ce31009b5a864434505f43eca9",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/elts",
+ "act_title": "Elektrituruseadus (ELTS)",
+ "provision": "seadused/elts#para:3",
+ "quoted_words": "imise koormuse juhtimine, mis seisneb tarbija iseseisvas tarbimise muutmises või agregaatori kaudu tehtud ja aktsepteeritud pakkumises müüa komisjoni rakendusmääruse (EL) nr 1348/2014, milles käsitletakse andmete esitamist ja millega rakendatakse energia hulgimüügituru terviklikkust ja läbipaistvust",
+ "reason": "cites rakendusmääruse (EL) nr 1348/2014, which is repealed since 2026-04-28 (replaced by CELEX 32026R0256)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grdpx12",
+ "proof_ids": []
+}

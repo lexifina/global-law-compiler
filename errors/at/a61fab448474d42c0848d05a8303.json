@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a61fab448474d42c0848d05a8303",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2001/pkw-vig",
+ "act_title": "",
+ "provision": "bundesgesetze/2001/pkw-vig#par:2",
+ "quoted_words": "- 11. „Typ”, „Variante” und „Version” die vom Hersteller gemäß Anhang II B der Richtlinie 2007/46/EG, angegebenen Unterteilungen einer bestimmten Fabrikmarke, die durch die Typen-, Varianten- und Versionsnummern in alphanumerischem Code eindeutig identifiziert werden;",
+ "reason": "cites Richtlinie 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gfzg74",
+ "proof_ids": []
+}

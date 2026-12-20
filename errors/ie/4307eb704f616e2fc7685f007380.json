@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4307eb704f616e2fc7685f007380",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2013/34-construction-contracts-act-2013",
+ "act_title": "Construction Contracts Act 2013",
+ "provision": "acts/2013/34-construction-contracts-act-2013#sec:3",
+ "quoted_words": "(e) the occurrence of any event corresponding to those specified in this subsection under the law of any state to which Council Regulation (EC) No. 1346/2000 of 29 May 2000",
+ "reason": "cites Regulation (EC) No. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2013/act/34/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvve3e6",
+ "proof_ids": []
+}

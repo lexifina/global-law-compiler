@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b46586bfa938ac86948854bc348a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2006/decret-2006-1074",
+ "act_title": "Décret n°2006-1074 du 28 août 2006 pris en application de l'article 25 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005.",
+ "provision": "textes/decret/2006/decret-2006-1074#art:1",
+ "quoted_words": "Cette quantité est arrêtée après application du paragraphe 3 de l'article 10 du règlement (CE) n° 1788/2003 susvisé.",
+ "reason": "cites règlement (CE) n° 1788/2003, which is repealed since 2008-03-31 (replaced by CELEX 32007R1234)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nd15b2f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e909b295e4378256a0ad065f07d9",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2019/1813",
+ "act_title": "LEI Nº 1813 - DE 26 DE SETEMBRO DE 2019",
+ "provision": "acts/lei/2019/1813#art:2",
+ "quoted_words": "Art. 2º Esta Lei entra em vigor no prazo de 20 (sessenta) dias após a sua publicação.",
+ "reason": "'20 (sessenta)': the words say 60, the figures 20",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2eee333a-fb33-48ce-a9b5-229ba253b831/resource/01e9c21c-6a4d-41da-bdce-3ff7d9997f3f/download/cigadados_publicacoes_2019_09_30.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006d1nnae",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c58900343270dcc7eba525974fb0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/12/arrete-2017-12-12-203296",
+ "act_title": "Arrêté du 12 décembre 2017 autorisant l'ouverture d'un examen professionnel réservé aux agents des services du Premier ministre pour l'accès au corps interministériel des attachés d'administration de l'Etat au titre de l'année 2017",
+ "provision": "2017/12/arrete-2017-12-12-203296#text",
+ "quoted_words": "Les inscriptions seront enregistrées par internet du mardi 9 janvier 2017, à partir de 12 heures, heure de Paris, au mardi 13 février 2017, 17 heures, heure de Paris, à l'adresse suivante : http://www.siec.education.fr/votre-concours/concours-ministeriels-hors-education-nationale/services-du-premier",
+ "reason": "'mardi 9 janvier 2017': 2017-01-09 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mkvagae",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_9307cafc5567711d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b4c567d25b2a27de2b80e12392746fe3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2008/60448_PLU_20080403",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Neufchelles",
+ "provision": "acts/reglement/2008/60448_PLU_20080403#ann:iii",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60448/f5d828dad6dd97c166ba4d253e076dbb/60448_reglement_20080403.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzy0j8d",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f8848f97a9207dc2d8db923f71a5",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2012/2012-570-chargeant-monsieur-alassane-soumanou-ministre-de",
+ "act_title": "Décret n° 2012-570 du 31 décembre 2012 Chargeant Monsieur Alassane SOUMANOU, Ministre de l'Enseignement Secondaire, de la Formation Technique et Professionnelle, de la Reconversion et de l'Insertion des Jeunes (MESFTPRIJ), de l'intérim de Monsieur François Adébayo ABIOLA, Ministre de l'Enseignement Supérieur et de la Recherche Scientifique pour compter du lundi 10 décembre 2012 au vendredi 14 décembre 2012",
+ "provision": "decrets/2012/2012-570-chargeant-monsieur-alassane-soumanou-ministre-de#art:1",
+ "quoted_words": "\"': Pour compter du lundi 10 décembre 2012 au jeudi 14 décembre 2012, Monsieur Alassane SOUMANOU, Ministre de l'Enseignement Secondaire, de la Formation ïechnique et Professionnelle, de la Reconversion et de l'lnsertion des Jeunes (MESFIPRIJ) est chargé de l'intérim du Ministre de l'Enseignement Sup",
+ "reason": "'jeudi 14 décembre 2012': 2012-12-14 is not a jeudi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2012-570/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005s3xr01",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c79ec6874540e63b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

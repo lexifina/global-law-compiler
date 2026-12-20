@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6bc236f3429675f5481a80f20c35",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-7540",
+ "act_title": "Real Decreto 506/2013, de 28 de junio, sobre productos fertilizantes.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-7540#art:5",
+ "quoted_words": "ertilizantes que pueden usarse como abonos o enmiendas en agricultura y jardinería deben pertenecer a alguno de los tipos incluidos en el anexo I del Reglamento (CE) n.º 2003/2003, del Parlamento Europeo y del Consejo, de 13 de octubre de 2003, o en el anexo I de este real decreto integrados en los",
+ "reason": "cites Reglamento (CE) n.º 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-7540",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsjckfb",
+ "proof_ids": []
+}

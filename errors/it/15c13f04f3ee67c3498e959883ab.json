@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15c13f04f3ee67c3498e959883ab",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/c9ff63ea7869a76426fd",
+ "act_title": "Approvazione di una proposta di aggiornamento del Codice di stoccaggio della società Ital Gas Storage S.p.A.",
+ "provision": "acts/c9ff63ea7869a76426fd#pre",
+ "quoted_words": "2. di trasmettere il presente provvedimento alla società società Ital Gas Storage S.p.A.;",
+ "reason": "'società società': the word is printed twice",
+ "official_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/22/078-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cqhjj4b",
+ "proof_ids": []
+}

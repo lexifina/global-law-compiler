@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "74185d4e9ff5cca28e4ce4e3f49a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2026/arrete-2026-08-07-659298",
+ "act_title": "Arrêté du 7 août 2026 fixant les modalités de formation spécifique des infirmiers en pratique avancée pour la prescription de traitements antibiotiques pour des infections identifiées à l'aide de tests rapides d'orientation diagnostique",
+ "provision": "textes/arrete/2026/arrete-2026-08-07-659298#legiarti:54659330",
+ "quoted_words": "- identification des traitements pris par le patient (nécessitant une réorientation vers le médecin.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvcv9ad",
+ "proof_ids": []
+}

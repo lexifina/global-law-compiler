@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff2250763c723bccb72ee1ad4742",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1070",
+ "act_title": "Norme per la disciplina del trattamento economico del lavoratori dipendenti dalle imprese industriali.",
+ "provision": "normativa/dpr/1960/1070#concordato:27/ottobre:1946/art:5",
+ "quoted_words": "In relazione all'impegno di cui sopra si stabilisce che, per i (contratti conclusi nel predetto termine, anche l'eventuale ulteriore aumento, di cui al secondo comma dell'articolo 1, avra' decorrenza, per i rapporti di lavoro in corso, dalla data di decorrenza, degli aumenti di cui al primo comma de",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cj1zvfb",
+ "proof_ids": []
+}

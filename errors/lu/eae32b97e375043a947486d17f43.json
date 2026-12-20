@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eae32b97e375043a947486d17f43",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/1985/1985-01-09-n1",
+ "act_title": "Règlement grand-ducal du 9 janvier 1985 déterminant les conditions et la procédure à suivre pour l'admission à l'exercice de la profession d'infirmier(ère) au Luxembourg des ressortissants des Etats membres de la Communauté européenne.",
+ "provision": "acts/rgd/1985/1985-01-09-n1#art:9",
+ "quoted_words": "où il est établi et qu´il possède le ou les diplôme(s), certificat(s) ou autres titres requis pour la prestation de services en cause et visés par la directive 77/452/CEE. Les documents prévisés ne peuvent avoir, lors de leur production, plus de douze mois de date.\n\n(3)L´infirmier prestataire de ser",
+ "reason": "cites directive 77/452/CEE, which is repealed since 2007-10-19 (replaced by CELEX 32005L0036)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1985/01/09/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hx6zw9a",
+ "proof_ids": []
+}

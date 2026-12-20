@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe53b851ecde66199907ea992a02",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1995/errichtung-einer-brenner-eisenbahn-gmbh",
+ "act_title": "",
+ "provision": "bundesgesetze/1995/errichtung-einer-brenner-eisenbahn-gmbh#par:3b",
+ "quoted_words": "gung eines Dritten (Public-Private-Partnership-Modell, Querfinanzierung Straße – Schiene) und der Bereitstellung von Gemeinschaftszuschüssen nach der Verordnung (EG) Nr. 2236/95 über die Grundregeln für die Gewährung von Gemeinschaftszuschüssen für transeuropäische Netze (ABl. Nr. L 228 vom 18. 9. 1",
+ "reason": "cites Verordnung (EG) Nr. 2236/95, which is repealed since 2010-02-18 (replaced by CELEX 32010R0067)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jj72eb",
+ "proof_ids": []
+}

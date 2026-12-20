@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a90ceda6ab9891e310df0f2f0bc7",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-10133",
+ "act_title": "Real Decreto 800/2011, de 10 de junio, por el que se regula la investigación de los accidentes e incidentes marítimos y la Comisión permanente de investigación de accidentes e incidentes marítimos.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-10133#art:4",
+ "quoted_words": "rmanente seguirá la metodología común para investigar los accidentes o incidentes marítimos, desarrollada en aplicación del artículo 2, letra e), del Reglamento (CE) número 1406/2002, del Parlamento Europeo y del Consejo, de 27 de junio de 2002, por el que se crea la Agencia Europea de Seguridad Mar",
+ "reason": "cites Reglamento (CE) número 1406/2002, which is repealed since 2026-01-17 (replaced by CELEX 32025R2434)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10133",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrwwx2b",
+ "proof_ids": []
+}

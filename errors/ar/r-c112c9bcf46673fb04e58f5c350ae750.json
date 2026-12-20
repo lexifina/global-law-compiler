@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c112c9bcf46673fb04e58f5c350ae750",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2022/256-2022-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 256/2022 - RESUELVE: ARTÍCULO 1°: DISPONER LA PUESTA EN CONSULTA PÚBLICA DE LA REVISIÓN DE LA NORMATIVA VIGENTE SOBRE LA CERTIFICACIÓN DE RECIPIENTES CONTENEDORES DE GAS NATURAL PARA USO VEHICULAR A INSTALAR A BORDO DE VEHÍCULOS AUTOMOTORES ASÍ COMO UN CRONOGRAMA DE SUSTITUCIÓN DE LOS RECIPIENTES YA INSTALADOS",
+ "provision": "acts/resolucion/2022/256-2022-t9-r9#text",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=256&Ano=2022&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dbtf2c",
+ "proof_ids": []
+}

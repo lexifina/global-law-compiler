@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d5cb7cd7a132c815b21648fc99e5",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/e-geldgesetz-2010",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/e-geldgesetz-2010#par:14",
+ "quoted_words": "20 bis 22 und 24 ZaDiG 2018, der §§ 4 bis 17, 19 Abs. 2, 20 bis 24, 29 und 40 Abs. 1 FM-GwG sowie der Verpflichtungen des E-Geld-Institutes gemäß der Verordnung (EU) 2015/847 zumindest mit einer negativen Zusicherung zu verbinden. Betreffend die Prüfung über die Beachtung sonstiger Vorschriften dies",
+ "reason": "cites Verordnung (EU) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hx5w86",
+ "proof_ids": []
+}

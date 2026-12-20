@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ade3652066fc9cf2dff50bf1aad",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2023/decret-2023-957",
+ "act_title": "Décret n° 2023-957 du 19 octobre 2023 portant création d'un dispositif de soutien forfaitaire aux buralistes",
+ "provision": "textes/decret/2023/decret-2023-957#art:7",
+ "quoted_words": "Ce montant, cumulé avec toute autre forme d'aide, ne peut excéder les niveaux autorisés par les règlements (UE) n° 1407/2013 de la Commission européenne du 18 décembre 2013 et n° 651/2014 de la Commission européenne du 17 juin 2014 susvisés.",
+ "reason": "cites règlements (UE) n° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kngwt09",
+ "proof_ids": []
+}

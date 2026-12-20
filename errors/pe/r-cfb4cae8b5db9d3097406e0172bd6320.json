@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:cfb4cae8b5db9d3097406e0172bd6320",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2026/acuerdo-de-concejo-21-2026-mph-cm",
+ "act_title": "Acuerdo de Concejo N.° 21-2026-MPH/CM.",
+ "provision": "acts/acuerdo-de-concejo/2026/acuerdo-de-concejo-21-2026-mph-cm#text",
+ "quoted_words": "martes 07 de enero de 2026",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/9410993/7711053-acm26n021.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp1ahb8",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_43373f2944723e6c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

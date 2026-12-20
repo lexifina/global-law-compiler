@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d99e9c785f404e8322fd5757d745c4bf",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/boletines/2023/boletin-2023-935",
+ "act_title": "Boletín Oficial 935",
+ "provision": "acts/boletines/2023/boletin-2023-935#doc:41/art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=13313",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g1sc012",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6807f0bf39b21bcb99cd11cd398",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2017/204",
+ "act_title": "Besluit infrastructuur alternatieve brandstoffen",
+ "provision": "amvb/2017/204#art:5",
+ "quoted_words": "h. een tankpunt voor vloeibaar aardgas voor motorvoertuigen als bedoeld in bijlage II, onderdeel 3.2, van richtlijn 2014/94/EU;",
+ "reason": "cites richtlijn 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "https://wetten.overheid.nl/BWBR0039567",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwaa009",
+ "proof_ids": []
+}

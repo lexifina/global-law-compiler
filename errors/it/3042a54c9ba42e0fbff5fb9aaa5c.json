@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3042a54c9ba42e0fbff5fb9aaa5c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:i/art:32",
+ "quoted_words": "nnita' di contingenza compresa) che andra' a percepire nella nuova residenza; se capo famiglia una indennita' commisurata a 30 giorni di retribuzione (indennita' di contingenza compresa.\n\nIl lavoratore ha diritto al rimborso delle eventuali spese effettivamente sopportate per anticipata risoluzione",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczgd66",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "341c8ef062e94aa3e38c3a21f033",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "lois/2010/1-21-modification-de-la-loi-n-1-15-du-29-avril-2006",
+ "act_title": "",
+ "provision": "lois/2010/1-21-modification-de-la-loi-n-1-15-du-29-avril-2006#art:1-2",
+ "quoted_words": "vembre : Fête de la Toussaint Vendredi 11 Novembre : Clôture de la 2ème session d’examens Vendredi 09 décembre : Fin de l’Année Académique 2010 -2011 Lundi 12 Décembre 2012 : Rentrée Académique 2011 – 2012 Nombre de Semaines de cours Janvier Février Mars Avril Mai Juin Juillet Août Septembre Total 2",
+ "reason": "'Lundi 12 Décembre 2012': 2012-12-12 is not a Lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:005nd7f7a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_6e6d857e6c033650",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

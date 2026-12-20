@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:507c5fe193b5a6e763611565adb9ee12",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "1999/99-24584",
+ "act_title": "Safety Zone: Movie Production, Gloucester, MA",
+ "provision": "1999/99-24584#text",
+ "quoted_words": "Saturday, September 27, 1999",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:027cmj355",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_fe15ab182f724b95",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

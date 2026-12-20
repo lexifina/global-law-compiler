@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0df3d26edbdc529e8112feb25095",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/03/arrete-2004-02-16-249419",
+ "act_title": "Arrêté du 16 février 2004 fixant la date des élections à la commission administrative paritaire centrale compétente à l'égard des agents administratifs des préfectures et à la commission administrative paritaire nationale compétente à l'égard du corps des agents des services techniques du ministère de l'intérieur, de la sécurité intérieure et des libertés locales (hors police nationale)",
+ "provision": "2004/03/arrete-2004-02-16-249419#text",
+ "quoted_words": "Le scrutin du jeudi 13 mai 2003 se déroulera de 9 heures à 17 heures.",
+ "reason": "'jeudi 13 mai 2003': 2003-05-13 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6h5f1a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ca0d2f18aa51e2ae",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0803c37b08c58fcef6a21559e1fe",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2014/1845",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 grudnia 2014 r. w sprawie wymagań weterynaryjnych przy produkcji produktów mięsnych wędzonych w odniesieniu do najwyższych dopuszczalnych poziomów zanieczyszczeń wielopierścieniowymi węglowodorami aromatycznymi (WWA)",
+ "provision": "rozporzadzenie/2014/1845#par:1",
+ "quoted_words": "- zgodnie z odstępstwem wskazanym w art. 7 ust. 6 rozporządzenia Komisji (WE) nr 1881/2006 z dnia 19 grudnia 2006 r. ustalającego najwyższe dopuszczalne poziomy niektórych zanieczyszczeń w środkach spożywczych (Dz. Urz. UE L 364 z 20.12.2006, str. 5, z późn. zm.).",
+ "reason": "cites rozporządzenia Komisji (WE) nr 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2014/1845",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xknawa2",
+ "proof_ids": []
+}

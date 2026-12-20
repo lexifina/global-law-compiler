@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "502938381a112a3a37ae1fd0817d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/09/arrete-2022-09-15-299330",
+ "act_title": "Arrêté du 15 septembre 2022 relatif à l'avis de vacances d'emplois d'attaché d'administration hospitalière réservés aux seuls élèves attachés hospitaliers (promotion EHESP 2022)",
+ "provision": "2022/09/arrete-2022-09-15-299330#text",
+ "quoted_words": "Les élèves attachés hospitaliers doivent adresser leur choix d'affectation au plus tard le jeudi 7 octobre 2022, au Centre national de gestion, bureau des concours administratifs nationaux et de la gestion des élèves attachés hospitaliers, immeuble le Ponant, 2B, rue Leblanc, 75737 Paris 5, par voie",
+ "reason": "'jeudi 7 octobre 2022': 2022-10-07 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mfahwf3",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4f782df8090a346f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

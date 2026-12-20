@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cb81ba930a8b3dba49812ed95b3",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "acts/32026R2534",
+ "act_title": "Regulation (EU) 2026/2534 of the European Parliament and of the Council of 21 October 2026 amending Regulation (EU) 2017/2107 laying down management, conservation and control measures applicable in the Convention area of the International Commission for the Conservation of Atlantic Tunas (ICCAT), Re",
+ "provision": "acts/32026R2534#art:7b",
+ "quoted_words": "aining the information in paragraph 1 by appropriate telecommunication means for example radio, web-based reporting, electronic mail, telefax or telex).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://publications.europa.eu/resource/cellar/c955ad16-ea04-11f1-b745-01aa75ed71a1.0006.03/DOC_1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hymqc36",
+ "proof_ids": []
+}

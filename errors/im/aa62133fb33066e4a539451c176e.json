@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "aa62133fb33066e4a539451c176e",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2005/sd-0017-temporary-prohtbttton-of-through-trafftc-order-200s",
+ "act_title": "(TEMPORARY PROHTBTTTON OF THROUGH TRAFFTC) ORDER 200s",
+ "provision": "statutory-documents/2005/sd-0017-temporary-prohtbttton-of-through-trafftc-order-200s#text",
+ "quoted_words": "Order 2005 and shall come into operation from 6.00 a.m. on Friday 18th January 2005.",
+ "reason": "'Friday 18th January 2005': 2005-01-18 is not a Friday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dacb51e0e83bf749",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

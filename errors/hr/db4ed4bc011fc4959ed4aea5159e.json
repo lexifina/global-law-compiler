@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db4ed4bc011fc4959ed4aea5159e",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/1994/839",
+ "act_title": "Pravilnik o radu zdravstvenih djelatnika izvan punog radnog vremena",
+ "provision": "pravilnik/1994/839#art:2",
+ "quoted_words": "U zdravstvenim ustanovama na sekundarnoj i tercijalnoj razini poslove u svojoj struci struci izvan punog radnog vremena mogu obavljati izvanredni i redovni profesori. U zdravstvenim ustanovama na primarnoj razini poslove u svojoj struci izvan punog radnog vremena mogu obavljati izvanredni i redovni",
+ "reason": "'struci struci': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/48/839",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rjrw6e3",
+ "proof_ids": []
+}

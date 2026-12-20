@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d1e6734d7ea54854199aa9e5f92",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto-lei/1966/decreto-lei-27-de-1966",
+ "act_title": "Decreto-Lei nº 27, de 14/11/1966",
+ "provision": "decreto-lei/1966/decreto-lei-27-de-1966#text",
+ "quoted_words": "III - da contribuição destinada a constituir o “Fundo de Assistência e Previdência do Trabalhador Rural”, de que trata o art. 158 da Lei número 4.214, de de março de 1963;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009rcv2d7",
+ "proof_ids": []
+}

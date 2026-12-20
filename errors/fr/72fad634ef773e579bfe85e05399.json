@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72fad634ef773e579bfe85e05399",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/2012/arrete-2012-01-17-269388",
+ "act_title": "Arrêté du 17 janvier 2012 relatif à la rémunération des mises à disposition de sites, de bâtiments, d'espaces ou de terrains de la direction de l'administration pénitentiaire pour des tournages audiovisuels, cinématographiques ou de prises de vues",
+ "provision": "textes/arrete/2012/arrete-2012-01-17-269388#ann:ii",
+ "quoted_words": "FR ROW 1: 20 % sur le tarif applicable est consenti à des équipes techniques de 10 personnes minimum et jusqu'à 20 personnes || FR ROW 2: 40 % sur le tarif applicable est consenti à des équipes techniques de 5 personnes minimum et jusqu'à 10 personnes",
+ "reason": "Overlap at 10: row 1 = 20% reduction; row 2 = 40% reduction",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

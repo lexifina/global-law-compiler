@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aabce99fb09f5b4aeed37d5602f7",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1983/23-criminal-justice-community-service-act-1983",
+ "act_title": "Criminal Justice (Community Service) Act 1983",
+ "provision": "acts/1983/23-criminal-justice-community-service-act-1983#sec:2",
+ "quoted_words": "uld but for this Act be one ... of imprisonment or of detention ... , in any children detention centre designated under section 150 of the Children Act, 2001, or in a children detention school, but does not apply where any such sentence is",
+ "reason": "cites section 150 of the Children Act, 2001, which Children Act 2001 holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1983/act/23/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vsryq3e",
+ "proof_ids": []
+}

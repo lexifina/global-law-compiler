@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12bf7796a1021fc04e8a87f05915",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "codigo-procedimiento-civil",
+ "act_title": "Código de Procedimiento Civil",
+ "provision": "codigo-procedimiento-civil#art:460",
+ "quoted_words": "Art. 460. (482). Si el requerimiento se hace en territorio jurisdiccional de otro tribunal de la República, la oposición podrá presentarse ante el el tribunal que haya ordenado cumplir el exhorto del que conoce en el juicio o ante este último tribunal. En el primer caso, los plazos serán los mismos",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=22740",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bm7z71b",
+ "proof_ids": []
+}

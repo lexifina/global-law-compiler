@@ -1,0 +1,163 @@
+{
+ "case": "seven_identical_files",
+ "what": "One paragraph 16 with the same words in seven acts (the seven identical Estonian files, named here by the acts' short names). Seven works: seven provision keys, one text hash. The words are a stand-in.",
+ "generation": "g1",
+ "mint": [
+  [
+   "work",
+   "ees"
+  ],
+  [
+   "expression",
+   "ees@v"
+  ],
+  [
+   "work",
+   "ers"
+  ],
+  [
+   "expression",
+   "ers@v"
+  ],
+  [
+   "work",
+   "npals"
+  ],
+  [
+   "expression",
+   "npals@v"
+  ],
+  [
+   "work",
+   "nts"
+  ],
+  [
+   "expression",
+   "nts@v"
+  ],
+  [
+   "work",
+   "ports"
+  ],
+  [
+   "expression",
+   "ports@v"
+  ],
+  [
+   "work",
+   "sovs"
+  ],
+  [
+   "expression",
+   "sovs@v"
+  ],
+  [
+   "work",
+   "vks"
+  ],
+  [
+   "expression",
+   "vks@v"
+  ]
+ ],
+ "steps": [
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/ees",
+   "work": "ees",
+   "version": "ees@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/ers",
+   "work": "ers",
+   "version": "ers@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/npals",
+   "work": "npals",
+   "version": "npals@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/nts",
+   "work": "nts",
+   "version": "nts@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/ports",
+   "work": "ports",
+   "version": "ports@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/sovs",
+   "work": "sovs",
+   "version": "sovs@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "ee/vks",
+   "work": "vks",
+   "version": "vks@v",
+   "items": [
+    [
+     "para:16",
+     "the same words",
+     "16"
+    ]
+   ]
+  }
+ ]
+}

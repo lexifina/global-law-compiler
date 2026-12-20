@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "061538915367d278e3551545c9f8",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-942",
+ "act_title": "Real Decreto 6/2001, de 12 de enero, sobre fomento de la forestación de tierras agrícolas.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-942#art:13",
+ "quoted_words": "En los casos de incumplimiento de lo previsto en el presente Real Decreto, se estará a lo establecido en los artículos 9 y 10 del Reglamento (CEE) 3887/1992 y en los artículos 81 y 82 de la Ley General Presupuestaria, texto refundido aprobado por Real Decreto Legislativo 1091/1988, de 23 de septiemb",
+ "reason": "cites Reglamento (CEE) 3887/1992, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-942",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq07754",
+ "proof_ids": []
+}

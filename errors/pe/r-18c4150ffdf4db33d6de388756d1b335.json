@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:18c4150ffdf4db33d6de388756d1b335",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2016/acuerdo-de-concejo-131-2016-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 131-2016-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2016/acuerdo-de-concejo-131-2016-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2131961/am131-2016.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqd8db5",
+ "proof_ids": []
+}

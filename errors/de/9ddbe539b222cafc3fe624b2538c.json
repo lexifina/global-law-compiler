@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ddbe539b222cafc3fe624b2538c",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/emog",
+ "act_title": "Gesetz zur Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge",
+ "provision": "bund/gesetze/emog#par:3",
+ "quoted_words": "rzeuges dürfen Bevorrechtigungen nur für ein Fahrzeug in Anspruch genommen werden, wenn sich aus der Übereinstimmungsbescheinigung nach Anhang IX der Richtlinie 2007/46/EG oder aus der Übereinstimmungsbescheinigung nach Artikel 38 der Verordnung (EU) Nr. 168/2013 ergibt, dass das Fahrzeug\n1. eine Ko",
+ "reason": "cites Richtlinie 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f21q609",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de1f1a4510d0eb122fb454e6b4d3",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "federal/decretos-leis/1946/decreto-lei-9859-de-1946",
+ "act_title": "Autoriza o Departamento Nacional de Estradas de Ferro a contrair com o Instituto de Aposentadoria e Pensões dos Industriários empréstimos destinados a custear a construção no país, de material rodante e a eletrificação de linhas da Viação Férrea Federal Leste Brasileiro (Decreto-Lei nº 9.859, de 13/09/1946)",
+ "provision": "federal/decretos-leis/1946/decreto-lei-9859-de-1946#art:3",
+ "quoted_words": "§ 2 º No caso de ficarem satisfeitas, simultâneamente, tôdas as condições estabelecidas no parágrafo anterior, poderá ser realizada uma, única operação de crédito, respeitado o limite de Cr$ 130.000,00 (cento e trinta milhões de cruzeiros), de que trata o artigo 1º.",
+ "reason": "'130.000,00 (cento e trinta milhões de cruzeiros)': the words say 130000000, the figures 130000",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-09-13;9859",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xg6sfa",
+ "proof_ids": []
+}

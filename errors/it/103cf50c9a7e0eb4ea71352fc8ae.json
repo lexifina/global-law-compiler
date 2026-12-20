@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "103cf50c9a7e0eb4ea71352fc8ae",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:iii/art:38",
+ "quoted_words": "tesso, in base alle norme del regio decreto-legge 13 novembre 1924, n. 1825 (15/30) - quindici trentesimi - di retribuzione per ogni anno di anzianita) oppure in base alle piu' favorevoli disposizioni, eventualmente vigenti al 1 luglio 1937 e portare da usi consuetudini e contratti individuali piu'",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczk976",
+ "proof_ids": []
+}

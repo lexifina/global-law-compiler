@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d438eee4a2fe89a834df012462ae",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/bagaces/2022/reglamento-de-teletrabajo-en-la-municipalidad-de-bagaces",
+ "act_title": "Reglamento municipal (2022-05-03)",
+ "provision": "municipal/bagaces/2022/reglamento-de-teletrabajo-en-la-municipalidad-de-bagaces#art:58",
+ "quoted_words": "Decreto N° 34704 Promoción del teletrabajo en las instituciones públicas, de 31 de setiembre del 2008.",
+ "reason": "'31 de setiembre del 2008': no such date",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=98305&param2=133684&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dpb6fb1",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_c392d54eac96e462",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

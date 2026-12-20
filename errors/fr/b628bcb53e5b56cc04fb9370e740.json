@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b628bcb53e5b56cc04fb9370e740",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2020/arrete-2020-07-21-448817",
+ "act_title": "Arrêté du 21 juillet 2020 fixant les règles de mise en œuvre de la comptabilité analytique au sein des organismes de formation qui dispensent des formations par apprentissage en application de l'article L. 6231-4 du code du travail",
+ "provision": "textes/arrete/2020/arrete-2020-07-21-448817#legiarti:47450088",
+ "quoted_words": "• Autres charges incorporables : charges exceptionnelles, provisions en liens avec les formations)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvnsm0c",
+ "proof_ids": []
+}

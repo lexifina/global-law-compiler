@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01cacb7c2e3b26e993df741bb101",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uputstvo/1987/sfrj27-653",
+ "act_title": "Упутство о јединственој методологији за процену штета од елементарних непогода",
+ "provision": "uputstvo/1987/sfrj27-653#text",
+ "quoted_words": "Pij i=1,5, j=1,6 - укупна површина зграда у узорку које су из из i-те категорије оштећења прешла у ј-ту категорију оштећења;",
+ "reason": "'из из': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/126386d3-7fcf-4318-81c1-71c6063a8f1d",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020k5xh5f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "685b2b5555680973b51d060c7648",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2011/sv053-22309",
+ "act_title": "Закон за дополнување на Законот за жичари и ски-лифтови",
+ "provision": "zakon/2011/sv053-22309#art:3",
+ "quoted_words": "Овој закон влегува влегува во сила осмиот ден од денот на објавувањето во „Службен весник на Република Македонија“.",
+ "reason": "'влегува влегува': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=22309",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k0w7mac",
+ "proof_ids": []
+}

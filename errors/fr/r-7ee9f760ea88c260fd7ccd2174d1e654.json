@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7ee9f760ea88c260fd7ccd2174d1e654",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/88196_PLU_20250226",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Gérardmer",
+ "provision": "acts/reglement/2025/88196_PLU_20250226#art:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_88196/fa89f122073c230d8000fd0ab29ef662/88196_reglement_20250226.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxrvb7b",
+ "proof_ids": []
+}

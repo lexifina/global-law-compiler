@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23ec4fe9cbac93b1eae5f3cd67e9",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:26",
+ "quoted_words": "nationaler Ebene für die Erfassung der Verbrauchsdaten und den unverzüglichen Zugang für alle Kunden zu diesen Daten nach Anhang I Ziff. 1 Bst. h der Richtlinie 2009/72/EG.\n\n- 14. Sie trägt zur Kompatibilität der Datenaustauschverfahren für die wichtigsten Marktprozesse auf regionaler Ebene bei.\n\n-",
+ "reason": "cites Richtlinie 2009/72/EG, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba530a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c8ecededd6abf76ed3c22df7e54",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "leyes/1994/7472",
+ "act_title": "Ley de Promoción de la Competencia y Defensa Efectiva del Consumidor",
+ "provision": "leyes/1994/7472#art:44",
+ "quoted_words": "La Administración Pública puede acreditar a organismos privados para inscribir y autorizar diferentes planes futuros, de conformidad con el artículo 8 de esta Ley y las disposiciones que establezca su Reglamento.",
+ "reason": "cites artículo 8 de esta Ley, which this act holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=26481&param2=153085&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d7v2kb0",
+ "proof_ids": []
+}

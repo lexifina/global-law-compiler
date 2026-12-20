@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2689a4cf00c141a8d45104ec557",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "pravilnik/2026/397832",
+ "act_title": "Pravilnik o tehničkim zahtjevima za građevinske konstrukcije",
+ "provision": "pravilnik/2026/397832#art:3",
+ "quoted_words": "7) зидана конструкција је конструкција која се изводи од: неармираних зидова зидова уоквирених армиранобетонским серклажима, армираних зидова и претходно напрегнутих зидова;",
+ "reason": "'зидова зидова': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/397832",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01jsadtea",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b5e5eea846680719a366b4195c5",
+ "country": "mr",
+ "kind": "Punctuation",
+ "act": "arretes/2006/2863-relatif-aux-regles-d-hygiene-applicables-aux",
+ "act_title": "Arrête n° 2863 du 16 novembre 2006 relatif aux règles d'hygiène applicables aux mollusques bivalves vivants, aux produits de la pêche et aux exploitants du secteur alimentaire",
+ "provision": "arretes/2006/2863-relatif-aux-regles-d-hygiene-applicables-aux#art:3",
+ "quoted_words": "toutes les étapes de la production, de la transformation et de la distribution des mollusques bivalves vivants et des produits de la pêche sous leur (responsabilité soient conformes aux exigences pertinentes en matière d’hygiène fixées par le présent arrêté.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://faolex.fao.org/docs/pdf/mau86919.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01kbjhn7e",
+ "proof_ids": []
+}

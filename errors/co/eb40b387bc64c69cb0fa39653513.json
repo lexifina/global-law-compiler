@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb40b387bc64c69cb0fa39653513",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "ley/1994/1295",
+ "act_title": "Sistema General de Riesgos Profesionales (Decreto Ley 1295 de 1994)",
+ "provision": "ley/1994/1295#art:5",
+ "quoted_words": "e. Servicios auxiliares de de diagnóstico y tratamiento.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1295_1994.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cztqqb4",
+ "proof_ids": []
+}

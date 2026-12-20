@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:30540cebe28ef63ccb98ba7c0f90",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/portaria/2018/332",
+ "act_title": "Portaria n.º 332/2018",
+ "provision": "legislacao/portaria/2018/332#art:2~2",
+ "quoted_words": "92/43/CE",
+ "reason": "92/43: 152/152 European mentions use EEC, consistent with 1992 numbering. Held title: Council Directive 92/43/EEC of 21 May 1992 on the conservation of natura. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01ze5t0b6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3af9f5bd10f4610b43e03a92efbc",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/5.893",
+ "act_title": "DECRETO Nº 5.893 DE 06 DE MARÇO DE 2020.",
+ "provision": "acts/decreto/2020/5.893#art:7",
+ "quoted_words": "a) 01 (dois) representantes da Secretaria Municipal de Assistência Social;",
+ "reason": "'01 (dois)': the words say 2, the figures 1",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6ff9101e-c060-436a-bb9e-6c6b69ca4982/resource/bcfbc559-e739-4bff-bc96-543c538300f9/download/cigadados_publicacoes_2020_03_11.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007qynw2a",
+ "proof_ids": []
+}

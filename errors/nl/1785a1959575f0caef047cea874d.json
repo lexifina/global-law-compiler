@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1785a1959575f0caef047cea874d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/2975",
+ "act_title": "Regeling afgedankte elektrische en elektronische apparatuur",
+ "provision": "ministeriele-regeling/2014/2975#art:1",
+ "quoted_words": "medisch hulpmiddel voor in-vitrodiagnostiek: hulpmiddel of hulpstuk voor in-vitrodiagnostiek als bedoeld in artikel 1, tweede lid, onder b of c, van richtlijn 98/79/EG van het Europees Parlement en de Raad van 27 oktober 1998 betreffende medische hulpmiddelen voor in-vitrodiagnostiek (PbEU 1998, L",
+ "reason": "cites richtlijn 98/79/EG, which is repealed since 2022-05-25 (replaced by CELEX 32017R0746)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034782",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvgnqff",
+ "proof_ids": []
+}

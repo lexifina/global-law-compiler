@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3b5441f720ac18ca79bce033ce00",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2005/zoonosengesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/2005/zoonosengesetz#par:6",
+ "quoted_words": "(2) Diese Überwachung ergänzt die gemäß der Entscheidung Nr. 2119/98/EG über die Schaffung eines Netzes für die epidemiologische Überwachung und die Kontrolle übertragbarer Krankheiten in der Gemeinschaft, ABl. Nr. L 268 vom 3.10.1998 S. 1, durchgeführte Überwachung von Humanisolaten.",
+ "reason": "cites Entscheidung Nr. 2119/98/EG, which is repealed since 2013-11-05 (replaced by CELEX 32013D1082)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h90w16",
+ "proof_ids": []
+}

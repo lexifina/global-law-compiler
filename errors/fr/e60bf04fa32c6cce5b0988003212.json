@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e60bf04fa32c6cce5b0988003212",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/11/arrete-2014-11-12-762734",
+ "act_title": "Arrêté du 12 novembre 2014 portant approbation du règlement du 124e concours général agricole hors secteur des produits et des vins",
+ "provision": "2014/11/arrete-2014-11-12-762734#art:2",
+ "quoted_words": "- trophée européen (espèce bovine) le mercredi 25 février 2014.",
+ "reason": "'mercredi 25 février 2014': 2014-02-25 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00krcjf22",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_5762ce7962190ce2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

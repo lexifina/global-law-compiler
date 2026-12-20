@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94089088e3767ea87391ce23699f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dm/1987/588",
+ "act_title": "Attuazione delle direttive CEE n. 79/113, n. 81/1051, n.",
+ "provision": "normativa/dm/1987/588#ann:xi/direttiva-del-consiglio-del:17/settembre:1984/art:2",
+ "quoted_words": "- le pompe a vuoto, cioe' macchine o apparecchiature che estraggono l'aria contenuta in in ambiente, ad una pressione uguale o inferiore alla pressione atmosferica.",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cby8kd6",
+ "proof_ids": []
+}

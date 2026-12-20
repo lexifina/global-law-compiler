@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "460cfefdc8de41ad50c4a9666e83",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legge/2004/279",
+ "act_title": "Entrata in vigore del provvedimento: 30/11/2004. Decreto-Legge convertito con modificazioni dalla L. 28 gennaio 2005, n. 5 (in G.U. 28/01/2005, n.22).",
+ "provision": "normativa/decreto-legge/2004/279#art:4",
+ "quoted_words": "Le regioni e le province autonome promuovono il raggiungimento, su base volontaria, di accordi tra conduttori agricoli agricoli , al fine di adottare le misure di gestione previste dal piano di coesistenza di cui al comma 1 per assicurare la coesistenza tra colture transgeniche , convenzionali e bio",
+ "reason": "'agricoli agricoli': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ccv13e1",
+ "proof_ids": []
+}

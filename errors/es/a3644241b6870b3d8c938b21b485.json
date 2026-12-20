@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a3644241b6870b3d8c938b21b485",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "acts/ordenanza/2011/2011-05-25-bop-cordoba-98-4593",
+ "act_title": "Ordenanza Municipal reguladora de la Concesión de Licencias para la Tenencia de Animales Potencialmente Peligrosos",
+ "provision": "acts/ordenanza/2011/2011-05-25-bop-cordoba-98-4593#art:11",
+ "quoted_words": "25000 hasta 50000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2011-01-01",
+ "official_url": "https://bop.dipucordoba.es/visor-pdf/25-05-2011/BOP-A-2011-4593.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hfc5xb4",
+ "proof_ids": []
+}

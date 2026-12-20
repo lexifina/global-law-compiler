@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cea6fdc4488795c1b09990ac9c09c581",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/rule/2020/F2020L00094",
+ "act_title": "Competition and Consumer (Consumer Data Right) Rules 2020",
+ "provision": "acts/rule/2020/F2020L00094#sch:3~2",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2020L00094',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035rk236",
+ "proof_ids": []
+}

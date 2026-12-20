@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51305f706b94d348bb05caab98a2",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-733-2-2003218000",
+ "act_title": "Gesetz vom 18. September 2003 über den Erdgasmarkt (Gasmarktgesetz; GMG)",
+ "provision": "lr-733-2-2003218000#art:24a",
+ "quoted_words": "n von Speicher- und LNG-Anlagen getätigte Transaktionen mit Gasderivaten von Versorgungsunternehmen erst, wenn die Leitlinien nach Art. 44 Abs. 4 der Richtlinie 2009/73/EG in Liechtenstein Geltung erlangen.\n\n5) Für Unternehmen, die in den Geltungsbereich des Bankengesetzes, des Wertpapierfirmengeset",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "https://www.gesetze.li/konso/2003218000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbatq70",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2e412ed098eb82de76a1c31fd46a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2010/decret-2010-371",
+ "act_title": "Décret n° 2010-371 du 12 avril 2010 relatif au secteur oléicole",
+ "provision": "textes/decret/2010/decret-2010-371#art:4",
+ "quoted_words": "En application de l'article 4 et du paragraphe A.d) de l'annexe III du règlement (CE) n° 826/2008 de la Commission du 20 août 2008 susvisé, les opérateurs suivants :",
+ "reason": "cites règlement (CE) n° 826/2008, which is repealed since 2016-08-05 (replaced by CELEX 32016R1238)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00keddzc5",
+ "proof_ids": []
+}

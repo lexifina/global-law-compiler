@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65de19055ae0de3fe3e9273e1328",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1978/6291",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1978/6291#art:8",
+ "quoted_words": "en su poder de acuerdo al destino original de de conformidad a la presente",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=12076&param2=12972&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d6hsx66",
+ "proof_ids": []
+}

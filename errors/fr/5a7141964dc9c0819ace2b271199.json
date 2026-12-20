@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a7141964dc9c0819ace2b271199",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-11-22-929033",
+ "act_title": "Arrêté du 22 novembre 2011 fixant les modalités de présentation au contrôle officiel des aliments pour animaux d'origine non animale en provenance de pays tiers",
+ "provision": "textes/arrete/2011/arrete-2011-11-22-929033#art:2",
+ "quoted_words": "Importation : la mise en libre pratique d'aliments pour animaux ou l'intention de mettre ces aliments en libre pratique, au sens de l'article 79 du règlement (CEE) n° 2913/92, sur l'un des territoires énumérés à l'annexe I du règlement (CE) n° 882/2004 ;",
+ "reason": "cites règlement (CEE) n° 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mahb5f2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bbb81aa926fe4836b6afcc42c1bc",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2016/lsd-bg",
+ "act_title": "",
+ "provision": "bundesgesetze/2016/lsd-bg#par:12",
+ "quoted_words": "- b) den Arbeitsvertrag oder gleichwertige Unterlagen im Sinne des Art. 3 der Richtlinie 91/533/EWG über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen, ABl. Nr. L 288 vom 18.10.1991 S. 32, sowie",
+ "reason": "cites Richtlinie 91/533/EWG, which is repealed since 2022-07-31 (replaced by CELEX 32019L1152)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjbc1c",
+ "proof_ids": []
+}

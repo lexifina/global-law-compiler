@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0cefe931c6df6c6648da0e78a5db",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1996/decret-96-389",
+ "act_title": "Décret n°96-389 du 10 mai 1996 instituant une commission interministérielle de coordination des contrôles sur les opérations et les bénéficiaires et redevables relevant des fonds communautaires agricoles de garantie",
+ "provision": "textes/decret/1996/decret-96-389#art:4",
+ "quoted_words": "dination des contrôles, ce rôle peut être exercé par la commission. A ce titre, elle constitue notamment le service spécifique visé à l'article 11 du règlement (CEE) n° 4045/89 susvisé et l'instance de contact définie à l'article 3 du règlement (CEE) n° 2729/2000 susvisé.\n\nLa commission est égalemen",
+ "reason": "cites règlement (CEE) n° 4045/89, which is repealed since 2008-06-22 (replaced by CELEX 32008R0485)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njcj0dd",
+ "proof_ids": []
+}

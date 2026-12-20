@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "80cc7504dda491b4e3a07eb15ffe",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2005/105",
+ "act_title": "COMMISSION REGULATION (EC) No 105/2005",
+ "provision": "regulation/2005/105#art:2",
+ "quoted_words": "Annex A to Regulation (EC No 1420/1999 is amended as set out in Annex II to this Regulation.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005R0105",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j27ny12",
+ "proof_ids": []
+}

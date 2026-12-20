@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ed8103cc1dbcad06b45e770296d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:iv/art:7",
+ "quoted_words": "er i lavoratori che prestano normalmente la loro opera in turni avvicendati, le relative maggiorazioni 14% per le ore diurne e 25% per le ore notturne) saranno computate nella retribuzione agli effetti delle festivita', delle ferie, della gratifica natalizia e dell'indennita' di licenziamento, sulla",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczm473",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7be0a1013141377c1272dee047c5",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/zkg",
+ "act_title": "Gesetz über die Vergleichbarkeit von Zahlungskontoentgelten, den Wechsel von Zahlungskonten sowie den Zugang zu Zahlungskonten mit grundlegenden Funktionen",
+ "provision": "bund/gesetze/zkg#par:2",
+ "quoted_words": "ffnung, dem Führen oder dem Schließen eines Zahlungskontos einschließlich Zahlungsdiensten und Zahlungsvorgängen, die unter Artikel 3 Buchstabe g der Richtlinie 2007/64/EG des Europäischen Parlaments und des Rates vom 13. November 2007 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinie",
+ "reason": "cites Richtlinie 2007/64/EG, which is repealed since 2018-01-12 (replaced by CELEX 32015L2366)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ey0bdff",
+ "proof_ids": []
+}

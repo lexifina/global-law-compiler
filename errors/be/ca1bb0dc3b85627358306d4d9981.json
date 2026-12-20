@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca1bb0dc3b85627358306d4d9981",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/emploi-travail/2002/2002012945",
+ "act_title": "22 août 2002. - Arrêté royal rendant obligatoire la convention collective de travail du 11 juin 2001, conclue au sein de la Commission paritaire de l'industrie des tabacs, modifiant la convention collective de travail du 20 janvier 1989 fixant les conditions de travail dans les entreprises fabriquant des cigares et cigarillos (n° 59225/CO/133.03)",
+ "provision": "arrete/emploi-travail/2002/2002012945#art:8",
+ "quoted_words": "Les articles ou éléments d'articles figurant à la ligne ainsi que la première et quatrième colonne de la (ou des) ligne (s) suivantes) du tableau ci-dessous, se rapportent à la présente convention collective de travail.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2002012945.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004q5dv6e",
+ "proof_ids": []
+}

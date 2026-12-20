@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0a6b640722cddaf1315fc62e53c",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/eszcsm/2004/53-2004-eszcsm-rendelet",
+ "act_title": "53/2004. (VI. 2.) ESZCSM rendelet",
+ "provision": "rendeletek/miniszteri/eszcsm/2004/53-2004-eszcsm-rendelet#art:19a",
+ "quoted_words": "hogy a minta nem felel meg a párhuzamos importengedélyben meghatározott követelményeknek, annak forgalomba hozatala esetén a GyT. 17. § (3) bekezdése szerint szerint jár el.\n\n(2)[^79] A párhuzamos importengedély annak kiadásától számított 5 évig hatályos.\n\n[^77]: A 19/A. §-t a 10/2009. (IV. 10.) EüM",
+ "reason": "'szerint szerint': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2004-53-20-0M",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00sn79x04",
+ "proof_ids": []
+}

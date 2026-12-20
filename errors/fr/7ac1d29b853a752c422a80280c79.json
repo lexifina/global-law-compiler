@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ac1d29b853a752c422a80280c79",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-11-04-733219",
+ "act_title": "Arrêté du 4 novembre 2008 relatif aux conditions de police sanitaire applicables aux animaux et aux produits d'aquaculture et relatif à la prévention de certaines maladies chez les animaux aquatiques et aux mesures de lutte contre ces maladies",
+ "provision": "textes/arrete/2008/arrete-2008-11-04-733219#art:28",
+ "quoted_words": "1. Le ministre chargé de l'agriculture et de la pêche peut approuver ou soumettre à la Commission, pour approbation, un programme visant à permettre à une zone d'être reconnue indemne au regard d'une des maladies répertoriées à l'annexe IV de la directive 2006/88/CE.",
+ "reason": "cites directive 2006/88/CE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kn1ay61",
+ "proof_ids": []
+}

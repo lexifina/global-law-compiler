@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5726bcfbb0d3ac1345ee8a950a1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2018/73",
+ "act_title": "Wet informatie-uitwisseling bovengrondse en ondergrondse netten en netwerken",
+ "provision": "wet/2018/73#art:1",
+ "quoted_words": "richtlijn nr. 2014/61/EU: richtlijn nr. 2014/61/EU van het Europees Parlement en de Raad van de Europese Unie van 15 mei 2014 inzake maatregelen ter verlaging van kosten van de aanleg van elektronischecommunicatienetwerken met hoge snelheid (PbEU 2014 L 155).",
+ "reason": "cites richtlijn nr. 2014/61/EU, which is repealed since 2026-05-12 (replaced by CELEX 32024R1309)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040728",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nwfk165",
+ "proof_ids": []
+}

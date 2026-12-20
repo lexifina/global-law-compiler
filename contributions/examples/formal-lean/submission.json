@@ -1,0 +1,15 @@
+{
+ "schema": "glc-contribution/1",
+ "type": "formal",
+ "title": "Example: gaps between bands of amounts",
+ "contributor": {"credit_as": "anonymous"},
+ "licence": "CC0-1.0",
+ "system": "lean",
+ "files": ["BandGap.lean"],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "depends": "core",
+ "statement": "For whole-number bands [lo1, hi1] and [lo2, hi2]: if lo2 > hi1 + 1, the amount hi1 + 1 is in neither band; and if the two bands cover every amount from lo1 to hi2, then lo2 <= hi1 + 1.",
+ "declarations": ["Contrib.BandGap.gap_witness", "Contrib.BandGap.cover_needs_meeting"],
+ "reuse": "Any rule that sets a rate, fee or duty by bands of an amount, age or period, in any country: it gives the smallest amount a gap leaves out.",
+ "claims_defect": false
+}

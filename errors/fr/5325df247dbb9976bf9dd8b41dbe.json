@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5325df247dbb9976bf9dd8b41dbe",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1969/arrete-1969-11-20-339673",
+ "act_title": "Arrêté du 20 novembre 1969 relatif aux rétroviseurs des véhicules",
+ "provision": "textes/arrete/1969/arrete-1969-11-20-339673#art:14",
+ "quoted_words": "Le ou les rétroviseurs des véhicules agricoles automoteurs doivent être conformes aux dispositions techniques de la directive 74/346/CEE modifiée 98/40/CE.",
+ "reason": "cites directive 74/346/CEE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0059)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2ay2cb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2d6b30268ced8d28459e7213ecb",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/vag_2016",
+ "act_title": "Gesetz über die Beaufsichtigung der Versicherungsunternehmen",
+ "provision": "bund/gesetze/vag_2016#par:7",
+ "quoted_words": "23. Mutterunternehmen: ein Mutterunternehmen im Sinne des Artikels 1 der Richtlinie 83/349/EWG; für die Zwecke der Aufsicht nach den §§ 245 bis 287 gilt als Mutterunternehmen auch jedes Unternehmen, das nach Ansicht der Aufsichtsbehörden einen beherrschenden Einfluss tatsächlich ausübt.",
+ "reason": "cites Richtlinie 83/349/EWG, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez5s118",
+ "proof_ids": []
+}

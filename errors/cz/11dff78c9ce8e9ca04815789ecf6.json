@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11dff78c9ce8e9ca04815789ecf6",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2023/243",
+ "act_title": "Vyhláška o provedení některých ustanovení zákona o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech",
+ "provision": "sb/2023/243#par:1",
+ "quoted_words": "b) požadavky na způsob vedení a uchovávání záznamů podle čl. 6 nařízení Evropského parlamentu a Rady (EU) č. 517/2014<sup>2</sup>),",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2023/243",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dz6q461",
+ "proof_ids": []
+}

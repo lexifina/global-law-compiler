@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "274355660610c2dfe4caccd0f139",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:2",
+ "quoted_words": "- 7) nowych substancjach - oznacza to nowe substancje w rozumieniu art. 3 pkt 10 rozporządzenia (WE) nr 1005/2009;",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrhff7",
+ "proof_ids": []
+}

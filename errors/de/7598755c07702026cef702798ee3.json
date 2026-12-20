@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7598755c07702026cef702798ee3",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/emog",
+ "act_title": "Gesetz zur Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge",
+ "provision": "bund/gesetze/emog#par:1",
+ "quoted_words": "otorisierten Individualverkehrs zu fördern. Satz 1 gilt auch für ein elektrisch betriebenes Fahrzeug der Klasse N2 im Sinne des Anhangs II Teil A der Richtlinie 2007/46/EG, soweit es im Inland mit der Fahrerlaubnis der Klasse B geführt werden darf.",
+ "reason": "cites Richtlinie 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f21q4ac",
+ "proof_ids": []
+}

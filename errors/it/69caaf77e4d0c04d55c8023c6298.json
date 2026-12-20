@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69caaf77e4d0c04d55c8023c6298",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1948/879",
+ "act_title": "Dichiarazione formale dei fini della Confraternita del SS.mo Nome di Gesu', in Locarno di Varallo (Vercelli).",
+ "provision": "normativa/dpr/1948/879#art:1",
+ "quoted_words": "Decreto del Presidente della Repubblica 19 febbraio 1948, col quale, sulla proposta del Ministro per l'interno, viene provveduto alla dichiarazione formale dei fini della Confraternita dei SS.mo Nome di Gesu', in Locarno di Varallo Vercelli).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ce8kree",
+ "proof_ids": []
+}

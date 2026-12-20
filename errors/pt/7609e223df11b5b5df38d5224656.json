@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7609e223df11b5b5df38d5224656",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1991/152",
+ "act_title": "Portaria n.º 152/91",
+ "provision": "legislacao/portaria/1991/152#text",
+ "quoted_words": "inscrição, através de carta registada com aviso de recepção, convocará para a inscrição o candidato seguinte na lista ordenada, até esgotar as vagas ou ou candidatos.\n3 - Os candidatos a que se refere a parte final do n.º 2 terão um prazo improrrogável de três dias úteis após a recepção da notifica",
+ "reason": "'ou ou': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/152-1991-487165",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

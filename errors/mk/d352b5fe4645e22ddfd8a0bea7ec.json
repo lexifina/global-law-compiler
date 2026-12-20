@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d352b5fe4645e22ddfd8a0bea7ec",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2020/sv225-53773",
+ "act_title": "Правилник за урбанистичко планирање",
+ "provision": "pravilnik/2020/sv225-53773#art:53",
+ "quoted_words": "3. партери на некатегоризирани интегрирани улици, пешачки улици и патеки,",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=53773",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k2yd710",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d522de299ede37d3",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

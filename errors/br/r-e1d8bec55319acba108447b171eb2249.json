@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:e1d8bec55319acba108447b171eb2249",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/8.077",
+ "act_title": "DECRETO Nº 8.077",
+ "provision": "acts/decreto/2019/8.077#art:3~2",
+ "quoted_words": "31 de junho de 2014",
+ "reason": "invalid date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/43331feb-22a3-4600-970a-307326a3240d/resource/9e96a5f8-73bd-4d54-8ae5-9d7a28d5103c/download/cigadados_publicacoes_2019_04_05.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006jv5cc1",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_383e48670995e9de",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

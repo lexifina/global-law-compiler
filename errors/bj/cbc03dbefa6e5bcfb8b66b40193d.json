@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cbc03dbefa6e5bcfb8b66b40193d",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2011/2011-737-chargeant-monsieur-lambert-koty-ministre-des",
+ "act_title": "Décret n° 2011-737 du 8 novembre 2011 Chargeant Monsieur Lambert KOTY, Ministre des Travaux Publics et des Transports, de l’intérim de Monsieur Blaise Onésiphore AHANHANZO-GLELE, Ministre de l’Environnement, de l'Habitat et de I'Urbanisme du dimanche 09 au vendredi 30 octobre 2011",
+ "provision": "decrets/2011/2011-737-chargeant-monsieur-lambert-koty-ministre-des#pre",
+ "quoted_words": "nnspotts, de l'intétim de Monsieut Blaise Onésiphore AHÂNHANZO-GLELE, Ministre de l'Envitonnement, de l'Habitat et de I'Urbanisme dtr dimanchc 09 arr vendredi 30 octobre 2011.\nLE PRESIDENT DE LA REPUBLIQUE CHEF DE L'ETAT CHEF DU GOUVERNEMENT, VU la Loi 90-032 du 11 décembre 1990 potant Constitution",
+ "reason": "'vendredi 30 octobre 2011': 2011-10-30 is not a vendredi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2011-737/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005s13rca",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d2382c4817e01d19",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

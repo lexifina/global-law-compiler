@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:30da6b956e083f9d30de0d541d7da432",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2023/92475cb0-4fcf-42f1-95d6-161208febc68",
+ "act_title": "DP N07 57 DENFERT ROCHEREAU",
+ "provision": "acts/arrete/2023/92475cb0-4fcf-42f1-95d6-161208febc68#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://data.saintefoylagrande.fr/OpenData/2_Urbanisme/2023/dp_n07_favorable_avec_prescriptions_tampon_20230502100547852890.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2f9b26",
+ "proof_ids": []
+}

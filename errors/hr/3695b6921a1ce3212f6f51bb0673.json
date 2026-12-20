@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3695b6921a1ce3212f6f51bb0673",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2007/1958",
+ "act_title": "Zakon o biocidnim pripravcima",
+ "provision": "zakon/2007/1958#art:16",
+ "quoted_words": "Rješenjem iz stavka 2. ovoga ovoga članka odobrava se stavljanje na tržište biocidnoga pripravka na temelju potpunoga, odnosno skraćenog postupka. Pri donošenju rješenja uzima se u obzir mišljenje Povjerenstva iz članka 22. ovoga Zakona.",
+ "reason": "'ovoga ovoga': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/63/1958",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rpefq87",
+ "proof_ids": []
+}

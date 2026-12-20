@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cd4d9fd9f9ed69e96a8ee0bbbfe40d03",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/29177_PLU_20241108",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Plouarzel",
+ "provision": "acts/reglement/2024/29177_PLU_20241108#doc:2/title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_29177/039f14b08f2c94b0022dd5945bf16500/29177_reglement_20241009.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vj1748",
+ "proof_ids": []
+}

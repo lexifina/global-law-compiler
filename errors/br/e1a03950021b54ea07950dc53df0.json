@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1a03950021b54ea07950dc53df0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/receita-federal/instrucoes-normativas/2002/instrucao-normativa-srf-168-de-2002",
+ "act_title": "Instrução Normativa SRF nº 168, de 18 de junho de 2002",
+ "provision": "reguladores/receita-federal/instrucoes-normativas/2002/instrucao-normativa-srf-168-de-2002#art:2",
+ "quoted_words": "§ 4º No curso das fiscalizações aduaneiras, eventuais falhas ou omissões existentes no laudo poderão ser sanadas pelo beneficiário, mediante apresentação de documentação complementar ou ou comprobatória.",
+ "reason": "'ou ou': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009tdze79",
+ "proof_ids": []
+}

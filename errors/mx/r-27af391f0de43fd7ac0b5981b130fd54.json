@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:27af391f0de43fd7ac0b5981b130fd54",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2008/2008-10-27-p6961",
+ "act_title": "Acuerdo relativo a la revocación del acuerdo autorizado por el H. Ayuntamiento de Querétaro de fecha 11 de septiembre de 2007, mediante el cual se aprobó la donación de un predio ubicado en la esquina que forman las Calles Amado Nervo y Ejido en la zona conocida como Alcanfores, Delegación Municipal Centro Histórico, con superficie de 781.64 m2, a favor de la “Asociación Cultural para Protección Animal”, A.C., así como la asignación de uso de suelo para destinarlo como equipamiento institucional y espacio abierto, a fin de habilitarlo con servicios recreativos y áreas verdes.",
+ "provision": "acts/acuerdo/2008/2008-10-27-p6961#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2008/20081056-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05fqv5eb2",
+ "proof_ids": []
+}

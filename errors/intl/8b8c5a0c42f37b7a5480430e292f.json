@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b8c5a0c42f37b7a5480430e292f",
+ "country": "intl",
+ "kind": "Repeated word",
+ "act": "UK/Netherlands: Agreement relating to the Exploitation of the Sillimanite Field [TS No.4/2018], Cm. 9679",
+ "act_title": "UK/Netherlands: Agreement relating to the Exploitation of the Sillimanite Field [TS No.4/2018], Cm. 9679",
+ "provision": "Art 3(10)",
+ "quoted_words": "Nothing in this Agreement shall be interpreted as prejudicing or restricting the the exercise of jurisdiction by the courts of either Party",
+ "reason": "Doubled article 'the the' across a line break in the official Treaty Series PDF; parallel para (9) reads 'restricting the application'.",
+ "official_url": "https://assets.publishing.service.gov.uk/media/5b5f1d3ee5274a3fd704bad8/TS_4.2018_UK_Netherlands_Sillimanite.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "treaty",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a4963d724f4ccc8a300344640dfa0a73",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/28347_PLU_20191211",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Lubin-de-la-Haye",
+ "provision": "acts/reglement/2019/28347_PLU_20191211#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_28347/e411b3946682e1f3cae796bc35cf6978/28347_reglement_20191211.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k208w3f",
+ "proof_ids": []
+}

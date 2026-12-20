@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "84e362cc3402e3d167906a585161",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2013/03/10068",
+ "act_title": "تنظيم ترخيص برامج الدكتوراه في مؤسسات التعليم العالي الخاص",
+ "provision": "المراسيم/2013/03/10068#art:1",
+ "quoted_words": "11 . الاختصاص الرديف: حقل متفرّع من الحقل المعرفيّ للبرنامج الأساسي الذي يؤدي الى الشهادة (على سبيل المثال لا الحصر: يعتبر رديفا لاختصاص هندسة الكهرباء إختصاصات الاتصالات والإلكترونيك والمعلوماتية...",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=234773&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h485eb3",
+ "proof_ids": []
+}

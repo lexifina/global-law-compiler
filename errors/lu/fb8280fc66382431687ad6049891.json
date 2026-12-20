@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb8280fc66382431687ad6049891",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/2010/2010-05-14-n1",
+ "act_title": "Règlement ministériel du 14 mai 2010 portant publication de l'arrêté ministériel belge du 18 mars 2010 relatif au régime général d'accise.",
+ "provision": "acts/rmin/2010/2010-05-14-n1#art:11",
+ "quoted_words": "consommation constituée des exemplaires 6 et 8 du formulaire du document administratif unique conforme au modèle de l’annexe 31 et de l’annexe 33 du règlement (CEE) n° 2454/93 de la Commission du 2 juillet 1993 fixant certaines dispositions d’application du règlement (CEE) n° 2913/92 du Conseil du",
+ "reason": "cites règlement (CEE) n° 2454/93, which is repealed since 2016-04-30 (replaced by CELEX 32008R1192, 32013R1099, 32016R0481)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/2010/05/14/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzkhra3",
+ "proof_ids": []
+}

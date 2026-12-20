@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:dfe77c6eb2f25acbccf59bdad712",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-2293",
+ "act_title": "Real Decreto 126/2015, de 27 de febrero, por el que se aprueba la norma general relativa a la información alimentaria de los alimentos que se presenten sin envasar para la venta al consumidor final y a las colectividades, de los envasados en los lugares de venta a petición del comprador, y de los envasados por los titulares del comercio al por menor.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-2293#pre",
+ "quoted_words": "(UE) n.º 1333/2008",
+ "reason": "1333/2008: 191/191 European mentions use EC, consistent with 2008 numbering. Held title: REGULATION (EC) No 1333/2008 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-2293",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht4tyb6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "684f94b7ae721f9d4530d4046e4d",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2016/BOE-A-2016-3652",
+ "act_title": "Real Decreto 153/2016, de 15 de abril, sobre declaraciones obligatorias a efectuar por los fabricantes de leche líquida envasada de vaca.",
+ "provision": "estatal/real-decreto/2016/BOE-A-2016-3652#art:2",
+ "quoted_words": "c) Sistema de Información de Fabricantes de Leche Líquida Envasada de Vaca sistema unificado que recoge la información de las declaraciones obligatorias de de los fabricantes de leche líquida envasada de vaca, y que estará integrado a través de su correspondiente módulo en INFOLAC.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-3652",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htcqd2d",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a829af50d147700c867006a1cfa2",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2026/2396",
+ "act_title": "Uchwała nr XXVI/203/2026 Rady Gminy Wiśniowa z dnia 29 maja 2026 r. w sprawie uchwalenia Regulaminu dostarczania wody i odprowadzania ścieków na terenie Gminy Wiśniowa",
+ "provision": "acts/uchwala/2026/2396#par:8",
+ "quoted_words": "3) dane techniczne charakteryzujące przedmiot odbioru (rodzaj przyłącza : wodociągowe, kanalizacyjne,",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://edziennik.rzeszow.uw.gov.pl/GetActPdf.ashx?year=2026&book=0&position=2396",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01wypsa7c",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_86784da05e91365a",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

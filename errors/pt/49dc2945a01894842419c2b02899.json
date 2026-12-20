@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "49dc2945a01894842419c2b02899",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1988/4-1988",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1988/4-1988#parecer",
+ "quoted_words": "Na sequência do proposto, V. Exª determinou que fosse emitido emitido parecer que cumpre, pois, prestar.",
+ "reason": "'emitido emitido': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/8045",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmfnbd3",
+ "proof_ids": []
+}

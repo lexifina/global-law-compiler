@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfc267e9380155eb87429ecbe16b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1961/155",
+ "act_title": "Norme sul trattamento economico e normativo del personale dipendente da imprese esercenti il commercio all'ingrosso di prodotti farmaceutici e specialita' medicinali.",
+ "provision": "normativa/dpr/1961/155#ccnl:17/luglio:1951/personale-dipendente-da-aziende:di/art:63",
+ "quoted_words": "Durante i primi tre giorni di malattia (periodo di carenza, la retribuzione e' a completo carico del datore di lavoro, nella misura dell'intera retribuzione globale giornaliera di fatto percepita normalmente dal lavoratore.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cccnn7f",
+ "proof_ids": []
+}

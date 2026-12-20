@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a2766a8c1d23b053f62816f656d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1328",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese olearie, dei grassi, saponi ed affini.",
+ "provision": "normativa/dpr/1960/1328#ccnl:7/ottobre:1958/art:37-2",
+ "quoted_words": "c) per l'anzianita' maturatasi dal 1 gennaio 1945 in poi, la indennita' verra' liquidata nella misura di 30/30 (trenta trentesimi) (della retribuzione mensile per ogni anno di servizio.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cd34v21",
+ "proof_ids": []
+}

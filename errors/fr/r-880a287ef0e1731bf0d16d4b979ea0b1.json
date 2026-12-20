@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:880a287ef0e1731bf0d16d4b979ea0b1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/08162_PLU_20200619",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fagnon",
+ "provision": "acts/reglement/2020/08162_PLU_20200619#title:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_08162/fb5836b551df793087a05d00493dcb1f/08162_reglement_20200619.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029my7mc5",
+ "proof_ids": []
+}

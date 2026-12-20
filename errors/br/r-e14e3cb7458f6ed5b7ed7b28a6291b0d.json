@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e14e3cb7458f6ed5b7ed7b28a6291b0d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/2741",
+ "act_title": "DECRETO 2741 - REPUBLICADO POR INCORREÇÃO",
+ "provision": "acts/decreto/2019/2741#art:159",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/43331feb-22a3-4600-970a-307326a3240d/resource/7b9f7fd1-346b-4910-8000-48da6a76c71f/download/cigadados_publicacoes_2019_04_18.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007v8crdc",
+ "proof_ids": []
+}

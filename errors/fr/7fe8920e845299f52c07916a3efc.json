@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7fe8920e845299f52c07916a3efc",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-27",
+ "quoted_words": "droits existant de l'agriculteur, ainsi que les modalités d'établissement de la valeur de ces droits au paiement conformément au 8 de l'article 30 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013.\n\nEn cas d'insuffisance des ressources de la réserve, des stabilis",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7ax502",
+ "proof_ids": []
+}

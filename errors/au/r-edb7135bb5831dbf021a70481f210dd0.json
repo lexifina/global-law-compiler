@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:edb7135bb5831dbf021a70481f210dd0",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2025/F2025L01506",
+ "act_title": "Variation to Licence Area Plan – Perth Radio – 2025 (No. 1)",
+ "provision": "acts/instrument/2025/F2025L01506#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2025L01506',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:003624d8a",
+ "proof_ids": []
+}

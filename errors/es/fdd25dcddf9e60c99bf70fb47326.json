@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fdd25dcddf9e60c99bf70fb47326",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1997-018",
+ "act_title": "Ley 18/1997, de 21 de noviembre, de ejercicio de profesiones tituladas y de colegios y consejos profesionales.",
+ "provision": "ley-1997-018#art:16",
+ "quoted_words": "b) Multa comprendida entre 500.001 y 5.000.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2014-10-28",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-539",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hg7z785",
+ "proof_ids": []
+}

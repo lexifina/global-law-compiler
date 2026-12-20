@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "418051fe884259dca98c92c41b3e",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2013/1009",
+ "act_title": "Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 13 sierpnia 2013 r. w sprawie sposobu i trybu rozliczania i dokumentowania kosztów związanych z zapewnieniem służb żeglugi powietrznej za loty zwolnione z opłat nawigacyjnych",
+ "provision": "rozporzadzenie/2013/1009#par:2",
+ "quoted_words": "- 11) rozporządzeniu nr 391/2013 - rozumie się przez to rozporządzenie wykonawcze Komisji (UE) nr 391/2013 z dnia 3 maja 2013 r. ustanawiające wspólny system opłat za korzystanie ze służb żeglugi powietrznej (Dz. Urz. UE L 128 z 09.05.2013, str. 31);",
+ "reason": "cites rozporządzenie wykonawcze Komisji (UE) nr 391/2013, which is repealed since 2019-12-31 (replaced by CELEX 32019R0317)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2013/1009",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkkdxdd",
+ "proof_ids": []
+}

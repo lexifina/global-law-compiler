@@ -1,0 +1,33 @@
+--- a/compiler/tests/glcv/baseline.py
++++ b/compiler/tests/glcv/baseline.py
+@@ -258,8 +258,28 @@
+
+
+ def spot(man, sm, n=30):
+-    nodes = sorted(((i, r.get("shard"), x.get("node_key")) for i, rows in sm.items for r in rows
+-                    for x in (sm.tree(r)[0].tree_nodes[r.get("tree_id")] if sm.tree(r)[2] else [])), key=str)
++    # Draw over tree/node identities, not source-map bindings. Keep one
++    # stable representative per shard/tree before enumerating nodes (an
++    # acquisition can point to the same large tree thousands of times).
++    # This changes the spot population only, never the binding checks.
++    refs = {}
++    for i, rows in sm.items:
++        for r in rows:
++            ref = r.get("shard"), r.get("tree_id")
++            if ref not in refs or str(i) < str(refs[ref][0]):
++                refs[ref] = i, r
++    population = {}
++    for (s, tid), (i, r) in refs.items():
++        ix, _, root = sm.tree(r)
++        if not root:
++            continue
++        for x in ix.tree_nodes[tid]:
++            k = x.get("node_key")
++            place = tid, k
++            ticket = i, s, k
++            if place not in population or str(ticket) < str(population[place]):
++                population[place] = ticket
++    nodes = sorted(population.values(), key=str)
+     out = []
+     for i, s, k in random.Random(man["seed"]).sample(nodes, min(n, len(nodes))):
+         x = sm.ix[s].by_key[k]

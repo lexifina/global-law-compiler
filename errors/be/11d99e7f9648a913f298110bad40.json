@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11d99e7f9648a913f298110bad40",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/french-community/2002/2002029246",
+ "act_title": "27 mars 2002. - Décret portant création de l'Entreprise publique des Technologies nouvelles de l'Information et de la Communication de la Communauté française (ETNIC).",
+ "provision": "decret/french-community/2002/2002029246#art:12",
+ "quoted_words": "s des membres de son personnel délocalisé au sein des services fonctionnels de la Communauté française. § 3. L'Administrateur/Administratrice générale) représente l'Entreprise publique.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2002029246.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004qpzs51",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "98186e5b7ffeacaee8981d00141f",
+ "country": "lr",
+ "kind": "Numbers and dates",
+ "act": "acts/2022/whistle-blower-act",
+ "act_title": "Whistle Blower Act",
+ "provision": "acts/2022/whistle-blower-act#sec:19",
+ "quoted_words": "law and order engrossed today, Thursday, July 21, 2021",
+ "reason": "'Thursday, July 21, 2021': 2021-07-21 is not a Thursday",
+ "official_url": "https://www.lacc.gov.lr/sites/default/files/documents/WHISTLE-BLOWER-ACT-of-2022.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01hj8mza3",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_2a3dfcac2fb51f35",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

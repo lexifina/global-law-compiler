@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ec8c67750b3da8e6f63aab8c8852",
+ "country": "de",
+ "kind": "Wrong references",
+ "act": "acts/gesetz/SAIG",
+ "act_title": "Saarländisches Architekten- und Ingenieurkammergesetz (SAIG)",
+ "provision": "acts/gesetz/SAIG#pre",
+ "quoted_words": "2005/36/EU",
+ "reason": "2005/36: 58/58 European mentions use EC, consistent with 2005 numbering. Held title: Directive 2005/36/EC of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00er9amfe",
+ "proof_ids": []
+}

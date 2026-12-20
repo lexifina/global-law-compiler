@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d43c70ba5d70dbc295ea320ca9ce",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/12/arrete-2023-12-14-567339",
+ "act_title": "Arrêté du 14 décembre 2023 autorisant au titre de l'année 2024 l'ouverture d'un examen professionnel pour l'accès au corps de secrétaire administratif de classe normale relevant des ministres chargés des affaires sociales",
+ "provision": "2023/12/arrete-2023-12-14-567339#text",
+ "quoted_words": "Ce dossier devra être adressé par la voie électronique au plus tard le mardi 9 octobre 2024 à minuit, en format PDF, daté et signé, aux adresses suivantes : [email address removed] et [email address removed].",
+ "reason": "'mardi 9 octobre 2024': 2024-10-09 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mf8c2e6",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_0751b3ae47f8324d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

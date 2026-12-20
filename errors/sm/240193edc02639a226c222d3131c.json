@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "240193edc02639a226c222d3131c",
+ "country": "sm",
+ "kind": "Punctuation",
+ "act": "leggi/2004/79-norme-sul-rilascio-del-passaporto-ordinario",
+ "act_title": "Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande",
+ "provision": "leggi/2004/79-norme-sul-rilascio-del-passaporto-ordinario#art:4",
+ "quoted_words": "sostitutiva, ai sensi della Legge 21 ottobre 1988 n. 105 (Norme sulla documentazione",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:021wjpdda",
+ "proof_ids": []
+}

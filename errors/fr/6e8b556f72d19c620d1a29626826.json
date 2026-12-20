@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6e8b556f72d19c620d1a29626826",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1998/01/arrete-1997-12-15-373450",
+ "act_title": "Arrêté du 15 décembre 1997 autorisant au titre de l'année 1998 l'ouverture d'un concours externe commun de recrutement de secrétaires d'administration scolaire et universitaire pour l'académie de Paris et de secrétaires administratifs d'administration centrale au ministère de l'éducation nationale, de la recherche et de la technologie",
+ "provision": "1998/01/arrete-1997-12-15-373450#text",
+ "quoted_words": "- soit confiée aux services postaux en temps utile pour que l'enveloppe soit oblitérée au plus tard du jeudi 27 février 1998, à minuit, le cachet de la poste faisant foi.",
+ "reason": "'jeudi 27 février 1998': 1998-02-27 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k62htf4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7918eba91df76672",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

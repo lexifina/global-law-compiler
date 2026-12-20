@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "04a20e0809faf036580ae2a22dd8",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2015/ured7162",
+ "act_title": "Uredba o navzkrižni skladnosti",
+ "provision": "acts/uredba/2015/ured7162#art:1",
+ "quoted_words": "3.      Uredbe (EU) št. 1307/2013 Evropskega parlamenta in Sveta z dne 17. december 2013 o pravilih za neposredna plačila kmetom na podlagi shem podpore v okviru skupne kmetijske politike ter razveljavitvi Uredbe Sveta (ES) št. 637/2008 in Uredbe Sveta (ES) št. 73/2009 (UL L št. 347 z dne 20. 12. 20",
+ "reason": "cites Uredbe (EU) št. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED7162",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021kbkm3e",
+ "proof_ids": []
+}

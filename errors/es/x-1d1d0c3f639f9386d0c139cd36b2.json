@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:1d1d0c3f639f9386d0c139cd36b2",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-8647",
+ "act_title": "Real Decreto 739/2015, de 31 de julio, sobre declaraciones obligatorias en el sector vitivinícola.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-8647#ania",
+ "quoted_words": "(CE) 1308/2013",
+ "reason": "1308/2013: 520/522 European mentions use EU, consistent with 2013 numbering. Held title: Regulation (EU) No 1308/2013 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8647",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htadgb0",
+ "proof_ids": []
+}

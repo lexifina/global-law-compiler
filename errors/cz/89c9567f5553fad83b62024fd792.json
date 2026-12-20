@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "89c9567f5553fad83b62024fd792",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/obec-chlumcany/2022/2",
+ "act_title": "Požární řád obce",
+ "provision": "local/plzensky/obec-chlumcany/2022/2#art:9",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany podle výpisu z požárního poplachového plánu Plzeňského kraje kraje je uveden v příloze č. 1 vyhlášky.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPROGYR37LDK6N4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00ea5prb5",
+ "proof_ids": []
+}

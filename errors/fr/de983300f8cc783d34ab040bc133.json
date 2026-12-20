@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de983300f8cc783d34ab040bc133",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618538",
+ "act_title": "Arrêté du 20 avril 1995 relatif à l'homologation communautaire en ce qui concerne l'avertisseur acoustique des véhicules à moteur à deux ou trois roues et son installation sur les véhicules",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618538#art:3",
+ "quoted_words": "Le laboratoire de l'Union technique de l'automobile, du motocycle et du cycle (U.T.A.C.), autodrome de Linas-Montlhéry, 91310 Linas-Monthléry, est chargé des essais permettant le contrôle des prescriptions de la directive 93/30/CEE susvisée.",
+ "reason": "cites directive 93/30/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kg972cf",
+ "proof_ids": []
+}

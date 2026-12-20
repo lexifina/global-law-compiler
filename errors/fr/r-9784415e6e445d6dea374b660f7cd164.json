@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9784415e6e445d6dea374b660f7cd164",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/33554_PLU_20250602",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Yvrac",
+ "provision": "acts/reglement/2025/33554_PLU_20250602#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33554/175bbfe172d4d5b3efa5edf4f005fc3b/33554_reglement_20250602.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6tb1a8",
+ "proof_ids": []
+}

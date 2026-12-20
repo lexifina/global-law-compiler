@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da8cae4b09ddd5e4401624851716",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2006/124-BWBR0020008",
+ "act_title": "Subsidieregeling emissieverminderende voorzieningen voor voertuigen",
+ "provision": "ministeriele-regeling/2006/124-BWBR0020008#art:1-1",
+ "quoted_words": "e. richtlijn 2007/46/EG: richtlijn 2007/46/EG van het Europees Parlement en de Raad van de Europese Unie van 5 september 2007 tot vaststelling van een kader voor de goedkeuring van motorvoertuigen en aanhangwagens daarvan en van systemen, onderdelen en technische eenheden die voor dergelijke voertui",
+ "reason": "cites richtlijn 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020008",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsnw8b0",
+ "proof_ids": []
+}

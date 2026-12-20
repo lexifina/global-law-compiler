@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c451ce1b911ad939e9e75aeea1b",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/963",
+ "act_title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "provision": "ustawa/2004/963#art:8j",
+ "quoted_words": "- 5) art. 9 rozporządzenia Rady (WE) nr 427/2003 z dnia 3 marca 2003 r. w sprawie mechanizmu tymczasowych środków ochronnych przy przywozie określonych towarów pochodzących z Chińskiej Republiki Ludowej i zmieniającego rozporządzenie (WE) nr 519/94 w sprawie wspólnych reguł przywozu z niektórych pań",
+ "reason": "cites rozporządzenia Rady (WE) nr 427/2003, which is repealed since 2015-06-08 (replaced by CELEX 32009R0625, 32015R0755)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbxwd8",
+ "proof_ids": []
+}

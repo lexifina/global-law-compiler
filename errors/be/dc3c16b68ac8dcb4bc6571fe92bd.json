@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc3c16b68ac8dcb4bc6571fe92bd",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/interieur/2005/2005000163",
+ "act_title": "7 avril 2005. - Arrêté royal fixant les règles particulières de calcul et de répartition des dotations communales au sein d'une zone de police pluricommunale.",
+ "provision": "arrete/interieur/2005/2005000163#art:6",
+ "quoted_words": "al par superficie bâtie en ha * le pourcentage d'habitations de faible confort / le nombre total d'habitations * le revenu net imposable moyen en 1000 BEF / 1000 habitants * la variable dichotomique pour Bruxelles (= 1 pour Bruxelles et 0 pour l'ensemble des autres communes) * la variable dichotomiq",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2005-04-20",
+ "official_url": "https://etaamb.openjustice.be/fr/2005000163.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004tj8c54",
+ "proof_ids": []
+}

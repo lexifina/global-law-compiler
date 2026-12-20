@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aadef9cbce51aa6b203b559d17ea",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1993/arrete-1993-12-07-060345",
+ "act_title": "Arrêté du 7 décembre 1993 portant création d'une licence pour la pêche des crustacés dans les eaux sous souveraineté ou juridiction française",
+ "provision": "textes/arrete/1993/arrete-1993-12-07-060345#art:4",
+ "quoted_words": "Chaque titulaire de la licence est tenu de déclarer ses captures aux autorités concernées et de fournir les informations minimales pertinentes lorsque la détention d'un permis de pêche spécial est obligatoire pour la pêche de certains crustacés au sens du règlement (CE) n° 1627/94 susvisé.",
+ "reason": "cites règlement (CE) n° 1627/94, which is repealed since 2011-05-06 (replaced by CELEX 32009R1224)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njx3y32",
+ "proof_ids": []
+}

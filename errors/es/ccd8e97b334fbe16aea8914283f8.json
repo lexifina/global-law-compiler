@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ccd8e97b334fbe16aea8914283f8",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2003/BOE-A-2003-3129",
+ "act_title": "Real Decreto 177/2003, de 14 de febrero, por el que se regulan las organizaciones de operadores del sector oleícola.",
+ "provision": "estatal/real-decreto/2003/BOE-A-2003-3129#art:2",
+ "quoted_words": "el caso de entidades asociativas con sección de almazara, el 50 por 100 del volumen de negocios a que se refiere el apartado 2.c) del artículo 2 del Reglamento (CE) número 1334/2002, se entenderá referido al de la citada sección, siempre que ésta disponga de autonomía de gestión, así como patrimoni",
+ "reason": "cites Reglamento (CE) número 1334/2002, which is repealed since 2005-12-26 (replaced by CELEX 32005R2080)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-3129",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqbtyfd",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f3f31576255c8dbb473c0ad2cb89afdf",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/92063_PLU_20260324",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rueil-Malmaison",
+ "provision": "acts/reglement/2026/92063_PLU_20260324#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_92063/719bfe03bd4bfed3a9b4250fdf581d66/92063_reglement_20260324.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1fst78",
+ "proof_ids": []
+}

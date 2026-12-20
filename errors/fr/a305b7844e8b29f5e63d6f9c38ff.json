@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a305b7844e8b29f5e63d6f9c38ff",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r583-1",
+ "quoted_words": "– des appareillages des lampes tels que définis au 5 de l'article 2 du règlement 245/2009/CE ;",
+ "reason": "cites règlement 245/2009/CE, which is repealed since 2021-08-31 (replaced by CELEX 32019R2020)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n64cte5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca762d5e1e2711baa20e3c41993a",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1994/488-locksmiths-licensing",
+ "act_title": "Locksmiths (Licensing) Act, 1994 (Act 488)",
+ "provision": "acts/1994/488-locksmiths-licensing#sec:9",
+ "quoted_words": "(d) transfers a licence granted under this Act, commits an offence and is liable on conviction to a fine not exceeding ¢500,000 or imprisonment for a term not exceeding one year or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1994-12-22",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2106",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv3sa5e",
+ "proof_ids": []
+}

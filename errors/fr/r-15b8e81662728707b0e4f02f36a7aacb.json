@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:15b8e81662728707b0e4f02f36a7aacb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/72253_PLU_20190130",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Roëzé-sur-Sarthe",
+ "provision": "acts/reglement/2019/72253_PLU_20190130#art:1~13",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_72253/59209f759112d20f69257d30b2a5fd42/72253_reglement_20190130.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1dnj25",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9f5fb833c704451c32d4e19feee",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/2013/eisenbahn-befoerderungs-und-fahrgastrechtegesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/2013/eisenbahn-befoerderungs-und-fahrgastrechtegesetz#par:2",
+ "quoted_words": "- 5. Art. 21 bis 23 (Anspruch auf Beförderung, Information von Personen mit Behinderungen und Personen mit eingeschränkter Mobilität sowie Hilfeleistung an Bahnhöfen und im Zug,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gz78b7",
+ "proof_ids": []
+}

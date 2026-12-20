@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6eee03eb9229a782139681fb4698",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/enacom-resolucion-2018-r80639",
+ "act_title": "Resolución 1431 -E ENACOM/18",
+ "provision": "acts/resolucion/2018/enacom-resolucion-2018-r80639#text",
+ "quoted_words": "Que por todo lo expuesto, corresponde rechazar el recurso de reconsideración opuesto por por TELECOM ARGENTINA",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2018/res1431.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027ph778",
+ "proof_ids": []
+}

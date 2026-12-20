@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9cdb5e45ad24777246138c68198a",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2019/520/520-271-revocation-d-un-sous-officier-de-la-force-de",
+ "act_title": "",
+ "provision": "ordonnances/2019/520/520-271-revocation-d-un-sous-officier-de-la-force-de#art:1-4",
+ "quoted_words": "- Lundi 05 février 2019 : Commémoration de la Charte de l’Unité Nationale.",
+ "reason": "'Lundi 05 février 2019': 2019-02-05 is not a Lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005nn8g0a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_18f3611abca1bce8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

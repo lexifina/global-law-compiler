@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "815c19abc47bdef76f3bbcca9ecd",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2019/13-108",
+ "act_title": "Правилник о стандардима и поступку за акредитацију студијских програма",
+ "provision": "pravilnik/2019/13-108#art:16",
+ "quoted_words": "в. Мастер струковне студије имају најмање 120 ЕСПБ бодова када је претходно оставарен обим првог стпена струковних студија студија од најмање 180 ЕСПБ бодова.",
+ "reason": "'студија студија': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b037d39d-8677-4745-bd0f-73bbee002d93",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020p0m7c5",
+ "proof_ids": []
+}

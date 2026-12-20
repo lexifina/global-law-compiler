@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "37f3e4e0d1b1c41421da8b1e1b6a",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/mobilite-transports/2020/2020042496",
+ "act_title": "26 JUIN 2020. - Arrêté royal relatif à l'introduction de plusieurs mesures de sécurité pour la pêche",
+ "provision": "arrete/mobilite-transports/2020/2020042496#art:7",
+ "quoted_words": "Dans l'article 152, alinéa 1er, du même arrêté, modifié par l'arrêté royal du 29 février 2009, la phrase \" Ce journal doit être numéroté et paraphé par l'agent chargé du contrôle de la navigation désigné à cet effet \" est abrogée.",
+ "reason": "'29 février 2009': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020042496&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004h8yc7d",
+ "proof_ids": [
+  "pf-1402003c310f#date_2009_2_29",
+  "pf-7460665ea9f2#cal_3ebe909471bb670d",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

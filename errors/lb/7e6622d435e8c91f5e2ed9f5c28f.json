@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e6622d435e8c91f5e2ed9f5c28f",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2006/11/18088",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة الداخلية والبلديات لعام 2006 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2006/11/18088#art:1",
+ "quoted_words": "فصل 11 ـ محافظة البقاع. الوظيفة 116 ـ إدارة شؤون المناطق. البند 16 ـ نفقات مختلفة. الفقرة 1 ـ أحكام قضائية ومصالحات. النبذة 1 ـ أحكام قضائية ومصالحات (قرار مجلس شورى الدولة رقم 182/2005 ـ 2006 تاريخ 17/1/2006 /5.000.000/ل.ل. خمسة ملايين ليرة لبنانية فقط لا غير.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=215421&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2h8n19",
+ "proof_ids": []
+}

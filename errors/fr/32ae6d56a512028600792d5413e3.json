@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "32ae6d56a512028600792d5413e3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2018/12/arrete-2018-11-24-789974",
+ "act_title": "Arrêté du 24 novembre 2018 portant ouverture de l'examen professionnel d'attaché principal territorial - session 2019 (avancement de grade) organisé par le centre de gestion de Martinique",
+ "provision": "2018/12/arrete-2018-11-24-789974#text",
+ "quoted_words": "Soit postés avant minuit au plus tard à la date de clôture des inscriptions, le vendredi 1er mars 2017 (le cachet de la poste faisant foi).",
+ "reason": "'vendredi 1er mars 2017': 2017-03-01 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m1kjh38",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9b761f3b27cdebe4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

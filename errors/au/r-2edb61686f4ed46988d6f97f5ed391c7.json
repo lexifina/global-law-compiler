@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2edb61686f4ed46988d6f97f5ed391c7",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2006/F2006L03254",
+ "act_title": "Vehicle Standard (Australian Design Rule 51/00 – Filament Lamps) 2006",
+ "provision": "acts/instrument/2006/F2006L03254#ann:9~2",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006L03254',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00357yz74",
+ "proof_ids": []
+}

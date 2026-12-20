@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61e662cd7669ae36b1d9f16d9488",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2004/1-004r0196",
+ "act_title": "Contenimento dei consumi energetici negli edifici attraverso la contabilizzazione del calore.",
+ "provision": "acts/legge-regionale/2004/1-004r0196#art:2",
+ "quoted_words": "d eventuali successivi interventi sui medesimi, si osservano i criteri contenuti nella deliberazione della giunta regionale 8 novembre 2002, n. 11030 (Approvazione dello schema di convenzione tra la Regione Lombardia e l'Enea per l'accertamento dell'idoneita' tecnica degli operatori incaricati ai co",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/05/22/004R0196/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bjay9c5",
+ "proof_ids": []
+}

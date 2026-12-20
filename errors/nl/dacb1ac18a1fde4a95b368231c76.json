@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dacb1ac18a1fde4a95b368231c76",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2014/210",
+ "act_title": "Besluit houders van dieren",
+ "provision": "amvb/2014/210#art:3-24",
+ "quoted_words": "3. Bij ministeriële regeling kan worden bepaald dat het andere personen dan dierenartsen is toegestaan transponders als bedoeld in verordening (EU) nr. 576/2013 te implanteren. In dat geval worden bij ministeriële regeling regels gesteld over de minimumkwalificaties van die andere personen.",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035217",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvkmc95",
+ "proof_ids": []
+}

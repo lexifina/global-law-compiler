@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db19b7e5979aa68bc5aed8801da8",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2002/227",
+ "act_title": "Lov om tjenester i informationssamfundet, herunder visse aspekter af elektronisk handel",
+ "provision": "lov/2002/227#par:5",
+ "quoted_words": "4) Visse forsikringer i henhold til artikel 30 og afsnit IV i direktiv 92/49/EØF (det tredje skadeforsikringsdirektiv), afsnit IV i direktiv 92/96/EØF (det tredje livsforsikringsdirektiv), artikel 7 og 8 i direktiv 88/357/EØF (det andet skadeforsikringsdirektiv) og artikel 4 i direktiv 90/619/EØF (d",
+ "reason": "cites direktiv 92/49/EØF, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2002/227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fcpqzf1",
+ "proof_ids": []
+}

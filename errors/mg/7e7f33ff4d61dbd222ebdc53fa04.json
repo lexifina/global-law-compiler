@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7e7f33ff4d61dbd222ebdc53fa04",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2013/9896-2013-portant-ouverture-d-un-concours-direct-et",
+ "act_title": "Arrêté n° 9896/2013 du 6 mai 2013 portant ouverture d'un concours direct et professionnel pour le recrutement de 40 Comptables du Trésor",
+ "provision": "arretes/2013/9896-2013-portant-ouverture-d-un-concours-direct-et#art:5",
+ "quoted_words": "La date limite de dépôt des dossiers est fixée au Vendredi 29 Juillet 2013, le cachet de la poste faisant foi.",
+ "reason": "'Vendredi 29 Juillet 2013': 2013-07-29 is not a Vendredi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=9896/2013#id=42141",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jz219a3",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_5f933121d4cc0cb2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

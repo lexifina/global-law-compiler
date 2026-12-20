@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:65f3cfd03545e9012119f71f9bd12fd0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/31584_PLU_20190319",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Villemur-sur-Tarn",
+ "provision": "acts/reglement/2019/31584_PLU_20190319#doc:2/title:4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31584/86fcdfed522085ea4bac02d52e1f9382/31584_reglement_20190319.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6sf042",
+ "proof_ids": []
+}

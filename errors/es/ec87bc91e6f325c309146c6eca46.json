@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec87bc91e6f325c309146c6eca46",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2006/BOE-A-2006-22961",
+ "act_title": "Real Decreto 1634/2006, de 29 de diciembre, por el que se establece la tarifa eléctrica a partir de 1 de enero de 2007.",
+ "provision": "estatal/real-decreto/2006/BOE-A-2006-22961#art:6",
+ "quoted_words": "1. Con objeto de poder dar cumplimiento a la información que requiere la Directiva 90/377/CEE sobre transparencia de precios aplicables a los consumidores industriales de gas y electricidad, las empresas distribuidoras de energía, así como los comercializadores o productores remitirán a la Dirección",
+ "reason": "cites Directiva 90/377/CEE, which is repealed since 2008-11-26 (replaced by CELEX 32008L0092)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-22961",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqvhne4",
+ "proof_ids": []
+}

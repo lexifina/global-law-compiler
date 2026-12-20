@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:88639e19b34b771b40440c53c77fb17e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/2B033_PLU_20250522",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bastia",
+ "provision": "acts/reglement/2025/2B033_PLU_20250522#doc:4/art:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_2B033/28d01d88cfd3a0c05742214e28536907/2B033_reglement_20250522.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv77h11",
+ "proof_ids": []
+}

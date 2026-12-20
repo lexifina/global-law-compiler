@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dae1b23dbbe26713e5a401a3d157",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-postes-et-des-communications-electroniques",
+ "act_title": "Code des postes et des communications électroniques",
+ "provision": "codes/code-des-postes-et-des-communications-electroniques#art:l34-10",
+ "quoted_words": "Les obligations imposées aux opérateurs par le règlement (UE) n° 531/2012 du Parlement européen et du Conseil du 13 juin 2012 concernant l'itinérance sur les réseaux publics de communications mobiles à l'intérieur de l'Union, modifié par le règlement (UE) 2015/2120 du Parlement européen et du Consei",
+ "reason": "cites règlement (UE) n° 531/2012, which is repealed since 2022-06-30 (replaced by CELEX 32022R0612)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mb9yzc4",
+ "proof_ids": []
+}

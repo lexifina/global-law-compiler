@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "714b02d32609a0e6f185ea8340ea",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/zoning-regulation/2024/hinesburg-2024-12-04",
+ "act_title": "Zoning Regulations",
+ "provision": "acts/zoning-regulation/2024/hinesburg-2024-12-04#sec:1.1",
+ "quoted_words": "For the Purpose of this Regulation, the Town of Hinesburg is hereby divided into the fourteen",
+ "reason": "'fourteen\n       (15)': the words say 14, the figures 15",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Hinesburg_Adopted_BaseZoning_December_2024.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274rnqb6",
+ "proof_ids": []
+}

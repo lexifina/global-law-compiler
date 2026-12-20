@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2964163295d9585fcf9c3d8db74",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-foral-1998-007",
+ "act_title": "Ley Foral 7/1998, de 1 de junio, reguladora del Transporte Público Urbano por Carretera.",
+ "provision": "ley-foral-1998-007#art:27",
+ "quoted_words": "1. Las infracciones leves se sancionarán con multa de hasta 46.000 pesetas; las graves, con multa de 46.001 a 230.000 pesetas, y las muy graves, con multa de 230.001 a 460.000 pesetas. La cuantía de la sanción que se imponga, dentro de los límites establecidos en el párrafo anterior, se graduará de",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2005-07-16",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-21616",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00herxc00",
+ "proof_ids": []
+}

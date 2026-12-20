@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a911fafd3d4f198a60b3d16748b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2021/236",
+ "act_title": "Besluit energie-audit",
+ "provision": "amvb/2021/236#art:5",
+ "quoted_words": "a. een bij ministeriële regeling aangewezen energiebeheerssysteem als bedoeld in artikel 2, onder 11, van richtlijn 2012/27/EU of een milieubeheersysteem;",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0045194",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx8vv59",
+ "proof_ids": []
+}

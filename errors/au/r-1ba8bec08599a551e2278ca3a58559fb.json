@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1ba8bec08599a551e2278ca3a58559fb",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "australian-securities-and-investments-commission-act-2001",
+ "act_title": "Australian Securities and Investments Commission Act 2001",
+ "provision": "australian-securities-and-investments-commission-act-2001#sec:5",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://www.legislation.gov.au/C2004A00819/latest/versions",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00372cr40",
+ "proof_ids": []
+}

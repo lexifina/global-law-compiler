@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f08d25a4dd2131e3a91067471b90",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "sb/2016/186",
+ "act_title": "Zákon o hazardních hrách",
+ "provision": "sb/2016/186#par:129",
+ "quoted_words": "(5) K projednání přestupku podle § 122 odst. 1 písm. c) je příslušný správní orgán nejblíže nadřízený správnímu orgánu, k jehož činnosti se povinnost mlčenlivosti podle podle tohoto zákona vztahuje. Nelze-li určit příslušnost, je příslušný celní úřad.",
+ "reason": "'podle podle': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2016/186",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dyj6nd3",
+ "proof_ids": []
+}

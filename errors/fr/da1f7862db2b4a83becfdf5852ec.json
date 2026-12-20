@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da1f7862db2b4a83becfdf5852ec",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-05-02-634452",
+ "act_title": "Arrêté du 2 mai 2003 relatif à la réception et à la réglementation technique des véhicules à moteur à deux ou trois roues et des quadricycles à moteur et de leurs systèmes et équipements.",
+ "provision": "textes/arrete/2003/arrete-2003-05-02-634452#art:1",
+ "quoted_words": "Etat membre certifie qu'un type de véhicule, un système, une entité technique ou un composant satisfait aussi bien aux prescriptions techniques de la directive 2002/24/CE modifiée par la directive 2013/60/UE modifiée par la directive 2005/30/ CE ou des directives particulières qu'aux vérifications d",
+ "reason": "cites directive 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n84ha31",
+ "proof_ids": []
+}

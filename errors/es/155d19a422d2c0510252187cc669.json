@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "155d19a422d2c0510252187cc669",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17835",
+ "act_title": "Real Decreto 1613/2011, de 14 de noviembre, por el que se desarrolla la Ley 13/2011, de 27 de mayo, regulación del juego, en lo relativo a los requisitos técnicos de las actividades de juego.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17835#art:9",
+ "quoted_words": "efectos de las homologaciones, certificaciones o documentación deberá haber sido notificada, si así procediera, a la Comisión Europea, con base en la Directiva 98/34/CE, por la que se establece el procedimiento de información en materia de normas y reglamentaciones técnicas.",
+ "reason": "cites Directiva 98/34/CE, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17835",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs22m1d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08d607e1e25904f6b15a2471cb7c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/hoorn/regeling/undated/regeling-2026-CVDR723688",
+ "act_title": "Gemeenschappelijke Regeling Afvalbeheer Westfriesland 2020",
+ "provision": "acts/hoorn/regeling/undated/regeling-2026-CVDR723688#art:2",
+ "quoted_words": "Afvalstoffen: alle stoffen, preparaten of andere producten die behoren tot de categorieën die zijn genoemd in bijlage I bij richtlijn nr. 75/442/EEG van de Raad van de Europese Gemeenschappen van 15 juli 1975 betreffende afvalstoffen, waarvan de houder zich ontdoet, voornemens is zich te ontdoen, of",
+ "reason": "cites richtlijn nr. 75/442/EEG, which is repealed since 2006-05-16 (replaced by CELEX 32006L0012)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR723688/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01naqf057",
+ "proof_ids": []
+}

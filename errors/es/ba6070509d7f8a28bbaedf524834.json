@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba6070509d7f8a28bbaedf524834",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-5438",
+ "act_title": "Real Decreto 340/2014, de 9 de mayo, por el que se establecen disposiciones en relación con la asistencia a los controles oficiales en establecimientos de producción de carne fresca de aves de corral y lagomorfos.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-5438#art:5",
+ "quoted_words": "a) Cumplimiento durante al menos los últimos doce meses de las buenas prácticas de higiene señaladas en apartado 4 del articulo 4 del Reglamento (CE) n.º 854/2004 del Parlamento Europeo y del Consejo, de 29 de abril de 2004, y correcta y eficaz implantación de procedimientos basados en el sistema de",
+ "reason": "cites Reglamento (CE) n.º 854/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-5438",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsscyd0",
+ "proof_ids": []
+}

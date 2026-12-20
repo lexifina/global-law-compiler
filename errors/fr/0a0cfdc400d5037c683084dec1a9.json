@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0a0cfdc400d5037c683084dec1a9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/07/arrete-2010-06-30-451214",
+ "act_title": "Arrêté du 30 juin 2010 portant ouverture de l'examen d'accès au diplôme national de thanatopracteur",
+ "provision": "2010/07/arrete-2010-06-30-451214#text",
+ "quoted_words": "L'épreuve écrite d'admissibilité aura lieu à partir du jeudi 5 octobre 2010, à Paris.",
+ "reason": "'jeudi 5 octobre 2010': 2010-10-05 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kj07r66",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_70ebb65be5f411ab",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

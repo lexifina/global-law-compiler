@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bcc796fba37a7668c3b543231016",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-7540",
+ "act_title": "Real Decreto 506/2013, de 28 de junio, sobre productos fertilizantes.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-7540#art:30",
+ "quoted_words": "4. Para los «abonos CE» los métodos de toma de muestras y de análisis serán los indicados en el anexo IV del Reglamento (CE) n.º 2003/2003, del Parlamento Europeo y del Consejo, de 13 de octubre de 2003. Para los demás productos fertilizantes, serán los indicados en el anexo VI de este real decreto.",
+ "reason": "cites Reglamento (CE) n.º 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-7540",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsjce61",
+ "proof_ids": []
+}

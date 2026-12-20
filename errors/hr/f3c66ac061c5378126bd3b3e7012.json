@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3c66ac061c5378126bd3b3e7012",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2006/2930",
+ "act_title": "Pravilnik o mjerama za suzbijanje i kontrolu influence ptica",
+ "provision": "pravilnik/2006/2930#ann",
+ "quoted_words": "(b) jaja moraju moraju biti prevožena u;",
+ "reason": "'moraju moraju': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2006/131/2930",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rnyr787",
+ "proof_ids": []
+}

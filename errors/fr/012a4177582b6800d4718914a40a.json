@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "012a4177582b6800d4718914a40a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/07/arrete-2009-07-20-880676",
+ "act_title": "Arrêté du 20 juillet 2009 fixant le calendrier scolaire des années 2010-2011, 2011-2012 et 2012-2013",
+ "provision": "2009/07/arrete-2009-07-20-880676#art:6",
+ "quoted_words": "Mardi 23 avril 2012",
+ "reason": "'Mardi 23 avril 2012': 2012-04-23 is not a Mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m10vs02",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_0924a7b8e520e7a2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

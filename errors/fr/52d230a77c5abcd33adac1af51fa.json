@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "52d230a77c5abcd33adac1af51fa",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-10-28-113096",
+ "act_title": "Arrêté du 28 octobre 2026 portant organisation du scrutin pour le renouvellement du Conseil national des astronomes et physiciens",
+ "provision": "textes/arrete/2026/arrete-2026-10-28-113096#ann:i",
+ "quoted_words": "Samedi 31 décembre 2026 |",
+ "reason": "'Samedi 31 décembre 2026': 2026-12-31 is not a Samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n4fwy61",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f3f6a60cdbd9b6aa",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

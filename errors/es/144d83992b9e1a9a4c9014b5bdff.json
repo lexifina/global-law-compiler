@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "144d83992b9e1a9a4c9014b5bdff",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/2001/003",
+ "act_title": "Ley 3/2001, de 4 de abril, de prevención, asistencia y reinserción social en materia de drogodependencias.",
+ "provision": "ley/2001/003#art:43",
+ "quoted_words": "Grado mínimo: Hasta 100.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2014-07-16",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-9342",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0n5eb2",
+ "proof_ids": []
+}

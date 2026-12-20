@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "049fbc85a0cd7dc5be327f49ea2c",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "acts/act/undated",
+ "act_title": "",
+ "provision": "acts/act/undated#ec-texto-unificado-legislacion-secundaria-medio-am-ca:24c",
+ "quoted_words": "1. Nombres completos del interesado, número de cédula de de identidad o pasaporte, nacionalidad,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00gefj383",
+ "proof_ids": []
+}

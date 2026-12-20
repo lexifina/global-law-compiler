@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5858be4e88f41ae319b2ca076e8b6d85",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1885/1885-05-28-n1",
+ "act_title": "Règlement du 28 mai 1885 sur la vaine pâture dans la commune de Manternach.",
+ "provision": "acts/rc/1885/1885-05-28-n1#text",
+ "quoted_words": "samedi,\n25 janvier 1886",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1885/05/28/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hrpzv13",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_eecc4ad0ed77cc02",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

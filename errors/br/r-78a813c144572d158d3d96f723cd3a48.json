@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:78a813c144572d158d3d96f723cd3a48",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/133",
+ "act_title": "DECRETO Nº 133, DE 28 DE DEZEMBRO DE 2023",
+ "provision": "acts/decreto/2023/133#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/52c443d6-c520-4283-b446-4ab02107915f/resource/c4d23363-b5d6-49ff-a5a5-ef970bfc89a9/download/cigadados_publicacoes_2023_12_28_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006yk4db9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "901460a0dede67592e186d0f23ab",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1991-006",
+ "act_title": "Ley 6/1991, de 19 de abril, de Archivos y del Patrimonio Documental de Castilla y León.",
+ "provision": "ley-1991-006#art:56",
+ "quoted_words": "b) En los demás casos, las infracciones leves se sancionarán con multa de hasta 500.000 pesetas; las graves, con multa de hasta 5.000.000 de pesetas, y las muy graves, con multa de hasta 100.000.000 de pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2017-07-07",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-14132",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4czj15",
+ "proof_ids": []
+}

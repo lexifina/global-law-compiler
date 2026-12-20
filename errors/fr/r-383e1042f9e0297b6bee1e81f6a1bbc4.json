@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:383e1042f9e0297b6bee1e81f6a1bbc4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/78478_PLU_20181116",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Paray-Douaville",
+ "provision": "acts/reglement/2018/78478_PLU_20181116#chap:1~12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78478/9fc28f1b6a9c154059a47f131db05e08/78478_reglement_20181116.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6bqm9f",
+ "proof_ids": []
+}

@@ -1,0 +1,190 @@
+Bill lint report
+================
+Bill:          Sněmovní tisk 376/0, kterým se mění zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, a zákon č. 111/1994 Sb., o silniční dopravě, ve znění pozdějších předpisů
+Official text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392 (sent to members 2026-11-26)
+Law:           czechia-law at commit ef2c0b671d4b; record to 2026-11-13; shallow clone: latest texts, no history checks
+Date:          the law in force on 2026-12-17
+Scope:         all (levels: constitution, acts, secondary, regional, local); international: yes; courts: no
+Read:          17 of 17 amendment instructions understood; 14 of them match the text we hold; 4 articles
+Findings:      0 errors, 16 leads, 0 notes
+
+An error is a fault the texts themselves show. A lead is for a person to look at: a clash with higher law is
+always a lead until a court or parliament decides. A note is context.
+
+AMENDMENT
+---------
+
+[1] LEAD  targetTextNotFound
+    The words the instruction replaces ('§ 283 odst. 5') are not in the unit it names on 2026-12-17. This may not be the bill's fault: other bills not yet law in our record change § 88 too (print 7, 111, 207, 213); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 1: V § 88 odst. 2 písm. c) se text „§ 283 odst. 5“ nahrazuje textem „§ 283 odst. 6“.
+    Provision: § 88 odst. 2 písm. c) 40/2009 Sb.
+    Words:     § 283 odst. 5
+    Law text:  c) dvě třetiny uloženého nebo podle rozhodnutí prezidenta České republiky zmírněného trestu odnětí svobody, jde-li o pachatele odsouzeného za trestný čin vraždy (§ 140), zabití podle § 141 odst. 2, těžkého ublížení na zdraví podle § 145 odst. 3, mučení a jiného nelidského a krutého zacházení podle…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[2] LEAD  renumberMissing
+    The bill renumbers odst 4, 5, 6, but § 283 does not have 6 on 2026-12-17 (it has 1, 2, 3, 4, 5). This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 13: V § 283 se za odstavec 3 vkládá nový odstavec 4, který zní: „(4) Odnětím svobody na tři léta až deset let nebo propadnutím majetku bude pachatel potrestán, spáchá-li čin uvedený v odstavci 1 nebo 2 jako člen organizované skupiny.“. Dosavadní odstavce 4 až 6 se označují jako odstavce 5 až 7.
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[3] LEAD  targetTextNotFound
+    The words the instruction replaces ('§ 283 odst. 4, 5') are not in the unit it names on 2026-12-17. This may not be the bill's fault: other bills not yet law in our record change § 73a too (print 207); the bill lists amending acts of 141/1961 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. II bod 1: V § 73a odst. 1 se text „§ 283 odst. 4, 5“ nahrazuje textem „§ 283 odst. 5, 6“.
+    Provision: § 73a odst. 1 141/1961 Sb.
+    Words:     § 283 odst. 4, 5
+    Law text:  (1) Je-li dán důvod vazby uvedený v § 67 písm. a) nebo c), může orgán rozhodující o vazbě ponechat obviněného na svobodě nebo ho propustit na svobodu též tehdy, jestliže přijme složenou peněžitou záruku, jejíž výši určil. Je-li však obviněný stíhán pro trestný čin vraždy (§ 140 trestního zákoníku),…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+REFERENCES
+----------
+
+[4] LEAD  staleReference
+    This provision cites odstavec 4 of § 283 (40/2009 Sb.), which the bill renumbered as 5 (Čl. I bod 13) without changing this reference; after the bill it would point to a different unit or to nothing. This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 13
+    Provision: § 73a odst. 1 141/1961 Sb.
+    Words:     § 283 odst. 3, 4 trestního zákoníku
+    Law text:  (1) Je-li dán důvod vazby uvedený v § 67 písm. a) nebo c), může orgán rozhodující o vazbě ponechat obviněného na svobodě nebo ho propustit na svobodu též tehdy, jestliže přijme složenou peněžitou záruku, jejíž výši určil. Je-li však obviněný stíhán pro trestný čin vraždy (§ 140 trestního zákoníku),…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[5] LEAD  staleReference
+    This provision cites odstavec 4 of § 283 (40/2009 Sb.), which the bill renumbered as 5 (Čl. I bod 13) without changing this reference; after the bill it would point to a different unit or to nothing. This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 13
+    Provision: § 88 odst. 2 písm. c) 40/2009 Sb.
+    Words:     § 283 odst. 4
+    Law text:  c) dvě třetiny uloženého nebo podle rozhodnutí prezidenta České republiky zmírněného trestu odnětí svobody, jde-li o pachatele odsouzeného za trestný čin vraždy (§ 140), zabití podle § 141 odst. 2, těžkého ublížení na zdraví podle § 145 odst. 3, mučení a jiného nelidského a krutého zacházení podle…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+COLLISIONS
+----------
+
+[6] LEAD  pendingBillSameUnit
+    Print 2025/7 (pending: 1. čtení (last step 2025-12-17)) also changes § 88 (Čl. XI bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=265064
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[7] LEAD  pendingBillSameUnit
+    Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=267623
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[8] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[9] LEAD  pendingBillSameUnit
+    Print 2025/213 (pending: 3. čtení (last step 2026-12-04)) also changes § 88 (Čl. XI bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271314
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[10] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 283 (Čl. I bod 10, Čl. I bod 11, Čl. I bod 9). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 12, Čl. I bod 13
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[11] LEAD  pendingBillSameUnit
+    Print 2025/216 (pending: Garanční výbor (last step 2026-12-01)) also changes § 283 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 12, Čl. I bod 13
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271414
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[12] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 73a (Čl. II bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. II bod 1
+    Provision: § 73a 141/1961 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[13] LEAD  pendingBillSameUnit
+    Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88a (Čl. II bod 3). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. II bod 2
+    Provision: § 88a 141/1961 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=267623
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+TERMS
+-----
+
+[14] LEAD  termDefinedElsewhere
+    The bill uses 'motorové vozidlo'. The amended act does not define it; 361/2000 Sb. § 2 písm. g) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.
+    Bill:      Čl. I bod 3: Za § 103 se vkládá nový § 103a, který včetně nadpisu zní: „§ 103a Zabrání motorového vozidla (1) Soud může uložit zabrání motorového vozidla, které pachatel jako řidič užil ke spáchání úmyslného trestného činu nebo takového činu jinak trestného v souvislosti s provozem na pozemních komunikacích, po…
+    Provision: § 103a 40/2009 Sb.
+    Words:     motorové vozidlo
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[15] LEAD  termDefinedElsewhere
+    The bill uses 'zastavit vozidlo'. The amended act does not define it; 361/2000 Sb. § 2 písm. p) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.
+    Bill:      Čl. I bod 7: Za § 273 se vkládá nový § 273a, který včetně nadpisu zní: „§ 273a Ohrožení v silničním provozu (1) Kdo řídí na pozemní komunikaci motorové vozidlo zvlášť bezohledným způsobem, zejména a) vytlačuje vozidlo jiného účastníka provozu na pozemních komunikacích z jeho jízdní dráhy, nebo b) prudkým nebo n…
+    Provision: § 273a 40/2009 Sb.
+    Words:     zastavení vozidla
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[16] LEAD  termDefinedElsewhere
+    The bill uses 'účastník provozu na pozemních komunikacích'. The amended act does not define it; 361/2000 Sb. § 2 písm. a) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.
+    Bill:      Čl. I bod 7: Za § 273 se vkládá nový § 273a, který včetně nadpisu zní: „§ 273a Ohrožení v silničním provozu (1) Kdo řídí na pozemní komunikaci motorové vozidlo zvlášť bezohledným způsobem, zejména a) vytlačuje vozidlo jiného účastníka provozu na pozemních komunikacích z jeho jízdní dráhy, nebo b) prudkým nebo n…
+    Provision: § 273a 40/2009 Sb.
+    Words:     účastníka provozu na pozemních komunikacích
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+INSTRUCTIONS
+------------
+- Čl. I bod 1 (sb/2009/40.md): replace; mismatch: targetTextNotFound
+- Čl. I bod 2 (sb/2009/40.md): after; matches the text
+- Čl. I bod 3 (sb/2009/40.md): unit_insert; matches the text
+- Čl. I bod 4 (sb/2009/40.md): append; matches the text
+- Čl. I bod 5 (sb/2009/40.md): replace; matches the text
+- Čl. I bod 6 (sb/2009/40.md): after; matches the text
+- Čl. I bod 7 (sb/2009/40.md): unit_insert; matches the text
+- Čl. I bod 8 (sb/2009/40.md): delete, after, append; matches the text
+- Čl. I bod 9 (sb/2009/40.md): delete; matches the text
+- Čl. I bod 10 (sb/2009/40.md): after; matches the text
+- Čl. I bod 11 (sb/2009/40.md): unit_append; matches the text
+- Čl. I bod 12 (sb/2009/40.md): unit_replace; matches the text
+- Čl. I bod 13 (sb/2009/40.md): renumber, unit_insert; mismatch: renumberMissing
+- Čl. II bod 1 (sb/1961/141.md): replace; mismatch: targetTextNotFound
+- Čl. II bod 2 (sb/1961/141.md): after; matches the text
+- Čl. II bod 3 (sb/1961/141.md): after; matches the text
+- Čl. III (sb/1994/111.md): after; matches the text
+
+NOT CHECKED
+-----------
+- Čl. I: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- Čl. II: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- Čl. III: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- detector module checks/modules/refs.py: not loaded: its data file refs_keys.json.gz is held separately
+- detector module checks/modules/cross.py: not loaded: its data file cross_pt.json.gz is held separately
+- court decisions: --without-courts
+- texts on another date than the record's latest: shallow clone: the record's latest text is used; fragments not yet in force are read from their '(účinnost od …)' marks
+
+NOTES
+-----
+- Pending bills: 152 bills of term 2025 are not law in our record; 152 of them have a main text we hold and were read.
+- Consequential references: 65725 held files of the chosen levels read, 213 contain a citation of an amended act (21.3 s).
+- 141/1961 Sb. transposes 35 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- 111/1994 Sb. transposes 24 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- 40/2009 Sb. transposes 55 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- Commencement: Čl. IV takes effect on 2028-01-01 (bill sent to members on 2026-11-26).
+- The record ends on 2026-11-13; law published after that day is not seen.
+
+Timing (seconds): slips 0.13, amendments 0.42, pending_bills 5.75, references 21.35, terms 9.75, higher_law 0.62, courts 0.0, total 38.04
+lint_bill 0.1.0; text and links from the official publishers; nothing here decides what the law is.

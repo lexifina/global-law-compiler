@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3a6afe287a5a6b9facb323c2214",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2002/592",
+ "act_title": "Luchthavenverkeerbesluit Schiphol",
+ "provision": "amvb/2002/592#art:4a-4",
+ "quoted_words": "eming van marginaal conforme vliegtuigen gerichte exploitatiebeperkingen moeten worden ingevoerd, gelden in plaats van de procedure van artikel 9 van Verordening (EEG) nr. 2408/92 van de Raad van 23 juli 1992 betreffende de toegang van communautaire luchtvaartmaatschappijen tot intracommunautaire lu",
+ "reason": "cites Verordening (EEG) nr. 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "https://wetten.overheid.nl/BWBR0014330",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns8h4a5",
+ "proof_ids": []
+}

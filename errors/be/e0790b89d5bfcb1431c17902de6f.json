@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0790b89d5bfcb1431c17902de6f",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1969/1969070907",
+ "act_title": "9 JUILLET 1969. - Loi modifiant et complétant la législation relative aux pensions de retraite et de survie des agents du secteur public.",
+ "provision": "loi/justel/1969/1969070907#art:29",
+ "quoted_words": "Le Roi peut majorer le montant de 65 000 francs prévu aux articles 21 et 24, notamment en vue de l'adapter à la hausse des rémunérations.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-07-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1969070907&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004c5r3c4",
+ "proof_ids": []
+}

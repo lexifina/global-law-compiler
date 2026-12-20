@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "95882d27738f24bc5c31e8769e10",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/french-community/2022/2022032970",
+ "act_title": "7 juillet 2022. - Arrêté ministériel approuvant le dossier de référence de l'unité d'enseignement intitulée \" Discrimination dans l'accès au logement \" (code 713908U32D1) classée dans le domaine des sciences juridiques de l'enseignement supérieur de promotion sociale de type court",
+ "provision": "arrete/french-community/2022/2022032970#art:1",
+ "quoted_words": "Le dossier de référence de l'unité d'enseignement intitulée « Discrimination dans l'accès au logement » (code 713908U32D1 est approuvé.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2022032970.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0055s70df",
+ "proof_ids": []
+}

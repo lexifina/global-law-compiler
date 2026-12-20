@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7da9036acade5629a88ad8520de55dad",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/66148_PLU_20241211",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Port-Vendres",
+ "provision": "acts/reglement/2024/66148_PLU_20241211#doc:4/art:7",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_66148/8bc5af513f180b03c5c2d64cd53a4da5/66148_reglement_20241211.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0x9af5",
+ "proof_ids": []
+}

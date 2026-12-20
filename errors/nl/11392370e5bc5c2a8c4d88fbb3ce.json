@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11392370e5bc5c2a8c4d88fbb3ce",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2015/160",
+ "act_title": "Implementatiewet buitengerechtelijke geschillenbeslechting consumenten",
+ "provision": "wet/2015/160#art:4",
+ "quoted_words": "e. neemt zowel binnenlandse als grensoverschrijdende geschillen in behandeling, met inbegrip van geschillen die vallen onder Verordening (EU) nr. 524/ 2013.",
+ "reason": "cites Verordening (EU) nr. 524/ 2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://wetten.overheid.nl/BWBR0036550",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nvtkf84",
+ "proof_ids": []
+}

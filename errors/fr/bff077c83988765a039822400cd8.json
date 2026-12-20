@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "bff077c83988765a039822400cd8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/11/arrete-2009-10-26-334478",
+ "act_title": "Arrêté du 26 octobre 2009 autorisant au titre de l'année 2010 l'ouverture et fixant la date des épreuves écrites des concours de recrutement des délégués au permis de conduire et à la sécurité routière",
+ "provision": "2009/11/arrete-2009-10-26-334478#text",
+ "quoted_words": "2. La date limite de dépôt des dossiers d'inscription est fixée au mercredi 31 décembre 2009.",
+ "reason": "'mercredi 31 décembre 2009': 2009-12-31 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqdet08",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_0048a293410d7fea",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "833ca947ffaa700fd46c055a9762",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2020/arrete-2020-03-13-780877",
+ "act_title": "Arrêté du 13 mars 2020 relatif aux conditions de transformation des véhicules à motorisation thermique en motorisation électrique à batterie ou à pile à combustible",
+ "provision": "textes/arrete/2020/arrete-2020-03-13-780877#art:2",
+ "quoted_words": "2° \" Type de véhicule \" : l'ensemble de véhicules tel que défini à l'article 3, paragraphe 17, de la directive 2007/46/CE susvisée, à l'article 3, paragraphe 32, du règlement UE 2018/858 susvisé ou à l'article 3, paragraphe 73, du règlement UE 168/2013 susvisé ;",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mf59y36",
+ "proof_ids": []
+}

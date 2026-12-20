@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b793eebb0f5cd7d8da4863b35a0e",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2017/08/11",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2017/08/11#jharkhand:548",
+ "quoted_words": "Jharkhand Gazette (Extraordinary), Thursday 3rd July, 2017",
+ "reason": "'Thursday 3rd July, 2017': 2017-07-03 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0159qfpa0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_7175339924432674",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

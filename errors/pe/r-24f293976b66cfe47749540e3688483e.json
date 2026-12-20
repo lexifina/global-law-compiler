@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:24f293976b66cfe47749540e3688483e",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2023/acuerdo-de-concejo-124-2023-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 124-2023-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2023/acuerdo-de-concejo-124-2023-c-cpp#art:21",
+ "quoted_words": "sábado 13 de noviembre de 2023",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/5447555/4864173-am124-2023.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqdt8c1",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_5d03e71edb4b23c8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

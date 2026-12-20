@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "543d5afa7c477d4fa4203fb81d3d",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "1993/07/arrete-1993-06-11-529300",
+ "act_title": "Arrêté du 11 juin 1993 portant modification du Catalogue officiel des espèces et variétés de plantes cultivées en France (semences potagères)",
+ "provision": "1993/07/arrete-1993-06-11-529300#art:7",
+ "quoted_words": "semences peuvent être soit certifiées en tant que « semences de base » ou « semences certifiées », soit contrôlées en tant que « semences standard » (rubrique a, les variétés de plantes potagères désignées ci-après :\n\nA la demande de l’obtenteur\n\nCarotte potagère : Molène (c).\n\nChou-fleur : Kopod (",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mv1184c",
+ "proof_ids": []
+}

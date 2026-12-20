@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "075c543acecd55ca7b8d683566a9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1360",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese saccarifere.",
+ "provision": "normativa/dpr/1960/1360#ccnl:16/settembre:1958/art:84",
+ "quoted_words": "Saranno mantenute al personale le condizioni speciali fin qui godute (alloggio, riscaldamento, luce e simili.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf6eza0",
+ "proof_ids": []
+}

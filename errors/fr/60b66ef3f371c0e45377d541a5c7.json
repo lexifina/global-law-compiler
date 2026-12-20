@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "60b66ef3f371c0e45377d541a5c7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-defense",
+ "act_title": "Code de la défense",
+ "provision": "codes/code-de-la-defense#art:r4122-49",
+ "quoted_words": "Les militaires placés en situation de détachement ou affectés dans l'un des emplois mentionnés par le décret n° 2017-547 du 13 avril 2017 relatif à la gestion des instruments financiers détenus par les fonctionnaires ou les agents occupant",
+ "reason": "cites textes/decret/2017/decret-2017-547, which is repealed since 2025-02-01",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n4k49e4",
+ "proof_ids": []
+}

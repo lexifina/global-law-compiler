@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24cb3345b7718c2ff4705ce58c1e4702",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/38133_PLU_20241220",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Coublevie",
+ "provision": "acts/reglement/2024/38133_PLU_20241220#title:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38133/9c764ad15773c6c54900ed630c8ea49a/38133_reglement_20241220.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mwyq7d",
+ "proof_ids": []
+}

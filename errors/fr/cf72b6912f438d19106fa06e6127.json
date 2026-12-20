@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cf72b6912f438d19106fa06e6127",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/05/arrete-2020-05-02-842208",
+ "act_title": "Arrêté du 2 mai 2020 portant levée de l'interdiction de circulation pour les véhicules effectuant des déménagements, les mercredi 20 mai, jeudi 21 mai, dimanche 30 mai et lundi 1er juin 2020 dans le cadre de la crise épidémique du coronavirus « Covid-19 »",
+ "provision": "2020/05/arrete-2020-05-02-842208#art:1",
+ "quoted_words": "aux articles 1er et 3 de l'arrêté du 2 mars 2015 susvisé sont levées du mercredi 20 mai 2020, 16 heures, jusqu'au jeudi 21 mai 2020, 24 heures, et du dimanche 30 mai 2020, 22 heures, jusqu'au lundi 1er juin 2020, 24 heures, pour les véhicules effectuant des déménagements.\n\nLe retour à vide de ces vé",
+ "reason": "'dimanche 30 mai 2020': 2020-05-30 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mr22ac8",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3219b3b540d7b882",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

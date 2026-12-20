@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "713d6a3e6219a8a53eeb80fcc560",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/novisad/2026/1-14-3",
+ "act_title": "Одлука о утврђивању Ценовника радова",
+ "provision": "local/novisad/2026/1-14-3#text",
+ "quoted_words": "13.77 Израда и уградња металне решетке, а према пројекту. Рам решетке израдити од угаоника, а испуну од флахова. Фиксни рам, носач извести од од угаоника и уградити. Решетку са носачем очистити, премазати минијумом и обојити бојом за метал, два пута Обрачун по кг решетке.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://skupstina.novisad.rs/wp-content/uploads/2026/01/Sl-1-2026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020j83fd7",
+ "proof_ids": []
+}

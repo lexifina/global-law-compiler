@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "49c74a025e96f11ddebbf3722372",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2012/2012-350-chargeant-monsieur-raphael-edou-ministre-de-la",
+ "act_title": "Décret n° 2012-350 du 2 octobre 2012 Chargeant Monsieur Raphaël EDOU, Ministre de la Décentralisation, de la Gouvernance Locale, de l'Administration et de I'Aménagement du Territoire de l'intérim de Madame Dorothée A. KINDE GAZARD, Ministre de la Santé pour compter du 22 Septembre 2012",
+ "provision": "decrets/2012/2012-350-chargeant-monsieur-raphael-edou-ministre-de-la#pre",
+ "quoted_words": "Article 1e' : Pour compter du Vendredi 22 Septembre 2012, Monsieur Raphaël EDOU, Ministre de la Décentralisation, de la Gouvernance Locale, de l'Administration et de l'Aménagement du Tenitoire est chargé de l'intérim de Madame Dorothée A. KINDE GAZARD, Ministre de la Santé pendant son absence.",
+ "reason": "'Vendredi 22 Septembre 2012': 2012-09-22 is not a Vendredi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2012-350/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005s2wz6c",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_477374b65f219e72",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

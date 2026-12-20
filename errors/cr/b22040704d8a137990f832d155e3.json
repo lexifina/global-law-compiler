@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b22040704d8a137990f832d155e3",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "reglamentos/ministerio-de-hacienda/2015/manual-de-valores-base-unitarios-por-tipologia-constructiva",
+ "act_title": "Reglamento (2015-03-23)",
+ "provision": "reglamentos/ministerio-de-hacienda/2015/manual-de-valores-base-unitarios-por-tipologia-constructiva#art:1",
+ "quoted_words": "Consignar el valor por metro metro, metro cuadrado, metro cúbico o unidad de nuevo contiene cada tipología.",
+ "reason": "'metro metro': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=79153&param2=99973&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dhc95dd",
+ "proof_ids": []
+}

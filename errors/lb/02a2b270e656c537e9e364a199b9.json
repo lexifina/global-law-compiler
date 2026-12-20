@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02a2b270e656c537e9e364a199b9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1999/12/1820",
+ "act_title": "نقل اعتماد من احتياطي الموازنة الى موازنة وزارة الداخلية قوى الامن الداخلي والسجون لعام 1999",
+ "provision": "المراسيم/1999/12/1820#art:1",
+ "quoted_words": "قوى الأمن الداخلي والسجون الوظيفة 133 ـ الشرطة والأمن الداخلي البند 16 ـ نفقات مختلفة الفقرة 9 ـ نفقات شتى النبذة 9 ـ نفقات شتى متنوعة /30000000/ل.ل. (فقط ثلاثون مليون ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=201316&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h106sc2",
+ "proof_ids": []
+}

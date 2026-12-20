@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa3f73276b01d127f0a88163eb49",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2021/457",
+ "act_title": "DECRETO Nº 457/2021, DE 13 DE MAIO DE 2021",
+ "provision": "acts/decreto/2021/457#art:1",
+ "quoted_words": "e) VERENITE RITTA, ocupante do cargo de Agente de Serviços Gerais, com efeitos retroativos a 29 de fevereiro de 2021;",
+ "reason": "'29 de fevereiro de 2021': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6d439f5d-bf33-43b3-8e6b-e4ffff92ea0d/resource/0630df90-ee83-4bb5-b6ee-51b93f4ba69b/download/cigadados_publicacoes_2021_05_18.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006tny17a",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:505d0d87cbb6b9329b5d993e446383c8",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1902/1902-06-08-n1",
+ "act_title": "Règlement du 8 juin 1902 sur le jubé de l'église d'Olingen",
+ "provision": "acts/rc/1902/1902-06-08-n1#art:3~2",
+ "quoted_words": "31 avril 1901",
+ "reason": "invalid date",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1902/06/08/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hs2vrda",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_7ad004ee4aeec8e6",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

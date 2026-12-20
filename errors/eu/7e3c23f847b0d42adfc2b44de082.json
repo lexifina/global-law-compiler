@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e3c23f847b0d42adfc2b44de082",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2013/231",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) No 231/2013",
+ "provision": "regulation/2013/231#art:96",
+ "quoted_words": "1. In order to comply with point (d) of Article 21(9)(of Directive 2011/61/EU the depositary shall set up a procedure to detect any situation where a consideration related to the operations involving the assets of the AIF or of the AIFM acting on behalf of the AIF is not remitted to the AIF within t",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0231",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3mj9ae",
+ "proof_ids": []
+}

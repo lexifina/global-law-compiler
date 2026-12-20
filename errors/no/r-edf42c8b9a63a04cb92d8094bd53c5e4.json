@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:edf42c8b9a63a04cb92d8094bd53c5e4",
+ "country": "no",
+ "kind": "Repeated word",
+ "act": "acts/forskrift/1997/ncc-21697",
+ "act_title": "Forskrift for kjeldesortering, oppsamling, innsamling, transport og gebyr for forbruksavfall, Bø, Hjartdal, Notodden og Sauherad kommunar, Telemark, er endra",
+ "provision": "acts/forskrift/1997/ncc-21697#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htwxwb9",
+ "proof_ids": []
+}

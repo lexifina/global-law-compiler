@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "767728d9f9a2eb047ef1e886012b",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1983/15030",
+ "act_title": "Decreto Ejecutivo 15030",
+ "provision": "decretos-ejecutivos/1983/15030#art:16",
+ "quoted_words": "materiales y útiles de oficina, previo a ser publicado en en Diario",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=17029&param2=18190&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d715j3d",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "f879859ec3d18fc55be026c342d5",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/communaute-flamande/2000/2000036001",
+ "act_title": "8 septembre 2000. - Arrêté du Gouvernement flamand octroyant une subvention à l'A.S.B.L. \"Jeugd en Stad\" dans le cadre du projet 2Track (TRADUCTION).",
+ "provision": "arrete/communaute-flamande/2000/2000036001#art:4",
+ "quoted_words": "000,-BEF, sont payés au plus tard le 15 janvier 2001 à la condition que \"Jeugd en Stad\" démontre à l'aide d'un rapport intermédiaire, au plus tard le 31 novembre 2000, que les activités envisagées ont été suffisamment effectuées en fonction de la période d'exécution écoulée. - le solde qui ne peut ê",
+ "reason": "'31 novembre 2000': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2000036001.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004nkz09d",
+ "proof_ids": [
+  "pf-1402003c310f#date_2000_11_31",
+  "pf-8b831bd403dd#cal_92932866eec5d4d4",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

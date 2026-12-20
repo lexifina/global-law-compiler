@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e11596cbd3211905170cecae3979",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2015/sv193-39279",
+ "act_title": "Закон за изменување и дополнување на Законот за водостопанство",
+ "provision": "zakon/2015/sv193-39279#art:2",
+ "quoted_words": "(8) Паричниот надоместок од ставот 7 на овој член сторителот е должен да го плати во рок од три дена од од денот кога му е определен со акт на надлежниот орган.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=39279",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k27bv5c",
+ "proof_ids": []
+}

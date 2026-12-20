@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a30c3c930daa338494a43d679978",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2018/73",
+ "act_title": "Wet informatie-uitwisseling bovengrondse en ondergrondse netten en netwerken",
+ "provision": "wet/2018/73#art:1",
+ "quoted_words": "coördinatie:coördinatie van civiele werken als bedoeld in artikel 5 van richtlijn nr. 2014/61/EU;",
+ "reason": "cites richtlijn nr. 2014/61/EU, which is repealed since 2026-05-12 (replaced by CELEX 32024R1309)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040728",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nwfk165",
+ "proof_ids": []
+}

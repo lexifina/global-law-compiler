@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:88a9f0eb2de34e1c72ce4e5198469394",
+ "country": "ir",
+ "kind": "Repeated word",
+ "act": "مقررات/1389/اساسنامه-مرکز-ساماندهی-ترجمه-و-نشر-معارف-اسلامی-و-علوم-انسانی-در-خارج-از-کشور",
+ "act_title": "اساسنامه مركز ساماندهي ترجمه و نشر معارف اسلامي و علوم انساني در خارج از كشور",
+ "provision": "مقررات/1389/اساسنامه-مرکز-ساماندهی-ترجمه-و-نشر-معارف-اسلامی-و-علوم-انسانی-در-خارج-از-کشور#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fa",
+ "provision_key": "p:01bacf3ca",
+ "proof_ids": []
+}

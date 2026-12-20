@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3905dd837c9640a342dcc24dc6bd",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/im/2014/12-2014-im-rendelet",
+ "act_title": "12/2014. (XII. 16.) IM rendelet",
+ "provision": "rendeletek/miniszteri/im/2014/12-2014-im-rendelet#art:7",
+ "quoted_words": "(2)[^3] Az okirati bizonyítékot és azt a tárgyi bizonyítási eszközt, amely erre alkalmas, a kártérítési ügy irataihoz irataihoz csatolni kell. Az egyéb tárgyi bizonyítási eszköz megőrzéséről a jogorvoslati jog elbírálásáig gondoskodni kell. Ha a tárgyi bizonyítási eszköz tárolása jelentős terhet jel",
+ "reason": "'irataihoz irataihoz': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2014-12-20-06",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00sq39c9e",
+ "proof_ids": []
+}

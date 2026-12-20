@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:7a95cce3989f163d361395a5d504",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/1989/1989-03-17-q082RG00000067",
+ "act_title": "添田町職員の勤務時間等に関する規則",
+ "provision": "acts/regulation/1989/1989-03-17-q082RG00000067#text",
+ "quoted_words": "午後10時から翌日の午後5時",
+ "reason": "Compare the clock labels for overnight work. Extended periods can be deliberate.",
+ "official_url": "https://www.town.soeda.fukuoka.jp/reiki/reiki_honbun/q082RG00000067.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dvdc5f9",
+ "proof_ids": []
+}

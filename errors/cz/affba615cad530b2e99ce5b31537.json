@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "affba615cad530b2e99ce5b31537",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/moravskoslezsky/obec-bohusov/2023/4",
+ "act_title": "Obecně závazná vyhláška obce Bohušov o stanovení obecního systému odpadového hospodaření",
+ "provision": "local/moravskoslezsky/obec-bohusov/2023/4#art:4",
+ "quoted_words": "2) Soustřeďování nebezpečných složek komunálního odpadu odpadu podléhá požadavkům stanoveným v čl. 3 odst. 4 a 5.",
+ "reason": "'odpadu odpadu': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPDL2FXA5YMFQQE",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5g7617",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "60c7cff5f416b8f546741ab747c5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2006/14",
+ "act_title": "L.R. 21 aprile 2006, n. 14: Legge finanziaria per l'anno 2006.",
+ "provision": "lr/2006/14#art:42",
+ "quoted_words": "Piemonte e non ancora utilizzate sulle precedenti assegnazioni dei limiti di impegno e delle successive annualità della legge 29 maggio 1982, n. 308 (Norme sul contenimento dei consumi energetici, lo sviluppo delle fonti rinnovabili di energia e l'esercizio di centrali elettriche alimentate con com",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2006;14",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhan0f1",
+ "proof_ids": []
+}

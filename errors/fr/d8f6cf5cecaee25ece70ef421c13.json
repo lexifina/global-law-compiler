@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d8f6cf5cecaee25ece70ef421c13",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-02-628338",
+ "act_title": "Arrêté du 2 juin 1999 relatif à la réception des véhicules automobiles et de leurs équipements en matière de contrôle des émissions polluantes.",
+ "provision": "textes/arrete/1999/arrete-1999-06-02-628338#art:10",
+ "quoted_words": "Les essais de type VI (limitation des émissions à l'échappement à basse température) définis au point 5.3.5 de l'annexe I de la directive 70/220/CEE, modifiée par la directive 2001/100/CE, s'appliquent à tous les véhicules équipés de moteurs à allumage commandé de la catégorie M 1 dont la masse est",
+ "reason": "cites directive 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42xrfb",
+ "proof_ids": []
+}

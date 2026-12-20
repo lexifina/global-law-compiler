@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e6bc0bb073f0650f062dc32a24a",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "leyes/1990/7169",
+ "act_title": "Promoción Desarrollo Científico y Tecnológico y Creación del MICYT(Ministerio de Ciencia y Tecnología)",
+ "provision": "leyes/1990/7169#art:50",
+ "quoted_words": "ARTICULO 50.- Las exoneraciones a que se refiere el artículo 46,",
+ "reason": "cites artículo 46, which this act holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=11908&param2=141204&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d6h4scf",
+ "proof_ids": []
+}

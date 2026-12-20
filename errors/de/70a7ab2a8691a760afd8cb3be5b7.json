@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70a7ab2a8691a760afd8cb3be5b7",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/hinschg",
+ "act_title": "Gesetz für einen besseren Schutz hinweisgebender Personen",
+ "provision": "bund/gesetze/hinschg#par:2",
+ "quoted_words": "a) zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung, unter Einschluss insbesondere des Geldwäschegesetzes und der Verordnung (EU) 2015/847 des Europäischen Parlaments und des Rates vom 20. Mai 2015 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) N",
+ "reason": "cites Verordnung (EU) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ezkep88",
+ "proof_ids": []
+}

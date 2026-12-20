@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d4678cc8405efe35837cb3ee2113",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/sicherheitsmassnahmen-bei-auslaendischen",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/sicherheitsmassnahmen-bei-auslaendischen#par:5",
+ "quoted_words": "Abs.1 bis 3 hat die zuständige Behörde Vorfeldinspektionen vorrangig bei jenen ausländischen Luftfahrzeugen durchzuführen, die gemäß Art.3 Abs.1 der Verordnung (EG) Nr.351/2008 zur Anwendung der Richtlinie 2004/36/EG hinsichtlich der Priorisierung der Vorfeldinspektionen von Luftfahrzeugen, die Flu",
+ "reason": "cites Verordnung (EG) Nr.351/2008, which is repealed since 2023-06-13 (replaced by CELEX 32023R1020)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdmq1a",
+ "proof_ids": []
+}

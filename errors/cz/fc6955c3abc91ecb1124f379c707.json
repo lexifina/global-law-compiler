@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fc6955c3abc91ecb1124f379c707",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/plzensky/obec-nehodiv/2026/1",
+ "act_title": "Obecně závazná vyhláška obce Nehodiv, o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/plzensky/obec-nehodiv/2026/1#art:7",
+ "quoted_words": "2) Úhrada se vybírá jednorázově a to převodem na účet nebo v hotovosti.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP342AT5FAQSFZY",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e2j70f0",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_68ce97e923a223fb",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

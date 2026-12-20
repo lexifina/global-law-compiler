@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af7d82916c7eb316d2490b56ae3c",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1993-002",
+ "act_title": "Ley 2/1993, de 29 de octubre, de pesca marítima en aguas interiores y aprovechamiento de recursos marinos.",
+ "provision": "ley-1993-002#art:57",
+ "quoted_words": "a) Infracciones leves, desde 2.000 pesetas hasta 11.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2003-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-30268",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h1v5qe6",
+ "proof_ids": []
+}

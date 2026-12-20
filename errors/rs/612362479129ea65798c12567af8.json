@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "612362479129ea65798c12567af8",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2012/1-8",
+ "act_title": "Правилник о методологији и процедури реализације пројеката од значаја за Републику Србију",
+ "provision": "pravilnik/2012/1-8#art:9",
+ "quoted_words": "Садржина претходне студије оправданости и генералног пројекта мора бити у складу са Законом и прописом донетим на основу Закона којим се ближе уређује садржина и обим претходних радова, претходне студије студије оправданости и студије оправданости.",
+ "reason": "'студије студије': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/48bbb4d6-a43e-4909-834e-a54cfdc8b78b",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020m50p54",
+ "proof_ids": []
+}

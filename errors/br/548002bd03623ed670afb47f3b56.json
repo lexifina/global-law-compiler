@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "548002bd03623ed670afb47f3b56",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2020/154",
+ "act_title": "LEI COMPLEMENTAR Nº 154/2020",
+ "provision": "acts/lei-complementar/2020/154#art:12",
+ "quoted_words": "1. em até 36 (dez) parcelas fixas, mensais e consecutivas, sem desconto.",
+ "reason": "'36 (dez)': the words say 10, the figures 36",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/8470d299-4fda-4b87-ad29-353462fee30f/resource/0884d2f8-2b40-40c6-90f8-8765e7430dc7/download/cigadados_publicacoes_2020_09_10.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007xbg2b5",
+ "proof_ids": []
+}

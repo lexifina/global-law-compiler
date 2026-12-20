@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "495b0000beec328b6be66cc2b9a1",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/12.188",
+ "act_title": "DECRETO Nº 12.188 DE 27 DE AGOSTO DE 2019",
+ "provision": "acts/decreto/2019/12.188#art:2",
+ "quoted_words": "Art. 2º O padrão de vencimentos, de acordo com a Lei Complementar Municipal nº 088/12, é o Código P1, Nível 1, Referência A, no valor de R$ 2.008,23 (dois mil, oito reais e vinte e três centavos) mensais, com carga horária de 30 (quarenta) horas aula/semanais.",
+ "reason": "'30 (quarenta)': the words say 40, the figures 30",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f822ccbe-ffd2-4d71-92ac-97674f2d2d07/resource/68c76db4-c18a-426c-97f4-5e1cfc92d25b/download/cigadados_publicacoes_2019_08_27.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006mv911e",
+ "proof_ids": []
+}

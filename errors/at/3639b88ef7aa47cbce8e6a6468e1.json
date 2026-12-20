@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3639b88ef7aa47cbce8e6a6468e1",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/1949/wiederherstellung-von-slowenischen",
+ "act_title": "",
+ "provision": "bundesgesetze/1949/wiederherstellung-von-slowenischen#par:1",
+ "quoted_words": "Spar- und Darlehenskasse in Unterloibl, registrierte Genossenschaft mit unbeschränkter Haftung)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jhf4ba",
+ "proof_ids": []
+}

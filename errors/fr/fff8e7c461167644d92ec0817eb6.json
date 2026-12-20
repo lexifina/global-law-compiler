@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fff8e7c461167644d92ec0817eb6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-16-630562",
+ "act_title": "Arrêté du 16 janvier 2001 relatif aux modalités de vérification et d'essais des conditions d'hygiène et de sécurité auxquelles doivent satisfaire les sièges de tracteurs agricoles et forestiers à roues",
+ "provision": "textes/arrete/2001/arrete-2001-01-16-630562#art:1",
+ "quoted_words": "ège du conducteur des tracteurs agricoles et forestiers à roues sont ceux prévus aux annexes I, II (points 1, 2 et 3.1) et IV (points 1.1 et 3) de la directive 78/764/CEE du Conseil du 25 juillet 1978 susvisée.",
+ "reason": "cites directive 78/764/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0167)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxbqv4b",
+ "proof_ids": []
+}

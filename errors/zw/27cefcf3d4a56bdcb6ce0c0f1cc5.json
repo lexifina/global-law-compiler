@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "27cefcf3d4a56bdcb6ce0c0f1cc5",
+ "country": "zw",
+ "kind": "List numbering",
+ "act": "acts/1998/007-civil-aviation",
+ "act_title": "Civil Aviation Act",
+ "provision": "acts/1998/007-civil-aviation#sec:59a",
+ "quoted_words": "(3) The Authority shall collect and account for the aviation safety surcharge in the same manner as it collects and accounts for all fees, levies and charges payable to it, and shall credit the proceeds from the surcharge to the Accidents and Occurrences Contingency Account referred to in section 32",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://zimlii.org/akn/zw/act/1998/7",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:028xmy1ad",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8a80715ec934d4a7",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

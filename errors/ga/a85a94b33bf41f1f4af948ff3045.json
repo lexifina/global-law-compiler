@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a85a94b33bf41f1f4af948ff3045",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1975/04/41-menrs-sg-de-2d-ex-du-04-03-1975-portant-modification-du",
+ "act_title": "Décret N° 41/MENRS-SG-DE 2D-EX du 04/03/1975 portant modification du calendrier des examens et concours de l'Enseignement pour l'année scolaire 1974-1975.",
+ "provision": "decrets/1975/04/41-menrs-sg-de-2d-ex-du-04-03-1975-portant-modification-du#art:2",
+ "quoted_words": "Mardi 3 juin 1975 et vendredi 4 juin 1975",
+ "reason": "'vendredi 4 juin 1975': 1975-06-04 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ns56wa5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_27ba40573dfbcd9a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

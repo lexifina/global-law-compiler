@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db5284c85c815de314eb8e74855a",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/esaeg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/esaeg#par:44",
+ "quoted_words": "- 1. Zuständige Behörde: die Behörde eines Mitgliedstaates, die von diesem als zuständige Behörde gemäß Art. 48 der Richtlinie 2004/39/EG benannt wurde oder eine zuständige Behörde im Sinne des Art. 4 Abs. 1 Z 40 der Verordnung (EU) Nr. 575/2013;",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdrh94",
+ "proof_ids": []
+}

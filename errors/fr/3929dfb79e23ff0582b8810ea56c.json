@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3929dfb79e23ff0582b8810ea56c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2012/decret-2012-1126",
+ "act_title": "Décret n° 2012-1126 du 4 octobre 2012 relatif à la régulation de l'offre de fromages bénéficiant d'une appellation d'origine protégée ou d'une indication géographique protégée",
+ "provision": "textes/decret/2012/decret-2012-1126#art:1",
+ "quoted_words": "Pour l'application de l'article 126 quinquies du règlement (CE) n° 1234/2007 du Conseil du 22 octobre 2007 susvisé, les ministres chargés de l'agriculture et de l'économie peuvent, par arrêté conjoint, définir, pour une période de temps déterminée, des règles portant sur la régulation de l'offre de",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma91851",
+ "proof_ids": []
+}

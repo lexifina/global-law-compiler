@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfb1d3c532ac19c46490259dfbaa",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "codigo-procesal-civil-y-comercial",
+ "act_title": "Código Procesal Civil y Comercial de la Nación (Ley 17.454, texto ordenado 1981)",
+ "provision": "codigo-procesal-civil-y-comercial#art:719",
+ "quoted_words": "Sin perjuicio de lo dispuesto en el artículo 716, último párrafo, el inventario será efectuado por UN (1) escribano que se propondrá en la audiencia prevista en el artículo 697, o en otra, si en aquélla nada se hubiere acordado acordado al respecto.",
+ "reason": "'acordado acordado': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16547/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00294xw79",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "779a245377a655ce3b444df07727",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:6",
+ "quoted_words": "d. rauwe melk, zuivelproducten, colostrum en producten op basis van colostrum vindt plaats met inachtneming van de ter zake bij of krachtens verordening (EU) 605/2010 gestelde voorschriften;",
+ "reason": "cites verordening (EU) 605/2010, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6qf5",
+ "proof_ids": []
+}

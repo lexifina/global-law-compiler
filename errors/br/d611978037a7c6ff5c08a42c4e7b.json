@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d611978037a7c6ff5c08a42c4e7b",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2025/5.046",
+ "act_title": "LEI Nº 5.046/2025",
+ "provision": "acts/lei/2025/5.046#art:193",
+ "quoted_words": "23 m, encerrando esta descrição. Todas as coordenadas aqui descritas estão georrefereciadas ao Sistema Geodésico Brasileiro, a partir da estação RBMC de de coordenadas E m e N m, localizada em , e encontram-se representadas no sistema UTM, referenciadas ao Meridiano Central 234411, tendo como DATUM",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a05386f9-18be-4f52-ab03-4986368a5687/resource/d7ad6245-1533-402f-af86-34be94d1d073/download/cigadados_publicacoes_2025_09_02_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00704npc5",
+ "proof_ids": []
+}

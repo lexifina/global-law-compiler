@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa185dcc0700f7174b61e99bb36f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "urn:nir:ministero.industria.commercio.e.artigianato:decreto.ministeriale:1994-03-14;688",
+ "act_title": "Regolamento recante norme sulla concessione alle piccole imprese di agevolazioni per spese di ricerca.",
+ "provision": "urn:nir:ministero.industria.commercio.e.artigianato:decreto.ministeriale:1994-03-14;688#art_1",
+ "quoted_words": "7. Con proprio decreto da pubblicare nella Gazzetta Ufficiale, il il Ministro dell'industria, del commercio e dell'artigianato rende noto l'avvenuto esaurimento degli stanziamenti previsti per ciascuna annualita' e, contestualmente, trasferisce allo stato di previsione dell'entrata le somme corrisp",
+ "reason": "'il il': the word is printed twice",
+ "official_url": "https://www.normattiva.it/eli/id/1994/12/17/094G0728/CONSOLIDATED/19950121",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c4x3n26",
+ "proof_ids": []
+}

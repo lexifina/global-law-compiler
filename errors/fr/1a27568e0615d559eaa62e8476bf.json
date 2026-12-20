@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a27568e0615d559eaa62e8476bf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r631-5",
+ "quoted_words": "atégories, constituent une même production les animaux relevant d'un même mode d'élevage au sens du paragraphe 1 de l'article 11 et de l'annexe IV du règlement (CE) n° 543/2008 de la Commission du 16 juin 2008 portant modalités d'application du règlement (CE) n° 1234/2007 du Conseil en ce qui concer",
+ "reason": "cites règlement (CE) n° 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h5t0e",
+ "proof_ids": []
+}

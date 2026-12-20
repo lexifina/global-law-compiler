@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5645949c64d2492ca77c2349a16c",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2006/28868",
+ "act_title": "DECRETO Nº 28.868, DE 31 DE JANEIRO DE 2006.",
+ "provision": "acts/decreto/2006/28868#art:2",
+ "quoted_words": "I - relativamente ao disposto no Ajuste SINIEF 05/2005, a sua aplicação será obrigatória em relação aos fatos geradores ocorridos a partir de 01 de janeiro de 2006, ficando facultada ao contribuinte a sua adoção para fatos geradores ocorridos no período de de 01 de novembro a 31 de dezembro de 2005;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=43484&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008cgj2fd",
+ "proof_ids": []
+}

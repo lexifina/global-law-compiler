@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12dc5684cd2e893ba5c870bfd8f4",
+ "country": "br",
+ "kind": "Outdated name",
+ "act": "lei-1949-00372",
+ "act_title": "Lei nº 372, de 15 de dezembro de 1949",
+ "provision": "lei-1949-00372#art:9",
+ "quoted_words": "Expedição da carteira de motorista ....................................................................... Cr$ 75,00",
+ "reason": "states an amount in cruzeiro (Brazil, before the real), which ceased on 1994-07-01, in text in force from 2019-01-28",
+ "official_url": "http://leis.alesc.sc.gov.br/html/1949/372_1949_Lei.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0095z0saa",
+ "proof_ids": []
+}

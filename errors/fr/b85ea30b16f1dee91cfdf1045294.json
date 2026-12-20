@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b85ea30b16f1dee91cfdf1045294",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2015/07/arrete-2015-06-29-820669",
+ "act_title": "Arrêté du 29 juin 2015 portant autorisation du 102e Tour de France cycliste du 4 juillet au 26 juillet 2015",
+ "provision": "2015/07/arrete-2015-06-29-820669#art:5",
+ "quoted_words": "(1) Ces documents peuvent être consultés au ministère de l'intérieur (délégation à la sécurité et à la circulation routières, sous-direction de l'action interministérielle, bureau de la législation et de la réglementation, tour Pascal B, place des Degrés, 92055 La Défense Cedex, ainsi que dans chacu",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mymr01f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c14aba1dbab25044398ed2d3b260",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-01-25-866617",
+ "act_title": "Arrêté du 25 janvier 2010 établissant le programme de surveillance de l'état des eaux en application de l'article R. 212-22 du code de l'environnement",
+ "provision": "textes/arrete/2010/arrete-2010-01-25-866617#art:4",
+ "quoted_words": "5° Identifiés dans le cadre de la décision 77/795/CEE modifiée sur les échanges d'informations.",
+ "reason": "cites décision 77/795/CEE, which is repealed since 2007-12-21 (replaced by CELEX 32000L0060)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mgwnvfa",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1d04cd910b00b515277c51dd5b137643",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/2.637",
+ "act_title": "DECRETO Nº 2.637/2020",
+ "provision": "acts/decreto/2020/2.637#art:3",
+ "quoted_words": "64 (sessenta e seis)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/1af4de4f-d34f-40d0-a445-ddb0bb51e8af/resource/da82bb7f-8243-49ed-a551-94f4d0ba0076/download/cigadados_publicacoes_2020_08_07.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006rhby1a",
+ "proof_ids": []
+}

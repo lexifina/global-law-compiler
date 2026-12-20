@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f068f5b4fc986a5814d0da22efc",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- d) die vorgesehenen Aufzeichnungen im Sinne des Art. 6 der Verordnung (EU) Nr. 517/2014 nicht oder nicht vollständig führt, diese nicht vorschriftsgemäß aufbewahrt oder nicht der Behörde auf deren Verlangen vorlegt,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

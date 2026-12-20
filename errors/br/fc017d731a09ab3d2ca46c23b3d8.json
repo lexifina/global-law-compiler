@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fc017d731a09ab3d2ca46c23b3d8",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/resolucao/2018/12",
+ "act_title": "RESOLUÇÃO Nº 12/2018/CMD",
+ "provision": "acts/resolucao/2018/12#art:57",
+ "quoted_words": "· Será permitido o uso de goleiro goleiro linha;",
+ "reason": "'goleiro goleiro': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3b0ec9c-c35c-4ca4-b058-d253f41c2fc6/resource/489918d7-7ac5-430d-b39d-e09029faf1d3/download/cigadados_publicacoes_2018_12_20.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007ppn7b4",
+ "proof_ids": []
+}

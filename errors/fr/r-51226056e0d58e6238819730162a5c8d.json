@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:51226056e0d58e6238819730162a5c8d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/07345_PLU_20260126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vion",
+ "provision": "acts/reglement/2026/07345_PLU_20260126#sec:i~7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07345/50eb9d36212e5f9c46e50d3e9e29582d/07345_reglement_20260126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3zp2e9",
+ "proof_ids": []
+}

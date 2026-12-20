@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:270affd40c8855a25ff6967df58a6b6c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/04240_PLU_20180924",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Villars-Colmars",
+ "provision": "acts/reglement/2018/04240_PLU_20180924#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_04240/6c2925d94ca9d410a03f6f70fde06c80/04240_Reglement_20180924.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6s8965",
+ "proof_ids": []
+}

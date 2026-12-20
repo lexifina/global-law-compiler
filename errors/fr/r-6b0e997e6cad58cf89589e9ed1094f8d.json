@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6b0e997e6cad58cf89589e9ed1094f8d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/11106_PLU_20180129",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Coursan",
+ "provision": "acts/reglement/2018/11106_PLU_20180129#doc:2/sec:ii~2",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_11106/24a8e7d175a94ddc8499a3189fdf3c73/11106_reglement_20180129.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx37h13",
+ "proof_ids": []
+}

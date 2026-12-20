@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c652ccf300a4a0c41557f1222893ccea",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/25547_PLU_20221115",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sochaux",
+ "provision": "acts/reglement/2022/25547_PLU_20221115#doc:6/title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25547/93600beaac3dd6d295fc5218ebca2974/25547_reglement_20221115.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6p17bb",
+ "proof_ids": []
+}

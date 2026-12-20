@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bae544d2f0f5445f8b22a429848f",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2010/147-2010-korm-rendelet",
+ "act_title": "147/2010. (IV. 29.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2010/147-2010-korm-rendelet#ann:2",
+ "quoted_words": "## 4.1.1.3 Nemzetközi jelentőségű és regionális víziútakat keresztező keresztező légvezetéken radarjeleket visszaverő berendezést kell elhelyezni.",
+ "reason": "'keresztező keresztező': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2010-147-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00sp0d6f2",
+ "proof_ids": []
+}

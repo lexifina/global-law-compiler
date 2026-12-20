@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51ae993a8b5149f09fc54d880463",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-12568",
+ "act_title": "Real Decreto 1052/2015, de 20 de noviembre, por el que se establece la estructura de las Consejerías de Empleo y Seguridad Social en el exterior y se regula su organización, funciones y provisión de puestos de trabajo.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-12568#art:4",
+ "quoted_words": "s Consejerías de Empleo y Seguridad Social apoyarán el ejercicio de las funciones correspondientes a los distintos órganos superiores y directivos de los los Ministerios de Trabajo y Economía Social y de Inclusión, Seguridad Social y Migraciones, en el ámbito de sus competencias, y en particular des",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12568",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht21y41",
+ "proof_ids": []
+}

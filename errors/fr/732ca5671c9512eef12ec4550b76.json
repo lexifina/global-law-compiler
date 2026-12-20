@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "732ca5671c9512eef12ec4550b76",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/10/arrete-2008-09-23-653303",
+ "act_title": "Arrêté du 23 septembre 2008 portant ouverture au titre de l'année de concours pour le recrutement des ingénieurs territoriaux",
+ "provision": "2008/10/arrete-2008-09-23-653303#text",
+ "quoted_words": "L'épreuve écrite du concours externe aura lieu le mardi 15 avril 2009 et les épreuves écrites du concours interne auront lieu les mercredi 15, jeudi 16 et vendredi 17 avril 2009 conformément à l'arrêté du 3 septembre 2008 pris par le président du Centre national de la fonction publique territoriale.",
+ "reason": "'mardi 15 avril 2009': 2009-04-15 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ms0fm17",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_05990d21644eec39",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

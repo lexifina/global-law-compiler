@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8ef790db56123d2d2b99b1db8784",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/05/arrete-2019-05-07-456537",
+ "act_title": "Arrêté du 7 mai 2019 autorisant au titre de l'année 2020 l'ouverture de l'examen professionnel pour l'avancement au grade d'attaché principal d'administration de l'Etat",
+ "provision": "2019/05/arrete-2019-05-07-456537#text",
+ "quoted_words": "Leur demande devra être adressée au plus tard le jeudi 21 juin 2019 par courriel au service organisateur des concours à l'adresse électronique suivante : [email address removed].",
+ "reason": "'jeudi 21 juin 2019': 2019-06-21 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqqymaa",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_c481d95b5fea8e00",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

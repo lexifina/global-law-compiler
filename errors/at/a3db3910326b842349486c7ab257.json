@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a3db3910326b842349486c7ab257",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- j) fluorierte Treibhausgase, Erzeugnisse und Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, ohne die gemäß Art. 12 der Verordnung (EU) Nr. 517/2014 verlangte Kennzeichnung in Verkehr bringt,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

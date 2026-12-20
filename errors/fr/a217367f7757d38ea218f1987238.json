@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a217367f7757d38ea218f1987238",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1996/03/arrete-1996-03-08-374823",
+ "act_title": "Arrêté du 8 mars 1996 modifiant l'arrêté du 4 mai 1995 autorisant au titre de l'année 1995 l'ouverture de concours pour le recrutement de maîtres de conférences dans les établissements d'enseignement supérieur publics relevant du ministre de l'agriculture et de la pêche (femmes et hommes)",
+ "provision": "1996/03/arrete-1996-03-08-374823#text",
+ "quoted_words": "Le registre des inscriptions est ouvert jusqu'au lundi 29 mars 1996 inclus. Les épreuves se dérouleront à partir du lundi 29 avril 1996.",
+ "reason": "'lundi 29 mars 1996': 1996-03-29 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mhq8x05",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_6b580feaa982226b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

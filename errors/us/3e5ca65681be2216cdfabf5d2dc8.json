@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e5ca65681be2216cdfabf5d2dc8",
+ "country": "us",
+ "kind": "Past expiry",
+ "act": "code/rsmo-chapter-021",
+ "act_title": "Revised Statutes of Missouri, Chapter 21",
+ "provision": "code/rsmo-chapter-021#sec:21-851",
+ "quoted_words": "7. This section shall expire on December 31, 2022.",
+ "reason": "limited to 2022-12-31 by its own words; that date has passed and the text is still printed as in force",
+ "official_url": "https://revisor.mo.gov/main/ViewChapter.aspx?chapter=21",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:02609ss4e",
+ "proof_ids": []
+}

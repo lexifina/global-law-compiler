@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd7646b28774f6b3ace9ed7dc377",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "1993/03/arrete-1993-01-26-543303",
+ "act_title": "Arrêté du 28 janvier 1993 modifiant l'arrêté du 20 mars 1982 portant modification du chiffre de la population et attribution de population fictive aux communes membres des agglomérations nouvelles prévues par le titre VII du livre Ier du code des communes, aux agglomérations nouvelles et aux communes intéressées par lesdites agglomérations",
+ "provision": "1993/03/arrete-1993-01-26-543303#art:3",
+ "quoted_words": "Le chiffre de la population ainsi majorée (colonne d + g sera utilisé pour le calcul des subventions, attributions et répartitions prévues à l’article 31 de la loi n° 83-636 du 13 juillet 1983 et à l’article L. 255-8 du code des communes.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mh24m8a",
+ "proof_ids": []
+}

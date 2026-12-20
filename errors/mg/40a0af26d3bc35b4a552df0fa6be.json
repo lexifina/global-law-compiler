@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "40a0af26d3bc35b4a552df0fa6be",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "decrets/2023/2023-865-fixant-les-modalites-d-organisation-de-l-election",
+ "act_title": "Décret n° 2023-865 du 11 juillet 2023 fixant les modalités d’organisation de l’élection présidentielle",
+ "provision": "decrets/2023/2023-865-fixant-les-modalites-d-organisation-de-l-election#art:33",
+ "quoted_words": "force majeure, doit faire l’objet d’une délibération rectificative qui doit être prise quarante huit heures au moins avant le jour du scrutin soit le lundi 07 novembre 2023 et portée à la connaissance du public par tous les moyens.",
+ "reason": "'lundi 07 novembre 2023': 2023-11-07 is not a lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2023-865#id=52926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jxbxx28",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_91758da6fe1c68a5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56ed596192d6c76fdf5c8e63b525",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2005/arrete-2005-12-28-260041",
+ "act_title": "Arrêté du 28 décembre 2005 relatif aux redevances pour services rendus par l'Etat pour la sécurité et la sûreté de l'aviation civile et pris pour l'application des articles R. 611-3, R. 611-4 et R. 611-5 du code de l'aviation civile",
+ "provision": "textes/arrete/2005/arrete-2005-12-28-260041#art:12",
+ "quoted_words": "H.-Le montant de la redevance d'aptitude au vol relative à la délivrance d'une dérogation en application de l'article 14 du règlement (CE) n° 216/2008 du Parlement européen et du Conseil du 20 février 2008 est déterminé selon les conditions d'instruction de la dérogation et la catégorie d'aéronefs c",
+ "reason": "cites règlement (CE) n° 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqetj21",
+ "proof_ids": []
+}

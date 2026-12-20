@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "61fc9861bb283b862e333e6276de",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1996/11/arrete-1996-11-12-195891",
+ "act_title": "Arrêté du 12 novembre 1996 portant ouverture du concours d'accès au cycle préparatoire au concours interne d'accès au cycle de formation des élèves directeurs de 3e classe organisé par l'Ecole nationale de la santé publique",
+ "provision": "1996/11/arrete-1996-11-12-195891#text",
+ "quoted_words": "L'épreuve d'admissibilité (rédaction en quatre heures d'une note de synthèse) se déroulera jeudi 18 février 1997, de 14 heures à 18 heures (heure de Paris), à Paris et dans chaque préfecture de région. Certains de ces centres pourront être supprimés si un nombre insuffisant de candidats ont demandé",
+ "reason": "'jeudi 18 février 1997': 1997-02-18 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mnrf0c5",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_5b2cfa9f5fe399b4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

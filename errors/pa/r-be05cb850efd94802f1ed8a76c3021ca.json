@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:be05cb850efd94802f1ed8a76c3021ca",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "constituciones/1983/0001-constitucion-politica-republica-panama-1972-reformada",
+ "act_title": "Constitución Política de 1983: CONSTITUCION POLITICA DE LA REPUBLICA DE PANAMA DE 1972, REFORMADA POR LOS ACTOS REFORMATORIOS DE 1978 Y POR EL ACTO CONSTITUCIONAL DE 1983.",
+ "provision": "constituciones/1983/0001-constitucion-politica-republica-panama-1972-reformada#art:9",
+ "quoted_words": "viernes, 20 de mayo de 1903",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/30392aa1-ab05-4605-87ce-72e91a0a9f51",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "constitution",
+ "language": "es",
+ "provision_key": "p:01pk1n462",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_fa58fd2d6429af0d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

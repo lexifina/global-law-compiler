@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12b01d999983a2389ea659665d9e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1962/schog",
+ "act_title": "",
+ "provision": "bundesgesetze/1962/schog#par:128d",
+ "quoted_words": "§ 128d. (1) Öffentlichen Schulen kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, im eigenen Namen am Förderprogramm gemäß der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013, und an daran anschließenden Folgeprogrammen teilzunehmen, und zw",
+ "reason": "cites Verordnung (EU) Nr. 1288/2013, which is repealed since 2020-12-31 (replaced by CELEX 32021R0817)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hbwk62",
+ "proof_ids": []
+}

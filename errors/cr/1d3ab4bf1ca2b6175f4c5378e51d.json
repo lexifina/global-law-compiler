@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d3ab4bf1ca2b6175f4c5378e51d",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2011/36725",
+ "act_title": "Decreto Ejecutivo 36725",
+ "provision": "decretos-ejecutivos/2011/36725#art:2",
+ "quoted_words": "“Artículo 129.—Internamiento de mercancías por empresas bajo la categoría de de servicios de logística hacia el régimen de zonas francas o de perfeccionamiento activo. Cuando la empresa de servicios de logística requiera entregar las mercancías ingresadas al régimen a otra empresa beneficiaria del R",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=70971&param2=86001&param3=1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00df9q4d5",
+ "proof_ids": []
+}

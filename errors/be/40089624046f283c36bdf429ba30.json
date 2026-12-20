@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "40089624046f283c36bdf429ba30",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/brussels-capital/2016/2016031724",
+ "act_title": "6 octobre 2016. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale relatif à la communication des dates des vacances scolaires pour l'année 2016-2017",
+ "provision": "arrete/brussels-capital/2016/2016031724#art:1",
+ "quoted_words": "vrier 2017 au vendredi 3 mars 2017 inclus (congé de Carnaval); ? du lundi 3 avril 2017 au vendredi 14 avril 2017 inclus (vacances de printemps); ? du vendredi 3 juillet 2017 au mercredi 31 août 2017 inclus (vacances d'été).",
+ "reason": "'vendredi 3 juillet 2017': 2017-07-03 is not a vendredi",
+ "official_url": "https://etaamb.openjustice.be/fr/2016031724.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005384855",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_73cba1985838f1a1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

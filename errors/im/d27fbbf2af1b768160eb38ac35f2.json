@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d27fbbf2af1b768160eb38ac35f2",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2009",
+ "act_title": "",
+ "provision": "statutory-documents/2009#sd:189/title-the-title-of-this-order-is-the-borough-of-douglas-lake-road-temporary-susp",
+ "quoted_words": "This Order will be in force on Monday 12 March 2009 from 8.00am until",
+ "reason": "'Monday 12 March 2009': 2009-03-12 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:05h6719e2",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ac3b4f41227a56d0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4ecfbdb3df975d57c80dbd8e3a1",
+ "country": "tr",
+ "kind": "Wording",
+ "act": "Bankaların Birleşme, Devir, Bölünme ve Hisse Değişimi Hakkında Yönetmelik (BDDK), Resmî Gazete 1.11.2006 sayı 26333",
+ "act_title": "Bankaların Birleşme, Devir, Bölünme ve Hisse Değişimi Hakkında Yönetmelik (BDDK), Resmî Gazete 1.11.2006 sayı 26333",
+ "provision": "Madde 17(2)",
+ "quoted_words": "iç kontrol, risk yönetimi iç denetim sistemlerinin etkinliği gibi hususlar",
+ "reason": "Conjunction 've' missing between 'risk yönetimi' and 'iç denetim'; the parallel paragraphs arts 9(2), 13(2) and 21(2) of the same regulation read 'risk yönetimi ve iç denetim sistemlerinin'. hash not recorded.",
+ "official_url": "https://www.resmigazete.gov.tr/eskiler/2006/11/20061101-17.htm",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "tr",
+ "provision_key": "",
+ "proof_ids": []
+}

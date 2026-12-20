@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "abb326544dbc7d2ac30953fb4614",
+ "country": "tn",
+ "kind": "Numbers and dates",
+ "act": "lois/1987/047-restructuration-des-entreprises-publiques/fr",
+ "act_title": "Loi n° 87-47 du 2 août 1987, relative à la restructuration des entreprises publiques (1).",
+ "provision": "lois/1987/047-restructuration-des-entreprises-publiques/fr#art:9",
+ "quoted_words": "telles que définies par la loi n° 69-13 du 29 février 1969 portant",
+ "reason": "'29 février 1969': no such date",
+ "official_url": "http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:022p72s8e",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_e6ace886c0f016bc",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

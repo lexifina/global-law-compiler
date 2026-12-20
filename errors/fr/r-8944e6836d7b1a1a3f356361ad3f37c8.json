@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8944e6836d7b1a1a3f356361ad3f37c8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/42163_PLU_20230523",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Pacaudière",
+ "provision": "acts/reglement/2023/42163_PLU_20230523#ann:5",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42163/30a3233d05f5c07bd65121868bdb2967/42163_reglement_20230523.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jydfbb6",
+ "proof_ids": []
+}

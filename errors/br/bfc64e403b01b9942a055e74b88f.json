@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bfc64e403b01b9942a055e74b88f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/63728",
+ "act_title": "São Paulo (city) Decreto nº 63.728/2024",
+ "provision": "art. 31, III (note)",
+ "quoted_words": "(Revogado pelo pelo Decreto nº 64.901, de 09 de janeiro de 2026)",
+ "reason": "Doubled word 'pelo pelo' in the compiler's revocation note of the official compiled text; page states it does not replace the DOC publication.",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=21614&TipArq=1",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "city",
+ "language": "pt",
+ "provision_key": "p:0094czj6f",
+ "proof_ids": []
+}

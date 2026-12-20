@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "64c201950575cf77dfdb8076dd5a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/2009/decret-2009-1780",
+ "act_title": "Décret n° 2009-1780 du 31 décembre 2009 fixant la liste des quartiers bénéficiaires du programme national de requalification des quartiers anciens dégradés",
+ "provision": "textes/decret/2009/decret-2009-1780#art:1",
+ "quoted_words": "26° Le quartier du centre ancien de la commune d'Aix-en-Provence (Bouches-du-Rhône ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kykgz5d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:06575cd80454684e76bfbe2f239223ab",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/amin/1954/1954-01-04-n1",
+ "act_title": "Arrêté ministériel du 4 janvier 1954 relatif au tarif des droits d'entrée.",
+ "provision": "acts/amin/1954/1954-01-04-n1#art:3~2",
+ "quoted_words": "la\nla",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1954/01/04/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpnkwff",
+ "proof_ids": []
+}

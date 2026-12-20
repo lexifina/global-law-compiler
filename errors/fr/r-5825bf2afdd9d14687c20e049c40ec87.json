@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5825bf2afdd9d14687c20e049c40ec87",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/81060_PLU_20250115",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Carmaux",
+ "provision": "acts/reglement/2025/81060_PLU_20250115#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81060/028c596a4362ff790cbabf6cfd022932/81060_reglement_20250115.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvzav58",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4f3cee075c40543420a0de58721c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l665-5-4",
+ "quoted_words": "5° De ne pas respecter les règles relatives à l'encépagement, prévues par le numéro 4 du point 1.2 de l'annexe I du règlement (CE) n° 436/2009 de la Commission du 26 mai 2009 et les cahiers des charges mentionnés aux articles L. 641-7 et L. 641-11 pour les appellations d'origine et indications géogr",
+ "reason": "cites règlement (CE) n° 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7e6hf1",
+ "proof_ids": []
+}

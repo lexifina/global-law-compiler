@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70aafa479372e953349623f51481",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "2001/01-8638",
+ "act_title": "Drawbridge Operating Regulation; Lake Pontchartrain, LA",
+ "provision": "2001/01-8638#text",
+ "quoted_words": "This deviation is effective from 1 a.m. on Monday, May 1, 2001 through 6 p.m. on Friday, June 29, 2001.",
+ "reason": "'Monday, May 1, 2001': 2001-05-01 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:027jrc2d1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0318ccfad8ea9783afe79db924d1cd4d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/resolucao/2024/009",
+ "act_title": "RESOLUÇÃO 009/2024 - CMDCA",
+ "provision": "acts/resolucao/2024/009#pre",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/577bdf40-acff-49c1-b897-473e0be5166c/resource/6d8bc3f1-bb2e-4622-adc7-22b9293bfae3/download/cigadados_publicacoes_2024_07_01_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009a5kq63",
+ "proof_ids": []
+}

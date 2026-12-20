@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ed75f935aa73736d6c839d5e498",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-05-12-623895",
+ "act_title": "Arrêté du 12 mai 1997 fixant les dispositions communes applicables aux matériels et engins de chantier",
+ "provision": "textes/arrete/1997/arrete-1997-05-12-623895#art:4",
+ "quoted_words": "Les organismes agréés accordent, refusent, suspendent ou retirent l'attestation d'examen CEE de type conformément aux dispositions du présent arrêté et de la directive 84/532/CEE susvisée du Conseil du 17 septembre 1984.",
+ "reason": "cites directive 84/532/CEE, which is repealed since 2002-01-03 (replaced by CELEX 32000L0014)",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksxvs70",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a0109ed7c4cb6e7f5e00001534d3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r521-62",
+ "quoted_words": "En application de l'article 3, paragraphe 3, du règlement (UE) n° 517/2014 du 16 avril 2014, l'exploitant d'un équipement sur lequel une fuite de gaz à effet de serre fluoré a été détectée ne peut le recharger tant qu'il n'a pas été réparé.",
+ "reason": "cites règlement (UE) n° 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n635e94",
+ "proof_ids": []
+}

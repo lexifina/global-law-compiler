@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "31d58079fac692cf77b8a1bc1b6c",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1989/arrete-1989-01-09-058740",
+ "act_title": "Arrêté du 9 janvier 1989 fixant les modalités de calcul des cotisations de sécurité sociale dues pour les acteurs de complément",
+ "provision": "textes/arrete/1989/arrete-1989-01-09-058740#art:2",
+ "quoted_words": "Les cotisations de sécurité sociale (assurances sociales, accidents du travail et allocations familiales sont calculées par application des taux fixés par l'arrêté du 24 janvier 1975 susvisé sur une base forfaitaire égale, par jour de tournage, à neuf fois la valeur horaire du salaire minimum de cro",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2f3g46",
+ "proof_ids": []
+}

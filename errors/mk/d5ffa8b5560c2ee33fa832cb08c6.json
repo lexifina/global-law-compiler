@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d5ffa8b5560c2ee33fa832cb08c6",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2015/sv015-35384",
+ "act_title": "Закон за градежно земјиште",
+ "provision": "zakon/2015/sv015-35384#art:48",
+ "quoted_words": "член содржи обврска идниот купувач, односно закупец договорно сам да ги уреди имотно правните односи со останатите сопственици, односно сосопственици на на градежното земјиште во рамки на градежната парцела која е предмет на отуѓување.",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=35384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k20hb8e",
+ "proof_ids": []
+}

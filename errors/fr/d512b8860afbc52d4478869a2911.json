@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d512b8860afbc52d4478869a2911",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/04/arrete-2006-03-29-637075",
+ "act_title": "Arrêté du 29 mars 2006 autorisant au titre de l'année 2006 l'ouverture d'un concours exceptionnel pour le recrutement d'adjoints administratifs d'administration centrale au Conseil d'Etat",
+ "provision": "2006/04/arrete-2006-03-29-637075#text",
+ "quoted_words": "La date de l'épreuve écrite est fixée au mercredi 12 juin 2006.",
+ "reason": "'mercredi 12 juin 2006': 2006-06-12 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvw41d2",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_18e6c55bd4cd3e98",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

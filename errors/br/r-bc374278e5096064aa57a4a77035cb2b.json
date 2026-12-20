@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc374278e5096064aa57a4a77035cb2b",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/decretos-leis/1969/decreto-lei-1001-de-1969",
+ "act_title": "Código Penal Militar (Decreto-Lei nº 1.001, de 21 de outubro de 1969)",
+ "provision": "federal/decretos-leis/1969/decreto-lei-1001-de-1969#art:325",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009zszf8a",
+ "proof_ids": []
+}

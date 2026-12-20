@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08486161d5c0b62ed6768eb53497",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1905/7-1905-01-25",
+ "act_title": "Acerca Elección Regidores",
+ "provision": "leyes/1905/7-1905-01-25#art:1",
+ "quoted_words": "El número 5 de de 25 noviembre de 1904, aprobatorio del contrato celebrado ente el Gobernador de esta provincia, en representación de la Municipalidad, y los señores Felipe J. Alvarado de John M. Keith, sobre enajenación de unos terrenos.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=34174&param2=36035&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8h2qe4",
+ "proof_ids": []
+}

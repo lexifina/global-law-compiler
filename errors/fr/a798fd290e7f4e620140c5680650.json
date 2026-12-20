@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a798fd290e7f4e620140c5680650",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2004/decret-2004-892",
+ "act_title": "Décret n°2004-892 du 26 août 2004 relatif aux procédures d'examen des demandes d'autorisation à commercialiser des produits de l'agriculture biologique en provenance de pays tiers",
+ "provision": "textes/decret/2004/decret-2004-892#art:2",
+ "quoted_words": "Un dossier de demande d'autorisation de commercialisation doit être établi par tout importateur de produits en provenance de pays tiers non inscrits dans l'annexe du règlement (CE) n° 94/92 modifié de la Commission du 14 janvier 1992.",
+ "reason": "cites règlement (CE) n° 94/92, which is repealed since 2008-05-07 (replaced by CELEX 32008R0345)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9cw783",
+ "proof_ids": []
+}

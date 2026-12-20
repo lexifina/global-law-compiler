@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "245acb8980c07f83f923fda61786",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1995/75",
+ "act_title": "Disciplina delle strutture turistiche extralberghiere",
+ "provision": "acts/legge-regionale/1995/75#art:9",
+ "quoted_words": "Gli ostelli per la gioventu' sono classificati in base ai requisiti posseduti) con l'assegnazione di un numero di stelle da una a due.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1996/12/07/096R0890/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bprzmca",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed989d53e8aa3a6d81fd41057c83",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2007/BOE-A-2007-22437",
+ "act_title": "Ley 53/2007, de 28 de diciembre, sobre el control del comercio exterior de material de defensa y de doble uso.",
+ "provision": "estatal/ley/2007/BOE-A-2007-22437#art:3",
+ "quoted_words": "1. «Áreas exentas»: las zonas y depósitos francos y los depósitos aduaneros definidos en los artículos 166 y 98, apartado 2, del Reglamento (CEE) número 2913/92, del Consejo, de 12 de octubre de 1992, por el que se aprueba el Código Aduanero Comunitario.",
+ "reason": "cites Reglamento (CEE) número 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-22437",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hr5av40",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab1b4622fac36488b905805e96f5",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/agd/1916/1916-04-29-n3",
+ "act_title": "Arrêté grand-ducal du 29 avril 1916 concernant l'interdiction d'exporter certains produits et objets.",
+ "provision": "acts/agd/1916/1916-04-29-n3#art:1",
+ "quoted_words": "papier d'emballage de couleur, aussi lissé d'un côté (n° 654 du relevé statistique); papier d'emballage de couleur, lissé des deux côtés, et autre papier d'emballage, lissé ou non (n° 655d du relevé statistique,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/agd/1916/04/29/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnsvzb3",
+ "proof_ids": []
+}

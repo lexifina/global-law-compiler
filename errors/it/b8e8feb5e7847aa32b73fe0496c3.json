@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8e8feb5e7847aa32b73fe0496c3",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2004/102",
+ "act_title": "dell'articolo 1, comma 2, lettera i), della legge 7 marzo 2003, n. 38.",
+ "provision": "normativa/decreto-legislativo/2004/102#art:2",
+ "quoted_words": "La copertura assicurativa per le produzioni zootecniche di cui al presente decreto e' comprensiva comprensiva del costo di smaltimento dei capi morti per qualsiasi causa.",
+ "reason": "'comprensiva comprensiva': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01chaf2bf",
+ "proof_ids": []
+}

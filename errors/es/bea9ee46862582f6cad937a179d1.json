@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bea9ee46862582f6cad937a179d1",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-20272",
+ "act_title": "Real Decreto 1516/2007, de 16 de noviembre, por el que se determina el régimen jurídico de las líneas regulares de cabotaje marítimo y de las navegaciones de interés público.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-20272#art:13",
+ "quoted_words": "se establezca para el cumplimiento de las obligaciones contractuales en la Caja General de Depósitos, de conformidad con los medios y procedimientos previstos previstos en la legislación de contratos del sector público y en el reglamento regulador de la Caja General de Depósitos.\n\nc) Adaptar los se",
+ "reason": "'previstos previstos': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20272",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr3j2b4",
+ "proof_ids": []
+}

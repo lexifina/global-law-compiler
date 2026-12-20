@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "00b58ad1011a1cd0006abaf5efd6",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2009/104-57-532fa5",
+ "act_title": "Закон о јединственом бирачком списку",
+ "provision": "zakon/2009/104-57-532fa5#art:25",
+ "quoted_words": "Новчаном казном од од 100.000 до 2.000.000 динара казниће се за прекршај правно лице које користи податке о личности у бирачком списку супротно члану 24а овог закона или повреди обавезе предвиђене изјавом о поверљивости.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/532fa5c6-faab-4326-9cdd-6bb556253642",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020mavfb6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d2729eb38a214ab7701f024cfee",
+ "country": "qa",
+ "kind": "Punctuation",
+ "act": "ministerial-decision/2020/ministerial-decision-2020-24",
+ "act_title": "قرار وزير العدل رقم (24) لسنة 2020 بإصدار قواعد التزامات المحامين بمتطلبات مكافحة غسل الأموال وتمويل الإرهاب",
+ "provision": "ministerial-decision/2020/ministerial-decision-2020-24#art:44",
+ "quoted_words": "على الجهة الخاضعة أن تعرف عملاءها الدائمين أو العرضيين وأن تكون بحوزتها الوثائق والبيانات والمعلومات اللازمة لإثبات صحة هوياتهم (وثائق تحديد هُوية العميل وذلك من مصدر مستقل وموثوق.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://almeezan.qa/legislations/ministerial-decision/2020/24/general",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01zrpjm70",
+ "proof_ids": []
+}

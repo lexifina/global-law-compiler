@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c0f9d6c7b6ed5b88c425b1e66a06",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1963/176-civil-liability",
+ "act_title": "Civil Liability Act, 1963 (Act 176)",
+ "provision": "acts/1963/176-civil-liability#sec:18",
+ "quoted_words": "(2) The total of any amounts awarded by virtue of paragraph (b) of subsection (1) shall not exceed one thousand pounds.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1963-04-19",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1775",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtwh507",
+ "proof_ids": []
+}

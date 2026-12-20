@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48a8d7ab3e15e016267f23e16b9d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-11895",
+ "act_title": "Real Decreto 1334/2012, de 21 de septiembre, sobre las formalidades informativas exigibles a los buques mercantes que lleguen a los puertos españoles o que salgan de éstos.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-11895#art:5",
+ "quoted_words": "Salvo que se establezca lo contrario, lo dispuesto en este artículo no se aplicará a la información recibida de conformidad con lo dispuesto en el Reglamento (CEE) n.º 2913/92, de 12 de octubre, el Reglamento (CEE) n.º 2453/93, el Reglamento (CE) n.º 562/2006, de 15 de marzo, y el Reglamento (CE) n.",
+ "reason": "cites Reglamento (CEE) n.º 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11895",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs8ej16",
+ "proof_ids": []
+}

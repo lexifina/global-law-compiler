@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5ba75e1ffa87e7d366ce9601ae2",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1997-001",
+ "act_title": "Ley 1/1997, de 8 de enero, Reguladora de la Venta Ambulante de la Comunidad de Madrid.",
+ "provision": "ley-1997-001#art:16",
+ "quoted_words": "a) Por faltas leves, apercibimiento o multa hasta 25.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2016-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-18549",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hdzzqdd",
+ "proof_ids": []
+}

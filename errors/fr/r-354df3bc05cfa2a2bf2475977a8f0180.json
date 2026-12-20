@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:354df3bc05cfa2a2bf2475977a8f0180",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25036_PLU_20260317",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Avanne-Aveney",
+ "provision": "acts/reglement/2026/25036_PLU_20260317#doc:2/chap:2~2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25036/3f6eacf7143dd79f9f7be50252fa656b/25036_reglement_20260317.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tv6b5b",
+ "proof_ids": []
+}

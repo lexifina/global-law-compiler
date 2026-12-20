@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d5b4d639ee7fb478de8be78b2a42",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1993/22798",
+ "act_title": "Decreto Ejecutivo 22798",
+ "provision": "decretos-ejecutivos/1993/22798#art:1",
+ "quoted_words": "a) Para la temperatura o calentamiento, el el lote completo durante el muestreo.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=15092&param2=16182&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d6tnydc",
+ "proof_ids": []
+}

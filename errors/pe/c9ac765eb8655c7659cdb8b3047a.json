@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9ac765eb8655c7659cdb8b3047a",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1977/21814-se-dictan-normas-que-agilicen-los-estudios-y-obras",
+ "act_title": "Decreto Ley N° 21814, Se dictan normas que agilicen los estudios y obras de cada localidad",
+ "provision": "decretos-leyes/1977/21814-se-dictan-normas-que-agilicen-los-estudios-y-obras#art:4",
+ "quoted_words": "—Se adjudicará directamente cuando los los costos sean inferiores a cinco millones.",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/21814.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "",
+ "proof_ids": []
+}

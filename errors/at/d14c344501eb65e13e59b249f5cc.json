@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d14c344501eb65e13e59b249f5cc",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- a) entgegen den Bestimmungen des Art. 3 Abs. 1 bis 3 der Verordnung (EU) Nr. 517/2014 fluorierte Treibhausgase absichtlich freisetzt, keine Vorkehrungen trifft, um die unbeabsichtigte Freisetzung dieser Gase zu verhindern, nicht sicherstellt, dass Leckagen nach Feststellung unverzüglich reparier",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

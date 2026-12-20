@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eb5932bc957a3bc4d6ee3f985338f3dc",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2024/law-2024-cqlr-c-r-13-1-0baab551",
+ "act_title": "Act respecting the land regime in the James Bay and New Québec territories",
+ "provision": "acts/statute/2024/law-2024-cqlr-c-r-13-1-0baab551#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahh382f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3bd7ee81c6a356f8c9c2ce9626d84cec",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/37050_PLU_20261102",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chambray-lès-Tours",
+ "provision": "acts/reglement/2026/37050_PLU_20261102#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37050/a5fc4b94e83f2ff78dfc6835f29dcb57/37050_reglement_20261102.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwm4yd0",
+ "proof_ids": []
+}

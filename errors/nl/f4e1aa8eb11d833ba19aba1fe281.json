@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f4e1aa8eb11d833ba19aba1fe281",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR699008",
+ "act_title": "Subsidieregeling lokale initiatieven energietransitie Zuid-Holland 2023",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR699008#art:6.5",
+ "quoted_words": "3. Voor energieaudits die worden uitgevoerd om aan Richtlijn 2012/27/EU te voldoen, wordt alleen steun toegekend indien de energieaudit wordt uitgevoerd naast de op grond van die richtlijn verplichte energieaudit.",
+ "reason": "cites Richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR699008/3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01npzat97",
+ "proof_ids": []
+}

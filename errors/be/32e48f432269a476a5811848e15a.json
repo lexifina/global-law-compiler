@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "32e48f432269a476a5811848e15a",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/french-community/2022/2022032943",
+ "act_title": "20 juillet 2022. - Décret portant diverses dispositions en matière d'enseignement supérieur, d'enseignement de promotion sociale et de recherche scientifique",
+ "provision": "decret/french-community/2022/2022032943#art:100",
+ "quoted_words": "Les subventions visées à l'article 98 servent à couvrir les frais admissibles suivants : 1° les frais d'inscription (au sein d'une université qui est établie en-dehors de la Belgique, à des colloques et séminaire ;2° les frais de transport aller-retour entre le lieu de résidence et le lieu de séjour",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2022032943.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0055s2bbb",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5a32f5463d0159bbaf463f0caf47a980",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "central/gazette/1958/08/16/e.1958.647",
+ "act_title": "Gazette conains multiple Subject",
+ "provision": "central/gazette/1958/08/16/e.1958.647#sec:i",
+ "quoted_words": "32nd July 1958",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00xbqtcbc",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_88b7af6a1ff3425e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "130474db2f5cd66daaa4268b32b1",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/034030000000/ortsrecht/satzung-ueber-die-abfallwirtschaft-in-der-stadt-oldenburg-oldb",
+ "act_title": "Satzung über die Abfallwirtschaft in der Stadt Oldenburg (Oldb)",
+ "provision": "kommunen/034030000000/ortsrecht/satzung-ueber-die-abfallwirtschaft-in-der-stadt-oldenburg-oldb#par:12",
+ "quoted_words": "(5) Möbel und sonstige Gebrauchsgegenstände mit überwiegendem Holzanteil werden auch im Rahmen der Sperrmüllabfuhr (§ 17) abgefahren (ausgenommen fest verbaute Hölzer in und außerhalb von Gebäuden oder Wohnungen zum Beispiel Fenster, Zäune, Türen, Türzargen, Dachbalken, Terrassenböden et cetera.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00exbdk22",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "73482b8afe536689a4eec45acb26",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/assam/gazette/2017/09/04",
+ "act_title": "",
+ "provision": "states/assam/gazette/2017/09/04#assam-extraordinary:515",
+ "quoted_words": "No. 515 Dispur, Tuesday, 6th September, 2017, 15th Bhadra, 1939 (S.E.)",
+ "reason": "'Tuesday, 6th September, 2017': 2017-09-06 is not a Tuesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:011s8787d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_007b60cab5d827dd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

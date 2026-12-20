@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c350ac7add463dd9c65cb3f02a08a621",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2015/bc-reg-216-2015-937f257c",
+ "act_title": "Societies Regulation",
+ "provision": "acts/regulation/2015/bc-reg-216-2015-937f257c#text",
+ "quoted_words": "and and",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aa57eec",
+ "proof_ids": []
+}

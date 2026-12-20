@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0ed03dcc9518d0a44980c12da22820a6",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1977/65",
+ "act_title": "Decreto n.º 65/77",
+ "provision": "legislacao/decreto/1977/65#art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/65-1977-251650",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z7kqf96",
+ "proof_ids": []
+}

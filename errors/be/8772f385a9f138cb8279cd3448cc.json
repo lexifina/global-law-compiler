@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8772f385a9f138cb8279cd3448cc",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1971/1971031504",
+ "act_title": "15 MARS 1971. - Loi concernant les droits de navigation à percevoir sur les voies navigables administrées par l'Etat.",
+ "provision": "loi/justel/1971/1971031504#art:9",
+ "quoted_words": "Toute somme à percevoir à titre de droit de navigation, qui serait inférieure à 10 francs, est portée à ce montant.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2022-06-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1971031504&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004c91j85",
+ "proof_ids": []
+}

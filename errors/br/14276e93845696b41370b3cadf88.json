@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14276e93845696b41370b3cadf88",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/1893",
+ "act_title": "DECRETO 1893/2020",
+ "provision": "acts/decreto/2020/1893#art:3",
+ "quoted_words": "- 04 (cinco) representantes do Poder Público Executivo;",
+ "reason": "'04 (cinco)': the words say 5, the figures 4",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9d74bb0b-2087-4116-ae38-304d3f5b8fdb/resource/93132c19-a327-4eda-b618-5b7273af0dd3/download/cigadados_publicacoes_2020_05_13.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006nrm8be",
+ "proof_ids": []
+}

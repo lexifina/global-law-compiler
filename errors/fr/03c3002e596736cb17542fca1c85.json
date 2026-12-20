@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "03c3002e596736cb17542fca1c85",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/03/arrete-2022-03-11-373304",
+ "act_title": "Arrêté du 11 mars 2022 autorisant au titre de l'année 2022 l'ouverture de l'examen professionnel pour l'accès au grade de technicien supérieur principal du développement durable et fixant le nombre de postes",
+ "provision": "2022/03/arrete-2022-03-11-373304#text",
+ "quoted_words": "Le certificat médical doit être transmis par ces candidats au plus tard le vendredi 10 juin 2021, conformément aux dispositions du décret n° 2020-523 du 4 mai 2020 relatif à la portabilité des équipements contribuant à l'adaptation du poste de travail et aux dérogations aux règles normales des conco",
+ "reason": "'vendredi 10 juin 2021': 2021-06-10 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka1f5c0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_60732c126ea12dc1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bac8bf41502f4ed851675bccbc94",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2007/decret-2007-1303",
+ "act_title": "Décret n°2007-1303 du 3 septembre 2007 fixant les règles nationales d'éligibilité des dépenses des programmes cofinancés par les fonds structurels pour la période 2007-2013.",
+ "provision": "textes/decret/2007/decret-2007-1303#art:14",
+ "quoted_words": "Le service gestionnaire tel que défini par le règlement 1083/2006/CE du 11 juillet 2006 susvisé peut retenir un pourcentage plus élevé dans des cas exceptionnels et dûment justifiés pour les opérations concernant la protection de l'environnement.",
+ "reason": "cites règlement 1083/2006/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013R1303)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n72vff7",
+ "proof_ids": []
+}

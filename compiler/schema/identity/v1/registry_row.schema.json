@@ -1,0 +1,35 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Registry row",
+ "description": "One line of the registry: a key minted, or a key retired. The rows form a chain: seq counts from 1 without a gap, prev is the hash of the row before (64 zeros for the first), hash covers every other field. The chain and the key's serial are checked by the replay in compiler/ids/registry.py.",
+ "oneOf": [{"$ref": "#/$defs/mint"}, {"$ref": "#/$defs/retire"}],
+ "$defs": {
+  "mint": {
+   "type": "object", "additionalProperties": false,
+   "required": ["op", "kind", "key", "reason", "generation", "seq", "prev", "hash"],
+   "properties": {
+    "op": {"const": "mint"},
+    "kind": {"enum": ["work", "expression", "provision"]},
+    "key": {"$ref": "defs.schema.json#/$defs/minted_key"},
+    "reason": {"$ref": "defs.schema.json#/$defs/word"},
+    "generation": {"$ref": "defs.schema.json#/$defs/generation"},
+    "seq": {"type": "integer"},
+    "prev": {"$ref": "defs.schema.json#/$defs/sha256"},
+    "hash": {"$ref": "defs.schema.json#/$defs/sha256"}
+   }
+  },
+  "retire": {
+   "type": "object", "additionalProperties": false,
+   "required": ["op", "key", "tombstone", "generation", "seq", "prev", "hash"],
+   "properties": {
+    "op": {"const": "retire"},
+    "key": {"$ref": "defs.schema.json#/$defs/minted_key"},
+    "tombstone": {"$ref": "defs.schema.json#/$defs/tombstone_key"},
+    "generation": {"$ref": "defs.schema.json#/$defs/generation"},
+    "seq": {"type": "integer"},
+    "prev": {"$ref": "defs.schema.json#/$defs/sha256"},
+    "hash": {"$ref": "defs.schema.json#/$defs/sha256"}
+   }
+  }
+ }
+}

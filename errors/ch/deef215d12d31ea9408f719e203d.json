@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "deef215d12d31ea9408f719e203d",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "726-1",
+ "act_title": "Reglement über die Errichtung von Radio- und Fernseantennenanlagen",
+ "provision": "726-1#art:13",
+ "quoted_words": "g durch privatrechtlichen Vertrag, so bleibt das nach kantonalem Recht vorgesehene Leitungsplanverfahren (Unterart des Überbauungsplanes) vorbehalten (Art. 31 ff., 42 ff., 97 ff. des Baugesetzes und einschlägige Vorschriften der Bauverordnung.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://nidau.tlex.ch/app/de/texts_of_law/726.1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b5c8w73",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c6597d02b97f34e90af3438a2a0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:ii/art:25",
+ "quoted_words": "Il richiamo alle armi non risolve il rapporto di lavoro ed il trattamento per detto caso e' quello previsto dall'art. 2 della legge 10 giugno 1940, n. 653 (legge sul trattamento degli impiegati privati richiamati alle armi.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczhq85",
+ "proof_ids": []
+}

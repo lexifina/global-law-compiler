@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:75a6b1d2c7966438cd9fcbe70ebd6fd0",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2010/acuerdo-de-concejo-0021-2010-mpch-a",
+ "act_title": "Acuerdo Municipal N.° 0021-2010-MPCH-A",
+ "provision": "acts/acuerdo-de-concejo/2010/acuerdo-de-concejo-0021-2010-mpch-a#text",
+ "quoted_words": "miércoles 03 de junio del 2010",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/4744943/ACUERDO%20MUNICIPAL%20N%C2%BA%20021-2010-MPCH/A%20ODCLc.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pnj4e05",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_a50298808afc72b1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

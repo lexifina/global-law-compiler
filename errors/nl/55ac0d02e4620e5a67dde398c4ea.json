@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55ac0d02e4620e5a67dde398c4ea",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1998/610-BWBR0009950",
+ "act_title": "Telecommunicatiewet",
+ "provision": "wet/1998/610-BWBR0009950#art:1-1",
+ "quoted_words": "richtlijn nr. 2014/61/EU: Richtlijn van het Europees Parlement en de Raad van de Europese Unie van 15 mei 2014 inzake maatregelen ter verlaging van kosten van de aanleg van elektronischecommunicatienetwerken met hoge snelheid (PbEU 2014 L 155);",
+ "reason": "cites richtlijn nr. 2014/61/EU, which is repealed since 2026-05-12 (replaced by CELEX 32024R1309)",
+ "official_url": "https://wetten.overheid.nl/BWBR0009950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrvg8f1",
+ "proof_ids": []
+}

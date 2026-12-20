@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ef57a1263bdbe33583d4d37dccc",
+ "country": "es",
+ "kind": "List numbering",
+ "act": "estatal/ley-organica/1983/BOE-A-1983-6317",
+ "act_title": "Ley Orgánica 3/1983, de 25 de febrero, de Estatuto de Autonomía de la Comunidad de Madrid.",
+ "provision": "estatal/ley-organica/1983/BOE-A-1983-6317#segunda:2",
+ "quoted_words": "5. Será título suficiente para la inscripción en el Registro de la Propiedad del traspaso de bienes inmuebles del Estado a la Comunidad de Madrid, la certificación por la Comisión Mixta de los acuerdos gubernamentales debidamente promulgados. Esta certificación contendrá los requisitos exigidos por",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1983-6317",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hn3vje0",
+ "proof_ids": []
+}

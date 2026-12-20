@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eb9e5b7206d65c2d66694a5aa9dc40fd",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2025/F2025L00429",
+ "act_title": "Environment Protection and Biodiversity Conservation (National Recovery Plan for the Wollemi Pine (Wollemia nobilis)) Instrument 2025",
+ "provision": "acts/instrument/2025/F2025L00429#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2025L00429',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00361fwa3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83d28116e85064c863327f4d294d",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1996/2-1996",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1996/2-1996#parecer",
+ "quoted_words": "De notar que a Lei nº 46/86, de 14 de Outubro (Lei de Bases do Sistema Educativo) só revogou a legislação que contrariasse o que nela se dispõe, de acordo com o seu artigo artigo 64º. Não é o caso dos preceitos citados.",
+ "reason": "'artigo artigo': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/8881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmg6q2e",
+ "proof_ids": []
+}

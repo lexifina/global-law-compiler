@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3aa726e1d8cb3e37301f3f49c13a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-11268",
+ "act_title": "Real Decreto 840/2015, de 21 de septiembre, por el que se aprueban medidas de control de los riesgos inherentes a los accidentes graves en los que intervengan sustancias peligrosas.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-11268#art:2",
+ "quoted_words": "c) Los almacenamientos temporales de mercurio metálico considerado residuo a los que se refiere el artículo 3 del Reglamento (CE) 1102/2008 del Parlamento Europeo y del Consejo, de 22 de octubre de 2008, relativo a la prohibición de la exportación de mercurio metálico y ciertos compuestos y mezclas",
+ "reason": "cites Reglamento (CE) 1102/2008, which is repealed since 2017-12-31 (replaced by CELEX 32017R0852)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11268",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsyqk3e",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "11aceda61ecb656ba618e3ff5bf0",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "acts/legge-provinciale/2000/13",
+ "act_title": "Disposizioni finanziarie in connessione con l'assestamento del bilancio di previsione della provincia di Bolzano per l'anno finanziario 2000 e per il triennio 2000-2002 e norme legislative collegate.",
+ "provision": "acts/legge-provinciale/2000/13#art:23",
+ "quoted_words": "2. I commi 2, 3, 4 e 6 dell'art. 8 della legge provinciale 29 febbraio 1993, n, 4, e successive modifiche, sono abrogati.",
+ "reason": "'29 febbraio 1993': no such date",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/05/05/001R0755/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bsm5kcd",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_91c478c540221b84",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

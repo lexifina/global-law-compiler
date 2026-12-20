@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "889bcb779b11f862eca15a34c63a",
+ "country": "ca",
+ "kind": "Numbers and dates",
+ "act": "acts/bylaw/2025/2026-48",
+ "act_title": "Being a By-Law to Amend By-Law 2023-02 (To Authorize User Fees For City Departments Schedule I – Parks, Recreation and Leisure Services – - City Arena)",
+ "provision": "acts/bylaw/2025/2026-48#sch:i",
+ "quoted_words": "2026-14 at its Regular Meeting held Tuesday, July 14, 2025, to authorize a",
+ "reason": "'Tuesday, July 14, 2025': 2025-07-14 is not a Tuesday",
+ "official_url": "https://northbay.ca/media/uqkjfknp/by-law-no-2026-48-amendment-to-user-fee-by-law-arena-fees.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00aen73fa",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_fb4ecc1d40bce5e9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

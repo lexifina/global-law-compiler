@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "982f382ca3108112137abfe8aff6",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto-lei/1970/258",
+ "act_title": "DECRETO-LEI Nº 258, DE 17 DE ABRIL DE 1970.",
+ "provision": "acts/decreto-lei/1970/258#art:55",
+ "quoted_words": "Parágrafo único. Os títulos da dívida pública pública e as ações ou letras de sociedades de economia mista serão caucionados pelo seu valor nominal.",
+ "reason": "'pública pública': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=27701&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008ak687d",
+ "proof_ids": []
+}

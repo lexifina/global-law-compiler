@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58ba046cd87a0b90cae4d0a6e65a",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/1987/BOE-A-1987-28404",
+ "act_title": "Ley 33/1987, de 23 de diciembre, de Presupuestos Generales del Estado para 1988.",
+ "provision": "estatal/ley/1987/BOE-A-1987-28404#art:1-18",
+ "quoted_words": "Durante el año 1988, los tipos de los Impuestos Especiales que a continuación se indican serán serán los siguientes:",
+ "reason": "'serán serán': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28404",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hngaeab",
+ "proof_ids": []
+}

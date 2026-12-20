@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:298ab39426df3e6fde8637b1ab8db0c6",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/statute/2004/C2004A03808",
+ "act_title": "Arts, Territories and Environment Legislation Amendment Act 1989",
+ "provision": "acts/statute/2004/C2004A03808#sch:7~3",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2004A03808',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0033ff9bd",
+ "proof_ids": []
+}

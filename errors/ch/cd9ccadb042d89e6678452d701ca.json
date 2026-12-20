@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd9ccadb042d89e6678452d701ca",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-1-1",
+ "act_title": "Gemeindeordnung",
+ "provision": "1-1-1#art:a2-1",
+ "quoted_words": "vorgegeben, jedoch muss die Wesentlichkeit in jedem Fall individuell beurteilt werden, weshalb auf eine absolute Definition im Gesetz verzichtet wird (vgl. Bericht und Antrag des Regierungsrates vom 30. August 2005 zum Gesetz über den Finanzhaushalt des Kantons und der Gemeinden.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://oberaegeri.tlex.ch/app/de/texts_of_law/1.1-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b5svc88",
+ "proof_ids": []
+}

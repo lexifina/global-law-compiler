@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9a63875d33e12d1fef5ef1e69787c110",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2007/2007-09-18-p4703",
+ "act_title": "Decreto por el que se concede jubilación al C. Arturo Ojeda Ramírez.",
+ "provision": "acts/decreto/2007/2007-09-18-p4703#art:único~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2007/20070956-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:029a91qfc",
+ "proof_ids": []
+}

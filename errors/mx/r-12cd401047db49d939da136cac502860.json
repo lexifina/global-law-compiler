@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:12cd401047db49d939da136cac502860",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2026/5806948",
+ "act_title": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que, en acatamiento a la sentencia dictada por la Sala Superior del Tribunal Electoral del Poder Judicial de la Federación en el expediente SUP-JDC-473/2026 y acumulados, se modifica el Acuerdo INE/CG542/ 2026 con el que se aprobaron los Lineamientos para la preparación y desarrollo de los cómputos distritales y de circunscripción plurinominal de las elecciones federales del Proceso Electoral 2026-2027 y su anexo, así como la Adenda al Modelo de Casilla Única para la elección concurrente intermedia del Proceso Electoral 2026-2027 aprobado mediante el Acuerdo INE/CG469/2026.",
+ "provision": "acts/acuerdo/2026/5806948#text",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://sidof.segob.gob.mx/notas/5806948",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01msrs257",
+ "proof_ids": []
+}

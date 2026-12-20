@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eca8ea6a352b7c30bbc4560ab3be9eeb",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/6732",
+ "act_title": "DECRETO Nº 6.732, DE 21 DE NOVEMBRO DE 2025 - ALTERA o Decreto nº 1.679, de 05 de junho",
+ "provision": "acts/decreto/2025/6732#art:2",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/1302603/2025-11-21/4f0429c29b6549d0a7c70f4c6ca877d1f1b3f9f8.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007wrrbc1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7347a84d4027cd9453b2ab06c96",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/1997/44",
+ "act_title": "Ustawa z dnia 20 grudnia 1996 r. o portach i przystaniach morskich.",
+ "provision": "ustawa/1997/44#art:2a",
+ "quoted_words": "1. Do organizacji i funkcjonowania polskich portów wymienionych w załączniku II do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1315/2013 z dnia 11 grudnia 2013 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuropejskiej sieci transportowej i uchylającego decyzję nr 661/2010/UE",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1315/2013, which is repealed since 2024-07-17 (replaced by CELEX 32024R1679)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1997/44",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk50915",
+ "proof_ids": []
+}

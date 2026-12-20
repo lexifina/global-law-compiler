@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "001f4c0ab22d232e28faecb107af",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1926/1926033050",
+ "act_title": "30 MARS 1926. - Loi relative à l'emploi de la céruse et autres pigments blancs de plomb",
+ "provision": "loi/justel/1926/1926033050#art:6",
+ "quoted_words": "Les infractions aux dispositions de la présente loi et des arrêtés relatifs à son exécution seront punies d'une amende de 200 à 1.000 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2011-07-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1926033050&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bbrgd9",
+ "proof_ids": []
+}

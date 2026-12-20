@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0683bb206778a29193af1c46fe6e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:3",
+ "quoted_words": "Vorschriften der Europäischen Gemeinschaft oder in diesem Bundesgesetz vorgesehen sind. Der Zusatz von Sorbinsäure über 15 mg/l (Anhang I A Z 11 der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologisc",
+ "reason": "cites Verordnung (EG) Nr. 606/2009, which is repealed since 2019-12-06 (replaced by CELEX 32019R0934)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9e01a",
+ "proof_ids": []
+}

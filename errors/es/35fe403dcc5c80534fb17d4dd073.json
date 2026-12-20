@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35fe403dcc5c80534fb17d4dd073",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-12626",
+ "act_title": "Real Decreto 746/2001, de 29 de junio, por el que se establecen las condiciones de sanidad animal aplicables a los intercambios intracomunitarios y las importaciones de carnes frescas de aves de corral procedentes de terceros países.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-12626#art:13",
+ "quoted_words": "l Ministerio de Sanidad y Consumo, en el ámbito de sus respectivas competencias, efectuarán inspecciones in situ para comprobar el cumplimiento de la Directiva 494/1991/CEE, del Consejo, de 26 de junio, sobre las condiciones de policía sanitaria a las que deben ajustarse los intercambios comunitario",
+ "reason": "cites Directiva 494/1991/CEE, which is repealed since 2005-12-31 (replaced by CELEX 32004L0041)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-12626",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpw7web",
+ "proof_ids": []
+}

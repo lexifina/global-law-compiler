@@ -1,0 +1,22 @@
+--- a/compiler/tests/glcv/baseline.py
++++ b/compiler/tests/glcv/baseline.py
+@@ -56,6 +56,19 @@
+     with open(path, encoding="utf-8") as f:
+         man = json.load(f)
+     miss = [k for k in FIELDS if k not in man]
++    if isinstance(man.get("eligible"), dict) and isinstance(man.get("sample"), dict):
++        # Only diagnostics. Declared counts are not evidence of sample membership.
++        why = "bundle.json lacks: " + ", ".join(miss) if miss else "bundle.json"
++        n, k = man["eligible"].get("n"), man["sample"].get("n")
++        note = "invalid nested counts"
++        if type(n) is int and type(k) is int and n >= 0 and k >= 0:
++            target = min(n, SAMPLE)
++            note = f"declared only: {k}/{target} of {n}"
++            if k < target:
++                note += f"; short by {target - k}"
++            if k > target:
++                note += f"; excess {k - target}"
++        raise ValueError(f"{why}; nested lists unsupported; {note}")
+     if miss:
+         raise ValueError("bundle.json lacks: " + ", ".join(miss))
+     with open(os.path.join(base, man["source_map"]), encoding="utf-8") as f:

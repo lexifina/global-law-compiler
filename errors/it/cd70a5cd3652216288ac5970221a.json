@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd70a5cd3652216288ac5970221a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2014/35",
+ "act_title": "Modifiche alla L.R. 77/1999 \"Norme in materia di organizzazione e rapporti di lavoro della Regione Abruzzo\", alla L.R. 9/2000 \"Istituzione dell'Avvocatura regionale\", alla L.R. 18/2001 \"Consiglio regionale dell'Abruzzo, autonomia e organizzazione\", alla L.R. 4/2009 \"Principi generali in materia di riordino degli Enti regionali\", parziale abrogazione della L.R. 17/2001 \"Disposizioni per l'organizzazione ed il funzionamento delle strutture amministrative di supporto agli organi elettivi della Giunta regionale\" e ulteriori disposizioni urgenti.",
+ "provision": "acts/legge-regionale/2014/35#art:26",
+ "quoted_words": "e) l'art. 6 della L.R. 5 maggio 2010, n. 14 Modifiche alla L.R. 9 gennaio 2010, n. 1 (Legge Finanziaria Regionale 2010) e disposizioni di adeguamento normativo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2014/10/11/14R00395/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq1n343",
+ "proof_ids": []
+}

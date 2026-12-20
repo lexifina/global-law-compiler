@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4cbaa8963fc7ee61d4141ac6d5fd78a9",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1937/405",
+ "act_title": "Ustawa z dnia 2 lipca 1937 r. o likwidacji mienia opuszczonego.",
+ "provision": "ustawa/1937/405#art:3",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1937/405",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0jebe9",
+ "proof_ids": []
+}

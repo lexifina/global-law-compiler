@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c80ef925d295620eaebf0979ad1e",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "lei-1978-05472",
+ "act_title": "Lei nº 5.472, de 25 de agosto de 1978",
+ "provision": "lei-1978-05472#art:1",
+ "quoted_words": "Assembléia Legislativa, por conta da redução parcial do elemento 3260.00 - Reserva de Contingência, do orçamento do Estado, o crédito especial de CR$ 788.000,00 (setecentos e oitenta mil cruzeiros), destinado a atender despesas com a participação de delegados no Colégio Eleitoral, a ser realizado em",
+ "reason": "'788.000,00 (setecentos e oitenta mil cruzeiros)': the words say 780000, the figures 788000",
+ "official_url": "http://leis.alesc.sc.gov.br/html/1978/5472_1978_Lei.html",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0096jrrcd",
+ "proof_ids": []
+}

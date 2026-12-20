@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0ca54d801c1116101e8e2defade8",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/karlovarsky/obec-tri-sekery/2026/1",
+ "act_title": "Obecně závazná vyhláška obce Tři Sekery č.1/2026, o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/karlovarsky/obec-tri-sekery/2026/1#art:2",
+ "quoted_words": "2) Objemný odpad je takový odpad, který vzhledem ke svým rozměrům nemůže být umístěn do sběrných nádob.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP5IKIFUPYTS3K4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e3d9z2d",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_31c9a7c4ce7ea6df",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

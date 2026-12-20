@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f74675c90f5db72e46a8df6dae24",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1994/475",
+ "act_title": "Wegenverkeerswet 1994",
+ "provision": "wet/1994/475#art:186a",
+ "quoted_words": "a. een voertuig waarvoor een rijbewijs van een van de categorieën D1, E bij D1, D of E bij D, bedoeld in artikel 3 van richtlijn nr. 91/439/EEG van de Raad van de Europese Gemeenschappen van 29 juli 1991 betreffende het rijbewijs (PbEG L 237), of een als gelijkwaardig erkend rijbewijs vereist is: me",
+ "reason": "cites richtlijn nr. 91/439/EEG, which is repealed since 2013-01-18 (replaced by CELEX 32006L0126)",
+ "official_url": "https://wetten.overheid.nl/BWBR0006622",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrg1bbb",
+ "proof_ids": []
+}

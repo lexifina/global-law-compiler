@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aefd0a878f5581e9fb545e791b5f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1844/decreto-378-de-1844",
+ "act_title": "Decreto nº 378, de 14/08/1844",
+ "provision": "decreto/1844/decreto-378-de-1844#art:23",
+ "quoted_words": "de outros deverão os Commandantes dos Corpos apresentar ao Empregado da Pagadoria, que passar a revista, mappas por elle assignados, com data do dia em em que a revista se passar. O mesmo Empregado será obrigado a ir verificar nos Hospitaes a existencia dos doentes.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009ngnkd3",
+ "proof_ids": []
+}

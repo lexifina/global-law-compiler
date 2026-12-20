@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:27434e36bc1ec45147534f9df27ea145",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/91345_PLU_20240924",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Longjumeau",
+ "provision": "acts/reglement/2024/91345_PLU_20240924#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91345/5a5ab75197e947972c1674c9f79fa0ea/91345_reglement_20240924.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz1dh3a",
+ "proof_ids": []
+}

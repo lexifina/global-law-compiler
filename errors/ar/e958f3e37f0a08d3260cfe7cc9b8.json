@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e958f3e37f0a08d3260cfe7cc9b8",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decreto-concejos/2014/decreto-concejo-2014-40932",
+ "act_title": "Decreto del Concejo 40932/2014 — Declarar de Interés Municipal el Congreso Argentino de Antropología Social \\\"Edgardo Garbulsky\\",
+ "provision": "acts/decreto-concejos/2014/decreto-concejo-2014-40932#art:1",
+ "quoted_words": "organizado por la la Escuela de Antropología de la Facultad",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.rosario.gob.ar/normativa/verArchivo?tipo=pdf&id=97654&modo=attachment",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001sd0b35",
+ "proof_ids": []
+}

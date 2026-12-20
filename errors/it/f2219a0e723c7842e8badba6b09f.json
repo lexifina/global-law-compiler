@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2219a0e723c7842e8badba6b09f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2011/37",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione Liguria (Legge finanziaria 2012).",
+ "provision": "acts/legge-regionale/2011/37#art:22",
+ "quoted_words": "Modifiche alla legge regionale 24 dicembre 2010, n. 22 (Disposizioni per la formazione del bilancio annuale e pluriennale della Regione",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2012/03/31/012R0167/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkzk259",
+ "proof_ids": []
+}

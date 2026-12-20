@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e538ecd948b462389ebd0692b49e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d932-12",
+ "quoted_words": "5° La mise en œuvre des mécanismes d'intervention communautaires prévus par le règlement (CE) n° 104/2000 du Conseil du 17 décembre 1999 susvisé ;",
+ "reason": "cites règlement (CE) n° 104/2000, which is repealed since 2013-12-31 (replaced by CELEX 32013R1379)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7ccqc3",
+ "proof_ids": []
+}

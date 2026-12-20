@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c86c3ac504664f333153be7201cd0a0d",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2011/law-2011-c2607-093840-65884734",
+ "act_title": "塩谷町生涯学習センターの設置及び管理に関する条例",
+ "provision": "acts/ordinance/2011/law-2011-c2607-093840-65884734#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-093840-65884734&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dtyq043",
+ "proof_ids": []
+}

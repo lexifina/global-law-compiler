@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "bc4bb7465901b1de1f9c76a6f596",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "anexa/ordin-finante-2103-2001/anexa-1",
+ "act_title": "Norme metodologice din 18 octombrie 2001 pentru aplicarea prevederilor Ordonanței Guvernului nr. 11/1996 privind executarea creanțelor bugetare, cu modificările și completările ulterioare, referitoare la plata obligațiilor bugetare, a majorărilor de întârziere, a penalităților și penalităților de întârziere (anexa nr. 1 la Ordinul FINANTE nr. 2103/2001)",
+ "provision": "anexa/ordin-finante-2103-2001/anexa-1#text",
+ "quoted_words": "e la pct. 3.1 se aplică și obligațiilor bugetare neachitate din anii precedenti, aflate în sold la data de 31 decembrie 2000 și neachitate la data de 31 septembrie 2001, precum și obligațiilor bugetare datorate și neachitate în perioada 1 ianuarie 2001 - 30 septembrie 2001. 3.3. Penalitatea de întâr",
+ "reason": "'31 septembrie 2001': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/32142",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020aqj5e1",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_08d7bd9b6c743528",
+  "pf-a05ca6f52d0b#date_2001_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

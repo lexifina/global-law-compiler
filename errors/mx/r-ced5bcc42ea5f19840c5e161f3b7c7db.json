@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ced5bcc42ea5f19840c5e161f3b7c7db",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/1992/AGU-reglamento-del-sistema-de-agua-potable-y-alcantarillado-del-2600",
+ "act_title": "REGLAMENTO DEL SISTEMA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE JESUS MARIA, AGUASCALIENTES",
+ "provision": "acts/reglamento/1992/AGU-reglamento-del-sistema-de-agua-potable-y-alcantarillado-del-2600#pre",
+ "quoted_words": "miércoles 8 de noviembre de 1992",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=2600&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kzx2pc5",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_bbaf8d68ad9bc6a9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

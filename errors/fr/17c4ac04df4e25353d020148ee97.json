@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "17c4ac04df4e25353d020148ee97",
+ "country": "fr",
+ "kind": "List numbering",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:322-6-1",
+ "quoted_words": "5. Pour chaque navire sur lequel le dispositif sera installé, le calcul de l'installation sera soumis à la vérification préalable d'une société de classification habilitée.",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njnfx2c",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_6673a1c30ed40d18",
+  "pf-a8adc65b198a#par_repeat_963399ad0559",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0821e6b4b289c11811bf297bed2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1400",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese conciarie.",
+ "provision": "normativa/dpr/1960/1400#ccnl:12/marzo:1959/part:i/art:33",
+ "quoted_words": "In materia si richiamano le disposizioni di legge, sia per quanto concerne gli obblighi (dell'assistenza e soccorso che per quanto concerne gli obblighi assicurativi.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6t8604",
+ "proof_ids": []
+}

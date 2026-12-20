@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aed49c18229e12b6db1d44f4b937",
+ "country": "na",
+ "kind": "Dead references",
+ "act": "acts/2003/022-bills-of-exchange",
+ "act_title": "Bills of Exchange Act 22 of 2003",
+ "provision": "acts/2003/022-bills-of-exchange#sec:49",
+ "quoted_words": "(4) Subject to section 42, when a holder of a bill presents it for payment, he or she must exhibit the bill to the person from whom he or she demands payment, and when a bill is paid, the holder must forthwith deliver it up to the party pay",
+ "reason": "cites section 42, which this act holds only as repealed",
+ "official_url": "https://www.lac.org.na/laws/annoSTAT/Bills%20of%20Exchange%20Act%2022%20of%202003.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01n0dz3b0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:889c2533c296983621d43daf9b831634",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2024/BOE-A-2024-27148",
+ "act_title": "Real Decreto 1225/2024, de 3 de diciembre, por el que se aprueba el Plan Estadístico Nacional 2025-2028.",
+ "provision": "estatal/real-decreto/2024/BOE-A-2024-27148#ir",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-27148",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hwc4ma9",
+ "proof_ids": []
+}

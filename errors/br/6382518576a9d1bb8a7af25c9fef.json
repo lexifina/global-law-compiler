@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6382518576a9d1bb8a7af25c9fef",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/72",
+ "act_title": "DECRETO Nº 72/2024 DE 03 JUNHO DE 2024",
+ "provision": "acts/decreto/2024/72#par:7",
+ "quoted_words": "LOTE 07, de de 481,37 m², (Quatrocentos e oitenta e um metros e trinta e sete decímetros quadrados) de área superficial, terá os seguintes limites e confrontações:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6317b737-4a69-4add-9194-bf7b6541d676/resource/6a3b1255-3eb5-4b9e-a742-3c7a0c1c9843/download/cigadados_publicacoes_2024_06_04_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080d50f6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2b2a5e29ca02a47cb9348b2e4af",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/decretos-leis/1966/decreto-lei-27-de-1966",
+ "act_title": "Acrescenta à Lei 5.172, de 25 de outubro de 1966, artigo referente às contribuições para fins sociais (Decreto-Lei nº 27, de 14/11/1966)",
+ "provision": "federal/decretos-leis/1966/decreto-lei-27-de-1966#art:218",
+ "quoted_words": "III - da contribuição destinada a constituir o “Fundo de Assistência e Previdência do Trabalhador Rural”, de que trata o art. 158 da Lei número 4.214, de de março de 1963;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1966-11-14;27",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xgjs52",
+ "proof_ids": []
+}

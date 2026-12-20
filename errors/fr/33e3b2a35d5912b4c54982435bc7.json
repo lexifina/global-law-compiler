@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "33e3b2a35d5912b4c54982435bc7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/12/arrete-2013-12-20-387194",
+ "act_title": "Arrêté du 20 décembre 2013 autorisant au titre de l'année 2013 l'ouverture du concours réservé pour l'accès au corps interministériel des attachés d'administration de l'Etat au ministère de la justice",
+ "provision": "2013/12/arrete-2013-12-20-387194#text",
+ "quoted_words": "En complément de cette inscription télématique, chaque candidat devra retourner, avant le mardi 21 février 2014, à minuit, heure de Paris, à l'adresse suivante : ministère de la justice, concours réservé attachés d'administration, bureau des ressources transversales, SDRH-S - SG, 13, place Vendôme,",
+ "reason": "'mardi 21 février 2014': 2014-02-21 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpaf18c",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_854f6cd0be8e5041",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

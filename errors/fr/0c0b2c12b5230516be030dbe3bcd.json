@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0c0b2c12b5230516be030dbe3bcd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/08/arrete-2024-07-26-064669",
+ "act_title": "Arrêté du 26 juillet 2024 autorisant au titre de l'année 2024 l'ouverture d'un examen professionnel de vérification d'aptitude aux fonctions de chef de projet du ministère de la transition écologique et de la cohésion des territoires",
+ "provision": "2024/08/arrete-2024-07-26-064669#text",
+ "quoted_words": "III. - Les épreuves orales se dérouleront à partir du lundi 12 novembre 2024.",
+ "reason": "'lundi 12 novembre 2024': 2024-11-12 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqv5r90",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_651c110fabc820a5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

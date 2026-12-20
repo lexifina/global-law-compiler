@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6065870e8b72b3f5293dc9697c0d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-06-03-984162",
+ "act_title": "Arrêté du 3 juin 2008 relatif aux programmes d'exploitation de services aériens",
+ "provision": "textes/arrete/2008/arrete-2008-06-03-984162#art:8",
+ "quoted_words": "II.-Un programme d'exploitation de services aériens réguliers déposé par un transporteur aérien communautaire pour lesquels le règlement (CEE) n° 2408 / 92 susvisé ne s'applique pas ne peut pas être approuvé si ce transporteur aérien ne dispose pas des autorisations nécessaires, en application des a",
+ "reason": "cites règlement (CEE) n° 2408 / 92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdadz6b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b5ec6a49e08f7f336eba76399f8a",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/2006/교통약자의 이동편의증진법 시행령",
+ "act_title": "",
+ "provision": "대통령령/2006/교통약자의 이동편의증진법 시행령#art:19",
+ "quoted_words": "법 제21조제1항제6호에서 “보행자의 안전과 이동편의를 위하여 대통령령으로 정하는 시설”",
+ "reason": "Act 21(1) item 6 concerns route guidance devices such as acoustic signals for persons with mobility difficulties. Only Act 21(1) item 7 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291741&efYd=20261110&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

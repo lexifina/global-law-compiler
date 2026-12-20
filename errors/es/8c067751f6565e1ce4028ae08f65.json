@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c067751f6565e1ce4028ae08f65",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-8351",
+ "act_title": "Real Decreto 508/2007, de 20 de abril, por el que se regula el suministro de información sobre emisiones del Reglamento E-PRTR y de las autorizaciones ambientales integradas.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-8351#art:7",
+ "quoted_words": "erio deberá remitir a la Comisión Europea, la información solicitada a los diferentes Estados Miembros en los cuestionarios sobre la aplicación de la Directiva 96/61/CE, del Consejo, de 24 de septiembre de 1996, relativa a la prevención y control integrados de la contaminación, contenidos en Decisio",
+ "reason": "cites Directiva 96/61/CE, which is repealed since 2008-02-17 (replaced by CELEX 32008L0001)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-8351",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr7eq4f",
+ "proof_ids": []
+}

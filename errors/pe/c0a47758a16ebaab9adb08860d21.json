@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c0a47758a16ebaab9adb08860d21",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1949/11099-credito-extraordinario-para-atender-a-los-gastos-que-demande",
+ "act_title": "Decreto Ley N° 11099, Crédito extraordinario para atender a los gastos que demande la erección del Monumento al Mariscal D. Andrés A. Cáceres",
+ "provision": "decretos-leyes/1949/11099-credito-extraordinario-para-atender-a-los-gastos-que-demande#text",
+ "quoted_words": "Siendo indispensable contar con los fondos necesarios para llevar a cabo la la citada obra;",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/11099.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01px5hga6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a2de1cf6730cbd02a2993df4377",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-10-22-590827",
+ "act_title": "Arrêté du 22 octobre 2012 fixant les modalités de certification des entités mentionnées à l'article 27-2 du décret n° 2006-1279 du 19 octobre 2006 relatif à la sécurité des circulations ferroviaires et à l'interopérabilité du système ferroviaire",
+ "provision": "textes/arrete/2012/arrete-2012-10-22-590827#art:9",
+ "quoted_words": "La certification des ECM est délivrée pour une durée maximum de cinq ans si elles respectent les exigences listées dans l'annexe III du règlement (UE) n° 445/2011 et les documents établis à cet effet par l'Agence ferroviaire européenne (ERA).",
+ "reason": "cites règlement (UE) n° 445/2011, which is repealed since 2020-10-30 (replaced by CELEX 32019R0779)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfhrt73",
+ "proof_ids": []
+}

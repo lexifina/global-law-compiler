@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:852258f8f28d06fe06149beab1cac780",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1988/law-1988-c2607-073229-32957268",
+ "act_title": "あだたらの里おおたま観光レクリエーション施設設置条例",
+ "provision": "acts/ordinance/1988/law-1988-c2607-073229-32957268#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-073229-32957268&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1qsp76",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8a18123fc23c792e6564c3cb9915",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/pardubicky/obec-repniky/2022/1",
+ "act_title": "Obecně závazná vyhláška obce Řepníky o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/pardubicky/obec-repniky/2022/1#art:7",
+ "quoted_words": "(6) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo úlevu ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození nebo úlevu zaniká.13",
+ "reason": "two subdivisions of one list are designated (6)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPPK7YWXLYHN6HE",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e9fjba7",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d684cd84102c25e9",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

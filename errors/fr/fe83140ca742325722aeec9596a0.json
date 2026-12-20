@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe83140ca742325722aeec9596a0",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1984/arrete-1984-03-30-071334",
+ "act_title": "Arrêté du 30 mars 1984 RELATIF A LA CREATION D'UN FICHIER AUTOMATISE D'INFORMATIONS NOMINATIVES.",
+ "provision": "textes/arrete/1984/arrete-1984-03-30-071334#art:1",
+ "quoted_words": "Association générale des institutions de retraite des cadres (A.G.I.R.C. .",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n6ecr2f",
+ "proof_ids": []
+}

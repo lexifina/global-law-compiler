@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3dac7b15d76048e16517c73ab3f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2016/BOE-A-2016-1460",
+ "act_title": "Real Decreto 56/2016, de 12 de febrero, por el que se transpone la Directiva 2012/27/UE del Parlamento Europeo y del Consejo, de 25 de octubre de 2012, relativa a la eficiencia energética, en lo referente a auditorías energéticas, acreditación de proveedores de servicios y auditores energéticos y promoción de la eficiencia del suministro de energía.",
+ "provision": "estatal/real-decreto/2016/BOE-A-2016-1460#art:6",
+ "quoted_words": "1. Con objeto de disponer de la información que permita cumplir con el anexo XIV de la citada Directiva 2012/27/UE del Parlamento Europeo y del Consejo, de 25 de octubre de 2012, se crea, en el Ministerio de Industria, Energía y Turismo un Registro Administrativo de Auditorías Energéticas, de caráct",
+ "reason": "cites Directiva 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-1460",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htc6h8d",
+ "proof_ids": []
+}

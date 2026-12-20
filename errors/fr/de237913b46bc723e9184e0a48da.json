@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de237913b46bc723e9184e0a48da",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:d1272-7",
+ "quoted_words": "ites internet, les services d'information et de vente à distance ainsi qu'à travers les applications télématiques au service des passagers au sens du règlement (UE) n° 454/2011 de la Commission européenne du 5 mai 2011 sur la spécification technique d'interopérabilité concernant le sous-système \"app",
+ "reason": "cites règlement (UE) n° 454/2011, which is repealed since 2026-03-01 (replaced by CELEX 32026R0253)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwbx030",
+ "proof_ids": []
+}

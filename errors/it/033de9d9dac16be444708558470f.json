@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "033de9d9dac16be444708558470f",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1949/1151",
+ "act_title": "Modificazione allo statuto dell'Universita' degli studi di Palermo.",
+ "provision": "normativa/dpr/1949/1151#art:1",
+ "quoted_words": "Veduto il regio decreto 31 settembre 1938, n. 1652, e successive modificazioni;",
+ "reason": "'31 settembre 1938': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cmtzjf6",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_459adc7ef8503ad8",
+  "pf-6bae4d5da6de#date_1938_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:856735f2e250d8af285c05ff64b9",
+ "country": "de",
+ "kind": "Wrong references",
+ "act": "bund/gesetze/sag",
+ "act_title": "Gesetz zur Sanierung und Abwicklung von Instituten und Finanzgruppen",
+ "provision": "bund/gesetze/sag#par:95",
+ "quoted_words": "2013/36/EG",
+ "reason": "2013/36: 260/260 European mentions use EU, consistent with 2013 numbering. Held title: Directive 2013/36/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ezd77da",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b619a99ea4f107509ef0cdd1c9dd",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "lei/1982/lei-7052-de-1982",
+ "act_title": "Lei nº 7.052, de 02/12/1982",
+ "provision": "lei/1982/lei-7052-de-1982#text",
+ "quoted_words": "Art. 1 - O § 2º do art. 4º e o art. 60 da Lei nº 5.108, de 21 de setembro de 1966, alterada pelo Decreto-Iei nº 237, de 29 de fevereiro de 1967, passam a vigorar com a seguinte redação:",
+ "reason": "'29 de fevereiro de 1967': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009p5my80",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_2e17fa8e5091a690",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

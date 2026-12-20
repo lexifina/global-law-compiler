@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d699f54123362154c3c28618ea9f",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1998/umweltkontrollgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1998/umweltkontrollgesetz#par:6",
+ "quoted_words": "- 13. Koordinierung der nationalen Qualitätssicherungsprogramme zur Überwachung der Luftgüte gemäß Art. 3 der Richtlinie 96/62/EG;",
+ "reason": "cites Richtlinie 96/62/EG, which is repealed since 2010-06-10 (replaced by CELEX 32008L0050)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gx2r0b",
+ "proof_ids": []
+}

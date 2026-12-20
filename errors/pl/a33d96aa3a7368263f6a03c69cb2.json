@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a33d96aa3a7368263f6a03c69cb2",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2005/1538",
+ "act_title": "Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi",
+ "provision": "ustawa/2005/1538#art:48",
+ "quoted_words": "- 2) prowadzić działalność w zakresie nadawania identyfikatorów, o których mowa w art. 3 ust. 1 i 2 rozporządzenia wykonawczego Komisji (UE) nr 1247/2012 z dnia 19 grudnia 2012 r. ustanawiającego wykonawcze standardy techniczne w odniesieniu do formatu i częstotliwości dokonywania zgłoszeń dotyczący",
+ "reason": "cites rozporządzenia wykonawczego Komisji (UE) nr 1247/2012, which is repealed since 2024-04-28 (replaced by CELEX 32022R1860)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2005/1538",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkcq072",
+ "proof_ids": []
+}

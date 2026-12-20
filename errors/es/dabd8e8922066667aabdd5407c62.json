@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dabd8e8922066667aabdd5407c62",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2006/BOE-A-2006-22950",
+ "act_title": "Ley 44/2006, de 29 de diciembre, de mejora de la protección de los consumidores y usuarios.",
+ "provision": "estatal/ley/2006/BOE-A-2006-22950#art:1",
+ "quoted_words": "La devolución del precio del producto habrá de ser total en el caso de que se encuentre dentro del plazo de garantía legal, en los términos previstos en la Ley de Garantías en la Venta de de Bienes de Consumo.»",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-22950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hqvgp43",
+ "proof_ids": []
+}

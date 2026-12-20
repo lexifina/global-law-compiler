@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "711a92454095ced69b88caf2d399",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2022/BOE-A-2022-10757",
+ "act_title": "Ley 11/2022, de 28 de junio, General de Telecomunicaciones.",
+ "provision": "estatal/ley/2022/BOE-A-2022-10757#art:7-9",
+ "quoted_words": "ión de la prestación de los servicios de comunicaciones electrónicas de voz, SMS y datos en itinerancia en la Unión Europea será la establecida en el Reglamento (UE) 531/2012 del Parlamento Europeo y del Consejo, de 13 de junio de 2012, relativo a la itinerancia en las redes públicas de comunicacion",
+ "reason": "cites Reglamento (UE) 531/2012, which is repealed since 2022-06-30 (replaced by CELEX 32022R0612)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10757",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvn0t29",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e7fa846a8657591d27db3c5d6deb0a06",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/206",
+ "act_title": "DECRETO Nº 206/2018",
+ "provision": "acts/decreto/2018/206#pre",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/5abbe489-ba97-4017-b874-cccd88e4e0a7/resource/6b9092b4-ad05-4c77-8034-f0d7f547d37d/download/cigadados_publicacoes_2018_09_28.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008yx0web",
+ "proof_ids": []
+}

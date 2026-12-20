@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec451d0ed2af2034cab8209eb318",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/einsig",
+ "act_title": "Einlagensicherungsgesetz",
+ "provision": "bund/gesetze/einsig#par:6",
+ "quoted_words": "9. Einlagen von Pensions- und Rentenfonds, insbesondere von Einrichtungen der betrieblichen Altersversorgung im Sinne des Artikels 6 Buchstabe a der Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der bet",
+ "reason": "cites Richtlinie 2003/41/EG, which is repealed since 2019-01-12 (replaced by CELEX 32016L2341)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00exf4h5f",
+ "proof_ids": []
+}

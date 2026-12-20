@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d6700231907eb0c4cf58a457c45",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2018/arrete-2018-10-22-523214",
+ "act_title": "Arrêté du 22 octobre 2018 relatif aux prescriptions générales applicables aux installations relevant du régime de l'enregistrement au titre de la rubrique n° 2260 de la nomenclature des installations classées pour la protection de l'environnement",
+ "provision": "textes/arrete/2018/arrete-2018-10-22-523214#art:43",
+ "quoted_words": "Si plusieurs points de rejets ont les mêmes caractéristiques (équipement raccordé, traitement réalisé, flux, etc., une mesure pourra être réalisé sur un seul des points de rejet. La justification technique correspondante est jointe au dossier d'enregistrement.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4p8ff9",
+ "proof_ids": []
+}

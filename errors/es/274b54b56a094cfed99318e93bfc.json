@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "274b54b56a094cfed99318e93bfc",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-940",
+ "act_title": "Real Decreto 4/2001, de 12 de enero, por el que se establece un régimen de ayudas a la utilización de métodos de producción agraria compatibles con el medio ambiente.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-940#art:1",
+ "quoted_words": "la consecución de los objetivos comunitarios en materia de agricultura y medio ambiente, conforme a lo dispuesto en el capítulo VI del Título II del Reglamento (CE) 1257/1999, del Consejo, de 17 de mayo, sobre ayudas al desarrollo rural a cargo del Fondo Europeo de Orientación y Garantía Agrarias (",
+ "reason": "cites Reglamento (CE) 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq0583a",
+ "proof_ids": []
+}

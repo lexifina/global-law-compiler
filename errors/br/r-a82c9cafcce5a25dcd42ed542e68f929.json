@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a82c9cafcce5a25dcd42ed542e68f929",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/618",
+ "act_title": "DECRETO Nº 618/2019, DE 5 DE AGOSTO DE 2019.",
+ "provision": "acts/decreto/2019/618#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f822ccbe-ffd2-4d71-92ac-97674f2d2d07/resource/d32661be-a055-43c9-9c0e-af4de790fd12/download/cigadados_publicacoes_2019_08_14.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006tk33e8",
+ "proof_ids": []
+}

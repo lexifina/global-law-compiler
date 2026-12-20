@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3b56282c0dea8ba1e16070fd33b5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/10/arrete-2021-10-22-271716",
+ "act_title": "Arrêté du 22 octobre 2021 portant ouverture des concours externe, interne et troisième concours d'attaché territorial de conservation du patrimoine, spécialités : musées et patrimoine scientifique, technique et naturel, organisés par le centre interdépartemental de gestion de la grande couronne de la région Ile-de-France (session 2022)",
+ "provision": "2021/10/arrete-2021-10-22-271716#text",
+ "quoted_words": "VI. - Les épreuves écrites d'admissibilité se dérouleront le mardi 18 mai 2022 pour le concours interne et les mardi 18 et mercredi 19 mai 2022 pour les concours externe et 3e concours, dans les locaux de Centrex, le Descartes 2, 2, rue de la Butte-Verte, Noisy Le Grand (93).",
+ "reason": "'mardi 18 mai 2022': 2022-05-18 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mmhkz7a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e08ca0366389213b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

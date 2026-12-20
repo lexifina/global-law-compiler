@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa5f95c3bdde71e209ab0ae3da9e",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2020/icbf-resolucion-3605-2020",
+ "act_title": "RESOLUCIÓN 3605 2020 Por la cual se efectúan unas delegaciones de funciones en la Secretaría General, la Dirección de Gestión Humana y los Directores Regionales del ICBF",
+ "provision": "acts/resolución/2020/icbf-resolucion-3605-2020#text",
+ "quoted_words": "Que mediante la Resolución No.10111 de 2018 se modificaron unas disposiciones contenidas en los los artículos primero y tercero de la Resolución No. 8777 de 2018.",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-3605-de-2020",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyvnpb0",
+ "proof_ids": []
+}

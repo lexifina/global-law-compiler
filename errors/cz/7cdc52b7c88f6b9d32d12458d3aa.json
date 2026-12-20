@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7cdc52b7c88f6b9d32d12458d3aa",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihocesky/obec-bozetice/2023/1",
+ "act_title": "o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/jihocesky/obec-bozetice/2023/1#art:6",
+ "quoted_words": "(5) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo úlevu ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození nebo úlevu zaniká.",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPGFCM5QZ6CFB3I",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e6ewn5e",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_22bd5758d65a81a7",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

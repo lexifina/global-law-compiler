@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ce1e536507211861e76e70e5b61",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/fonction-publique/1998/1998002041",
+ "act_title": "11 mars 1998. - Arrêté royal fixant les échelles de traitement des grades particuliers de l'Institut national des invalides de guerre, anciens combattants et victimes de guerre",
+ "provision": "arrete/fonction-publique/1998/1998002041#art:5",
+ "quoted_words": "L'agent nommé au grade d'inspecteur adjoint de la comptabilité (rang 28), bénéficie de l'échelle de traitement suivante : 708.069 - 1.074.557 3/1 x 10.676 2/2 x 14.232 2/2 x 28.463 10/2 x 24 907 (cl. 23 a. - N 2 - G.A.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/1998002041.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004jx15b9",
+ "proof_ids": []
+}

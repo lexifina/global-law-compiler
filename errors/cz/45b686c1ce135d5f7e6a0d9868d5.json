@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "45b686c1ce135d5f7e6a0d9868d5",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/olomoucky/obec-tesetice/2010/1",
+ "act_title": "POŽÁRNÍ ŘÁD OBCE TĚŠETICE",
+ "provision": "local/olomoucky/obec-tesetice/2010/1#art:6",
+ "quoted_words": "Kontrolu požárního vodovodu provádí správce vodovodu – Moravská vodárenská vodárenská a.s. Olomouc, Tovární 41 (správce vodovodu) 1 x ročně na základě uzavřené smlouvy mezi správcem vodovodu a Obecním úřadem Těšetice.",
+ "reason": "'vodárenská vodárenská': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPMVNQ5EIAFI3AI",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e8kj0b7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "300d6d79dd8ad4e4eb60726a0724",
+ "country": "ba",
+ "kind": "Repeated word",
+ "act": "acts/act/1995",
+ "act_title": "",
+ "provision": "acts/act/1995#icrc:129042",
+ "quoted_words": "od 60 dana od od dana pravomoćnog okončanja postupka pred",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:003ek0gaf",
+ "proof_ids": []
+}

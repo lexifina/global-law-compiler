@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b1ee16880a080ea6c513698b3d4a",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "pravilnik/2008/3828",
+ "act_title": "Pravilnik o uvjetima kojima moraju udovoljavati ustanove koje provode stručno osposobljavanje sigurnosnih savjetnika",
+ "provision": "pravilnik/2008/3828#art:8",
+ "quoted_words": "(4) Povjerenstvo imenuje ministar nadležan za obrazovanje, i to dva člana na prijedlog ministara nadležnog za promet i jednog člana iz redova ministarstva nadležnog za obrazovanje.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/135/3828",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rppcg32",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_2a7c8e54a576a357",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3dae0d6a44e63a590d5f106880e8",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2006/4931708",
+ "act_title": "Reglamento Interior de la Suprema Corte de Justicia de la Nación",
+ "provision": "acts/reglamento/2006/4931708#art:138",
+ "quoted_words": "A la Secretaría Ejecutiva de Servicios estarán adscritas las Direcciones Generales de de Adquisiciones y Servicios, de Obras y Mantenimiento, y de Informática.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/4931708",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mqydx7e",
+ "proof_ids": []
+}

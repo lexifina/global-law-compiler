@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:d574afb8856e683f232f07a20749",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/ordinance/1970/law-1970-c2607-063631-59836084",
+ "act_title": "舟形町技能労務職員の給与の種類及び基準に関する条例",
+ "provision": "acts/ordinance/1970/law-1970-c2607-063631-59836084#text",
+ "quoted_words": "午後10時から翌日の午後5時",
+ "reason": "Compare the clock labels for overnight work. Extended periods can be deliberate.",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-063631-59836084&all=true&wt=json",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1kc1bb",
+ "proof_ids": []
+}

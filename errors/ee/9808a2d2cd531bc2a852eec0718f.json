@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9808a2d2cd531bc2a852eec0718f",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:25",
+ "quoted_words": "3) teise liikmesriigi territooriumile ei saadeta EÜ Nõukogu direktiivi 89/662/EMÜ lisas B loetletud loomset toitu, kui seda ei ole Euroopa Ühenduse asutamislepingu artikli 36 alusel võimalik oma territooriumil turustada.",
+ "reason": "cites direktiivi 89/662/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfh71",
+ "proof_ids": []
+}

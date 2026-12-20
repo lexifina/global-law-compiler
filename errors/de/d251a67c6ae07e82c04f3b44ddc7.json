@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d251a67c6ae07e82c04f3b44ddc7",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvg",
+ "act_title": "Luftverkehrsgesetz",
+ "provision": "bund/gesetze/luftvg#par:10a",
+ "quoted_words": "z 3a der Verordnung (EG) Nr. 216/2008 entscheidet die zuständige Luftfahrtbehörde auf Antrag über die Erteilung eines Zeugnisses gemäß Artikel 8a der Verordnung (EG) Nr. 216/2008 und über die Freistellung des Flugplatzes nach Artikel 4 Absatz 3b. Die §§ 6 bis 10 bleiben unberührt.",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6kve48",
+ "proof_ids": []
+}

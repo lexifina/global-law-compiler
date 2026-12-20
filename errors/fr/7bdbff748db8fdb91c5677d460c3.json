@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7bdbff748db8fdb91c5677d460c3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2002/12/arrete-2002-11-27-600518",
+ "act_title": "Arrêté du 27 novembre 2002 autorisant au titre de l'année 2003 l'ouverture d'un concours pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2002/12/arrete-2002-11-27-600518#text",
+ "quoted_words": "Tout dossier déposé après cette date ou parvenant au bureau CS 1 dans une enveloppe portant un cachet de la poste postérieur au lundi 30 janvier 2003 ou parvenant après cette date dans une enveloppe ne portant aucun cachet de la poste sera refusé.",
+ "reason": "'lundi 30 janvier 2003': 2003-01-30 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka43gfe",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9f334f8e7d2537d0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

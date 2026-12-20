@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5baa760c4caf5e76397eaa65cceba704",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/72139_PLU_20260908",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fyé",
+ "provision": "acts/reglement/2026/72139_PLU_20260908#doc:2/chap:i",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_72139/dd28efbe4b19002456a88732aca6893e/72139_reglement_20260908.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab1nh9e",
+ "proof_ids": []
+}

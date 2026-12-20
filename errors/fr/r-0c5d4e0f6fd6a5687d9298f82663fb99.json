@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0c5d4e0f6fd6a5687d9298f82663fb99",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/74174_PLU_20221117",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mégevette",
+ "provision": "acts/reglement/2022/74174_PLU_20221117#sec:2~5",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74174/13188840bd2821dfcf3deb802c83fc8f/74174_reglement_20221117.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzagz1b",
+ "proof_ids": []
+}

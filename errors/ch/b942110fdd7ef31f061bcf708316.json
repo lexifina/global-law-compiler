@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b942110fdd7ef31f061bcf708316",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "40-7011-kug",
+ "act_title": "Kantonales Umweltgesetz",
+ "provision": "40-7011-kug#art:75",
+ "quoted_words": "1 Gebühren für Amtshandlungen, Verfügungen und Dienstleistungen nach diesem Gesetz oder darauf gestützter Ausführungsbestimmungen richten sich nach der kantonalen Gebührenverordnung (RB 3.2512) und dem dazugehörigen Reglement (RB 3.2521.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://rechtsbuch.ur.ch/app/de/texts_of_law/40.7011",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ba646ad",
+ "proof_ids": []
+}

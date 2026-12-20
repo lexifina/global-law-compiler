@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bbda53b8621ea078600c4ba69867",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2015/92-29",
+ "act_title": "Уредба о утврђивању Програма имплементације Регионалног просторног плана за подручје Златиборског и Моравичког управног округа за период од 2015. до 2020. године",
+ "provision": "uredba/2015/92-29#art:2",
+ "quoted_words": "Израчунавање: Идентификација основних категорија намена простора (исказана у ha или km² % од укупне површине површине општине/града, као и мапирањем територије). Основне категорије намена простора за подручје Златиборског и Моравичког управног округа су:",
+ "reason": "'површине површине': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/508dd99e-0661-4df9-ba6b-539f649ec439",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020m9a81e",
+ "proof_ids": []
+}

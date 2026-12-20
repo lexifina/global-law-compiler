@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "60b3544b9e09197dbcde9dedf511",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "zakon/2026/395607",
+ "act_title": "Zakon o homologaciji vozila, sistema, sastavnih djelova vozila i posebnih tehničkih jedinica",
+ "provision": "zakon/2026/395607#art:61",
+ "quoted_words": "(10) Sertifikat o usaglašenosti vozila za vozila homologovana u skladu sa članom 67 stav 2 ovog zakona u naslovu sadrži navod: „Za potpuna/dovršena vozila, homologovana primjenom člana 67 stav 5 Zakona o homologaciji vozila, sistema, sastavnih djelova vozila i posebnih tehničkih jedinica od 15.janua",
+ "reason": "two subdivisions of one list are designated (10)",
+ "official_url": "https://www.sluzbenilist.me/propisi/395607",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01js2v688",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_0f7a7d4048746908",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

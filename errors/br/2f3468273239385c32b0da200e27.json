@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f3468273239385c32b0da200e27",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/decretos-leis/1967/decreto-lei-221-de-1967",
+ "act_title": "Dispõe sôbre a proteção e estímulos à pesca e dá outras providências (Decreto-Lei nº 221, de 28 de fevereiro de 1967)",
+ "provision": "federal/decretos-leis/1967/decreto-lei-221-de-1967#art:29",
+ "quoted_words": "§ 1º A concessão da licença ao pescador amador amador ficará sujeita ao pagamento de uma taxa anual nos valores correspondentes a:",
+ "reason": "'amador amador': the word is printed twice",
+ "official_url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0221.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009zskn3d",
+ "proof_ids": []
+}

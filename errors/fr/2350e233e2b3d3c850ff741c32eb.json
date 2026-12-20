@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2350e233e2b3d3c850ff741c32eb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/12/arrete-2014-11-07-879258",
+ "act_title": "Arrêté du 7 novembre 2014 portant ouverture au titre de l'année 2015 de concours organisés pour le recrutement de directeurs d'établissements territoriaux d'enseignement artistique de 2e catégorie (session 2015) du centre de gestion de Meurthe-et-Moselle",
+ "provision": "2014/12/arrete-2014-11-07-879258#text",
+ "quoted_words": "Les épreuves d'admissibilité et d'admission se dérouleront à partir du mardi 6 mai 2015 dans les conditions suivantes :",
+ "reason": "'mardi 6 mai 2015': 2015-05-06 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k7ea46c",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a3795ac58b27629c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

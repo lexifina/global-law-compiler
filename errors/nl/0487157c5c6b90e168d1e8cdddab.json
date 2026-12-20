@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0487157c5c6b90e168d1e8cdddab",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1992/368",
+ "act_title": "Wet luchtvaart",
+ "provision": "wet/1992/368#art:1-1",
+ "quoted_words": "interoperabiliteitsverordening: verordening (EG) nr. 552/2004 van het Europees Parlement en de Raad van de Europese Unie van 10 maart 2004 betreffende de interoperabiliteit van het Europese netwerk voor luchtverkeersbeveiliging (PbEU L 96);",
+ "reason": "cites verordening (EG) nr. 552/2004, which is repealed since 2023-09-11 (replaced by CELEX 32018R1139)",
+ "official_url": "https://wetten.overheid.nl/BWBR0005555",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nranpb5",
+ "proof_ids": []
+}

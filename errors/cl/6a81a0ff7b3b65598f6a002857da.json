@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6a81a0ff7b3b65598f6a002857da",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "acts/circular-a-32-001-2020",
+ "act_title": "Circular A-32/001 — Dispone normas complementarias para la recepción y despacho de naves en los puertos nacionales",
+ "provision": "acts/circular-a-32-001-2020#text",
+ "quoted_words": "VISTO: lo dispuesto en el el D.F.L. N° 292, de 1953, que aprueba la Ley",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.directemar.cl/directemar/site/docs/20170301/20170301152903/completa_a32_001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00bn610c4",
+ "proof_ids": []
+}

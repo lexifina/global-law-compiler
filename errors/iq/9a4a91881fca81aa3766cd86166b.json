@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a4a91881fca81aa3766cd86166b",
+ "country": "iq",
+ "kind": "Punctuation",
+ "act": "acts/statute/2003/18-4558",
+ "act_title": "قانون رقم (18)لسنة 2003 قانون تحديد الوضع القانوني لمسؤولي وأعوان النظام الدكتاتوري البائد",
+ "provision": "acts/statute/2003/18-4558#art:1",
+ "quoted_words": "6-تملك وسائل الإعلام (الراديو ــ التلفزيون  الصحف والمجلات ووسائل التأثير على الرأي العام أو العمل فيها بأي صفة كانت.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legislation.krd/law-detail/?id=4558&lang=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "ar",
+ "provision_key": "p:01b9fahd4",
+ "proof_ids": []
+}

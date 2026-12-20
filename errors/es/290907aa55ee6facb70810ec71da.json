@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "290907aa55ee6facb70810ec71da",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2000/BOE-A-2000-19388",
+ "act_title": "Real Decreto 1785/2000, de 27 de octubre, sobre la circulación intracomunitaria de medicamentos de uso humano.",
+ "provision": "estatal/real-decreto/2000/BOE-A-2000-19388#art:1",
+ "quoted_words": "ámbito de aplicación la comercialización en España de especialidades farmacéuticas autorizadas mediante el procedimiento centralizado previsto en el Reglamento del Consejo 2309/93/CEE, de 22 de julio, por el que se establecen los procedimientos comunitarios para la autorización y supervisión de med",
+ "reason": "cites Reglamento del Consejo 2309/93/CEE, which is repealed since 2005-11-19 (replaced by CELEX 32004R0726)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-19388",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hprjt22",
+ "proof_ids": []
+}

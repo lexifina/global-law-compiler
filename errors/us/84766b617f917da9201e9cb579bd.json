@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "84766b617f917da9201e9cb579bd",
+ "country": "us",
+ "kind": "List numbering",
+ "act": "title-10",
+ "act_title": "Title 10",
+ "provision": "title-10#sec:222c",
+ "quoted_words": "- (9) The estimated aggregate demand from United States allies and partners.",
+ "reason": "two subdivisions of one list are designated (9)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:027we9y2e",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8a1447dd65aa8c0e",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

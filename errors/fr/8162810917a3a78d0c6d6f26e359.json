@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8162810917a3a78d0c6d6f26e359",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2009/arrete-2009-10-22-335956",
+ "act_title": "Arrêté du 22 octobre 2009 relatif aux conditions d'habilitation des organismes notifiés pour mettre en œuvre les procédures d'évaluation de la conformité des machines",
+ "provision": "textes/arrete/2009/arrete-2009-10-22-335956#art:6",
+ "quoted_words": "es visées aux points 19 à 21 de l'article R. 4313-78 du code du travail. Les attestations d'accréditation établies selon la norme NF EN 45011 mai 1998) relative aux exigences générales pour les organismes procédant à la certification de produits restent valides jusqu'au 31 août 2015.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knmca3a",
+ "proof_ids": []
+}

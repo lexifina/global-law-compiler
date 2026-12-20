@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5fe9e3063e8d9700edc50764c62a",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/MP/1998/380",
+ "act_title": "Postanowienie Ministra Gospodarki z dnia 6 sierpnia 1998 r. o wszczęciu postępowania ochronnego w związku z nadmiernym przywozem na polski obszar celny określonych rodzajów obuwia importowanego z Chińskiej Republiki Ludowej.",
+ "provision": "acts/MP/1998/380#text",
+ "quoted_words": "sowane środki, o których mowa wart. 9 ustawy.               lona może zwrócić się się do Ministra Gospodarki",
+ "reason": "'się się': the word is printed twice",
+ "official_url": "https://eli.gov.pl/eli/MP/1998/380/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01xyhpp79",
+ "proof_ids": []
+}

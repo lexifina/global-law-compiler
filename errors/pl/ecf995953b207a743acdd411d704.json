@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ecf995953b207a743acdd411d704",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2005/448",
+ "act_title": "Ustawa z dnia 3 marca 2005 r. o dopłatach do umów na budowę niektórych typów statków morskich",
+ "provision": "ustawa/2005/448#art:1",
+ "quoted_words": "1. Ustawa określa sposób udzielania dopłat z budżetu państwa do umów na budowę w polskich stoczniach niektórych typów statków morskich, określonych w rozporządzeniu Rady (WE) nr 1177/2002 z dnia 27 czerwca 2002 r. dotyczącym tymczasowego mechanizmu ochronnego dla przemysłu stoczniowego (Dz. Urz. WE",
+ "reason": "cites rozporządzeniu Rady (WE) nr 1177/2002, which is expired since 2005-03-31",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2005/448",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkd1j04",
+ "proof_ids": []
+}

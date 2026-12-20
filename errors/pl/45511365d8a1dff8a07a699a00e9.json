@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "45511365d8a1dff8a07a699a00e9",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2009/436",
+ "act_title": "Rozporządzenie Prezesa Rady Ministrów z dnia 18 marca 2009 r. w sprawie krajowej sieci obszarów wiejskich",
+ "provision": "rozporzadzenie/2009/436#par:1",
+ "quoted_words": "- 2) zakres i sposób przygotowywania planu działania, o którym mowa w art. 68 ust. 2 lit. b rozporządzenia Rady (WE) nr 1698/2005 z dnia 20 września 2005 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) (Dz. Urz. UE L 277 z",
+ "reason": "cites rozporządzenia Rady (WE) nr 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2009/436",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkfr8df",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6239c642a17346cd9ea8dba45b18",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/despacho-normativo/1986/11-b",
+ "act_title": "Despacho Normativo n.º 11-B/86",
+ "provision": "legislacao/despacho-normativo/1986/11-b#text",
+ "quoted_words": "b) Que, tendo sido opositores nos termos do artigo 4.º do Decreto-Lei n.º 75/85, de 25 de de Março, viram as respectivas candidaturas retiradas do concurso, por força do estabelecido no n.º 3 do artigo 39.º do referido diploma.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-b-1986-528854",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z7x9s7a",
+ "proof_ids": []
+}

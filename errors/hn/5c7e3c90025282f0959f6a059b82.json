@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c7e3c90025282f0959f6a059b82",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/code/1983/hn-codigo-penal-a6e20d",
+ "act_title": "Código Penal (Decreto Nº144-83 de 23 de agosto de 1983)",
+ "provision": "acts/code/1983/hn-codigo-penal-a6e20d#doc:11/art:241",
+ "quoted_words": "Lempiras (L. 1, 000.00) y de de seis (6) a doce (12) años si sobre pasa de",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.vertic.org/media/National%20Legislation/Honduras/HN_Codigo_Penal.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rfe9j7a",
+ "proof_ids": []
+}

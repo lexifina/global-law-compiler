@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e78eb55e62d7cfca20b7e9fc7ae2",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1978/960",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Cagliari.",
+ "provision": "normativa/dpr/1978/960#art:1",
+ "quoted_words": "Al termine del corso di studi per il conseguimento del diploma di specialista in gastroenterologia ed endoscopia digestiva, gli interessati dovranno superare l'esame di diploma consistente nella dissertazione scritta in in argomento attinente la specializzazione.",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckc73cc",
+ "proof_ids": []
+}

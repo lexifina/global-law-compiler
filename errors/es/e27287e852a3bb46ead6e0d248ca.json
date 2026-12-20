@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e27287e852a3bb46ead6e0d248ca",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-5993",
+ "act_title": "Real Decreto 778/2012, de 4 de mayo, de régimen jurídico de las entidades de dinero electrónico.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-5993#art:22",
+ "quoted_words": "dinero electrónico, bien la capacidad de las autoridades competentes para supervisar el cumplimento de las obligaciones establecidas para la entidad de de dinero electrónico.\n\n2. El Banco de España resolverá sobre el deber de constituir una entidad de dinero electrónico separada previa audiencia de",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5993",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsb7d0d",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dc8f11d14dd026b6b9b551ea9938",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/2010/71-42",
+ "act_title": "Правилник о програму мониторинга ради праћења стања рибљег фонда у риболовним водама",
+ "provision": "pravilnik/2010/71-42#art:2",
+ "quoted_words": "5) дозвољени излов рибе пo врстама и количинама риба на основу годишњег прираста рибљег фонда;",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6867198b-349e-4030-9db5-cc355900de36",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020mpmv01",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_fe4837bcd0c6e3ac",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

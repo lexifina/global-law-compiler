@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11784bcdd26af59ece4784f0981c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2003/1",
+ "act_title": "Nuove disposizioni in materia di beni culturali",
+ "provision": "acts/legge-provinciale/2003/1#art:40",
+ "quoted_words": "c) legge provinciale 27 dicembre 1975, n. 55 disposizioni in materia di tutela e conservazione del patrimonio storico, artistico e popolare);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/07/19/003R0343/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0hfv32",
+ "proof_ids": []
+}

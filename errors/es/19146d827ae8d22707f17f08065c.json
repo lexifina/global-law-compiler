@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19146d827ae8d22707f17f08065c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-12609",
+ "act_title": "Real Decreto 637/2021, de 27 de julio, por el que se establecen las normas básicas de ordenación de las granjas avícolas.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-12609#ai:2",
+ "quoted_words": "| CAMPERA. | Anexo II del Reglamento (CE) 589/2008 de la Comisión, de 23 de junio de 2008, por el que se establecen las disposiciones de aplicación del Reglamento (CE) n.º 1234/2007 del Consejo en lo que atañe a las normas de comercialización de los huevos, Real Decreto 3/2002, de 11 de enero, y Rea",
+ "reason": "cites Reglamento (CE) 589/2008, which is repealed since 2023-11-27 (replaced by CELEX 32023R2465)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvbtdaa",
+ "proof_ids": []
+}

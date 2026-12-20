@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a33254e57bbecac3c15beaf00ba9",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2013/07/12/n1",
+ "act_title": "",
+ "provision": "loi/2013/07/12/n1#art:10",
+ "quoted_words": "- d) ne respecte plus les dispositions de la loi modifiée du 5 avril 1993 relative au secteur financier, résultant de la transposition de la directive 2006/49/CE, si son agrément couvre aussi le service de gestion de portefeuilles sur une base discrétionnaire visé à l’article 5, paragraphe (4), poin",
+ "reason": "cites directive 2006/49/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1cs06c",
+ "proof_ids": []
+}

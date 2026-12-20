@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "342ad4a327330509e0768dd256b9",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1988/8-abattoirs-act-1988",
+ "act_title": "Abattoirs Act, 1988",
+ "provision": "acts/1988/8-abattoirs-act-1988#sec:42",
+ "quoted_words": ", or Council Directive No. 72/462/EEC of 12 December, 1972 (as amended)22 O.J. No. L302 of 31.12.1972",
+ "reason": "cites Directive No. 72/462/EEC, which is repealed since 2005-12-31 (replaced by CELEX 32004L0068)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1988/act/8/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vt20nfb",
+ "proof_ids": []
+}

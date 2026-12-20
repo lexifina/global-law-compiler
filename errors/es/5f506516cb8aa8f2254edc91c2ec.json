@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f506516cb8aa8f2254edc91c2ec",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1993/BOE-A-1993-5628",
+ "act_title": "Real Decreto 49/1993, de 15 de enero, relativo a los controles veterinarios aplicables en los intercambios intracomunitarios de los productos de origen animal.",
+ "provision": "estatal/real-decreto/1993/BOE-A-1993-5628#art:8",
+ "quoted_words": "demás Estados miembros, sin perjuicio de que pueda instar de la Comisión la aplicación de las medidas previstas en el apartado 1 del artículo 8 de la Directiva del Consejo 89/662/CEE.\n\n2. El presente Real Decreto no afectará a las vías de recurso previstas por la Ley 30/1992, de 26 de noviembre, de",
+ "reason": "cites Directiva del Consejo 89/662/CEE, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-5628",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnym9c8",
+ "proof_ids": []
+}

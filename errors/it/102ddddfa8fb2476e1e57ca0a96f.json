@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "102ddddfa8fb2476e1e57ca0a96f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/1041",
+ "act_title": "Inclusione dell'abitato di Altidona (Ascoli Piceno) fra quelli di consolidare a cura e spese dello Stato.",
+ "provision": "normativa/dpr/1964/1041#art:1",
+ "quoted_words": "1019, e' aggiunto a tutti gli effetti della legge 9 luglio 1908, n. 445, titolo IV agli abitati indicati nella tabella B, allegata alla legge stessa (consolidamento di frane minaccianti abitati quello di Altidona, in provincia di Ascoli Piceno.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdzcp62",
+ "proof_ids": []
+}

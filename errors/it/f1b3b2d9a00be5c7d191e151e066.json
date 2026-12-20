@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1b3b2d9a00be5c7d191e151e066",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1966/1381",
+ "act_title": "Riordinamento di sedici Istituti tecnici Industriali.",
+ "provision": "normativa/dpr/1966/1381#tabelle",
+ "quoted_words": "Hensemberger\" a indirizzi specializzati per l'elettrotecnica, per le industrie metalmeccaniche e per per la metallurgia di Monza.",
+ "reason": "'per per': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ca3mpa6",
+ "proof_ids": []
+}

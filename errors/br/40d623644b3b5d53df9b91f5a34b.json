@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40d623644b3b5d53df9b91f5a34b",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2021/121",
+ "act_title": "LEI COMPLEMENTAR Nº 121/2021, DE 17 DE MAIODE 2021",
+ "provision": "acts/lei-complementar/2021/121#art:20",
+ "quoted_words": "IV - não somar mais de 30 (quarenta) horas de chegadas atrasadas ou saídas antecipadas sem autorização da chefia imediata, a cada ano.",
+ "reason": "'30 (quarenta)': the words say 40, the figures 30",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6d439f5d-bf33-43b3-8e6b-e4ffff92ea0d/resource/0630df90-ee83-4bb5-b6ee-51b93f4ba69b/download/cigadados_publicacoes_2021_05_18.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008hp8y84",
+ "proof_ids": []
+}

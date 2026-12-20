@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "b60c52f9f805ed8318ecca7c6a78",
+ "country": "fi",
+ "kind": "List numbering",
+ "act": "saadoskokoelma/1961/0xxx/502",
+ "act_title": "502/1961 Oikeusministeriön päätös yleisen asianajajayhdistyksen sääntöjen vahvistamisesta annetun päätöksen muuttamisesta",
+ "provision": "saadoskokoelma/1961/0xxx/502#par:25",
+ "quoted_words": "3) Hämeen osasto, jonka alueeseen kuuluvat Hämeen lääni lukuun ottamatta niitä kuntia, jotka kuuluvat Turun osastoon, ynnä Turun ja Porin läänistä Ikaalisten ja Vammalan kauppalat sekä Huittisten. Hämeenkyrön Ikaalisten Karkun Keikyän, Kihniön, Kiikan Mouhijärven, Parkanon, Punkalaitumen, Suodenniem",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fi",
+ "provision_key": "p:00jdmmk4b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_365f52152b4569b8",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec",
+  "pf-c8c3b6cae5a0#par_repeat_d4e2498e864e"
+ ]
+}

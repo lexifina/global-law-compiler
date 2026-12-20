@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02fb39cdefe81f4990dfb2f57140",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "code/codigo-electoral",
+ "act_title": "Código Electoral (Decreto 2241 de 1986)",
+ "provision": "code/codigo-electoral#art:26",
+ "quoted_words": "9. Aprobar los nombramientos de Registradores de las capitales de departamentos y de aquellas ciudades que tengan más de cien mil (100.00) cédulas vigentes.",
+ "reason": "'cien mil (100.00)': the words say 100000, the figures 100",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2241_1986.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d010q1f",
+ "proof_ids": []
+}

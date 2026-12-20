@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f020af0b12a86d41cbcbc2f0b8e",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/1990/563",
+ "act_title": "Tarievenbesluit geregeld luchtvervoer",
+ "provision": "amvb/1990/563#art:1a",
+ "quoted_words": "hthaven gelegen in een andere Lid-Staat van de Europese Gemeenschap, in het Koninkrijk Zweden of in het Koninkrijk Noorwegen geldt het bepaalde in de verordening (EEG) nr. 2409/92 van de Raad van de Europese Gemeenschappen van 23 juli 1992 inzake tarieven voor luchtdiensten (PbEG L 240/15).",
+ "reason": "cites verordening (EEG) nr. 2409/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "https://wetten.overheid.nl/BWBR0004913",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nr50799",
+ "proof_ids": []
+}

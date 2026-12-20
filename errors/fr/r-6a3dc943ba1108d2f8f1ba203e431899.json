@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6a3dc943ba1108d2f8f1ba203e431899",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/90036_PLU_20251202",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Eguenigue",
+ "provision": "acts/reglement/2025/90036_PLU_20251202#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90036/43018f179f0f4125010a99fbc4298d3a/90036_reglement_20251202.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxcex2c",
+ "proof_ids": []
+}

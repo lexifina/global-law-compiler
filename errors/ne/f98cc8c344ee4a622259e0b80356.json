@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f98cc8c344ee4a622259e0b80356",
+ "country": "ne",
+ "kind": "Punctuation",
+ "act": "lois/2020/2020-065-portant-statut-du-personnel-militaire-des-forces-armees",
+ "act_title": "Loi n° 2020-065 du 03 décembre 2020 portant statut du personnel militaire des Forces Armées",
+ "provision": "lois/2020/2020-065-portant-statut-du-personnel-militaire-des-forces-armees#art:145",
+ "quoted_words": "Les Officiers (Généraux admis en deuxième section, sont soumis à une obligation de réserve politique et syndicale et assujettis à certaines obligations particulières. Ils ne peuvent exprimer publiquement leurs opinions politiques ou religieuses.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.defense.gouv.ne/uploads/documents/TOMEIITEXTESPORTANTSURL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01n130vde",
+ "proof_ids": []
+}

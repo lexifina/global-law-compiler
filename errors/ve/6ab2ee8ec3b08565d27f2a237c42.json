@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ab2ee8ec3b08565d27f2a237c42",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "leyes/2001/37323-ley-de-pesca-y-acuicultura",
+ "act_title": "Ley de Pesca y Acuicultura",
+ "provision": "leyes/2001/37323-ley-de-pesca-y-acuicultura#art:137",
+ "quoted_words": "El Presidente o Presidenta del Instituto Socialista de la Pesca y Acuicultura puede ordenar la preparación o evacuación de cualquier otra prueba que considere necesaria para el mejor esclarecimiento de de los hechos.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://faolex.fao.org/en/documents/LEX-FAOC094298/decreto-ley-n-5-930-08-ley-de-pesca-y-acuicultura-ven-2008",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028dmy247",
+ "proof_ids": []
+}

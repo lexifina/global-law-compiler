@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "199b21daf412858837b59a82ea3a",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2012/394",
+ "act_title": "Rozporządzenie Rady Ministrów z dnia 26 marca 2012 r. w sprawie dotacji udzielanej w celu zapewnienia bezpieczeństwa jądrowego i ochrony radiologicznej kraju przy stosowaniu promieniowania jonizującego",
+ "provision": "acts/DU/2012/394#par:6",
+ "quoted_words": "rozporządzenia Komisji (WE) nr 800/2008 z dnia 6 sierpnia 2008 r. uznającego",
+ "reason": "cites rozporządzenia Komisji (WE) nr 800/2008, which is repealed since 2014-06-30 (replaced by CELEX 32014R0651)",
+ "official_url": "https://eli.gov.pl/eli/DU/2012/394/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xs6d1b9",
+ "proof_ids": []
+}

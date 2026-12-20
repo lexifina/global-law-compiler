@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "554fd87c3eb85d7772b150158c8f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR609119",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Groningen houdende regels omtrent SNL Subsidieregeling natuur- en landschapsbeheer Groningen",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR609119#sec:7.1",
+ "quoted_words": "rtikel 5.1.1.1, eerste lid, onderdeel b, kan, als sprake is van overmacht of uitzonderlijke omstandigheden als bedoeld in artikel 47, eerste lid, van Verordening (EG) nr. 1974/2006, een aanvraag indienen tot wijziging of intrekking van de betreffende beschikking tot subsidieverlening vanaf het momen",
+ "reason": "cites Verordening (EG) nr. 1974/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0807)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR609119/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8p5wf6",
+ "proof_ids": []
+}

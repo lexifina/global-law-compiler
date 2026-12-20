@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2adb4460ff0aeb64d0703e7bc0a7",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2010/155",
+ "act_title": "Attuazione della direttiva 2008/50/CE relativa alla qualita' dell'aria ambiente e per un'aria piu' pulita in Europa. (10G0177)",
+ "provision": "normativa/decreto-legislativo/2010/155#ann:iii",
+ "quoted_words": "1.6 Per la misurazione della deposizione totale di di arsenico, cadmio, mercurio, nichel e idrocarburi policiclici aromatici, presso siti fissi di campionamento rurale, si applicano, in quanto compatibili, gli orientamenti e i criteri elaborati in sede di attuazione del programma EMEP, fermo restand",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cgc7pdc",
+ "proof_ids": []
+}

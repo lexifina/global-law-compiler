@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "27b77831fc2c62d3f0e323729015",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1874/decreto-5833-de-1874",
+ "act_title": "Decreto nº 5.833, de 22/12/1874",
+ "provision": "decreto/1874/decreto-5833-de-1874#text",
+ "quoted_words": "Apreciadas as razões expendidas, o Presidente da Provincia poderá poderá suspender a licença concedida por este Decreto, quanto sómente aos terrenos, cujos proprietarios se oppuzerem ás pesquizas, dando immediatamente parte de tudo ao Ministerio dos Negocios da Agricultura, Commercio e Obras Publica",
+ "reason": "'poderá poderá': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009qk91f9",
+ "proof_ids": []
+}

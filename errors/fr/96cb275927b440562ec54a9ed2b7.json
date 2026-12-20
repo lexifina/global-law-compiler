@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96cb275927b440562ec54a9ed2b7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-12-17-257748",
+ "act_title": "Arrêté du 17 décembre 1998 portant transposition de la directive 96/35/CE du Conseil du 3 juin 1996 concernant la désignation ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport par route, par rail ou par voie navigable de marchandises dangereuses",
+ "provision": "textes/arrete/1998/arrete-1998-12-17-257748#art:8",
+ "quoted_words": "Les organismes de formation de recyclage mentionnée à l'article 6 de la directive 96/35/CE susvisée sont agréés par arrêté du ministre compétent après avis de la commission interministérielle pour le transport des matières dangereuses.",
+ "reason": "cites directive 96/35/CE, which is repealed since 2009-06-29 (replaced by CELEX 32008L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7tkk52",
+ "proof_ids": []
+}

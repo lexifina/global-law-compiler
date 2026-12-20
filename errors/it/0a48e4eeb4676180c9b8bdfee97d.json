@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0a48e4eeb4676180c9b8bdfee97d",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1993/378",
+ "act_title": "Regolamento recante norme sul risanamento degli enti locali dissestati.",
+ "provision": "normativa/dpr/1993/378#art:12",
+ "quoted_words": "I debiti maturati sino al 12 giugno 1990, esclusi dalla liquidazione in quanto non riconosciuti dall'ente entro entro il termine del 15 luglio 1991 ((o dall'organo straordinario di liquidazione)), sono comunicati direttamente dall'organo di liquidazione al procuratore generale presso la Corte dei co",
+ "reason": "'entro entro': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cg4s91e",
+ "proof_ids": []
+}

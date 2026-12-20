@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d21564fda9a62057ea97dae3499",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2023/BOE-A-2023-16734",
+ "act_title": "Orden TED/815/2023, de 18 de julio, por la que se desarrolla parcialmente el Real Decreto 36/2023, de 24 de enero, por el que se establece un Sistema de Certificados de Ahorro Energético.",
+ "provision": "estatal/orden/2023/BOE-A-2023-16734#art:2-8",
+ "quoted_words": "del ahorro de energía final resultante de una actuación singular de eficiencia energética se aplicarán los principios recogidos en el anexo V.2 de la Directiva 2012/27/UE del Parlamento Europeo y del Consejo, de 25 de octubre de 2012, la Recomendación (UE) 2019/1658 de la Comisión, de 25 de septiemb",
+ "reason": "cites Directiva 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-16734",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw0c3e6",
+ "proof_ids": []
+}

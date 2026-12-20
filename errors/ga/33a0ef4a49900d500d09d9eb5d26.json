@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "33a0ef4a49900d500d09d9eb5d26",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "arretes/2022/05/000196-mcpme-fixant-le-programme-et-les-modalites-des",
+ "act_title": "Arrêté N° 000196/MCPME du 10/05/2022 fixant le programme et les modalités des élections à la Chambre de Commerce, d'Agriculture, d'Industrie, des Mines et de l'Artisanat du Gabon",
+ "provision": "arretes/2022/05/000196-mcpme-fixant-le-programme-et-les-modalites-des#art:5",
+ "quoted_words": "-date limite des inscriptions sur les Listes électorales : du jeudi 5 mai au samedi 25 mai 2022 ;",
+ "reason": "'samedi 25 mai 2022': 2022-05-25 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nrzra3e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_366d0086b473bbad",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

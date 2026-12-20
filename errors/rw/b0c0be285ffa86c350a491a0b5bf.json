@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b0c0be285ffa86c350a491a0b5bf",
+ "country": "rw",
+ "kind": "Numbers and dates",
+ "act": "presidential-orders/2011/45-01-fixing-the-electoral-dates-and-the-campaign-period-for",
+ "act_title": "PRESIDENTIAL ORDER N°45/01 OF 29/07/2011 FIXING THE ELECTORAL DATES AND THE CAMPAIGN PERIOD FOR MEMBERS OF PARLIAMENT IN THE SENATE",
+ "provision": "presidential-orders/2011/45-01-fixing-the-electoral-dates-and-the-campaign-period-for#art:2",
+ "quoted_words": "The electoral campaign period for members of Parliament, in the Senate, shall start on Monday 06 September 2011 at 6.00 am and close on Sunday 25 September 2011 at 6.00 am.",
+ "reason": "'Monday 06 September 2011': 2011-09-06 is not a Monday",
+ "official_url": "https://apis.amategeko.gov.rw/v1/site/documents-files/11611",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "rw",
+ "provision_key": "p:020xqp86a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_e55f2abef982f096",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

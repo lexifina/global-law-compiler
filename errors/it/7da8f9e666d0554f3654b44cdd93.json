@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7da8f9e666d0554f3654b44cdd93",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-1972-018",
+ "act_title": "Legge regionale 9 giugno 1972, n. 18 - Integrazione dei minimi pensionistici a favore dei lavoratori autonomi",
+ "provision": "lr-1972-018#art:6",
+ "quoted_words": "Cap. 10401 - Imposta sul consumo dei tabacchi art. 8, LC 26 febbraio 1948, n. 3, e art. 37, DPR 19 maggio 1949, n. 250) lire 425.100.000",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://leggiregionali.regione.sardegna.it/1972-06-09/18",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01br3bpfb",
+ "proof_ids": []
+}

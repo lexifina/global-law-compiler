@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2b8f9bce04063c8ba25fa7836ef",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1962/2158",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e l'artigianato in Jesi (Ancona).",
+ "provision": "normativa/dpr/1962/2158#art:9",
+ "quoted_words": "dicate nel precedente art. 2 si impartiscono i seguenti insegnamenti: educazione civica e cultura generale: matematica; fisica: tecnica professionale (laboratorio tecnologico, impianti elettrici, elettrotecnica, laboratorio misure, tecnologia, disegno relativo religione; ed educazione fisica.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c4yr2ee",
+ "proof_ids": []
+}

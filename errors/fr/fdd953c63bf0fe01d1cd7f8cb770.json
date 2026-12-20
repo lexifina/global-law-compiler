@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fdd953c63bf0fe01d1cd7f8cb770",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-08-28-171768",
+ "act_title": "Arrêté du 28 août 2025 autorisant l'ouverture au titre de l'année 2026 du concours professionnel pour l'accès au grade de major pénitentiaire de la filière « expertise »",
+ "provision": "textes/arrete/2025/arrete-2025-08-28-171768#art:6",
+ "quoted_words": "La date limite de l'envoi des dossiers RAEP est fixée au vendredi 7 février 2026, 12 heures, délai de rigueur. Tout dossier incomplet ou envoyé hors délai sera refusé.",
+ "reason": "'vendredi 7 février 2026': 2026-02-07 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m8cep35",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f0df3ba6a02b10bd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

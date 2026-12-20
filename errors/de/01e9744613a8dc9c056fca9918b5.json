@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "01e9744613a8dc9c056fca9918b5",
+ "country": "de",
+ "kind": "Numbers and dates",
+ "act": "bund/gesetze/lngg",
+ "act_title": "Gesetz zur Beschleunigung des Einsatzes verflüssigten Erdgases",
+ "provision": "bund/gesetze/lngg#par:13",
+ "quoted_words": "Für Verfahrensschritte, bei denen von einer Regelung nach den §§ 3 bis 10 Gebrauch gemacht worden ist und die mit Ablauf des 31. Juni 2025 noch nicht abgeschlossen sind, gelten die Bestimmungen dieses Gesetzes bis zum Abschluss des jeweiligen Verfahrensschrittes weiter.",
+ "reason": "'31. Juni 2025': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f165t38",
+ "proof_ids": [
+  "pf-08041523ffdd#date_2025_6_31",
+  "pf-8b831bd403dd#cal_88ddda0682701364",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

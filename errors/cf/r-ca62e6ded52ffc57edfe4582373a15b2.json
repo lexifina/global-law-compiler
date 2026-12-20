@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ca62e6ded52ffc57edfe4582373a15b2",
+ "country": "cf",
+ "kind": "Repeated word",
+ "act": "acts/loi/nd/loi-sous-secteur-petrolier-aval-fr",
+ "act_title": "Loi portant réorganisation du sous-secteur pétrolier aval en République centrafricaine",
+ "provision": "acts/loi/nd/loi-sous-secteur-petrolier-aval-fr#art:42",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.finances.gouv.cf/sites/default/files/2026-09/Loi%20sur%20le%20sous-secteur%20P%C3%A9trolier%20de%20la%20R%C3%A9publique%20Centrafricaine.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00asnq487",
+ "proof_ids": []
+}

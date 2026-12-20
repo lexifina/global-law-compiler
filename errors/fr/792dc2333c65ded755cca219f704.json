@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "792dc2333c65ded755cca219f704",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-10-10-107351",
+ "act_title": "Arrêté du 10 octobre 2013 fixant les mesures techniques et administratives relatives à la prophylaxie collective et à la police sanitaire de la brucellose ovine et caprine",
+ "provision": "textes/arrete/2013/arrete-2013-10-10-107351#art:8",
+ "quoted_words": "4° Toute autre méthode mentionnée dans l'annexe C de la directive 91/68/CE susvisée et autorisée par le ministre chargé de l'agriculture.",
+ "reason": "cites directive 91/68/CE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mhw7a5c",
+ "proof_ids": []
+}

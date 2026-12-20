@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f66fded002d4add1cf01b7d91819",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2010/2455",
+ "act_title": "DECRETO N.º 2.455-R, DE 29 DE JANEIRO DE 2010",
+ "provision": "acts/decreto/2010/2455#art:2",
+ "quoted_words": "Palácio Anchieta, em Vitória, aos 29 de fevereiro de 2010, 189.° da Independência, 122.° da República e 476.° do Início da Colonização do Solo Espírito-santense.",
+ "reason": "'29 de fevereiro de 2010': no such date",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7073163",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0072pt6f7",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_b0e4d37465e0271f",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

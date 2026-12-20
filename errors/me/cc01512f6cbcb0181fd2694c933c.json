@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc01512f6cbcb0181fd2694c933c",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/304228",
+ "act_title": "Pravilnik o bezbjednosti liftova",
+ "provision": "pravilnik/2014/304228#ann",
+ "quoted_words": "4.2 Instalater lifta mora radi da dozvoli dozvoli prijavljenom tijelu pristup mjestima za projektovanje, proizvodnju, montažu, instaliranje, pregledanje i skladištenje, kao i da mu obezbijedi sve potrebne informacije, a naročito da mu omogući pristup:",
+ "reason": "'dozvoli dozvoli': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/304228",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01jhgeza6",
+ "proof_ids": []
+}

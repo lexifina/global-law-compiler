@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "16cff5066d6013fad7538abb1524",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/securite-sociale/2022/2022033605",
+ "act_title": "3 OCTOBRE 2022. - Arrêté royal modifiant l'arrêté royal du 17 juillet 2009 fixant le montant et les modalités de paiement de l'indemnité pour les candidats-médecins généralistes",
+ "provision": "arrete/securite-sociale/2022/2022033605#text",
+ "quoted_words": "est complété par un alinéa rédigé comme suit : \" Par dérogation au premier alinéa, l'indemnité pour l'année de stage s'étalant du 1er juillet 2022 au 31 juin 2023 est de 33.825,52 EUR. \"\n\n<a name=\"Art.2\" href=\"#Art.1er\">Art.</a> 2. Le ministre qui a les Affaires sociales dans ses attributions est ch",
+ "reason": "'31 juin 2023': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&sum_date=&pd_search=2022-10-12&numac_search=2022033605&page=36&lg_txt=F&caller=list&2022033605=22&trier=promulgation&ddd=2022-01-01&ddf=2022-12-31&fr=f",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004at3qae",
+ "proof_ids": [
+  "pf-1402003c310f#date_2023_6_31",
+  "pf-7460665ea9f2#cal_348a3d4e4967ec30",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

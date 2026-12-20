@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:75525460cf15a394540b1debf43e",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/1984/law-1984-c2607-131121-67855255",
+ "act_title": "世田谷区心身障害者福祉手当条例施行規則",
+ "provision": "acts/regulation/1984/law-1984-c2607-131121-67855255#text",
+ "quoted_words": "改正後の東京都世田谷区心身障害者福祉手当条例施行規則（以下「改正前の規則」という",
+ "reason": "Does the short title describe the opposite version? Two levels of amendment can justify different names.",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-131121-67855255&all=true&wt=json",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dsvsgd4",
+ "proof_ids": []
+}

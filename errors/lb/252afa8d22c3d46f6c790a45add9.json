@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "252afa8d22c3d46f6c790a45add9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/2000/220",
+ "act_title": "حقوق الاشخاص المعوقين",
+ "provision": "القوانين/2000/220#art:24",
+ "quoted_words": "1 - الصفة التي تترشح عنها الجمعية معوقون او خدمات).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244186&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h54j66f",
+ "proof_ids": []
+}

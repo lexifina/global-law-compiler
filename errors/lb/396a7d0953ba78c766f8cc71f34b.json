@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "396a7d0953ba78c766f8cc71f34b",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1988/59",
+ "act_title": "تعديل بعض احكام القانون رقم 67/76 قانون السير وتعديلاته",
+ "provision": "القوانين/1988/59#art:1~2",
+ "quoted_words": "نص اقتراح القانون الرامي الى تعديل بعض احكام القانون رقم 76/67 (قانون السير وتعديلاته كما عدلته اللجان النيابية المشتركة يعمل بهذا القانون فور نشره.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244382&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h59ea39",
+ "proof_ids": []
+}

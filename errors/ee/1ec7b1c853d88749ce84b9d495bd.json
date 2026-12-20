@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ec7b1c853d88749ce84b9d495bd",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/ktks",
+ "act_title": "Kalandusturu korraldamise seadus (KTKS)",
+ "provision": "seadused/ktks#para:81",
+ "quoted_words": "- 2) muu toetuse puhul ulatuses, mis on vajalik nõukogu määruse (EÜ) nr 1198/2006 artikli 61 lõike 1 punktis b sätestatud ülesande täitmiseks.",
+ "reason": "cites määruse (EÜ) nr 1198/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0508)",
+ "official_url": "https://www.riigiteataja.ee/akt/121102026005",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqng485",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8098818139b014960db70e8e2916",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1958/arrete-1958-12-19-780093",
+ "act_title": "Arrêté du 19 décembre 1958 relatif à l'aménagement des véhicules automobiles.",
+ "provision": "textes/arrete/1958/arrete-1958-12-19-780093#art:11-1",
+ "quoted_words": "C. - Les dispositions techniques de la directive 2006/119/CE modifiant la directive 2001/56/CE s'appliquent :",
+ "reason": "cites directive 2006/119/CE, which is repealed since 2014-10-31",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1h3n2c",
+ "proof_ids": []
+}

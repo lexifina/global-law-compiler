@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb9e918f26264a74e9cf6f04cb11",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2014/arrete-2014-12-09-896439",
+ "act_title": "Arrêté du 9 décembre 2014 relatif aux conditions de police sanitaire régissant les échanges commerciaux et non commerciaux au sein de l'Union européenne ainsi que les importations et mouvements non commerciaux en provenance d'un pays tiers de certains carnivores",
+ "provision": "textes/arrete/2014/arrete-2014-12-09-896439#art:6",
+ "quoted_words": "Les chiens destinés à être expédiés vers les pays listés à l'annexe I du règlement délégué (UE) n° 1152/2011 de la Commission du 14 juillet 2011 susvisé doivent répondre aux dispositions de l'article 7 de ce même règlement.",
+ "reason": "cites règlement délégué (UE) n° 1152/2011, which is repealed since 2018-06-30 (replaced by CELEX 32018R0772)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kh3e1d2",
+ "proof_ids": []
+}

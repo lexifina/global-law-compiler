@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b1fd84111e2848d00019cbd6d8d0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2022/arrete-2022-02-08-071960",
+ "act_title": "Arrêté du 8 février 2022 relatif aux modalités de dépôt et de validation des propagandes électorales pour le scrutin destiné à mesurer l'audience des organisations de travailleurs des plateformes",
+ "provision": "textes/arrete/2022/arrete-2022-02-08-071960#art:2",
+ "quoted_words": "I. - Pour le scrutin mentionné à l'article 1er du présent arrêté, la période de dépôt des documents de propagande électorale mentionnée à l'article R. 7343-35 du code du travail est fixée du vendredi 5 mars 2022 à zéro heure (heure de Paris) au lundi 14 mars 2022 à minuit (heure de Paris).",
+ "reason": "'vendredi 5 mars 2022': 2022-03-05 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqxze8d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_94afc3b9310f0d69",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

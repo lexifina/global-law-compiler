@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1b2552c23d5ac120206a21a579e3e1a0",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-c-26-r-2-732137b2",
+ "act_title": "Regulation respecting the diplomas issued by designated educational institutions which give access to permits or specialist’s certificates of professional orders",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-c-26-r-2-732137b2#text",
+ "quoted_words": "at at",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahg2d22",
+ "proof_ids": []
+}

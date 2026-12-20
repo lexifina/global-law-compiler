@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d98d57e942b41fcd99dc6d99496",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2017/000211107",
+ "act_title": "ORDEN EIE/488/2017, de 10 de abril, de modificación de la Orden EIE/695/2016, de 4 de julio, por la que se establecen las bases reguladoras para la concesión de ayudas para infraestructuras municipales en localidades de las comarcas mineras de Teruel.",
+ "provision": "acts/order/2017/000211107#text",
+ "quoted_words": "vocatorias de ayuda con financiación del Fondo de Inversiones de Teruel cuyo objeto sea similar, así como adaptar las mismas a la entrada en vigor de la la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, debe procederse a la modificación de las",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/o/2017/04/10/eie488/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h1bgn21",
+ "proof_ids": []
+}

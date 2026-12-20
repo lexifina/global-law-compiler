@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f093f984bdce866e9f2c1fd9e80570ee",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2003/SIN-reglamento-para-el-acceso-a-la-informacion-publica-para-el-32116",
+ "act_title": "REGLAMENTO PARA EL ACCESO A LA INFORMACION PUBLICA PARA EL MUNICIPIO DE GUASAVE",
+ "provision": "acts/reglamento/2003/SIN-reglamento-para-el-acceso-a-la-informacion-publica-para-el-32116#pre",
+ "quoted_words": "lunes 18 de junio de 2003",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=32116&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kvw34d8",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_38c5dabbc7c9d456",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

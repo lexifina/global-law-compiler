@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc992830f7e854a2f3fa1c55a20fafae",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/77427_PLU_20220414",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Mesmes",
+ "provision": "acts/reglement/2022/77427_PLU_20220414#doc:3/title:iv",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77427/9f2128742613b6d44e5321832d0fbafc/77427_reglement_20220414.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6jcv86",
+ "proof_ids": []
+}

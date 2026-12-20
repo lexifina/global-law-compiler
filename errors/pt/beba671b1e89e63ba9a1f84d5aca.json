@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "beba671b1e89e63ba9a1f84d5aca",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1973/260",
+ "act_title": "Decreto-Lei n.º 260/73",
+ "provision": "legislacao/decreto-lei/1973/260#art:2",
+ "quoted_words": "Nota. - São livres de direitos quando importadas, quer por industriais ou seus agrupamentos, quer por por comerciantes, nos termos a definir por despacho do Secretário de Estado do Comércio, e destinadas exclusivamente à indústria de calçado, de curtumes, ou à indústria confeccionadora de outros art",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1973-422414",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yxexb5e",
+ "proof_ids": []
+}

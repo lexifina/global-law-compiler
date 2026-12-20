@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4001d8a79a5e14c38839bdb5ce0f",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "acts/12003T-TXT",
+ "act_title": "Treaty concerning the 2004 accession to the European Union",
+ "provision": "acts/12003T-TXT#ann:v",
+ "quoted_words": "ds are submitted to the State Protocol Office accompanied by two photographs of the person concerned. The photographs (30 x 40 mm) should not be more than than six months old. The name of the applicant should be indicated on the back of both photographs as well as the name of the Embassy. Applicatio",
+ "reason": "'than than': the word is printed twice",
+ "official_url": "https://publications.europa.eu/resource/cellar/6f201cf4-b6c7-4fdb-b9b5-a8c7db057d6b.0004.02/DOC_1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hygvkfe",
+ "proof_ids": []
+}

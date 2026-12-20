@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fbedc4dfe22a6ad2165489dc1700",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1333",
+ "act_title": "Norme sul trattamento economico e normativo degli equipaggi delle navi da passeggeri superiori a 50 tonnellate stazza lorda.",
+ "provision": "normativa/dpr/1960/1333#ccnl:23/luglio:1959/per:l/art:6",
+ "quoted_words": "Le tabelle minime di armamento in relazione alla coperta, numero del personale di macchina, numero del personale addetto ai servizi per l'equipaggio) saranno stabilite nave per nave dall'Autorita' marittima del porto di armamento, sentite le Organizzazioni sindacali interessate.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8r44a2",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1a0419371b56398c4db5bd2ad785",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "uredba/2026/391343",
+ "act_title": "Uredba o uspostavljanju smjernica za rad elektroprenosnog sistema",
+ "provision": "uredba/2026/391343#art:97",
+ "quoted_words": "(6) Kada OPS identifikuje da neplanirana isključenja iz stava 1 ovog člana mogu prouzrokovati izlazak prenosnog sistema iz normalnog stanja, isti obavještava pogođene agente za planiranje isključenja o roku nakon kojeg se operativna sigurnost više neće moći održavati ako se njihova neplanirano isklj",
+ "reason": "two subdivisions of one list are designated (6)",
+ "official_url": "https://www.sluzbenilist.me/propisi/391343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01jrpp242",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_7225f68d1a8965b3",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

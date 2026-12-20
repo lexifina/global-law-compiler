@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e72840fd1343542459c794f93ff6",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- l) als Hersteller oder Einführer von teilfluorierten Kohlenwasserstoffen entgegen Art. 15 in Verbindung mit Art. 16 bis 18 der Verordnung (EU) Nr. 517/2014 ohne die erforderliche, zugewiesene Quote in Verkehr bringt oder die zugewiesene Quote überschreitet,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:6ba87470b9f4dcd628c348cce488aab9",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "autre/autorite-flamande/2016/2016A36660",
+ "act_title": "28 OCTOBRE 2016. - Codification de décrets contenant certaines dispositions relatives à l'enseignement",
+ "provision": "autre/autorite-flamande/2016/2016A36660#art:1",
+ "quoted_words": "31 juin 1990",
+ "reason": "invalid date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2016A36660&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "fr",
+ "provision_key": "p:004fvv49c",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_faf710ef8cde142d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "74ee9feafbde53c5d7bad887f248",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/vag_2016",
+ "act_title": "Gesetz über die Beaufsichtigung der Versicherungsunternehmen",
+ "provision": "bund/gesetze/vag_2016#par:18",
+ "quoted_words": ". im Zusammenhang mit dem beabsichtigten Erwerb oder der Erhöhung der Beteiligung Geldwäsche oder Terrorismusfinanzierung im Sinne des Artikels 1 der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Gel",
+ "reason": "cites Richtlinie 2005/60/EG, which is repealed since 2017-06-25 (replaced by CELEX 32015L0849)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez5gbe9",
+ "proof_ids": []
+}

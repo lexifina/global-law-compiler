@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d796d57f13a0b6d5747b8bfd708b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bimschg",
+ "act_title": "Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge",
+ "provision": "bund/gesetze/bimschg#par:37g",
+ "quoted_words": "Nachdem der Bericht nach Artikel 22 der Richtlinie 2009/28/EG der Europäischen Kommission vorgelegt wurde, übermittelt die Bundesregierung den Bericht nach § 64 der Biokraftstoff-Nachhaltigkeitsverordnung dem Deutschen Bundestag und dem Bundesrat. Die Bundesregierung evaluiert die §§ 37a bis 37f die",
+ "reason": "cites Richtlinie 2009/28/EG, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f1vt64b",
+ "proof_ids": []
+}

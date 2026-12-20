@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12c5565d074b00b6edba7b3cb8e5",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-legislativos/1985/330-promulgan-el-codigo-de-ejecucion-penal",
+ "act_title": "Decreto Legislativo N° 330, PROMULGAN EL CODIGO DE EJECUCION PENAL",
+ "provision": "decretos-legislativos/1985/330-promulgan-el-codigo-de-ejecucion-penal#art:70",
+ "quoted_words": "por delitos culposos culposos.",
+ "reason": "'culposos culposos': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00330.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01pwyan63",
+ "proof_ids": []
+}

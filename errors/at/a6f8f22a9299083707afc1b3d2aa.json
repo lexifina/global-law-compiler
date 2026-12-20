@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a6f8f22a9299083707afc1b3d2aa",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:15",
+ "quoted_words": "§ 15. (1) Wein, bei dem im Zuge eines Großversuches gemäß Art. 4 der Verordnung (EG) Nr. 606/2009 der Einsatz neuer önologischer Verfahren zu Versuchszwecken erprobt werden soll (Versuchswein), darf nur mit einer Bewilligung der Bundeskellereiinspektion in Verkehr gebracht werden.",
+ "reason": "cites Verordnung (EG) Nr. 606/2009, which is repealed since 2019-12-06 (replaced by CELEX 32019R0934)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9df53",
+ "proof_ids": []
+}

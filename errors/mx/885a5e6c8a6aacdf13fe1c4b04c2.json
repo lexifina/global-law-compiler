@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "885a5e6c8a6aacdf13fe1c4b04c2",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2001",
+ "act_title": "",
+ "provision": "acts/reglamento/2001#scjn:29046",
+ "quoted_words": "Las sesiones se llevarán a cabo en la hora, día y lugar señalados, y para que sean válidas deberán concurrir la mitad más uno de los integrantes del Consejo Distrital VIII de Aguascalientes; contando contando con la asistencia de su Consejero Presidente.",
+ "reason": "'contando contando': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kh33x6e",
+ "proof_ids": []
+}

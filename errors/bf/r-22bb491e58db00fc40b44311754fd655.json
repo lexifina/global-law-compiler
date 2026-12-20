@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22bb491e58db00fc40b44311754fd655",
+ "country": "bf",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-sante-publique",
+ "act_title": "Loi n° 23/94/ADP du 19 mai 1994 portant code de la santé publique",
+ "provision": "codes/code-de-la-sante-publique#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.assembleenationale.bf/storage/Loi/iRRsvdxdJf3yXaFvTHiRt08CX2IFurw80zKFyxTP.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:005824z6c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ba526cd1487495836b2bd5564ca",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-10-10-675664",
+ "act_title": "Arrêté du 10 octobre 2008 relatif aux conditions et modalités de la vaccination antirabique des animaux domestiques",
+ "provision": "textes/arrete/2008/arrete-2008-10-10-675664#art:6",
+ "quoted_words": "moyen des informations telles que prévues dans la rubrique V intitulée \"vaccination antirabique\" du passeport pour animal de compagnie défini dans le règlement (UE) n° 576/2013 et (UE) n° 577/2013 avec, pour les vétérinaires titulaires du mandat sanitaire, la mention de leur numéro d'inscription au",
+ "reason": "cites règlement (UE) n° 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksd8wff",
+ "proof_ids": []
+}

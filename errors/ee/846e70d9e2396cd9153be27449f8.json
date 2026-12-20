@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "846e70d9e2396cd9153be27449f8",
+ "country": "ee",
+ "kind": "List numbering",
+ "act": "riigikogu/seadused/1999/8-897-se",
+ "act_title": "Eelnõu",
+ "provision": "riigikogu/seadused/1999/8-897-se#par:13",
+ "quoted_words": "7) täidab muid audiitorkogu juhtimisega seotud ülesandeid.",
+ "reason": "two subdivisions of one list are designated (7)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gn7d74b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_bcdc0ac95fe8dd85",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "919a66bf625d6d4d0c7329bc62e9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1961/1811",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dagli istituti di cura privati delle province di Modena, Parma, Ravenna e Reggio Emilia.",
+ "provision": "normativa/dpr/1961/1811#art:1",
+ "quoted_words": "Dette norme sono integrative di quelle (concernenti la disciplina nazionale della categoria, purche' con esse compatibili.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01camnf20",
+ "proof_ids": []
+}

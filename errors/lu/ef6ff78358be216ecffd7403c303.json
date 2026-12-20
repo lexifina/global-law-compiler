@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef6ff78358be216ecffd7403c303",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2016/07/05/n2",
+ "act_title": "",
+ "provision": "loi/2016/07/05/n2#art:4",
+ "quoted_words": "loi du 9 mai 2014 relative aux émissions industrielles. 6. L'analyse coûts-avantages tient compte des principes repris à l'annexe IX, partie 2, de la directive 2012/27/UE du Parlement européen et du Conseil du 25 octobre 2012 relative à l'efficacité énergétique. Les modifications à l'annexe IX, part",
+ "reason": "cites directive 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0yvbde",
+ "proof_ids": []
+}

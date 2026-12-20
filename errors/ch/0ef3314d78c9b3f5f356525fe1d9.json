@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ef3314d78c9b3f5f356525fe1d9",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-2-2",
+ "act_title": "Datenschutzreglement",
+ "provision": "1-2-2#art:10",
+ "quoted_words": "1 Wird eine Verletzung des Schutzes von Personendaten erkannt oder vermutet, ist dies unverzüglich via Service Request im Self Service Portal) zu erfassen oder via E-Mail oder Telefon dem Datenschutzkoordinator bzw. dem Datenschutzbeauftragten zu melden. Der Datenschutzkoordinator – in seiner Abwese",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://kloten.tlex.ch/app/de/texts_of_law/1.2-2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b3jhce9",
+ "proof_ids": []
+}

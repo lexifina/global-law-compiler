@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:643daa125f0a6b317e696630cba3ed3c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/17131_PLU_20230124",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cozes",
+ "provision": "acts/reglement/2023/17131_PLU_20230124#doc:8/art:12",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17131/e91db858621872aa884d0435dfdde55e/17131_reglement_20230124.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx47qa4",
+ "proof_ids": []
+}

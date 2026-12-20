@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e0a7ecf878c47f978204a5ac97e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1990/30",
+ "act_title": "Proroga all'anno 1992 dell'autorizzazione di spesa di cui alle leggi regionali 4 maggio 1984, n. 15 e 15 aprile 1987, n. 29 e aumento della spesa annua per la concessione di un contributo alla cooperativa culturale regionale \"Universita' valdostana della terza eta'\".",
+ "provision": "acts/legge-regionale/1990/30#art:3",
+ "quoted_words": "1. L'onere di lire ventotto milioni derivante dall'applicazione della presente legge gravera' sul capitolo 47350 (Contributo annuo per il funzionamento della Cooperativa Culturale Regionale \"Universita' Valdostana della Terza Eta'\" della parte spesa del bilancio di previsione della Regione per l'ese",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1990/11/24/090R0896/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhm3552",
+ "proof_ids": []
+}

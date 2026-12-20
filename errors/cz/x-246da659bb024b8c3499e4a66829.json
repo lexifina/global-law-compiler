@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:246da659bb024b8c3499e4a66829",
+ "country": "cz",
+ "kind": "Wrong references",
+ "act": "sb/2006/435",
+ "act_title": "Úplné znění zákona č. 76/2002 Sb., o integrované prevenci a omezování znečištění, o integrovaném registru znečišťování a o změně některých zákonů (zákon o integrované prevenci), jak vyplývá z pozdějších změn",
+ "provision": "sb/2006/435#ann:3",
+ "quoted_words": "96/61/EHS",
+ "reason": "96/61: 68/68 European mentions use EC, consistent with 1996 numbering. Held title: Council Directive 96/61/EC of 24 September 1996 concerning integrated p. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2006/435",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dxaqr3b",
+ "proof_ids": []
+}

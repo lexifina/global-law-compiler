@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b6b43b2e4f5938ec6a7067779ff",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2020/decreto-539-2020",
+ "act_title": "DECRETO <LEGISLATIVO> 539 DE 2020",
+ "provision": "acts/decree/2020/decreto-539-2020#pre",
+ "quoted_words": "sarrollo de las competencias de diseño, implementación y ejecución de planes de acción o expedición de protocolos que sobre bioseguridad se requieran para para mitigar, evitar la propagación y realizar el adecuado manejo de la pandemia del Coronavírus COVID-19\n\nQue se requiere actuar de manera coord",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_0539_2020.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czmn81c",
+ "proof_ids": []
+}

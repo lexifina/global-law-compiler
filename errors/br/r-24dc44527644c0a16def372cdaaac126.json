@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24dc44527644c0a16def372cdaaac126",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2007/30433",
+ "act_title": "DECRETO Nº 30.433, DE 15 DE MAIO DE 2007.",
+ "provision": "acts/decreto/2007/30433#ann:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=24217&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008a30r98",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a8c88cc9e06f30936f508ea2dc62",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:191",
+ "quoted_words": "Si ces faits ont été commis par des bandes ou des groupes organisés comme il est dit à l'article 188, ceux qui auront engagé, réuni ou aposté les individus qui en auront fait partie seront punis d'un emprisonnement d'un mois à un an et d'une amende de 100 à 1 000 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnafc",
+ "proof_ids": []
+}

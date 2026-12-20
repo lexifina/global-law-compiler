@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4fc5c940f27ed509f749b1cd0ab4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/decreto-del-presidente-della-giunta-provinciale/2000/24",
+ "act_title": "Regolamento concernente l'individuazione degli strumenti e la definizione dei criteri per la programmazione settoriale in attuazione dell'art. 17 della legge provinciale 8 luglio 1996, n. 4.",
+ "provision": "acts/decreto-del-presidente-della-giunta-provinciale/2000/24#art:1",
+ "quoted_words": "a di edilizia abitativa di cui alla legge provinciale 13 novembre 1992, n. 21 Disciplina degli interventi provinciali in materia di edilizia abitativa) per la quale continuano ad applicarsi le disposizioni della medesima legge provinciale n. 21 del 1992.\n11. Nulla e' innovato per la programmazione d",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/08/04/000R0789/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0gb0a9",
+ "proof_ids": []
+}

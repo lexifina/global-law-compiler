@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:df401990aa58d34d2d5de3f44f7eb1b7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/60007_PLU_20260305",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Agnetz",
+ "provision": "acts/reglement/2026/60007_PLU_20260305#chap:2~2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60007/6c7183a076d180a45fd5f3e7c61316a0/60007_reglement_20260305.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tssca1",
+ "proof_ids": []
+}

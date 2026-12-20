@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ece657b12c5a3a34753a5dfc711",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:49",
+ "quoted_words": "2. mit dem Genehmigungszeichen nach Kapitel 9 Anhang VI Nummer 1.3 der Richtlinie 97/24/EG des Europäischen Parlaments und des Rates vom 17. Juni 1997 über bestimmte Bauteile und Merkmale von zweirädrigen oder dreirädrigen Kraftfahrzeugen (ABl. L 226 vom 18.8.1997, S. 1; L 65 vom 5.3.1998, S. 35; L",
+ "reason": "cites Richtlinie 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9243",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47d8329beb0f1d4bcfdffc6acd6f",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1978/1978080501",
+ "act_title": "5 AOUT 1978. - Loi de réformes économiques et budgétaires.",
+ "provision": "loi/justel/1978/1978080501#art:89",
+ "quoted_words": "§ 5. Le Roi peut assurer, s'il y a lieu, l'application des dispositions prises en vertu de la présente loi par des sanctions de nature administrative, civile et pénale, ces dernières ne pouvant excéder une peine d'emprisonnement de six mois et une amende de 100 000 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-05-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1978080501&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004cpft93",
+ "proof_ids": []
+}

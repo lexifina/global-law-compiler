@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a333d43fd2106f22a919f6eed0b9aada",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/3.702",
+ "act_title": "DECRETO Nº 3.702, DE 10 DE JUNHO DE 2025",
+ "provision": "acts/decreto/2025/3.702#art:14",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ddf63df1-d894-453e-a635-40bf82311463/resource/985f4cf2-0455-450e-944f-ec34d8d1871f/download/cigadados_publicacoes_2025_11_10_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008659v09",
+ "proof_ids": []
+}

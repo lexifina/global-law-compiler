@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22c4fb05905a40f856bebb14f411",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2009/BOE-A-2009-6070",
+ "act_title": "Real Decreto 360/2009, de 23 de marzo, por el que se establecen las bases del programa coordinado de lucha, control y erradicación de la enfermedad de Aujeszky.",
+ "provision": "estatal/real-decreto/2009/BOE-A-2009-6070#av:3",
+ "quoted_words": "2. Proceder de territorios en los que haya un plan de lucha aprobado, incluidos en el anexo II de la Decisión 2008/185/CE, de la Comisión Europea de 21 de febrero, y de una explotación calificada como indemne u oficialmente indemne de la enfermedad de Aujeszky, o bien",
+ "reason": "cites Decisión 2008/185/CE, which is repealed since 2021-04-20 (replaced by CELEX 32021R0620)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-6070",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrjmz6d",
+ "proof_ids": []
+}

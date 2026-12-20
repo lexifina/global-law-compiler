@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ea086af7616eaf6cc22f2295bff",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-07-11-365119",
+ "act_title": "Arrêté du 11 juillet 2011 relatif à une mesure d'aide à la restructuration des exploitations tabacoles dans le cadre de la réforme de l'organisation commune de marché du tabac",
+ "provision": "textes/arrete/2011/arrete-2011-07-11-365119#art:12",
+ "quoted_words": "Les contrôles administratifs et les contrôles sur place sont réalisés conformément au règlement (UE) n° 65/2011 de la Commission du 27 janvier 2011. Ils sont effectués, dans le cadre de leurs attributions respectives, par le préfet de département et par l'Agence de services et de paiement, organisme",
+ "reason": "cites règlement (UE) n° 65/2011, which is repealed since 2014-12-31 (replaced by CELEX 32014R0640)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8w1w05",
+ "proof_ids": []
+}

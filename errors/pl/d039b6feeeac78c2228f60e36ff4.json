@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d039b6feeeac78c2228f60e36ff4",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2001/44",
+ "act_title": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+ "provision": "ustawa/2001/44#art:17d",
+ "quoted_words": "olno-spożywczych właściwy ze względu na miejsce prowadzenia produkcji jaj jest organem właściwym w sprawie zwolnienia, o którym mowa w art. 11 ust. 1 rozporządzenia Komisji (WE) nr 589/2008 z dnia 23 czerwca 2008 r. ustanawiającego szczegółowe zasady wykonywania rozporządzenia Rady (WE) nr 1234/2007",
+ "reason": "cites rozporządzenia Komisji (WE) nr 589/2008, which is repealed since 2023-11-27 (replaced by CELEX 32023R2465)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2001/44",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk8dw2d",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f3e5273be23ec365c4ea096bb42b",
+ "country": "ke",
+ "kind": "List numbering",
+ "act": "companies",
+ "act_title": "COMPANIES ACT",
+ "provision": "companies#sec:1022",
+ "quoted_words": "(5) The general companies regulations apply to foreign companies only insofar as they expressly so provide.",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://new.kenyalaw.org/akn/ke/act/2015/17",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "en",
+ "provision_key": "p:01eesna4f",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_ef109050cb398004",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

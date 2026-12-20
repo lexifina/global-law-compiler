@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b96c01c24581155a4d150e8aef0c",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive (EU) 2017/1132 (company law)",
+ "act_title": "Nullification proceedings before an administrative authority \"may not be initiated more than six months after\" the merge",
+ "provision": "Art. 108(2)",
+ "quoted_words": "EN: may not be initiated more than six months after the date on which the merger takes effect || ES: Este procedimiento de nulidad no podrá ser iniciado hasta seis meses después de la fecha en la que surta efecto la fusión",
+ "reason": "Nullification proceedings before an administrative authority \"may not be initiated more than six months after\" the merger takes effect (English) but \"no podrá ser iniciado hasta seis meses después\" (Spanish: not before six months).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1132 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017L1132",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, es",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a3c36d237c315e6d48a6df6ff4b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1025",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti",
+ "provision": "normativa/dpr/1960/1025#ccnl:11/novembre:1958/addetti-industria-olii-da-semi-e-grassi-alimentari-parte:i/art:18-3",
+ "quoted_words": "Per il trattamento da usarsi in caso di sospensione o (di riduzione dell'orario di lavoro si richiamano le norme di cui agli accordi interconfederali 30 marzo 1946 per il Nord e 23 maggio 1946 per il Centro-Sud, in base alle quali, in caso di sospensione del lavoro o di riduzione della durata dell'o",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm5mce0",
+ "proof_ids": []
+}

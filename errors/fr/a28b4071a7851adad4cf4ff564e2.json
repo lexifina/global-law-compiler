@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a28b4071a7851adad4cf4ff564e2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2020/arrete-2020-03-13-780877",
+ "act_title": "Arrêté du 13 mars 2020 relatif aux conditions de transformation des véhicules à motorisation thermique en motorisation électrique à batterie ou à pile à combustible",
+ "provision": "textes/arrete/2020/arrete-2020-03-13-780877#art:2",
+ "quoted_words": "3° \" Famille de véhicules \" : un sous-ensemble de variantes, telles que définies à l'annexe II, partie B, de la directive 2007/46/CE susvisée ou du règlement UE 2018/858 susvisé, ou définies à l'annexe I du règlement UE 901/2014 susvisé, appartenant au même type de véhicule, ne différant pas par leu",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mf59y36",
+ "proof_ids": []
+}

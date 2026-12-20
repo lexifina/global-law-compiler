@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93d81c64f4d561fc2ce082ab66fb",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2015/84",
+ "act_title": "LEI COMPLEMENTAR Nº 84/2015",
+ "provision": "acts/lei-complementar/2015/84#art:8",
+ "quoted_words": "V - a duração do estágio, que não poderá ser inferior a 06 (seis) e superior a 24 (vinte) meses;",
+ "reason": "'24 (vinte)': the words say 20, the figures 24",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/864144d1-5e1b-4d31-8826-0f1378c3d71a/resource/36958d1e-05d3-4001-8745-cc15de5c2045/download/cigadados_publicacoes_2015_03_31.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007a0j8c6",
+ "proof_ids": []
+}

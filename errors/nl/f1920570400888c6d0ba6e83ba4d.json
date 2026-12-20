@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1920570400888c6d0ba6e83ba4d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/344",
+ "act_title": "Landbouwkwaliteitsbesluit 2007",
+ "provision": "amvb/2007/344#art:1",
+ "quoted_words": "– verordening (EU) 1151/2012: verordening (EU) nr. 1151/2012 van het Europees Parlement en de Raad van 21 november 2012 inzake kwaliteitsregelingen voor landbouwproducten en levensmiddelen (PbEU 2012, L 343);",
+ "reason": "cites verordening (EU) nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022535",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxnj3b",
+ "proof_ids": []
+}

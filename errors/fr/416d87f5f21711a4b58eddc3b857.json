@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "416d87f5f21711a4b58eddc3b857",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "1995/06/arrete-1995-06-07-719016",
+ "act_title": "Arrêté du 7 juin 1995 relatif à la mise en oeuvre du traitement automatisé d'informations nominatives des personnels affectés en mobilisation à l'état-major d'intervention Lorraine",
+ "provision": "1995/06/arrete-1995-06-07-719016#art:2",
+ "quoted_words": "habilitations, activités dans les réserves);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kagb858",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "734cc6723af5ad9fad7923284b1c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r641-15",
+ "quoted_words": "Lorsque l'Institut national de l'origine et de la qualité estime qu'un produit ne remplit pas les conditions posées par le règlement (CE) n° 110/2008 du Parlement européen et du Conseil du 15 janvier 2008, le règlement (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novembre 2012, le règ",
+ "reason": "cites règlement (CE) n° 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h6kbc",
+ "proof_ids": []
+}

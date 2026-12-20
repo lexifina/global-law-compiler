@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35f668181a418d79e3d7f8d3b5ec",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/rmin/1982/1982-10-04-n1",
+ "act_title": "Règlement ministériel du 4 octobre 1982 sur la compétence territoriale des membres du Corps de la police et les attributions des commandants de circonscription et de commissariat.",
+ "provision": "acts/rmin/1982/1982-10-04-n1#art:4",
+ "quoted_words": "la circonscription SUD (cantons CAPELLEN, ESCH-SUR-ALZETTE et REMICH.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1982/10/04/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hza6b71",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9abeac4c5600deeeb3921546c0fc",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/a/1905/1905-03-31-n1",
+ "act_title": "Arrêté du 31 mars 1905 concernant l'examen des taureaux et des verrats destinés à la saillie des animaux d'autrui.",
+ "provision": "acts/a/1905/1905-03-31-n1#art:11",
+ "quoted_words": "t de l'autorité communale, par le vétérinaire du ressort, pour le service de la saillie jusqu'à la prochaine réunion de la commission dans la commune (art. 4 du règlement du 22 avril 1864.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1905/03/31/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hn48109",
+ "proof_ids": []
+}

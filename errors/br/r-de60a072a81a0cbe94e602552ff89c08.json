@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:de60a072a81a0cbe94e602552ff89c08",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/54802",
+ "act_title": "DECRETO Nº 54.802, DE 30 DE MAIO DE 2023.",
+ "provision": "acts/decreto/2023/54802#ann:único",
+ "quoted_words": "dos dos",
+ "reason": "same token",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=72984&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008f59k08",
+ "proof_ids": []
+}

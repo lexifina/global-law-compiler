@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aee0dff233b8f362ccfa2ecf2fb5",
+ "country": "jo",
+ "kind": "Punctuation",
+ "act": "الأنظمة/1965/19-نظام-اللجنة-الفنية-الاقليمية-للمشروع-الفوري-لاستغلال-مياه-نهر-الاردن-و",
+ "act_title": "نظام اللجنة الفنية الاقليمية للمشروع الفوري لاستغلال مياه نهر الاردن وروافده / صادر بمقتضى المادة 18 من قانون مجلس الاعمار الاردني رقم 15 لسنة 1957.",
+ "provision": "الأنظمة/1965/19-نظام-اللجنة-الفنية-الاقليمية-للمشروع-الفوري-لاستغلال-مياه-نهر-الاردن-و#art:1",
+ "quoted_words": "يسمى هذا النظام (نظام اللجنة الفنية الاقليمية للمشروع الفوري لاستغلال مياه نهر الاردن وروافده المشكلة بقرار مجلس",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.lob.gov.jo/?v=2&lang=ar#!/LegislationDetails?LegislationID=1787&LegislationType=3&isMod=false",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01cxyqr09",
+ "proof_ids": []
+}

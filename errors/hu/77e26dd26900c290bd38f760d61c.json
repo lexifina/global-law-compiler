@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77e26dd26900c290bd38f760d61c",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/gkm/2005/24-2005-gkm-rendelet",
+ "act_title": "24/2005. (IV. 21.) GKM rendelet",
+ "provision": "rendeletek/miniszteri/gkm/2005/24-2005-gkm-rendelet#ann:7",
+ "quoted_words": "## Szemrevételezéssel, szükség esetén mérőeszközzel ellenőrizni kell a „T” jelű tábla és az „Autósiskola” felirat felirat meglétét. A jogszabályi értéktől eltérés ±10%-ig elfogadott. A „T” tábla színe a közlekedési jelzőtáblák kék színéhez hasonló legyen. „T” jelű táblának és „Autósiskola” feliratna",
+ "reason": "'felirat felirat': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2005-24-20-0L",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00sna0ba4",
+ "proof_ids": []
+}

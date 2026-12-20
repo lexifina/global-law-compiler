@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "00881255e0407668355ef27c3316",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2005/2005-0185-pr-mid-modalites-dorganisation-du-scrutin-portant-elect",
+ "act_title": "Décret n° 2005-0185/PR/MID Fixant les modalités d’organisation du scrutin portant élection des membres des Assemblées Régionales et communales.",
+ "provision": "decrets/2005/2005-0185-pr-mid-modalites-dorganisation-du-scrutin-portant-elect#art:14",
+ "quoted_words": "Les résultats officiels des électiôns seront proclamés par le Ministre de l’intérieur au plus tard à minuit, le mardi 04 janvier 2006.",
+ "reason": "'mardi 04 janvier 2006': 2006-01-04 is not a mardi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n2005-0185-pr-mid-fixant-les-modalites-dorganisation-du-scrutin-portant-election-des-membres-des-assemblees-regionales-et-communales/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9vvf45",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d6e106fab9463768",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72caaf124d72e11863db64b73983",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r543-123",
+ "quoted_words": "15° Pour un distributeur d'équipements, de mettre sur le marché des équipements frigorifiques ou climatiques après leur date d'interdiction indiquée à l'annexe III du règlement (UE) n° 517/2014 du 16 avril 2014, en méconnaissance de l'article 11, paragraphe 1, du même règlement.",
+ "reason": "cites règlement (UE) n° 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n63kz4f",
+ "proof_ids": []
+}

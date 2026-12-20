@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:96d0317e64cea65051b297cad4c1fa27",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/68209_PLU_20261103",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mittelwihr",
+ "provision": "acts/reglement/2026/68209_PLU_20261103#art:2.6~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68209/1d97b2aa14dbc5ad99b1d36f9ab368e2/68209_reglement_20261103.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzg5pcd",
+ "proof_ids": []
+}

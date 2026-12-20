@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ade7ad8f695fef5187da7284eee3a941",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25448_PLU_20260604",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pelousey",
+ "provision": "acts/reglement/2026/25448_PLU_20260604#title:4~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25448/65d9c7b1a5009917fb5e9b14f89c81ab/25448_reglement_20260604.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vhcx2d",
+ "proof_ids": []
+}

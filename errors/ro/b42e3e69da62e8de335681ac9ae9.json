@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "b42e3e69da62e8de335681ac9ae9",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/educatie/2009/5886",
+ "act_title": "Ordinul nr. 5.886/2009 privind Calendarul mișcării personalului didactic din învățământul preuniversitar pentru anul școlar 2010-2011",
+ "provision": "ordin/educatie/2009/5886#ann:1/text",
+ "quoted_words": "Termen: 31 septembrie 2010 III. Transmiterea la Ministerul Educației, Cercetării și Inovării a situației statistice globale privind repartizarea candidaților pe posturi didactice/catedre vacante/rezervate Termen: 15 septembrie 2010 --------------",
+ "reason": "'31 septembrie 2010': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/113348",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zvvj18c",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_ab481b68f094c172",
+  "pf-a05ca6f52d0b#date_2010_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

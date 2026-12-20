@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d586071089ada606a00d151b8b1096b1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/56069_PLU_20260729",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Groix",
+ "provision": "acts/reglement/2026/56069_PLU_20260729#ann:3",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_56069/34431da072e80e63281ba51ecae5781b/56069_reglement_20260729.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxwmtfd",
+ "proof_ids": []
+}

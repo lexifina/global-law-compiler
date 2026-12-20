@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3987bbc0a7927e666ee152b13bae",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-02-12-622925",
+ "act_title": "Arrêté du 12 février 1997 relatif aux parasites radioélectriques (compatibilité électromagnétique) produits par les véhicules à moteur",
+ "provision": "textes/arrete/1997/arrete-1997-02-12-622925#art:5",
+ "quoted_words": "A partir du 1er janvier 2009, les dispositions de la directive 72/245/CEE, modifiée par la directive 2005/83/CE susvisée, sont applicables :",
+ "reason": "cites directive 72/245/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvxx10b",
+ "proof_ids": []
+}

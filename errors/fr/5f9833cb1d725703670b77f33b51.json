@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5f9833cb1d725703670b77f33b51",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/07/arrete-2004-07-09-441441",
+ "act_title": "Arrêté du 9 juillet 2004 portant autorisation de l'épreuve sportive dénommée « La France en courant »",
+ "provision": "2004/07/arrete-2004-07-09-441441#pre",
+ "quoted_words": "2004 par le comité d'organisation de La France en courant sis 27, côte Henri-Moncuit, 27000 Evreux, aux fins d'obtenir l'autorisation d'organiser, du samedi 17 juillet 2003 au samedi 31 juillet 2004, l'épreuve dénommée « La France en courant », 16e édition, de Josselin (Morbihan) à Bernay (Eure) ;",
+ "reason": "'samedi 17 juillet 2003': 2003-07-17 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mft2h78",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_08346f8ddc7bbb4c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

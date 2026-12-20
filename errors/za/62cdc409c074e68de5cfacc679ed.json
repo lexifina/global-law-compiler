@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62cdc409c074e68de5cfacc679ed",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "A council candidate is sent to the wrong test",
+ "provision": "Section 158(1)(c)",
+ "quoted_words": "English: section 47(1)(c), (d) or (e) | isiNdebele: kwesigaba 147(1) (c)",
+ "reason": "Section 47(1)(c) names this condition. Section 147 is about conflicting laws, not qualifications for membership.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf p.97; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.82",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/nr",
+ "provision_key": "",
+ "proof_ids": []
+}

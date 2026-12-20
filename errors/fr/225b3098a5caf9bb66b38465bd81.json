@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "225b3098a5caf9bb66b38465bd81",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:d541-337",
+ "quoted_words": "-les normes de commercialisation telles que mentionnées par le règlement (CE) n° 543/2011 du 7 juin 2011 portant modalités d'application du règlement (CE) n° 1234/2007 en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés ;",
+ "reason": "cites règlement (CE) n° 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n5y5g78",
+ "proof_ids": []
+}

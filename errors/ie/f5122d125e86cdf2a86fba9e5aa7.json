@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5122d125e86cdf2a86fba9e5aa7",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2024/17-employment-permits-act-2024",
+ "act_title": "Employment Permits Act 2024",
+ "provision": "acts/2024/17-employment-permits-act-2024#sec:50",
+ "quoted_words": "(i) that the research project researcher is carrying out research in the State pursuant to Directive 2005/71/EC by the person in the State with whom that research is being carried out, and",
+ "reason": "cites Directive 2005/71/EC, which is repealed since 2018-05-23 (replaced by CELEX 32016L0801)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2024/act/17/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vwrw580",
+ "proof_ids": []
+}

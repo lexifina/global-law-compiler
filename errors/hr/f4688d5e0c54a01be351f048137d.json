@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f4688d5e0c54a01be351f048137d",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "zakon/2007/1372",
+ "act_title": "Zakon o veterinarstvu",
+ "provision": "zakon/2007/1372#art:18",
+ "quoted_words": "10. popis životinja na gospodarstvu ili drugom mjestu gdje se drže ili uzgajaju, a prema potrebi njihovo posebno označavanje,",
+ "reason": "two subdivisions of one list are designated (10)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/41/1372",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rpd770f",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_e5ab54353f5b96f6",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

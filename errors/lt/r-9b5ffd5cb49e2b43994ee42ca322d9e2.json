@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9b5ffd5cb49e2b43994ee42ca322d9e2",
+ "country": "lt",
+ "kind": "Punctuation",
+ "act": "kodeksai/civilinis-kodeksas",
+ "act_title": "Civilinis kodeksas",
+ "provision": "kodeksai/civilinis-kodeksas#art:2-115",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://publications.europa.eu/resource/cellar/18192f04-ffca-4f98-8c7b-fc098d0b427f.0001.01/DOC_1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hmf0h4a",
+ "proof_ids": []
+}

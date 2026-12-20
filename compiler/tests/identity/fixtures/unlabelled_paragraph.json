@@ -1,0 +1,69 @@
+{
+ "case": "unlabelled_paragraph",
+ "what": "Two paragraphs with no printed label under article 1. Their addresses are counted steps (p:_1, p:_2); each has its own provision key, kept when the same version is built again.",
+ "generation": "g1",
+ "mint": [
+  [
+   "work",
+   "w"
+  ],
+  [
+   "expression",
+   "v1"
+  ],
+  [
+   "expression",
+   "v2"
+  ]
+ ],
+ "steps": [
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "tree-g1",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:1/p:_1",
+     "no label",
+     null
+    ],
+    [
+     "art:1/p:_2",
+     "none here either",
+     null
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g2",
+   "tree": "tree-g2",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:1/p:_1",
+     "no label",
+     null
+    ],
+    [
+     "art:1/p:_2",
+     "none here either",
+     null
+    ]
+   ]
+  }
+ ]
+}

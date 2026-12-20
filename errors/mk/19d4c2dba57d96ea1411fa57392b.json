@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "19d4c2dba57d96ea1411fa57392b",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2026/sv036-73109",
+ "act_title": "Правилник за службена легитимација на воздухопловен инспектор",
+ "provision": "pravilnik/2026/sv036-73109#art:2",
+ "quoted_words": "(2) Службената легитимација на воздухопловен инспектор оспособен за вршење на RAMP инспекција на странски воздухоплов на платформа (во понатамошниот текст: службена легитимација на RAMP инспектор) се издава на образец во форма и содржина дадена во Прилог 2 кој е составен дел на овој правилник.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=73109",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k3w4r14",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8511c8fcd1717109",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

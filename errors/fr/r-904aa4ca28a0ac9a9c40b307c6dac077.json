@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:904aa4ca28a0ac9a9c40b307c6dac077",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/78168_PLU_20250410",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Coignières",
+ "provision": "acts/reglement/2025/78168_PLU_20250410#chap:2~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78168/0e223f054ef094611fea6adeae667dea/78168_reglement_20250410.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v5cv7a",
+ "proof_ids": []
+}

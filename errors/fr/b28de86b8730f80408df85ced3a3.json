@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b28de86b8730f80408df85ced3a3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-03-09-756187",
+ "act_title": "Arrêté du 9 mars 2012 fixant les conditions relatives à l'agrément sanitaire des établissements, à caractère fixe et permanent, détenant des spécimens vivants de la faune locale ou étrangère et procédant à des échanges d'animaux et de leurs spermes, embryons et ovules",
+ "provision": "textes/arrete/2012/arrete-2012-03-09-756187#art:17",
+ "quoted_words": "ntes prises en application de cette directive et sont subordonnés à l'établissement et à la présentation d'un certificat sanitaire, conformément à la directive 92/65/CEE.",
+ "reason": "cites directive 92/65/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4qbs68",
+ "proof_ids": []
+}

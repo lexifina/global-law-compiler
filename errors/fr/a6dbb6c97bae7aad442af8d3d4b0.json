@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a6dbb6c97bae7aad442af8d3d4b0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/05/arrete-2012-04-30-802371",
+ "act_title": "Arrêté du 30 avril 2012 autorisant au titre de l'année 2013 l'ouverture de l'examen professionnel pour l'accès au troisième grade de secrétaire administratif du ministère de la justice",
+ "provision": "2012/05/arrete-2012-04-30-802371#text",
+ "quoted_words": "Les inscriptions seront enregistrées exclusivement sur le site intranet du secrétariat général du ministère de la justice, du lundi 1er juin 2012 au vendredi 29 juin 2012, à minuit, heure de Paris.",
+ "reason": "'lundi 1er juin 2012': 2012-06-01 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4erba9",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_19d8c074ed051132",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

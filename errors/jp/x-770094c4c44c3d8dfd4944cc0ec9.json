@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:770094c4c44c3d8dfd4944cc0ec9",
+ "country": "jp",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/1975/law-1975-c2607-152170-81489663",
+ "act_title": "妙高市公害防止条例施行規則",
+ "provision": "acts/regulation/1975/law-1975-c2607-152170-81489663#text",
+ "quoted_words": "面積が0.5メートル",
+ "reason": "Does the unit contradict the quantity? Rule out a second dimension, a table, a divisor and an area marker on the next line.",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dn0aye7",
+ "proof_ids": []
+}

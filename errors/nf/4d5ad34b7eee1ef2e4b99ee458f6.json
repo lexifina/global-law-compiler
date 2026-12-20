@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d5ad34b7eee1ef2e4b99ee458f6",
+ "country": "nf",
+ "kind": "Punctuation",
+ "act": "acts/act/1985/C2015Q00103",
+ "act_title": "Companies Act 1985 (NI)",
+ "provision": "acts/act/1985/C2015Q00103#sec:35",
+ "quoted_words": "(a) to enter those premises , with the use of such force as is necessary for the purpose);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.legislation.gov.au/C2015Q00103/latest/text",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:01n2kcj06",
+ "proof_ids": []
+}

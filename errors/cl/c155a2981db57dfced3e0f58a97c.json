@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c155a2981db57dfced3e0f58a97c",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "codigo-procedimiento-penal",
+ "act_title": "Código de Procedimiento Penal",
+ "provision": "codigo-procedimiento-penal#art:262",
+ "quoted_words": "Artículo 262.- Cualquiera persona puede detener a un delincuente a quien sorprenda infraganti, para el efecto de ponerlo de inmediato y directamente o por medio de la policía, a disposición del juez a quien corresponda el el conocimiento del negocio.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=22960",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bm8vc45",
+ "proof_ids": []
+}

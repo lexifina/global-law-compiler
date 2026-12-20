@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fbfc59d53a4365869a12f861c808",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/12/arrete-2024-12-20-842644",
+ "act_title": "Arrêté du 20 décembre 2024 autorisant au titre de l'année 2025 l'ouverture et fixant la date des épreuves écrites des concours interne et externe pour le recrutement d'officiers de port (capitaines de port de 2e classe)",
+ "provision": "2024/12/arrete-2024-12-20-842644#text",
+ "quoted_words": "La date de fin de saisie des inscriptions par internet est fixée au vendredi 14 février 2024, à 23 h 59 (heure de Paris).",
+ "reason": "'vendredi 14 février 2024': 2024-02-14 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m3b26a3",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_4a07c404885dd492",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "34841c6f3efbbbc440ec4932ca0e",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/2013/13-019-portant-organisation-et-attributions-des-services",
+ "act_title": "Arrêté n° 13-019 du 20 février 2013",
+ "provision": "arretes/2013/13-019-portant-organisation-et-attributions-des-services#art:26",
+ "quoted_words": "Réaliser et mettre à jour les dossiers de sécurité (étude de danger, étude d’impact, analyse de risques ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-13-019-2013-02-20-pr-pm-mdppa-sg-cecoqda-dg-ca/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02276bkfc",
+ "proof_ids": []
+}

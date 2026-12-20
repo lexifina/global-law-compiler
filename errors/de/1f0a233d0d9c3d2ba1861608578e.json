@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f0a233d0d9c3d2ba1861608578e",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/tehg_2025",
+ "act_title": "Gesetz über den Handel mit Berechtigungen zur Emission von Treibhausgasen",
+ "provision": "bund/gesetze/tehg_2025#par:49",
+ "quoted_words": "Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig entgegen Artikel 2 Absatz 1, auch in Verbindung mit Absatz 2 oder Absatz 4, der Delegierten Verordnung (EU) 2019/1603 der Kommission vom 18. Juli 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates betreffend",
+ "reason": "cites Verordnung (EU) 2019/1603, which is repealed since 2025-08-02 (replaced by CELEX 32025R0927)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ey1gt94",
+ "proof_ids": []
+}

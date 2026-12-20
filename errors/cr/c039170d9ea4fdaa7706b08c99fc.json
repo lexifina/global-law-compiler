@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c039170d9ea4fdaa7706b08c99fc",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1997/26480",
+ "act_title": "Decreto Ejecutivo 26480",
+ "provision": "decretos-ejecutivos/1997/26480#art:6",
+ "quoted_words": "Como el número número de unidades que componen el lote (N = 50) es menor de 99, se toma un número de dos dígitos, y se escoge aleatoriamente que el número sea los dos primeros dígitos de la casilla (de derecha a izquierda). De acuerdo a esto el número escogido sería el 46; esta sería la primera unid",
+ "reason": "'número número': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61087&param2=69187&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dczme07",
+ "proof_ids": []
+}

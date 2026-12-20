@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ffe9502d705c4212217a6b2b5cd1",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/obec-vrcen/2023/4",
+ "act_title": "Nařízení obce Vrčeň o zákazu podomního a pochůzkového prodeje",
+ "provision": "local/plzensky/obec-vrcen/2023/4#art:1",
+ "quoted_words": "1) Předmětem tohoto nařízení obce je stanovit, které formy nabídky a prodeje prodeje zboží (dále jen „prodej zboží“) nebo nabídky a poskytování služeb (dále jen „poskytování služeb“), prováděné mimo provozovnu určenou k tomuto účelu rozhodnutím, opatřením nebo jiným úkonem vyžadovaným stavebním záko",
+ "reason": "'prodeje prodeje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP6PHUPE2PEHWT4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e3tx66a",
+ "proof_ids": []
+}

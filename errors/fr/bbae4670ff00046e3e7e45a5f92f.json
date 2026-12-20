@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bbae4670ff00046e3e7e45a5f92f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-07-30-633281",
+ "act_title": "Arrêté du 30 juillet 2002 relatif à la réception communautaire (CE) des vitrages de sécurité et des matériaux pour vitrages des véhicules à moteur et de leurs remorques et à la réception CE des véhicules à moteur en ce qui concerne l'installation des vitrages de sécurité.",
+ "provision": "textes/arrete/2002/arrete-2002-07-30-633281#art:1",
+ "quoted_words": "Au sens du présent arrêté, on entend par \" véhicule \" tout véhicule entrant dans le champ d'application de la directive 70/156/CEE modifiée susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mznaw0b",
+ "proof_ids": []
+}

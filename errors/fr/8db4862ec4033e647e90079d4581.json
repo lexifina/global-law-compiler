@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8db4862ec4033e647e90079d4581",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-05-18-775963",
+ "act_title": "Arrêté du 18 mai 2004 relatif à la protection des piétons et autres usagers vulnérables de la route en cas de collision avec un véhicule à moteur.",
+ "provision": "textes/arrete/2004/arrete-2004-05-18-775963#art:6",
+ "quoted_words": "Les prescriptions techniques définies au paragraphe 3.1 de l'annexe I de la directive 2003/102/CE, visées à l'article 3 du présent arrêté, sont applicables à tous les véhicules neufs mis pour la première fois en circulation à partir du 31 décembre 2012.",
+ "reason": "cites directive 2003/102/CE, which is repealed since 2009-11-24 (replaced by CELEX 32009R0078)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n67507a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9d9d35838abd04a4f8b6d5f4300",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-05-02-393111",
+ "act_title": "Arrêté du 2 mai 2013 portant sur la réglementation prudentielle des établissements de monnaie électronique",
+ "provision": "textes/arrete/2013/arrete-2013-05-02-393111#art:2-1",
+ "quoted_words": "e de lutte contre le blanchiment de capitaux et le financement du terrorisme prévues au titre IV du livre V du code monétaire et financier et dans le règlement (UE) 2015/847 du Parlement européen et du Conseil ;\n\n7° Une description de l'organisation structurelle du demandeur, y compris, le cas échéa",
+ "reason": "cites règlement (UE) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv0534f",
+ "proof_ids": []
+}

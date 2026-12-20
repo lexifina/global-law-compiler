@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9daf81f014d13e2fd1fa9457ca4",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/17980",
+ "act_title": "Regeling houders van dieren",
+ "provision": "ministeriele-regeling/2014/17980#art:8b-1",
+ "quoted_words": "transponder: transponder als bedoeld in artikel 3, onderdeel e, van verordening (EU) nr. 576/2013;",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035248",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvm3md9",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:90347505760ace959d7261b594a35eb9",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "besl/minister/2020/12-24-1035015/text",
+ "act_title": "Ministerieel besluit van 2020-12-24 houdende tijdelijke aanvullende maatregelen voor het jaar 2021 tot het behoud van de visbestanden in zee",
+ "provision": "besl/minister/2020/12-24-1035015/text#art:24",
+ "quoted_words": "31 juni 2021",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:003wcea9b",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_d9eb1e32f75dcbc9",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

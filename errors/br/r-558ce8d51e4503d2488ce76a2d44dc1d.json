@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:558ce8d51e4503d2488ce76a2d44dc1d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/074",
+ "act_title": "DECRETO Nº 074/2025 - REVOGA DECRETOS N° 76/2023, 77/2023, 103/2023, 56/2024, 17/2025, 52/2025 E 72/2025 – TERMO DE FOMENTO N° 01/2023 – APAE",
+ "provision": "acts/decreto/2025/074#art:2",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6fb88011-fc0b-4d0d-bceb-ab59a3811bce/resource/968f617a-ec78-4b8f-aa1c-28b5d9287af0/download/cigadados_publicacoes_2025_05_29_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0062jjq35",
+ "proof_ids": []
+}

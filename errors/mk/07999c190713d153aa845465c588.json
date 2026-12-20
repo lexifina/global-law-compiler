@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07999c190713d153aa845465c588",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/sv180-34645",
+ "act_title": "Правилник за начинот на полагање на радиоаматерскиот испит, радиоаматерски класи, технички параметри и други услови за употреба на радиоаматерски станици и опрема",
+ "provision": "pravilnik/2014/sv180-34645#art:14",
+ "quoted_words": "(1) По положениот испит на кандидатот му се издава диплома за положен радиоаматерски испит на образец даден во во Додаток 4 кој е составен дел на овој правилник. Дипломата е со неограничен рок на важење и не може да се пренесе на друго физичко лице.",
+ "reason": "'во во': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=34645",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1z0x55",
+ "proof_ids": []
+}

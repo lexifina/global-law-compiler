@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76de855110643f212a24efa632ee",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-consommation",
+ "act_title": "Code de la consommation",
+ "provision": "codes/code-de-la-consommation#art:r412-25",
+ "quoted_words": "2° Les dispositions de l'article 1er et de l'annexe I du règlement d'exécution (UE) n° 1333/2011 de la Commission du 19 décembre 2011 modifié fixant des normes de commercialisation pour les bananes, des dispositions relatives au contrôle du respect de ces normes de commercialisation et des exigences",
+ "reason": "cites règlement d'exécution (UE) n° 1333/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n00gm3f",
+ "proof_ids": []
+}

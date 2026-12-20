@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9d09eff45444d15f636fc3d8fa8",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32014R0651.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32014R0651.md#text",
+ "quoted_words": "1. Aid to microenterprises in the form of of public interventions concerning the supply of electricity, gas or heat shall be compatible with the internal market within the meaning of Article 107(3) of the Treaty and shall be exempted from the notification requirement of Article 108(3) of the Treaty,",
+ "reason": "'of of': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0651",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

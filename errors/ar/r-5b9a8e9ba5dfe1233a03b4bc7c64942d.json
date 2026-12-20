@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5b9a8e9ba5dfe1233a03b4bc7c64942d",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2007/16-2007-t0-r9",
+ "act_title": "Resolución ENARGAS N° 16/2007 - SE RESUELVE APROBAR LA CONVOCATORI A CONCURSO PRIVADO N°04/2007 PARA LA CONTRATACION DE LOS TRABAJOS DE INSTALACION PROVISION DE EQUIPAMIENTO PUESTA EN FUNCIONAMIENTO Y MANTENIMIENTO DE UN ENLACE Y SERVICIO DE ACCESO FULL INTERNET DE ACUERDO A LAS ESPECIFICACIONES TECNICAS Y CARACTERISTICAS QUE SE D",
+ "provision": "acts/resolucion/2007/16-2007-t0-r9#ann:1",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=16&Ano=2007&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c9y698",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:101472319a5c314b53562590d9536fac",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/85113_PLU_20261012",
+ "act_title": "Règlement écrit du plan local d’urbanisme de L'Île-d'Yeu",
+ "provision": "acts/reglement/2026/85113_PLU_20261012#ann:6.2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_85113/016a1b6663cdd33865671b2dd9231b8c/85113_reglement_20261012.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy72qc2",
+ "proof_ids": []
+}

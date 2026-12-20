@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c1c5d2a095cc2018bfb2986f54d",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B10406",
+ "act_title": "AD/HS 125/127 Amdt 1 - Cabin and Toilet Fluorescent Lighting",
+ "provision": "acts/instrument/2006/F2006B10406#text",
+ "quoted_words": "31 September 1992 for Australian registered aircraft.",
+ "reason": "'31 September 1992': no such date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B10406',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00354yv87",
+ "proof_ids": []
+}

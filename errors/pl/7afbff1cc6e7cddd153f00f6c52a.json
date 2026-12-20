@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7afbff1cc6e7cddd153f00f6c52a",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2006/1381",
+ "act_title": "Ustawa z dnia 22 września 2006 r. o uruchamianiu środków pochodzących z budżetu Unii Europejskiej przeznaczonych na finansowanie wspólnej polityki rolnej",
+ "provision": "ustawa/2006/1381#art:1",
+ "quoted_words": "rancji, zwanego dalej „EFRG”, oraz z Europejskiego Funduszu Rolniczego Rozwoju Obszarów Wiejskich, zwanego dalej „EFRROW”, ustanowionych na podstawie rozporządzenia Rady (WE) nr 1290/2005 z dnia 21 czerwca 2005 r. w sprawie finansowania wspólnej polityki rolnej (Dz. Urz. UE L 209 z 11.08.2005, str.",
+ "reason": "cites rozporządzenia Rady (WE) nr 1290/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1306)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2006/1381",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkdg323",
+ "proof_ids": []
+}

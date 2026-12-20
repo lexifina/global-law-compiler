@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c2c5e13d967c02824ea06dd5c2e",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "torvenyek/2013/2013-evi-xxxvi-torveny-ve",
+ "act_title": "2013. évi XXXVI. törvény a választási eljárásról",
+ "provision": "torvenyek/2013/2013-evi-xxxvi-torveny-ve#art:267a",
+ "quoted_words": "267/A. § A Nemzeti Választási Iroda a levélben szavazók névjegyzékének azon választópolgárokat tartalmazó részét, akik a szavazási levélcsomag személyes átvételét kérték, a szavazást megelőző tizenhatodik napig napig hozzáférhetővé teszi az illetékes választási iroda részére.",
+ "reason": "'napig napig': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2013-36-00-00",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hu",
+ "provision_key": "p:00spxrb6a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07edb18460a87d0cf42b6cf9dff3",
+ "country": "jo",
+ "kind": "Punctuation",
+ "act": "الأنظمة/1953/831-نظام-بموجب-المادة-23-من-قانون-تشكيل-المحاكم-النظامية",
+ "act_title": "نظام بموجب المادة 23 من قانون تشكيل المحاكم النظامية",
+ "provision": "الأنظمة/1953/831-نظام-بموجب-المادة-23-من-قانون-تشكيل-المحاكم-النظامية#art:3",
+ "quoted_words": "وأم القطين).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.lob.gov.jo/?v=2&lang=ar#!/LegislationDetails?LegislationID=1648&LegislationType=3&isMod=false",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01cyh3a5b",
+ "proof_ids": []
+}

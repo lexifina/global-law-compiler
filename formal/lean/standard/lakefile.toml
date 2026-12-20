@@ -1,0 +1,8 @@
+name = "proofstandard"
+version = "0.1.0"
+defaultTargets = ["ProofStandard"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofStandard"
+roots = ["AdjacentC", "ArrayE", "AttacksC", "AttacksD", "AttacksE", "AttacksF", "AttacksS", "AttacksV", "AxiomsC", "AxiomsD", "AxiomsE", "BackD", "Balance", "Ballots", "Boundary", "Bridge", "Cast", "CatalogD", "Chain", "Challenge", "Chart", "Check", "Close", "Closed", "Compare", "Consumer", "ConsumerC", "ConsumerD", "ConsumerE", "ConsumerF", "ConsumerV", "Contrast", "Coord", "Coverage", "Crossing", "CrossingD", "Cut", "CutOrder", "Daily", "Draw", "Driver", "EarliestC", "Evaluate", "Examples", "ExtendedD", "Faults", "Floor", "Flow", "Fork", "Front", "FrontProof", "Gap", "GapE", "Impact", "Inspect", "InverseE", "Keys", "Lanes", "LexD", "Lift", "LinksE", "LoadsC", "Lower", "Mask", "MaskProof", "MaskV", "MatchD", "Matrices", "Memo", "Merge", "OwnerE", "Packet", "PacketC", "PacketD", "PacketE", "PacketF", "PacketM", "PacketV", "PaintD", "PatchD", "PeriodC", "Poison", "Poll", "Probes", "Quota", "Rank", "RemoveE", "RetainC", "Roster", "Rounds", "RuleSpan", "SafetyD", "Scatter", "SeamD", "See", "SelectE", "Separate", "Session", "ShiftC", "SpanProof", "Spread", "Stress", "SupportAudit", "Swap", "Sweep", "Trace", "Trial", "Unfold", "Upper", "UseD", "Vote", "Week", "Weight", "Wheel", "Yes"]

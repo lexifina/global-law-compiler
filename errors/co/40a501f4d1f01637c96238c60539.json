@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40a501f4d1f01637c96238c60539",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/1992/decreto-2165-1992",
+ "act_title": "DECRETO 2165 DE 1992",
+ "provision": "acts/decree/1992/decreto-2165-1992#art:33",
+ "quoted_words": "mo o entidad investigada, o a su representante legal o al funcionario implicado y se determinarán objetivamente los que aparezcan de la investigación conforme conforme a las pruebas aportadas, señalando las disposiciones legales y reglamentarias que se consideren infringidas.\n\nEl traslado de los car",
+ "reason": "'conforme conforme': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2165_1992.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d00gz67",
+ "proof_ids": []
+}

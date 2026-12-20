@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "97b2c78a5255ca42b7c7c506894a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1996/BOE-A-1996-17533",
+ "act_title": "Real Decreto 1784/1996, de 19 de julio, por el que se aprueba el Reglamento del Registro Mercantil.",
+ "provision": "estatal/real-decreto/1996/BOE-A-1996-17533#art:5",
+ "quoted_words": "sentan, mediante certificación, debidamente apostillada o legalizada, expedida por el funcionario competente del Registro público a que se refiere la Directiva del Consejo 68/151/CEE o de oficina similar en países respecto de los cuales no exista equivalencia institucional.",
+ "reason": "cites Directiva del Consejo 68/151/CEE, which is repealed since 2009-10-20 (replaced by CELEX 32009L0101)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-17533",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hp8144e",
+ "proof_ids": []
+}

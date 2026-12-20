@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3205ea9aa63eb5f959ab226d0de4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1418",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della torcitura della seta, del rajon ed affini.",
+ "provision": "normativa/dpr/1960/1418#art:18-2",
+ "quoted_words": "Durante il compimento del periodo di preavviso la azienda concedera' all'assistente dei congrui permessi per la ricerca di una nuova occupazione. La distribuzione e la durata dei permessi stessi saranno stabilite (dalle parti in rapporto alle esigenze della azienda e dell'assistente.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c61jr84",
+ "proof_ids": []
+}

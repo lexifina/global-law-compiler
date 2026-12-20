@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8083a6b582017a7df51ac87532b",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2015/sv169-38823",
+ "act_title": "Закон за безбедност на сообраќајот на патиштата",
+ "provision": "zakon/2015/sv169-38823#art:2",
+ "quoted_words": "69. „Група на возила“ се меѓусебно поврзани возила возила од најмалку едно влечно и едно приклучно возило, кои во сообраќајот на патиштата учествуваат како една целина;",
+ "reason": "'возила возила': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=38823",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k26db0c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ddd721be8efae910b973e115147e",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2016/38296",
+ "act_title": "Beleidsregel ontheffing gerelateerde voertuigdocumenten 2016",
+ "provision": "zbo/2016/38296#art:25",
+ "quoted_words": "b. reactietijd volgens ECE reglement R13 of richtlijn 71/320/EEG;",
+ "reason": "cites richtlijn 71/320/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0038343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw53a6c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b67e0b710535c54c6599a0093d74",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1983/14854",
+ "act_title": "Decreto Ejecutivo 14854",
+ "provision": "decretos-ejecutivos/1983/14854#art:1",
+ "quoted_words": "investigaci¢n el el campo de la arqueolog¡a.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=14069&param2=15108&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d6qgq5a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:51d39776d41238deb822089028ad5013",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2023/260-2023-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 260/2023 - ARTÍCULO 1°.- RESCINDIR A PARTIR DEL 1° DE JUNIO DE 2023 EL CONTRATO QUE VINCULA AL ENTE NACIONAL REGULADOR DEL GAS CON LA FIRMA ASERMA S.R.L. EN EL MARCO DE LA CONTRATACIÓN DIRECTA IDENTIFICADA BAJO EL PROCEDIMIENTO Nº 55-0043-CDI21 PARA LA CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA PARA LA DELEGACIÓN",
+ "provision": "acts/resolucion/2023/260-2023-t9-r9#text",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=260&Ano=2023&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dcpc40",
+ "proof_ids": []
+}

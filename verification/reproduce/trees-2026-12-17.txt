@@ -1,0 +1,297 @@
+# Test of docs/reproduce/trees.md, 2026-12-17T12:24Z
+# Guide commit 982c1050571c2fff65fe57664c1fc88401acabd5; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# This run used a draft (982c1050571c2fff65fe57664c1fc88401acabd5) of the guide commit; the commands of this page are identical in 98ab3308.
+# Blocks are counted from 0 over every bash and sh block of the page: the seven bash blocks (2, 3, 7, 9-12), the quick start (4, 5), the numbering check (14), the adapter tests (15) and the one-provision adapter experiment (17). Not run here: setup (0, 1), discovery (6), the clone alternative (8), inspection (13) and the extensions (16, 18-24; RUN-2026-12-17.md records those tested earlier today).
+# Fresh folder, fresh clones and venvs. Blocks run: 2 3 4 5 7 9 10 11 12 14 15 17, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ DIST=<work>/glc
+$$ mktemp -d <tree-run>
+$ work=<tree-run>
+$ cd <tree-run>
+$ printf 'Workspace: %s\n' <tree-run>
+Workspace: <tree-run>
+$ export LC_ALL=C.UTF-8 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+$ LC_ALL=C.UTF-8
+$ PYTHONNOUSERSITE=1
+$ PYTHONDONTWRITEBYTECODE=1
+$ unset PYTHONPATH GLC_PL_KEYS
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$$ deactivate nondestructive
+$$ '[' -n '' ']'
+$$ '[' -n '' ']'
+$$ hash -r
+$$ '[' -n '' ']'
+$$ unset VIRTUAL_ENV
+$$ unset VIRTUAL_ENV_PROMPT
+$$ '[' '!' nondestructive = nondestructive ']'
+$$ '[' linux-gnu = cygwin ']'
+$$ '[' linux-gnu = msys ']'
+$$ export VIRTUAL_ENV=<tree-run>/.venv
+$$ VIRTUAL_ENV=<tree-run>/.venv
+$$ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ PATH=<tree-run>/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ export PATH
+$$ '[' -n '' ']'
+$$ '[' -z '' ']'
+$$ _OLD_VIRTUAL_PS1=
+$$ PS1='(.venv) '
+$$ export PS1
+$$ VIRTUAL_ENV_PROMPT='(.venv) '
+$$ export VIRTUAL_ENV_PROMPT
+$$ hash -r
+$ python --version
+Python 3.12.3
+$ git --version
+git version 2.43.0
+$ mkdir -p tools verification/reproduce
+$ cp <work>/glc/tools/reproduce.py <work>/glc/tools/test_reproduce.py tools/
+$ cp <work>/glc/verification/reproduce/pins.sh <work>/glc/verification/reproduce/ee.json <work>/glc/verification/reproduce/jp.json <work>/glc/verification/reproduce/pl.json verification/reproduce/
+$ source ./verification/reproduce/pins.sh
+$$ EE=21788aced2ab8dd6265275b418e282b5b6786b7f
+$$ JP=c995b72d1dd583c04a34bbd3a1f28fed6f454035
+$$ PL=e16c3dec65049a9a5ae7f2ffff2203c3c1ac5205
+$$ ID=6675c9d3df66487db15295d4ee920ee578570330
+$$ JH=c2e0eebc011b7ae91ec324ef1bc678b24d5cf257
+$$ PH=c51594e51da5d22c6aeb3757f2eefa9ed7556108
+$$ estonia=cef0007f8c4a292578f9eb76c441e86bb2605f75
+$$ japan=b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d
+$$ poland=049d739ed5fbef65744456655bda795efeb25305
+$ python -m unittest discover -s tools -p test_reproduce.py
+sssss....
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+OK (skipped=5)
+$ extract ee 21788aced2ab8dd6265275b418e282b5b6786b7f compiler
+$ mkdir -p ee
+$ git -C <work>/glc archive 21788aced2ab8dd6265275b418e282b5b6786b7f compiler
+$ tar -x -C ee
+$ extract jp c995b72d1dd583c04a34bbd3a1f28fed6f454035 compiler
+$ mkdir -p jp
+$ git -C <work>/glc archive c995b72d1dd583c04a34bbd3a1f28fed6f454035 compiler
+$ tar -x -C jp
+$ extract jp c2e0eebc011b7ae91ec324ef1bc678b24d5cf257 compiler/tests/glcv
+$ mkdir -p jp
+$ tar -x -C jp
+$ git -C <work>/glc archive c2e0eebc011b7ae91ec324ef1bc678b24d5cf257 compiler/tests/glcv
+$ extract pl e16c3dec65049a9a5ae7f2ffff2203c3c1ac5205 compiler
+$ mkdir -p pl
+$ git -C <work>/glc archive e16c3dec65049a9a5ae7f2ffff2203c3c1ac5205 compiler
+$ tar -x -C pl
+$ extract pl e16c3dec65049a9a5ae7f2ffff2203c3c1ac5205 schema/core
+$ mkdir -p pl
+$ git -C <work>/glc archive e16c3dec65049a9a5ae7f2ffff2203c3c1ac5205 schema/core
+$ tar -x -C pl
+$ extract pl c51594e51da5d22c6aeb3757f2eefa9ed7556108 compiler/tests/glcv
+$ mkdir -p pl
+$ git -C <work>/glc archive c51594e51da5d22c6aeb3757f2eefa9ed7556108 compiler/tests/glcv
+$ tar -x -C pl
+$ extract pl 6675c9d3df66487db15295d4ee920ee578570330 compiler/ids
+$ mkdir -p pl
+$ tar -x -C pl
+$ git -C <work>/glc archive 6675c9d3df66487db15295d4ee920ee578570330 compiler/ids
+$ set -euo pipefail
+$ act=rozporzadzenie/1984/233
+$ mkdir -p subset/rozporzadzenie/1984/233
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/README.md -o subset/rozporzadzenie/1984/233/README.md
+$ sha256sum subset/rozporzadzenie/1984/233/README.md
+22c46a7ae97f26d621452a512c1f773e84f2a27858db51696921ee779680cc08  subset/rozporzadzenie/1984/233/README.md
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/par-001.md -o subset/rozporzadzenie/1984/233/par-001.md
+$ sha256sum subset/rozporzadzenie/1984/233/par-001.md
+44184aa68e322cc135201336cd134bb64aeb71ce60684c3c3fc0a6db49458aa6  subset/rozporzadzenie/1984/233/par-001.md
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/par-002.md -o subset/rozporzadzenie/1984/233/par-002.md
+$ sha256sum subset/rozporzadzenie/1984/233/par-002.md
+2a0e5abb83943e60970a286097e9fa16ef9d87794ab201c87cf0e949f1aa0bb8  subset/rozporzadzenie/1984/233/par-002.md
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/par-003.md -o subset/rozporzadzenie/1984/233/par-003.md
+$ sha256sum subset/rozporzadzenie/1984/233/par-003.md
+b3a8fbf21e9039d9ab051f7ae473218515efca5027c1cc864c3737be22cf79f1  subset/rozporzadzenie/1984/233/par-003.md
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/par-004.md -o subset/rozporzadzenie/1984/233/par-004.md
+$ sha256sum subset/rozporzadzenie/1984/233/par-004.md
+9f69ce1583177e1eab7e714770c02e6451ebb79c6aff727a67d6e479b4676803  subset/rozporzadzenie/1984/233/par-004.md
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/par-005.md -o subset/rozporzadzenie/1984/233/par-005.md
+$ sha256sum subset/rozporzadzenie/1984/233/par-005.md
+22177509a35c6119603fcc450f13c74d5432b696dfa24ab0e488ac945629b0df  subset/rozporzadzenie/1984/233/par-005.md
+$ for file in README.md par-00{1..6}.md
+$ curl -q -fSsL --max-time 30 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/rozporzadzenie/1984/233/par-006.md -o subset/rozporzadzenie/1984/233/par-006.md
+$ sha256sum subset/rozporzadzenie/1984/233/par-006.md
+e6bb164a11271560319815292186a5cc3b22cf6386b50ab532134c08a403edcf  subset/rozporzadzenie/1984/233/par-006.md
+$ PYTHONPATH=pl/compiler/frontends
+$ python -
+6 trees
+$ python tools/reproduce.py check mini store-mini
+$ grep -E '^(C01_source_hash|C03_replay|C03_counts|store )' mini.check
+C01_source_hash 6/6
+C03_replay 6/6
+C03_counts 6/6
+store {'checked': 14, 'bad': []}
+$ diff -u <work>/glc/verification/reproduce/pl-mini.json mini-report.json
+$ extract project 1cc24ae4dd9d17ea91032307bf4eafc141d5289b z3/compose
+$ mkdir -p project
+$ git -C <work>/glc archive 1cc24ae4dd9d17ea91032307bf4eafc141d5289b z3/compose
+$ tar -x -C project
+$ compose_pl mini mini.json
+$ PYTHONPATH=<tree-run>/project/z3/compose
+$ python - mini mini.json
+{'provisions': 6, 'represented': 3, 'rules': 5, 'unknown_atoms': 6, 'atoms': 6, 'closed': 0}
+$ echo '1b590577887534a108c7910a42e8fcb9f8a910e8605186402ba6fba53606ad4b  mini.json'
+$ sha256sum -c -
+mini.json: OK
+$ names=(estonia japan poland)
+$ for name in "${names[@]}"
+$ mkdir estonia
+$ curl -q -fSsL --max-time 240 https://codeload.github.com/lexifina/estonia-law/tar.gz/cef0007f8c4a292578f9eb76c441e86bb2605f75 -o estonia.tgz
+$$ git get-tar-commit-id
+$$$ gzip -dc estonia.tgz
+$ got=cef0007f8c4a292578f9eb76c441e86bb2605f75
+$ test cef0007f8c4a292578f9eb76c441e86bb2605f75 = cef0007f8c4a292578f9eb76c441e86bb2605f75
+$ tar -xzf estonia.tgz --strip-components=1 -C estonia
+$ sha256sum estonia.tgz
+a1f544798f0afdd42a7ffcd4d0efbf9ab677ea07b6a54a804787dc48eeaeb977  estonia.tgz
+$ find estonia -type f
+$ wc -l
+263129
+$ for name in "${names[@]}"
+$ mkdir japan
+$ curl -q -fSsL --max-time 240 https://codeload.github.com/lexifina/japan-law/tar.gz/b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d -o japan.tgz
+$$ git get-tar-commit-id
+$$$ gzip -dc japan.tgz
+$ got=b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d
+$ test b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d = b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d
+$ tar -xzf japan.tgz --strip-components=1 -C japan
+$ sha256sum japan.tgz
+742649f703d2df6cc2063d9c9ac068be87ef95a9314696565ed6dd70af9c7ef8  japan.tgz
+$ find japan -type f
+$ wc -l
+455607
+$ for name in "${names[@]}"
+$ mkdir poland
+$ curl -q -fSsL --max-time 240 https://codeload.github.com/lexifina/poland-law/tar.gz/049d739ed5fbef65744456655bda795efeb25305 -o poland.tgz
+$$ git get-tar-commit-id
+$$$ gzip -dc poland.tgz
+$ got=049d739ed5fbef65744456655bda795efeb25305
+$ test 049d739ed5fbef65744456655bda795efeb25305 = 049d739ed5fbef65744456655bda795efeb25305
+$ tar -xzf poland.tgz --strip-components=1 -C poland
+$ sha256sum poland.tgz
+50ad1eab69b6a5bb49ccb9ab8cf643133aa76ea2f46d86f47af6cf56841e6cc2  poland.tgz
+$ find poland -type f
+$ wc -l
+307635
+$ PYTHONPATH=jp
+$ GLC_COMMIT=c995b72d1dd583c04a34bbd3a1f28fed6f454035
+$ python -m compiler.frontends.jp_git.run_bundle scope --corpus <tree-run>/japan --out scope
+{"files": 455607, "shards": 228, "routes": {"held": 9250, "emit": 437701, "profile": 8656}, "laws": 8999}
+$ gzip -dc scope/FILES.tsv.gz
+$ sha256sum
+f5c0b0a86af78cbb8c6ff6238c30a6d5773c2c2592e2273995fd05a7375734af  -
+$ PYTHONPATH=jp
+$ GLC_COMMIT=c995b72d1dd583c04a34bbd3a1f28fed6f454035
+$ python -m compiler.frontends.jp_git.run_bundle build --scope scope --dest out/jp --shards 0-0 --workers 1 --run jp-gen3-c995b72
+s00 2000 files 1981 emitted 10s
+$ python tools/reproduce.py ee
+ee 34734 selected, 34061 emitted
+$ python tools/reproduce.py pl 0
+pl 1990 selected, 1990 emitted
+$ for name in "${names[@]}"
+$ case "$name" in
+$ u=ee
+$ code=ee
+$ python tools/reproduce.py check out/ee store/ee
+$ grep -E '^(C01_source_hash|C03_replay|C03_counts|store )' ee.check
+C01_source_hash 33503/33503
+C03_replay 34061/34061
+C03_counts 0/0
+store {'checked': 33510, 'bad': []}
+$ grep -E '"(bundle|tree)_sha256"' ee.json
+  "bundle_sha256": "6e8af3c6e6ee529b0931c7cdf9db01520acf991a3a4c269bba3bb87e1323965c",
+  "tree_sha256": "fb60f43a11945daa77ae623692afd8c20377ad0b498293d141a4618ce233380a"
+$ diff -u verification/reproduce/ee.json ee.json
+$ echo 'MATCH ee'
+MATCH ee
+$ for name in "${names[@]}"
+$ case "$name" in
+$ u=jp/s00
+$ code=jp
+$ python tools/reproduce.py check out/jp/s00 store/jp
+$ grep -E '^(C01_source_hash|C03_replay|C03_counts|store )' jp.check
+C01_source_hash 1930/1930
+C03_replay 1981/1981
+C03_counts 0/0
+store {'checked': 1937, 'bad': []}
+$ grep -E '"(bundle|tree)_sha256"' jp.json
+  "bundle_sha256": "89ed17a68830c2ae2e1f04e3fc535a3160be7739a1517edb144674b376ed7440",
+  "tree_sha256": "2f80048c384fd2f89a08f0612f55421a4c0df6ac9ae4aec2bee781b27b669e70"
+$ diff -u verification/reproduce/jp.json jp.json
+$ echo 'MATCH jp'
+MATCH jp
+$ for name in "${names[@]}"
+$ case "$name" in
+$ u=pl/s00
+$ code=pl
+$ python tools/reproduce.py check out/pl/s00 store/pl
+$ grep -E '^(C01_source_hash|C03_replay|C03_counts|store )' pl.check
+C01_source_hash 1977/1977
+C03_replay 1990/1990
+C03_counts 672/672
+store {'checked': 1986, 'bad': []}
+$ grep -E '"(bundle|tree)_sha256"' pl.json
+  "bundle_sha256": "3877f9a7f9d678baea20f39746a0d3f04b8dcfbcc6369fa00b5f39de62fa1b07",
+  "tree_sha256": "fa256890c8d382bf5e92964e7a0055e37441ab57632ecc2da800a2a1ba221a6a"
+$ diff -u verification/reproduce/pl.json pl.json
+$ echo 'MATCH pl'
+MATCH pl
+$ extract lint b3d4214e2c1a8c254cb5aed7769bb013e0d4a3d7 compiler/tools/tluse/difflint.py
+$ mkdir -p lint
+$ git -C <work>/glc archive b3d4214e2c1a8c254cb5aed7769bb013e0d4a3d7 compiler/tools/tluse/difflint.py
+$ tar -x -C lint
+$ PYTHONPATH=lint/compiler/tools/tluse
+$ python -
+168 168 True []
+[('parser_bug', 'tree_only_gap', '2')]
+[('candidate_law_fault', 'numbering_gap', '2')]
+$ python -m pip --isolated --disable-pip-version-check install --no-cache-dir --only-binary=:all: --no-deps pytest==8.4.2 iniconfig==2.1.0 packaging==25.0 pluggy==1.6.0 pygments==2.19.2
+Collecting pytest==8.4.2
+  Downloading pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting iniconfig==2.1.0
+  Downloading iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting packaging==25.0
+  Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pluggy==1.6.0
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting pygments==2.19.2
+  Downloading pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-8.4.2-py3-none-any.whl (365 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 365.8/365.8 kB 15.7 MB/s eta 0:00:00
+Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+Downloading packaging-25.0-py3-none-any.whl (66 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.5/66.5 kB 162.4 MB/s eta 0:00:00
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 148.9 MB/s eta 0:00:00
+Installing collected packages: pytest, pygments, pluggy, packaging, iniconfig
+Successfully installed iniconfig-2.1.0 packaging-25.0 pluggy-1.6.0 pygments-2.19.2 pytest-8.4.2
+$ for code in ee jp pl
+$ python -m pytest -q -p no:cacheprovider ee/compiler/tests/ee/test_adapter.py
+......                                                                   [100%]
+6 passed in 0.28s
+$ for code in ee jp pl
+$ python -m pytest -q -p no:cacheprovider jp/compiler/tests/jp/test_adapter.py
+....................                                                     [100%]
+20 passed in 0.39s
+$ for code in ee jp pl
+$ python -m pytest -q -p no:cacheprovider pl/compiler/tests/pl/test_adapter.py
+...........                                                              [100%]
+11 passed in 0.47s
+$ python -
+1 3 []
+[('C03_replay', 1, 1)]
+['C01_source_hash', 'C01_text_hash', 'C03_replay']
+# exit 0
+# end 2026-12-17T12:35Z

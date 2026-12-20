@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e3bbfb7bb8b5c015bf9a4e91bfb",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1974/416",
+ "act_title": "Istituzione e riordinamento di organi collegiali della scuola materna, elementare, secondaria ed artistica.",
+ "provision": "normativa/dpr/1974/416#art:18",
+ "quoted_words": "Il vice presidente sostituisce il presidente in caso di di sua assenza o impedimento.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01caa7752",
+ "proof_ids": []
+}

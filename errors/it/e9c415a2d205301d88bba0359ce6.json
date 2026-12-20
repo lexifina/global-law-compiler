@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9c415a2d205301d88bba0359ce6",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1989/60",
+ "act_title": "Provvedimenti per l'incentivazione del turismo nel territorio abruzzese.",
+ "provision": "acts/legge-regionale/1989/60#art:3",
+ "quoted_words": "Lo stanziamento della partita n. 4, dell'elenco n. 4, allegato al bilancio 1989) e' diminuito di pari importo.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1990/11/17/090R1108/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpn30e0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c90c8a59c48ed84abab938d3de4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1360",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese saccarifere.",
+ "provision": "normativa/dpr/1960/1360#ccnl:16/settembre:1958/art:58",
+ "quoted_words": "traduca in atto la rescissione del rapporto alla scadenza del suo termine o non provveda ad alcuna nuova precisazione nei Confronti dell'interessato (in quest'ultimo caso quando si tratta di due lavorazioni consecutive e del periodo tra di esse intercorrente, come: lavorazione bietole, raffinazioni",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf6e2a0",
+ "proof_ids": []
+}

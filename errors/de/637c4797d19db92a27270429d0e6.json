@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "637c4797d19db92a27270429d0e6",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:2",
+ "quoted_words": "2. Einrichtungen der betrieblichen Altersversorgung, die unter die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. L 235 vom 23.9.2003, S. 10) fallen, gegebenenfal",
+ "reason": "cites Richtlinie 2003/41/EG, which is repealed since 2019-01-12 (replaced by CELEX 32016L2341)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6mp840",
+ "proof_ids": []
+}

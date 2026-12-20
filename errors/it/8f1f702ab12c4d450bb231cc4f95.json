@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8f1f702ab12c4d450bb231cc4f95",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-2016-018",
+ "act_title": "L.R. 9 dicembre 2016, n. 18: Disposizioni in materia di sistema integrato del pubblico impiego regionale e locale.",
+ "provision": "lr-2016-018#art:53",
+ "quoted_words": "1. All' articolo 8 della legge regionale 31 agosto 1981, n. 53 (Stato giuridico e trattamento economico del personale della Regione autonoma Friuli - Venezia Giulia) sono apportate le seguenti modifiche):",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=2016&legge=18&lista=0&fx=",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bke61c4",
+ "proof_ids": []
+}

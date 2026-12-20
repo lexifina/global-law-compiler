@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c549bf051a22e1f59d841b48e0e6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-1436",
+ "act_title": "Real Decreto 3482/2000, de 29 de diciembre, por el que se regula la indemnización compensatoria en determinadas zonas desfavorecidas.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-1436#art:13",
+ "quoted_words": "responde a los órganos competentes de las Comunidades Autónomas, tienen como finalidad dar cumplimiento a lo establecido en los artículos 46 a 48 del Reglamento (CE) 1750/1999, de la Comisión, de 23 de julio, por lo que se establecen disposiciones de aplicación del Reglamento (CE) 1257/1999.\n\n2. Tod",
+ "reason": "cites Reglamento (CE) 1750/1999, which is repealed since 2002-03-21 (replaced by CELEX 32002R0445)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-1436",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpwsp4c",
+ "proof_ids": []
+}

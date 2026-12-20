@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e818f90f0114a8d8b0d101b344a",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2016/fm-gwg",
+ "act_title": "",
+ "provision": "bundesgesetze/2016/fm-gwg#par:44",
+ "quoted_words": "- 1. Verordnung (EG) Nr. 1781/2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers, ABl. Nr. L 345 vom 08.12.2006 S. 1;",
+ "reason": "cites Verordnung (EG) Nr. 1781/2006, which is repealed since 2015-06-25 (replaced by CELEX 32015R0847)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5qp1a",
+ "proof_ids": []
+}

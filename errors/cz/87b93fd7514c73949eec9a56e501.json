@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "87b93fd7514c73949eec9a56e501",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2020/541",
+ "act_title": "Zákon o odpadech",
+ "provision": "sb/2020/541#par:145",
+ "quoted_words": "f) rozhoduje podle čl. 7 odst. 4 písm. b) nařízení Evropského parlamentu a Rady (ES) č. 850/2004, v rozhodnutí může stanovit podmínky; o vydaných rozhodnutích informuje ministerstvo každoročně do 30. dubna následujícího kalendářního roku, a",
+ "reason": "cites nařízení Evropského parlamentu a Rady (ES) č. 850/2004, which is repealed since 2019-07-14 (replaced by CELEX 32019R1021)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2020/541",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dyyz6af",
+ "proof_ids": []
+}

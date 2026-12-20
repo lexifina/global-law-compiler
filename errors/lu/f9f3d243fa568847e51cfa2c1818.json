@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9f3d243fa568847e51cfa2c1818",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2013/07/12/n1",
+ "act_title": "",
+ "provision": "loi/2013/07/12/n1#art:19",
+ "quoted_words": "- a) un établissement de crédit ayant son siège statutaire dans l’Union européenne et agréé conformément à la directive 2006/48/CE;",
+ "reason": "cites directive 2006/48/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1cw7e2",
+ "proof_ids": []
+}

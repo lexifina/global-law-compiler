@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a31fdc6ed7d128428aa6c625efd8f2ef",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/40046_PLU_20260408",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Biscarrosse",
+ "provision": "acts/reglement/2026/40046_PLU_20260408#chap:3",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_40046/d3f1379fdd5aa40e1b70a459e4d1c561/40046_reglement_20260408.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mrtr6e",
+ "proof_ids": []
+}

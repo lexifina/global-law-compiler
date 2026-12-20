@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77362387beeb5f31fc4e9b05250b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2008/2008-07-25-bop-zamora-89-4410",
+ "act_title": "Reglamento para el uso de la red de alcantarillado",
+ "provision": "acts/reglamento/2008/2008-07-25-bop-zamora-89-4410#text",
+ "quoted_words": "tipo de de daños, peligros o inconvenientes en las instalaciones",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/2008/20080725-89.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00heact64",
+ "proof_ids": []
+}

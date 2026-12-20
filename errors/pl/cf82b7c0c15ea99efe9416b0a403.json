@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf82b7c0c15ea99efe9416b0a403",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2012/1512",
+ "act_title": "Ustawa z dnia 9 listopada 2012 r. o nasiennictwie",
+ "provision": "ustawa/2012/1512#art:6",
+ "quoted_words": "emu ochrony odmian roślin (Dz. Urz. WE L 227 z 01.09.1994, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 16, str. 390, z późn. zm.) lub rozporządzenia Komisji (WE) nr 637/2009 z dnia 22 lipca 2009 r. ustanawiającego reguły wykonawcze co do odpowiedniego nazewnictwa odmian gatunków rośl",
+ "reason": "cites rozporządzenia Komisji (WE) nr 637/2009, which is repealed since 2021-12-31 (replaced by CELEX 32021R0384)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1512",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkjgs4c",
+ "proof_ids": []
+}

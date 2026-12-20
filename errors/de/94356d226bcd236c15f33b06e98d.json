@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94356d226bcd236c15f33b06e98d",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:2",
+ "quoted_words": "Als Dauergrünland im Sinne des Artikels 4 Absatz 1 Buchstabe h der Verordnung (EU) Nr. 1307/2013 gelten auch Flächen, die abgeweidet werden können und einen Teil der etablierten lokalen Praktiken darstellen, wo Gras und andere Grünfutterpflanzen traditionell nicht in Weidegebieten vorherrschen.",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sss58",
+ "proof_ids": []
+}

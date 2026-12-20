@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5c218fae8640694c10ad3e9e230a18d3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/83054_PLU_20260605",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Farlède",
+ "provision": "acts/reglement/2026/83054_PLU_20260605#chap:4~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83054/2353b9293468fbe141363fc3a255ee4c/83054_reglement_20260605.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vbcta1",
+ "proof_ids": []
+}

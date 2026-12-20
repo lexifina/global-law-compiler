@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9128b47e30f3f53a50fea1c472a0cf2e",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2006/2006-03-01-32",
+ "act_title": "和気町職員の定年等に関する条例",
+ "provision": "acts/ordinance/2006/2006-03-01-32#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://huggingface.co/datasets/endomorphosis/ipfs_japan_municipal_laws/tree/f2d0d8c23194313bcf6cc68560e48d4cd81ebea5",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dz5b8cb",
+ "proof_ids": []
+}

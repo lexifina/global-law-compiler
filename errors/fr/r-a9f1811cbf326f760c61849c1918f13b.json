@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a9f1811cbf326f760c61849c1918f13b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/13103_PLU_20251006",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Salon-de-Provence",
+ "provision": "acts/reglement/2025/13103_PLU_20251006#doc:5/title:d~9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_13103/e6a3b9bc395110f9379e4775bd78289d/13103_reglement_20251006.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6mrhc9",
+ "proof_ids": []
+}

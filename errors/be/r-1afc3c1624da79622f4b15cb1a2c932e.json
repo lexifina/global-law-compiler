@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:1afc3c1624da79622f4b15cb1a2c932e",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "loi/economie-pme-classes-moyennes-energie/2016/2016011493",
+ "act_title": "7 décembre 2016. - Loi portant organisation de la profession et de la supervision publique des réviseurs d'entreprises",
+ "provision": "loi/economie-pme-classes-moyennes-energie/2016/2016011493#art:111",
+ "quoted_words": "00 décembre 2016",
+ "reason": "invalid date",
+ "official_url": "https://etaamb.openjustice.be/fr/2016011493.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0052yne7e",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_507364c9d448e090",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

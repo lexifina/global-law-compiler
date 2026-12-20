@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa1c3291ddc185ca43b2333f436e",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/novisad/2025/55-2456",
+ "act_title": "Одлука о изменама Одлуке о Програму инвестиционих активности за 2025. годину које спроводи Градска управа за имовину и имовинско-правне послове Града Новог Сада",
+ "provision": "local/novisad/2025/55-2456#text",
+ "quoted_words": "30.000.000,00 динара из извора финансирања 01, за реализацију Пројекта: Реконструкција са надоградњом Дома културе у насељу Лединци у укупном износу од од 30.000.000,00 динара из извора финансирања 01 и за реализацију Пројекта: Европска престоница културе, у укупном износу од 590.001.475,50 динарa",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://skupstina.novisad.rs/wp-content/uploads/2025/10/Sl-55-2025.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020j8s9a3",
+ "proof_ids": []
+}

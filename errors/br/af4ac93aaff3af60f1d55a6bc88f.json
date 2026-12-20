@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af4ac93aaff3af60f1d55a6bc88f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/2017/1.171",
+ "act_title": "LEI COMPLEMENTAR Nº 1.171/2017",
+ "provision": "acts/lei-complementar/2017/1.171#pre",
+ "quoted_words": "NAPOLEÃO BERNARDES, Prefeito Municipal de Blumenau, no uso da atribuição que lhe confere o artigo 59, V, da Lei Orgânica do Município de Blumenau, faz saber que a Câmara Municipal aprovou e ele sanciona e promulga a seguinte seguinte Lei:",
+ "reason": "'seguinte seguinte': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/3446ee1a-7dda-424a-8b87-856e048b3205/resource/de7290ed-0308-4d6b-bf6f-c7cdbfe24f9d/download/cigadados_publicacoes_2017_12_20.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006fbk774",
+ "proof_ids": []
+}

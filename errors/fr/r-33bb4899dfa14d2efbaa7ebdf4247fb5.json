@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:33bb4899dfa14d2efbaa7ebdf4247fb5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/80009_PLU_20171212",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ailly-le-Haut-Clocher",
+ "provision": "acts/reglement/2017/80009_PLU_20171212#doc:2/title:3",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_80009/04f866d2f649f0859609b25811a476eb/80009_reglement_20171212.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a645c6f",
+ "proof_ids": []
+}

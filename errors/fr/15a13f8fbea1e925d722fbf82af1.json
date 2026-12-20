@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15a13f8fbea1e925d722fbf82af1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1982/arrete-1982-07-02-742453",
+ "act_title": "Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes.",
+ "provision": "textes/arrete/1982/arrete-1982-07-02-742453#art:61",
+ "quoted_words": "rganes de direction et de freinage, les projecteurs, les avertisseurs, les portes, etc.), les dispositifs d'accessibilité prévus à l'annexe VII de la directive 2001/85/CE ainsi qu'à l'annexe 11 du présent arrêté, qu'il s'agisse de dispositifs d'embarquement, d'ancrage, de communication ou d'informat",
+ "reason": "cites directive 2001/85/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzd18cf",
+ "proof_ids": []
+}

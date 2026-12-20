@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7f77c301cc3ed8a7cc0d8e96d536ab49",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/2A139_PLU_20250522",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lecci",
+ "provision": "acts/reglement/2025/2A139_PLU_20250522#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_2A139/768f7a3040496a5415387f6b37c52655/2A139_reglement_20250522.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vd6je4",
+ "proof_ids": []
+}

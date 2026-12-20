@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe23d29a91427f68f30d5698a4d9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1452",
+ "act_title": "Décret n° 2009-1452 du 24 novembre 2009 fixant les règles d'éligibilité des dépenses des programmes de développement rural",
+ "provision": "textes/decret/2009/decret-2009-1452#art:9",
+ "quoted_words": "Conformément au a du 3 de l'article 71 du règlement (CE) n° 1698/2005 du 20 septembre 2005 susvisé, la TVA récupérable n'est pas éligible.",
+ "reason": "cites règlement (CE) n° 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpyfa93",
+ "proof_ids": []
+}

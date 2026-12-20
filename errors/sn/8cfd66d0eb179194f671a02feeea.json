@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8cfd66d0eb179194f671a02feeea",
+ "country": "sn",
+ "kind": "Numbers and dates",
+ "act": "decrets/2007/decret-2007-1154",
+ "act_title": "DECRET n° 2007-1154 en date du 4 octobre 2007 fixant les trimestres et la durée des Congés et vacances dans les établissements scolaires pour l'année scolaire 2007-2008.",
+ "provision": "decrets/2007/decret-2007-1154#art:1",
+ "quoted_words": "Du lundi 10 avril 2008 à 8 h.",
+ "reason": "'lundi 10 avril 2008': 2008-04-10 is not a lundi",
+ "official_url": "https://web.archive.org/web/20150609215954/http://www.jo.gouv.sn/spip.php?article6453",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:021ye9629",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9aa01233fdc5c15a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

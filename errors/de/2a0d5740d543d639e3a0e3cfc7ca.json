@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a0d5740d543d639e3a0e3cfc7ca",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/einsig",
+ "act_title": "Einlagensicherungsgesetz",
+ "provision": "bund/gesetze/einsig#par:6",
+ "quoted_words": "6. Einlagen, die nicht mehr verfügbar sind und bei denen die Identität ihres Inhabers niemals nach Artikel 9 Absatz 1 der Richtlinie 2005/60/EG festgestellt wurde,",
+ "reason": "cites Richtlinie 2005/60/EG, which is repealed since 2017-06-25 (replaced by CELEX 32015L0849)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00exf4h5f",
+ "proof_ids": []
+}

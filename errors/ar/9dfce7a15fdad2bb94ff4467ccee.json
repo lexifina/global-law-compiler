@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9dfce7a15fdad2bb94ff4467ccee",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanzas/2016/ordenanza-2016-34624",
+ "act_title": "Ordenanza 34624/2016",
+ "provision": "acts/ordenanzas/2016/ordenanza-2016-34624#art:4",
+ "quoted_words": "que para el supuesto de incumplimiento y/o falta de suscripción del plan de de pago que",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/18932",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0020cx25b",
+ "proof_ids": []
+}

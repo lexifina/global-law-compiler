@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fabfae9babf868cca528c826259ebabb",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1998/law-1998-c2607-173657-57311116",
+ "act_title": "内灘町環境美化条例施行規則",
+ "provision": "acts/regulation/1998/law-1998-c2607-173657-57311116#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-173657-57311116&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dyjcaf6",
+ "proof_ids": []
+}

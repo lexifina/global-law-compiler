@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10679010da8991a0b277d4a3c3e0",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/agrstatg",
+ "act_title": "Gesetz über Agrarstatistiken",
+ "provision": "bund/gesetze/agrstatg#par:98",
+ "quoted_words": "Zur Erstellung des Nationalen Rückstandskontrollplans nach Kapitel II der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG, 86/469/EW",
+ "reason": "cites Richtlinie 96/23/EG, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f32km46",
+ "proof_ids": []
+}

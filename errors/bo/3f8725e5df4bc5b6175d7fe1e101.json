@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f8725e5df4bc5b6175d7fe1e101",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "acts/decreto-departamental/2025/23",
+ "act_title": "DECRETO DEPARTAMENTAL N° 023/2025",
+ "provision": "acts/decreto-departamental/2025/23#pre",
+ "quoted_words": "implementación del reglamento a la la Ley Departamental N° 151, la Ley Departamental N° 276 y la",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.tarija.gob.bo/gaceta-oficial/decretos-departamentales?download=3117:decreto-departamental-n-023-2025-reglamento-del-fondo-de-promocion-economica-departamental-de-tarija&start=60",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:005vsd685",
+ "proof_ids": []
+}

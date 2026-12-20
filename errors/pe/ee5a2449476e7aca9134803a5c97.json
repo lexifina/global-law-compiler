@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee5a2449476e7aca9134803a5c97",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1949/11242-ley-de-ascensos-en-el-ejercito",
+ "act_title": "Decreto Ley N° 11242, Ley de Ascensos en el Ejército",
+ "provision": "decretos-leyes/1949/11242-ley-de-ascensos-en-el-ejercito#art:46",
+ "quoted_words": "pondientes a los años del tiempo mínimo de servicios en el grado, prescrito en en el Art. 312.",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/11242.pdf",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01px637fd",
+ "proof_ids": []
+}

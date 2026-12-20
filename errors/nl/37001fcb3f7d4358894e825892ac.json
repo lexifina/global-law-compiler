@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "37001fcb3f7d4358894e825892ac",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2015/160",
+ "act_title": "Implementatiewet buitengerechtelijke geschillenbeslechting consumenten",
+ "provision": "wet/2015/160#art:17",
+ "quoted_words": "6. Indien een instantie tot buitengerechtelijke geschillenbeslechting niet langer voldoet aan de eisen op grond van artikel 9 lid 7 en artikel 10 van Verordening (EU) nr. 524/2013, verzoekt Onze Minister die het aangaat deze instantie gemotiveerd en schriftelijk om binnen een termijn van drie maande",
+ "reason": "cites Verordening (EU) nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://wetten.overheid.nl/BWBR0036550",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nvtk4b2",
+ "proof_ids": []
+}

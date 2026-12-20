@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05df11ec72045c60f54b77505bd3",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1991/561",
+ "act_title": "Wet op de accijns",
+ "provision": "wet/1991/561#art:64a",
+ "quoted_words": "d. worden gebruikt voor de vervaardiging van geneesmiddelen als bedoeld in Richtlijn 2001/82/EG van het Europees Parlement en de Raad van 6 november 2001 tot vaststelling van een communautair wetboek betreffende geneesmiddelen voor diergeneeskundig gebruik (PbEG 2001, L 311) of Richtlijn 2001/83/EG",
+ "reason": "cites Richtlijn 2001/82/EG, which is repealed since 2022-01-27 (replaced by CELEX 32019R0006)",
+ "official_url": "https://wetten.overheid.nl/BWBR0005251",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nr71jc3",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dc3c01059111acc090e1ee2fb4f4",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihomoravsky/mesto-kunstat/2023/4",
+ "act_title": "Obecně závazná vyhláška města Kunštát o místním poplatku ze psů",
+ "provision": "local/jihomoravsky/mesto-kunstat/2023/4#art:5",
+ "quoted_words": "(2) Lhůta splatnosti neskončí poplatníkovi dříve než lhůta pro podání ohlášení podle čl. 3 odst. 1 této vyhlášky.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPG2WMBGT3FV4CC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e6b6729",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3ae222f30e5d2aa8",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

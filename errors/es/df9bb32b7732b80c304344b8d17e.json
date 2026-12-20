@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df9bb32b7732b80c304344b8d17e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-4357",
+ "act_title": "Real Decreto 78/2019, de 22 de febrero, por el que se aprueba el Reglamento que desarrolla la Ley 49/1999, de 20 de diciembre, sobre medidas de control de sustancias químicas susceptibles de desvío para la fabricación de armas químicas.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-4357#art:1",
+ "quoted_words": "d) Reglamento (UE) n.º 98/2013 del Parlamento Europeo y del Consejo, de 15 de enero de 2013, sobre la comercialización y la utilización de precursores de explosivos.",
+ "reason": "cites Reglamento (UE) n.º 98/2013, which is repealed since 2021-01-31 (replaced by CELEX 32019R1148)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-4357",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htxdz8d",
+ "proof_ids": []
+}

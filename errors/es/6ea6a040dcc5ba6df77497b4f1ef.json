@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ea6a040dcc5ba6df77497b4f1ef",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-20257",
+ "act_title": "Real Decreto 1072/2021, de 7 de diciembre, por el que se regula el Fondo Financiero del Estado para la Competitividad Turística, F.C.P.J., en el marco del Plan de Recuperación, Transformación y Resiliencia.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-20257#art:3",
+ "quoted_words": "En caso de que los préstamos se concedan al amparo del Reglamento (UE) n.° 1407/2013 de la Comisión, de 18 de diciembre de 2013, deberán cumplirse las reglas de acumulación previstas en los artículos 3 y 5 de dicho reglamento.",
+ "reason": "cites Reglamento (UE) n.° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-20257",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvf2p4d",
+ "proof_ids": []
+}

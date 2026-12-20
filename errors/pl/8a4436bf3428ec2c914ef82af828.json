@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a4436bf3428ec2c914ef82af828",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2011/1461",
+ "act_title": "Rozporządzenie Ministra Rozwoju Regionalnego z dnia 26 października 2011 r. w sprawie udzielania pomocy ze środków instrumentów inżynierii finansowej w ramach regionalnych programów operacyjnych",
+ "provision": "rozporzadzenie/2011/1461#par:5",
+ "quoted_words": "których wypracowane zyski przeznaczane są na cele związane z utworzeniem tych funduszy, otrzymujące środki zgodnie z warunkami określonymi w art. 44 rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, E",
+ "reason": "cites rozporządzenia Rady (WE) nr 1083/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1303)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2011/1461",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkh5k0f",
+ "proof_ids": []
+}

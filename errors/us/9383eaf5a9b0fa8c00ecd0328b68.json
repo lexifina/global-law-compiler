@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9383eaf5a9b0fa8c00ecd0328b68",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "code/ilcs-10-5-article-0006",
+ "act_title": "Illinois Compiled Statutes, Election Code (10 ILCS 5), Article 6",
+ "provision": "code/ilcs-10-5-article-0006#sec:6-49-1",
+ "quoted_words": "n of June 9, 1970. The first of such 3 days of registration shall be Friday, November 21, 1969; the second, Friday, December 19, 1969; and the third, Tuesday, January 15, 1970. Any registration received by the board of election commissioners after September 1, 1970, shall be considered a part of the",
+ "reason": "'Tuesday, January 15, 1970': 1970-01-15 is not a Tuesday",
+ "official_url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=170",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025bkna52",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_9afbd4ebb66689a8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

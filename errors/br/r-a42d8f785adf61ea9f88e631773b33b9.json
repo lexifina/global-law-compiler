@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a42d8f785adf61ea9f88e631773b33b9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/985",
+ "act_title": "DECRETO Nº 985/2024",
+ "provision": "acts/decreto/2024/985#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/577bdf40-acff-49c1-b897-473e0be5166c/resource/dae46a61-2aa1-43a3-b1e5-24d5c93e1239/download/cigadados_publicacoes_2024_07_10_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006bze636",
+ "proof_ids": []
+}

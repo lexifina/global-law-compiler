@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2fe4a6e1a9e623ce089ebb913e46",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1986/BOE-A-1986-14539",
+ "act_title": "Real Decreto 1076/1986, de 2 de mayo, por el que se regula la constitución de Agrupaciones de Productores de Algodón y sus Uniones.",
+ "provision": "estatal/real-decreto/1986/BOE-A-1986-14539#ar:2",
+ "quoted_words": "iedades Agrarias de Transformación o Sociedades Cooperativas del Campo y cumplir las condiciones generales establecidas en el artículo 2.1 del citado Reglamento (CEE) número 389/1982 del Consejo, de 15 de febrero.",
+ "reason": "cites Reglamento (CEE) número 389/1982, which is expired since 1992-02-25",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-14539",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnbk5a7",
+ "proof_ids": []
+}

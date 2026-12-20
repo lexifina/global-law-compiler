@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19cb6492c3238d1fa2fd74874067",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/enwg_2005",
+ "act_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+ "provision": "bund/gesetze/enwg_2005#par:25",
+ "quoted_words": "ie Regulierungsbehörde, ob die vom Antragsteller nachzuweisenden Voraussetzungen des Satzes 1 vorliegen. Die Prüfung richtet sich nach Artikel 48 der Richtlinie 2009/73/EG (ABl. L 211 vom 14.8.2009, S. 94). Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung, die",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewqrabf",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5cbda7bfd032b2a9c2111d4096bd",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2014/393",
+ "act_title": "The A31 Trunk Road (Verwood Interchange – Bere Regis Roundabout) (Temporary Restriction and Prohibition of Traffic) Order 2014",
+ "provision": "acts/uksi/2014/393#sec:2",
+ "quoted_words": "until Tuesday 11th March 2015.",
+ "reason": "'Tuesday 11th March 2015': 2015-03-11 is not a Tuesday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2014/393",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qmeyzd3",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3a19fff0aa3e87b7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

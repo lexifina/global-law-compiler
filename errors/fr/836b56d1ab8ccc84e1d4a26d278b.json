@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "836b56d1ab8ccc84e1d4a26d278b",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2013/arrete-2013-05-02-393111",
+ "act_title": "Arrêté du 2 mai 2013 portant sur la réglementation prudentielle des établissements de monnaie électronique",
+ "provision": "textes/arrete/2013/arrete-2013-05-02-393111#art:35",
+ "quoted_words": "(*) Total des engagements financiers liés à la monnaie électronique (ou « correspondant aux dettes représentatives de la monnaie électronique ».",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8y91d1",
+ "proof_ids": []
+}

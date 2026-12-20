@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:71d145d0c9ac5a09ac3d5f1ae8cf71f2",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2026/law-2026-cqlr-c-r-15-1-a33ff477",
+ "act_title": "Supplemental Pension Plans Act",
+ "provision": "acts/statute/2026/law-2026-cqlr-c-r-15-1-a33ff477#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahfpw32",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e4acc71562169b3e3a34c0421010",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2015/2.731",
+ "act_title": "DECRETO Nº 2.731, DE 06 DE NOVEMBRO DE 2015. APROVA PLANO DE LOTEAMENTO NO IMOVEL URBANO DE PROPRIEDADE DE GELINDO DALPIAZ E CELIA DALPIAZ, DENOMINADO “LOTEAMENTO RESIDENCIAL GELINDO DALPIAZ”, SITUADO DO LADO PAR DA RODOVIA MUNICIPAL RCD-110, NESTA CIDADE.",
+ "provision": "acts/decreto/2015/2.731#art:2",
+ "quoted_words": "a) 63.580,22m2 (sessenta e três mil, quinhentos e oitenta metros e vinte e dois decímetros quadrados) de área total alienável, distribuída em quarenta (39) parcelas, numerados de 01 a 39, e a área Remanescente, sendo:",
+ "reason": "'quarenta (39)': the words say 40, the figures 39",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ca89947e-5a47-4a40-bfef-4b660e6693ee/resource/aea79b08-1d26-4675-988d-6d9ccd5aa413/download/cigadados_publicacoes_2015_11_17.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008t69f28",
+ "proof_ids": []
+}

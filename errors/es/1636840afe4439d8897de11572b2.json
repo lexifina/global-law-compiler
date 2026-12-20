@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1636840afe4439d8897de11572b2",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-4398",
+ "act_title": "Real Decreto 202/2010, de 1 de marzo, por el que se establecen las bases reguladoras para la concesión de ayudas a las agrupaciones de productores de plantas vivas y productos de la floricultura para mejorar la producción, la comercialización y la formación del sector.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-4398#art:9",
+ "quoted_words": "2. Las agrupaciones de productores deben cumplir el requisito de ser pequeñas o medianas empresas, conforme a la definición del anexo I del Reglamento (CE) n.º 800/2008 de la Comisión, de 6 de agosto de 2008.",
+ "reason": "cites Reglamento (CE) n.º 800/2008, which is repealed since 2014-06-30 (replaced by CELEX 32014R0651)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-4398",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrsqw4d",
+ "proof_ids": []
+}

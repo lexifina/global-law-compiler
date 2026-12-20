@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eca173d5e2a273ecaea98b329a075611",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/95394_PLU_20241121",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Méry-sur-Oise",
+ "provision": "acts/reglement/2024/95394_PLU_20241121#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95394/27159753c7e5e73f9ba6cdf4e838fdae/95394_reglement_20241121.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab76d31",
+ "proof_ids": []
+}

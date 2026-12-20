@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5382d83105b40c37458f8fbfe569",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1994/BOE-A-1994-10419",
+ "act_title": "Real Decreto 323/1994, de 28 de febrero, sobre los documentos que acompañan el transporte de productos vitivinícolas y los registros que se deben llevar en el sector vitivinícola.",
+ "provision": "estatal/real-decreto/1994/BOE-A-1994-10419#art:2",
+ "quoted_words": "Las autoridades competentes para la aplicación del Reglamento (CEE) 2238/93 son los órganos competentes de las Comunidades Autónomas para los intercambios intracomunitarios y el Ministerio de Agricultura, Pesca y Alimentación respecto de los intercambios con países terceros.",
+ "reason": "cites Reglamento (CEE) 2238/93, which is repealed since 2001-04-24 (replaced by CELEX 32001R0884)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10419",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnz3766",
+ "proof_ids": []
+}

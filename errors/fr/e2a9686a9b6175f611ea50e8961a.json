@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2a9686a9b6175f611ea50e8961a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2019/arrete-2019-04-09-367844",
+ "act_title": "Arrêté du 9 avril 2019 relatif à la signature électronique des décisions rendues par les tribunaux de commerce",
+ "provision": "textes/arrete/2019/arrete-2019-04-09-367844#art:3",
+ "quoted_words": "Le format de signature reconnu est PAdES tel que mentionné en annexe de la décision d'exécution (UE) n° 2015/1506 de la Commission du 8 septembre 2015.",
+ "reason": "cites décision d'exécution (UE) n° 2015/1506, which is repealed since 2026-02-22 (replaced by CELEX 32026R0248)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m3jjz6a",
+ "proof_ids": []
+}

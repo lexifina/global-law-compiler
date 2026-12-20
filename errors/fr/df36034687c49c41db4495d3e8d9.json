@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "df36034687c49c41db4495d3e8d9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/04/reglement-2016-04-14-396574",
+ "act_title": "Additif temporaire au réglement du jeu Loto® relatif à l'opération « COUPON PROMOTIONNEL SUPER LOTO® MAI 2016 »",
+ "provision": "2016/04/reglement-2016-04-14-396574#art:2",
+ "quoted_words": "2. A l'occasion de cette Opération, les personnes majeures pourront se procurer un bon de réduction, en adressant un courrier non affranchi, entre le mercredi 18 avril 2016 et le samedi 23 avril 2016 inclus (le cachet de la poste faisant foi) à l'adresse suivante : Service clients FDJ®, COPEX SUPER",
+ "reason": "'mercredi 18 avril 2016': 2016-04-18 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mjmzw60",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ff683de688116fcd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

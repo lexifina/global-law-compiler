@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b0d4cb790d9eaa86503894889d4",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/sv118-33213",
+ "act_title": "Правилник за начинот и постапката за спроведување стручен испит за вршење работи на застапување во осигурување",
+ "provision": "pravilnik/2014/sv118-33213#art:5",
+ "quoted_words": "(5) Секој точен одговор на прашање се бодува со 1 поен, сличните и неточните одговори одговори не се бодуваат.",
+ "reason": "'одговори одговори': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=33213",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1xbz1e",
+ "proof_ids": []
+}

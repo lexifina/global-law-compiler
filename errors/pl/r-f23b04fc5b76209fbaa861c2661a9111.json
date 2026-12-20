@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f23b04fc5b76209fbaa861c2661a9111",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1927/606",
+ "act_title": "Ustawa z dnia 13 lipca 1927 r. w sprawie ratyfikacji międzynarodowej konwencji i załączonego do niej statutu o ustroju międzynarodowym kolei żelaznych, podpisanej wraz z protokółem podpisania w Genewie dnia 9 grudnia 1923 r.",
+ "provision": "ustawa/1927/606#art:1",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1927/606",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk07g32",
+ "proof_ids": []
+}

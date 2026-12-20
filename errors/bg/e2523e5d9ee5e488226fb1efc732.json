@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2523e5d9ee5e488226fb1efc732",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2018/dv029-124555",
+ "act_title": "Наредба № 3 от 20 март 2018 г. за определяне на пакета от здравни дейности, гарантиран от бюджета на Националната здравноосигурителна каса",
+ "provision": "naredba/2018/dv029-124555#ann:1",
+ "quoted_words": "23. Включване на пациент на амбулаторно наблюдение/диспансеризация, определяне на периода на диспансерното наблюдение и преценка веднъж годишно на необходимостта от продължаване на диспансерното наблюдение на пациента съгласно съгласно наредбата по чл. 30, ал. 3 от Закона за здравето.",
+ "reason": "'съгласно съгласно': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124555",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005a5rf5d",
+ "proof_ids": []
+}

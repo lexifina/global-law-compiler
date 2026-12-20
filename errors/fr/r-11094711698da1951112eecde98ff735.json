@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:11094711698da1951112eecde98ff735",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/45336_PLU_20241210",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Viglain",
+ "provision": "acts/reglement/2024/45336_PLU_20241210#chap:2~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_45336/0d46614c138d220dcc20cd1954b1638d/45336_reglement_20241210.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6s6ab7",
+ "proof_ids": []
+}

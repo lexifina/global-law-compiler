@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "20cbd9d6da46dbb13d5f1f5933de",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2010/prav9926",
+ "act_title": "Pravilnik o zaščiti rejnih živali",
+ "provision": "acts/pravilnik/2010/prav9926#art:43",
+ "quoted_words": "e)     ekološke reje piščancev v skladu z Uredbo 2092/91/EGS.",
+ "reason": "cites Uredbo 2092/91/EGS, which is repealed since 2008-12-31 (replaced by CELEX 32007R0834)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV9926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021j3tzdf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:095d2895e272495697a5afd5348c",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "title-33-part-0165",
+ "act_title": "Title 33 of the Code of Federal Regulations (Navigation and Navigable Waters), Part 165",
+ "provision": "title-33-part-0165#sec:939",
+ "quoted_words": "43°86′66″ N",
+ "reason": "Does the printed location break the usual notation for latitude and longitude? Discount rounding, bearings and alternative conventions. Do not guess an intended point.",
+ "official_url": "https://www.ecfr.gov/current/title-33/part-165",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0284q9x03",
+ "proof_ids": []
+}

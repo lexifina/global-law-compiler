@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:987f41bf5247433f7b3fde1f06b66881",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2013/2599-2013-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2599/2013 - SE RESUELVE REVOCAR LA NOTA ENRG/GD/GR/GT/GDYE/FAL/D 04/05 EMITIDA EN EL MARCO DEL EXPTE. ENARGAS 9020/04.",
+ "provision": "acts/resolucion/2013/2599-2013-t0-r9#pre",
+ "quoted_words": "es es",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2599&Ano=2013&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cqkk6e",
+ "proof_ids": []
+}

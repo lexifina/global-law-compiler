@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e3e99444cca0fd2fbe7cfeb2f80",
+ "country": "sn",
+ "kind": "Punctuation",
+ "act": "decrets/2005/decret-2005-1183",
+ "act_title": "Décret Ministériel n° 2005-1183 du 6 décembre 2005 relatif à l'interconnexion des réseaux et services de télécommunications ouverts au public.",
+ "provision": "decrets/2005/decret-2005-1183#art:2",
+ "quoted_words": "ctés. Par exemple, le service (réseau) de téléphonie est compatible avec d'autres services télécopie, transmissions de données sur réseau commuté, etc) mais pas avec le service (réseau)\ntélex ;\n6. - Commutateur d'interconnexion : premier commutateur du réseau public de télécommunications qui reçoit",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://web.archive.org/web/20150609231855/http://www.jo.gouv.sn/spip.php?article3928",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:021ynsn45",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d349cfe71b74ee48954fd5cbfc7a",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/2007/2-2007",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/2007/2-2007#parecer",
+ "quoted_words": "([50]) Aprovado pelo Decreto-Lei n.º 168/99, de 18 de Setembro, e alterado pelas Leis n.os 13/2002, de 19 de Fevereiro, e 4-A/2003, de 19 de de Fevereiro.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/1595",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmb471a",
+ "proof_ids": []
+}

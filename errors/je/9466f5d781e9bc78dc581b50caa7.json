@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9466f5d781e9bc78dc581b50caa7",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2004/030-shipping-registration-regulations",
+ "act_title": "Shipping (Registration) (Jersey) Regulations 2004",
+ "provision": "regulations-and-orders/2004/030-shipping-registration-regulations#reg:7",
+ "quoted_words": "ed, for any fishing vessel are correct, the Registrar may require the owner to have the engine power measured in accordance with Article 5 of Council Regulation (EEC) No. 2930/86 and to notify the details to the Registrar.\n(12) An application to register a ship as a fishing vessel must state whether",
+ "reason": "cites Regulation (EEC) No. 2930/86, which is repealed since 2017-07-19 (replaced by CELEX 32017R1130)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_30_2004",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw4xvf1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:08ac9e80a5fb9781532de858825a6e42",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/38020_PLU_20220929",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Auris",
+ "provision": "acts/reglement/2022/38020_PLU_20220929#doc:3/chap:4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38020/769ecc83e8683568327557ad96864a8e/38020_reglement_20220929.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a64efe7",
+ "proof_ids": []
+}

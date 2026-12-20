@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02c3b05ccbd172541b0b13593346",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-04-10-634345",
+ "act_title": "Arrêté du 10 avril 2003 relatif à l'information sur la consommation de carburant et les émissions de dioxyde de carbone des voitures particulières neuves.",
+ "provision": "textes/arrete/2003/arrete-2003-04-10-634345#art:2",
+ "quoted_words": "s visées à l'article 1er du décret du 23 décembre 2002 susvisé, c'est-à-dire aux véhicules de la catégorie internationale M 1 tels que définis par la directive 70/156/CEE, qui sont soumis à la réception communautaire CE définie par les articles R. 321-6 à R. 321-14 du code de la route et par l'arrêt",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nh4kf1a",
+ "proof_ids": []
+}

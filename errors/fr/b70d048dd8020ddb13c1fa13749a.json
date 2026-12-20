@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b70d048dd8020ddb13c1fa13749a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2023/arrete-2023-06-05-705871",
+ "act_title": "Arrêté du 5 juin 2023 fixant le contenu du dossier de demande d'autorisation et d'évaluation d'une animation se déroulant dans le cadre de l'expérimentation sur l'usage encadré d'articles pyrotechniques dans une enceinte sportive",
+ "provision": "textes/arrete/2023/arrete-2023-06-05-705871#legiarti:47705880",
+ "quoted_words": "Responsable de l'animation (nom, prénom, contact téléphone et mail :",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gw46mdc",
+ "proof_ids": []
+}

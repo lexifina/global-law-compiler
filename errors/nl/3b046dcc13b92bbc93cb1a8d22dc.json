@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3b046dcc13b92bbc93cb1a8d22dc",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/eindhoven/regeling/2025/regeling-2025-CVDR751285",
+ "act_title": "Subsidieregeling: Sloop van een vervuilende bestelauto 2026",
+ "provision": "acts/eindhoven/regeling/2025/regeling-2025-CVDR751285#art:1",
+ "quoted_words": "Bestelauto: voor het vervoer van goederen ontworpen en gebouwd motorvoertuig met ten minste vier wielen met de voertuigclassificatie N1, zoals bedoeld in de richtlijn 2007/46/EG van het Europees parlement en de raad, met een technisch toegestane maximummassa tot 3.500 kilogram.",
+ "reason": "cites richtlijn 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR751285/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01njtrsfb",
+ "proof_ids": []
+}

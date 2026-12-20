@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e6857b0a0b93f0e4368eecdee3589147",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2006/F2006B09436",
+ "act_title": "AD/ELECT/61 - Nordskog Water Heaters and Coffee Makers",
+ "provision": "acts/instrument/2006/F2006B09436#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B09436',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00354777b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:988d50fbb8c2d16569d8ed6da38038ff",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/33022_PLU_20260928",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Avensan",
+ "provision": "acts/reglement/2026/33022_PLU_20260928#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33022/b7e22052f6d434a671707963bf8e34e8/33022_reglement_20260928.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tv9e9c",
+ "proof_ids": []
+}

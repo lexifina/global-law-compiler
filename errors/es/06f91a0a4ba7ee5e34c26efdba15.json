@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "06f91a0a4ba7ee5e34c26efdba15",
+ "country": "es",
+ "kind": "Gaps in coverage",
+ "act": "Ley 7/1985, Reguladora de las Bases del Régimen Local",
+ "act_title": "The full-time council post table skips towns of exactly 1,000",
+ "provision": "Art. 75 ter.1(a)–(n); see art. 75 bis.1 and transitional provision 10 of Ley 27/2013",
+ "quoted_words": "a) En los Ayuntamientos de Municipios con población inferior a 1.000 habitantes, ningún miembro podrá prestar sus servicios en régimen de dedicación exclusiva.\nb) En los Ayuntamientos de Municipios con población comprendida entre 1.001 y 2.000 habitantes, solo un miembro podrá prestar sus servicios en régimen de dedicación exclusiva.",
+ "reason": "The error is only the missing entry: 999 and 1,001 have limits, 1,000 does not. The transition ended by 30 June 2015. Article 75 bis also says below 1,000. This does not establish that appointments are unrestricted.",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "es",
+ "provision_key": "",
+ "proof_ids": []
+}

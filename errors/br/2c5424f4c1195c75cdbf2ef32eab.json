@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c5424f4c1195c75cdbf2ef32eab",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/receita-federal/instrucoes-normativas/2004/instrucao-normativa-srf-420-de-2004",
+ "act_title": "Instrução Normativa SRF nº 420, de 10 de maio de 2004",
+ "provision": "reguladores/receita-federal/instrucoes-normativas/2004/instrucao-normativa-srf-420-de-2004#art:31",
+ "quoted_words": "§ 1º Juntamente com as referidas referidas no caput, deverá ser entregue o relatório de acompanhamento dos arquivos gerados, assinado pelo representante legal da pessoa jurídica, conforme as especificações contidas no item 4 do Anexo Único.",
+ "reason": "'referidas referidas': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009ncyb62",
+ "proof_ids": []
+}

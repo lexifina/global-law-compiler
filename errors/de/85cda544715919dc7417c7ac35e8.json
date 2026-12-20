@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "85cda544715919dc7417c7ac35e8",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stgb",
+ "act_title": "Strafgesetzbuch",
+ "provision": "bund/gesetze/stgb#par:86",
+ "quoted_words": "Ebenso wird bestraft, wer Propagandamittel einer Organisation, die im Anhang der Durchführungsverordnung (EU) 2021/138 des Rates vom 5. Februar 2021 zur Durchführung des Artikels 2 Absatz 3 der Verordnung (EG) Nr. 2580/2001 über spezifische, gegen bestimmte Personen und Organisationen gerichtete res",
+ "reason": "cites Durchführungsverordnung (EU) 2021/138, which is repealed since 2021-07-20 (replaced by CELEX 32021R1188)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6d4n29",
+ "proof_ids": []
+}

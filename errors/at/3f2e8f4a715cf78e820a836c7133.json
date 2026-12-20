@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f2e8f4a715cf78e820a836c7133",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/1873/geng",
+ "act_title": "",
+ "provision": "bundesgesetze/1873/geng#par:24e",
+ "quoted_words": "- 1. der Erwerb und die Veräußerung von Beteiligungen § 189a Z 2 UGB) sowie der Erwerb, die Veräußerung und die Stilllegung von Unternehmen und Betrieben;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j8qs18",
+ "proof_ids": []
+}

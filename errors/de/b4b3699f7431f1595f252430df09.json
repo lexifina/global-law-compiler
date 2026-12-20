@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4b3699f7431f1595f252430df09",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/g_g_2008",
+ "act_title": "Gesetz zur Überwachung des Verkehrs mit Grundstoffen, die für die unerlaubte Herstellung von Betäubungsmitteln missbraucht werden können",
+ "provision": "bund/gesetze/g_g_2008#par:12",
+ "quoted_words": "Die nach Artikel 29 Abs. 1 der Verordnung (EG) Nr. 1277/2005 vorgeschriebene Berichterstattung obliegt der Gemeinsamen Grundstoffüberwachungsstelle.",
+ "reason": "cites Verordnung (EG) Nr. 1277/2005, which is repealed since 2015-06-29 (replaced by CELEX 32015R1011)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f13kf61",
+ "proof_ids": []
+}

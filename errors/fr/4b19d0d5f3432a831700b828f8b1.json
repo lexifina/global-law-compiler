@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b19d0d5f3432a831700b828f8b1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2010/decret-2010-371",
+ "act_title": "Décret n° 2010-371 du 12 avril 2010 relatif au secteur oléicole",
+ "provision": "textes/decret/2010/decret-2010-371#art:3",
+ "quoted_words": "L'agrément prévu à l'article 33 du règlement (CE) n° 1234/2007 du Conseil du 22 octobre 2007 susvisé pour les opérateurs du secteur de l'huile d'olive répondant aux exigences visées à l'article 8.2 du règlement (CE) n° 826/2008 de la Commission du 20 août 2008 susvisé, en vue de conclure des contrat",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00keddyfc",
+ "proof_ids": []
+}

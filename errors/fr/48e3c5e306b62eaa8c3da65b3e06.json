@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48e3c5e306b62eaa8c3da65b3e06",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1981/arrete-1981-02-26-267670",
+ "act_title": "Arrêté du 26 février 1981 fixant les conditions d'établissement et de perception des redevances d'usage des installations aménagées pour la réception des passagers et des marchandises sur les aéroports de France métropolitaine et d'outre-mer",
+ "provision": "textes/arrete/1981/arrete-1981-02-26-267670#art:2",
+ "quoted_words": "- l'arrivée s'est effectuée par voie aérienne sur l'aéroport considéré ou sur un aéroport faisant partie du même système aéroportuaire au sens du règlement (CEE) n° 2408/92 du Conseil du 23 juillet 1992 concernant l'accès des transporteurs communautaires aux liaisons aériennes intracommunautaires ;",
+ "reason": "cites règlement (CEE) n° 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njv3y8e",
+ "proof_ids": []
+}

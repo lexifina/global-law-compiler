@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d341e287efffcdbc7bf9464a4ed",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/013",
+ "act_title": "DECRETO 013/2019",
+ "provision": "acts/decreto/2019/013#art:3",
+ "quoted_words": "a) 24 (trinta e seis) meses, no caso de Empresas de Pequeno Porte, contados da vigência deste decreto;",
+ "reason": "'24 (trinta e seis)': the words say 36, the figures 24",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6efedfa4-1e2d-485b-bdb8-7788c21ee1ab/resource/85720b4b-a654-4a77-a5f9-0c281eb363ef/download/cigadados_publicacoes_2019_01_22.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0099157cb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d9bcf4d43310a928eb0160ab7172f8cb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/59122_PLU_20221005",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cambrai",
+ "provision": "acts/reglement/2022/59122_PLU_20221005#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_59122/7a75262e52555ccf20c8ea72f6823ff2/59122_reglement_20221005.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvxck02",
+ "proof_ids": []
+}

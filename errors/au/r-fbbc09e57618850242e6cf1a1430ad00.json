@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fbbc09e57618850242e6cf1a1430ad00",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B03382",
+ "act_title": "AD/B767/25 Amdt 1 - AlliedSignal I.P. Check Valves",
+ "provision": "acts/instrument/2006/F2006B03382#text",
+ "quoted_words": "10 February 20000",
+ "reason": "year length",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B03382',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:003508p32",
+ "proof_ids": []
+}

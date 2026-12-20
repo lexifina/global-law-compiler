@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8886c9bc3009b45c6bde326f78b7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/05/deliberation-2020-04-01-939707",
+ "act_title": "Délibération du 1er avril 2020 relative à une autorisation temporaire pour l'exploitation d'un service de radio",
+ "provision": "2020/05/deliberation-2020-04-01-939707#text",
+ "quoted_words": "Par délibération en date du mardi 1er avril 2020, le Comité territorial de l'audiovisuel de Poitiers a décidé, en application de l'article 28-3 de la loi du 30 septembre 1986 modifiée relative à la liberté de communication, d'autoriser l'association Radio Campus Tours à diffuser un service de radio",
+ "reason": "'mardi 1er avril 2020': 2020-04-01 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nkm8m65",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_56c9d7a20607d5c2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

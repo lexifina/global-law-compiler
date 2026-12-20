@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "38fffdd320dd2501da29ccb5b8b3",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1997/01/68-pr-midsm-portant-convocation-du-college-electoral-pour-le",
+ "act_title": "Décret N° 68/PR/MIDSM du 10/01/1997 portant convocation du collège électoral pour le deuxième tour de l'élection partielle des députés à l'Assemblée nationale, dans les départements de l'Okano, premier et deuxième siège et de Mougoutsi, troisième siège.",
+ "provision": "decrets/1997/01/68-pr-midsm-portant-convocation-du-college-electoral-pour-le#art:2",
+ "quoted_words": "Le collège électoral est convoqué le dimanche 12 janvier 1996. Le scrutin sera ouvert à 7 heures et clos à 18 heures.",
+ "reason": "'dimanche 12 janvier 1996': 1996-01-12 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nszwa89",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_40bc4f1f3441275e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

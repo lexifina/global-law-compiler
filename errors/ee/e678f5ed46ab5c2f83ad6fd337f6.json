@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e678f5ed46ab5c2f83ad6fd337f6",
+ "country": "ee",
+ "kind": "Repeated word",
+ "act": "seadused/raks",
+ "act_title": "Ravikindlustuse seadus (RaKS)",
+ "provision": "seadused/raks#para:89b-2",
+ "quoted_words": "al loetakse kindlustatud isikuks ka käesoleva seaduse § 5 lõike 2 punktides 4–5¹ nimetatud kindlustatud isikud, kelle eest ei maksta eriolukorra ajal sotsiaalmaksu sotsiaalmaksu miinimumkohustuse ulatuses. Nimetatud isikute kindlustuskaitse ei peatu käesoleva seaduse § 8 lõike 3 kohaselt ja kestab k",
+ "reason": "'sotsiaalmaksu sotsiaalmaksu': the word is printed twice",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026028",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grea381",
+ "proof_ids": []
+}

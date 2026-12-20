@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b2b9140d86bc2d4a856092d10a0",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2017/BOE-A-2017-12663",
+ "act_title": "Real Decreto 956/2017, de 3 de noviembre, por el que se establece el marco regulador de ayudas a las organizaciones profesionales del sector de la pesca y de la acuicultura, cofinanciadas por el Fondo Europeo Marítimo y de Pesca, y sus bases reguladoras de ámbito estatal, y por el que se modifican el Real Decreto 418/2015, de 29 de mayo, por el que se regula la primera venta de productos pesqueros, y el Real Decreto 277/2016, de 24 de junio, por el que se regulan las organizaciones profesionales en el sector de los productos de la pesca y de la acuicultura.",
+ "provision": "estatal/real-decreto/2017/BOE-A-2017-12663#disp-transitoria",
+ "quoted_words": "de Andalucía mediante la Orden de 10 de julio de 2017 (BOJA número 134), por la que se establecen las ayudas previstas al amparo de bases reguladoras para para la concesión de subvenciones a las organizaciones profesionales en el sector de los productos de la pesca y de la acuicultura, en el marco d",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12663",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htf7c6f",
+ "proof_ids": []
+}

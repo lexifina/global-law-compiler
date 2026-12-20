@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6e102c2ac9829a720938b3ea15b6",
+ "country": "de",
+ "kind": "Wrong references",
+ "act": "bund/gesetze/geschmmg_2004",
+ "act_title": "Gesetz über den rechtlichen Schutz von Design",
+ "provision": "bund/gesetze/geschmmg_2004#par:23",
+ "quoted_words": "Beschwerde nach Absatz 2",
+ "reason": "German Design Act §23. Paragraph 2 describes membership; §23(4) says Gegen die Beschlüsse ... findet die Beschwerde an das Bundespatentgericht statt. Stale pointer? Consider whether either paragraph supplies the relevant rule.",
+ "official_url": "https://www.gesetze-im-internet.de/geschmmg_2004/__23.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f42nm7e",
+ "proof_ids": []
+}

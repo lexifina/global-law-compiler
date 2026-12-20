@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a49f4da5831f24a5460372b77141",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17174",
+ "act_title": "Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17174#art:23",
+ "quoted_words": "En aplicación del artículo 70.3 del Reglamento (CE) n.º 607/2009 de la Comisión, de 14 de julio de 2009, será obligatoria la indicación del año de la cosecha en el etiquetado de los vinos incluidos en la categoría 1 del anexo XI ter del Reglamento (CE) n.º 1234/2007 del Consejo, de 22 de octubre de",
+ "reason": "cites Reglamento (CE) n.º 607/2009, which is repealed since 2019-01-13 (replaced by CELEX 32019R0033)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs1tq8a",
+ "proof_ids": []
+}

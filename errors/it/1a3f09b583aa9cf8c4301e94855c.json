@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "1a3f09b583aa9cf8c4301e94855c",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1988/177",
+ "act_title": "Approvazione del regolamento di esecuzione della legge 26",
+ "provision": "normativa/dpr/1988/177#art:24",
+ "quoted_words": "2. Tutti i beni mobili ed immobili, anche in dotazione alle sedi all'estero, provenienti dalle cessate gestioni del Dipartimento, di cui alla legge 29 febbraio 1979, n. 38, e del servizio speciale, di cui alla legge 8 marzo 1985, n. 73, unitamente ai beni mobili ed immobili successivamente acquisiti",
+ "reason": "'29 febbraio 1979': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf74w35",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1979_2_29",
+  "pf-7460665ea9f2#cal_79488dc533192da2",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

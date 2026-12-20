@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9512185b8eb99bd78eb4838951a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2010/2479",
+ "act_title": "DECRETO Nº 2.479, DE 14 DE ABRIL DE 2010.",
+ "provision": "acts/decreto/2010/2479#text",
+ "quoted_words": "Palácio Paiaguás, em Cuiabá – MT, 14 de abril abril de 2010, 189° da Independência e 122° da República.",
+ "reason": "'abril abril': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/30562aaeb05359518425770600546e81?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081c92be",
+ "proof_ids": []
+}

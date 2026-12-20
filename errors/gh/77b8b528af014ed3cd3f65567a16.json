@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77b8b528af014ed3cd3f65567a16",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2006/708-insolvency",
+ "act_title": "Insolvency Act, 2006 (Act 708)",
+ "provision": "acts/2006/708-insolvency#sec:53",
+ "quoted_words": "Within fourteen days after the debtor's property has vested in the Official Trustee under section 37, the Official Trustee shall restore to the debtor any of the following that the debtor may select, which is not of a total value exceeding five million cedis, namely,",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2006-04-18",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1870",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzgp42",
+ "proof_ids": []
+}

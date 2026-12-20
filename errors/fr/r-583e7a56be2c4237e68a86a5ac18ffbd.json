@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:583e7a56be2c4237e68a86a5ac18ffbd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/45244_PLU_20250304",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ouzouer-sur-Loire",
+ "provision": "acts/reglement/2025/45244_PLU_20250304#chap:1",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_45244/f3aa721484c9b7069a95c5d11b328477/45244_reglement_20250304.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6bk900",
+ "proof_ids": []
+}

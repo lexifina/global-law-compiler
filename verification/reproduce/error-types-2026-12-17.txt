@@ -1,0 +1,116 @@
+# Test of docs/reproduce/error-types.md, 2026-12-17T12:39Z
+# Guide commit 98ab3308ec276805c59767afa3ce4daaba74390b; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ HU=e5012b40f6063091ed4954c9a948a5812e662fa7
+$ IE=064f08a852ad12e696f01497e460743c778b966b
+$ HR=01d4bfe40563d6d3d62824605d4c56fcbfd79d41
+$ BE=e8cd25c79c43ecba00a96c817c8ed19cb209c485
+$ CA=f7de6251d01d89608881bdccf635c1a4ee41c9f8
+$ PL=049d739ed5fbef65744456655bda795efeb25305
+$ EE=cef0007f8c4a292578f9eb76c441e86bb2605f75
+$ get hungary-law e5012b40f6063091ed4954c9a948a5812e662fa7 rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+$$ dirname hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+$ mkdir -p hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/hungary-law/e5012b40f6063091ed4954c9a948a5812e662fa7/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md -o hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+$ python3 -c 'import re,sys; t=open(sys.argv[1],encoding="utf-8").read(); print([m.group(0) for m in re.finditer(r"\b(\w+)\s+\1\b", t)])' hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+['forint forint']
+$ d=acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010
+$ get ireland-law 064f08a852ad12e696f01497e460743c778b966b acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-35.md
+$$ dirname ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-35.md
+$ mkdir -p ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/ireland-law/064f08a852ad12e696f01497e460743c778b966b/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-35.md -o ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-35.md
+$ get ireland-law 064f08a852ad12e696f01497e460743c778b966b acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-36.md
+$$ dirname ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-36.md
+$ mkdir -p ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/ireland-law/064f08a852ad12e696f01497e460743c778b966b/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-36.md -o ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-36.md
+$ grep -o 'Except as provided by section 36[^,]*' ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-35.md
+Except as provided by section 36
+$ head -n 1 ireland-law/acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010/section-36.md
+Exemption from section 35(1). (Repealed)
+$ python3 -c 'import datetime
+try: datetime.date(2015, 4, 31)
+except ValueError as e: print("2015-04-31:", e)'
+2015-04-31: day is out of range for month
+$ get croatia-law 01d4bfe40563d6d3d62824605d4c56fcbfd79d41 pravilnik/2019/590/clanak-005.md
+$$ dirname croatia-law/pravilnik/2019/590/clanak-005.md
+$ mkdir -p croatia-law/pravilnik/2019/590
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/croatia-law/01d4bfe40563d6d3d62824605d4c56fcbfd79d41/pravilnik/2019/590/clanak-005.md -o croatia-law/pravilnik/2019/590/clanak-005.md
+$ grep -oE '^\([0-9]+\)' croatia-law/pravilnik/2019/590/clanak-005.md
+$ tr '\n' ' '
+(1) (2) (3) (3) (4) $ echo
+
+$ scan --lang hr croatia-law/pravilnik/2019/590/clanak-005.md
+$ python3 -c 'import json,sys; [print(r["check"], r["score"], repr(r["words"][:120])) for r in map(json.loads, sys.stdin)]'
+$ python3 -I <work>/glc/tools/scan_modules.py --lang hr croatia-law/pravilnik/2019/590/clanak-005.md
+1 files, 1 flags
+nc-03 96 '3) Dokazi iz stavka 3. ovoga članka'
+$ get belgium-law e8cd25c79c43ecba00a96c817c8ed19cb209c485 loi/defense-nationale/2018/2018040552/text.md
+$$ dirname belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ mkdir -p belgium-law/loi/defense-nationale/2018/2018040552
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/belgium-law/e8cd25c79c43ecba00a96c817c8ed19cb209c485/loi/defense-nationale/2018/2018040552/text.md -o belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ scan --lang fr belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ python3 -c 'import json,sys; [print(r["check"], r["score"], repr(r["words"][:120])) for r in map(json.loads, sys.stdin)]'
+$ python3 -I <work>/glc/tools/scan_modules.py --lang fr belgium-law/loi/defense-nationale/2018/2018040552/text.md
+1 files, 1 flags
+impossible 86 'au moins 4 ans et moins de 4 ans'
+$ get canada-law f7de6251d01d89608881bdccf635c1a4ee41c9f8 SOR-2010-120/text.md
+$$ dirname canada-law/SOR-2010-120/text.md
+$ mkdir -p canada-law/SOR-2010-120
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/canada-law/f7de6251d01d89608881bdccf635c1a4ee41c9f8/SOR-2010-120/text.md -o canada-law/SOR-2010-120/text.md
+$ scan --lang en canada-law/SOR-2010-120/text.md
+$ grep '^gaps'
+$ python3 -I <work>/glc/tools/scan_modules.py --lang en canada-law/SOR-2010-120/text.md
+$ python3 -c 'import json,sys; [print(r["check"], r["score"], repr(r["words"][:120])) for r in map(json.loads, sys.stdin)]'
+1 files, 1 flags
+gaps 81 '20 to 49 employees | C\n\n- (d) more than 50 employees'
+$ get poland-law 049d739ed5fbef65744456655bda795efeb25305 vulnerabilities/data/by_category.csv
+$$ dirname poland-law/vulnerabilities/data/by_category.csv
+$ mkdir -p poland-law/vulnerabilities/data
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/poland-law/049d739ed5fbef65744456655bda795efeb25305/vulnerabilities/data/by_category.csv -o poland-law/vulnerabilities/data/by_category.csv
+$ python3 -c 'import csv,sys; [print(r["category"], r["flags"], sep=",") for r in csv.DictReader(open(sys.argv[1], encoding="utf-8"))]' poland-law/vulnerabilities/data/by_category.csv
+Lapsed time limits,878
+Repeal gaps,6
+Same-day conflicts,21
+Retroactive or pre-publication dates,78
+Stale amounts,2
+References to deleted provisions,2
+References to repealed placeholders,37
+Duplicate numbering,4
+$ python3 -c 'import datetime as d; a, b = d.date(2026, 10, 30), d.date(2031, 6, 30); print((b.year - a.year) * 12 + b.month - a.month, "months")'
+56 months
+$ get ireland-law 064f08a852ad12e696f01497e460743c778b966b acts/2014/38-companies-act-2014/section-1086.md
+$$ dirname ireland-law/acts/2014/38-companies-act-2014/section-1086.md
+$ mkdir -p ireland-law/acts/2014/38-companies-act-2014
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/ireland-law/064f08a852ad12e696f01497e460743c778b966b/acts/2014/38-companies-act-2014/section-1086.md -o ireland-law/acts/2014/38-companies-act-2014/section-1086.md
+$ grep -oE 'Directive [0-9]{4}/[0-9]+/EC' ireland-law/acts/2014/38-companies-act-2014/section-1086.md
+$ sort -u
+Directive 2004/39/EC
+$ get estonia-law cef0007f8c4a292578f9eb76c441e86bb2605f75 eu-nim/2000/136029.json
+$$ dirname estonia-law/eu-nim/2000/136029.json
+$ mkdir -p estonia-law/eu-nim/2000
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/estonia-law/cef0007f8c4a292578f9eb76c441e86bb2605f75/eu-nim/2000/136029.json -o estonia-law/eu-nim/2000/136029.json
+$ python3 -c 'import json,sys; r=json.load(open(sys.argv[1])); print(r["title"], r["entry_into_force"], r["transposes_celex"], r["notification_date"])' estonia-law/eu-nim/2000/136029.json
+Autoveoseadus 2000-10-01 ['32006L0001'] 2006-10-05
+$ python3 -c 'import re; en="no more than 400"; xh="bengekho ngaphezulu kwama-4000"; f=lambda t: re.findall(r"\d+", t); print(f(en), f(xh), f(en) == f(xh))'
+['400'] ['4000'] False
+# exit 0
+# end 2026-12-17T12:39Z
+
+# Engine lines of docs/reproduce/error-types.md (sh blocks), 2026-12-17T12:25Z, in the lint page workspace (engine 40f9ab2c, venv of lint part B); each command is shown after $.
+$ set -euo pipefail
+$ get hungary-law e5012b40f6063091ed4954c9a948a5812e662fa7 rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+$$ dirname hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+$ mkdir -p hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/hungary-law/e5012b40f6063091ed4954c9a948a5812e662fa7/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md -o hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+$ cd engine
+$ python -m lawlint.cli text hu --text-file ../hungary-law/rendeletek/miniszteri/am/2022/11-2022-am-rendelet/2-paragrafus.md
+{"id": "13a91692aa571d64", "family": "wording", "kind": "extraWord", "basis": "mechanical", "citation": "text, art 1", "official_url": null, "words": "(2)[^8] A támogatás keretösszege legfeljebb 2600 millió forint forint.", "target_citation": null, "explanation": "'forint forint': the word is printed twice", "evidence": "{\"word\": \"forint\", \"at\": 251}", "detector": "wording", "detector_version": "0.1", "lean_decl": null, "as_of": "2026-12-17", "corpus_commit": null, "second_route": null, "state": "candidate", "prov_id": "text#art:1", "act_id": "text", "file": "text", "line_start": 1, "cc": "xx"}
+$ cd engine
+$ python -m lawlint.cli text hu 'Határidő: 2015. április 31., azt követően évente'
+{"id": "c6c5fe4d0be3e251", "family": "wording", "kind": "figureSlip", "basis": "mechanical", "citation": "text, art 1", "official_url": null, "words": "Határidő: 2015. április 31., azt követően évente", "target_citation": null, "explanation": "'2015. április 31.': no such date", "evidence": "{\"form\": \"date\", \"date\": \"2015. április 31.\"}", "detector": "figures", "detector_version": "0.1", "lean_decl": null, "as_of": "2026-12-17", "corpus_commit": null, "second_route": null, "state": "candidate", "prov_id": "text#art:1", "act_id": "text", "file": "text", "line_start": 1, "cc": "xx"}
+$ cd engine
+$ python -m lawlint.cli text sq 'nga 50 000 (pesëdhjetë mijë) lekë deri në 10 (dhjetë milionë) lekë'
+{"id": "9eb085622988545d", "family": "wording", "kind": "figureSlip", "basis": "mechanical", "citation": "text, art 1", "official_url": null, "words": "nga 50 000 (pesëdhjetë mijë) lekë deri në 10 (dhjetë milionë) lekë", "target_citation": null, "explanation": "'10 (dhjetë milionë)': the words say 10000000, the figures 10", "evidence": "{\"form\": \"words_figures\", \"words\": \"dhjetë milionë\", \"figures\": \"10\", \"words_value\": 10000000, \"figures_value\": 10}", "detector": "figures", "detector_version": "0.1", "lean_decl": null, "as_of": "2026-12-17", "corpus_commit": null, "second_route": null, "state": "candidate", "prov_id": "text#art:1", "act_id": "text", "file": "text", "line_start": 1, "cc": "xx"}
+# exit 0

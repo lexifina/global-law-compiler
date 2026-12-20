@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a663c5b7792c089b0223f8f3e99f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-21916",
+ "act_title": "Real Decreto 1615/2007, de 7 de diciembre, por el que se establecen las bases reguladoras para la concesión de las subvenciones para fomentar la producción de productos agroalimentarios de calidad de origen animal.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-21916#ar:8",
+ "quoted_words": "1. Las subvenciones concedidas para la financiación de las actividades contempladas en el artículo 5 no superarán los límites establecidos en el artículo 14 del Reglamento (CE) n.º 1857/2006 de la Comisión, de 15 de diciembre de 2006.",
+ "reason": "cites Reglamento (CE) n.º 1857/2006, which is repealed since 2014-06-30 (replaced by CELEX 32014R0702)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-21916",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr4sj80",
+ "proof_ids": []
+}

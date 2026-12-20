@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2437468f537d41eec260b58bedc",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/saatverkg_1985",
+ "act_title": "Saatgutverkehrsgesetz",
+ "provision": "bund/gesetze/saatverkg_1985#par:30",
+ "quoted_words": "ur zugelassen werden, wenn eine Genehmigung für das Inverkehrbringen der betreffenden Lebensmittel oder Lebensmittelzutaten nach den Bestimmungen der Verordnung (EG) Nr. 258/97 erteilt worden ist.\n(7)\nDas Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit",
+ "reason": "cites Verordnung (EG) Nr. 258/97, which is repealed since 2017-12-31 (replaced by CELEX 32015R2283)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6htw0e",
+ "proof_ids": []
+}

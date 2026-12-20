@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:83edac1ed4dc0597a13cb2eca405fd29",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25030_PLU_20260303",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Audeux",
+ "provision": "acts/reglement/2026/25030_PLU_20260303#ann:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25030/7a477d9b20eb68eae01c116b568a5c62/25030_reglement_20260303.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv0pfcf",
+ "proof_ids": []
+}

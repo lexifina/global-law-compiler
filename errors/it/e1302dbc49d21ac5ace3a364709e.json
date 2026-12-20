@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1302dbc49d21ac5ace3a364709e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1998/38",
+ "act_title": "Interventi regionali a favore del settore termale",
+ "provision": "acts/legge-regionale/1998/38#art:13",
+ "quoted_words": "l capitolo 69020 (Fondo globale per il finanziamento di spese di investimento) del bilancio pluriennale 1998/2000, a valere sull'accantonamento B.2.3 (Realizzazione del nuovo complesso termale in Comune di Pre'-Saint-Didier previsto all'allegato n. 1 del bilancio stesso.\n4. La spesa di cui al comma",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1998/10/17/098R0583/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhsp177",
+ "proof_ids": []
+}

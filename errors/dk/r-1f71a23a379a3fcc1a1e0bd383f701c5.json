@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1f71a23a379a3fcc1a1e0bd383f701c5",
+ "country": "dk",
+ "kind": "Repeated word",
+ "act": "bulk/lta/2022/1166",
+ "act_title": "Bekendtgørelse af lov om friskoler og private grundskoler m.v.",
+ "provision": "bulk/lta/2022/1166#par:45",
+ "quoted_words": "den den",
+ "reason": "same token",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2022/1166/xml",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fwmh700",
+ "proof_ids": []
+}

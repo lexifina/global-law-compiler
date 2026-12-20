@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5982dac2fec315f394fe93377ad",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1973/744",
+ "act_title": "Portaria n.º 744/73",
+ "provision": "legislacao/portaria/1973/744#text",
+ "quoted_words": "Armas: de vermelho, uma espiga de milho de ouro folhada de prata, encimada por um coronel de de fantasia de ouro. Bordadura de prata carregada de oito escudos das quinas de Portugal. Coroa mural de prata de cinco torres. Listel branco tendo inscrito em caracteres negros «Cidade de Robert Williams».",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/744-1973-412576",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zg6g8c7",
+ "proof_ids": []
+}

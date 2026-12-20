@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca7b0c846b92a6efc60f8d8de51f",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2024/sv247-68480",
+ "act_title": "Правилник за начинот на водење на дисциплинската постапка за дисциплински престап и образецот за тајното гласање за вработените во Министерството за одбрана",
+ "provision": "pravilnik/2024/sv247-68480#art:12",
+ "quoted_words": "(3) Ако две дисциплински мерки имаат еднаков број на гласови, поголем од бројот на гласови за третата дисциплинска мерка, тајното гласање се повторува за за тие две дисциплински мерки, а за усвоена се смета дисциплинската мерка која добила мнозинство гласови.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=68480",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k3hxnf1",
+ "proof_ids": []
+}

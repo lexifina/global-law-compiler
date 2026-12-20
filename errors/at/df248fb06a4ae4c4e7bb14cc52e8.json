@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df248fb06a4ae4c4e7bb14cc52e8",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1998/umweltkontrollgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1998/umweltkontrollgesetz#par:6",
+ "quoted_words": "- 27. Mitwirkung an der Vollziehung von § 16 ChemG 1996 gemäß Art. 13 der Verordnung (EWG) Nr. 793/93 und Führung des zentralen Registers gemäß §§ 54 und 55 ChemG 1996 sowie sonstiger Register von Stoffen und Zubereitungen;",
+ "reason": "cites Verordnung (EWG) Nr. 793/93, which is repealed since 2008-05-31 (replaced by CELEX 32006R1907)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gx2r0b",
+ "proof_ids": []
+}

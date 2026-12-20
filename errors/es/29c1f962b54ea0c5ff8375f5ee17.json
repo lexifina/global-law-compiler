@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29c1f962b54ea0c5ff8375f5ee17",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2010/000152688",
+ "act_title": "ORDEN de 14 de julio de 2010, de la Consejera de Educación, Cultura y Deporte, por la que se establece el currículo del título de Técnico en Aceites de Oliva y Vinos para la Comunidad Autónoma de Aragón.",
+ "provision": "acts/order/2010/000152688#art:17",
+ "quoted_words": "noviembre, por el que se establece el título de Técnico en Aceites de Oliva y Vinos, la formación establecida en el currículo del módulo profesional de de Seguridad e higiene en la manipulación de alimentos garantiza el nivel de conocimiento necesario para posibilitar unas prácticas correctas de hi",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=543039520303",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h1naceb",
+ "proof_ids": []
+}

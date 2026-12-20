@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b7f43349bd3134cc610b1cfb812",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2006/03/16509",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة المالية لعام 2006 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2006/03/16509#art:1",
+ "quoted_words": "نفقات مختلفة. الفقرة 1 ـ أحكام قضائية ومصالحات. النبذة 1 ـ أحكام قضائية ومصالحات. /6.300.000/ل.ل. فقط ستة ملايين وثلاثماية ألف ليرة لبنانية فقط لا غير). إلى: الباب 8 ـ وزارة المالية. الفصل 2 ـ مديرية المالية العامة. الوظيفة 113 ـ الإدارة المالية وإدارة الخدمات الاحصائية. البند 16 ـ نفقات مختلفة. الف",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=213201&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2bdwba",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9d1beb7a2c859d9dfe3e37bb61ec",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/ustecky/mesto-trmice/2026/1",
+ "act_title": "kterou se stanovují pravidla pro pohyb psů",
+ "provision": "local/ustecky/mesto-trmice/2026/1#art:2",
+ "quoted_words": "(3) Znečištění veřejného prostranství psími exkrementy nebo zanedbání povinnosti úklidu psích exkrementů z veřejného prostranství může být dle zákona postihováno jako přestupek.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPAPFNRUOY6S4HM",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e4gx94a",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_2952b67ab004f052",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

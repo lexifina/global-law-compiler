@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03235543a1a678647b1e677d02af",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2023/1651",
+ "act_title": "Rozporządzenie Ministra Infrastruktury z dnia 2 sierpnia 2023 r. w sprawie homologacji typu pojazdów",
+ "provision": "acts/DU/2023/1651#art:18",
+ "quoted_words": "Rozporządzenie Komisji (UE) nr 19/2011 z dnia 11 stycznia 2011 r. w sprawie wymagań",
+ "reason": "cites Rozporządzenie Komisji (UE) nr 19/2011, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://eli.gov.pl/eli/DU/2023/1651/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xv8kw74",
+ "proof_ids": []
+}

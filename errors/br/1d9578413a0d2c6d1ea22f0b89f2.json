@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d9578413a0d2c6d1ea22f0b89f2",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2021/0019",
+ "act_title": "PROJETO DE LEI Nº 0019, DE 16 DE JULHO DE 2021",
+ "provision": "acts/lei/2021/0019#art:57",
+ "quoted_words": "Art. 57. Após o recebimento dos valores, as entidades privadas deverão prestar contas em até 60 (noventa) dias, contados do final da aplicação dos recursos, na forma da legislação vigente.",
+ "reason": "'60 (noventa)': the words say 90, the figures 60",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6a362260-0d17-439e-8d92-7c84b969d4d9/resource/ed76fb5f-1f6f-41cb-8775-b721e0d260de/download/cigadados_publicacoes_2021_07_22.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006qkd593",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d590a8b007526672063b0a15d071",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1971/4826",
+ "act_title": "Reforma Ley Aranceles Registro Público",
+ "provision": "leyes/1971/4826#art:1",
+ "quoted_words": "Con aporte a la sociedad conyugal, se pagará sobre el el valor de",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=4082&param2=4319&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d92bg68",
+ "proof_ids": []
+}

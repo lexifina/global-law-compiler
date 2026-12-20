@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ddb5c2469f8bf183cd76519166433873",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2025/f4754766-f811-4c9b-bafa-7e0a260a5737",
+ "act_title": "arrêté interdiction de fumer",
+ "provision": "acts/arrete/2025/f4754766-f811-4c9b-bafa-7e0a260a5737#art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://data.girondesurdropt.fr/OpenData/0_Actes_administratifs/2025/ar_interdiction_fumer_2025_tampon_20260716162601963540.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ap3j023",
+ "proof_ids": []
+}

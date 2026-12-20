@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2ed3a1100c34b937d9a4364e95c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1996/decret-96-389",
+ "act_title": "Décret n°96-389 du 10 mai 1996 instituant une commission interministérielle de coordination des contrôles sur les opérations et les bénéficiaires et redevables relevant des fonds communautaires agricoles de garantie",
+ "provision": "textes/decret/1996/decret-96-389#art:4",
+ "quoted_words": "La commission est également chargée de la centralisation et de la transmission des communications effectuées en application du règlement (CE) n° 1848/2006 susvisé.",
+ "reason": "cites règlement (CE) n° 1848/2006, which is repealed since 2015-11-10 (replaced by CELEX 32015R1971)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njcj0dd",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47c20d00aa8242e250f9adea6f06",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2012/37-49a4252be8fb9d",
+ "act_title": "Regolamento edilizio",
+ "provision": "acts/regolamento/2012/37-49a4252be8fb9d#art:130",
+ "quoted_words": "cliniche e case di cura e assimilabili), E7 ( attività scolastiche a tutti i livelli e assimilabili), è prescritto",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.pgtonline.it/fastmap/get_regolamento_edilizio.php?c=L411",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01c176s6d",
+ "proof_ids": []
+}

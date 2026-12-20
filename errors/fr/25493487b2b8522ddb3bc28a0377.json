@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "25493487b2b8522ddb3bc28a0377",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/08/arrete-2013-07-23-792652",
+ "act_title": "Arrêté du 23 juillet 2013 autorisant au titre de l'année 2014 l'ouverture d'un concours de recrutement des inspecteurs de l'éducation nationale",
+ "provision": "2013/08/arrete-2013-07-23-792652#text",
+ "quoted_words": "Le dossier devra être adressé par voie postale et en recommandé simple avant le mercredi 19 novembre 2013, à minuit, le cachet de la poste faisant foi, à l'adresse suivante : ministère de l'éducation nationale, bureau DGRH E1-3, RAEP IEN, 72, rue Regnault, 75243 Paris Cedex 13.",
+ "reason": "'mercredi 19 novembre 2013': 2013-11-19 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6kvbba",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_60ab4278c1b6c58c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

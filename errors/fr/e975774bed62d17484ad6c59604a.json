@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e975774bed62d17484ad6c59604a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-12-03-904747",
+ "act_title": "Arrêté du 3 décembre 2008 portant application des dispositions relatives à l'intégration au régime de paiement unique des secteurs de la tomate destinée à la transformation et de la cerise bigarreau destinée à la transformation",
+ "provision": "textes/arrete/2008/arrete-2008-12-03-904747#art:1",
+ "quoted_words": "ion de l'article L. 621-1 du code rural compétent en matière de fruits et légumes pour la transformation en l'un des produits autorisés prévus par le règlement (CE) n° 2201 / 96 du 28 octobre 1996 susvisé.",
+ "reason": "cites règlement (CE) n° 2201 / 96, which is repealed since 2008-06-30 (replaced by CELEX 32008R0361)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kv0108c",
+ "proof_ids": []
+}

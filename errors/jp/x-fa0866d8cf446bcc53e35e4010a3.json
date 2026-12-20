@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fa0866d8cf446bcc53e35e4010a3",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/2023-03-31-education-board-6",
+ "act_title": "伊勢市奨学金支給条例施行規則の一部を改正する規則",
+ "provision": "acts/2023-03-31-education-board-6#text",
+ "quoted_words": "日の属する日の翌月",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/015/511/iseshikouhou.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01ddft993",
+ "proof_ids": []
+}

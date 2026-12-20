@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd949ff5aa752f7cf7136eb386be",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- e) entgegen den Bestimmungen des Art. 7 der Verordnung (EU) Nr. 517/2014 als Hersteller fluorierter Verbindungen nicht Vorkehrungen zur Begrenzung der Emissionen fluorierter Treibhausgase trifft (Art. 7 Abs. 1) oder der festgelegten Nachweispflicht betreffend des Nebenproduktes Trifluormethan ni",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

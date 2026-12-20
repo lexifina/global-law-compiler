@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47d0de2b655022171bb5d6b5495e",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legge/1996/323",
+ "act_title": "Entrata in vigore del decreto: 20-6-1996.Decreto-Legge convertito con modificazioni dalla L. 8 agosto 1996, n. 425 (in G.U. 16/08/1996, n.191).",
+ "provision": "normativa/decreto-legge/1996/323#art:1",
+ "quoted_words": "Ai fini del contenimento del limite massimo del saldo netto netto da finanziare e del ricorso al mercato per gli anni 1996, 1997 e 1998, stabiliti dalla legge 28 dicembre 1995, n. 550, anche sulla base della legge 28 dicembre 1995, n. 549, il presente decreto effettua una riduzione di spese pari a l",
+ "reason": "'netto netto': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cevcf85",
+ "proof_ids": []
+}

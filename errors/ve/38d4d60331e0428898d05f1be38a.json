@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38d4d60331e0428898d05f1be38a",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "leyes/2013/40190-ley-para-el-desarme-y-control-de-armas-y-municiones",
+ "act_title": "Ley para el Desarme y Control de Armas y Municiones",
+ "provision": "leyes/2013/40190-ley-para-el-desarme-y-control-de-armas-y-municiones#art:41",
+ "quoted_words": "El porte y uso de las armas asignadas .a los órganos del Estado autorizados para la la adquisición de armas, corresponderá al personal 'de seguridad. adscrito a los",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.asambleanacional.gob.ve/storage/documentos/leyes/ley-para-el-desarme-y-control-de-armas-y-municiones-20211108182406.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028dj9ha9",
+ "proof_ids": []
+}

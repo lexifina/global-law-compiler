@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ea9d5913d78e0b7c8df9814158cd36f6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2015/37241_PLU_20150602",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Savigné-sur-Lathan",
+ "provision": "acts/reglement/2015/37241_PLU_20150602#doc:2/title:4~9",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37241/2d870069de4695c6b74ac1a0ee41d388/37241_reglement_20150311.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6n9t8d",
+ "proof_ids": []
+}

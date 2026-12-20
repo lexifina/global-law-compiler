@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61791eff9fd35bac782e82f023a6",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2020/decreto-541-2020",
+ "act_title": "DECRETO <LEGISLATIVO> 541 DE 2020",
+ "provision": "acts/decree/2020/decreto-541-2020#pre",
+ "quoted_words": "cascos urbanos y área rural, además para brindar ayuda humanitaria a las comunidades más vulnerables de Colombia y apoyar las operaciones necesarias para para controlar y mitigar el estado de emergencia sanitaria declara por el Ministerio de Salud y Protección Social, con ocasión a la pandemia Coro",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_0541_2020.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czmnb90",
+ "proof_ids": []
+}

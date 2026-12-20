@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29b6c1ed7581111c7a2fcb778a14",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgc/1985/1985-02-22-n1",
+ "act_title": "Règlement du Gouvernement en Conseil du 22 février 1985 portant réglementation de la marque nationale du vin et fixant les conditions d'attribution de cette marque.",
+ "provision": "acts/rgc/1985/1985-02-22-n1#art:2",
+ "quoted_words": "prétendre à l'obtention de la marque nationale que le vin issu de raisins récoltés dans la région viticole luxembourgeoise et obtenu conformément au règlement (CEE) n° 338/79 du Conseil du 5 février 1979 établissant des dispositions particulières relatives aux vins de qualité produits dans des régi",
+ "reason": "cites règlement (CEE) n° 338/79, which is repealed since 1987-03-31 (replaced by CELEX 31987R0823)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgc/1985/02/22/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hwqn208",
+ "proof_ids": []
+}

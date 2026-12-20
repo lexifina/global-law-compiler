@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e647a340788328755d6561fe7673",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "reglement/politique-scientifique/2010/2012021117",
+ "act_title": "27 janvier 2010. - Règlement d'ordre intérieur du jury de carrière du personnel scientifique de l'Institut royal des Sciences naturelles de Belgique",
+ "provision": "reglement/politique-scientifique/2010/2012021117#art:14",
+ "quoted_words": ", UHasselt Vakgroep Biologie - Geologie. Expertise : taxonomie, platwormen, ontwikkelingsbiologie De heer Michiel Buchel, Nemo (NL) Algemeen Directeur) Professor Marc De Batist, UGent Marine geologie, Professor Marc Debie, VUB, Prehistoricus De heer Emile Elewaut, TNO Bouw & Ondergrond (NL) Manager",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2012021117.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00503tt8f",
+ "proof_ids": []
+}

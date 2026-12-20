@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a573d821402e7c69a48f9176da4b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r224-44-2",
+ "quoted_words": "2° Un contrôle d'étanchéité du circuit de fluide frigorigène, sauf pour les équipements soumis au règlement (UE) n° 517/2014 du Parlement européen et du conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés ;",
+ "reason": "cites règlement (UE) n° 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n61js8a",
+ "proof_ids": []
+}

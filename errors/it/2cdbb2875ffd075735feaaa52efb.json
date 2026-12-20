@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2cdbb2875ffd075735feaaa52efb",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1089",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle conserve animali.",
+ "provision": "normativa/dpr/1960/1089#c:cnl/del:24/settembre:1959/part:iv/art:12",
+ "quoted_words": "Sara' tacitamente rinnovato di anno in anno se non verra' disdettato tre mesi prima della scadenza con lettera raccomandata con ricevuta (di ritorno in caso di disdetta il presente contratto restera' ugualmente in vigore fino alla sua sostituzione.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c4zn8b2",
+ "proof_ids": []
+}

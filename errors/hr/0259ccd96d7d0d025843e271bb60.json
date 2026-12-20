@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0259ccd96d7d0d025843e271bb60",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/1990/392",
+ "act_title": "Zakon o sigurnosti prometa na cestama",
+ "provision": "zakon/1990/392#art:139",
+ "quoted_words": "Stanica za tehnički pregled vozila produžit će registraciju odnosno rok važenja prometne dozvole ako je utvrđeno da je vozilo tehnički tehnički ispravno i da su za to ipunjeni drugi propisani uvjeti.",
+ "reason": "'tehnički tehnički': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/20/392",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rhv103e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "004e60019a178ff9f359c376506b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2005/12",
+ "act_title": "L.R. 25 luglio 2005, n. 12: Rendiconto generale per l'esercizio finanziario 2004.",
+ "provision": "lr/2005/12#art:6",
+ "quoted_words": "Finpiemonte S.p.a. (al 30/6/2004) Interporto Rivalta-Scrivia S.p.A I.P.L.A. S.p.a. Mercato Ingrosso Agro-Alimentare Cuneo-MIAC S.p.A. Promark S.p.A. (in liquidazione SACE S.p.A. SAGAT S.p.a. SITO S.p.A. Tenuta Cannona S.r.l. Terme di Acqui S.p.A. Città studi S.p.A.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2005;12",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhagb0d",
+ "proof_ids": []
+}

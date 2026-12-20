@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8a1f9001008a30948ddeab4c71e",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd-grocka/2025/120-2",
+ "act_title": "Одлука о буџету Градске општине Гроцка за 2026. годину",
+ "provision": "local/beograd-grocka/2025/120-2#text",
+ "quoted_words": "Укупно за за функцију 630 ПА 1102- 0008 88.601.000 88.601.000",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2025/120-2025.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020jc2604",
+ "proof_ids": []
+}

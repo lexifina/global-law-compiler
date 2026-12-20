@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b9a9f64419c25390fb9182d14806",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/09/arrete-2011-08-29-524181",
+ "act_title": "Arrêté du 29 août 2011 autorisant au titre de l'année 2011 l'ouverture et fixant les conditions d'organisation du concours interne exceptionnel pour l'accès au corps des ingénieurs d'études et de fabrications du ministère de la défense",
+ "provision": "2011/09/arrete-2011-08-29-524181#text",
+ "quoted_words": "Les candidats transmettent directement leur demande de participation au plus tard le mardi 5 octobre 2011, le cachet de la poste faisant foi, au bureau recrutement du CMG de leur département d'affectation géographique dont les coordonnées sont mentionnées dans le tableau ci-après.",
+ "reason": "'mardi 5 octobre 2011': 2011-10-05 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m34t3dd",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b9209ec11089354b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

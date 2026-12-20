@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f835c234020eaf47dd548db646d",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/1994/740",
+ "act_title": "Pravilnik o podnošenju isprava u carinskom postupku",
+ "provision": "pravilnik/1994/740#art:6",
+ "quoted_words": "5) u rubriku 5 (Broj isprave) u šifarsko polje duljine devet mjesta upisuje se broj isprave kojom je roba upućena iz iz granične ili unutrašnje carinske ispostave prema točki 4. ovoga članka. Na prvome mjestu šifarskog polja upisuje se odgovarajuća šifra iz Šifrarnika isprava za nadzor, a u ostalih",
+ "reason": "'iz iz': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/1994/41/740",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rjrjdef",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5f3d348cb50a94afbd14bff6e8f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/223-BWBR0012978",
+ "act_title": "Regeling aanwijzing bromfietsen of motorfietsen ten behoeve van vrijstelling van de helmdraagplicht",
+ "provision": "ministeriele-regeling/2001/223-BWBR0012978#art:5",
+ "quoted_words": "3. De gordelbevestigingspunten en het gordelsysteem voldoen aan hoofdstuk 11 van richtlijn 97/24/EG.",
+ "reason": "cites richtlijn 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012978",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns4py7e",
+ "proof_ids": []
+}

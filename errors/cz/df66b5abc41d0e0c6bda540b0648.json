@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "df66b5abc41d0e0c6bda540b0648",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/obec-hermankovice/2023/6",
+ "act_title": "Obecně závazná vyhláška o místím poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/kralovehradecky/obec-hermankovice/2023/6#art:6",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo úlevu ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození nebo úlevu zaniká.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPGFS242THZDMKU",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e6f13e2",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_ada11f277637583a",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

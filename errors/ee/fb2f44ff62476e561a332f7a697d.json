@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb2f44ff62476e561a332f7a697d",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:1",
+ "quoted_words": "mõeldud isiklikuks tarbimiseks ja mis imporditakse reisijaga liikuva pagasi hulgas või väikepakendites posti või kullerteenusega kooskõlas komisjoni määrustega (EÜ) nr 136/2004, milles sätestatakse kolmandatest riikidest imporditud kaupade veterinaarkontrolli kord ühenduse piiripunktides (ELT L 21,",
+ "reason": "cites määrustega (EÜ) nr 136/2004, which is repealed since 2021-04-20 (replaced by CELEX 32019R2130)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsf0d2",
+ "proof_ids": []
+}

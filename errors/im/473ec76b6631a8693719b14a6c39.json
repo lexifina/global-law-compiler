@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "473ec76b6631a8693719b14a6c39",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2007/sd-0423-borough-of-douglas-promenade-walkway-temporary-closure-no-3-order-2007",
+ "act_title": "Borough of Douglas (Promenade Walkway) (Temporary Closure) (No 3) Order 2007",
+ "provision": "statutory-documents/2007/sd-0423-borough-of-douglas-promenade-walkway-temporary-closure-no-3-order-2007#text",
+ "quoted_words": "Wednesday 30 May 2006 until Sunday 10 June 2007.",
+ "reason": "'Wednesday 30 May 2006': 2006-05-30 is not a Wednesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_cd61f8c1b5493bb4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

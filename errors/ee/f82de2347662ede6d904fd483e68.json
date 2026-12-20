@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f82de2347662ede6d904fd483e68",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:4",
+ "quoted_words": "Kauplemine käesoleva seaduse tähenduses on Eesti ja Euroopa Liidu liikmesriikide vaheline kaubandus EÜ Nõukogu direktiivi 90/425/EMÜ artikli 2 punkti 3 ja EÜ Nõukogu direktiivi 89/662/EMÜ artikli 2 punkti 2 tähenduses.",
+ "reason": "cites direktiivi 90/425/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32009L0156, 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsg185",
+ "proof_ids": []
+}

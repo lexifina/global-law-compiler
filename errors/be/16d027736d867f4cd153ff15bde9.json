@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16d027736d867f4cd153ff15bde9",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:190",
+ "quoted_words": "Toute irruption dans un collège électoral, consommée ou tentée avec violence, en vue d'entraver les opérations électorales, sera punie d'un emprisonnement de trois mois à deux ans et d'une amende de 200 à 2 000 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gn9f6",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a455551f5ab352e4dfed457865b7",
+ "country": "eu",
+ "kind": "Numbers and dates",
+ "act": "eu-legislation/instruments/31986R4094.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/31986R4094.md#text",
+ "quoted_words": "1. Applications for import licences may be lodged with the authorities of the Member States each week, from Monday to Thursday inclusive, beginning on Monday 5 January 1986.",
+ "reason": "'Monday 5 January 1986': 1986-01-05 is not a Monday",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31986R4094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_84e2c81014b316af",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c06c27dbfecd019f977f89253cdb",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/1999/002",
+ "act_title": "Ley 2/1999, de 24 de febrero, de Pesca en Aragón.",
+ "provision": "ley/1999/002#art:64",
+ "quoted_words": "ntidad económica que, mediante Orden del Departamento competente, se determine para cada supuesto, no pudiendo ser dicho importe ni inferior a 10.000 pesetas ni superior a 500.000 pesetas. Para la determinación de dichas cantidades habrán de tenerse en cuenta, entre otros aspectos, las circunstancia",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2015-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-7740",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0ma6eb",
+ "proof_ids": []
+}

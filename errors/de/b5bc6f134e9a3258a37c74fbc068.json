@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5bc6f134e9a3258a37c74fbc068",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/091620000000/ortsrecht/0029",
+ "act_title": "SelbsthilfebeiratsS",
+ "provision": "kommunen/091620000000/ortsrecht/0029#par:6",
+ "quoted_words": "1. Verwaltungskosten (z.B. Telefongebühren, Büromaterial und –ausstattung, Porto",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f5n0w2a",
+ "proof_ids": []
+}

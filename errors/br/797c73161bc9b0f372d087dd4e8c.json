@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "797c73161bc9b0f372d087dd4e8c",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2024/2.538",
+ "act_title": "LEI Nº 2.538, DE 08 DE MAIO DE 2024",
+ "provision": "acts/lei/2024/2.538#art:1",
+ "quoted_words": "no Orçamento da Prefeitura Municipal de Siderópolis no valor de R$ 580.000,00 (trinta",
+ "reason": "'580.000,00 (trinta\n\nmil reais)': the words say 30000, the figures 580000",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/75890cd8-d1cb-4d93-bce4-d4234688b488/resource/82de4ebd-20f5-4dc3-bf38-89ca3d89cca2/download/cigadados_publicacoes_2024_05_10_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0099z6472",
+ "proof_ids": []
+}

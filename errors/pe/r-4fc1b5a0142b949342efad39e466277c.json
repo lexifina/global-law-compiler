@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4fc1b5a0142b949342efad39e466277c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2015/acuerdo-de-concejo-108-2015-mps",
+ "act_title": "Acuerdo de Concejo N.° 108-2015/MPS",
+ "provision": "acts/acuerdo-de-concejo/2015/acuerdo-de-concejo-108-2015-mps#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2390887/ACUERDO%20DE%20CONCEJO%20N%C2%B0%20108-2015/MPS.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pr15fed",
+ "proof_ids": []
+}

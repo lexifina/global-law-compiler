@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "305ea835632664b1e94c3b81126d",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010",
+ "act_title": "Criminal Justice (Money Laundering and Terrorist Financing) Act 2010",
+ "provision": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010#sec:24",
+ "quoted_words": "(b) in a case where the transaction concerned consists of a transfer of funds (within the meaning of Regulation (EU) No. 2015/847 of the European Parliament and of the Council of 20 May 2015) that the amount of money to be transferred is in aggregate not less than €1,000,",
+ "reason": "cites Regulation (EU) No. 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2010/act/6/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvmkq08",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6fa4b7714acdaefcc27c11ee53fd",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/2014/건축서비스산업 진흥법 시행규칙",
+ "act_title": "",
+ "provision": "부령/2014/건축서비스산업 진흥법 시행규칙#art:6",
+ "quoted_words": "영 제19조제3항에서 “국토교통부령으로 정하는 참여설계자의 확인서”",
+ "reason": "Decree 19(3) concerns the Minister giving public notice of details and procedures on participation. Only Decree 19(4) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=155446&efYd=20140605&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "704218c0cb14975f5b38731d827c",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legge/2021/80",
+ "act_title": "Misure urgenti per il rafforzamento della capacita' amministrativa delle pubbliche amministrazioni funzionale all'attuazione del Piano nazionale di ripresa e resilienza (PNRR) e per l'efficienza della giustizia. (21G00093)",
+ "provision": "normativa/decreto-legge/2021/80#ann:ii",
+ "quoted_words": "Diploma di istruzione secondaria di secondo grado di di Istituto Tecnico Commerciale o diplomi equipollenti; conoscenza di una lingua straniera; conoscenza dell'uso delle apparecchiature e delle applicazioni informatiche di office automation piu' diffuse.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cagced4",
+ "proof_ids": []
+}

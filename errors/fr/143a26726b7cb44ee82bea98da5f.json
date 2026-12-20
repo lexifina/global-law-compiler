@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "143a26726b7cb44ee82bea98da5f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r253-38",
+ "quoted_words": "I. - Sont considérés comme essais officiels les essais visés au 2.2 de l'annexe au règlement (UE) n° 545/2011 réalisés par des services et organismes énumérés par arrêté du ministre chargé de l'agriculture.",
+ "reason": "cites règlement (UE) n° 545/2011, which is repealed since 2013-12-31 (replaced by CELEX 32013R0284)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7gacd6",
+ "proof_ids": []
+}

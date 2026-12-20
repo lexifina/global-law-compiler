@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f00bb9138947ac8854860646b66ba1d9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/043",
+ "act_title": "DECRETO N° 043/2023, DE 02 DE MAIO DE 2023",
+ "provision": "acts/decreto/2023/043#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/da86f458-094d-43dc-a58d-c821792fb4c9/resource/62b708d7-8a5f-46cf-8231-34a9def4319e/download/cigadados_publicacoes_2023_05_03.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008qznyfc",
+ "proof_ids": []
+}

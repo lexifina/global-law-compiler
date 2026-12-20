@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:e2a09b1d80535533855376bd23478d37",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2019",
+ "act_title": "",
+ "provision": "acts/reglamento/2019#scjn:137631",
+ "quoted_words": "lunes 21 de junio de 2019",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m78d280",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_7fb00abbf05ba1cc",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

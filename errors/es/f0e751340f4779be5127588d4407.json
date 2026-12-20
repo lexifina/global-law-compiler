@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0e751340f4779be5127588d4407",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1999/BOE-A-1999-24005",
+ "act_title": "Real Decreto 1797/1999, de 26 de noviembre, sobre el control de las operaciones de pesca de buques de terceros países en aguas bajo soberanía o jurisdicción española.",
+ "provision": "estatal/real-decreto/1999/BOE-A-1999-24005#art:8",
+ "quoted_words": "ctamente de un buque de pesca que no se destinen a la industria de transformación se efectuará de conformidad con lo establecido en el artículo 5 del Reglamento (CE) 1093/94, del Consejo, de 6 de mayo, por el que se establecen las condiciones en las que los buques de pesca de terceros países podrán",
+ "reason": "cites Reglamento (CE) 1093/94, which is repealed since 2009-12-31 (replaced by CELEX 32008R1005)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-24005",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpnqz0f",
+ "proof_ids": []
+}

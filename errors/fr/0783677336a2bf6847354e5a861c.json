@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0783677336a2bf6847354e5a861c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/11/arrete-2016-11-14-385630",
+ "act_title": "Arrêté du 14 novembre 2016 fixant les modalités d'élection des représentants des lycéens au Conseil supérieur de l'éducation",
+ "provision": "2016/11/arrete-2016-11-14-385630#art:5",
+ "quoted_words": "érieur et de la recherche (direction des affaires juridiques, secrétariat du CSE, pièce 221, 99, rue de Grenelle, 75357 Paris SP 07), au plus tard le vendredi 16 janvier 2017 (le cachet de la poste faisant foi).",
+ "reason": "'vendredi 16 janvier 2017': 2017-01-16 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kkz7f6b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_bdc7598a48e8a83c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

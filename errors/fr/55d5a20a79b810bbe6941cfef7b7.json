@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55d5a20a79b810bbe6941cfef7b7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-30",
+ "quoted_words": "Le paiement redistributif mentionné à l'article 41 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 est mis en œuvre au niveau national. Le nombre d'hectares maximum donnant droit au paiement est fixé à cinquante-deux.",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7ax9d8",
+ "proof_ids": []
+}

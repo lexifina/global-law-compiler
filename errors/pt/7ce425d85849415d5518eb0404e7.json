@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ce425d85849415d5518eb0404e7",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1995/765",
+ "act_title": "Portaria n.º 765/95",
+ "provision": "legislacao/portaria/1995/765#text",
+ "quoted_words": "6.º Os prédios rústicos que integram esta zona de de caça turística, nos termos do disposto no artigo 66.º do Decreto-Lei n.º 251/92, para efeitos de polícia e fiscalização da caça, ficam submetidos ao regime florestal, obrigando-se o concessionário a manter um guarda florestal auxiliar dotado de me",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/765-1995-466002",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

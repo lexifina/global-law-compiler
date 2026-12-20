@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6a8b2065112d8803932c94866b68",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/wallonia-service/2017/2017202655",
+ "act_title": "11 mai 2017. - Arrêté du Gouvernement wallon accordant une dispense de permis de pêche aux participants à diverses activités organisées par la Maison wallonne de la Pêche ou par des sociétés de pêche en vue de la promotion de la pêche",
+ "provision": "arrete/wallonia-service/2017/2017202655#art:5",
+ "quoted_words": "Les participants à la journée \"Pêche en Famille\" organisée le dimanche 9 septembre 2017 par la société \"La Gaule\" de Pry, commune de Walcourt, sur son parcours de pêche, sont autorisés à pêcher, sans être munis d'un permis de pêche régulier de la Région wallonne, pendant la durée de l'évènement.",
+ "reason": "'dimanche 9 septembre 2017': 2017-09-09 is not a dimanche",
+ "official_url": "https://etaamb.openjustice.be/fr/2017202655.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00541scc8",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b9a69b46939eb547",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a29d2805e3688b57ad8ec7889ca2",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1964/16-registration-of-title-act-1964",
+ "act_title": "Registration of Title Act 1964",
+ "provision": "acts/1964/16-registration-of-title-act-1964#sec:69",
+ "quoted_words": "(rr) a judgment opening the proceedings referred to in Article 3(1) of Council Regulation (EC) No 1346/2000 of 29 May 2000 on insolvency proceedings,",
+ "reason": "cites Regulation (EC) No 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1964/act/16/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vr1bq00",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b09d1db70c529253b96a4711947",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:12",
+ "quoted_words": "a. het verlenen van de in artikel 12, eerste lid, van verordening (EU) 543/2011 bedoelde toestemming;",
+ "reason": "cites verordening (EU) 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxp8f6",
+ "proof_ids": []
+}

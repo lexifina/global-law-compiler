@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "526da9fb54b953bad5b4980956cb",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:201",
+ "quoted_words": "Sera puni d'un emprisonnement d'un mois à un an, et d'une amende de 26 à 1 000 francs, celui qui hormis les cas prévus à l'article 147bis aura voté ou se sera présenté pour voter sous le nom d'un autre électeur.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnq56",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54357b46de4d30853692935def58",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2023/decret-2023-64",
+ "act_title": "Décret n° 2023-64 du 3 février 2023 portant création d'un traitement de données à caractère personnel dénommé « NATALI »",
+ "provision": "textes/decret/2023/decret-2023-64#art:4",
+ "quoted_words": "iii) Les agents du ministère de l'intérieur (direction de l'asile) chargés de mettre à jour les données du système Eurodac en application des articles 13 et 27 du règlement (UE) n° 603/2013 du 26 juin 2013 ;",
+ "reason": "cites règlement (UE) n° 603/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1358)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ks648d9",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "949038b23ba41415901f022f81d0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/02/arrete-2008-02-14-125327",
+ "act_title": "Arrêté du 14 février 2008 autorisant au titre de l'année 2008 l'ouverture d'un examen professionnel pour l'accès au grade de technicien sanitaire en chef (femmes et hommes)",
+ "provision": "2008/02/arrete-2008-02-14-125327#text",
+ "quoted_words": "Le dossier de candidature transmis par voie postale devra être obligatoirement posté au plus tard le mercredi 14 mars 2008, à minuit (le cachet de la poste faisant foi), et adressé au ministère de la santé, de la jeunesse et des sports, direction de l'administration générale du personnel et du budge",
+ "reason": "'mercredi 14 mars 2008': 2008-03-14 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9kaj59",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a3f41a53eb9c9a48",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

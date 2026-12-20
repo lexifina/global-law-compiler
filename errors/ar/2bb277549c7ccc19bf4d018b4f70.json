@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2bb277549c7ccc19bf4d018b4f70",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-1863",
+ "act_title": "Decreto 1863/2026",
+ "provision": "acts/decretos/2026/decreto-2026-1863#art:1",
+ "quoted_words": "servicio de implementación, soporte y mantenimiento de la la Plataforma de Planes de Trabajo y Control Operativo de",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/113002",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001yzxvc3",
+ "proof_ids": []
+}

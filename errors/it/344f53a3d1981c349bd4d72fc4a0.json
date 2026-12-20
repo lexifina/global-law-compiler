@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "344f53a3d1981c349bd4d72fc4a0",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1961/866",
+ "act_title": "Norme sul trattamento economico e normativo degli operai dipendenti dalle imprese edili ed affini delle province di Catanzaro, Cosenza e Reggio Calabria.",
+ "provision": "normativa/dpr/1961/866#pre~2",
+ "quoted_words": "Visti il contratto collettivo nazionale di lavoro 24 luglio 1959 per gli operai addetti addetti alle industrie edilizia ed affini;",
+ "reason": "'addetti addetti': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfhm25d",
+ "proof_ids": []
+}

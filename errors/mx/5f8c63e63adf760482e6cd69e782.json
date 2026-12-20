@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f8c63e63adf760482e6cd69e782",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2008/5053822",
+ "act_title": "Reglamento Interior de la Comisión Nacional del Sistema de Ahorro para el Retiro",
+ "provision": "acts/reglamento/2008/5053822#pre",
+ "quoted_words": "ELIPE DE JESÚS CALDERÓN HINOJOSA, Presidente de los Estados Unidos Mexicanos, en ejercicio de la facultad que me confiere el artículo 89, fracción I, de de la Constitución Política de los Estados Unidos Mexicanos, con fundamento en los artículos 13, 16, 17 y 31 de la Ley Orgánica de la Administració",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/5053822",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mr49586",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72f7016dd54282d1b6d9aff0b73c",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/1995/1995035883",
+ "act_title": "Besluit van de Vlaamse Regering van 1 juni 1995 houdende algemene en sectorale bepalingen inzake milieuhygiëne",
+ "provision": "arrete/autorite-flamande/1995/1995035883#art:4.4.6.2.5",
+ "quoted_words": "3° de geplande hersteltermijn, zijnde één, drie of meer dan drie maanden);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1003794&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0043r8xc4",
+ "proof_ids": []
+}

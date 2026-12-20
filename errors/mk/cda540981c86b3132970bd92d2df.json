@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cda540981c86b3132970bd92d2df",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2010/sv151-20698",
+ "act_title": "Правилник за нормативи и стандарди за проектирање и градење на сигнално - сигурносни и комуникациски уреди",
+ "provision": "pravilnik/2010/sv151-20698#art:21",
+ "quoted_words": "(4) Комуикациониот пулт треба да биде изработен така да овозможи поставување паралелен пулт, подесен да може да се приклучи дуплекс засилувач и регистроофон.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=20698",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0nfna5",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_baf018af91b2e01a",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

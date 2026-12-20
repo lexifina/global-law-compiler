@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ea6fbdd7804e23f4a8688fd820c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-11153",
+ "act_title": "Real Decreto 865/2010, de 2 de julio, sobre sustratos de cultivo.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-11153#art:3",
+ "quoted_words": "b) Los estiércoles que no hayan sufrido algún proceso de transformación en una planta técnica, de compostaje o de biogás, tal como se describen en el Reglamento (CE) n.º 1774/2002, del Parlamento Europeo y del Consejo, de 3 de octubre de 2002, cuando se comercialicen a granel.",
+ "reason": "cites Reglamento (CE) n.º 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-11153",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrmqx6f",
+ "proof_ids": []
+}

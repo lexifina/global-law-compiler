@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cb034688cb071901ebb575840d9",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1995/03/06/n1",
+ "act_title": "",
+ "provision": "loi/1995/03/06/n1#art:1/er",
+ "quoted_words": "- du règlement (CEE) no 1017/68, du 19 juin 1968, portant application de règles de concurrence aux secteurs des transports par chemin de fer, par route et par voie navigable;",
+ "reason": "cites règlement (CEE) no 1017/68, which is repealed since 2009-03-24 (replaced by CELEX 32009R0169)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j017xf8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "04ac841ca638f842f3574d4bd0b1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2010/010",
+ "act_title": "Legge regionale 12 febbraio 2010, n. 10 - Norme in materia di valutazione ambientale strategica (VAS), di valutazione di impatto ambientale (VIA), di autorizzazione integrata ambientale (AIA) e di autorizzazione unica ambientale (AUA).",
+ "provision": "lr/2010/010#art:42",
+ "quoted_words": "2. Fatto salvo quanto previsto in materia di dibattito pubblico dall'articolo 40 del decreto legislativo 31 marzo 2023, n. 36 Codice dei contratti pubblici in attuazione dell'articolo 1 della legge 21 giugno 2022, n. 78, recante delega al Governo in materia di contratti pubblici):",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://raccoltanormativa.consiglio.regione.toscana.it/articolo?urndoc=urn:nir:regione.toscana:legge:2010-02-12;10",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bmqzk60",
+ "proof_ids": []
+}

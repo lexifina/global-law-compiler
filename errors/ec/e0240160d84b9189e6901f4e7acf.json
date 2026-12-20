@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0240160d84b9189e6901f4e7acf",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "decretos/2010/decreto-572-reformese-el-decreto-ejecutivo-no-438-2010",
+ "act_title": "PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA",
+ "provision": "decretos/2010/decreto-572-reformese-el-decreto-ejecutivo-no-438-2010#pre",
+ "quoted_words": "Que mediante Decreto Ejecutivo Nº 438, publicado en el el Anexo 1 del Decreto Ejecutivo Nº 592, promulgado en del 2007, modificando el arancel para la importación de llantas neumáticas;",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gdyf977",
+ "proof_ids": []
+}

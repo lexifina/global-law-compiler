@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03d920d63405fc197250159fcfee",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1966/decret-66-900",
+ "act_title": "Décret n°66-900 du 18 novembre 1966 portant statut particulier du corps des conducteurs des travaux publics de l'Etat",
+ "provision": "textes/decret/1966/decret-66-900#art:6",
+ "quoted_words": "ravaux publics de l'Etat peuvent être appelés, en raison des nécessités de la circulation sur les routes, les voies navigables et pour l'exploitation (les ports maritimes, à collaborer à un service continu de jour, de nuit, les samedis, dimanches et jours fériés. L'exécution de ce service peut donne",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ng64ce3",
+ "proof_ids": []
+}

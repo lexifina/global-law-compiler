@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:864fe75958b82ec17ddff305f673d50d",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1980/110-a",
+ "act_title": "Decreto-Lei n.º 110-A/80",
+ "provision": "legislacao/decreto-lei/1980/110-a#art:8",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-a-1980-372873",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yt40x31",
+ "proof_ids": []
+}

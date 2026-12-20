@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39011d60b405cbcf396132bb7aeb",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "ordonnance/assemblee-reunie-commission-communautaire-commun/2006/2006031592",
+ "act_title": "21 novembre 2006. - Ordonnance portant les dispositions applicables au budget, à la comptabilité et au contrôle (Erratum, voir Moniteur belge du 21 décembre 2006, p. 73571)",
+ "provision": "ordonnance/assemblee-reunie-commission-communautaire-commun/2006/2006031592#art:47",
+ "quoted_words": "L'ordonnancement des recettes est (acte par lequel l'ordonnateur compétent donne au comptable des recettes, par l'émission d'un ordre de recouvrement, via le comptable de la Commission communautaire commune, l'instruction de recouvrer une créance qu'il a constatée.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2006031592.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004vzgfc1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:e846e53c4908b68efb63606c8eb1",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/2005/기업도시개발 특별법 시행규칙",
+ "act_title": "",
+ "provision": "부령/2005/기업도시개발 특별법 시행규칙#art:9",
+ "quoted_words": "영 제14조제2항에서 “국토교통부령이 정하는 부대비용”",
+ "reason": "Decree 14(2) concerns qualification of special project companies under a credit test. Only Decree 14(3) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286671&efYd=20260602&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

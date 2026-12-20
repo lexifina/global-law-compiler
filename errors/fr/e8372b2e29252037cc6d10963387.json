@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8372b2e29252037cc6d10963387",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d642-39-1",
+ "quoted_words": "itionnement d'un produit bénéficiant d'un label rouge, d'une spécialité traditionnelle garantie ou d'une indication géographique protégée relevant du règlement (UE) n° 1151/2012 du Parlement et du Conseil du 21 novembre 2012 est tenu de se faire identifier auprès de l'organisme de défense et de gest",
+ "reason": "cites règlement (UE) n° 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b1a3e",
+ "proof_ids": []
+}

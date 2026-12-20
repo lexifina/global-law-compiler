@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c196456876af63859a9970181691",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:46",
+ "quoted_words": "rtschaft jährlich bis zum 1. März jeden Jahres einen Bericht über die durchgeführten Kontrollen zu übermitteln, der den Anforderungen des Art. 44 der Verordnung (EG) Nr. 882/2004 entspricht.\n\n(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist weisungsberechtigte Ob",
+ "reason": "cites Verordnung (EG) Nr. 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9efc4",
+ "proof_ids": []
+}

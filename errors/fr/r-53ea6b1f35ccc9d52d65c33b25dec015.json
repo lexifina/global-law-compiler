@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:53ea6b1f35ccc9d52d65c33b25dec015",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/decret/1996/decret-96-1023",
+ "act_title": "Décret n°96-1023 du 22 novembre 1996 relatif au régime de l'usine exercée",
+ "provision": "textes/decret/1996/decret-96-1023#art:5",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nb8gp02",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:935bf45bf2ab7fcf930d808b1f578b34",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/1985/decreto-91200-1985-04-21",
+ "act_title": "Decreto nº 91.200, de 21 de Abril de 1985",
+ "provision": "acts/decreto/1985/decreto-91200-1985-04-21#text",
+ "quoted_words": "32 de abril de 1945",
+ "reason": "invalid date",
+ "official_url": "https://bd-rest.camara.leg.br/server/api/core/bitstreams/6b7272c0-e735-4f27-aa56-1d8146b61d5b/content",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009p8vaab",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_064c700db7e02185",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "381a3634af81ca01ed35440ab6ba",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2018/541",
+ "act_title": "Rozporządzenie Ministra Finansów z dnia 26 lutego 2018 r. w sprawie środków na finansowanie płatności w ramach wspólnej polityki rolnej",
+ "provision": "rozporzadzenie/2018/541#par:8",
+ "quoted_words": "- 1) w trybie art. 32 ust. 2 rozporządzenia Rady (WE) nr 1290/2005 z dnia 21 czerwca 2005 r. w sprawie finansowania wspólnej polityki rolnej (Dz. Urz. UE L 209 z 11.08.2005, str. 1, z późn. zm.),",
+ "reason": "cites rozporządzenia Rady (WE) nr 1290/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1306)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2018/541",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xm01mca",
+ "proof_ids": []
+}

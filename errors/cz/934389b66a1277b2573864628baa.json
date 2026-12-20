@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "934389b66a1277b2573864628baa",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/plzensky/obec-jezovy/2025/1",
+ "act_title": "Obecně závazná vyhláška obce Ježovy č.1/2025 o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/plzensky/obec-jezovy/2025/1#art:6",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP2ILTHR3RO3ZE6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e2b9a68",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_4fc2b9b932aea85e",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

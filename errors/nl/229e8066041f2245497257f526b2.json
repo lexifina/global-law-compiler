@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "229e8066041f2245497257f526b2",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR719097",
+ "act_title": "Subsidieregeling Energiefonds Overijssel 2024",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR719097#art:2.2.1",
+ "quoted_words": "hoogrenderende warmtekrachtkoppeling: warmtekrachtkoppeling die voldoet aan de criteria in bijlage II van Richtlijn 2012/27/EU;",
+ "reason": "cites Richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR719097/4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01nnx9cd2",
+ "proof_ids": []
+}

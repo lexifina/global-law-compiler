@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "098cffb1603ade427bbca5063c87",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/06/arrete-2019-06-03-566630",
+ "act_title": "Arrêté du 3 juin 2019 portant homologation des prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer",
+ "provision": "2019/06/arrete-2019-06-03-566630#art:1",
+ "quoted_words": "La nomenclature des prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer, annexée au présent arrêté, entre en vigueur le mercredi 1er juillet 2019.",
+ "reason": "'mercredi 1er juillet 2019': 2019-07-01 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mfsj984",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b7669a9aa799668e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

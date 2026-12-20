@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d5a13fcd0f30f3eeb293b567f39",
+ "country": "se",
+ "kind": "Dead references",
+ "act": "2015/458",
+ "act_title": "",
+ "provision": "2015/458#kap:3/art:1",
+ "quoted_words": "1 § Läkemedelsverkets system för säkerhetsövervakning av veterinärmedicinska läkemedel ska utformas i enlighet med de riktlinjer som avses i artikel 77 i Europaparlamentets och rådets direktiv 2001/82/EG, i lydelsen enligt Europaparlamentets och rådets direktiv 2004/28/EG.",
+ "reason": "cites direktiv 2001/82/EG, which is repealed since 2022-01-27 (replaced by CELEX 32019R0006)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "sv",
+ "provision_key": "p:02157j612",
+ "proof_ids": []
+}

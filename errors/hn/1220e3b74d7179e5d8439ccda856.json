@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1220e3b74d7179e5d8439ccda856",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "decretos/2004/129-ley-del-sistema-financiero-reformado-por-el-cpc-20",
+ "act_title": "Decreto 129-2004",
+ "provision": "decretos/2004/129-ley-del-sistema-financiero-reformado-por-el-cpc-20#art:132",
+ "quoted_words": "eder a la venta en subasta pública o privada u otro procedimiento, de los bienes inmuebles de propiedad de la institución y en su caso, sin necesidad de de entablar acción judicial, de aquellos bienes raíces sobre los cuales se hayan constituido garantías hipotecarias y que estén respondiendo por cr",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.tsc.gob.hn/web/leyes/Ley%20del%20Sistema%20Financiero%20%28Reformado%20por%20el%20CPC%292010.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00rfaef73",
+ "proof_ids": []
+}

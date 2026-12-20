@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05e509adc7e6b28c3feb20906eb9",
+ "country": "uy",
+ "kind": "Repeated word",
+ "act": "leyes/1930/8620-consejo-nacional-de-administracion-autorizacion-deuda",
+ "act_title": "CONSEJO NACIONAL DE ADMINISTRACION. AUTORIZACION. DEUDA PUBLICA (Ley Nº 8.620)",
+ "provision": "leyes/1930/8620-consejo-nacional-de-administracion-autorizacion-deuda#art:1",
+ "quoted_words": "eferida ley, a saber: con un interés anual de 6 % y con un 1 % anual de amortización acumulativa, a la puja, o sea por compra al precio más ventajoso para para el Estado, cuando los títulos se coticen abajo de la par y por sorteo siempre que se coticen a la par o arriba de la par. La primera serie d",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.impo.com.uy/bases/leyes/8620-1930",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028bh4bcd",
+ "proof_ids": []
+}

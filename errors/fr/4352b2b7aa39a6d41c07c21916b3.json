@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4352b2b7aa39a6d41c07c21916b3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-05-12-623895",
+ "act_title": "Arrêté du 12 mai 1997 fixant les dispositions communes applicables aux matériels et engins de chantier",
+ "provision": "textes/arrete/1997/arrete-1997-05-12-623895#art:3",
+ "quoted_words": "L'homologation CEE est accordée, refusée, suspendue ou retirée par le ministre de l'environnement, dans les conditions prévues par le présent arrêté et par la directive 84/532/CEE susvisée du Conseil du 17 septembre 1984.",
+ "reason": "cites directive 84/532/CEE, which is repealed since 2002-01-03 (replaced by CELEX 32000L0014)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksxvrfa",
+ "proof_ids": []
+}

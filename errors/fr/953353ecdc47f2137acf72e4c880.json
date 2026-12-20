@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "953353ecdc47f2137acf72e4c880",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-07-18-054097",
+ "act_title": "Arrêté du 18 juillet 2006 portant interdiction de l'emploi de certaines protéines, phosphates et graisses d'origine animale dans l'alimentation et la fabrication d'aliments des animaux d'élevage et fixant des conditions supplémentaires aux échanges, aux importations et aux exportations de certains produits d'origine animale destinés à l'alimentation et à la fabrication d'aliments des animaux d'élevage.",
+ "provision": "textes/arrete/2006/arrete-2006-07-18-054097#art:1",
+ "quoted_words": "Les animaux carnivores à fourrure, tels que définis à l'annexe I du règlement (CE) n° 1774/2002 du 3 octobre 2002, sont exclus du champ d'application du présent arrêté.",
+ "reason": "cites règlement (CE) n° 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n6872d7",
+ "proof_ids": []
+}

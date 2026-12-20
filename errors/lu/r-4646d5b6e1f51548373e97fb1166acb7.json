@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4646d5b6e1f51548373e97fb1166acb7",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/agd/1921/1921-07-26-n1",
+ "act_title": "Arrêté grand-ducal du 26 juillet 1921 portant dispense en faveur des ressortissants français entrant dans la Grand-Duché de la production d'un visa de passeport.",
+ "provision": "acts/agd/1921/1921-07-26-n1#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/agd/1921/07/26/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnw7z28",
+ "proof_ids": []
+}

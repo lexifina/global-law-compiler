@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59541d6c533fcc5179871fe73f5d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2014/19",
+ "act_title": "Modifiche alla legge regionale 23 dicembre 2013, n. 41 (Disposizioni per la formazione del bilancio annuale e pluriennale della Regione Liguria (Legge finanziaria 2014)), altre disposizioni finanziarie e conseguenti variazioni al bilancio di previsione.",
+ "provision": "acts/legge-regionale/2014/19#art:1",
+ "quoted_words": "Modifica alla legge regionale 23 dicembre 2013, n. 41 (Disposizioni",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2015/05/02/15R00187/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm0xf52",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "797353ef33a3839251bb05298da4",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2008/1388",
+ "act_title": "Rozporządzenie Ministra Zdrowia z dnia 27 listopada 2008 r. w sprawie sposobu postępowania przy stosowaniu produktów leczniczych, w sytuacji gdy brak jest odpowiedniego produktu leczniczego weterynaryjnego dopuszczonego do obrotu dla danego gatunku zwierząt",
+ "provision": "acts/DU/2008/1388#par:1",
+ "quoted_words": "okreÊlone w za∏àczniku nr II do rozporzàdzenia                okreÊlonymi w dyrektywie 2001/82/WE, do sto-",
+ "reason": "cites dyrektywie 2001/82/WE, which is repealed since 2022-01-27 (replaced by CELEX 32019R0006)",
+ "official_url": "https://eli.gov.pl/eli/DU/2008/1388/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xrxbsf0",
+ "proof_ids": []
+}

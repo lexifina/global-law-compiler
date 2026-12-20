@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b6a0c72b32d9a7961b4298bd293b",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2012/2012-002-pr-mi-modalites-de-l-organisation-des-elections-region",
+ "act_title": "Décret n° 2012-002/PR/MI fixant les modalités de l’organisation des Elections Régionales et Communales du 20 janvier et 10 février 2012.",
+ "provision": "decrets/2012/2012-002-pr-mi-modalites-de-l-organisation-des-elections-region#art:1",
+ "quoted_words": "ectoral et fixant la date des élections et les dates des dépôts de candidatures pour l’élection des membres du Conseil Régional et Communal, prévu le vendredi 20 janvier 2011 dans les bureaux de vote de chaque circonscription régionale, les listes de candidatures sont présentées par des groupements",
+ "reason": "'vendredi 20 janvier 2011': 2011-01-20 is not a vendredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n2012-002-pr-mi-fixant-les-modalites-de-lorganisation-des-elections-regionales-et-communales-du-20-janvier-et-10-fevrier-2012/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9z8924",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5cf71606fdc84a1b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

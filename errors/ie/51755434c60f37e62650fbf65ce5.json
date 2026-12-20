@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51755434c60f37e62650fbf65ce5",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2014/38-companies-act-2014",
+ "act_title": "Companies Act 2014",
+ "provision": "acts/2014/38-companies-act-2014#sec:1086",
+ "quoted_words": "(a) “securities” means transferable securities as defined by Directive 2004/39/EC of the European Parliament and the Council of 21 April 2004;",
+ "reason": "cites Directive 2004/39/EC, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2014/act/38/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvygqe4",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "23c4f3dfe314112ac7255ac3b14b",
+ "country": "ee",
+ "kind": "Contradictions",
+ "act": "ee/seadused/rkvs",
+ "act_title": "§62(4) commands that 'jaotamata jäänud mandaadid jaotatakse kompensatsioonimandaatidena nende erakondade vahel, kelle kandida",
+ "provision": "seadused/rkvs#para:62",
+ "quoted_words": "(4) Valimisringkondades lihtkvoodi alusel jaotamata jäänud mandaadid jaotatakse kompensatsioonimandaatidena nende erakondade vahel, kelle kandidaadid kogusid üleriigiliselt kokku vähemalt 5 protsenti häältest.",
+ "reason": "§62(4) commands that 'jaotamata jäänud mandaadid jaotatakse kompensatsioonimandaatidena nende erakondade vahel, kelle kandidaadid kogusid üleriigiliselt kokku vähemalt 5 protsenti häältest', and §62(3) confines district awards to the same parties. Nothing shown covers the case where no party reaches 5%: there is no threshold release, no fallback and no repeat-vote ground, so the remaining mandates cannot be distributed. The chamber then falls short of the '101 liiget' fixed by PS §60 and RKVS §1(1).",
+ "official_url": "https://www.riigiteataja.ee/akt/124052024010",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00gqwzz07",
+ "proof_ids": [
+  "pf-1ed7f7fe2417",
+  "pf-8cd618c48778"
+ ]
+}

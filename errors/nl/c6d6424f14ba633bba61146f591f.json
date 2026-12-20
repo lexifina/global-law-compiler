@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6d6424f14ba633bba61146f591f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2002/542-BWBR0014168",
+ "act_title": "Mijnbouwwet",
+ "provision": "wet/2002/542-BWBR0014168#art:141a",
+ "quoted_words": "t betreft voor olie of koolstofdioxide dat is opgenomen op de Unielijst van projecten van gemeenschappelijk belang, bedoeld in artikel 3, vierde lid, Verordening (EU) nr. 347/2013 van het Europees Parlement en de Raad van 17 april 2013 betreffende richtsnoeren voor de trans-Europese energie-infrastr",
+ "reason": "cites Verordening (EU) nr. 347/2013, which is repealed since 2025-02-04 (replaced by CELEX 32022R0869, 32024R1789)",
+ "official_url": "https://wetten.overheid.nl/BWBR0014168",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01ns7wzce",
+ "proof_ids": []
+}

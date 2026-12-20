@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c67100094403a8f91a7ced28a6a",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "laender/baden-wuerttemberg/gvbl/1988/020",
+ "act_title": "Gesetzblatt für Baden-Württemberg 1988 Nr. 20",
+ "provision": "laender/baden-wuerttemberg/gvbl/1988/020#art:3",
+ "quoted_words": "amten des des höheren Dienstes, zum 1. Januar 1990",
+ "reason": "'des des': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ek22679",
+ "proof_ids": []
+}

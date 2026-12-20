@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23d8ac2a97862d99c467b7f97f9a",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1990/3-building-control-act-1990",
+ "act_title": "Building Control Act 1990",
+ "provision": "acts/1990/3-building-control-act-1990#sec:3",
+ "quoted_words": "(f) making provision for the transposition of the requirements of Directive 2002/91/EC of the European Parliament and Council of 16 December 2002 on the energy performance of buildings; and",
+ "reason": "cites Directive 2002/91/EC, which is repealed since 2012-01-31 (replaced by CELEX 32010L0031)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1990/act/3/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vt4m347",
+ "proof_ids": []
+}

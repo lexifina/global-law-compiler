@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "883f69a210c9a7dc46abee5bdd95",
+ "country": "tl",
+ "kind": "Contradictions",
+ "act": "tl/resolucoes-governo/2026/36-fixa-as-vagas-para-a-promocao-de-pessoal-integrado-no",
+ "act_title": "Point 1 fixes \"o total de 276 vagas … por categoria e grau profissional\", but the listed grade figures 30+62+82+74+26+3 total",
+ "provision": "resolucoes-governo/2026/36-fixa-as-vagas-para-a-promocao-de-pessoal-integrado-no#pt:1",
+ "quoted_words": "Fixar, para o ano de 2026, o total de 276 vagas para a promoção do pessoal integrado nas carreiras do regime geral da Administração Pública, por categoria e grau profissional, correspondendo a cinco por cento do pessoal que se habilita à promoção, em cada grau:\n\na) Técnico Superior do Grau A - 30 vagas;\n\nb) Técnico Superior do Grau B - 62 vagas;\n\nc) Técnico Profissional do Grau C - 82 vagas;\n\nd) Técnico Profissional do Grau D – 74 vagas;\n\ne) Técnico Administrativo do Grau E – 26 vagas;\n\nf) Assistente do Grau F - 3 vagas.",
+ "reason": "Point 1 fixes \"o total de 276 vagas … por categoria e grau profissional\", but the listed grade figures 30+62+82+74+26+3 total 277. Each figure matches 5% of the recital's per-grade counts, rounded, while 276 is 5% of the pooled 5,522. Both the total and the split are fixed in the same operative \"Fixar\", and no balancing or rounding clause reconciles them.",
+ "official_url": "https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_32.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:05jd04k2b",
+ "proof_ids": [
+  "pf-2e4729a26475"
+ ]
+}

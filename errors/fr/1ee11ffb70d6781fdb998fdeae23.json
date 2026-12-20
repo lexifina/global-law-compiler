@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1ee11ffb70d6781fdb998fdeae23",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/11/arrete-2015-10-28-421340",
+ "act_title": "Arrêté du 28 octobre 2015 portant ouverture de l'examen professionnel pour l'accès au grade de directeur pénitentiaire d'insertion et de probation hors classe, session 2016",
+ "provision": "2015/11/arrete-2015-10-28-421340#text",
+ "quoted_words": "Les épreuves débuteront le lundi 11 janvier 2015.",
+ "reason": "'lundi 11 janvier 2015': 2015-01-11 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kx0wtd7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_880906934f1a8dcd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

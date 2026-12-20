@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f00978180254fae43cf1c170e135",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/legge/1989/88",
+ "act_title": "Ristrutturazione dell'Istituto nazionale della previdenza sociale e dell'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro.",
+ "provision": "normativa/legge/1989/88#art:38",
+ "quoted_words": "interventi assistenziali e di sostegno alle gestioni previdenziali).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cb4rj51",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3577332df366d51e33ec37c4efd",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2016/02/reglement-2016-02-12-036628",
+ "act_title": "Additif temporaire relatif à l'opération promotionnelle de février 2016 dénommée « 100 000 € »",
+ "provision": "2016/02/reglement-2016-02-12-036628#art:3",
+ "quoted_words": "3.2. Le gagnant tiré au sort (tel que défini au sous-article 3.1 reçoit un lot de 100 000 euros versé sur son compte FDJ® dans les conditions prévues à l'article 11 du règlement général des jeux de la Française des jeux accessibles par internet et téléphone mobile cité à l'article 1.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kn1wt74",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a47ab11fc8d0fe4e1c470e1b1a17",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rmin/1992/1992-06-22-n1",
+ "act_title": "Règlement ministériel du 22 juin 1992 fixant les calendriers des vacances et congés scolaires pour les années scolaires 1992/93, 1993/94 et 1994/95.",
+ "provision": "acts/rmin/1992/1992-06-22-n1#art:1",
+ "quoted_words": "9.Les vacances d'été commencent le dimanche 16 juillet 1995 et finissent le lundi 14 septembre 1995.",
+ "reason": "'lundi 14 septembre 1995': 1995-09-14 is not a lundi",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1992/06/22/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzdnvcc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_597278ae647a2e1e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

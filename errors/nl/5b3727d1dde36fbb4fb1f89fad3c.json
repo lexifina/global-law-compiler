@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b3727d1dde36fbb4fb1f89fad3c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1971/371",
+ "act_title": "Landbouwkwaliteitswet",
+ "provision": "wet/1971/371#art:1",
+ "quoted_words": "verordening (EU) 1151/2012: verordening (EU) nr. 1151/2012 van het Europees Parlement en de Raad van 21 november 2012 inzake kwaliteitsregelingen voor landbouwproducten en levensmiddelen (PbEU 2012, L 343);",
+ "reason": "cites verordening (EU) nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0002755",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nqv00fa",
+ "proof_ids": []
+}

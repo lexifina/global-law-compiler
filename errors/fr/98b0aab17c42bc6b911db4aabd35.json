@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "98b0aab17c42bc6b911db4aabd35",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/11/arrete-2021-10-27-289695",
+ "act_title": "Arrêté du 27 octobre 2021 autorisant au titre de l'année 2020 l'ouverture d'un examen professionnalisé réservé exceptionnel de recrutement dans le corps des secrétaires administratifs de l'Etat au ministère de la justice",
+ "provision": "2021/11/arrete-2021-10-27-289695#text",
+ "quoted_words": "Les entretiens oraux des candidats du concours réservé pour l'accès au corps des secrétaires administratifs du ministère de la justice se dérouleront du lundi 14 au vendredi 25 février 2021 à Paris.",
+ "reason": "'vendredi 25 février 2021': 2021-02-25 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m89yz7b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e47cd5549da8e9d6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

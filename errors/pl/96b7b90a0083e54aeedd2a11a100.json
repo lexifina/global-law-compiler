@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96b7b90a0083e54aeedd2a11a100",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2018/1480",
+ "act_title": "Ustawa z dnia 5 lipca 2018 r. o tachografach",
+ "provision": "ustawa/2018/1480#art:1",
+ "quoted_words": "- b) załącznika 1B do rozporządzenia Rady (EWG) nr 3821/85 z dnia 20 grudnia 1985 r. w sprawie urządzeń rejestrujących stosowanych w transporcie drogowym (Dz. Urz. WE L 370 z 31.12.1985, str. 8, z późn. zm.), zwanego dalej „załącznikiem 1B do rozporządzenia Rady (EWG) nr 3821/85”.",
+ "reason": "cites rozporządzenia Rady (EWG) nr 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2018/1480",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkycf8c",
+ "proof_ids": []
+}

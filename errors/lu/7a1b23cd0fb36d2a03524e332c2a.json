@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a1b23cd0fb36d2a03524e332c2a",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2014/2014-03-11-n1",
+ "act_title": "Règlement grand-ducal du 11 mars 2014 portant certaines modalités d'application du règlement modifié (CE) n° 1234/2007 du Conseil du 22 octobre 2007 portant organisation commune des marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne certains produits de ce secteur.",
+ "provision": "acts/rgd/2014/2014-03-11-n1#art:1",
+ "quoted_words": "nisation de producteurs: l'organisation de producteurs dans le secteur du lait et des produits laitiers telle que prévue à l'article 122, alinéa 1 du règlement modifié (CE) n° 1234/2007 du Conseil du 22 octobre 2007 portant organisation commune des marchés dans le secteur agricole et dispositions sp",
+ "reason": "cites règlement modifié (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2014/03/11/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hy9vh83",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a8fcf5133c9a2c9bab23c6eadeb1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/26383",
+ "act_title": "Regeling handhaving en overige zaken Wet dieren",
+ "provision": "ministeriele-regeling/2012/26383#art:1-1",
+ "quoted_words": "verordening (EU) nr. 2021/1933: gedelegeerde verordening (EU) 2021/1933 van de Commissie van 14 juli 2021 tot aanvulling van Verordening (EU) nr. 576/2013 van het Europees Parlement en de Raad wat betreft voorschriften voor het niet-commerciële verkeer van gezelschapsvogels naar een lidstaat vanuit",
+ "reason": "cites verordening (EU) 2021/1933, which is repealed since 2026-04-21 (replaced by CELEX 32026R0131)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032523",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv98mb7",
+ "proof_ids": []
+}

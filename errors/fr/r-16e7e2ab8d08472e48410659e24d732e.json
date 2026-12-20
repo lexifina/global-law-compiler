@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:16e7e2ab8d08472e48410659e24d732e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/deliberation/2026/7c7de0ab-1a38-40c3-b05d-eb576de01f5d",
+ "act_title": "Procès-verbal du Conseil Communautaire du 7 mai 2026 - Approbation",
+ "provision": "acts/deliberation/2026/7c7de0ab-1a38-40c3-b05d-eb576de01f5d#text",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "http://data.medoc-estuaire.fr/OpenData/0_Actes_administratifs/2026/dl2026_2306_2_annexe_pv_cc2026_0705_approbation_ta_20260626093919354592.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02afd706e",
+ "proof_ids": []
+}

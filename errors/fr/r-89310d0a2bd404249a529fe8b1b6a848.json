@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:89310d0a2bd404249a529fe8b1b6a848",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/57467_PLU_20251126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mey",
+ "provision": "acts/reglement/2025/57467_PLU_20251126#art:1~15",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57467/28cf8aa9176402b65920d0b93f8bdaa7/57467_reglement_20251126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzey7a8",
+ "proof_ids": []
+}

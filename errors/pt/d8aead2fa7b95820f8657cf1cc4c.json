@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "d8aead2fa7b95820f8657cf1cc4c",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/decreto-lei/1948/36xxx/36793",
+ "act_title": "Decreto-Lei n.º 36793",
+ "provision": "legislacao/decreto-lei/1948/36xxx/36793#text",
+ "quoted_words": "rio serão éntregues a esta entidade, de harmonia com as necessidades resultantes da execução das obras e por forma que o programa fique concluído até 31 de Setembro de 1951.\n\n8 2.º Em relação às novas dotações autorizadas, continua em vigor o disposto no $& único do artigo 2.º do decreto-lei n.º 28:",
+ "reason": "'31 de Setembro de 1951': no such date",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36793-1948-152565",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_f348d4053774de7e",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar",
+  "pf-f4759f7dd271#date_1951_9_31"
+ ]
+}

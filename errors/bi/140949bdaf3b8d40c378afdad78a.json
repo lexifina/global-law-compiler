@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "140949bdaf3b8d40c378afdad78a",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2023/610/610-004-fixation-du-calendrier-academique-2022-2023-de-l",
+ "act_title": "",
+ "provision": "ordonnances/2023/610/610-004-fixation-du-calendrier-academique-2022-2023-de-l#art:1",
+ "quoted_words": "- Du lundi 02 au jeudi 05 janvier 2022 : révision pour les examens de la première session du premier semestre pour tous les étudiants (Baccalauréat et Master).",
+ "reason": "'jeudi 05 janvier 2022': 2022-01-05 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005mp4jc3",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_79dec1ae227ef6cf",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

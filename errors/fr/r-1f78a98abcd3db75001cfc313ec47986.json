@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1f78a98abcd3db75001cfc313ec47986",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/22319_PLU_20250801",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Michel-en-Grève",
+ "provision": "acts/reglement/2025/22319_PLU_20250801#art:322-3-1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22319/a90fb1807806d24bb1a0e014df691288/22319_reglement_20250801.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2416b3",
+ "proof_ids": []
+}

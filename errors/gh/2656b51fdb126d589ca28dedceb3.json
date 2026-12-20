@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2656b51fdb126d589ca28dedceb3",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1994/491-public-order",
+ "act_title": "Public Order Act, 1994 (Act 491)",
+ "provision": "acts/1994/491-public-order#sec:9",
+ "quoted_words": "(f) acts contrary to any provision in section 3 commits an offence and is liable on conviction to a fine not exceeding ¢2 million or imprisonment for a term not exceeding 1 year or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1994-12-30",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2040",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv2s9a4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a585ef28f685d23de29bbd204553",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2008/14",
+ "act_title": "Disposizioni di adeguamento della normativa regionale.",
+ "provision": "acts/legge-regionale/2008/14#art:7",
+ "quoted_words": "Modifiche alla legge regionale 28 agosto 1986, n. 21 (Disciplina delle iniziative ed attivita' per favorire la presenza istituzionale",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2009/01/03/008R0562/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkxkgcf",
+ "proof_ids": []
+}

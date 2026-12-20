@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb26cd6c8abddb6be726b1c25b2a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-07-11-395048",
+ "act_title": "Arrêté du 11 juillet 2011 relatif à l'interdiction de pêche à l'aide de filets maillants dérivants",
+ "provision": "textes/arrete/2011/arrete-2011-07-11-395048#art:1",
+ "quoted_words": "Au sens du règlement (CE) n° 894/97 du Conseil du 29 avril 1997 modifié prévoyant certaines mesures techniques de conservation des ressources de pêche, on entend par filet maillant dérivant tout filet maillant maintenu à la surface de la mer ou à une certaine distance en dessous de celle-ci grâce à",
+ "reason": "cites règlement (CE) n° 894/97, which is repealed since 2019-08-13 (replaced by CELEX 31998R0850, 32019R1241)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kvmqge9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e47b46d20723d27757a3a1943970",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2003/5",
+ "act_title": "Incentivi per la realizzazione di interventi di edilizia abitativa convenzionata.",
+ "provision": "acts/legge-regionale/2003/5#art:10",
+ "quoted_words": "1. Le domande per la concessione del contributo devono essere presentate alla struttura regionale regionale competente in materia di edilizia residenziale, di seguito denominata struttura competente, su apposito modulo predisposto dalla stessa, entro la data fissata dalla giunta regionale.",
+ "reason": "'regionale regionale': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/07/05/003R0408/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhw3f70",
+ "proof_ids": []
+}

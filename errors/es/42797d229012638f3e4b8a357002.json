@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42797d229012638f3e4b8a357002",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1994/BOE-A-1994-10419",
+ "act_title": "Real Decreto 323/1994, de 28 de febrero, sobre los documentos que acompañan el transporte de productos vitivinícolas y los registros que se deben llevar en el sector vitivinícola.",
+ "provision": "estatal/real-decreto/1994/BOE-A-1994-10419#art:5",
+ "quoted_words": "te la certificación de origen o procedencia respectivamente, de conformidad con lo preceptuado en el último párrafo del apartado 1 del artículo 7 del Reglamento (CEE) 2238/93; en caso contrario, el destinatario del producto no tendrá derecho a utilizar tales menciones y el expedidor contraerá las ob",
+ "reason": "cites Reglamento (CEE) 2238/93, which is repealed since 2001-04-24 (replaced by CELEX 32001R0884)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10419",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnz3a93",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b76dd1418432559b22b8531f8235",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/1988/121",
+ "act_title": "Ordenanza Municipal de Higiene Alimentaria",
+ "provision": "acts/ordenanza/1988/121#art:49",
+ "quoted_words": "- Cuando se recurra al empleo de hielo para la exposición de productos frescos no será necesario disponer de de mostrador frigorífico, en cuyo caso se instalarán vitrinas de cristal, de al menos, 40 centímetros de altura, al objeto de garantizar la debida separación entre el público y los productos",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.zaragoza.es/sede/servicio/normativa/eli/es-ar-01502973/odnz/1988/10/03/(1)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hkrja74",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a301448e37fa12542a3d6e6fe1ca1b56",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/2004/loi-2004-810",
+ "act_title": "Loi n° 2004-810 du 13 août 2004 relative à l'assurance maladie (1)",
+ "provision": "textes/loi/2004/loi-2004-810#art:52",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00ne38se6",
+ "proof_ids": []
+}

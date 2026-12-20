@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbb2de887615be58f3b34d73cc7f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1949/988",
+ "act_title": "Approvazione del nuovo statuto della Societa' \"Dante Alighieri\", con sede in Roma.",
+ "provision": "normativa/dpr/1949/988#art:10",
+ "quoted_words": "degli scopi sociali; coordina, vigila, assiste i Comitati nelle loro attivita'; delibera le spese straordinarie, decreta le ricompense di primo grado (medaglia d'oro \"Pasquale Villari\", medaglia d'oro \"Paolo Boselli\".\n\nEsso risponde dei suoi atti verso il Congresso.\n\nSi raduna di norma almeno ogni d",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c9r6qd8",
+ "proof_ids": []
+}

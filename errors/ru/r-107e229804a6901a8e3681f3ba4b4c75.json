@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:107e229804a6901a8e3681f3ba4b4c75",
+ "country": "ru",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2013/ru-decree-accreditation-c26f46",
+ "act_title": "Decree on Accreditation in the Field of Atomic Energy Use (2013)",
+ "provision": "acts/regulation/2013/ru-decree-accreditation-c26f46#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.vertic.org/media/National%20Legislation/Russian_Federation/RU_Decree_Accreditation.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:029yxdg7a",
+ "proof_ids": []
+}

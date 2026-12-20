@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22aacf41d063eea2fa60b60933cfcf2c",
+ "country": "no",
+ "kind": "Repeated word",
+ "act": "acts/forskrift/2003/ncc-26881",
+ "act_title": "Forskrift om jakttid for elg, Karasjok kommune, Finnmark",
+ "provision": "acts/forskrift/2003/ncc-26881#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htskq13",
+ "proof_ids": []
+}

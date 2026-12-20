@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd7ae77591183d392d1f41d81ee8",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/334-BWBR0022530",
+ "act_title": "Besluit gewasbeschermingsmiddelen en biociden",
+ "provision": "amvb/2007/334-BWBR0022530#art:1",
+ "quoted_words": "j. uitvoeringsverordening (EU) 545/2011: Verordening (EU) nr. 545/2011 van de Commissie van 10 juni 2011 tot uitvoering van Verordening (EG) nr. 1107/2009 van het Europees Parlement en de Raad wat de gegevensvereisten voor gewasbeschermingsmiddelen betreft (PbEU 2011, L 155);",
+ "reason": "cites Verordening (EU) nr. 545/2011, which is repealed since 2013-12-31 (replaced by CELEX 32013R0284)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022530",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxk5a5",
+ "proof_ids": []
+}

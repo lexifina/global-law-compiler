@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a67dc5b9eea00c80bdd415067cbd",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/2025/decret-2025-887",
+ "act_title": "Décret n° 2025-887 du 4 septembre 2025 relatif aux modalités d'applications de différents dispositifs de réduction et d'exonération de cotisations patronales de sécurité sociale",
+ "provision": "textes/decret/2025/decret-2025-887#art:4",
+ "quoted_words": "ique et des études économiques (INSEE), direction générale du travail (DGT), direction de l'animation de la recherche, des études et des statistiques (DARES.\n\nSont également associés au comité des représentants de l'Agence centrale des organismes de sécurité sociale (ACOSS) ainsi que des experts et",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00krary24",
+ "proof_ids": []
+}

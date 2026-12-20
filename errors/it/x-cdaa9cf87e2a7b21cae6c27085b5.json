@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:cdaa9cf87e2a7b21cae6c27085b5",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2013/139",
+ "act_title": "Regolamento concernente specifiche procedure autorizzative, con tempistica accelerata ed adempimenti semplificati, per i casi di realizzazione di impianti di produzione da fonti rinnovabili in sostituzione di altri impianti energetici, anche alimentati da fonti rinnovabili. (13G00183)",
+ "provision": "normativa/decreto/2013/139#pre~2",
+ "quoted_words": "92/42/CE",
+ "reason": "92/42: 11/11 European mentions use EEC, consistent with 1992 numbering. Held title: Council Directive 92/42/EEC of 21 May 1992 on efficiency requirements fo. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ce9at83",
+ "proof_ids": []
+}

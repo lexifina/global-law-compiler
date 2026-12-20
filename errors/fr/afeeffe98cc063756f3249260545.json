@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "afeeffe98cc063756f3249260545",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/02/arrete-2011-01-28-589231",
+ "act_title": "Arrêté du 28 janvier 2011 portant ouverture de concours pour le recrutement d'attachés territoriaux",
+ "provision": "2011/02/arrete-2011-01-28-589231#text",
+ "quoted_words": "― épreuves écrites d'admissibilité : le mardi 16 novembre 2011 ;",
+ "reason": "'mardi 16 novembre 2011': 2011-11-16 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7cpe65",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_93fe6f8a26e6fa9a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c355b4ec80f63d42c56c971198f",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2016/arrete-2016-06-03-872076",
+ "act_title": "Arrêté du 3 juin 2016 portant répartition de certains quotas de pêche accordés à la France pour l'année 2016",
+ "provision": "textes/arrete/2016/arrete-2016-06-03-872076#art:2",
+ "quoted_words": "- hareng (Clupea harengus ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjhmt01",
+ "proof_ids": []
+}

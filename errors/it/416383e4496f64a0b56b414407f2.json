@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "416383e4496f64a0b56b414407f2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2020/municipal-2020-821a54fd317a61d5",
+ "act_title": "Regolamento Interventi di Inclusione Sociale",
+ "provision": "acts/regolamento/2020/municipal-2020-821a54fd317a61d5#art:18",
+ "quoted_words": "dell’attività di tirocinio/borsa lavoro).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.palermo.it/documento_pubblico/regolamento-interventi-di-inclusione-sociale/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01by8zq31",
+ "proof_ids": []
+}

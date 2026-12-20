@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "758376a015728b53047d60de1ff6",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2021/530/530-658-retrait-d-agrement-d-une-societe-privee-de",
+ "act_title": "",
+ "provision": "ordonnances/2021/530/530-658-retrait-d-agrement-d-une-societe-privee-de#art:1",
+ "quoted_words": "L’agrément de la Société Privée de Gardiennage et de Surveillance OMEGA RISK SOLUTIONS du 30 février 2015 est retiré.",
+ "reason": "'30 février 2015': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005mqhh81",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_f9da9812d6a8a37c",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

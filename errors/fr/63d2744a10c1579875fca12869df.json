@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "63d2744a10c1579875fca12869df",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/01/arrete-2019-12-20-772228",
+ "act_title": "Arrêté du 20 décembre 2019 portant ouverture de l'examen professionnel de promotion interne d'ingénieur territorial pour l'interrégion du Grand Ouest (Bretagne, Normandie et Pays de la Loire) - session 2020 organisé par le centre de gestion de la fonction publique territoriale de Loire-Atlantique",
+ "provision": "2020/01/arrete-2019-12-20-772228#text",
+ "quoted_words": "La date limite de dépôt des dossiers est fixée au jeudi 20 mars 2020. Ils devront être déposés ou postés à l'adresse du centre de gestion, au plus tard à cette date :",
+ "reason": "'jeudi 20 mars 2020': 2020-03-20 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwc11fb",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_81587a43f4becfc8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

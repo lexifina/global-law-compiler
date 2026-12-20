@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef6c88cc42fa21417925b917da38",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2006/708-insolvency",
+ "act_title": "Insolvency Act, 2006 (Act 708)",
+ "provision": "acts/2006/708-insolvency#sch:1",
+ "quoted_words": "(2) Each creditor with an admitted proof is entitled to one vote for each complete ten thousand cedis of the net amount of the debt owed to that creditor as shown in the proof at the time when the meeting opens.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2006-04-18",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1870",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzf519",
+ "proof_ids": []
+}

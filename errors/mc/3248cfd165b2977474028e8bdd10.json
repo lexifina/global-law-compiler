@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3248cfd165b2977474028e8bdd10",
+ "country": "mc",
+ "kind": "Dead references",
+ "act": "ordonnances-souveraines/2003/16.043-portant-application-de-reglements-communautaires",
+ "act_title": "Ordonnance Souveraine n° 16.043 du 5 novembre 2003 portant application de règlements communautaires",
+ "provision": "ordonnances-souveraines/2003/16.043-portant-application-de-reglements-communautaires#art:1",
+ "quoted_words": "Règlement (CE) n° 1084/2003 de la Commission du 3 juin 2003 concernant l'examen des modifications des termes d'une autorisation de mise sur le marché délivrée par l'autorité compétente d'un État membre pour des médicaments à usage humain et des médicaments vétérinaires (JO L 159 du 27/06/2003, p. 1)",
+ "reason": "cites Règlement (CE) n° 1084/2003, which is repealed since 2009-12-31 (replaced by CELEX 32008R1234)",
+ "official_url": "https://legimonaco.mc/tnc/ordonnance/2003/11-05-16.043@2003.11.15/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01jfde62e",
+ "proof_ids": []
+}

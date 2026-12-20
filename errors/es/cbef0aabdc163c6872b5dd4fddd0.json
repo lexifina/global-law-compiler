@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cbef0aabdc163c6872b5dd4fddd0",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/1999/002",
+ "act_title": "Ley 2/1999, de 24 de febrero, de Pesca en Aragón.",
+ "provision": "ley/1999/002#art:61",
+ "quoted_words": "empo no inferiores a quince días hábiles, cuya cuantía no excederá en cada caso del 20 por 100 de la multa principal, con un límite máximo de 500.000 pesetas para cada multa coercitiva.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2015-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-7740",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0ma3a0",
+ "proof_ids": []
+}

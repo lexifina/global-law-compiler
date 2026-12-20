@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:01a5bf97647c54ffb3423eb0b3557741",
+ "country": "au",
+ "kind": "Wording",
+ "act": "acts/C2025A00073",
+ "act_title": "Regulatory Reform Omnibus Act 2025",
+ "provision": "acts/C2025A00073#sch:2~8",
+ "quoted_words": "",
+ "reason": "other text inserts",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2025A00073',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0034r6m48",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "27f87c4d94cf80980d090a14cef4",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2011/resolucion-creg-53-2011",
+ "act_title": "Resolución 53 de 2011 CREG",
+ "provision": "acts/resolution/2011/resolucion-creg-53-2011#art:13",
+ "quoted_words": "16. El nuevo texto es el siguiente:> Durante el período de ejecución de los contratos resultantes de una OPC original, podrán hacerse OPC adicionales para para períodos de entrega entre un mes y el plazo máximo de la OPC definido en el literal d) de este artículo, sin exceder en todo caso los period",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_0053_2011.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cychc72",
+ "proof_ids": []
+}

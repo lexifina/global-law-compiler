@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "531763db4e1e5b749e9b993e2037",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:150-1-25",
+ "quoted_words": "b) Informations concernant les navires qui ont pris la mer sans s'être conformés aux dispositions de l'article 7 ou de l'article 10 de la directive n° 2000/59/CE ;",
+ "reason": "cites directive n° 2000/59/CE, which is repealed since 2019-06-26 (replaced by CELEX 32019L0883)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njk9p2a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cdf81cb10bae84ed7e55b82d2c1c",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo/2016/codigo-electoral",
+ "act_title": "CODIGO ELECTORAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA",
+ "provision": "codigo/2016/codigo-electoral#art:58",
+ "quoted_words": "NERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: \"II. En el año de la elección en que se renueven renueven (sic) los poderes Ejecutivo y Legislativo, a cada partido político se le otorgará para gastos de campaña un monto equivalente al cin",
+ "reason": "'renueven renueven': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=s6n2if7Uv7A+Z8I0w3ky6a0QmtxFN/lB8eG+j9G1FagODdO3PxhlCvD+tdK6M2HX",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01kpxef08",
+ "proof_ids": []
+}

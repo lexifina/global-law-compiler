@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44b42d5195f6ad78fb6ae52c726e",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "A rule points back to itself",
+ "provision": "Section 75(1)",
+ "quoted_words": "English: other than a Bill to which the procedure set out in section 74 or 76 applies | isiZulu: kusigaba sama 74 noma esama 75",
+ "reason": "The second reference in isiZulu is to this very section, 75, not the procedure for Bills affecting provinces. Both lists begin with 74.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-zul.pdf p.50; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.43",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/zu",
+ "provision_key": "",
+ "proof_ids": []
+}

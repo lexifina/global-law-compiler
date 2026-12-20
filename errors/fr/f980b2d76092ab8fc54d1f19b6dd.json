@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f980b2d76092ab8fc54d1f19b6dd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/10/arrete-2023-10-16-226955",
+ "act_title": "Arrêté du 16 octobre 2023 autorisant au titre de l'année 2024 l'ouverture des concours externe et interne pour le recrutement de directeurs pénitentiaires d'insertion et de probation",
+ "provision": "2023/10/arrete-2023-10-16-226955#text",
+ "quoted_words": "La date de fin de saisie des inscriptions sur le site du ministère de la justice est fixée au vendredi 1er décembre 2024 à 23 h 59, heure de Paris, date de clôture des inscriptions.",
+ "reason": "'vendredi 1er décembre 2024': 2024-12-01 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k757yaa",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_7d7a7a6cfd3d0f96",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

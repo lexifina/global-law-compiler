@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "894374bdcbe6b61da4eeea06b6b7",
+ "country": "py",
+ "kind": "Repeated word",
+ "act": "leyes/1990/0031-aprueba-con-modificaciones-el-decreto-ley-no-13-del-8-de-mar/texto",
+ "act_title": "LEY N° 31/90",
+ "provision": "leyes/1990/0031-aprueba-con-modificaciones-el-decreto-ley-no-13-del-8-de-mar/texto#text",
+ "quoted_words": "\"El revalúo de los activos fijos será optativo y sujeta a la sola tributación de un impuesto especial del (1/2%) un medio pro ciento sobre el importe del revalúo que podrá abonarse hasta en dos cuotas anuales con la tasa de de interés que fije el Ministerio de Hacienda\".",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01znxjf65",
+ "proof_ids": []
+}

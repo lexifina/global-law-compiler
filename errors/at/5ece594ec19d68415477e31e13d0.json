@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ece594ec19d68415477e31e13d0",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2021/tkg-2021",
+ "act_title": "",
+ "provision": "bundesgesetze/2021/tkg-2021#par:4",
+ "quoted_words": "sind auch unbeschaltete Glasfasern; Komponenten von Netzen, die für die Versorgung mit Wasser für den menschlichen Gebrauch im Sinne des Art. 2 Nr. 1 Richtlinie 98/83/EG über die Qualität von Wasser für den menschlichen Gebrauch, ABl. 1998 L 330/32 idF der Verordnung (EG) Nr. 596/2009, ABl. L 188/14",
+ "reason": "cites Richtlinie 98/83/EG, which is repealed since 2023-01-12 (replaced by CELEX 32020L2184)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h3zc80",
+ "proof_ids": []
+}

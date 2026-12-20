@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "479728e7ce48b4a1897708eea74e",
+ "country": "oecd",
+ "kind": "Repeated word",
+ "act": "OECD-LEGAL-0080",
+ "act_title": "",
+ "provision": "OECD-LEGAL-0080#text",
+ "quoted_words": "In cases where a lifting device is not controlled from the ground but from a suspended cabin, a worker shall ensure constant liaison, using signals, between the driver and signaller on the ground over which the load is liable to be be moved.",
+ "reason": "'be be': the word is printed twice",
+ "official_url": "https://legalinstruments.oecd.org/api/download/?uri=/public/doc/425/febc1ab1-6589-4e24-8544-22c2e07827a1.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c6690c0998a1fecaf56bd19a66f",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-733-2-2003218000",
+ "act_title": "Gesetz vom 18. September 2003 über den Erdgasmarkt (Gasmarktgesetz; GMG)",
+ "provision": "lr-733-2-2003218000#art:22",
+ "quoted_words": "- 19. Sie arbeitet mit Regulierungsbehörden anderer EWR-Mitgliedstaaten, der Agentur für die Zusammenarbeit der Energieregulierungsbehörden nach der Verordnung (EG) Nr. 713/2009 (Agentur) und der ESA in grenzüberschreitenden Angelegenheiten sowie im Hinblick auf die Entwicklung des Binnenmarktes und",
+ "reason": "cites Verordnung (EG) Nr. 713/2009, which is repealed since 2019-07-03 (replaced by CELEX 32019R0942)",
+ "official_url": "https://www.gesetze.li/konso/2003218000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbatj81",
+ "proof_ids": []
+}

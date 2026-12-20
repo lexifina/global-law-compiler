@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6b8530f28f1efe0de1d40221227",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2013/40",
+ "act_title": "Disposizioni collegate alla legge finanziaria 2014.",
+ "provision": "acts/legge-regionale/2013/40#art:8",
+ "quoted_words": "Modifica alla legge regionale 4 febbraio 2013, n. 3 (Modifiche alla",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2014/03/15/14R00114/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm0mka7",
+ "proof_ids": []
+}

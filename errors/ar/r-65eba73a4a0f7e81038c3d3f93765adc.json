@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:65eba73a4a0f7e81038c3d3f93765adc",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-1665",
+ "act_title": "Decreto 1665/2026 (Boletín Oficial 1082)",
+ "provision": "acts/decretos/2026/decreto-2026-1665#pre",
+ "quoted_words": "es es",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_1082.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05fzk2b34",
+ "proof_ids": []
+}

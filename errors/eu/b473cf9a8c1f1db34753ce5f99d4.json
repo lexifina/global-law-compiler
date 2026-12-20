@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b473cf9a8c1f1db34753ce5f99d4",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2018/764",
+ "act_title": "Commission Implementing Regulation (EU) 2018/764 of 2 May 2018 on the fees and charges payable to the European Union Agency for Railways and their conditions of payment (Text with EEA relevance. )",
+ "provision": "regulation/2018/764#art:1",
+ "quoted_words": "or the use by an applicant of the one-stop shop ('OSS') provided for in Article 12 of that Regulation for the submission of applications to the Agency), and for the provision of other services in accordance with the objectives for which the Agency has been established. It also specifies the method t",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0764",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4tvqeb",
+ "proof_ids": []
+}

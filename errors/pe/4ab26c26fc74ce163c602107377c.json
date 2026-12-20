@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ab26c26fc74ce163c602107377c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1945/10309-nueva-ley-de-imprenta-derogando-la-ley-no-9034",
+ "act_title": "Ley N° 10309, Nueva Ley de Imprenta.- Derogando la Ley Nº 9034",
+ "provision": "leyes/1945/10309-nueva-ley-de-imprenta-derogando-la-ley-no-9034#art:72",
+ "quoted_words": "enguaje conveniente. El editor está obligado a publicar inmediata y gratuitamente dicha respuesta. Contra su negativa procede pena de suspensión que, en en ningún caso, podrá ser mayor de siete ediciones consecutivas y que fi-\n\njará el Juez Instructor respectivo. Contra el fallo del Juez procede ape",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/10309.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01px381ef",
+ "proof_ids": []
+}

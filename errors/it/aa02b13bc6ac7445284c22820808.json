@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa02b13bc6ac7445284c22820808",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2004/20",
+ "act_title": "Ulteriori modificazioni ed integrazioni della legge regionale 7 novembre 1998, n. 42 - Norme per il funzionamento degli organi di rappresentanza e tutela dell'artigianato e per la tutela degli albi provinciali delle imprese artigiane.",
+ "provision": "acts/legge-regionale/2004/20#art:14",
+ "quoted_words": "4. Al finanziamento dell'onere complessivo si fa fronte per l'anno 2005 con le autorizzazioni di spesa recate per le stesse finalita' dalla legge regionale 13 aprile 2004, n. 3 (legge finanziaria regionale 2004 annualita' 2005.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2005/01/15/004R0703/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bnc337b",
+ "proof_ids": []
+}

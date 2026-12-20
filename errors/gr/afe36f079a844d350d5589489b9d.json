@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "afe36f079a844d350d5589489b9d",
+ "country": "gr",
+ "kind": "List numbering",
+ "act": "laws/1998/2647",
+ "act_title": "ν. 2647/1998: Μεταβίβαση αρμοδιοτήτων στις Περιφέρειες και την Αυτοδιοίκηση Kat άλλες διατάξεις.",
+ "provision": "laws/1998/2647#art:1",
+ "quoted_words": "18) Ο ορισμός για την εκπροσώπηση στο Διοικητικό Συμβούλιο του Οργανισμού Ανάπτυξης Δυτικής Κρήτης των αντιπροσώπων των οργανισμών εγγείων βελτιώσεων των νομών Χανίων Kat Ρεθύμνης (άρθρο μόνο παρ. 2 του π.δ.158/1991, ΦΕΚ 63 A).",
+ "reason": "two subdivisions of one list are designated (18)",
+ "official_url": "https://api.et.gr/apiLAW/1/1998/2647/pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "el",
+ "provision_key": "p:00r5c9tf7",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_704c448b72f39471",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

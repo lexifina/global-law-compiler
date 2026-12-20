@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2db29371dd07dbe436af03356dd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1401",
+ "act_title": "Norme relative alla disciplina della scala mobile per i lavoratori dipendenti dalle imprese di pubblici esercizi.",
+ "provision": "normativa/dpr/1960/1401#accordo-nazionale:11/ottobre:1957/art:11",
+ "quoted_words": "a e Frosinone), Abruzzi e Molise (escluse le provincie di Aquila e Campobasso), Campania escluse le provincie di Napoli, Avellino, Benevento e Caserta). Puglie, Sicilia (escluse le provincie di Caltanissetta, Enna, Ragusa, Trapani e le citta' di Palermo, Termini Imerese e Monreale), Sardegna (esclus",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ch7feee",
+ "proof_ids": []
+}

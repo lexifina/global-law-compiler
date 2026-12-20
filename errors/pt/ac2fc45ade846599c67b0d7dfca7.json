@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac2fc45ade846599c67b0d7dfca7",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/despacho-ministerial/1975/307378",
+ "act_title": "Despacho Ministerial de 1975-09-17",
+ "provision": "legislacao/despacho-ministerial/1975/307378#text",
+ "quoted_words": "3. As políticas de rendimentos e de redistribuição, no quadro de uma economia em transição para o socialismo, terão, logicamente, de ser elaboradas em em estreita cooperação com os trabalhadores, através dos seus órgãos representativos a nível nacional, sectorial e de empresa.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/despacho-ministerial/1975-307378",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

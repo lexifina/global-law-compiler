@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03cb2754339eaeb817d30e7de735",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "verfggbbg",
+ "act_title": "Gesetz über das Verfassungsgericht des Landes Brandenburg (Verfassungsgerichtsgesetz Brandenburg - VerfGGBbg)",
+ "provision": "verfggbbg#par:20",
+ "quoted_words": "(2) Der Präsident stellt den Antrag dem Antragsgegner, den übrigen Beteiligten und und den Äußerungsberechtigten mit der Gelegenheit zu, sich binnen einer zu bestimmenden Frist zu äußern.",
+ "reason": "'und und': the word is printed twice",
+ "official_url": "https://bravors.brandenburg.de/gesetze/verfggbbg",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ecrpre8",
+ "proof_ids": []
+}

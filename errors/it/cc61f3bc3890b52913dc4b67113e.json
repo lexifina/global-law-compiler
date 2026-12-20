@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc61f3bc3890b52913dc4b67113e",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/2003/72",
+ "act_title": "Modifiche al codice penale e al decreto legislativo 30 aprile 1992, n. 285, in materia di omissione di soccorso.",
+ "provision": "normativa/legge/2003/72#art:2",
+ "quoted_words": "b) corruzione per un atto contrario ai doveri d'ufficio prevista dagli articoli 319, comma 4 e 321 del del codice penale;",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01chcr6a5",
+ "proof_ids": []
+}

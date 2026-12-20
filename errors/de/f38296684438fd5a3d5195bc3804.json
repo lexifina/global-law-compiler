@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f38296684438fd5a3d5195bc3804",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/invekosdg_2015",
+ "act_title": "Gesetz über die Verarbeitung von Daten im Rahmen des Integrierten Verwaltungs- und Kontrollsystems nach den unionsrechtlichen Vorschriften für Agrarzahlungen",
+ "provision": "bund/gesetze/invekosdg_2015#par:2",
+ "quoted_words": "1. die im Zusammenhang mit oder im Rahmen von Anträgen bei Stützungsregelungen im Sinne des Anhangs I der Verordnung (EU) Nr. 1307/2013 einschließlich auf Zuweisung von Zahlungsansprüchen sowie im Rahmen von Anträgen nach Artikel 46 oder 47 der Verordnung (EU) Nr. 1308/2013 mitgeteilt werden,",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewdsn38",
+ "proof_ids": []
+}

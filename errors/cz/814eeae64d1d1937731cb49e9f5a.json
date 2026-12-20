@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "814eeae64d1d1937731cb49e9f5a",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "ul/1948/1178",
+ "act_title": "Rozhodnutí presidenta republiky o amnestii v oboru občanského trestního soudnictví.",
+ "provision": "ul/1948/1178#art:ii",
+ "quoted_words": "byly spáchány přede dnem tohoto rozhodnutí, nebylo zaváděno, a bylo-li zavedeno, aby bylo zastaveno, stanoví-li zákon na čin, o nějž jde, jako hlavní trest trest peněžitý nebo trest na svobodě nepřevyšující jeden rok.",
+ "reason": "'trest trest': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1948/1178",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e1285d7",
+ "proof_ids": []
+}

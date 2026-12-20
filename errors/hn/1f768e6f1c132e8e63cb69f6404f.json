@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f768e6f1c132e8e63cb69f6404f",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2009/195-2009",
+ "act_title": "Ley sobre Actividades Nucleares y Seguridad Radiológica",
+ "provision": "acts/decreto/2009/195-2009#art:9",
+ "quoted_words": "obligación será asumida por la Secretaría de de Estado en los Despachos de Recursos Naturales y",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://amhon.hn/documentos/leyes/Compendio_Leyes_Ambientales.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rcdh150",
+ "proof_ids": []
+}

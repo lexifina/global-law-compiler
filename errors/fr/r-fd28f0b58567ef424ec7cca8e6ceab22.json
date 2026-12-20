@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fd28f0b58567ef424ec7cca8e6ceab22",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/38253_PLU_20240131",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Les Deux Alpes",
+ "provision": "acts/reglement/2024/38253_PLU_20240131#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38253/a0c2024b5cd49871c85077c438c01799/38253_reglement_20240131.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyx1f39",
+ "proof_ids": []
+}

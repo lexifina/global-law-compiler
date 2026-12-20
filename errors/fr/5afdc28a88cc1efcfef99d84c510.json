@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5afdc28a88cc1efcfef99d84c510",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "codes/code-electoral",
+ "act_title": "Code électoral",
+ "provision": "codes/code-electoral#art:r213",
+ "quoted_words": "3° Motif de la dernière inscription (démarche volontaire ou inscription d'office en tant que jeune majeur ou au titre du II de l'article 218-2 de la loi organique du 19 mars 1999 ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00nk1y519",
+ "proof_ids": []
+}

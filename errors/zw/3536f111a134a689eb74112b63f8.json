@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3536f111a134a689eb74112b63f8",
+ "country": "zw",
+ "kind": "Numbers and dates",
+ "act": "subsidiary/2025/204-collective-bargaining-agreement-agricultural-industry-kapent",
+ "act_title": "Collective Bargaining Agreement Agricultural Industry Kapenta",
+ "provision": "subsidiary/2025/204-collective-bargaining-agreement-agricultural-industry-kapent#text",
+ "quoted_words": "Signed at Harare this Friday 26th September, 2024.",
+ "reason": "'Friday 26th September, 2024': 2024-09-26 is not a Friday",
+ "official_url": "https://www.veritaszim.net/node/7778",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:028x84z5d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2513ca7cff9aa1ba",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

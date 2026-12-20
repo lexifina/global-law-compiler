@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e68021b79c3fee3783cb9278c2f7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r162-1",
+ "quoted_words": "9° L'exploitation d'installations soumises à autorisation en vertu de la directive 84/360/CEE du Conseil du 28 juin 1984 relative à la lutte contre la pollution atmosphérique en provenance des installations industrielles pour ce qui concerne le rejet dans l'air d'une quelconque des substances pollua",
+ "reason": "cites directive 84/360/CEE, which is repealed since 2007-10-29 (replaced by CELEX 32008L0001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n60wa60",
+ "proof_ids": []
+}

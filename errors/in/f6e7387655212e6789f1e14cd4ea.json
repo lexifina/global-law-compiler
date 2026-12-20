@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f6e7387655212e6789f1e14cd4ea",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2019/05/30",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2019/05/30#jharkhand:388",
+ "quoted_words": "Ranchi, Monday, 14th May, 2019",
+ "reason": "'Monday, 14th May, 2019': 2019-05-14 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:01729kt3d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_647542e698f92621",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

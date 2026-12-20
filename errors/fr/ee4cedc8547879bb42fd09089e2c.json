@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ee4cedc8547879bb42fd09089e2c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/11/arrete-2024-11-21-655280",
+ "act_title": "Arrêté du 21 novembre 2024 autorisant au titre de l'année 2025 l'ouverture du concours externe et du concours interne pour le recrutement de directeurs des services pénitentiaires",
+ "provision": "2024/11/arrete-2024-11-21-655280#text",
+ "quoted_words": "Les résultats de ces épreuves d'admission pourront être consultés sur le site internet du ministère de la justice à l'adresse suivante : www.lajusticerecrute.fr, rubrique « recrutement », à partir du jeudi 4 juillet 2025.",
+ "reason": "'jeudi 4 juillet 2025': 2025-07-04 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m53r64f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b1d758b6d9e0140f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:48c92bd42730376c264ea9c38ecc3c8a",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1977/49-قانون-ايجار-وبيع-الاماكن",
+ "act_title": "قانون ايجار وبيع الاماكن",
+ "provision": "قوانين/1977/49-قانون-ايجار-وبيع-الاماكن#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gtgx91a",
+ "proof_ids": []
+}

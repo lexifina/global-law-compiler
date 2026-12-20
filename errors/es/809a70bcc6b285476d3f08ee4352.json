@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "809a70bcc6b285476d3f08ee4352",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1987/BOE-A-1987-20232",
+ "act_title": "Real Decreto 1044/1987, de 31 de julio, por el que se regula la elaboración de zumos de uva en armonización con la normativa comunitaria.",
+ "provision": "estatal/real-decreto/1987/BOE-A-1987-20232#art:1",
+ "quoted_words": "a) A partir de uva fresca o de mosto de uva, definidos en los puntos 1 y 2, respectivamente, del anexo I del Reglamento (CEE) 822/87.",
+ "reason": "cites Reglamento (CEE) 822/87, which is repealed since 2000-07-31 (replaced by CELEX 31999R1493)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-20232",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnfw6ba",
+ "proof_ids": []
+}

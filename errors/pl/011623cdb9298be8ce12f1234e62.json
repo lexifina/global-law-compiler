@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "011623cdb9298be8ce12f1234e62",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/1997/724",
+ "act_title": "Ustawa z dnia 21 sierpnia 1997 r. o ochronie zwierząt.",
+ "provision": "ustawa/1997/724#art:12g",
+ "quoted_words": "2. Urzędowy lekarz weterynarii po przeprowadzeniu kontroli, o której mowa w art. 5 rozporządzenia (WE) nr 854/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. ustanawiającego szczególne przepisy dotyczące organizacji urzędowych kontroli w odniesieniu do produktów pochodzenia zwierzęce",
+ "reason": "cites rozporządzenia (WE) nr 854/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1997/724",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk5gdc9",
+ "proof_ids": []
+}

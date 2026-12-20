@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "345994d4a9ff1074bdb4707ed2b5",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2019/55830",
+ "act_title": "Subsidieregeling sanering varkenshouderijen",
+ "provision": "ministeriele-regeling/2019/55830#art:1",
+ "quoted_words": "– varkenshouderij: een landbouwonderneming voor het houden van varkens die voldoet aan de in bijlage I bij Verordening (EU) nr. 702/2014 vastgestelde criteria;",
+ "reason": "cites Verordening (EU) nr. 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://wetten.overheid.nl/BWBR0042634",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwxacb8",
+ "proof_ids": []
+}

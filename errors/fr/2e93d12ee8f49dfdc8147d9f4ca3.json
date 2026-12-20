@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2e93d12ee8f49dfdc8147d9f4ca3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2005/12/arrete-2005-12-21-634100",
+ "act_title": "Arrêté du 21 décembre 2005 autorisant l'ouverture d'un concours pour le recrutement au titre de l'année 2006 d'élèves ingénieurs des travaux publics de l'Etat (service de l'équipement) (femmes et hommes)",
+ "provision": "2005/12/arrete-2005-12-21-634100#text",
+ "quoted_words": "agné des pièces requises devra être confié directement aux services postaux en temps utile pour que l'enveloppe d'expédition puisse être oblitérée le vendredi 7 janvier 2006 au plus tard (le cachet de la poste faisant foi) et libellée à l'adresse du ministère des transports, de l'équipement, du tour",
+ "reason": "'vendredi 7 janvier 2006': 2006-01-07 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4sk039",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e3d5fef3dfe488cd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2658c0f8a252aaba18036f2af6e9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/2592",
+ "act_title": "Norme d'attuazione dello Statuto speciale per il Trentino-Alto Adige, in materia di credito e risparmio.",
+ "provision": "normativa/dpr/1952/2592#art:1",
+ "quoted_words": "Resta ferma la competenza degli organi dello Stato e della Banca d'Italia per tutto quanto riguarda la (disciplina della raccolta del risparmio e dell'esercizio del credito.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5ve25c",
+ "proof_ids": []
+}

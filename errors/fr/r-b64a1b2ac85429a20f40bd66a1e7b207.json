@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b64a1b2ac85429a20f40bd66a1e7b207",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25186_PLU_20260403",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cussey-sur-l'Ognon",
+ "provision": "acts/reglement/2026/25186_PLU_20260403#chap:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25186/3f0ed04258081879203d8156975952c2/25186_reglement_20260403.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aazr382",
+ "proof_ids": []
+}

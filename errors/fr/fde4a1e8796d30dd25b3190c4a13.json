@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fde4a1e8796d30dd25b3190c4a13",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1948/decret-48-807",
+ "act_title": "Décret n°48-807 du 16 avril 1948 TENDANT A COORDONNER LE REGIME DE L'ORDONNANCE DU 2 FEVRIER 1945 AVEC LES REGIMES DE RETRAITES INSTITUES PAR LES LOIS DES 14 AVRIL 1924, 29 JUIN 1927 ET 21 MARS 1928",
+ "provision": "textes/decret/1948/decret-48-807#art:2",
+ "quoted_words": "reçoivent à l'âge de soixante-cinq ans (ou de soixante ans s'ils sont reconnus inaptes au travail dans les conditions fixées au paragraphe 2 de l'article 2 de l'ordonnance du 2 février 1945 l'allocation et les avantages complémentaires prévus à l'article 13 de l'ordonnance du 2 février 1945 modifiée",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2fw1e5",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ac99382d3cb320f123e432ee2c0d5e74",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/ley/2010",
+ "act_title": "",
+ "provision": "acts/ley/2010#scjn:75215",
+ "quoted_words": "jueves 17 de marzo de 2004",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kmjk851",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_4942db9db9d24bcd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

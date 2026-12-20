@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9fc70e4f4bcd3058ec055b0de71",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-04-10-634345",
+ "act_title": "Arrêté du 10 avril 2003 relatif à l'information sur la consommation de carburant et les émissions de dioxyde de carbone des voitures particulières neuves.",
+ "provision": "textes/arrete/2003/arrete-2003-04-10-634345#art:3",
+ "quoted_words": "i est annexée à la fiche de réception CE du type de véhicule et sur le certificat de conformité communautaire établi conformément à l'annexe IX de la directive 70/156/CEE, qui est délivré par le constructeur à tout véhicule conforme à un type, variante et version déterminés.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nh4kg2a",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ed792ebf2ad92b12f6c27470a8fc",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2017/2017-039-pr-mi-modalites-de-lorganisation-des-elections-regiona",
+ "act_title": "Décret n° 2017-039/PR/MI fixant les modalités de l’organisation des Elections Régionales et Communales du 24 Février et le 17 mars 2017.",
+ "provision": "decrets/2017/2017-039-pr-mi-modalites-de-lorganisation-des-elections-regiona#art:8",
+ "quoted_words": "La campagne en vue de la consultation s’ouvre à partir du Samedi 08 Février 2017 à zéro heure. Elle prend fin le Mercredi 22 Février 2017 à minuit.",
+ "reason": "'Samedi 08 Février 2017': 2017-02-08 is not a Samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n2017-039-pr-mi-fixant-les-modalites-de-lorganisation-des-elections-regionales-et-communales-du-24-fevrier-et-le-17-mars-2017/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00fa27z52",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b4eaf0a05e6c7362",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

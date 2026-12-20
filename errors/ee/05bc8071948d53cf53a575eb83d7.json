@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05bc8071948d53cf53a575eb83d7",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:7",
+ "quoted_words": "(2) Ekspordi all käsitatakse käesolevas seaduses loomade ja loomsete saaduste vedu Euroopa Liidust ühendusevälisesse riiki EÜ Nõukogu määruse 2913/92/EMÜ artikli 161 tähenduses.",
+ "reason": "cites määruse 2913/92/EMÜ, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsgzd1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e229a290de8f63c489fed2449e16",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2016/sv161-42394",
+ "act_title": "Правилник за мерки за сузбивање и искоренување на авијарна инфлуенца",
+ "provision": "pravilnik/2016/sv161-42394#art:21",
+ "quoted_words": "(1) Агенцијата, врз основа на проценка на ризик може да одобри исклучоци од примена на мерките од одредбите во членовите 16, 17 и 18 од овој правилник и во временки рок утврден во член 19 од од овој правилник во случај на потврда на ВПАИ во инкубаторска станица.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=42394",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k2cpd27",
+ "proof_ids": []
+}

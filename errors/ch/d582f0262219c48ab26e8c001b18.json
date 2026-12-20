@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d582f0262219c48ab26e8c001b18",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "30-4415",
+ "act_title": "Reglement zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition",
+ "provision": "30-4415#art:5",
+ "quoted_words": "1 Die Rechtspflege richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://rechtsbuch.ur.ch/app/de/texts_of_law/30.4415",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ba52q2b",
+ "proof_ids": []
+}

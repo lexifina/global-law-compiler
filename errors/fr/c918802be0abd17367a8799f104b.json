@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c918802be0abd17367a8799f104b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-10-22-590827",
+ "act_title": "Arrêté du 22 octobre 2012 fixant les modalités de certification des entités mentionnées à l'article 27-2 du décret n° 2006-1279 du 19 octobre 2006 relatif à la sécurité des circulations ferroviaires et à l'interopérabilité du système ferroviaire",
+ "provision": "textes/arrete/2012/arrete-2012-10-22-590827#art:3",
+ "quoted_words": "Ils doivent respecter les conditions reprises à l'annexe 2 du règlement (UE) n° 445/2011.",
+ "reason": "cites règlement (UE) n° 445/2011, which is repealed since 2020-10-30 (replaced by CELEX 32019R0779)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfhrm9e",
+ "proof_ids": []
+}

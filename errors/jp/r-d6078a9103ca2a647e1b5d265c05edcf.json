@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d6078a9103ca2a647e1b5d265c05edcf",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1966/law-1966-c2607-015750-64385761",
+ "act_title": "職員団体のための職員の行為の制限の特例に関する条例",
+ "provision": "acts/ordinance/1966/law-1966-c2607-015750-64385761#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-015750-64385761&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d0d545d",
+ "proof_ids": []
+}

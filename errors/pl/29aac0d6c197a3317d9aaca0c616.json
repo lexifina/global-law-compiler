@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29aac0d6c197a3317d9aaca0c616",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2023/260",
+ "act_title": "Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 30 stycznia 2023 r. w sprawie udzielania przez Polską Agencję Rozwoju Przedsiębiorczości pomocy finansowej w ramach Krajowego Planu Odbudowy i Zwiększania Odporności na przedsięwzięcia związane z pracą zdalną",
+ "provision": "rozporzadzenie/2023/260#par:7",
+ "quoted_words": "3. Pomoc de minimis nie może być udzielona w przypadkach wskazanych w art. 1 ust. 1 rozporządzenia Komisji (UE) nr 1407/2013.",
+ "reason": "cites rozporządzenia Komisji (UE) nr 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2023/260",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xmaspef",
+ "proof_ids": []
+}

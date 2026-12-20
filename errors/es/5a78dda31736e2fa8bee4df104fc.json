@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a78dda31736e2fa8bee4df104fc",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1997-008",
+ "act_title": "Ley 8/1997, de 26 de junio, de Ordenación Sanitaria de Euskadi.",
+ "provision": "ley-1997-008#art:39",
+ "quoted_words": "de la Comunidad Autónoma podrán ejercer la potestad sancionadora en relación con las infracciones previstas en esta ley hasta el límite de 2.500.000 pesetas de multa, siempre que dichas infracciones afecten a las áreas de responsabilidad mínima sobre las que ostentan competencias de control sanitar",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2024-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-415",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hg7qr66",
+ "proof_ids": []
+}

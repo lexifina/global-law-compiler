@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cd98466c2ae0c00eb870078babec",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/05/arrete-2020-05-27-936967",
+ "act_title": "Arrêté du 27 mai 2020 autorisant au titre de l'année 2020 l'ouverture de deux concours (externe et interne) pour le recrutement de techniciens supérieurs principaux de l'économie et de l'industrie",
+ "provision": "2020/05/arrete-2020-05-27-936967#text",
+ "quoted_words": "foi) des dossiers d'inscription au secteur « Organisation des concours » du secrétariat général des ministères économiques et financiers est fixée au jeudi 15 juillet 2020 jusqu'à 18 heures (heure de métropole), délai de rigueur.\n\nLes candidats peuvent s'incrire :\n\n- soit par voie de téléprocédure :",
+ "reason": "'jeudi 15 juillet 2020': 2020-07-15 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mwmtpbe",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e57bbb8a83b942dc",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

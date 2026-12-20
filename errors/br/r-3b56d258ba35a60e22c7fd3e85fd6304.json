@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3b56d258ba35a60e22c7fd3e85fd6304",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2007/30655",
+ "act_title": "DECRETO Nº 30.655, DE 31 DE JULHO DE 2007.",
+ "provision": "acts/decreto/2007/30655#pre",
+ "quoted_words": "na na",
+ "reason": "same token",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=37575&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008bp45b9",
+ "proof_ids": []
+}

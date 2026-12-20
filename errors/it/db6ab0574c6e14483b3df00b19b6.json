@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db6ab0574c6e14483b3df00b19b6",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1949/1142",
+ "act_title": "Approvazione del Regolamento per la formazione del nuovo catasto edilizio urbano.",
+ "provision": "normativa/dpr/1949/1142#art:71",
+ "quoted_words": "Tutti gli interessati direttamente o a mezzo di di procuratori od incaricati, entro il termine stabilito per la pubblicazione, hanno facolta' di presentare reclami alla, Commissione censuaria comunale sulla intestazione e sulla misura della consistenza delle rispettive unita' immobiliari, nonche' su",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjgmvae",
+ "proof_ids": []
+}

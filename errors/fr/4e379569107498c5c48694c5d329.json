@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4e379569107498c5c48694c5d329",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2005/03/arrete-2005-03-08-805982",
+ "act_title": "Arrêté du 8 mars 2005 fixant les dates du calendrier d'inscription et des épreuves du diplôme préparatoire aux études comptables et financières (DPECF), du diplôme d'études comptables et financières (DECF) et du diplôme d'études supérieures comptables et financières (DESCF) de la session 2005",
+ "provision": "2005/03/arrete-2005-03-08-805982#text",
+ "quoted_words": "- mardi 25 juillet 2005 pour le DPECF et le DECF ;",
+ "reason": "'mardi 25 juillet 2005': 2005-07-25 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kefnja1",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_1d03b6ff242fe9ed",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

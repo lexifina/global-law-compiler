@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9bc32e4d8fa6636ff42c07e29aa0",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1983/22",
+ "act_title": "احكام الايجارات",
+ "provision": "القوانين/1983/22#art:17",
+ "quoted_words": "50% (خمسون بالمئة في السنة الاولى التي تبدأ بتاريخ العمل بهذا القانون او من تاريخ احالته على التقاعد بعد صدور هذا القانون.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244468&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h5ayx20",
+ "proof_ids": []
+}

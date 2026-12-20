@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b01950256a684a4c6523d80385d158cd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/39362_PLU_20260416",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montmorot",
+ "provision": "acts/reglement/2026/39362_PLU_20260416#doc:2/chap:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_39362/64fe408f4fe60158340f745f831e1d0e/39362_reglement_20260416.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6atm5c",
+ "proof_ids": []
+}

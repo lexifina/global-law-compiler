@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d95d5f03658c867fdfbb6644da3c",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/leis/1843/lei-317-de-1843",
+ "act_title": "FIXANDO A DESPEZA E ORÇANDO A RECEITA PARA OS EXERCÍCIOS DE 1843 - 1844 E 1844 - 1845 (Lei nº 317, de 21/10/1843)",
+ "provision": "federal/leis/1843/lei-317-de-1843#art:52",
+ "quoted_words": "stade Imperial Manda executar o Decreto da da Assembléa Geral Legislativa, que Houve por bem sanccionar, or",
+ "reason": "\"Decreto da da Assembléa\"",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1843-10-21;317",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "national",
+ "language": "pt",
+ "provision_key": "p:009xqz735",
+ "proof_ids": []
+}

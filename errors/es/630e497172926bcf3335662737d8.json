@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "630e497172926bcf3335662737d8",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2000/BOE-A-2000-24019",
+ "act_title": "Real Decreto 1955/2000, de 1 de diciembre, por el que se regulan las actividades de transporte, distribución, comercialización, suministro y procedimientos de autorización de instalaciones de energía eléctrica.",
+ "provision": "estatal/real-decreto/2000/BOE-A-2000-24019#dtprimera",
+ "quoted_words": "A los efectos previstos en los los artículos 112 y 120.3 del presente Real Decreto, no resultará de aplicación lo relativo a la planificación de las instalaciones de la red de transporte, en tanto no resulte aprobada por primera vez la planificación de dichas instalaciones según el procedimiento pre",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-24019",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpsa5ac",
+ "proof_ids": []
+}

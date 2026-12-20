@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b052e6c4cbee628b0afc88f8628d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-aviation-civile",
+ "act_title": "Code de l'aviation civile",
+ "provision": "codes/code-de-l-aviation-civile#art:l360-2",
+ "quoted_words": "s droits de vote fixés par un décret en Conseil d'Etat, soit, par suite d'une telle évolution, d'un changement dans son contrôle effectif, au sens du règlement (CEE) n° 2407/92 du Conseil, du 23 juillet 1992, concernant les licences des transporteurs aériens, annexé au présent code, il en informe le",
+ "reason": "cites règlement (CEE) n° 2407/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mhcexa7",
+ "proof_ids": []
+}

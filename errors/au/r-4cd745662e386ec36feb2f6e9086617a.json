@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4cd745662e386ec36feb2f6e9086617a",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/notifiable/2026/F2026N00829",
+ "act_title": "Notice of Rulings 11 November 2026",
+ "provision": "acts/notifiable/2026/F2026N00829#text",
+ "quoted_words": "for for",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2026N00829',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00364g37c",
+ "proof_ids": []
+}

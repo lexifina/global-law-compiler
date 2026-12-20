@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "869f83fd02bf495a17af7db4b596",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "São Paulo Decreto 56.423/2015",
+ "act_title": "São Paulo Decreto 56.423/2015",
+ "provision": "art. 2",
+ "quoted_words": "a ementa do do Decreto nº 56.293",
+ "reason": "doubled 'do'",
+ "official_url": "https://legislacao.prefeitura.sp.gov.br",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "city",
+ "language": "pt",
+ "provision_key": "p:00948wzd2",
+ "proof_ids": []
+}

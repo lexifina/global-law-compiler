@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:64874fe340df3ccfcbce25a0e4f9ef84",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/022020",
+ "act_title": "DECRETO022020",
+ "provision": "acts/decreto/2020/022020#art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6ff9101e-c060-436a-bb9e-6c6b69ca4982/resource/3d5de128-363e-4b70-8798-f713d1be0756/download/cigadados_publicacoes_2020_03_19.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006xt4x2e",
+ "proof_ids": []
+}

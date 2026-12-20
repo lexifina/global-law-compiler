@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44e8a27bc7ce09cfaf4b6bb245a0",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2010/155",
+ "act_title": "LEI COMPLEMENTAR Nº 155, DE 26 DE MARÇO DE 2010.",
+ "provision": "acts/lei-complementar/2010/155#art:8",
+ "quoted_words": "e) servidor com mais de 35 (trinta) anos: classe V, símbolo de nível ‘GC-5’. (Acrescido pelo art. 14 da Lei Complementar nº 498, de 1º de julho de 2022.)",
+ "reason": "'35 (trinta)': the words say 30, the figures 35",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=353&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008bfyy10",
+ "proof_ids": []
+}

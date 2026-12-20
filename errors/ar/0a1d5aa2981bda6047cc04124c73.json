@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0a1d5aa2981bda6047cc04124c73",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r76610",
+ "act_title": "Resolución 4076 -E ENACOM/17 (noviembre)",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r76610#text",
+ "quoted_words": "solicitó la baja de de la línea, la cual pese a no utilizarse desde el 1 de enero de 2013, continuó emitiendo",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res4076%20%28noviembre%29.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027cw87d",
+ "proof_ids": []
+}

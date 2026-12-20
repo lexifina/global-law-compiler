@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2da87cf851c285013fa1aba82c92",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1997/622",
+ "act_title": "الموازنة العامة والموازنات الملحقة لعام 1997",
+ "provision": "القوانين/1997/622#art:35",
+ "quoted_words": "عدل نص المقطع الرابع من البند (2) من ثانيا من المادة الاولى من القانون رقم 24/82 تاريخ 3/8/1982 وتعديلاته احكام تتناول براءة الذمة التي يصدرها الصندوق الوطني للضمان الاجتماعي والمهل ومنح عفو عن المخالفات المنصوص عنها في قانون الضمان الاجتماعي) بحيث يصبح كما يأتي:",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=167689&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01gwyr60a",
+ "proof_ids": []
+}

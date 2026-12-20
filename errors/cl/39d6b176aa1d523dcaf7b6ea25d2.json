@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39d6b176aa1d523dcaf7b6ea25d2",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "ley-18902",
+ "act_title": "Ley 18.902 que crea la Superintendencia de Servicios Sanitarios",
+ "provision": "ley-18902#art:16",
+ "quoted_words": "Si la multa no fuere procedente y, no obstante, hubiere hubiere sido enterada en arcas fiscales, la Superintendencia o el juzgado respectivo, según corresponda, deberá ordenar se devuelva debidamente reajustada en la forma que señalan los artículos 57 y 58 del Código Tributario.",
+ "reason": "'hubiere hubiere': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=30274",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bmgbx78",
+ "proof_ids": []
+}

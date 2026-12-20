@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea475ba4eaf07641238fc7fd9220",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1107",
+ "act_title": "Norme sul trattamento economico e normativo del lavoratori dipendenti dalle imprese degli estratti alimentari, dadi per brodo e prodotti affini.",
+ "provision": "normativa/dpr/1960/1107#ccnl-del:18/aprile:1958/industria-degli-estratti-alimentari-parte:i/art:34",
+ "quoted_words": "L'operaio che entro tre giorni dal rilascio (del certificato di guarigione non si rappresenti al lavoro sara' considerato dimissionario.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8gt863",
+ "proof_ids": []
+}

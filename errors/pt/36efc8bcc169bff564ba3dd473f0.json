@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "36efc8bcc169bff564ba3dd473f0",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/decreto-lei/2003/72-h",
+ "act_title": "Decreto-Lei n.º 72-H/2003",
+ "provision": "legislacao/decreto-lei/2003/72-h#art:14",
+ "quoted_words": "b) Até 31 de Junho de 2004, no caso de produtos fitofarmacêuticos que contenham flumioxazina e outra substância activa incluída, até 1 de Janeiro de 2003, no anexo I do Decreto-Lei n.º 94/98, de 15 de Abril.",
+ "reason": "'31 de Junho de 2004': no such date",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-h-2003-315879",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z2vz486",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_675cc43cc1b424c7",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar",
+  "pf-f4759f7dd271#date_2004_6_31"
+ ]
+}

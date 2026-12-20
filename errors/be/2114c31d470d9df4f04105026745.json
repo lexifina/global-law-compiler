@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2114c31d470d9df4f04105026745",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "ordonnance/brussels-capital/2023/2023048731",
+ "act_title": "22 DECEMBRE 2023. - Ordonnance contenant le Budget des Voies et Moyens de la Région de Bruxelles-Capitale pour l'année budgétaire 2024",
+ "provision": "ordonnance/brussels-capital/2023/2023048731#art:14",
+ "quoted_words": "Sont affectées au fonds budgétaire BFB 14 les recettes liées aux solutions de relogement temporaire des locataires dont le logement a été interdit à la location, tels que les logements de transit régionaux sur l'AB 02.300.06.06.1612).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/ordonnance/2023/12/22/2023048731/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00438hpc4",
+ "proof_ids": []
+}

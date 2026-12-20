@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42456b4df95a33e878383be59c2d",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/sv064-31897",
+ "act_title": "Правилник за запишување на инфраструктурните објекти",
+ "provision": "pravilnik/2014/sv064-31897#art:17",
+ "quoted_words": "равилник се утврди соодветност на податоците во смисол на член 175 став (3), односно подобност на правните основи за запишување во смисол на член 176 од од Законот, стручното лице од геодетска насока за техничките податоци содржани во геодетскиот елаборат, во електронска форма изготвува стручен наод",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=31897",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1vsscf",
+ "proof_ids": []
+}

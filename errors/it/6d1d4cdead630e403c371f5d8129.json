@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d1d4cdead630e403c371f5d8129",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/2716",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' di Ramella Guido fu Giuseppe, in comune di Veiano (Viterbo).",
+ "provision": "normativa/dpr/1952/2716#art:1",
+ "quoted_words": "one della Maremma tosco-laziale e del territorio del Fucino, nei confronti di Ramella Guido fu Giuseppe, per i terreni ricadenti nel comune di Veiano (provincia di Viterbo, della superficie di ettari 34.47.53.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8x3r20",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf226244dde9efb03895485d53d9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1979/3",
+ "act_title": "الدفاع الوطني",
+ "provision": "القوانين/1979/3#art:71",
+ "quoted_words": "تحدد, بمرسوم يتخذ في مجلس الوزراء بعد استطلاع رأي مجلس شورى الدولة, الاوضاع الصحية للعسكريين (طرق المعالجة وتشكيل اللجان الصحية ومهامها.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=243920&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h4z7zd1",
+ "proof_ids": []
+}

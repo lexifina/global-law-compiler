@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "690b57ec8ed5923ea15e3b069e9e",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "decretos-ejecutivos/2008/34282",
+ "act_title": "Decreto Ejecutivo 34282",
+ "provision": "decretos-ejecutivos/2008/34282#art:6",
+ "quoted_words": "Artículo 6º—De los recursos que corresponden a la Municipalidad de Puntarenas conforme al artículo 5 de la Ley número 5469, el veinticinco por ciento será destinado por la Municipalidad de Puntarenas para el mantenimiento de las instalacion",
+ "reason": "cites artículo 5 de la Ley número 5469, which Ley de Traspaso de la Isla San Lucas a Municipalidad de Puntarenas holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=62404&param2=71237&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ddd4x7a",
+ "proof_ids": []
+}

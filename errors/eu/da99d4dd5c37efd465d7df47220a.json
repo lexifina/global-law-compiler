@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da99d4dd5c37efd465d7df47220a",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32013R1233.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32013R1233.md#text",
+ "quoted_words": "Article 13(1) of Regulation (EC) No 1967/2006 shall not apply, in territorial waters of Spain adjacent to the coast of the the Autonomous Community of the Balearic Islands, to fishing for Transparent and Ferrer's gobies (Aphia minuta and Pseudaphia ferreri) and lowbody picarel (Spicara smaris) by bo",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1233",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

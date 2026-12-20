@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93017bac8459aa93b7c98c409c11",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1999/236",
+ "act_title": "",
+ "provision": "legislacao/decreto-lei/1999/236#art:250",
+ "quoted_words": "2 - O ingresso nestes quadros faz-se ainda no posto de alferes, após frequência, com aproveitamento, de estágio técnico-militar adequado, de entre militares da Força Aé habilitados com bacharelato ou ou equivalente, admitidos por concurso.",
+ "reason": "'ou ou': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

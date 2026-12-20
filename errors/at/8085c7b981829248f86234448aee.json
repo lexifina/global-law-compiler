@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8085c7b981829248f86234448aee",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/1978/bsvg",
+ "act_title": "",
+ "provision": "bundesgesetze/1978/bsvg#par:217",
+ "quoted_words": "hörden des Bundes Beginn und Ende einer Pflichtversicherung als GesellschafterIn nach § 2 Abs. 1 Z 1a unter Angabe des Namens Familienname und Vorname), der Anschrift und der Versicherungsnummer der versicherten Person mitzuteilen.\n\n(2c) Die „Agrarmarkt-Austria“ (AMA) nach dem AMA-Gesetz 1992, BGBl.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jftd3c",
+ "proof_ids": []
+}

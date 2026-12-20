@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4b80ef757723bd77dc09e8870c34",
+ "country": "fi",
+ "kind": "Numbers and dates",
+ "act": "saadoskokoelma/2008/0xxx/110",
+ "act_title": "110/2008 Valtioneuvoston asetus luonnonhaittakorvausten ja maatalouden ympäristötuen hakemisesta vuonna 2008",
+ "provision": "saadoskokoelma/2008/0xxx/110#par:2",
+ "quoted_words": "esta annetun valtioneuvoston asetuksen nojalla tehty erityistukisopimus alkuperäiskasvien viljelystä, jonka voimassaolo päättyy sopimuksen mukaisesti 31 päivänä huhtikuuta 2008 tai 30 päivänä syyskuuta 2008. Luonnonhaittakorvauksesta, maatalouden ympäristötuesta sekä eräistä muista ympäristön ja maa",
+ "reason": "'31 päivänä huhtikuuta 2008': no such date",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fi",
+ "provision_key": "p:00je2emb2",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-c8c3b6cae5a0#date_2008_4_31"
+ ]
+}

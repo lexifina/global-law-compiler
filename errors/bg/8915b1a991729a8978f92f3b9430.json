@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8915b1a991729a8978f92f3b9430",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2026/dv077-245514",
+ "act_title": "Наредба № Н-7 от 19 август 2026 г. за информационните системи за планиране и управление на обществения транспорт",
+ "provision": "naredba/2026/dv077-245514#ann:1",
+ "quoted_words": "48. Националната система за единен превозен документ, валидационният модул, базата данни на на валидационните профили, интерфейсите за издаване и проверка и инфраструктурата за ключове са системи с висока степен на критичност за обществения транспорт по чл. 40 и чл. 41 от наредбата.",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=245514",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005dyf05f",
+ "proof_ids": []
+}

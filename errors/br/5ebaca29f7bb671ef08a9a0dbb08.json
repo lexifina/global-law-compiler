@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ebaca29f7bb671ef08a9a0dbb08",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/055",
+ "act_title": "DECRETO Nº 055/2017",
+ "provision": "acts/decreto/2017/055#art:11",
+ "quoted_words": "Art. 11. A Junta Disciplinar Desportiva é composta de 06 (cinco) membros: sendo Presidente, Vice Presidente, secretário, e 03 (três) membros titulares, todos indicados pela Comissão Municipal de Esportes - C.M.E.",
+ "reason": "'06 (cinco)': the words say 5, the figures 6",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9384df30-6d66-4f16-8040-1585c5c3302b/resource/a4344aa8-94e4-47d5-bbcd-91a228fbb96a/download/cigadados_publicacoes_2017_08_29.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009kp497d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2f828b442f392d3213a7b82737a",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1998/37-investor-compensation-act-1998",
+ "act_title": "Investor Compensation Act, 1998",
+ "provision": "acts/1998/37-investor-compensation-act-1998#sec:2",
+ "quoted_words": "(iv) a financial institution as defined in Article 1(6) of Council Directive No. 89/646/EEC of 15 December 1989(2) (2)O.J. No. L386, 30.12.1989.",
+ "reason": "cites Directive No. 89/646/EEC, which is repealed since 2000-06-14 (replaced by CELEX 32000L0012)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1998/act/37/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtmv412",
+ "proof_ids": []
+}

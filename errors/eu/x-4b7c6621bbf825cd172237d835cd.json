@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:4b7c6621bbf825cd172237d835cd",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2013/153",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) No 153/2013",
+ "provision": "regulation/2013/153#art:6",
+ "quoted_words": "(EC) No 648/2012",
+ "reason": "648/2012: 265/265 European mentions use EU, consistent with 2012 numbering. Held title: Regulation (EU) No 648/2012 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0153",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3m489e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ccd7ff93dad3e2b82b7436ce35f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1950/221",
+ "act_title": "Approvazione del regolamento per la esecuzione del decreto legislativo 13 settembre 1946, n. 233, sulla ricostituzione degli Ordini delle professioni sanitarie e per la disciplina dell'esercizio delle professioni stesse.",
+ "provision": "normativa/dpr/1950/221#regolamento-per-la-esecuzione-del:d/lgs:13/settembre:1946n-233/art:47",
+ "quoted_words": "Le disposizioni dei commi precedenti si osservano, in quanto applicabili, per i provvedimenti di radiazione dall'Albo o di sospensione dall'esercizio professionale, da adottarsi ai sensi dei (precedenti articoli 42 e 43.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cebj8a3",
+ "proof_ids": []
+}

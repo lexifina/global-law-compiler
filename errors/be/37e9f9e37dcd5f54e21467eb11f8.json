@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "37e9f9e37dcd5f54e21467eb11f8",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/mobilite-transports/2003/2003014162",
+ "act_title": "26 février 2003. - Arrêté royal octroyant une subvention à la Conférence européenne de l'Aviation civile pour l'année 2003.",
+ "provision": "arrete/mobilite-transports/2003/2003014162#art:3",
+ "quoted_words": "La subvention est versée au « Compte de l'OACI » (FR 76 - 30056-00015-00153702781-26) du Crédit Commercial de France, Agence de Neuilly Sablons 40, avenue Charles de Gaulle, 92200, Neuilly sur Seine, France).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2003014162.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004rg3j62",
+ "proof_ids": []
+}

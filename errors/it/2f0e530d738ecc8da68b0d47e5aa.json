@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f0e530d738ecc8da68b0d47e5aa",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2015/18",
+ "act_title": "Disposizioni di modifica a norme di carattere finanziario.",
+ "provision": "acts/legge-regionale/2015/18#art:7",
+ "quoted_words": "Modifica alla legge regionale 28 dicembre 2009, n. 62 (Disposizioni",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2016/03/26/16R00040/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm1ng69",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "67afe999bc81b8de06e7a9e15e2b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-06-26-634741",
+ "act_title": "Arrêté du 26 juin 2003 relatif à l'exploitation de services de transport aérien",
+ "provision": "textes/arrete/2003/arrete-2003-06-26-634741#art:3",
+ "quoted_words": "Sur les liaisons auxquelles le règlement (CEE) n° 2408/92 du 23 juillet 1992 susvisé ne s'applique pas, la société est autorisée à effectuer, dans le monde entier, des services aériens non réguliers de passagers, sous réserve des dispositions de l'article R. 330-8 du code de l'aviation civile et à l",
+ "reason": "cites règlement (CEE) n° 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knpz4b9",
+ "proof_ids": []
+}

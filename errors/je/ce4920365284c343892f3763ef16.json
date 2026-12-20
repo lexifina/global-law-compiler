@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce4920365284c343892f3763ef16",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "laws/2014/14-financial-services-ombudsman",
+ "act_title": "Financial Services Ombudsman (Jersey) Law 2014",
+ "provision": "laws/2014/14-financial-services-ombudsman#art:6",
+ "quoted_words": "(a) Regulation (EU) No. 524/2013 of the European Parliament and of the Council of 21 May 2013 on online dispute resolution for consumer disputes (OJ L 165/1, 18.6.2013);",
+ "reason": "cites Regulation (EU) No. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://www.jerseylaw.je/laws/current/l_14_2014",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01cvq7tce",
+ "proof_ids": []
+}

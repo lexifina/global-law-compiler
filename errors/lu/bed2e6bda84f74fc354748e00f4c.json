@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bed2e6bda84f74fc354748e00f4c",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2011/04/08/n2",
+ "act_title": "",
+ "provision": "loi/2011/04/08/n2#art:r121-1",
+ "quoted_words": "- 10) les chapitres II et III du règlement (CE) no 809/2004 de la Commission du 29 avril 2004 mettant en œuvre la directive 2003/71/CE du Parlement européen et du Conseil en ce qui concerne certaines informations contenues dans les prospectus, la structure des prospectus, l’inclusion d’informations",
+ "reason": "cites règlement (CE) no 809/2004, which is repealed since 2019-07-20 (replaced by CELEX 32019R0980)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j111sd5",
+ "proof_ids": []
+}

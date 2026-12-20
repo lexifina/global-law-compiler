@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23e22b068c15b3fb5c7e1f4b75f4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-37",
+ "quoted_words": "et 50 % du paiement national moyen par hectare. Ce montant est calculé en fonction des plafonds budgétaires prévus au paragraphe 4 de l'article 51 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 et du nombre de droits à paiement éligibles.\n\nIII. - Le paiement n",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7axg3c",
+ "proof_ids": []
+}

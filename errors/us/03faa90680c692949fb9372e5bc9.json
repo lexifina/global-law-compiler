@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "03faa90680c692949fb9372e5bc9",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "code/title-46",
+ "act_title": "Official Code of Georgia Annotated, Title 46. Public Utilities and Public Transportation",
+ "provision": "code/title-46#sec:46-3-113",
+ "quoted_words": "be presented to the election committee at its first meeting, which shall be held in the office of the Georgia Municipal Association at 11:00 A.M. on Monday, June 22, 1975.\n(c) At its first meeting, the election committee shall organize and shall elect a chairman and such other officers as may be de",
+ "reason": "'Monday, June 22, 1975': 1975-06-22 is not a Monday",
+ "official_url": "https://georgiacommons.org/code/title/46",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025539xc7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_6d7cd9817ac20827",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

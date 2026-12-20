@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b89ca6eda7122d9fe169401af638",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-06-29-797926",
+ "act_title": "Arrêté du 29 juin 2004 portant modalités d'application du règlement n° 1535/2003 concernant le régime d'aide dans le secteur des produits transformés pour le cas des pruneaux",
+ "provision": "textes/arrete/2004/arrete-2004-06-29-797926#art:1",
+ "quoted_words": "En application de l'article 22, paragraphe 2, du règlement (CE) n° 1535/2003, le délai de versement du paiement de la matière première, de l'organisation de producteur à ses membres et aux producteurs, est fixé à quinze jours ouvrables.",
+ "reason": "cites règlement (CE) n° 1535/2003, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mc6gz0b",
+ "proof_ids": []
+}

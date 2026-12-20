@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fdba6e20cad5e6ca0b99532fff87",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:i/art:31",
+ "quoted_words": "d) una indennita' pari al 50 per cento della retribuzione giornaliera (comprensiva) della indennita' di contingenza) se la, missione dura oltre le ore 12 e sino alle 24.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczgc49",
+ "proof_ids": []
+}

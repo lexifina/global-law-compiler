@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e899dd8b08777daf9ac4a2f06577",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:6",
+ "quoted_words": "e. vleesbereidingen vindt plaats met inachtneming van de ter zake bij of krachtens beschikking 2000/572/EG gestelde voorschriften;",
+ "reason": "cites beschikking 2000/572/EG, which is repealed since 2021-04-20 (replaced by CELEX 32020R2235)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6qf5",
+ "proof_ids": []
+}

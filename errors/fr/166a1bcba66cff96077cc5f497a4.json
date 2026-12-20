@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "166a1bcba66cff96077cc5f497a4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2019/decret-2019-525",
+ "act_title": "Décret n° 2019-525 du 27 mai 2019 relatif à la sécurité et à l'interopérabilité du système ferroviaire et modifiant ou abrogeant certaines dispositions réglementaires",
+ "provision": "textes/decret/2019/decret-2019-525#art:92",
+ "quoted_words": "Toute entité chargée de l'entretien entrant dans le champ d'application du règlement (UE) n° 445/2011 du 10 mai 2011 susvisé ou ses évolutions ultérieures doit être certifiée et disposer d'un certificat d'entretien (certificat ECE) délivré par un organisme accrédité ou par l'Etablissement public de",
+ "reason": "cites règlement (UE) n° 445/2011, which is repealed since 2020-10-30 (replaced by CELEX 32019R0779)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksa1p68",
+ "proof_ids": []
+}

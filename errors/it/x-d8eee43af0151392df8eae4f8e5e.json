@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:d8eee43af0151392df8eae4f8e5e",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2016/140",
+ "act_title": "Regolamento recante criteri e modalita' per favorire la progettazione e la produzione ecocompatibili di AEE, ai sensi dell'articolo 5, comma 1 del decreto legislativo 14 marzo 2014, n. 49, di attuazione della direttiva 2012/19/UE sui rifiuti di apparecchiature elettriche ed elettroniche (RAEE). (16G00150)",
+ "provision": "normativa/decreto/2016/140#art:1",
+ "quoted_words": "(CE) n. 813/2013",
+ "reason": "813/2013: 7/7 European mentions use EU, consistent with 2013 numbering. Held title: COMMISSION REGULATION (EU) No 813/2013. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf02k33",
+ "proof_ids": []
+}

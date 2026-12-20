@@ -1,0 +1,8 @@
+name = "proofspan"
+version = "0.1.0"
+defaultTargets = ["ProofSpan"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofSpan"
+roots = ["AppAbsent", "AppAdjacent", "AppDoubled", "AppDuplicate", "AppJump", "AppLists", "AppOmission", "AppOmitted", "Attacks8", "Audit", "Grid", "Juris.Certificate", "Juris.Checks", "Juris.Diff", "Juris.Finite", "Juris.Intervals", "Juris.Literal", "Juris.Parts", "Juris.Paths", "Juris.Reading", "Juris.Table", "Juris.Walk", "Queue"]

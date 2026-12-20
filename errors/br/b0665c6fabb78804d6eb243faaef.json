@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b0665c6fabb78804d6eb243faaef",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2019/2.717",
+ "act_title": "LEI Nº 2.717/2019",
+ "provision": "acts/lei/2019/2.717#art:1",
+ "quoted_words": "“Art. 5º A base de sustentação de qualquer antena transmissora deverá estar, no mínimo, a 50 (cento e cinquenta) metros de distância de qualquer imóvel residencial e/ou comercial de onde for instalada, observando o disposto do artigo anterior.",
+ "reason": "'50 (cento e cinquenta)': the words say 150, the figures 50",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6fba2be3-d161-49fd-b110-db910700b77c/resource/c0ec48d7-8764-488e-9d17-3331c3991eed/download/cigadados_publicacoes_2019_07_12.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0083jpg54",
+ "proof_ids": []
+}

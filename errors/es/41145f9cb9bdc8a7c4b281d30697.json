@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41145f9cb9bdc8a7c4b281d30697",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2022/BOE-A-2022-4973",
+ "act_title": "Real Decreto-ley 7/2022, de 29 de marzo, sobre requisitos para garantizar la seguridad de las redes y servicios de comunicaciones electrónicas de quinta generación.",
+ "provision": "estatal/real-decreto-ley/2022/BOE-A-2022-4973#art:1-11",
+ "quoted_words": "La información que los referidos sujetos proporcionen sobre sobre la gestión de riesgos tiene la consideración de confidencial, de forma que la misma no podrá ser utilizada para una finalidad distinta del cumplimiento de los objetivos y obligaciones establecidas en este real decreto-ley, en el Esque",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4973",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvwe842",
+ "proof_ids": []
+}

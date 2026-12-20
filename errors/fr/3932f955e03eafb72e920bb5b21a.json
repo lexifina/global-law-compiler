@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3932f955e03eafb72e920bb5b21a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2018/arrete-2018-10-15-091390",
+ "act_title": "Arrêté du 15 octobre 2018 relatif à l'imposition d'obligations de service public sur les services aériens réguliers entre Castres et Paris (Orly)",
+ "provision": "textes/arrete/2018/arrete-2018-10-15-091390#legiarti:46093423",
+ "quoted_words": "lus les jours fériés. Ces délestages peuvent être étendus à la veille ou au lendemain du jour férié lorsque celui-ci tombe en semaine et crée un pont (période d'un jour ouvrable comprise entre un jour férié et un jour de repos hebdomadaire ;\n\n-avec un préavis minimum d'un mois, le transporteur peut",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gw012fb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e2c550f3a46f85465ce0954ac4d",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1992-001",
+ "act_title": "Ley 1/1992, de 8 de abril, de Protección de los Animales que viven en el entorno humano.",
+ "provision": "ley-1992-001#art:48",
+ "quoted_words": "1. Las infracciones leves serán sancionadas con multa de 10.000 a 50.000 pesetas; las graves, con multa de 50.001 a 250.000 pesetas; las muy graves lo serán con multa de 250.001 a 2.500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2026-06-14",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-14038",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hbx2yae",
+ "proof_ids": []
+}

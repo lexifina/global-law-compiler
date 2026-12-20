@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:25abc70a569bdd9bf2e1c0f1ee6f11ec",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/1997/1155",
+ "act_title": "DECRETO 1155",
+ "provision": "acts/decreto/1997/1155#art:3",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/45c5f32f-e772-4f06-a15e-02dbe6b6c842/resource/3dd0d04a-42f0-4429-8900-7520ffb0f545/download/cigadados_publicacoes_2019_11_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006cpzh76",
+ "proof_ids": []
+}

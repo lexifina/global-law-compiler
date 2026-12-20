@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:084eaa503716b4776bdf3074164f5c03",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1992/26017-ley-general-de-la-propiedad-industrial",
+ "act_title": "Decreto Ley N° 26017, Ley General de la Propiedad Industrial",
+ "provision": "decretos-leyes/1992/26017-ley-general-de-la-propiedad-industrial#art:70",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26017.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pykq700",
+ "proof_ids": []
+}

@@ -1,0 +1,8 @@
+name = "proofsharinghelpers"
+version = "0.1.0"
+defaultTargets = ["ProofSharingHelpers"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofSharingHelpers"
+roots = ["Apps", "Audit", "Calendar", "Civil", "Run", "Steps", "Week"]

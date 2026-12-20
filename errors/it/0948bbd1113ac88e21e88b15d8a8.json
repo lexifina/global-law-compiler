@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "0948bbd1113ac88e21e88b15d8a8",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1964/1675",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Roma.",
+ "provision": "normativa/dpr/1964/1675#sig",
+ "quoted_words": "Dato a Roma, addi' 31 settembre 1964",
+ "reason": "'31 settembre 1964': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cmadtc0",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_a206b15fdae8ec01",
+  "pf-6bae4d5da6de#date_1964_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33cd25363fc40a40b3c6f2585aa9",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/estatuto/2022/160",
+ "act_title": "Estatutos del Patronato Municipal de Turismo \\\"Zaragoza Turismo\\",
+ "provision": "acts/estatuto/2022/160#art:1",
+ "quoted_words": "2. Zaragoza Turismo se regirá por por la Ley 7/1985, de 2 de abril, Reguladora de las Bases",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://www.zaragoza.es/sede/servicio/normativa/160",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hkx156e",
+ "proof_ids": []
+}

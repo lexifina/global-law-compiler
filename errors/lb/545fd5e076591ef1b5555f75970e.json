@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "545fd5e076591ef1b5555f75970e",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1996/12/9733",
+ "act_title": "نقل اعتماد من احتياطي الموازنة الى موازنة وزارة الاقتصاد والتجارة لعام 1996",
+ "provision": "المراسيم/1996/12/9733#art:1",
+ "quoted_words": "1 ـ الاقتصاد والتجارة البند 7 ـ مساهمات ومساعدات الفقرة 4 ـ نفقات ومساعدات مختلفة (مساهمة لمعرض رشيد كرامي الدولي في طرابلس ـ لبنان) /4000000000/ل.ل. (أربعة مليارات ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=197274&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h0gne62",
+ "proof_ids": []
+}

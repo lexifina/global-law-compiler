@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1638091c570b28b46161988eefbd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1393",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle acque e bevande gassate per l'Alta Italia.",
+ "provision": "normativa/dpr/1960/1393#ccnl:18/marzo:1958/per:i/lavoratori-addetti-all-industria-delle-acque-parte:iii/art:16",
+ "quoted_words": "Le parti si incontreranno ancora per completare il coordinamento della particolare (disciplina di categoria concernente gli aumenti periodi di anzianita' con le norme di cui all'art. 2 dell'accordo interconfederale 14 giugno 1952.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbedn9b",
+ "proof_ids": []
+}

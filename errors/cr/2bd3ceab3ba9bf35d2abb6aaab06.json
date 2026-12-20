@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2bd3ceab3ba9bf35d2abb6aaab06",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1942/276",
+ "act_title": "Ley de Aguas",
+ "provision": "leyes/1942/276#art:121",
+ "quoted_words": "III.- Por el no uso durante el tiempo de diez años, ya por imposibilidad o negligencia de parte del dueño de la servidumbre, ya por actos del fundo sirviente contrarios a ella, sin contradicción del del dominante.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=11950&param2=91553&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d6hb52f",
+ "proof_ids": []
+}

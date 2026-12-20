@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "614decb8eb0e0c0e20ba4d6d5070",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-05-02-634452",
+ "act_title": "Arrêté du 2 mai 2003 relatif à la réception et à la réglementation technique des véhicules à moteur à deux ou trois roues et des quadricycles à moteur et de leurs systèmes et équipements.",
+ "provision": "textes/arrete/2003/arrete-2003-05-02-634452#art:11",
+ "quoted_words": "Les constructeurs qui souhaitent bénéficier de l'une des dispositions prévues par l'article 16 de la directive 2002/24/CE modifiée par la directive 2013/60/UE modifiée par la directive 2005/30/ CE susvisée doivent présenter une demande conforme aux spécifications fixées par la directive au ministre",
+ "reason": "cites directive 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n84hcc7",
+ "proof_ids": []
+}

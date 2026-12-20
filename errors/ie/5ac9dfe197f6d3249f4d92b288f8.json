@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ac9dfe197f6d3249f4d92b288f8",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:20",
+ "quoted_words": "in the State at that place of business or otherwise for the purpose of verifying any information of the type referred to in Article 23(3) of Council Directive 93/22/EEC of 10 May, 1993(1)(1) O.J. No. L.141 11/6/93.\n\nin any one of the following manners—\n\n(a) by inspection of the investment business",
+ "reason": "cites Directive 93/22/EEC, which is repealed since 2007-10-31 (replaced by CELEX 31997L0009, 32004L0039)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtck0d7",
+ "proof_ids": []
+}

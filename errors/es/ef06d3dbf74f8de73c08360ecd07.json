@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef06d3dbf74f8de73c08360ecd07",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2018/BOE-A-2018-431",
+ "act_title": "Real Decreto 2/2018, de 12 de enero, por el que se dictan determinadas normas de desarrollo del Real Decreto-ley 5/2015, de 30 de abril, de medidas urgentes en relación con la comercialización de los derechos de explotación de contenidos audiovisuales de las competiciones de fútbol profesional.",
+ "provision": "estatal/real-decreto/2018/BOE-A-2018-431#art:2",
+ "quoted_words": "eguridad Social, y no pueda satisfacer todas las contribuciones que debe satisfacer para cumplir con las obligaciones establecidas en el artículo 6.1 del del Real Decreto-ley 5/2015, el club o entidad en cuestión seguirá obligado a satisfacer todas las cantidades que hubieran debido abonar en cumpli",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-431",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htrbr74",
+ "proof_ids": []
+}

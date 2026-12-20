@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd3e91a93d893a13ed8ec8104051",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/1995/16",
+ "act_title": "Reglement COKZ benamingen",
+ "provision": "zbo/1995/16#art:1",
+ "quoted_words": "c. EG-verordening 2081/92: de Verordening (EEG) nr. 2081/92 van de Raad van 14 juli 1992 inzake de bescherming van geografische aanduidingen en oorsprongsbenamingen van landbouwprodukten en levensmiddelen;",
+ "reason": "cites Verordening (EEG) nr. 2081/92, which is repealed since 2006-03-30 (replaced by CELEX 32006R0510)",
+ "official_url": "https://wetten.overheid.nl/BWBR0006916",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrgxzc7",
+ "proof_ids": []
+}

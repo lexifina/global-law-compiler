@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "ea3305f9dca3bf87aeb564ae1679",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/region-wallonne/1999/1999027251",
+ "act_title": "25 février 1999. - Arrêté du Gouvernement wallon portant agrément de la réserve naturelle de \" Sclaigneaux \".",
+ "provision": "arrete/region-wallonne/1999/1999027251#pre",
+ "quoted_words": "Vu la demande d'agrément du 31 septembre 1997, présentée par l'asbl \"Les Réserves naturelles et ornithologiques de Belgique\";",
+ "reason": "'31 septembre 1997': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/1999027251.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004mf4t74",
+ "proof_ids": [
+  "pf-1402003c310f#date_1997_9_31",
+  "pf-8b831bd403dd#cal_3f72b65fa8757bb6",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:18bde833704d62d8abcac9eac3670402",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/44144_PLU_20230704",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Riaillé",
+ "provision": "acts/reglement/2023/44144_PLU_20230704#chap:4~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44144/5620526e5764cbf298a7d03f5b7d5dd6/44144_reglement_20230704.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6e70a3",
+ "proof_ids": []
+}

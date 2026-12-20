@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8db00f928ab197af3e5ec4b780c8",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010",
+ "act_title": "Criminal Justice (Money Laundering and Terrorist Financing) Act 2010",
+ "provision": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010#sec:24",
+ "quoted_words": "(ii) bidding directly in auctions in accordance with Commission Regulation (EU) No 1031/2010 of 12 November 2010 on the timing, administration and other aspects of auctioning of greenhouse gas emission allowances pursuant to Directive 2003/87/EC of the European Parliament and of the Council establis",
+ "reason": "cites Regulation (EU) No 1031/2010, which is repealed since 2023-12-20 (replaced by CELEX 32023R2830)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2010/act/6/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvmkq08",
+ "proof_ids": []
+}

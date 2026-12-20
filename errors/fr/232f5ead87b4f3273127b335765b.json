@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "232f5ead87b4f3273127b335765b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r521-68",
+ "quoted_words": "11° Pour toute entreprise titulaire du certificat mentionné à l'article R. 521-60, de ne pas récupérer les gaz à effet de serre fluorés conformément aux dispositions de l'article 8 du règlement (UE) n° 517/2014 du 16 avril 2014 ;",
+ "reason": "cites règlement (UE) n° 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n635m22",
+ "proof_ids": []
+}

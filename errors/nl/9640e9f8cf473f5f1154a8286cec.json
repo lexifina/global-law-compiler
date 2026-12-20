@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9640e9f8cf473f5f1154a8286cec",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2013/44",
+ "act_title": "Aanbestedingswet op defensie- en veiligheidsgebied",
+ "provision": "wet/2013/44#art:2-76",
+ "quoted_words": "e. witwassen van geld en financiering van terrorisme in de zin van artikel 1 van richtlijn nr. 2005/60/EG van het Europees Parlement en de Raad van 26 oktober 2005 tot voorkoming van het gebruik van het financiële stelsel voor het witwassen van geld en de financiering van terrorisme (PbEU L 309).",
+ "reason": "cites richtlijn nr. 2005/60/EG, which is repealed since 2017-06-25 (replaced by CELEX 32015L0849)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032898",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nvakx83",
+ "proof_ids": []
+}

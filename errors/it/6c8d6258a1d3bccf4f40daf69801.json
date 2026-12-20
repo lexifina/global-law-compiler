@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c8d6258a1d3bccf4f40daf69801",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2009/47",
+ "act_title": "Semplificazioni normative a vantaggio del Terzo Settore.",
+ "provision": "acts/legge-regionale/2009/47#art:22",
+ "quoted_words": "n. 1 (Regolamento di esecuzione di cui all'articolo 10 della legge",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2010/09/18/010R1035/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkyr090",
+ "proof_ids": []
+}

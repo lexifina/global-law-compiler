@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "8ff0aa5792a481f008339a10c63e",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/brussels-capital/1997/1997031534",
+ "act_title": "21 novembre 1997. - Arrêté ministériel portant abrogation de l'arrêté ministériel du 31 septembre 1995 fixant les compétences du secrétaire régional adjoint au Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Economie, des Finances, du Budget, de l'Energie et des Relations extérieures.",
+ "provision": "arrete/brussels-capital/1997/1997031534#art:1",
+ "quoted_words": "L'arrêté ministériel du 31 septembre 1995 fixant les compétences du Secrétaire régional adjoint au Ministre du Gouvernement de la Région de Bruxelles-Capitale, chargé de l'Economie, des Finances, du Budget, de l'Energie et des Relations extérieures est abrogé.",
+ "reason": "'31 septembre 1995': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/1997031534.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004jsg931",
+ "proof_ids": [
+  "pf-1402003c310f#date_1995_9_31",
+  "pf-7460665ea9f2#cal_c8167abc5cb2ce7d",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

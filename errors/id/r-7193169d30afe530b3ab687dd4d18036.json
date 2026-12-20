@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:7193169d30afe530b3ab687dd4d18036",
+ "country": "id",
+ "kind": "Numbers and dates",
+ "act": "acts/kep-dprd/2014/34",
+ "act_title": "Keputusan Dewan Perwakilan Rakyat Daerah Provinsi Jawa Tengah Nomor 34 Tahun 2014 tentang SUSUNAN",
+ "provision": "acts/kep-dprd/2014/34#text",
+ "quoted_words": "Selasa, 22 Oktober 2014",
+ "reason": "weekday",
+ "official_url": "https://jdih.dprd.jatengprov.go.id/content/KEPUTUSAN_DPRD_2025/KEPUTUSAN DPRD NOMOR 34 TAHUN 2014 (1) (1)_redacted.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00t9r4d0c",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_b5a01a1be3646281",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

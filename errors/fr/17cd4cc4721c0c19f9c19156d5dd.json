@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17cd4cc4721c0c19f9c19156d5dd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-07-22-823509",
+ "act_title": "Arrêté du 22 juillet 2004 portant modalités d'application du règlement (CE) n° 1535/03 de la Commission du 29 août 2003 relatif au régime d'aide aux produits transformés à base de fruits et légumes",
+ "provision": "textes/arrete/2004/arrete-2004-07-22-823509#art:19",
+ "quoted_words": "L'ensemble des contrôles prévus aux articles 28, 29, 30, 31 et 32 du règlement (CE) n° 1535/03 est réalisé par les services de l'ONIFLHOR.",
+ "reason": "cites règlement (CE) n° 1535/03, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma6j72b",
+ "proof_ids": []
+}

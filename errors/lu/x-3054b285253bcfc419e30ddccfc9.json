@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:3054b285253bcfc419e30ddccfc9",
+ "country": "lu",
+ "kind": "Wrong references",
+ "act": "acts/dgc/2007/2007-05-11-n1",
+ "act_title": "Décision du Gouvernement en Conseil du 11 mai 2007 relative au plan national concernant la protection de la nature et ayant trait à sa première partie intitulée Plan d’action national pour la protection de la nature.",
+ "provision": "acts/dgc/2007/2007-05-11-n1#art:2",
+ "quoted_words": "2000/60/CEE",
+ "reason": "2000/60: 69/69 European mentions use EC, consistent with 2000 numbering. Held title: Directive 2000/60/EC of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/dgc/2007/05/11/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hqmmgc9",
+ "proof_ids": []
+}

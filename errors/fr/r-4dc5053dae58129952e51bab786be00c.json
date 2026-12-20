@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4dc5053dae58129952e51bab786be00c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-sante-publique",
+ "act_title": "Code de la santé publique",
+ "provision": "codes/code-de-la-sante-publique#art:r3221-7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00kkkpx16",
+ "proof_ids": []
+}

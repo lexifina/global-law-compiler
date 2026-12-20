@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "edc5d9280058858955e018cec22a",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2023/2023047280",
+ "act_title": "Besluit van de Vlaamse Regering van 27 oktober 2023 over de oproep tot subsidieaanvragen voor het beheer van de Waarderingstool in het Vlaamse beleidsdomein Welzijn, Volksgezondheid en Gezin",
+ "provision": "arrete/autorite-flamande/2023/2023047280#art:6",
+ "quoted_words": "c) Vlaams Agentschap voor Personen met een Handicap (sector personen met een handicap;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1038997&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004a0h812",
+ "proof_ids": []
+}

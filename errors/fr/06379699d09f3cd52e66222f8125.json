@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "06379699d09f3cd52e66222f8125",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-07-22-823509",
+ "act_title": "Arrêté du 22 juillet 2004 portant modalités d'application du règlement (CE) n° 1535/03 de la Commission du 29 août 2003 relatif au régime d'aide aux produits transformés à base de fruits et légumes",
+ "provision": "textes/arrete/2004/arrete-2004-07-22-823509#art:2",
+ "quoted_words": "En application de l'article 14 du règlement (CE) n° 1535/03 susvisé, les nouveaux transformateurs souhaitant participer au régime d'aide, présentent, par écrit, leur demande d'agrément six mois avant la date limite de signature des contrats, soit au plus tard le 15 février.",
+ "reason": "cites règlement (CE) n° 1535/03, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma6j885",
+ "proof_ids": []
+}

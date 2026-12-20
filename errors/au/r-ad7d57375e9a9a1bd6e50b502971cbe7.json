@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ad7d57375e9a9a1bd6e50b502971cbe7",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/notifiable/2024/F2024N00523",
+ "act_title": "Notice of Rulings 26 June 2024",
+ "provision": "acts/notifiable/2024/F2024N00523#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2024N00523',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00360mdc2",
+ "proof_ids": []
+}

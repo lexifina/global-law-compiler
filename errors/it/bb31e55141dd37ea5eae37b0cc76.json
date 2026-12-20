@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb31e55141dd37ea5eae37b0cc76",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2017/3",
+ "act_title": "Attuazione della direttiva 2014/104/UE del Parlamento europeo e del Consiglio, del 26 novembre 2014, relativa a determinate norme che regolano le azioni per il risarcimento del danno ai sensi del diritto nazionale per violazioni delle disposizioni del diritto della concorrenza degli Stati membri e dell'Unione europea. (17G00010)",
+ "provision": "normativa/decreto-legislativo/2017/3#art:17",
+ "quoted_words": "All'articolo 1 della legge legge 10 ottobre 1990, n. 287, sono apportate le seguenti modificazioni:",
+ "reason": "'legge legge': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cf57272",
+ "proof_ids": []
+}

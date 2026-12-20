@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f254a0bdc82a715e3282a7725ee",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1969/decret-69-189",
+ "act_title": "Décret n°69-189 du 26 février 1969 PORTANT APPLICATION DE L'ARTICLE 27 DE LA LOI N. 62-933 DU 8 AOUT 1962 *FONDS D'ACTION SOCIALE POUR L'AMENAGEMENT DES STRUCTURES AGRICOLES* COMPLEMENTAIRE A LA LOI D'ORIENTATION AGRICOLE EN CE QUI CONCERNE L'AIDE AUX MUTATIONS PROFESSIONNELLES DES AGRICULTEURS ET TRAVAILLEURS AGRICOLES.",
+ "provision": "textes/decret/1969/decret-69-189#art:14",
+ "quoted_words": "1. Dans les centres publics de formation professionnelle, quel que soit le ministre dont ils relèvent, et notamment dans ceux qui dépendent des ministres des affaires sociales (association pour la formation professionnelle des adultes, de l'éducation nationale et de l'agriculture ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ng80e66",
+ "proof_ids": []
+}

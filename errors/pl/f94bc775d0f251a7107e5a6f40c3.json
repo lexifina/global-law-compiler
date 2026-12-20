@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f94bc775d0f251a7107e5a6f40c3",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:49",
+ "quoted_words": "- 1) zastosowanie, wbrew art. 13 ust. 1 i 2 rozporządzenia (UE) nr 517/2014, heksafluorku siarki;",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjf57",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "21f73e9f1c5e37471436d07e661c",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2022/95-8",
+ "act_title": "Уредба о мрежним правилима која се односе на прикључење на мрежу производних јединица",
+ "provision": "uredba/2022/95-8#art:42",
+ "quoted_words": "1) мора се доказати способност модула енергетског парка да ради у режиму регулације реактивне снаге у складу са чланом чланом 21. став 3. тачка 4) подтачка (5) ове уредбе;",
+ "reason": "'чланом чланом': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13a49df5-e279-48e1-8f97-2e5f82537579",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020k6m8cd",
+ "proof_ids": []
+}

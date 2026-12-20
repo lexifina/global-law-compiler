@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa552db02255f81a43245f383990",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/223-BWBR0012978",
+ "act_title": "Regeling aanwijzing bromfietsen of motorfietsen ten behoeve van vrijstelling van de helmdraagplicht",
+ "provision": "ministeriele-regeling/2001/223-BWBR0012978#art:5",
+ "quoted_words": "1. De ruiten in de veiligheidscel voldoet aan paragraaf 1.1 of 1.2 van hoofdstuk 12 van bijlage I van richtlijn 97/24/EG.",
+ "reason": "cites richtlijn 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012978",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns4py7e",
+ "proof_ids": []
+}

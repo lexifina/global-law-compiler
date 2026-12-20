@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa546eda53f91f19117e30903b77",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/a/1918/1918-06-29-n1",
+ "act_title": "Arrêté du 29 juin 1918 portant modification de l'arrêté ministériel du 8 juin 1918 ainsi que fixation de nouveaux prix indicatifs pour certains produits maraîchers et fruits.",
+ "provision": "acts/a/1918/1918-06-29-n1#art:2",
+ "quoted_words": "6°Carottes fines hâtives sans fanes (sucrées, parisiennes, etc., à fr. 0,35-0,40 le ½ kg.;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1918/06/29/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hn9yzde",
+ "proof_ids": []
+}

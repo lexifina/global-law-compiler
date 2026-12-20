@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2bcca6030a385b24e2b2fac2553",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2004/030-shipping-registration-regulations",
+ "act_title": "Shipping (Registration) (Jersey) Regulations 2004",
+ "provision": "regulations-and-orders/2004/030-shipping-registration-regulations#reg:7",
+ "quoted_words": "(a) details of the maximum continuous engine power, determined in accordance with Article 5 of Council Regulation (EEC) No. 2930/86; and",
+ "reason": "cites Regulation (EEC) No. 2930/86, which is repealed since 2017-07-19 (replaced by CELEX 32017R1130)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_30_2004",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw4xvf1",
+ "proof_ids": []
+}

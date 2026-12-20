@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a33fb14892e286d92e27b36f1e46",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:6",
+ "quoted_words": "s des véhicules de catégorie M3, des ancrages de ceintures placés directement sur les sièges seront considérés comme répondant aux dispositions de la directive 76/115/CEE susvisée, le cas échéant avec la dérogation prévue au point 5.5.4 de l'annexe I de cette directive, dès lors que, d'une part, les",
+ "reason": "cites directive 76/115/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfee550",
+ "proof_ids": []
+}

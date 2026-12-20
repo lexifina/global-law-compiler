@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dcdd2ca585b7ccbd71e59d2efefe",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/resolucao-conselho-ministros/1993/56",
+ "act_title": "Resolução do Conselho de Ministros n.º 56/93",
+ "provision": "legislacao/resolucao-conselho-ministros/1993/56#art:49",
+ "quoted_words": "As unidades operativas de planeamento, identificadas na carta de zonamento, delimitam espaços de intervenção municipal prioritária ao nível de planos de urbanização ou de pormenor, já elaborados ou a elaborar nos termos da legislação aplicável em em vigor.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/56-1993-324344",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zkjw8bb",
+ "proof_ids": []
+}

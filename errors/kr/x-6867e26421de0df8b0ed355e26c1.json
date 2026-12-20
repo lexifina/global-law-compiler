@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6867e26421de0df8b0ed355e26c1",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/1995/자전거이용활성화에관한법률시행령",
+ "act_title": "",
+ "provision": "대통령령/1995/자전거이용활성화에관한법률시행령#art:5",
+ "quoted_words": "법 제5조제3항제4호에서 “대통령령으로 정하는 사항”",
+ "reason": "Act 5(3) item 4 concerns survey of hazardous cycling areas under Article 5-2. Only Act 5(3) item 6 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273473&efYd=20250828&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

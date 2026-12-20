@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78ff918fc717f7df82ed842f64da",
+ "country": "ye",
+ "kind": "Punctuation",
+ "act": "قرارات/1997/260-اللائحة-التنفيذية-لقانون-التخطيط-الحضري",
+ "act_title": "",
+ "provision": "قرارات/1997/260-اللائحة-التنفيذية-لقانون-التخطيط-الحضري#art:139",
+ "quoted_words": "مادة(139) تقوم اللجنة الفنية بمراجعة اعمال اللجان المنصوص عليها في المادة (137 من هذه اللائحة.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:028spqt67",
+ "proof_ids": []
+}

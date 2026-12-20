@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d63a6c66a6d222dde3cfb8b908e",
+ "country": "sk",
+ "kind": "Repeated word",
+ "act": "local/banskabystrica/2013/19/text",
+ "act_title": "Všeobecne záväzné nariadenie Mesta Banská Bystrica č. 19/2013 o dočasnom parkovaní na vymedzenom území mesta Banská Bystrica – zrušené",
+ "provision": "local/banskabystrica/2013/19/text#text",
+ "quoted_words": "na na všeobecne platených parkovacích miestach mimo",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sk",
+ "provision_key": "p:021my4wf0",
+ "proof_ids": []
+}

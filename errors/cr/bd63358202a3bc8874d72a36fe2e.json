@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd63358202a3bc8874d72a36fe2e",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2000/31422",
+ "act_title": "Decreto Ejecutivo 31422",
+ "provision": "decretos-ejecutivos/2000/31422#art:4",
+ "quoted_words": "Dado en la Presidencia de de la República.—San José, a las nueve horas del tres de octubre del dos mil tres.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51909&param2=56280&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dayfh11",
+ "proof_ids": []
+}

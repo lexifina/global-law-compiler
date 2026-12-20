@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "384c39878c1dc79aeec6b89ef336",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/scebg",
+ "act_title": "Gesetz über die Beteiligung der Arbeitnehmer und Arbeitnehmerinnen in einer Europäischen Genossenschaft",
+ "provision": "bund/gesetze/scebg#par:2",
+ "quoted_words": "haft sind rechtlich selbstständige Unternehmen, auf die eine juristische Person einen beherrschenden Einfluss im Sinn des Artikels 3 Abs. 2 bis 7 der Richtlinie 94/45/EG des Rates vom 22. September 1994 über die Einsetzung eines Europäischen Betriebsrats oder die Schaffung eines Verfahrens zur Unter",
+ "reason": "cites Richtlinie 94/45/EG, which is repealed since 2009-06-05 (replaced by CELEX 32009L0038)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00evkjwae",
+ "proof_ids": []
+}

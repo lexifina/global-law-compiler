@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c8996d320e7de5ca0113b9eed9e",
+ "country": "uy",
+ "kind": "Repeated word",
+ "act": "leyes/1958/12570-creacion-del-seguro-de-paro-obligatorio-para-trabajadores",
+ "act_title": "CREACION DEL SEGURO DE PARO OBLIGATORIO PARA TRABAJADORES DE LA ACTIVIDAD REMUNERADA. SE COMETE LA ORGANIZACION DE BOLSAS DE TRABAJO A LA CAJA DE JUBILACIONES Y PENSIONES DE LA INDUSTRIA Y COMERCIO (Ley Nº 12.570)",
+ "provision": "leyes/1958/12570-creacion-del-seguro-de-paro-obligatorio-para-trabajadores#art:31",
+ "quoted_words": "rme con las condiciones que fijará el reglamento. Quienes no viertan los aportes que corresponden a los trabajadores en el plazo anterior, incurrirán el el delito de apropiación indebida.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.impo.com.uy/bases/leyes/12570-1958",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:0289m3q13",
+ "proof_ids": []
+}

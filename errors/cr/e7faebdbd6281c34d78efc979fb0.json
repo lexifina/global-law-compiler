@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7faebdbd6281c34d78efc979fb0",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "decretos-ejecutivos/2004/31957",
+ "act_title": "Decreto Ejecutivo 31957",
+ "provision": "decretos-ejecutivos/2004/31957#art:2",
+ "quoted_words": "a) Para vehículos cuyo peso prueba sea inferior o igual a 2800 kg el procedimiento de prueba de emisiones es US FTP-75 o bajo las regulaciones de la Directiva Europea 98/69/EC (Ciclo de prueba ECE15+EUDC), y posteriores modificaciones.",
+ "reason": "cites Directiva Europea 98/69/EC, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=53537&param2=58418&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dba9908",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a688dfd915d01547fb4680873fb6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/12/arrete-2014-11-07-881812",
+ "act_title": "Arrêté du 7 novembre 2014 portant ouverture au titre de l'année 2015 en convention avec les centres de gestion de Corse-du-Sud, des Alpes-de-Haute-Provence, des Hautes-Alpes, des Alpes-Maritimes et de Vaucluse des concours externe, interne et de troisième voie pour l'accès au cadre d'emplois des rédacteurs territoriaux principaux de 2e classe par le centre de gestion des Bouches-du-Rhône",
+ "provision": "2014/12/arrete-2014-11-07-881812#text",
+ "quoted_words": "Les épreuves écrites d'admissibilité de chacun de ces concours se dérouleront le mardi 24 septembre 2015 dans le département des Bouches-du-Rhône.",
+ "reason": "'mardi 24 septembre 2015': 2015-09-24 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjs6r48",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_24d1092dffaba532",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

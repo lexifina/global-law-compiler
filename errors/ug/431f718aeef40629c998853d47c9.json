@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "431f718aeef40629c998853d47c9",
+ "country": "ug",
+ "kind": "Dead references",
+ "act": "acts/1998/015-traffic-and-road-safety",
+ "act_title": "Traffic and Road Safety Act, 1998",
+ "provision": "acts/1998/015-traffic-and-road-safety#sec:46",
+ "quoted_words": "(b) a first offence under section 118 may cancel that person's driving licence for a period of not less than six months and not exceeding one year and may declare that person to be disqualified from obtaining a driving licence of any type f",
+ "reason": "cites section 118, which this act holds only as repealed",
+ "official_url": "https://ulii.org/akn/ug/act/1998/15",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:024f46n1e",
+ "proof_ids": []
+}

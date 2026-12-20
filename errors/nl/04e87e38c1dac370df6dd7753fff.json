@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "04e87e38c1dac370df6dd7753fff",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2014/35655",
+ "act_title": "Beleidsregel Ontheffingverlening exceptionele transporten RDW 2015",
+ "provision": "zbo/2014/35655#art:1",
+ "quoted_words": "j. VIN: voertuigidentificatienummer als bedoeld in verordening nr. 19/2011/EU.",
+ "reason": "cites verordening nr. 19/2011/EU, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035903",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvqctf1",
+ "proof_ids": []
+}

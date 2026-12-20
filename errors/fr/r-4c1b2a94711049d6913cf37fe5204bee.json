@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4c1b2a94711049d6913cf37fe5204bee",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/27453_PLU_20180927",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Perriers-sur-Andelle",
+ "provision": "acts/reglement/2018/27453_PLU_20180927#title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_27453/a5684bde23ecffe5ef7f02814bcb71dc/27453_reglement_20180927.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6by08d",
+ "proof_ids": []
+}

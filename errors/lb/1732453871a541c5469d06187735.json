@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1732453871a541c5469d06187735",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/2024/324",
+ "act_title": "قانون الموازنة العامة لعام 2024",
+ "provision": "القوانين/2024/324#art:81",
+ "quoted_words": "تعدل بعض الأحكام الواردة في القانون رقم 300 تاريخ 8/8/2022 (تعديل جداول رسوم المرافئ والمنائر,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=330076&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h84cb96",
+ "proof_ids": []
+}

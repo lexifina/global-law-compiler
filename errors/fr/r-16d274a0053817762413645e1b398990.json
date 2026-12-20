@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:16d274a0053817762413645e1b398990",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2013/02311_PLU_20130327",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Filain",
+ "provision": "acts/reglement/2013/02311_PLU_20130327#art:2",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_02311/55c64c36384eb34d3703c1a35e1a0e71/02311_reglement_20130327.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxk2v43",
+ "proof_ids": []
+}

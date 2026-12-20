@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:70e623bf3ac45388cc724db6fad857e3",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/2026/10899",
+ "act_title": "Aprobación Contratos de préstamo suscrito con el Banco Centroamericano de Integración Económica y el Fondo OPRP para el Desarrollo Internacional para financiar el proyecto de ampliación y mejoramiento del corredor vial San José-San Ramón",
+ "provision": "leyes/2026/10899#art:1",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=106786&param2=150600&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d5qk625",
+ "proof_ids": []
+}

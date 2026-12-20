@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58397382190d9fc6627d5d6756ee",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2020/12/decret-2020-1593-677155",
+ "act_title": "Décret n° 2020-1593 du 15 décembre 2020 autorisant la société Orano Recyclage à prendre en charge l'exploitation des installations nucléaires de base n° 33, n° 38, n° 47, n° 80, n° 116, n° 117 et n° 118 actuellement exploitées par la société Orano Cycle sur le site de La Hague (département de la Manche) et l'exploitation de l'installation nucléaire de base n° 151 actuellement exploitée par la société Orano Cycle sur le site de Marcoule (département du Gard)",
+ "provision": "2020/12/decret-2020-1593-677155#art:1",
+ "quoted_words": "- l'installation nucléaire de base n° 118 située sur le site de La Hague (département de la Manche), en lieu et place de la société Orano Cycle, dans les conditions définies par le présent décret et par les décrets du 12 mai 1981 (station dénommée « STE 3 » et du 10 janvier 1003 susvisés ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kt10q32",
+ "proof_ids": []
+}

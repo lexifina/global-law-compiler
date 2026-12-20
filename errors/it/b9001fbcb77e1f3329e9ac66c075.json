@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9001fbcb77e1f3329e9ac66c075",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/2917",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' di Valeri Jone in De Fonseca fu Carlo, in comune di Roma.",
+ "provision": "normativa/dpr/1952/2917#art:1",
+ "quoted_words": "emma tosco-laziale e del territorio del Fucino, nei confronti di Valeri Jone in De Fonseca fu Carlo, relativo ai terreni ricadenti nel comune di Roma (provincia di Roma, per una superficie di ettari 35.43.70, specificamente descritti nell'elenco n. 1 allegato al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chd7tc2",
+ "proof_ids": []
+}

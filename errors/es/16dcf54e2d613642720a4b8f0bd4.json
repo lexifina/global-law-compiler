@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16dcf54e2d613642720a4b8f0bd4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2005/BOE-A-2005-7137",
+ "act_title": "Orden FOM/1190/2005, de 25 de abril, por la que se regula la implantación del tacógrafo digital.",
+ "provision": "estatal/orden/2005/BOE-A-2005-7137#art:23",
+ "quoted_words": "ner, durante un mínimo de 365 días a partir de la fecha de su registro, los datos necesarios para el control del cumplimiento de lo establecido en el Reglamento (CEE) número 3820/85 y en la Directiva 92/6/CEE del Consejo, de 10 de febrero de 1992, y registrados por los aparatos de control en la memo",
+ "reason": "cites Reglamento (CEE) número 3820/85, which is repealed since 2007-04-10 (replaced by CELEX 32006R0561)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-7137",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqq1x6e",
+ "proof_ids": []
+}

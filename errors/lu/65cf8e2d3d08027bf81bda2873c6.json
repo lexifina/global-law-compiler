@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65cf8e2d3d08027bf81bda2873c6",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2015/12/07/n1",
+ "act_title": "",
+ "provision": "loi/2015/12/07/n1#art:32",
+ "quoted_words": "- d) les régimes de retraite professionnelle officiellement reconnus qui relèvent du champ d’application de la directive 2003/41/CE ou de la directive 2009/138/CE;",
+ "reason": "cites directive 2003/41/CE, which is repealed since 2019-01-12 (replaced by CELEX 32016L2341)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j15ek41",
+ "proof_ids": []
+}

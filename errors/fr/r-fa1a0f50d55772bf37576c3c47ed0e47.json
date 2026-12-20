@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fa1a0f50d55772bf37576c3c47ed0e47",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/47316_PLU_20250527",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Varès",
+ "provision": "acts/reglement/2025/47316_PLU_20250527#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_47316/9bbcc95065562f88e8bbed1d0a1611cc/47316_reglement_20250527.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3pa2d9",
+ "proof_ids": []
+}

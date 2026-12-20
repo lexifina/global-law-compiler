@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc11319c93b3740358eab6dd7c00",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/2025/389444",
+ "act_title": "Zakon o sprečavanju zagađenja mora sa brodova",
+ "provision": "zakon/2025/389444#art:123",
+ "quoted_words": "automatskog upravljanja brodom u tegljenju, ne nalazi se ni na na tegljaču (član 56 stav 5);",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/389444",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jrgpqdb",
+ "proof_ids": []
+}

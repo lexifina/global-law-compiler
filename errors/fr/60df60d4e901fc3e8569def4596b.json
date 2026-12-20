@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "60df60d4e901fc3e8569def4596b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-09-24-423310",
+ "act_title": "Arrêté du 24 septembre 2012 relatif à la mise en œuvre du règlement (CE) n° 2042/2003 du Parlement européen du 20 novembre 2003 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques et relatif à l'agrément des organismes et des personnels participant à ces tâches",
+ "provision": "textes/arrete/2012/arrete-2012-09-24-423310#art:1",
+ "quoted_words": "sse maximale au décollage certifiée inférieure ou égale à 2 000 kg, non utilisés en transport aérien commercial et relevant du champ d'application du règlement (CE) 216/2008 susvisé, dans le cadre des reports permis par les paragraphes 3(h) et 3(i) de l'article 7 du règlement (CE) 2042/2003 susvisé.",
+ "reason": "cites règlement (CE) 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00karffb8",
+ "proof_ids": []
+}

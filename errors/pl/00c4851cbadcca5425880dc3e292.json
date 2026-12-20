@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "00c4851cbadcca5425880dc3e292",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:12",
+ "quoted_words": "biegi Rankine’a, zawierające co najmniej 5 ton ekwiwalentu CO2 fluorowanych gazów cieplarnianych sprawdzane są pod względem wycieków zgodnie z art. 4 rozporządzenia (UE) nr 517/2014.\n\n3. (uchylony)",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrh607",
+ "proof_ids": []
+}

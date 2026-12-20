@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15bdf90980f54abb5423d6d54da5",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2019/1299",
+ "act_title": "Rozporządzenie Ministra Finansów z dnia 9 lipca 2019 r. w sprawie szczegółowego zakresu, trybu i terminów przekazywania Bankowemu Funduszowi Gwarancyjnemu informacji innych niż przekazywane do Narodowego Banku Polskiego i do Komisji Nadzoru Finansowego, niezbędnych do wykonywania zadań Bankowego Funduszu Gwarancyjnego",
+ "provision": "acts/DU/2019/1299#par:40",
+ "quoted_words": "w szablonie Z 02.00 określonym w załączniku I do rozporządzenia wykonawczego Komisji (UE) 2018/1624",
+ "reason": "cites rozporządzenia wykonawczego Komisji (UE) 2018/1624, which is repealed since 2025-12-29 (replaced by CELEX 32025R2303)",
+ "official_url": "https://eli.gov.pl/eli/DU/2019/1299/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xt59511",
+ "proof_ids": []
+}

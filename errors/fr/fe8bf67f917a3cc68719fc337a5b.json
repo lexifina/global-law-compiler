@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe8bf67f917a3cc68719fc337a5b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-03-17-627667",
+ "act_title": "Arrêté du 17 mars 1999 suspendant la mise sur le marché de certains produits d'origine bovine expédiés du Portugal",
+ "provision": "textes/arrete/1999/arrete-1999-03-17-627667#art:7",
+ "quoted_words": "- que les établissements du Portugal dont ils proviennent soient agréés par l'autorité compétente et que ces agréments aient été notifiés aux autorités françaises conformément aux dispositions de la décision 98/653/CE de la Commission susvisée ;",
+ "reason": "cites décision 98/653/CE, which is repealed since 2001-05-14 (replaced by CELEX 32001D0376)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mt62k2f",
+ "proof_ids": []
+}

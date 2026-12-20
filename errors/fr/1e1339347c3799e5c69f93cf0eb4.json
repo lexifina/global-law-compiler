@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e1339347c3799e5c69f93cf0eb4",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1979/arrete-1979-11-23-070308",
+ "act_title": "Arrêté du 20 novembre 1979 portant règlement sanitaire du département de Paris.",
+ "provision": "textes/arrete/1979/arrete-1979-11-23-070308#ann-art:64",
+ "quoted_words": "Sauf exigence particulière (locaux de recherches biologiques par exemple), l'air provenant des locaux à pollution non spécifique notamment des couloirs de circulations) peut être admis dans les locaux à pollution spécifique.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nhn80f6",
+ "proof_ids": []
+}

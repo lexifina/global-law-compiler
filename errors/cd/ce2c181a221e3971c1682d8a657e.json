@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ce2c181a221e3971c1682d8a657e",
+ "country": "cd",
+ "kind": "Numbers and dates",
+ "act": "arretes/1993/1993-10-29-application-reglementation-servitudes",
+ "act_title": "Arrêté Interministériel n° 0021 du 29 octobre 1993 portant application de la réglementation sur les servitudes",
+ "provision": "arretes/1993/1993-10-29-application-reglementation-servitudes#pre",
+ "quoted_words": "Vu la décision du gouvernement de large Union nationale et de salut public prise en Conseil des Ministres lors de sa réunion ordinaire du vendredi 21 août 1993 de faire respecter la réglementation sur les servitudes ;",
+ "reason": "'vendredi 21 août 1993': 1993-08-21 is not a vendredi",
+ "official_url": "https://www.leganet.be/Legislation/Droit%20civil/AM.021.29.10.1993.Servitude.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00as10aaa",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2381ae1720832464",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

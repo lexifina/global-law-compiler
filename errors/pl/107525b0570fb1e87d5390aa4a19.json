@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "107525b0570fb1e87d5390aa4a19",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:47",
+ "quoted_words": "- 2) wprowadzenie do obrotu, wbrew art. 12 ust. 1 rozporządzenia (UE) nr 517/2014, urządzenia lub produktu albo, wbrew art. 7 ust. 2 rozporządzenia (WE) nr 1005/2009, pojemnika bez odpowiedniej etykiety;",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjdba",
+ "proof_ids": []
+}

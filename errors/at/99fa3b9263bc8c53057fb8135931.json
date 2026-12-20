@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "99fa3b9263bc8c53057fb8135931",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2007/vng",
+ "act_title": "",
+ "provision": "bundesgesetze/2007/vng#par:17a",
+ "quoted_words": "- 2. Daten, die in Zusammenhang mit Lieferungen von Eiern gemäß Art. 11 der Verordnung (EG) Nr. 589/2008, ABl. Nr. L 163 vom 24.6.2008 S. 6, erfasst werden.",
+ "reason": "cites Verordnung (EG) Nr. 589/2008, which is repealed since 2023-11-27 (replaced by CELEX 32023R2465)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gmrr62",
+ "proof_ids": []
+}

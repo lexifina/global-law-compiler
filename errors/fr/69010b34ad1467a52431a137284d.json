@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69010b34ad1467a52431a137284d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1452",
+ "act_title": "Décret n° 2009-1452 du 24 novembre 2009 fixant les règles d'éligibilité des dépenses des programmes de développement rural",
+ "provision": "textes/decret/2009/decret-2009-1452#art:5",
+ "quoted_words": "Pour les mesures mentionnées au 1 de l'article 53 du règlement (CE) n° 1974/2006 du 15 décembre 2006 susvisé et en conformité avec le programme de développement rural, des barèmes régionaux de coûts unitaires peuvent être établis par l'autorité de gestion. Dans ce cas, la dépense est justifiée par u",
+ "reason": "cites règlement (CE) n° 1974/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0807)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpyf670",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "284a7373d6aad2d63b53c20e6e72",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wp_g",
+ "act_title": "Wertpapiererwerbs- und Übernahmegesetz",
+ "provision": "bund/gesetze/wp_g#par:2",
+ "quoted_words": "Organisierter Markt sind der regulierte Markt an einer Börse im Inland und der geregelte Markt im Sinne des Artikels 4 Abs. 1 Nr. 14 der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 9",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewxx3b1",
+ "proof_ids": []
+}

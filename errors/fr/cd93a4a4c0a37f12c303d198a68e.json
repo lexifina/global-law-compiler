@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cd93a4a4c0a37f12c303d198a68e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2021/arrete-2021-07-09-779800",
+ "act_title": "Arrêté du 9 juillet 2021 portant ouverture des épreuves de vérification des connaissances mentionnées aux articles L. 4111-2-I et L. 4221-12 du code de la santé publique",
+ "provision": "textes/arrete/2021/arrete-2021-07-09-779800#art:6",
+ "quoted_words": "A l'issue de cette période, le vendredi 15 mars 2022, il est procédé à l'affectation définitive. Le meilleur vœu du candidat est pris en compte en fonction de son rang de classement dans sa spécialité.",
+ "reason": "'vendredi 15 mars 2022': 2022-03-15 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4ajc4a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_60ed26c62bf1e3eb",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

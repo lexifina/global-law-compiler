@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb861ce978fb655f86964b5630e3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-13-618600",
+ "act_title": "Arrêté du 13 avril 1995 relatif aux conditions d'application du premier alinéa de l'article R. 47 du code de la route",
+ "provision": "textes/arrete/1995/arrete-1995-04-13-618600#art:8",
+ "quoted_words": "- conformité aux dispositions du point 1.5 de l'annexe I de la directive 85/3/CEE susvisée ;",
+ "reason": "cites directive 85/3/CEE, which is repealed since 1997-09-17 (replaced by CELEX 31996L0053)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz8yk66",
+ "proof_ids": []
+}

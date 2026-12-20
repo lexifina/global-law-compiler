@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "15f0de48618aba166ba189684263",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-10-22-534315",
+ "act_title": "Arrêté du 22 octobre 2025 autorisant au titre de l'année 2026 l'ouverture d'un concours interne à caractère professionnel pour l'accès au corps des ingénieurs des ponts, des eaux et des forêts",
+ "provision": "textes/arrete/2025/arrete-2025-10-22-534315#art:7",
+ "quoted_words": "Le certificat médical est transmis par ces candidats au plus tard le vendredi 14 février 2026, conformément aux dispositions de l'article R. 325-54 du code général de la fonction publique.",
+ "reason": "'vendredi 14 février 2026': 2026-02-14 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr4cx6e",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_22921ed1c33c112d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

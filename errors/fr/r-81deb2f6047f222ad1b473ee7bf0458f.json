@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:81deb2f6047f222ad1b473ee7bf0458f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/60308_PLU_20241028",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Hémévillers",
+ "provision": "acts/reglement/2024/60308_PLU_20241028#art:6",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60308/b8024a24e64b817c512ab75bf5bad08f/60308_reglement_20241028.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxza1d1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d7929d9323f8b5eb129d6185a8d9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2016/arrete-2016-02-23-183877",
+ "act_title": "Arrêté du 23 février 2016 relatif aux fonctions de surveillance exercées par le directeur de la sécurité aéronautique d'Etat pour le compte de la direction de la sécurité de l'aviation civile",
+ "provision": "textes/arrete/2016/arrete-2016-02-23-183877#art:4",
+ "quoted_words": "après vérification par la direction de la sécurité aéronautique d'Etat (DSAÉ), que le prestataire remplit les conditions prévues à l'article 8 ter du règlement (CE) n° 216/2008 susvisé pour la délivrance d'un certificat européen de prestataire de services de navigation aérienne.",
+ "reason": "cites règlement (CE) n° 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kapx210",
+ "proof_ids": []
+}

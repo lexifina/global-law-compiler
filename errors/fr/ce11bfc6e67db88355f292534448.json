@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ce11bfc6e67db88355f292534448",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/05/arrete-2021-04-02-473763",
+ "act_title": "Arrêté du 2 avril 2021 autorisant au titre de l'année 2021 l'ouverture d'un concours professionnel pour l'accès au grade de chef technicien de l'environnement",
+ "provision": "2021/05/arrete-2021-04-02-473763#text",
+ "quoted_words": "demande d'aménagement spécifique seront impérativement téléversées sur le site des concours du ministère de la transition écologique au plus tard, le vendredi 22 juillet 2021 à midi (heure de Paris) à l'adresse suivante : www.concours.developpement-durable.gouv.fr.\n\nLa date de fin de saisie des insc",
+ "reason": "'vendredi 22 juillet 2021': 2021-07-22 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4scx81",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_3e79a0bb07cfe341",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

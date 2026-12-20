@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1e2641d5b2097efeb5ee66fee45962f2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/06016_PLU_20260303",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Beuil",
+ "provision": "acts/reglement/2026/06016_PLU_20260303#art:4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_06016/2351d0ff4ec3ea8971204c74df89b580/06016_reglement_20260303.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvddr18",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:45ce76ee8eb71baab259a1fae258bbc3",
+ "country": "za",
+ "kind": "Repeated word",
+ "act": "acts/by-law/2015/municipal-planning-eng",
+ "act_title": "Municipal Planning By-law, 2015",
+ "provision": "acts/by-law/2015/municipal-planning-eng#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://openbylaws.org.za/akn/za-cpt/act/by-law/2015/municipal-planning/eng@2020-02-03/publication",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:028t1h376",
+ "proof_ids": []
+}

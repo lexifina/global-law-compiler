@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c13af3b78d7745f4b9e302bad094",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2005/101-28",
+ "act_title": "Закон о изменама закона којима су одређене новчане казне за привредне преступе и прекршаје",
+ "provision": "zakon/2005/101-28#art:66",
+ "quoted_words": "У члану 280. речи: \"од 600 до 6.000 нових динара\" замењују се речима: \"од од 3.600 до 36.000 динара\".",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/d4b95e26-e2f3-4f83-bfb0-7fd33364f623",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020pmnbfb",
+ "proof_ids": []
+}

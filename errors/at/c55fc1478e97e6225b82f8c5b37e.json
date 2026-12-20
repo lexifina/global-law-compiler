@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c55fc1478e97e6225b82f8c5b37e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2003/finsg",
+ "act_title": "",
+ "provision": "bundesgesetze/2003/finsg#par:2",
+ "quoted_words": "- b) Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 1 der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, ABl. Nr. L 145 vom 30. April 2004, S 66,",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9wa8d",
+ "proof_ids": []
+}

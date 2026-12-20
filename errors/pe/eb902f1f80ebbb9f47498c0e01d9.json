@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb902f1f80ebbb9f47498c0e01d9",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-legislativos/2016/1284-decreto-legislativo-que-crea-el-fondo-de-inversion-agua",
+ "act_title": "Decreto Legislativo N° 1284, DECRETO LEGISLATIVO QUE CREA EL FONDO DE INVERSIÓN AGUA SEGURA",
+ "provision": "decretos-legislativos/2016/1284-decreto-legislativo-que-crea-el-fondo-de-inversion-agua#pre",
+ "quoted_words": "Que, mediante Ley N° 30506, el Congreso de la República ha delegado en el Poder Ejecutivo, la facultad de legislar en en materia de reactivación económica y formalización, seguridad ciudadana, lucha contra la corrupción, agua y saneamiento y reorganización de Petroperú S.A., por el plazo de noventa",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/01284.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01px2jgc8",
+ "proof_ids": []
+}

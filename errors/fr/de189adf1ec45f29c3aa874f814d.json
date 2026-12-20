@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "de189adf1ec45f29c3aa874f814d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/07/arrete-2014-06-20-190768",
+ "act_title": "Arrêté du 20 juin 2014 portant ouverture de l'examen professionnel d'avancement au grade d'éducateur des activités physiques et sportives principal de 1re classe (session 2015) par le centre de gestion de la Haute-Garonne",
+ "provision": "2014/07/arrete-2014-06-20-190768#text",
+ "quoted_words": "L'épreuve écrite d'admissibilité se déroulera à compter du mercredi 20 janvier 2015 dans la Haute-Garonne.",
+ "reason": "'mercredi 20 janvier 2015': 2015-01-20 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpscg2e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7635003773a76428",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

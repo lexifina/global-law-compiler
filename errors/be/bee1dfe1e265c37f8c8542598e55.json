@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bee1dfe1e265c37f8c8542598e55",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "reglement/justel/1950/1950090750",
+ "act_title": "7 SEPTEMBRE 1950. - Règlements particuliers de certaines voies navigables. <Pour des raisons techniques, ces règlements ont été subdivisés en articles fictifs : art. 1 - 36.7.>",
+ "provision": "reglement/justel/1950/1950090750#art:11",
+ "quoted_words": "rvaart et de la Zuidleede, au lieu dit Splettersput de la commune de Daknam, jusqu'à son embouchure dans l'Escaut, sur une longueur de 23,560 mètres. (De nuit, l'embouchure de la Durme dans l'Escaut est délimitée par deux feux placés à proximité : un rouge en amont et un blanc en aval.\nLe Rupel s'ét",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1950090750&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004bjga16",
+ "proof_ids": []
+}

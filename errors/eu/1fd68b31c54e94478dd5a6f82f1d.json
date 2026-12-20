@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fd68b31c54e94478dd5a6f82f1d",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2023/588",
+ "act_title": "Regulation (EU) 2023/588 of the European Parliament and of the Council of 15 March 2023 establishing the Union Secure Connectivity Programme for the period 2023-2027",
+ "provision": "regulation/2023/588#art:39",
+ "quoted_words": "participation of a third country to any Union programme, the Programme shall be open to the participation of members of EFTA which are members of EEA), as well as of the following third countries:\n(a) acceding countries, candidate countries and potential candidates, in accordance with the general p",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0588",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j5z4755",
+ "proof_ids": []
+}

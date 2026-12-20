@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a974b2b5ba84a2fbd1c1711c2f94",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2021/tkg-2021",
+ "act_title": "",
+ "provision": "bundesgesetze/2021/tkg-2021#par:188",
+ "quoted_words": "- 10. der Verordnung (EU) Nr. 531/2012 vom 13.06.2012 über das Roaming in öffentlichen Mobilfunknetzen in der Union (Neufassung), ABl. Nr. L 172 vom 30.06.2009, S. 10, zuwiderhandelt;",
+ "reason": "cites Verordnung (EU) Nr. 531/2012, which is repealed since 2022-06-30 (replaced by CELEX 32022R0612)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h3xp3c",
+ "proof_ids": []
+}

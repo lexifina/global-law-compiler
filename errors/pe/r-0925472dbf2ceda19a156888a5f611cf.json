@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0925472dbf2ceda19a156888a5f611cf",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1992/25869-modifican-la-ley-organica-del-poder-judicial",
+ "act_title": "Decreto Ley N° 25869, Modifican la Ley Orgánica del Poder Judicial",
+ "provision": "decretos-leyes/1992/25869-modifican-la-ley-organica-del-poder-judicial#art:11",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/25869.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pyjk23b",
+ "proof_ids": []
+}

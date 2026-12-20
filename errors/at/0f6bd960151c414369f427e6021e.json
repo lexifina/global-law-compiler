@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f6bd960151c414369f427e6021e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2005/psg-2004",
+ "act_title": "",
+ "provision": "bundesgesetze/2005/psg-2004#par:5",
+ "quoted_words": "- 3. die Empfehlungen der Europäischen Kommission zur Festlegung von Leitlinien für die Beurteilung der Produktsicherheit (Art. 3 der Richtlinie 2001/95/EG);",
+ "reason": "cites Richtlinie 2001/95/EG, which is repealed since 2024-12-12 (replaced by CELEX 32023R0988)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gr3192",
+ "proof_ids": []
+}

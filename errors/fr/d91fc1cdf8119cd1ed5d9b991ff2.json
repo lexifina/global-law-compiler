@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d91fc1cdf8119cd1ed5d9b991ff2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/12/arrete-2010-12-01-161875",
+ "act_title": "Arrêté du 1er décembre 2010 autorisant au titre de l'année 2011 l'ouverture de concours pour le recrutement d'inspecteurs de la jeunesse et des sports",
+ "provision": "2010/12/arrete-2010-12-01-161875#text",
+ "quoted_words": "Les épreuves écrites d'admissibilité auront lieu à partir du mardi 14 février 2011 dans les centres suivants :",
+ "reason": "'mardi 14 février 2011': 2011-02-14 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz8qj10",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_9776246d398698bb",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

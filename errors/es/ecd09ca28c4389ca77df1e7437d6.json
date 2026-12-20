@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ecd09ca28c4389ca77df1e7437d6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2009/BOE-A-2009-8961",
+ "act_title": "Real Decreto 899/2009, de 22 de mayo, por el que se aprueba la carta de derechos del usuario de los servicios de comunicaciones electrónicas.",
+ "provision": "estatal/real-decreto/2009/BOE-A-2009-8961#art:1",
+ "quoted_words": "ontrol editorial sobre dichos contenidos; quedan excluidos, asimismo, los servicios de la sociedad de la información definidos en el artículo 1 de la Directiva 98/34/CE del Parlamento Europeo y del Consejo de 22 de junio de 1998 por la que se establece un procedimiento de información en materia de l",
+ "reason": "cites Directiva 98/34/CE, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-8961",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrk19f9",
+ "proof_ids": []
+}

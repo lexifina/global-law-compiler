@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b366efffe9b6c570cdae09f901ffe3f5",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/1999/BOE-A-1999-24785",
+ "act_title": "Ley 54/1999, de 29 de diciembre, de Presupuestos Generales del Estado para el año 2000.",
+ "provision": "estatal/ley/1999/BOE-A-1999-24785#art:26",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-24785",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hpnz3d7",
+ "proof_ids": []
+}

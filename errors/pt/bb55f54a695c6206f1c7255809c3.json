@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb55f54a695c6206f1c7255809c3",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1967/47xxx/47508",
+ "act_title": "Decreto n.º 47508",
+ "provision": "legislacao/decreto/1967/47xxx/47508#art:3",
+ "quoted_words": "Paços do Governo da República, 24 de Janeiro de 1967. - AMÉRICO DEUS RODRIGUES THOMAZ - António de de Oliveira Salazar - Inocêncio Galvão Teles.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/47508-1967-500897",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z6xbwcc",
+ "proof_ids": []
+}

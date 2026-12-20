@@ -1,0 +1,81 @@
+# Test of docs/reproduce/lint.md, 2026-12-17T12:26Z
+# Guide commit fd191464586a40a2b2fbd0ccddc461d784d5dc0a; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# This run used a draft (fd191464586a40a2b2fbd0ccddc461d784d5dc0a) of the guide commit; the commands of this page are identical in 98ab3308.
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ pin=a4fbdda050f1109299dc8123311176a5d4afbc92
+$ git init -q andorra-law
+$ git -C andorra-law fetch -q --depth 1 --filter=blob:none https://github.com/lexifina/andorra-law.git a4fbdda050f1109299dc8123311176a5d4afbc92
+$ git -C andorra-law sparse-checkout set --no-cone /lleis/
+$ git -C andorra-law checkout -q FETCH_HEAD
+$ find andorra-law/lleis -type f
+$ wc -l
+33020
+$ python3 -I <work>/glc/tools/scan_modules.py --lang ca --cc ad andorra-law/lleis
+33020 files, 2 flags
+$ python3 -c 'import collections,json,sys; c=collections.Counter(json.loads(l)["check"] for l in open(sys.argv[1])); print(sorted(c.items()))' flags-ad.jsonl
+[('gaps', 2)]
+$ grep -F 2018-031/article-108.md flags-ad.jsonl
+$ python3 -c 'import json,sys; [print(r["check"], r["score"], repr(r["words"])) for r in map(json.loads, sys.stdin)]'
+gaps 81 '200 a 499 assalariats: 9 membres.\ne) A les empreses de més de 500 assalariats'
+$ set -euo pipefail
+$ git clone -q /data/lint/engine engine
+$ git -C engine checkout -q 40f9ab2c2841b49f641b7da552905c5a629cd283
+$ python3 -m venv .venv
+$ . .venv/bin/activate
+$$ deactivate nondestructive
+$$ '[' -n '' ']'
+$$ '[' -n '' ']'
+$$ hash -r
+$$ '[' -n '' ']'
+$$ unset VIRTUAL_ENV
+$$ unset VIRTUAL_ENV_PROMPT
+$$ '[' '!' nondestructive = nondestructive ']'
+$$ '[' linux-gnu = cygwin ']'
+$$ '[' linux-gnu = msys ']'
+$$ export VIRTUAL_ENV=<work>/run/.venv
+$$ VIRTUAL_ENV=<work>/run/.venv
+$$ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ PATH=<work>/run/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ export PATH
+$$ '[' -n '' ']'
+$$ '[' -z '' ']'
+$$ _OLD_VIRTUAL_PS1=
+$$ PS1='(.venv) '
+$$ export PS1
+$$ VIRTUAL_ENV_PROMPT='(.venv) '
+$$ export VIRTUAL_ENV_PROMPT
+$$ hash -r
+$ pip -q --disable-pip-version-check install pyarrow==26.0.1 regex==2026.12.10 PyYAML==6.0.4 duckdb==2.0.1 lxml==6.2.1 polars==2.2.0
+$ mkdir -p corpora ref
+$ git init -q corpora/austria-law
+$ git -C corpora/austria-law fetch -q --depth 1 https://github.com/lexifina/austria-law.git edc790b8f00d2a8bb5e1251dfef1533f28e2bb1b
+$ git -C corpora/austria-law checkout -q FETCH_HEAD
+$ echo '[{"code":"AT","name":"Austria","fam":"de","repo":"austria-law"}]'
+$ export LINT_CORPORA=<work>/run/corpora LINT_INDEX=<work>/run/index LINT_ROWS=<work>/run/rows.json
+$ LINT_CORPORA=<work>/run/corpora
+$ LINT_INDEX=<work>/run/index
+$ LINT_ROWS=<work>/run/rows.json
+$ export LAWLINT_INDEX=<work>/run/index LAWLINT_RESULTS=<work>/run/results LAWLINT_REF=<work>/run/ref
+$ LAWLINT_INDEX=<work>/run/index
+$ LAWLINT_RESULTS=<work>/run/results
+$ LAWLINT_REF=<work>/run/ref
+$ grep -E '^at'
+at austria-law: 7039 acts 92429 provs q={'ok': 91178, 'unread': 1103, 'ocr_suspect': 148} fam={'A': 7039, 'B': 0} err=0 162.0s
+at: pass 1 7039 acts 38s
+at: held levels not analysed: 1158 documents, 1701 provisions {'other_docs': 1158}
+at: 93 faults {'punctuation': 26, 'duplicateDesignation': 37, 'extraWord': 27, 'figureSlip': 3} citations 627014 {'self': 432657, 'not_found_in_act': 85042, 'ambiguous': 33844, 'not_held': 55803, 'external': 15344, 'eu': 3895, 'resolved': 429} errors 0 243s
+$ python3 -c 'import collections,json; print(collections.Counter(json.loads(l)["kind"] for l in open("results/at/faults.jsonl")).most_common())'
+[('duplicateDesignation', 37), ('extraWord', 27), ('punctuation', 26), ('figureSlip', 3)]
+$ cd engine
+$ python3 -c 'import json,sys; r=json.loads(sys.stdin.readline()); print(r["kind"], "|", r["explanation"])'
+$ python -m lawlint.cli text hu 'Határidő: 2015. április 31., azt követően évente'
+figureSlip | '2015. április 31.': no such date
+$ cd engine
+$ python -m lawlint.cli text en 'The Minister shall publish the the list of bodies (other than companies.'
+$ python3 -c 'import json,sys; [print(r["kind"], "|", r["explanation"]) for r in map(json.loads, sys.stdin)]'
+extraWord | 'the the': the word is printed twice
+punctuation | a parenthesis is opened and never closed
+# exit 0
+# end 2026-12-17T12:36Z

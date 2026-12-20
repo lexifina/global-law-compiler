@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "537ec234f4d068f019942b7a9519",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-06-07-187944",
+ "act_title": "Arrêté du 7 juin 2011 relatif aux modalités d'octroi de l'aide à la restructuration et à la reconversion du vignoble pour la campagne 2010-2011",
+ "provision": "textes/arrete/2011/arrete-2011-06-07-187944#art:4",
+ "quoted_words": "― des éléments permettant l'évaluation prévue à l'article 188 bis, paragraphe 6, du règlement (CE) n° 1234/2007 susvisé.",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mf0xgd1",
+ "proof_ids": []
+}

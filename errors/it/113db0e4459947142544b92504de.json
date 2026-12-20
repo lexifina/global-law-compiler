@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "113db0e4459947142544b92504de",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/32",
+ "act_title": "Riordino della disciplina in materia di artigianato.",
+ "provision": "acts/legge-regionale/2000/32#art:9",
+ "quoted_words": "2. Sono tenute ad iscriversi all'albo tutte le imprese aventi i requisiti previsti dagli artt. 2, 3 e 4 (della legge 8 agosto 1985, n. 443, e successive modificazioni ed integrazioni.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/12/16/000R0507/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq94s62",
+ "proof_ids": []
+}

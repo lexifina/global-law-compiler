@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42c3cb5994fb55a615deee24a25b",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2014/arrete-2014-09-02-420724",
+ "act_title": "Arrêté du 2 septembre 2014 relatif aux prescriptions générales applicables aux installations relevant du régime de l'enregistrement au titre de la rubrique n° 2410 (installation où l'on travaille le bois ou matériaux combustibles analogues) de la nomenclature des installations classées pour la protection de l'environnement",
+ "provision": "textes/arrete/2014/arrete-2014-09-02-420724#art:2",
+ "quoted_words": "\" Produits connexes \" : chutes ou résidus de bois (peuvent provenir de la première ou de la deuxième transformation.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00md2x6b3",
+ "proof_ids": []
+}

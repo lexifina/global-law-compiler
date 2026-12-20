@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "693d197d286a105d7369d1b0e5c5",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1999/23-electricity-regulation-act-1999",
+ "act_title": "Electricity Regulation Act 1999",
+ "provision": "acts/1999/23-electricity-regulation-act-1999#sec:9",
+ "quoted_words": "(I) co-ordination of national emergency measures referred to in Article 8 of Directive 2004/67/EC of 26 April 2004 of the European Parliament and of the Council,",
+ "reason": "cites Directive 2004/67/EC, which is repealed since 2012-06-03 (replaced by CELEX 32010R0994)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1999/act/23/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtpw16b",
+ "proof_ids": []
+}

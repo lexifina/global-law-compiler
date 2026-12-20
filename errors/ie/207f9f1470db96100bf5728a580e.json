@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "207f9f1470db96100bf5728a580e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2011/3-communications-retention-of-data-act-2011",
+ "act_title": "Communications (Retention of Data) Act 2011",
+ "provision": "acts/2011/3-communications-retention-of-data-act-2011#sec:4",
+ "quoted_words": "(2) The Data Protection Commissioner is hereby designated as the national supervisory authority for the purposes of this Act and Directive No. 2006/24/EC of the European Parliament and of the Council.",
+ "reason": "cites Directive No. 2006/24/EC, which is expired since 2006-05-03",
+ "official_url": "https://www.irishstatutebook.ie/eli/2011/act/3/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvph62d",
+ "proof_ids": []
+}

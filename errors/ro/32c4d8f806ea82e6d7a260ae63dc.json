@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "32c4d8f806ea82e6d7a260ae63dc",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "oug/2008/115",
+ "act_title": "Ordonanța de urgență a Guvernului nr. 115/2008 pentru modificarea Ordonanţei de urgenţă a Guvernului nr. 25/2007 privind stabilirea unor măsuri pentru reorganizarea aparatului de lucru al Guvernului",
+ "provision": "oug/2008/115#art:1",
+ "quoted_words": "Ordonanța de urgență a Guvernului nr. 25/2007 privind stabilirea unor măsuri pentru reorganizarea aparatului de lucru al Guvernului, publicată în în Monitorul Oficial al României, Partea I, nr. 270 din 23 aprilie 2007, aprobată cu modificări și completări prin Legea nr. 99/2008, se modifică după cum",
+ "reason": "'în în': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/97646",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ro",
+ "provision_key": "p:020hma958",
+ "proof_ids": []
+}

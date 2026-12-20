@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2245e0a13ee27684eae73c544694",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2011/BOE-A-2011-7630",
+ "act_title": "Ley 8/2011, de 28 de abril, por la que se establecen medidas para la protección de las infraestructuras críticas.",
+ "provision": "estatal/ley/2011/BOE-A-2011-7630#art:2",
+ "quoted_words": "e, sobre la identificación y designación de Infraestructuras Críticas Europeas y la evaluación de la necesidad de mejorar su protección (en adelante, Directiva 2008/114/CE).\n\ng) Zona crítica: aquella zona geográfica continua donde estén establecidas varias infraestructuras críticas a cargo de operad",
+ "reason": "cites Directiva 2008/114/CE, which is repealed since 2024-10-17 (replaced by CELEX 32022L2557)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-7630",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hs6dtf3",
+ "proof_ids": []
+}

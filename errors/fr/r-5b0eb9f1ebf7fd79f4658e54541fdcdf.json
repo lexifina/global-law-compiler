@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5b0eb9f1ebf7fd79f4658e54541fdcdf",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/69228_PLU_20260629",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chabanière",
+ "provision": "acts/reglement/2026/69228_PLU_20260629#title:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69228/f4fc12bbc9f49d4f1007938123e50e0a/69228_reglement_20260629.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v3e2be",
+ "proof_ids": []
+}

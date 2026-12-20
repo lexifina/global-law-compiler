@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2bd8124cd83017c9a7136f78a7da",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2022/iwg-2022",
+ "act_title": "",
+ "provision": "bundesgesetze/2022/iwg-2022#par:3",
+ "quoted_words": "nte, die aufgrund ihrer Eigenschaft als vertrauliche Informationen über den Schutz kritischer Infrastrukturen im Sinne des Artikels 2 Buchstabe d der Richtlinie 2008/114/EG über die Ermittlung und Ausweisung europäischer kritischer Infrastrukturen und die Bewertung der Notwendigkeit, ihren Schutz zu",
+ "reason": "cites Richtlinie 2008/114/EG, which is repealed since 2024-10-17 (replaced by CELEX 32022L2557)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jtcpf8",
+ "proof_ids": []
+}

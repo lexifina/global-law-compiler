@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4dfd620302d1edb8bff68eea6aa7",
+ "country": "ne",
+ "kind": "Punctuation",
+ "act": "codes/code-electoral",
+ "act_title": "Loi organique n° 2017-64 du 14 août 2017 portant Code électoral du Niger, modifiée par la loi n° 2019-38 du 18 juillet 2019",
+ "provision": "codes/code-electoral#art:60",
+ "quoted_words": "Commission) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gouv.ne/images/textes-fondamentaux/codeelectoral.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "038bf346539aa9362b69f431339c",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2018/arrete-2018-06-25-249151",
+ "act_title": "Arrêté du 25 juin 2018 relatif à l'allocation de soutien familial et du titre exécutoire prévu à l'article L. 582-2 du code de la sécurité sociale",
+ "provision": "textes/arrete/2018/arrete-2018-06-25-249151#legiarti:37249183",
+ "quoted_words": "- possibilité de faire prendre et de faire ramener l'enfant par une personne de confiance au domicile de l'autre parent (identité de la personne de confiance :",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv6rnb1",
+ "proof_ids": []
+}

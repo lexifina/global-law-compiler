@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9d079de3e9ab023a16de3c4fb5b",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1961/1967",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Catanzaro.",
+ "provision": "normativa/dpr/1961/1967#art:16",
+ "quoted_words": "Quando ne sia riconosciuta la necessita' il il Ministro per la pubblica istruzione scioglie, con suo decreto, il Consiglio di amministrazione e nomina un commissario governativo per l'amministrazione straordinaria, fissando il termine entro il quale il Consiglio di amministrazione dovra' essere rico",
+ "reason": "'il il': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chfjz14",
+ "proof_ids": []
+}

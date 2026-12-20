@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d5d1ea2b00c3f967f43495fbaba",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "lois/2000/00-002-portant-statuts-des-collectivites-territoriales",
+ "act_title": "Loi n° 00-002 du 16 février 2000",
+ "provision": "lois/2000/00-002-portant-statuts-des-collectivites-territoriales#art:67",
+ "quoted_words": "du maintien du bon ordre dans les endroits de rassemblement tels que les foires, marchés, fêtes, spectacles, débits de boissons, jeux, édifices de cultes) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/lois/loi-00-002-2000-02-16-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228bmnfc",
+ "proof_ids": []
+}

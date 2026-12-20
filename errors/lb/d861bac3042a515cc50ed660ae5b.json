@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d861bac3042a515cc50ed660ae5b",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1977/5",
+ "act_title": "بتعديل البند 1 من المادة 17 من القانون الموضوع موضع التنفيذ بالمرسوم رقم 1306 تاريخ 18-6-1971 (نظام وزارة الخارجية والمغتربين) والجدول رقم 1 الملحق به",
+ "provision": "القوانين/1977/5#art:1",
+ "quoted_words": "عدل نص البند 1 من المادة 17 من القانون الموضوع موضع التنفيذ بالمرسوم رقم 1306 تاريخ 18/6/1971 (نظام وزارة) الخارجية والمغتربين وتحديد ملاكاتها العددية) على الوجه التالي: \"للحكومة ان تعين بصورة استثنائية بمرسوم يتخذ في مجلس الوزراء سفراء من خارج الملاك ضمن الاعتمادات المدرجة لهذه الغاية في الموازنة,",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=170404&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01gxa2721",
+ "proof_ids": []
+}

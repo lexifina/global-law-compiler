@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:98e7340d3a76d49bd934acb26d2d14bb",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decree/2023/409-64af07962bf8",
+ "act_title": "Decreto N° 409/2023",
+ "provision": "acts/decree/2023/409-64af07962bf8#art:3~3",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://biblioteca.arca.gob.ar/dcp/DEC_C_000409_2023_08_09",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:0025d8p2c",
+ "proof_ids": []
+}

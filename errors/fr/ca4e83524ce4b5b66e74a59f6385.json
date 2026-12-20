@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca4e83524ce4b5b66e74a59f6385",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-12-08-628800",
+ "act_title": "Arrêté du 8 décembre 1999 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles à moteur en ce qui concerne les inscriptions réglementaires.",
+ "provision": "textes/arrete/1999/arrete-1999-12-08-628800#art:3",
+ "quoted_words": "TAC) autodrome de Linas-Montlhéry, BP 212, 91311 Linas-Montlhéry, est chargé des essais et inspections permettant le contrôle des prescriptions de la directive 93/34/CEE, telle que modifiée par la directive 1999/25/CE susvisée.\n\nLes essais et inspections sont à la charge du demandeur de la réception",
+ "reason": "cites directive 93/34/CEE, which is repealed since 2010-05-31 (replaced by CELEX 32009L0139)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nkn2pcf",
+ "proof_ids": []
+}

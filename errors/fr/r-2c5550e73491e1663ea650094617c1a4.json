@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2c5550e73491e1663ea650094617c1a4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/44159_PLU_20231016",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Fiacre-sur-Maine",
+ "provision": "acts/reglement/2023/44159_PLU_20231016#chap:1~2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44159/aa38e9734647d861fe2b1b360e0179d8/44159_reglement_20231016.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6g9f2b",
+ "proof_ids": []
+}

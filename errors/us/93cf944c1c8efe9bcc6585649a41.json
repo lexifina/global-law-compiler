@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "93cf944c1c8efe9bcc6585649a41",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "code/title-46",
+ "act_title": "Official Code of Georgia Annotated, Title 46. Public Utilities and Public Transportation",
+ "provision": "code/title-46#sec:46-3-113",
+ "quoted_words": "(d) The election committee shall then meet for the second time on Monday, June 29, 1975, at the same time and place to receive any other nominations to the authority that may be made. A vote shall then be taken; and the nine nominees receiving the largest number of votes cast by a quorum of the elec",
+ "reason": "'Monday, June 29, 1975': 1975-06-29 is not a Monday",
+ "official_url": "https://georgiacommons.org/code/title/46",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025539xc7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_29af7159c12bfcdf",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

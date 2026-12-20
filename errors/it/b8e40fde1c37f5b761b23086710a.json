@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8e40fde1c37f5b761b23086710a",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/1990/332",
+ "act_title": "Regolamento sulla decorrenza dell'applicazione dei nuovi programmi di esame per il conseguimento, l'estensione di validita' e la revisione delle patenti di guida, nonche' sulle modalita' di svolgimento degli esami.",
+ "provision": "normativa/decreto/1990/332#art:1",
+ "quoted_words": "Fattori di sicurezza concernenti il carico del veicolo e le persone trasportate: conseguenze dello spostamento del carico carico trasportabile - numero di persone trasportabili - uso delle cinture di sicurezza (escluso patente categ. A) - trasporto bambini uso del casco (patente categ. A).",
+ "reason": "'carico carico': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5gfk64",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de3613d4ad6bbf890a4c1329f7e0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/1999/060",
+ "act_title": "Legge regionale 19 novembre 1999, n. 60 - Agenzia Regionale Toscana per le Erogazioni in Agricoltura (ARTEA).",
+ "provision": "lr/1999/060#art:5",
+ "quoted_words": "he comportano investimenti, nel rispetto della normativa europea in materia di organismi pagatori di aiuti, contributi e premi finanziati FEAGA e dal (FEASR.\n3 bis. Nei casi diversi dal comma 3, in cui parte degli adempimenti relativi alla funzione di autorizzazione al pagamento siano svolti da sogg",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://raccoltanormativa.consiglio.regione.toscana.it/articolo?urndoc=urn:nir:regione.toscana:legge:1999-11-19;60",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bmjsc9d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a1c9e7321a2c226980f4ecd612c3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1982/arrete-1982-07-02-742453",
+ "act_title": "Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes.",
+ "provision": "textes/arrete/1982/arrete-1982-07-02-742453#art:69bis",
+ "quoted_words": "En exploitation, les véhicules de transports en commun de personnes des classes B, II et III, réceptionnés selon les dispositions de la directive 2007/46/CE du Parlement et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des système",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzd1f4e",
+ "proof_ids": []
+}

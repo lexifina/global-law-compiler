@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "525fcd106e84f88d72c4365c3359",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2006/decret-2006-1074",
+ "act_title": "Décret n°2006-1074 du 28 août 2006 pris en application de l'article 25 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005.",
+ "provision": "textes/decret/2006/decret-2006-1074#art:2",
+ "quoted_words": "écembre 2005 susvisée, on entend par \" quantité de référence notifiée \" la quantité de référence disponible au sens du paragraphe k de l'article 5 du règlement (CE) n° 1788/2003 susvisé, telle que notifiée en application des dispositions de l'article 5 du règlement (CE) n° 595/2004 susvisé.\n\nCette q",
+ "reason": "cites règlement (CE) n° 1788/2003, which is repealed since 2008-03-31 (replaced by CELEX 32007R1234)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nd15c41",
+ "proof_ids": []
+}

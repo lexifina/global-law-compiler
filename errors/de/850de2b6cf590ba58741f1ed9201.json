@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "850de2b6cf590ba58741f1ed9201",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvg",
+ "act_title": "Luftverkehrsgesetz",
+ "provision": "bund/gesetze/luftvg#par:2",
+ "quoted_words": "uge in einem Mitgliedstaat der Europäischen Union eingetragen und zum Verkehr zugelassen sind und über ein Lufttüchtigkeitszeugnis nach Artikel 5 der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftf",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6kw59b",
+ "proof_ids": []
+}

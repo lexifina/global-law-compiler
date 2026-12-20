@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "407f0537fe316ef066f7b2705f2f",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "decretos/2024/009-el-congreso-nacional",
+ "act_title": "Decreto 9-2024",
+ "provision": "decretos/2024/009-el-congreso-nacional#art:17",
+ "quoted_words": "re el Banco Centroamericano de Integración Económica y la República de [ ], para [Primer / Cualquier] Desembolso, por este medio se solicita realizar el el desembolso No. [ ( )] por la cantidad de [ ] DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$[_______________]) .\nLa presente solicitud de desembol",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital/20240307-36479/download",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00re0at25",
+ "proof_ids": []
+}

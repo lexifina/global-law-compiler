@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02fec77e6d0be1ba6d595ad32ffa",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/098",
+ "act_title": "DECRETO Nº 098 DE 03 DE JUNHO DE 2019. DECLARA SITUAÇÃO ANORMAL CARACTERIZADA COMO SITUAÇÃO DE EMERGÊNCIA EM TODO O TERRITÓRIO DO MUNICÍPIO EM VIRTUDE DE ALTISSIMA PRECIPITAÇÃO PLUVIOMÉTRICA.",
+ "provision": "acts/decreto/2019/098#art:5",
+ "quoted_words": "Art. 5º. Este Decreto entra em vigor na data de sua publicação, devendo viger por um prazo de 60 (trinta) dias.",
+ "reason": "'60 (trinta)': the words say 30, the figures 60",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/4a88229a-1206-4992-b556-466d7ca8fa95/resource/764e09d3-abfa-4ad3-bf07-ca55edae4d68/download/cigadados_publicacoes_2019_06_04.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007j7hfbe",
+ "proof_ids": []
+}

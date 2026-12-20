@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b47f0039d5aef725f3c48d33acbc",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/02/arrete-2025-02-13-163639",
+ "act_title": "Arrêté du 13 février 2025 modifiant l'arrêté du 13 janvier 2025 portant ouverture des concours d'admission au cycle de formation des élèves directeurs d'établissement sanitaire, social et médico-social",
+ "provision": "2025/02/arrete-2025-02-13-163639#text",
+ "quoted_words": "I. - La période d'inscription en ligne est prolongée jusqu'au lundi 3 mars 2005.",
+ "reason": "'lundi 3 mars 2005': 2005-03-03 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcmvre5",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_9e37030af37410ea",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

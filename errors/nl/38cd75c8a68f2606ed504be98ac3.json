@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38cd75c8a68f2606ed504be98ac3",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2007/247-BWBR0023114",
+ "act_title": "Besluit Tarieven Ctgb 2008",
+ "provision": "zbo/2007/247-BWBR0023114#art:8",
+ "quoted_words": "n aanvraag tot herregistratie van een in Nederland toegelaten gewasbeschermingsmiddel op basis van een bestaande stof die is geplaatst op Annex I van Richtlijn 91/414/EEG en waar bij de beoordeling gebruik wordt gemaakt van een in een andere lidstaat van de Europese Unie uitgevoerde beoordeling als",
+ "reason": "cites Richtlijn 91/414/EEG, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "https://wetten.overheid.nl/BWBR0023114",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nszd5b5",
+ "proof_ids": []
+}

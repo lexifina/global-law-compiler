@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a54138f531ce580a8afe6738ab9be73b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/30210_PLU_20240708",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Quissac",
+ "provision": "acts/reglement/2024/30210_PLU_20240708#doc:10/ann:8",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_30210/bda482cd2c8ea6f1affcb3245aa45f67/30210_reglement_20240708.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k12z2e8",
+ "proof_ids": []
+}

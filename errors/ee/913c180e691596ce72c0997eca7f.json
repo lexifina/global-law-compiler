@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "913c180e691596ce72c0997eca7f",
+ "country": "ee",
+ "kind": "List numbering",
+ "act": "riigikogu/seadused/2001/9-266-se",
+ "act_title": "Eelnõu",
+ "provision": "riigikogu/seadused/2001/9-266-se#par:17",
+ "quoted_words": "3) gaasipüstoli ja -revolvri padrun.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gnr4e8f",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_23b2f7402e607049",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5265619e16de921c0cc13f663e50",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-8563",
+ "act_title": "Real Decreto 547/2013, de 19 de julio, por el que se establecen normas básicas en cuanto al establecimiento de circunscripciones económicas y la extensión de normas en el sector de frutas y hortalizas.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-8563#art:13",
+ "quoted_words": "el importe unitario de la misma, el beneficiario o beneficiarios, y la naturaleza de los gastos a los que hace referencia el artículo 125 decies del Reglamento (CE) n.º 1234/2007, del Consejo, de 22 de octubre de 2007, y deberá remitir la información a que se refiere el primer párrafo del artículo",
+ "reason": "cites Reglamento (CE) n.º 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8563",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsk2t66",
+ "proof_ids": []
+}

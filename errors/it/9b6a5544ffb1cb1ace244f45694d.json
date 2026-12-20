@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9b6a5544ffb1cb1ace244f45694d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1081",
+ "act_title": "Norme sul trattamento economico e normativo dei dipendenti da imprese",
+ "provision": "normativa/dpr/1960/1081#ccnl-del:25/novembre:1958/art:14",
+ "quoted_words": "L'anzianita' di servizio afferente al periodo antecedente alla data di assegnazione alla categoria speciale ex categorie intermedie), di cui ai preesistenti accordi interconfederali (30 marzo 1946 per il nord e 23 maggio 1946 per il centro sud) e' considerata utile agli effetti del presente articolo",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01can4bd4",
+ "proof_ids": []
+}

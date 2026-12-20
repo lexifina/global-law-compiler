@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02fb6e78e52564e9a2a600b6af68",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r641-20-1",
+ "quoted_words": "Toutefois, les cahiers des charges relevant du règlement (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novembre 2012 modifiés dans le cadre du II du présent article ne font pas l'objet d'une nouvelle homologation.",
+ "reason": "cites règlement (UE) n° 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h6ta1",
+ "proof_ids": []
+}

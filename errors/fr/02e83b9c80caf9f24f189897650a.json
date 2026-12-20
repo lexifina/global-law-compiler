@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02e83b9c80caf9f24f189897650a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r521-68",
+ "quoted_words": "ces gaz détiennent le certificat mentionné à l'article R. 521-59, lorsque cette acquisition s'inscrit dans le cadre de l'article 11, paragraphe 4, du règlement (UE) n° 517/2014 du 16 avril 2014 ;\n\n10° Pour toute personne physique, d'acquérir à titre onéreux ou gratuit des gaz à effet de serre fluoré",
+ "reason": "cites règlement (UE) n° 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n635m22",
+ "proof_ids": []
+}

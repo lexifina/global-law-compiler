@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "475d11ce3d8d778892c1157790db",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/08/arrete-2021-07-20-914203",
+ "act_title": "Arrêté du 20 juillet 2021 modifiant les modalités d'inscription à l'examen professionnel pour l'accès au corps interministériel des attachés d'administration de l'Etat au ministère de la justice ouvert par arrêté du 8 juin 2021",
+ "provision": "2021/08/arrete-2021-07-20-914203#text",
+ "quoted_words": "La date limite de transmission du dossier RAEP prévue le lundi 16 mars 2022 pour les candidats admissibles est reportée au plus tard au vendredi 25 mars 2022.",
+ "reason": "'lundi 16 mars 2022': 2022-03-16 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kbfnq79",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_fa31c80899a9cb0f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

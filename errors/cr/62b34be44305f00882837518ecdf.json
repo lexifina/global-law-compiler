@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62b34be44305f00882837518ecdf",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1988/18691",
+ "act_title": "Decreto Ejecutivo 18691",
+ "provision": "decretos-ejecutivos/1988/18691#art:1",
+ "quoted_words": "por los efectos del del otorgamiento de los Certificados de",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=19641&param2=20914&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d78h9df",
+ "proof_ids": []
+}

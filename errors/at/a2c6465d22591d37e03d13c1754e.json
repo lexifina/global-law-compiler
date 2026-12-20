@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2c6465d22591d37e03d13c1754e",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/1937/kautionsschutzgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1937/kautionsschutzgesetz#par:8",
+ "quoted_words": "(2) Dieses Gesetz findet auf die Arbeitsverhältnisse der Heimarbeiter und der Zwischen(Stück)meister (§ 1, lit. a und b, des Gesetzes über die Regelung der Arbeits- und Lohnverhältnisse in der Heimarbeit), StGBl. Nr. 140/1918) sinngemäße Anwendung.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjzxab",
+ "proof_ids": []
+}

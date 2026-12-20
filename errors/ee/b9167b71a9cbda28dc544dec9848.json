@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9167b71a9cbda28dc544dec9848",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:12",
+ "quoted_words": "evad toiduks mittekasutatavad loomsed saadused on ette nähtud liikmesriigi või selle osa jaoks, mis on saanud õiguse nõuda lisagarantiisid EÜ Nõukogu direktiivi 64/432/EMÜ artikli 9 kohaselt või teiste samaväärsete Euroopa Liidu õigusaktide kohaselt.",
+ "reason": "cites direktiivi 64/432/EMÜ, which is repealed since 2021-04-20 (replaced by CELEX 31972L0462, 32016R0429)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsf37c",
+ "proof_ids": []
+}

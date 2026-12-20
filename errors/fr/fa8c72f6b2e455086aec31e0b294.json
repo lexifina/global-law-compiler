@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa8c72f6b2e455086aec31e0b294",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-02-628338",
+ "act_title": "Arrêté du 2 juin 1999 relatif à la réception des véhicules automobiles et de leurs équipements en matière de contrôle des émissions polluantes.",
+ "provision": "textes/arrete/1999/arrete-1999-06-02-628338#art:3",
+ "quoted_words": "stallation de catalyseurs de remplacement neufs destinés à des types de véhicules ayant fait l'objet d'une réception antérieure à l'application de la directive 2002/80/CE reste autorisée pour les véhicules en circulation.\n\nD'ici le 1er juillet 2005, les fabricants fournissent soit directement au poi",
+ "reason": "cites directive 2002/80/CE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42y16c",
+ "proof_ids": []
+}

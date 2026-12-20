@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ef251efb05c3d9c06706ab51f7f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2007/decret-2007-1303",
+ "act_title": "Décret n°2007-1303 du 3 septembre 2007 fixant les règles nationales d'éligibilité des dépenses des programmes cofinancés par les fonds structurels pour la période 2007-2013.",
+ "provision": "textes/decret/2007/decret-2007-1303#art:18",
+ "quoted_words": "Les règles d'éligibilité spécifiques au FSE, définies dans le règlement (CE) n° 1081/2006 susvisé s'appliquent aux dépenses des opérations inscrites aux programmes opérationnels cofinancés par le FSE ainsi qu'aux dépenses relevant normalement du champ d'intervention du FSE mais inscrites aux program",
+ "reason": "cites règlement (CE) n° 1081/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1304)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n72vm07",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "73ad6df7d9a5ead3d27714cc1abb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/12/arrete-2012-12-21-835957",
+ "act_title": "Arrêté du 21 décembre 2012 fixant pour 2013 les montants et les dates de versement des acomptes relatifs au transfert de compensation entre l'Etat et la CNRACL prévu par l'article 108 de la loi n° 2004-809 du 13 août 2004 modifiée relative aux libertés et responsabilités locales",
+ "provision": "2012/12/arrete-2012-12-21-835957#art:1",
+ "quoted_words": "Lundi 6 juin 2013 |",
+ "reason": "'Lundi 6 juin 2013': 2013-06-06 is not a Lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m9q4bb9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_707688c8f81f3be5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

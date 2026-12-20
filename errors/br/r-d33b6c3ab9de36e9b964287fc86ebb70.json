@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d33b6c3ab9de36e9b964287fc86ebb70",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/60233",
+ "act_title": "DECRETO Nº 60.233, DE 11 DE MAIO DE 2021",
+ "provision": "acts/decreto/2021/60233#text",
+ "quoted_words": "das das",
+ "reason": "same token",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=8277&TipArq=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0094se64d",
+ "proof_ids": []
+}

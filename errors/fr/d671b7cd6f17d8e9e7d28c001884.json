@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d671b7cd6f17d8e9e7d28c001884",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624256",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des pneumatiques des véhicules à moteur à deux ou trois roues et des quadricycles, et des véhicules à moteur à deux ou trois roues et des quadricycles en ce qui concerne le montage des pneumatiques",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624256#art:2",
+ "quoted_words": "les à moteur est accordée par le ministre chargé des transports aux pneumatiques conformes aux dispositions des annexes I et II du chapitre 1er de la directive 97/24/CE susvisée.",
+ "reason": "cites directive 97/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjbjwcb",
+ "proof_ids": []
+}

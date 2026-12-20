@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b82bfb7d31c8127b5c963cd37115",
+ "country": "ss",
+ "kind": "List numbering",
+ "act": "constitution",
+ "act_title": "The Transitional Constitution of the Republic of South Sudan, 2011",
+ "provision": "constitution#art:162",
+ "quoted_words": "(3) Names of states and their capital towns shall not be altered except by a resolution of the Council of States approved by a simple majority of all members on the recommendation of the relevant state Assembly.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://mojca.gov.ss/wp-content/uploads/2023/03/Transitional-Constitution-of-the-Republic-of-South-Sudan-2011.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "constitution",
+ "language": "en",
+ "provision_key": "p:0221r9dd5",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_c5ea4c9086df7fa7",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

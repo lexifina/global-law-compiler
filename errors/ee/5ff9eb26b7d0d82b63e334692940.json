@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ff9eb26b7d0d82b63e334692940",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:37",
+ "quoted_words": "(1) Loomseid saadusi on lubatud EÜ Nõukogu määruse 2913/92/EMÜ kohaselt importida ühendusevälisest riigist Euroopa Liidu territooriumil asuvasse vabatsooni, vabalattu või tollilattu tingimusel, et kaubasaadetise eest vastutav isik on importi kavandades esitanud piiripunkti veterinaarjärelevalve amet",
+ "reason": "cites määruse 2913/92/EMÜ, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfy4b",
+ "proof_ids": []
+}

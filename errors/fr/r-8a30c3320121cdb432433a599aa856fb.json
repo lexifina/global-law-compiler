@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8a30c3320121cdb432433a599aa856fb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/17337_PLU_20261026",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Georges-d'Oléron",
+ "provision": "acts/reglement/2026/17337_PLU_20261026#title:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17337/917cfa3911bfb35bd9ed0dc6cf23d275/17337_reglement_20261026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029n2y2f8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3386dd88e5cacb172983e3c2fe4e",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2022/43710",
+ "act_title": "Decreto Ejecutivo 43710",
+ "provision": "decretos-ejecutivos/2022/43710#art:1",
+ "quoted_words": "tículo 140, inciso 3 de la Constitución Política, los artículos 27 y 28, inciso 2, acápite b) de la Ley General de la Administración Pública, N° 6227 del del 2 de mayo de 1978 y sus reformas; Ley Orgánica del Colegio de Biólogos de Costa Rica, N° 4288 del 20 de diciembre de 1968; la Ley Orgánica del",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=98128&param2=133256&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dp9hpf0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f65f1eeebe01d233ee08478250c",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2012/649",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 czerwca 2012 r. w sprawie dodatkowych wymagań, jakie powinno spełniać krajowe laboratorium referencyjne przeprowadzające badania w kierunku pryszczycy",
+ "provision": "rozporzadzenie/2012/649#par:2",
+ "quoted_words": "- 1) działać zgodnie z „Minimalnymi normami dla laboratoriów pracujących z wirusem pryszczycy in vitro lub in vivo”, wskazanymi w załączniku XII do dyrektywy Rady 2003/85/WE z dnia 29 września 2003 r. w sprawie wspólnotowych środków zwalczania pryszczycy, uchylającej dyrektywę 85/511/EWG i decyzje 8",
+ "reason": "cites dyrektywy Rady 2003/85/WE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/649",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkk2t6c",
+ "proof_ids": []
+}

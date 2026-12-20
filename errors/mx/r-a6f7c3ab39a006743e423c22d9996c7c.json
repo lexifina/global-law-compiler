@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:a6f7c3ab39a006743e423c22d9996c7c",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/ley/2010",
+ "act_title": "",
+ "provision": "acts/ley/2010#scjn:78093",
+ "quoted_words": "viernes 22 de diciembre de 2010",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01mjpjb42",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_a7f8840a979cdd10",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

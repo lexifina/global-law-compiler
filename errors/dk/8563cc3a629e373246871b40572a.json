@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8563cc3a629e373246871b40572a",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/1993/1104",
+ "act_title": "Lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.",
+ "provision": "lov/1993/1104#par:4",
+ "quoted_words": "§ 4. Genstande, der er omfattet af Rådets forordning 3911/92/EØF af 9. december 1992 om udførsel af kulturgoder, og som befinder sig lovligt og definitivt her i landet, må ikke udføres fra Danmark til lande uden for Fællesskabets toldområde uden tilladelse fra Kulturværdiudvalget.",
+ "reason": "cites forordning 3911/92/EØF, which is repealed since 2009-03-02 (replaced by CELEX 32009R0116)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/1993/1104",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fc5xr35",
+ "proof_ids": []
+}

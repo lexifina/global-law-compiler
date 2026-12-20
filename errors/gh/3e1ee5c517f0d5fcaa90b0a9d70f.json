@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e1ee5c517f0d5fcaa90b0a9d70f",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1994/473-district-assembly-elections",
+ "act_title": "District Assembly Elections Act, 1994 (Act 473)",
+ "provision": "acts/1994/473-district-assembly-elections#sec:7",
+ "quoted_words": "(2) Any political party or organisation which contravenes subsection (1) of this section commits an offence and is liable on conviction to a fine not exceeding five million cedis.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1994-02-14",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1805",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtxceac",
+ "proof_ids": []
+}

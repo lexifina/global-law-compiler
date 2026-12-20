@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8c26e884eeafb4e52ae825e944da",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/1979/srs23-1158",
+ "act_title": "Правилник о уређајима и опреми за вршење дезинфекције и дезинсекције и о другим условима које морају испуњавати силоси, складишта и друге просторије за смештај биља",
+ "provision": "pravilnik/1979/srs23-1158#art:5",
+ "quoted_words": "5. овичним техничким заштитним рукавицама,",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/e8cc94b0-46d8-4953-9acd-5cb28d4fd3e8",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020pzftb9",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_b6f14f5fe33e6b7f",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

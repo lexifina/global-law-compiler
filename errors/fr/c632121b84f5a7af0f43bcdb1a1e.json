@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c632121b84f5a7af0f43bcdb1a1e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/01/arrete-2024-01-17-999411",
+ "act_title": "Arrêté du 17 janvier 2024 autorisant l'ouverture d'un examen professionnel pour l'avancement dans le grade d'adjoint administratif principal de 2e classe de la Caisse des dépôts et consignations organisé au titre de l'année 2025",
+ "provision": "2024/01/arrete-2024-01-17-999411#text",
+ "quoted_words": "- déposer leur dossier de RAEP, dans ce même délai de rigueur, soit au plus tard le jeudi 29 mars 2024 (12 heures, heure de Paris).",
+ "reason": "'jeudi 29 mars 2024': 2024-03-29 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr83ke2",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_85b5d63e86d63e92",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

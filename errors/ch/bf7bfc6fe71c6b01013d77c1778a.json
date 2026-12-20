@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bf7bfc6fe71c6b01013d77c1778a",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "941.31",
+ "act_title": "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)",
+ "provision": "941.31#art:15",
+ "quoted_words": "1 Die Richtigkeit der auf den Edelmetallwaren und Mehrmetallwaren angebrachten Feingehaltsangaben und Verantwortlichkeitsmarken wird durch Aufdrücken eines amtlichen Stempels (Garantiepunze bestätigt.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://fedlex.data.admin.ch/eli/cc/50/345_357_401",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00bh7sd38",
+ "proof_ids": []
+}

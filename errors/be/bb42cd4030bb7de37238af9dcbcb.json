@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb42cd4030bb7de37238af9dcbcb",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/communaute-flamande/1996/1997035791",
+ "act_title": "20 DECEMBRE 1996. - Décret contenant le budget général des dépenses de la Communauté flamande pour l'année budgétaire 1997 (TRADUCTION)",
+ "provision": "decret/communaute-flamande/1996/1997035791#art:51",
+ "quoted_words": "- les bénéficiaires subventionnés en vertu des décrets du 27 juin 1985 (institutions de formation à caractère politique et centres de documentation et archives;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/decret/1996/12/20/1997035791/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:003xngf26",
+ "proof_ids": []
+}

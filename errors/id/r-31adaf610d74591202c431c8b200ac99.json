@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:31adaf610d74591202c431c8b200ac99",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "undang-undang/1985/014-mahkamah-agung",
+ "act_title": "Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung",
+ "provision": "undang-undang/1985/014-mahkamah-agung#art:69",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://github.com/LawCodex/id",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "id",
+ "provision_key": "p:00v9pa3a8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70499b461f5c2b61ce1d2fbd28bd",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/g_g_2008",
+ "act_title": "Gesetz zur Überwachung des Verkehrs mit Grundstoffen, die für die unerlaubte Herstellung von Betäubungsmitteln missbraucht werden können",
+ "provision": "bund/gesetze/g_g_2008#par:20",
+ "quoted_words": "gen Artikel 7 Abs. 1 der Verordnung (EG) Nr. 111/2005, auch in Verbindung mit Artikel 14 Abs. 1 Unterabs. 2 oder Abs. 2 Unterabs. 2 und Anhang II der Verordnung (EG) Nr. 1277/2005, dem Bundesinstitut für Arzneimittel und Medizinprodukte die Anschrift der Geschäftsräume, von denen ein in Kategorie 3",
+ "reason": "cites Verordnung (EG) Nr. 1277/2005, which is repealed since 2015-06-29 (replaced by CELEX 32015R1011)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f13kr79",
+ "proof_ids": []
+}

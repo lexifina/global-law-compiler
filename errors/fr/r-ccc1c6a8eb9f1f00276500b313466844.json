@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ccc1c6a8eb9f1f00276500b313466844",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2008/08488_PLU_20080303",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vivier-au-Court",
+ "provision": "acts/reglement/2008/08488_PLU_20080303#doc:2/chap:iv",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_08488/a7d52e5578400a39001a134f53af6a59/08488_reglement_20080303.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6sx6e8",
+ "proof_ids": []
+}

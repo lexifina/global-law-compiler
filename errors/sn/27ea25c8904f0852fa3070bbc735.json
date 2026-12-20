@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "27ea25c8904f0852fa3070bbc735",
+ "country": "sn",
+ "kind": "Numbers and dates",
+ "act": "decrets/2007/decret-2007-1154",
+ "act_title": "DECRET n° 2007-1154 en date du 4 octobre 2007 fixant les trimestres et la durée des Congés et vacances dans les établissements scolaires pour l'année scolaire 2007-2008.",
+ "provision": "decrets/2007/decret-2007-1154#art:1",
+ "quoted_words": "L'année scolaire 2007-2008 démarre le lundi 1er octobre 2007 à 8 h et se termine le mardi 31 juillet 2008 à 18 h.",
+ "reason": "'mardi 31 juillet 2008': 2008-07-31 is not a mardi",
+ "official_url": "https://web.archive.org/web/20150609215954/http://www.jo.gouv.sn/spip.php?article6453",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:021ye9629",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ed66ff91c33ac953",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

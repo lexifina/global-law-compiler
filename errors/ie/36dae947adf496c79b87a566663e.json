@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36dae947adf496c79b87a566663e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1946/26-industrial-relations-act-1946",
+ "act_title": "Industrial Relations Act 1946",
+ "provision": "acts/1946/26-industrial-relations-act-1946#sec:20",
+ "quoted_words": "20.—(1) Subject to section 11 of this Act and subsection (2) of this section, the quorum for a meeting or sitting of the Court shall be five.",
+ "reason": "cites section 11 of this Act, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1946/act/26/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vpy6pe2",
+ "proof_ids": []
+}

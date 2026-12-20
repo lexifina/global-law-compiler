@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9e00e5109fb42ac6496db09c54e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1998/37-investor-compensation-act-1998",
+ "act_title": "Investor Compensation Act, 1998",
+ "provision": "acts/1998/37-investor-compensation-act-1998#sec:2",
+ "quoted_words": "(g) a company which is of such a size that it is not permitted to draw up abridged balance sheets under Article 11 of the Fourth Council Directive No. 78/660/EEC of 25 July 1978(1) (1)O.J. No. L222, 14.08.1978.",
+ "reason": "cites Directive No. 78/660/EEC, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1998/act/37/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtmv412",
+ "proof_ids": []
+}

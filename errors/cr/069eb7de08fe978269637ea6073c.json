@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "069eb7de08fe978269637ea6073c",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1986/7040",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1986/7040#art:27",
+ "quoted_words": "para que, por medio del Ministerio de Hacienda y de mutuo acuerdo con la Corporación Costarricense de Desarrollo, proceda a compensar las obligaciones recíprocas existentes existentes entre las empresas (subsidiarias y afiliadas) de la Corporación y la Corporación misma, con el Estado.",
+ "reason": "'existentes existentes': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=17048&param2=90678&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d71ekce",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e05e167009ca69509465516fe9aa1628",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/90072_PLU_20230710",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Morvillars",
+ "provision": "acts/reglement/2023/90072_PLU_20230710#art:1.1~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90072/33f40def948a3ddd6435b3f7e723a2ba/90072_reglement_20230710.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzt7872",
+ "proof_ids": []
+}

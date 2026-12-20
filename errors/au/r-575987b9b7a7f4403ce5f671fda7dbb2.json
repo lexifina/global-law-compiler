@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:575987b9b7a7f4403ce5f671fda7dbb2",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/statute/2004/C2004A02942",
+ "act_title": "Social Security and Repatriation Legislation Amendment Act 1984",
+ "provision": "acts/statute/2004/C2004A02942#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2004A02942',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0033eng45",
+ "proof_ids": []
+}

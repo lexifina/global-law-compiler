@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:779e9f3445656fc1f00b8367b80e",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/2009/한국농어촌공사 및 농지관리기금법 시행규칙",
+ "act_title": "",
+ "provision": "부령/2009/한국농어촌공사 및 농지관리기금법 시행규칙#art:19-2",
+ "quoted_words": "영 제19조의2제1항제3호에서 “그 밖에 농림축산식품부령으로 정하는 농지”",
+ "reason": "Decree 19-2(1) item 3 concerns unused farmer-owned farmland for reasons outside items 1 and 2. Only Decree 19-2(1) item 8 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=253289&efYd=20230801&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

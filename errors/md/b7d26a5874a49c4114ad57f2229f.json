@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b7d26a5874a49c4114ad57f2229f",
+ "country": "md",
+ "kind": "Repeated word",
+ "act": "law/2012/184",
+ "act_title": "Legea nr. 184 din 11.07.2012 pentru modificarea și completarea unor acte legislative",
+ "provision": "law/2012/184#art:iii",
+ "quoted_words": "1. La capitolul XXXIV, în titlul secţiunii a 2-a şi în în titlul articolului 1425, textul „produse defectuoase” se înlocuieşte cu textul „produse cu viciu”.",
+ "reason": "'în în': the word is printed twice",
+ "official_url": "https://monitorul.gov.md/ro/monitor/1797",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ro",
+ "provision_key": "p:01jg8ft25",
+ "proof_ids": []
+}

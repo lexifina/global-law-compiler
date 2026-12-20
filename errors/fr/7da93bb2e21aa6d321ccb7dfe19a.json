@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7da93bb2e21aa6d321ccb7dfe19a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/06/arrete-2004-06-15-255446",
+ "act_title": "Arrêté du 15 juin 2004 autorisant au titre de l'année 2005 l'ouverture et fixant la date des épreuves écrites des concours pour le recrutement d'inspectrices et d'inspecteurs du permis de conduire et de la sécurité routière du ministère de l'équipement, des transports, de l'aménagement du territoire, du tourisme et de la mer",
+ "provision": "2004/06/arrete-2004-06-15-255446#text",
+ "quoted_words": "2. La date limite d'inscription est le jeudi 31 juillet 2004, quel que soit le mode d'inscription :",
+ "reason": "'jeudi 31 juillet 2004': 2004-07-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr87v76",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_8a4ba96026bcb0eb",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

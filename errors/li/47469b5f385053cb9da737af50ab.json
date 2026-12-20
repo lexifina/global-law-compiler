@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47469b5f385053cb9da737af50ab",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:26",
+ "quoted_words": "- 31. Sie nimmt die Aufgaben wahr und übt die Befugnisse aus, die den Regulierungsbehörden der Mitgliedstaaten nach der Verordnung (EG) Nr. 714/2009 übertragen sind.",
+ "reason": "cites Verordnung (EG) Nr. 714/2009, which is repealed since 2019-12-31 (replaced by CELEX 32019R0943)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba530a",
+ "proof_ids": []
+}

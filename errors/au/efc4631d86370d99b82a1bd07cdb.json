@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "efc4631d86370d99b82a1bd07cdb",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "Geothermal Energy Regulation 2022 (Qld) sl-2022-0112",
+ "act_title": "Geothermal Energy Regulation 2022 (Qld) sl-2022-0112",
+ "provision": "sch 3",
+ "quoted_words": "for production testing under a a geothermal lease",
+ "reason": "doubled article 'a a'",
+ "official_url": "https://www.legislation.qld.gov.au",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "state",
+ "language": "en",
+ "provision_key": "p:002wzrg03",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5f8f496f3a53472a521113b5bcea",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/11/arrete-1999-11-19-579689",
+ "act_title": "Arrêté du 19 novembre 1999 autorisant au titre de la session 2000 l'ouverture de concours d'accès au deuxième grade du corps des professeurs des écoles de rééducation professionnelle de l'Office national des anciens combattants et victimes de guerre (femmes et hommes)",
+ "provision": "1999/11/arrete-1999-11-19-579689#text",
+ "quoted_words": "Les dossiers de candidature seront délivrés jusqu'au vendredi 17 décembre 1999, à 17 heures. Les registres d'inscription seront clos le lundi 23 décembre 1999.",
+ "reason": "'lundi 23 décembre 1999': 1999-12-23 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ms5f862",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_76f95eb1c455b6c1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

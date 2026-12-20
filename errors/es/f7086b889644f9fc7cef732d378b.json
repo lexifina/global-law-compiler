@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f7086b889644f9fc7cef732d378b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1987/BOE-A-1987-11621",
+ "act_title": "Real Decreto 620/1987, de 10 de abril, por el que se aprueba el Reglamento de Museos de Titularidad Estatal y del Sistema Español de Museos.",
+ "provision": "estatal/real-decreto/1987/BOE-A-1987-11621#disp-derogatoria",
+ "quoted_words": "uerdo del Consejo de Ministros del 21 de febrero de 1986, por el que se establece la entrada libre y gratuita de los extranjeros residentes en España los los jóvenes menores de veintiún años pertenecientes a Estados miembros de la Comunidad Económica Europea en los Museos estatales dependientes de l",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-11621",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnehmbb",
+ "proof_ids": []
+}

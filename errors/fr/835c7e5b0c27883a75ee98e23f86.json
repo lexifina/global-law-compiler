@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "835c7e5b0c27883a75ee98e23f86",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/12/arrete-2024-11-29-690981",
+ "act_title": "Arrêté du 29 novembre 2024 autorisant au titre de l'année 2025 l'ouverture des concours externe et interne pour le recrutement de secrétaire d'administration et de contrôle du développement durable de classe supérieure - spécialité contrôle des transports terrestres",
+ "provision": "2024/12/arrete-2024-11-29-690981#text",
+ "quoted_words": "Le certificat médical doit être transmis par le candidat au plus tard le mardi 27 février 2025 conformément au décret n° 2020-523 du 4 mai 2020 relatif à la portabilité des équipements contribuant à l'adaptation du poste de travail et aux dérogations aux règles normales des concours, des procédures",
+ "reason": "'mardi 27 février 2025': 2025-02-27 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00keknr80",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f9d91b495a79de1b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

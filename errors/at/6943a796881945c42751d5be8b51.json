@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "6943a796881945c42751d5be8b51",
+ "country": "at",
+ "kind": "Contradictions",
+ "act": "at/bundesgesetze/1992/nrwo",
+ "act_title": "§107(2) denies any claim to parties with 'kein Mandat in einem Regionalwahlkreis und weniger als 4%', and §100(1) applies the",
+ "provision": "bundesgesetze/1992/nrwo#par:107",
+ "quoted_words": "(2) Parteien, denen im ganzen Bundesgebiet kein Mandat in einem Regionalwahlkreis und weniger als 4% der abgegebenen gültigen Stimmen zugefallen sind, haben im dritten Ermittlungsverfahren auf die Zuweisung von Mandaten keinen Anspruch.\n\n(3) Auf die übrigen Parteien werden im dritten Ermittlungsverfahren alle 183 Mandate abzüglich der im ersten und im zweiten Ermittlungsverfahren jenen Parteien, die keinen Bundeswahlvorschlag eingebracht haben, zugefallenen Mandate mittels der Wahlzahl verteilt, die nach den Abs. 4 und 5 zu berechnen ist.",
+ "reason": "§107(2) denies any claim to parties with 'kein Mandat in einem Regionalwahlkreis und weniger als 4%', and §100(1) applies the same test to the second procedure. Yet §107(3) orders that 'alle 183 Mandate' be distributed among the 'übrigen Parteien'. In a lawful poll where 26 or more equal parties each stay under 4% and none reaches the §96(7) Wahlzahl regionally, that set is empty, so the command cannot be obeyed and the §1(1) 183-member Nationalrat cannot be formed. No savings, fallback or repetition rule is shown that covers this case.",
+ "official_url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40250868/NOR40250868.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:002gm1pb4",
+ "proof_ids": [
+  "pf-b8a70b12dad2"
+ ]
+}

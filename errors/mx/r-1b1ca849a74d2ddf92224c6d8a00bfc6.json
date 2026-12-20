@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:1b1ca849a74d2ddf92224c6d8a00bfc6",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2007/TAB-reglamento-interno-de-la-direccion-de-atencion-a-la-mujer-56847",
+ "act_title": "REGLAMENTO INTERNO DE LA DIRECCION DE ATENCION A LA MUJER DEL MUNICIPIO DE CUNDUACAN, TABASCO",
+ "provision": "acts/reglamento/2007/TAB-reglamento-interno-de-la-direccion-de-atencion-a-la-mujer-56847#pre",
+ "quoted_words": "domingo 23 de mayo de 2007",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=56847&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ksc6x7e",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_1a462ccb71c25c56",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

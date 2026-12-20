@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0b8aad3b29082a3d1e6778f2f1dc",
+ "country": "uy",
+ "kind": "Repeated word",
+ "act": "acts/decreto-departamental/2023/7576-2023",
+ "act_title": "Decreto Nº 7.576/2023",
+ "provision": "acts/decreto-departamental/2023/7576-2023#text",
+ "quoted_words": "VISTO: La exposición en la media hora previa del Sr. Edil, Eduardo Casaballe, solicitando se declare de Interés Departamental la Fiesta del Inmigrante, a realizarse en en nuestra ciudad.",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://juntadesalto.gub.uy/2023/11/decreto-no-7-576-2023/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:0288manc7",
+ "proof_ids": []
+}

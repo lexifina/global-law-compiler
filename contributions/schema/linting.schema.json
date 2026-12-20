@@ -1,0 +1,154 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/lexifina/global-law-compiler/contributions/schema/linting.schema.json",
+ "title": "A linting or macro library entry",
+ "description": "A rule or engine for bill impact, collisions or internal inconsistency, with the glc-macro/1 interface.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "type",
+  "title",
+  "contributor",
+  "licence",
+  "interface",
+  "area",
+  "form",
+  "entry",
+  "files",
+  "description"
+ ],
+ "properties": {
+  "schema": {
+   "const": "glc-contribution/1"
+  },
+  "type": {
+   "const": "linting"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 5,
+   "maxLength": 140
+  },
+  "contributor": {
+   "$ref": "#/$defs/contributor"
+  },
+  "licence": {
+   "const": "CC0-1.0",
+   "description": "You dedicate the contribution to the public domain, as the rest of this repository."
+  },
+  "interface": {
+   "const": "glc-macro/1"
+  },
+  "area": {
+   "enum": [
+    "bill-impact",
+    "collisions",
+    "internal-consistency"
+   ]
+  },
+  "form": {
+   "enum": [
+    "rule",
+    "engine"
+   ]
+  },
+  "entry": {
+   "type": "string",
+   "maxLength": 200,
+   "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+$"
+  },
+  "files": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "maxLength": 200,
+    "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+$"
+   },
+   "minItems": 1,
+   "maxItems": 50
+  },
+  "description": {
+   "type": "string",
+   "minLength": 20,
+   "maxLength": 3000
+  },
+  "languages": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^([a-z]{2,3}|\\*)$"
+   },
+   "minItems": 0,
+   "maxItems": 60
+  },
+  "jurisdictions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 80
+   },
+   "minItems": 0,
+   "maxItems": 250
+  },
+  "claimed_score": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "metric",
+    "value"
+   ],
+   "properties": {
+    "metric": {
+     "type": "string",
+     "minLength": 2,
+     "maxLength": 80
+    },
+    "value": {
+     "type": "number"
+    },
+    "on": {
+     "type": "string",
+     "minLength": 2,
+     "maxLength": 300
+    },
+    "note": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 1000
+    }
+   }
+  }
+ },
+ "$defs": {
+  "contributor": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "credit_as"
+   ],
+   "properties": {
+    "credit_as": {
+     "enum": [
+      "name",
+      "github",
+      "anonymous"
+     ],
+     "description": "How the record credits you."
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 120,
+     "description": "The name to credit, if credit_as is name."
+    },
+    "github": {
+     "type": "string",
+     "pattern": "^[A-Za-z0-9-]{1,39}$",
+     "description": "Your GitHub handle, without @."
+    }
+   }
+  }
+ }
+}

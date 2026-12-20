@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b0488b058f29f65dd99a72600be8",
+ "country": "pe",
+ "kind": "List numbering",
+ "act": "leyes/1995/26487-ley-organica-de-la-oficina-nacional-de-procesos-electorales",
+ "act_title": "Ley N° 26487, Ley Orgánica de la Oficina Nacional de Procesos Electorales",
+ "provision": "leyes/1995/26487-ley-organica-de-la-oficina-nacional-de-procesos-electorales#art:5",
+ "quoted_words": "n) Diseñar y ejecutar un programa de capacitación operativa dirigida a los miembros de mesa y ciudadanía en general, durante la ejecución de los procesos electorales.",
+ "reason": "two subdivisions of one list are designated (n)",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/26487.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pyp7k2b",
+ "proof_ids": []
+}

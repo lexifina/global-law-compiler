@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:fec94114af7832faa64260fd",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/gwg_2017",
+ "act_title": "Gesetz über das Aufspüren von Gewinnen aus schweren Straftaten",
+ "provision": "bund/gesetze/gwg_2017#stand",
+ "quoted_words": "Änderung durch Art. 41 Nr. 1 G v. 2.12.2024 I Nr. 387 mWv 6.12.2024 ist nicht ausführbar, da § 50c nicht vorhanden ist",
+ "reason": "The official consolidated text of the GwG 2017 notes that an amending instruction (Art. 41 Nr. 1 G v. 2.12.2024 I Nr. 387) cannot be carried out (target absent). Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/gwg_2017/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

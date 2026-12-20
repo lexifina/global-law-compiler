@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "665bd5f1c03e8c454ed550582ee4",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2012/40-4",
+ "act_title": "Правилник о подели моторних и прикључних возила и техничким условима за возила у саобраћају на путевима",
+ "provision": "pravilnik/2012/40-4#text",
+ "quoted_words": "Ознаке тешких моторних возила обавезне су за за зглобне аутобусе класе II и III, возила врсте N2 чија је највећа дозвољена маса већа од 7,5 t, возила врсте N3 осим тегљача за полуприколице. Ознаке дугих возила обавезне су за возила врсте O1, O2 и O3 чија највећа дужина прелази 8 m и возила врсте О4.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ea7eeb38-f998-45d7-b464-38098ef25243",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020q0b1d9",
+ "proof_ids": []
+}

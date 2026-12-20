@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39c02b74b10212c731f7c27ec7de",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2011/61-28",
+ "act_title": "Правилник о енергетскoj ефикасности зграда",
+ "provision": "pravilnik/2011/61-28#art:2",
+ "quoted_words": "61) унутрашња пројектна температура, θi [°C] је задата температура унутрашњег ваздуха за израчунавање топлотних губитака и топлотног оптерећења са индексима: зимска зимска (H) и летња (C);",
+ "reason": "'зимска зимска': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f1bff297-1481-4eb6-b4c6-a05a73462484",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020q4z85d",
+ "proof_ids": []
+}

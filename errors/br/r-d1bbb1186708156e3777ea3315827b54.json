@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d1bbb1186708156e3777ea3315827b54",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/1810",
+ "act_title": "DECRETO Nº 1810",
+ "provision": "acts/decreto/2017/1810#par:1~4",
+ "quoted_words": "4 (três)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ab44c0db-8093-4022-9a8d-74e4ab884a9b/resource/4b3409af-f076-4b6e-975b-2059cff7771b/download/cigadados_publicacoes_2017_06_09.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0069sy42f",
+ "proof_ids": []
+}

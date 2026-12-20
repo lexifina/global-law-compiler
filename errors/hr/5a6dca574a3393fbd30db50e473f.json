@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a6dca574a3393fbd30db50e473f",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "uredba/2003/1289",
+ "act_title": "Uredba o unutarnjem ustrojstvu službe vanjskih poslova",
+ "provision": "uredba/2003/1289#art:66",
+ "quoted_words": "Odsjek za međunarodnopravnu pomoć obavlja upravne i stručne poslove koji se odnose na posredovanje i koordinaciju između između nadležnih tijela državne uprave i diplomatskih misija i konzularnih ureda Republike Hrvatske, koji na osnovi odredbi Bečke konvencije o konzularnim odnosima obavljaju javno",
+ "reason": "'između između': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/100/1289",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rmrkxfb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "acacf6d84ba6bec0bd6c4e640059",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2005/12-investment-funds-companies-and-miscellaneous-provisions-act-2005",
+ "act_title": "Investment Funds, Companies and Miscellaneous Provisions Act 2005",
+ "provision": "acts/2005/12-investment-funds-companies-and-miscellaneous-provisions-act-2005#sec:6",
+ "quoted_words": "(c) it is not established pursuant to Council Directive No. 85/611/EEC of 20 December 1985, as amended from time to time.",
+ "reason": "cites Directive No. 85/611/EEC, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2005/act/12/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vv5fafd",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a50bcf09456b4b2995fac5afefbe",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:8",
+ "quoted_words": "sgeführt werden, sofern sie nicht länger als drei Monate im Gemeinschaftsgebiet verblieben sind. Die Ausfuhr von Waren, die im Anhang II, Teil 2, der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, genannt sind, unterliegt nicht der allgemeinen Ausfuhrbewilligung.\n\n(2) Die allgemein",
+ "reason": "cites Verordnung (EG) Nr. 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjpd23",
+ "proof_ids": []
+}

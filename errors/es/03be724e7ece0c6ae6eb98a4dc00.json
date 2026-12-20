@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03be724e7ece0c6ae6eb98a4dc00",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-legislativo/2010/BOE-A-2010-10544",
+ "act_title": "Real Decreto Legislativo 1/2010, de 2 de julio, por el que se aprueba el texto refundido de la Ley de Sociedades de Capital.",
+ "provision": "estatal/real-decreto-legislativo/2010/BOE-A-2010-10544#pre",
+ "quoted_words": "al y, sobre todo, en lo relativo a la disolución y liquidación de las sociedades de capital, pues contrastaba el muy envejecido capítulo IX de la Ley de de sociedades anónimas con el mucho más moderno capítulo X de la Ley de sociedades de responsabilidad limitada, que se ha tomado como base para la",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrmckcd",
+ "proof_ids": []
+}

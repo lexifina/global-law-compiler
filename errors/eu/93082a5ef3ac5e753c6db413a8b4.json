@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93082a5ef3ac5e753c6db413a8b4",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2024/1348 (asylum procedure)",
+ "act_title": "Member States send the information for the Commission report \"almeno nove mesi prima\" of the deadline (Italian) but \"în ",
+ "provision": "Art. 77 (information for the Commission report)",
+ "quoted_words": "IT: Gli Stati membri trasmettono alla Commissione, su sua richiesta, le informazioni necessarie per la stesura della relazione almeno nove mesi prima di detto termine || RO: statele membre îi transmit informațiile necesare pentru întocmirea raportului său în termen de cel mult nouă luni înainte de expirarea termenului respectiv",
+ "reason": "Member States send the information for the Commission report \"almeno nove mesi prima\" of the deadline (Italian) but \"în termen de cel mult nouă luni înainte\" (Romanian: at most nine months before).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32024R1348 | https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32024R1348",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "it, ro",
+ "provision_key": "",
+ "proof_ids": []
+}

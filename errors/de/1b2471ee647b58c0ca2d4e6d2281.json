@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b2471ee647b58c0ca2d4e6d2281",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/hgb",
+ "act_title": "Handelsgesetzbuch",
+ "provision": "bund/gesetze/hgb#par:9c",
+ "quoted_words": "Die Beantwortung und die Durchführung eines Ersuchens erfolgen gemäß den Bestimmungen der Durchführungsverordnung (EU) 2020/2244 sowie einer nach Absatz 6 erlassenen Verordnung.",
+ "reason": "cites Durchführungsverordnung (EU) 2020/2244, which is repealed since 2021-07-14 (replaced by CELEX 32021R1042)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f83cg2f",
+ "proof_ids": []
+}

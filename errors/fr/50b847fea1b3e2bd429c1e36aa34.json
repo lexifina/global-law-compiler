@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "50b847fea1b3e2bd429c1e36aa34",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/02/arrete-2014-02-03-583112",
+ "act_title": "Arrêté du 3 février 2014 autorisant au titre de l'année 2014 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire administratif de classe normale de l'intérieur et de l'outre-mer",
+ "provision": "2014/02/arrete-2014-02-03-583112#text",
+ "quoted_words": "Le modèle de dossier RAEP ainsi que le guide d'aide au remplissage seront disponibles à compter du jeudi 29 avril 2014, sur le site internet du ministère de l'intérieur : www.interieur.gouv.fr, à la rubrique « Nos métiers, administration, filière administrative, calendrier des concours et inscriptio",
+ "reason": "'jeudi 29 avril 2014': 2014-04-29 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcsmy0e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_db220bda531a1c8a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

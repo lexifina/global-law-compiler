@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71639e24cc1dd806018b384b71c4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-08-08-295556",
+ "act_title": "Arrêté du 8 août 2012 relatif aux incidents environnementaux pour lesquels les pertes économiques sont éligibles à indemnisation par un fonds de mutualisation en application de l'article R. 361-52 du code rural et de la pêche maritime",
+ "provision": "textes/arrete/2012/arrete-2012-08-08-295556#art:1",
+ "quoted_words": "― la contamination d'une production animale ou végétale par un contaminant réglementé par le règlement (CE) n° 1881/2006 de la Commission du 19 décembre 2006 susvisé en quantité supérieure à la teneur maximale permise par ce règlement ;",
+ "reason": "cites règlement (CE) n° 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ke8jref",
+ "proof_ids": []
+}

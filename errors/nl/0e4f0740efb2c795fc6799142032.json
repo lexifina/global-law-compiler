@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e4f0740efb2c795fc6799142032",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/334-BWBR0022530",
+ "act_title": "Besluit gewasbeschermingsmiddelen en biociden",
+ "provision": "amvb/2007/334-BWBR0022530#art:1",
+ "quoted_words": "i. richtlijn 1999/45/EG: richtlijn nr. 1999/45/EG van het Europees Parlement en de Raad van de Europese Unie van 31 mei 1999 betreffende de onderlinge aanpassing van de wettelijke en bestuursrechtelijke bepalingen van de lidstaten inzake de indeling, de verpakking en het kenmerken van gevaarlijke pr",
+ "reason": "cites richtlijn nr. 1999/45/EG, which is repealed since 2015-05-31 (replaced by CELEX 32008R1272)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022530",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxk5a5",
+ "proof_ids": []
+}

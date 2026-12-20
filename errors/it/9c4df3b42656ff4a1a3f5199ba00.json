@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "9c4df3b42656ff4a1a3f5199ba00",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1950/703",
+ "act_title": "Erezione in ente morale dell'Asilo infantile \"Coniugi Minelli - Borella\", con sede in Villa San Giacomo di Guastalla (Reggio Emilia).",
+ "provision": "normativa/dpr/1950/703#art:1",
+ "quoted_words": "Decreto del Presidente della Repubblica 31 aprile 1950, col quale, sulla proposta del Ministro per l'interno, l'Asilo infantile \"Coniugi Minelli - Borella\", con sede in Villa San Giacomo di Guastalla (Reggio Emilia) viene eretto in ente morale e ne viene approvato lo statuto organico.",
+ "reason": "'31 aprile 1950': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdt5aeb",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1950_4_31",
+  "pf-7460665ea9f2#cal_05cc08f8c7e768ad",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

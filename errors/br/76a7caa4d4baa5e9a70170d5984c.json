@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76a7caa4d4baa5e9a70170d5984c",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "constitution/lei-organica",
+ "act_title": "Lei Orgânica do Município de Boa Vista",
+ "provision": "constitution/lei-organica#adt:7",
+ "quoted_words": "Art. 7º No prazo de 120 (sessenta) dias a Câmara Municipal aprovará, Lei Complementar dispondo sobre a estrutura e competência do Conselho Municipal de Transporte Coletivo Urbanos.",
+ "reason": "'120 (sessenta)': the words say 60, the figures 120",
+ "official_url": "https://sapl.boavista.rr.leg.br/norma/5353",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006g27029",
+ "proof_ids": []
+}

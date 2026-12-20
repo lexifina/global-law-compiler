@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "85e087cd1de0193f94bf9960aae3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-01-27-622844",
+ "act_title": "Arrêté du 27 janvier 1997 relatif à la définition et à l'utilisation de spécifications techniques compatibles pour l'acquisition d'équipements et de systèmes pour la gestion du trafic aérien",
+ "provision": "textes/arrete/1997/arrete-1997-01-27-622844#art:3",
+ "quoted_words": "u un système de gestion du trafic aérien, ou un équipement de navigation aérienne, fait l'objet d'une norme Eurocontrol, adoptée en application de la directive 93/65/CEE susvisée, les spécifications techniques relatives à cet équipement ou à ce système définies par le service technique de la navigat",
+ "reason": "cites directive 93/65/CEE, which is repealed since 2005-10-19 (replaced by CELEX 32004R0552)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kymq245",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b2a12d3ca28d15b823545848f251dab0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/78397_PLU_20250410",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Mesnil-Saint-Denis",
+ "provision": "acts/reglement/2025/78397_PLU_20250410#chap:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78397/248210edbc4d3a9d6263d41f6c40423f/78397_reglement_20250410.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vcwda6",
+ "proof_ids": []
+}

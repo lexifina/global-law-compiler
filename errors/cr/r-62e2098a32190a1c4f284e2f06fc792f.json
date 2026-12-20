@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:62e2098a32190a1c4f284e2f06fc792f",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/quepos/2020/reglamento-para-los-concejos-de-distrito-del-canton-de-quepo",
+ "act_title": "Reglamento municipal (2020-10-19)",
+ "provision": "municipal/quepos/2020/reglamento-para-los-concejos-de-distrito-del-canton-de-quepo#art:1",
+ "quoted_words": "martes 19 de octubre de 2020",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92958&param2=123234&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dmssv07",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_ca48b9cff4299fb8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

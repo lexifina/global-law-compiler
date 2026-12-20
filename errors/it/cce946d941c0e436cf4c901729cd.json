@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cce946d941c0e436cf4c901729cd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1965/734",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Parma.",
+ "provision": "normativa/dpr/1965/734#art:1",
+ "quoted_words": "4) Patologia e clinica oculare malattie delle palpebre, della congiuntiva, delle vie lacrimali, della cornea e della sclera).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckzddf9",
+ "proof_ids": []
+}

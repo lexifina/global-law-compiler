@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "749e8a948fcf607ecb1fc03d1647",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2017/wag-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/wag-2018#par:104",
+ "quoted_words": "(9) Betrifft eine Maßnahme gemäß Abs. 5 Energiegroßhandelsprodukte, so hat die FMA auch die durch die Verordnung (EG) Nr. 713/2009 gegründete Agentur für die Zusammenarbeit der Energieregulierungsbehörden (ACER) zu unterrichten.",
+ "reason": "cites Verordnung (EG) Nr. 713/2009, which is repealed since 2019-07-03 (replaced by CELEX 32019R0942)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gftzea",
+ "proof_ids": []
+}

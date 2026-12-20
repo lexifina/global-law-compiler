@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "43631b028baf4cb979d57a8edefb",
+ "country": "hu",
+ "kind": "Contradictions",
+ "act": "hu/torvenyek/2011/2011-evi-cciii-torveny",
+ "act_title": "§3(2) requires 93 members to be elected \"országos listán\", and §16(gb) requires allocation to continue \"míg az összes mandátu",
+ "provision": "torvenyek/2011/2011-evi-cciii-torveny#art:16",
+ "quoted_words": "16. § Az országos listáról megszerezhető mandátumokat a következő eljárás szerint kell kiosztani:\n\na) a 14. § (1) és (2) bekezdése alapján mandátumszerzésre jogosult párt listás szavazatainak számához a 15. §-ban foglaltak alapján hozzá kell adni az adott párt töredékszavazatait (a továbbiakban: pártlistára jutó szavazatok száma),\n\nb) a pártlistákra jutó szavazatok számát össze kell adni (a továbbiakban: összes pártlistás szavazat),\n\nc) az összes pártlistás szavazatot és a nemzetiségi listákra leadott szavazatokat össze kell adni (a továbbiakban: összes országos listás szavazat),\n\nd) az összes országos listás szavazatot el kell osztani kilencvenhárommal, és az eredményt tovább kell osztani néggyel; az így kapott hányados egész része a kedvezményes kvóta,\n\ne) ha egy adott nemzetiségi listára jutó szavazatok száma nagyobb vagy egyenlő, mint a kedvezményes kvóta, az adott nemzetiségi lista kap egy kedvezményes mandátumot; egy nemzetiségi lista egy kedvezményes mandátumot kaphat; az országos listán megszerezhető mandátumok számát csökkenteni kell a kiosztott kedvezményes mandátumok számával,\n\nf) az e) pontban leírt eljárás után megmaradt mandátumokat\n\nfa) a 14. § (1) és (2) bekezdése alapján mandátumszerzésre jogosult pártlisták között, és\n\nfb) az olyan, kedvezményes mandátumot szerzett nemzetiségi listák között kell kiosztani, amely nemzetiségi listákra leadott szavazatok száma eléri a 14. § (1) bekezdésben meghatározott százaléknak megfelelő szavazatszámot,\n\ng) az f) pont szerinti mandátumok kiosztása a következő eljárás szerint történik:\n\nga) össze kell állítani egy táblázatot, amelynek első sorát a pártlistákra jutó szavazatok száma, illetve a nemzetiségi listákra leadott – a kedvezményes kvótával csökkentett – szavazatok száma (a továbbiakban: szavazatok) képezik; minden pártlista, illetve nemzetiségi lista szavazatai alatt képezünk egy számoszlopot, amelynek első száma az adott lista szavazatainak a fele, a következő szám a harmada, a negyede stb.,\n\ngb) a táblázat segítségével történik a mandátumok kiosztása: meg kell keresni a táblázatban előforduló legnagyobb számot; amelyik lista számoszlopában találjuk meg azt, az a lista kap egy mandátumot; ezt követően meg kell keresni a következő legnagyobb számot; amelyik lista oszlopában találjuk meg azt, az a lista kap egy mandátumot; ezt az eljárást folytatjuk, míg az összes mandátum kiosztásra nem kerül,\n\ngc) Ha a táblázatban több lista alatt egyenlő számok vannak, és ezzel a szavazatszámmal mandátumhoz jutnának, de a megszerezhető mandátumok száma kevesebb, mint az azonos szavazatot elért listák száma, akkor a lista sorszáma szerinti sorrendben kell kiosztani a mandátumokat.",
+ "reason": "§3(2) requires 93 members to be elected \"országos listán\", and §16(gb) requires allocation to continue \"míg az összes mandátum kiosztásra nem kerül\". Yet §14(1) bars any list below 5%, and §16(a)/(fa) admit only lists that qualify under §14 on list votes. With 21 lists each under 5% and no nationality list, no recipient exists. §17(4) and §20(2) cover only a list that has too few names, so nothing in the material resolves the clash.",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2011-203-00-00",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00sp98rd6",
+ "proof_ids": [
+  "pf-6d4b36fc630d"
+ ]
+}

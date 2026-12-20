@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52ab2d5db1e9012c4ddf910dca8b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2005/BOE-A-2005-17421",
+ "act_title": "Real Decreto 1264/2005, de 21 de octubre, por el que se regula la organización y funcionamiento del Registro nacional de derechos de emisión.",
+ "provision": "estatal/real-decreto/2005/BOE-A-2005-17421#art:15",
+ "quoted_words": "s desde la fecha en que fuesen dictadas. A tal fin, dispondrán de un acceso al registro a través del cual suministrarán la información prevista en el Reglamento (CE) n.º 2216/2004 de la Comisión, de 21 de diciembre de 2004.",
+ "reason": "cites Reglamento (CE) n.º 2216/2004, which is repealed since 2011-12-31 (replaced by CELEX 32008R0994, 32010R0920)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-17421",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqm6c8e",
+ "proof_ids": []
+}

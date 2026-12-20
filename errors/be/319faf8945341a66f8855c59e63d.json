@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "319faf8945341a66f8855c59e63d",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/wallonia-service/2009/2009200253",
+ "act_title": "8 janvier 2009. - Arrêté du Gouvernement wallon portant diverses modifications relatives à la production d'électricité produite au moyen de sources d'énergie renouvelables ou de cogénération.",
+ "provision": "arrete/wallonia-service/2009/2009200253#art:31bis",
+ "quoted_words": "Pour le 31 avril 2009 au plus tard, la CWaPE établit et publie, pour la première fois, la liste de coûts d'investissements standards visés à l'article 15ter, alinéa 2, 3°. Cette liste est applicable pour toutes les demandes introduites dès le 1er janvier 2008.",
+ "reason": "'31 avril 2009': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2009200253.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004yk266b",
+ "proof_ids": [
+  "pf-1402003c310f#date_2009_4_31",
+  "pf-7460665ea9f2#cal_bd71cfec50635e30",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f72ff28c8b8f8a37bffa1090cd6",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1995-007",
+ "act_title": "Ley 7/1995, de 6 de abril, de Ordenación del Turismo de Canarias.",
+ "provision": "ley-1995-007#art:80",
+ "quoted_words": "Multas comprendidas entre 5.000.001 pesetas y 25.000.000 de pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2026-05-13",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-12102",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4yap7e",
+ "proof_ids": []
+}

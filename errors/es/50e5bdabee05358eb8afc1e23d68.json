@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50e5bdabee05358eb8afc1e23d68",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1993/BOE-A-1993-17031",
+ "act_title": "Real Decreto 853/1993, de 4 de junio, sobre ejercicio de las funciones de Médico de Medicina General en el Sistema Nacional de Salud.",
+ "provision": "estatal/real-decreto/1993/BOE-A-1993-17031#art:1",
+ "quoted_words": "c) Los Títulos, Certificados o Diplomas a los que hace referencia el artículo 2.4 de la Directiva 86/457/CEE, cuya enumeración figura en la Comunicación 90/C 268/02, de la Comisión de las Comunidades Europeas y que hayan sido reconocidos por el Ministerio de Educación y Ciencia.",
+ "reason": "cites Directiva 86/457/CEE, which is repealed since 1993-04-15 (replaced by CELEX 31993L0016)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-17031",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnxfb82",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "87522fc792e782ed2d952426d9f5",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-10344",
+ "act_title": "Real Decreto 875/2014, de 10 de octubre, por el que se regulan las titulaciones náuticas para el gobierno de las embarcaciones de recreo.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-10344#ai:4",
+ "quoted_words": "Forma de conectar con el Centro Radio-Médico Español (CRME). Normas para realizar una consulta radio-médica. Instrucciones a seguir para para la toma de datos y síntomas del paciente. Láminas de situación de síntomas o lesiones. Otros centros radiomédicos en Europa. Sección «AVISOS MÉDICOS» del Nome",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10344",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hskp2e7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da1888f8802941e608cc384410d4",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/1986/1482",
+ "act_title": "Commission Regulation (EEC) No 1482/86 of 15 May 1986 amending Regulation (EEC) No 3717/85 laying down certain technical and control measures relating to the fishing activities in Spanish waters of vessels flying the flag of Portugal",
+ "provision": "regulation/1986/1482#art:1",
+ "quoted_words": "8.1.1. the dates scheduled for entering and leaving the the 200-nautical-mile zone off the coast of Spain;",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31986R1482",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j14cd6e",
+ "proof_ids": []
+}

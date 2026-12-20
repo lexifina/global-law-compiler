@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9f3234f13c71678d61ffe595f4a",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/12/19/n12",
+ "act_title": "",
+ "provision": "loi/2008/12/19/n12#art:9",
+ "quoted_words": "(4) Les produits consommateurs d'énergie qui ont reçu un autre label écologique décidé par la Commission européenne conformément au règlement (CE) no 1980/2000 de la Commission européenne sont présumés conformes aux exigences d'écoconception de la mesure d'exécution applicable, dans la mesure où ces",
+ "reason": "cites règlement (CE) no 1980/2000, which is repealed since 2010-02-18 (replaced by CELEX 32010R0066)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g2pa7",
+ "proof_ids": []
+}

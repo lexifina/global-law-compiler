@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b702aa7dac01c227583dd8b89509",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1970/70-017-portant-reglementation-du-permis-de-construire",
+ "act_title": "Ordonnance n° 70-017 du 9 juillet 1970",
+ "provision": "ordonnances/1970/70-017-portant-reglementation-du-permis-de-construire#art:5",
+ "quoted_words": "Le permis de construire est délivré par les préfets (ou par le Délégué Général du Gouvernement) pour la ville de Fort-Lamy).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-70-017-1970-07-09-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228x0k1a",
+ "proof_ids": []
+}

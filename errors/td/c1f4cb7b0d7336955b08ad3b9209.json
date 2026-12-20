@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1f4cb7b0d7336955b08ad3b9209",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/2007/07-039-portant-structure-generale-du-gouvernement-et",
+ "act_title": "Décret n° 07-039 du 18 janvier 2007",
+ "provision": "decrets/2007/07-039-portant-structure-generale-du-gouvernement-et#art:38",
+ "quoted_words": "notification de décisions du Conseil des ministres) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/decrets/decret-07-039-2007-01-18-pr-pm/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0227gct59",
+ "proof_ids": []
+}

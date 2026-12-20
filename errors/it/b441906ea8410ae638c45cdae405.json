@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "b441906ea8410ae638c45cdae405",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1960/2011",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e l'artigianato in Torino.",
+ "provision": "normativa/dpr/1960/2011#art:18",
+ "quoted_words": "ssaria competenza specifica in materia e che siano in possesso degli altri requisiti previsti dal decreto del Capo provvisorio dello stato n. 629 del 31 aprile 1947.\n\nGli altri posti di ruolo del personale insegnante e tecnico pratico sono conferiti mediante pubblico concorso per titoli o per esami",
+ "reason": "'31 aprile 1947': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cknfe2f",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1947_4_31",
+  "pf-7460665ea9f2#cal_571d195e0d04e30c",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

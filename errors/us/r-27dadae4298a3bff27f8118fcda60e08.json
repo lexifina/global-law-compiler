@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:27dadae4298a3bff27f8118fcda60e08",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-resolution/2008/zoning-rev-2008-11-10",
+ "act_title": "Zoning Resolution of Amanda Township, Fairfield County, Ohio",
+ "provision": "acts/zoning-resolution/2008/zoning-rev-2008-11-10#sec:vii",
+ "quoted_words": "THE THE",
+ "reason": "same token",
+ "official_url": "https://www.co.fairfield.oh.us/rpc/pdf/Amanda-Township-Code-Zoning-Code-text.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026g9sc02",
+ "proof_ids": []
+}

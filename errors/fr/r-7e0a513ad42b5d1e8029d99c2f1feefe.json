@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7e0a513ad42b5d1e8029d99c2f1feefe",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/77181_PLU_20230609",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Ferrières-en-Brie",
+ "provision": "acts/reglement/2023/77181_PLU_20230609#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77181/f5e986200bd91027211bb00437e42d4b/77181_reglement_20230609.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab13s6f",
+ "proof_ids": []
+}

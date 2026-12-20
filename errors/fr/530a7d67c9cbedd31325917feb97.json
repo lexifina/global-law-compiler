@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "530a7d67c9cbedd31325917feb97",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/01/arrete-2024-01-08-911101",
+ "act_title": "Arrêté du 8 janvier 2024 autorisant au titre de l'année 2024 l'ouverture d'un examen professionnel de vérification d'aptitude aux fonctions de programmeur du ministère de la transition écologique et de la cohésion des territoires",
+ "provision": "2024/01/arrete-2024-01-08-911101#text",
+ "quoted_words": "La date d'ouverture des inscriptions est fixée au lundi 22 janvier 2023 à 12 heures (heure de Paris).",
+ "reason": "'lundi 22 janvier 2023': 2023-01-22 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m1bsv1c",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_bf36805966dfbe06",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

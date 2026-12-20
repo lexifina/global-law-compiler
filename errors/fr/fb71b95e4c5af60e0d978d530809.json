@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb71b95e4c5af60e0d978d530809",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1452",
+ "act_title": "Décret n° 2009-1452 du 24 novembre 2009 fixant les règles d'éligibilité des dépenses des programmes de développement rural",
+ "provision": "textes/decret/2009/decret-2009-1452#art:5",
+ "quoted_words": "c) Les charges font partie des dépenses mentionnées au c de l'article 63 du règlement (CE) n° 1698/2005 du 20 septembre 2005 effectuées par les groupes d'action locale définis à l'article 62 de ce règlement.",
+ "reason": "cites règlement (CE) n° 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpyf670",
+ "proof_ids": []
+}

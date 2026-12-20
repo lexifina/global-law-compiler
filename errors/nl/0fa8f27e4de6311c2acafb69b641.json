@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0fa8f27e4de6311c2acafb69b641",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2012/542",
+ "act_title": "Aanbestedingswet 2012",
+ "provision": "wet/2012/542#art:2-86",
+ "quoted_words": "d. witwassen van geld in de zin van artikel 1 van richtlijn nr. 91/308/EEG van de Raad van 10 juni 1991 tot voorkoming van het gebruik van het financiële stelsel voor het witwassen van geld (PbEG L 1991, L 166) zoals gewijzigd bij richtlijn nr. 2001/97/EG van het Europees Parlement en de Raad (PbEG",
+ "reason": "cites richtlijn nr. 91/308/EEG, which is repealed since 2005-12-14 (replaced by CELEX 32005L0060)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032203",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nv7vbd5",
+ "proof_ids": []
+}

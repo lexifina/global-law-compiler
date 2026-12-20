@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:200e76d143ba61c4d81cad11a7e0be50",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/63035_PLU_20211011",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Beauregard-Vendon",
+ "provision": "acts/reglement/2021/63035_PLU_20211011#title:2",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_63035/2dc9a9c49f500b5e03b1de69d3a20a79/63035_reglement_20211011.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mrgn26",
+ "proof_ids": []
+}

@@ -1,0 +1,367 @@
+{
+ "tool": "lint_bill",
+ "version": "0.1.0",
+ "country": "cz",
+ "bill": {
+  "label": "Sněmovní tisk 376/0",
+  "file": "navrhy/snemovna/2025/376/t037600.md",
+  "title": "kterým se mění zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, a zákon č. 111/1994 Sb., o silniční dopravě, ve znění pozdějších předpisů",
+  "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+  "distributed": "2026-11-26",
+  "sha256": "87a07fa9e365bb8de8f8b4ce85b9009556eb1d5fd9cf1aeff2a9910df7dfc40e"
+ },
+ "law": {
+  "repository": "czechia-law",
+  "commit": "ef2c0b671d4b6db4ddca2a675f48c511fb04c0e9",
+  "shallow": true,
+  "record_to": "2026-11-13"
+ },
+ "options": {
+  "date": "2026-12-17",
+  "scope": "constitution",
+  "levels": [
+   "constitution"
+  ],
+  "with_international": true,
+  "with_courts": false,
+  "court_levels": [
+   "J1",
+   "J2",
+   "J3",
+   "J4"
+  ]
+ },
+ "coverage": {
+  "articles": 4,
+  "instructions": 17,
+  "instructions_read": 17,
+  "not_read": [],
+  "detector_modules": [
+   "text",
+   "logic"
+  ],
+  "instructions_matching": 0,
+  "out_of_scope_findings_dropped": 3
+ },
+ "instructions": [
+  {
+   "point": "Čl. I bod 1",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "replace"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 2",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "after"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 3",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_insert"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 4",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "append"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 5",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "replace"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 6",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "after"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 7",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_insert"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 8",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "delete",
+    "after",
+    "append"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 9",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "delete"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 10",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "after"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 11",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_append"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 12",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_replace"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. I bod 13",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "renumber",
+    "unit_insert"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. II bod 1",
+   "act": "sb/1961/141.md",
+   "operations": [
+    "replace"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. II bod 2",
+   "act": "sb/1961/141.md",
+   "operations": [
+    "after"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. II bod 3",
+   "act": "sb/1961/141.md",
+   "operations": [
+    "after"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  },
+  {
+   "point": "Čl. III",
+   "act": "sb/1994/111.md",
+   "operations": [
+    "after"
+   ],
+   "result": "read; not checked against the text (level 'acts' is outside the scope)"
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "lead": 8,
+  "note": 0
+ },
+ "findings": [
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/7 (pending: 1. čtení (last step 2025-12-17)) also changes § 88 (Čl. XI bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=265064",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/7",
+   "id": "602ced05b07e"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267623",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/111",
+   "id": "d2ddbfa477a9"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271152",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/207",
+   "id": "6b6ce5479a79"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/213 (pending: 3. čtení (last step 2026-12-04)) also changes § 88 (Čl. XI bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271314",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/213",
+   "id": "b6c2e2694fea"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 283 (Čl. I bod 10, Čl. I bod 11, Čl. I bod 9). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 12, Čl. I bod 13",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271152",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "other_print": "2025/207",
+   "id": "b9276bc3b01b"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/216 (pending: Garanční výbor (last step 2026-12-01)) also changes § 283 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 12, Čl. I bod 13",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271414",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "other_print": "2025/216",
+   "id": "e04a4ba5b7d3"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 73a (Čl. II bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. II bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a 141/1961 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271152",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "other_print": "2025/207",
+   "id": "555570eeb570"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88a (Čl. II bod 3). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. II bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88a 141/1961 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267623",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 88a",
+   "other_print": "2025/111",
+   "id": "41c2c217f36c"
+  }
+ ],
+ "not_checked": [
+  {
+   "what": "Čl. I: list of amending acts ('ve znění')",
+   "why": "needs the law repository's history; the clone is shallow"
+  },
+  {
+   "what": "Čl. II: list of amending acts ('ve znění')",
+   "why": "needs the law repository's history; the clone is shallow"
+  },
+  {
+   "what": "Čl. III: list of amending acts ('ve znění')",
+   "why": "needs the law repository's history; the clone is shallow"
+  },
+  {
+   "what": "detector module checks/modules/refs.py",
+   "why": "not loaded: its data file refs_keys.json.gz is held separately"
+  },
+  {
+   "what": "detector module checks/modules/cross.py",
+   "why": "not loaded: its data file cross_pt.json.gz is held separately"
+  },
+  {
+   "what": "Čl. I: amendment, reference and term findings",
+   "why": "the act it amends is at level 'acts', outside --scope/--levels; its changes still feed the higher-law and court checks"
+  },
+  {
+   "what": "Čl. II: amendment, reference and term findings",
+   "why": "the act it amends is at level 'acts', outside --scope/--levels; its changes still feed the higher-law and court checks"
+  },
+  {
+   "what": "Čl. III: amendment, reference and term findings",
+   "why": "the act it amends is at level 'acts', outside --scope/--levels; its changes still feed the higher-law and court checks"
+  },
+  {
+   "what": "court decisions",
+   "why": "--without-courts"
+  },
+  {
+   "what": "texts on another date than the record's latest",
+   "why": "shallow clone: the record's latest text is used; fragments not yet in force are read from their '(účinnost od …)' marks"
+  }
+ ],
+ "notes": [
+  "Pending bills: 152 bills of term 2025 are not law in our record; 152 of them have a main text we hold and were read.",
+  "Consequential references: 3272 held files of the chosen levels read, 3 contain a citation of an amended act (9.4 s).",
+  "141/1961 Sb. transposes 35 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.",
+  "111/1994 Sb. transposes 24 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.",
+  "40/2009 Sb. transposes 55 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.",
+  "Commencement: Čl. IV takes effect on 2028-01-01 (bill sent to members on 2026-11-26).",
+  "The record ends on 2026-11-13; law published after that day is not seen."
+ ],
+ "timing": {
+  "slips": 0.08,
+  "amendments": 0.41,
+  "pending_bills": 5.51,
+  "references": 9.43,
+  "terms": 11.15,
+  "higher_law": 0.52,
+  "courts": 0.0,
+  "total": 27.13
+ }
+}

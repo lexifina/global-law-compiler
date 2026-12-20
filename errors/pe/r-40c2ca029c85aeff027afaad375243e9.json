@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:40c2ca029c85aeff027afaad375243e9",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2015/acuerdo-de-concejo-011-2015-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 011-2015-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2015/acuerdo-de-concejo-011-2015-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2131615/am011-2015.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqd5ced",
+ "proof_ids": []
+}

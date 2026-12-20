@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "06ed6263c11ae0d4061f879734df",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "resoluciones/2026/resolucion-mpcei-sc-2026-0005-r-aprobar-y-oficializar-con-el",
+ "act_title": "Considerando:",
+ "provision": "resoluciones/2026/resolucion-mpcei-sc-2026-0005-r-aprobar-y-oficializar-con-el#art:1",
+ "quoted_words": "oficializar con el carácter de VOLUNTARIA la Norma Técnica Ecuatoriana NTE INEN 3223 Bolas de molienda forjadas (laminadas) de acero. Requisitos, que establece establece la clasificación, los requisitos y los métodos de ensayo para las bolas de acero forjadas (laminadas). Esta norma se aplica a las",
+ "reason": "'establece establece': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gen0r96",
+ "proof_ids": []
+}

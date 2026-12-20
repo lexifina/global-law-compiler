@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cd16ca3ab214a4483add7947849",
+ "country": "qa",
+ "kind": "Punctuation",
+ "act": "cabinet-decision/2001/cabinet-decision-2001-28",
+ "act_title": "قرار مجلس الوزراء رقم (28) لسنة 2001 باعتماد قرار مجلس إدارة قطر للبترول رقم (1) الصادر في اجتماعه الثالث لعام 2001 بالموافقة على تأسيس شركة تسمى \"شركة رأس غاز المحدودة\" (شركة مساهمة قطرية)",
+ "provision": "cabinet-decision/2001/cabinet-decision-2001-28#art:1",
+ "quoted_words": "سمى «شركة رأس غاز المحدودة»، برأسمال مصرح به قدره (100,000) مائة ألف دولار أمريكي، موزع على أسهم اسمية عددها (10,000) عشرة آلاف سهم، قيمة كل سهم منها (10 عشرة دولارات أمريكية، لقطر للبترول 70%، ولإكسون موبيل 30% منه.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://almeezan.qa/legislations/cabinet-decision/2001/28/general",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01zqb48e1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a533b8d42085aac1db17ac333f69",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2014/005-2014-jus-icrc130086",
+ "act_title": "Decreto Supremo no. 005-2014-JUS : aprueban Plan Nacional de Derechos Humanos 2014-2016",
+ "provision": "acts/regulation/2014/005-2014-jus-icrc130086#doc:12/art:5",
+ "quoted_words": "Que el el numeral 18 del artículo 134 del Reglamento",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://ihl-databases.icrc.org/system/files/national_practice/spc/PE_PE_LN_0055.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01pwhhm5d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a02d4b1e3429e1d246c8042e950",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1425",
+ "act_title": "Norme sul trattamento economico e normativo degli operai dipendenti da imprese produttrici di fisarmoniche, loro parti staccate, voci per fisarmoniche ed armoniche, armonichette a bocca.",
+ "provision": "normativa/dpr/1960/1425#ccnl:10/gennaio:1958/operai-dioendenti-delle-aziende-produttrici:di/art:22",
+ "quoted_words": "Il pagamento delle retribuzioni (vedi tabelle allegate verra' effettuato a settimana o quattordicina, o a quindicina o a mese.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cb52860",
+ "proof_ids": []
+}

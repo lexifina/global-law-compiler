@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ae500182a99740ecb0de78a1e550",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/2006/제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 시행령",
+ "act_title": "",
+ "provision": "대통령령/2006/제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 시행령#art:71",
+ "quoted_words": "법 제251조제6항에서 “대통령령으로 정하는 용도지역ㆍ용도지구”",
+ "reason": "Act 251(6) concerns the governor’s deadline to notify acceptance of a succession report. Only Act 251(8) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291391&efYd=20261020&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

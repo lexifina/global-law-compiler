@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12b4916331c333089361886350e2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1348",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle materie plastiche.",
+ "provision": "normativa/dpr/1960/1348#ccnl:7/novembre:1958/part:i/art:9",
+ "quoted_words": "Agli operai di ambo i sessi che ultimeranno presso la stessa azienda rispettivamente il 10°, il 15°, il 20° anno di anzianita' continuativa sara' corrisposto alle singole scadenze (una volta tanto) un premio commisurato alla, retribuzione globale di fatto, (contingenza compresa, pari a:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8t4ja9",
+ "proof_ids": []
+}

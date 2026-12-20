@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "34b77a1793461331d3b92dcd05ee",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r641-17",
+ "quoted_words": "L'arrêté homologuant le cahier des charges d'une appellation d'origine ou d'une indication géographique relevant du règlement (CE) n° 110/2008 du Parlement européen et du Conseil du 15 janvier 2008, du règlement (UE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 ou du règlemen",
+ "reason": "cites règlement (CE) n° 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h6n98",
+ "proof_ids": []
+}

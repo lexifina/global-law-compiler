@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "362f595704fe752e214485e2d352",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1961/1930",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Terni.",
+ "provision": "normativa/dpr/1961/1930#art:23",
+ "quoted_words": "Per quando riguarda gli oneri a carico degli Enti locali, all'Istituto professionale si applicano le disposizioni dell'art. 91, lettera f) del testo unico della legge comunale e, provinciale approvato con regio (decreto 3 marzo 1934, n. 383.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbz4m10",
+ "proof_ids": []
+}

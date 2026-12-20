@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd8947558649bbcda30b75b58ed9",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:2",
+ "quoted_words": "- 13a) samochodzie ciężarowym chłodni - oznacza to samochód ciężarowy chłodnię w rozumieniu art. 2 pkt 26 rozporządzenia (UE) nr 517/2014;",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrhff7",
+ "proof_ids": []
+}

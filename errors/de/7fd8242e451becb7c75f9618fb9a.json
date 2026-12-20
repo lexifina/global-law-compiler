@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7fd8242e451becb7c75f9618fb9a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-1",
+ "quoted_words": "Kommt in einem Insolvenzverfahren den deutschen Gerichten nach Artikel 3 Abs. 1 der Verordnung (EG) Nr. 1346/2000 des Rates vom 29. Mai 2000 über Insolvenzverfahren (ABl. EG Nr. L 160 S. 1) die internationale Zuständigkeit zu, ohne dass nach § 3 der Insolvenzordnung ein inländischer Gerichtsstand be",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnh15",
+ "proof_ids": []
+}

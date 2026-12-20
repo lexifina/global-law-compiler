@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6d49bcc25461050a09d7ff43cf7",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:5",
+ "quoted_words": "§ 5. (1) Qualitätswein und Landwein können nach Maßgabe von Anhang I D der Verordnung (EG) Nr. 606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L 193 vom 2",
+ "reason": "cites Verordnung (EG) Nr. 606/2009, which is repealed since 2019-12-06 (replaced by CELEX 32019R0934)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9ek71",
+ "proof_ids": []
+}

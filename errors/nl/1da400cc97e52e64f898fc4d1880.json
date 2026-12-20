@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1da400cc97e52e64f898fc4d1880",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2006/475",
+ "act_title": "Wet op het financieel toezicht",
+ "provision": "wet/2006/475#art:1-19a",
+ "quoted_words": "3°. verordening (EG) nr. 715/2009 van het Europees Parlement en de Raad van 13 juli 2009 betreffende de voorwaarden voor de toegang tot aardgastransmissienetten en tot intrekking van de verordening (EG) nr. 1775/2005 (PbEU 2009, L 211); of",
+ "reason": "cites verordening (EG) nr. 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020368",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nspxj59",
+ "proof_ids": []
+}

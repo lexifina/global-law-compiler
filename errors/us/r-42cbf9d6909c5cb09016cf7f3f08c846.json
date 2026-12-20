@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:42cbf9d6909c5cb09016cf7f3f08c846",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/title-24-appendix",
+ "act_title": "Vermont Statutes Annotated, Title 24 Appendix. MUNICIPAL CHARTERS",
+ "provision": "code/title-24-appendix#ch:215/sec:402",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://legislature.vermont.gov/statutes/title/24APPENDIX",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0275e4r3c",
+ "proof_ids": []
+}

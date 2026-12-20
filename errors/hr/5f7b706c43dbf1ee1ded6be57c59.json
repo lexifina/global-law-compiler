@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5f7b706c43dbf1ee1ded6be57c59",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "pravilnik/2018/810",
+ "act_title": "Pravilnik o prostornim, tehničkim i sigurnosnim zahtjevima koje moraju zadovoljiti prodavaonice oružja i streljiva te prodavaonice pirotehničkih sredstava",
+ "provision": "pravilnik/2018/810#art:11",
+ "quoted_words": "(2) Električna rasvjeta u priručnom skladištu mora biti izvedene u najmanje IP44 zaštiti.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/42/810",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rvfp9ba",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_9e9280bfe3c79850",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:94c39ca5fbff95e1f93caba5a0e5b62a",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1971/199-الدستور-المصري",
+ "act_title": "الدستور المصري",
+ "provision": "قوانين/1971/199-الدستور-المصري#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "constitution",
+ "language": "ar",
+ "provision_key": "p:00gth8q0e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f2903108239e5eba348e7f2f56c",
+ "country": "za",
+ "kind": "List numbering",
+ "act": "za/constitution/constitution",
+ "act_title": "In the Sepedi text of s.130 the final subsection is labelled \"(2) Mang le mang yo a tlošitšwego setulong...\" although it",
+ "provision": "constitution/constitution#sec:130~4",
+ "quoted_words": "(1) A Premier’s term of office begins when the Premier assumes office and ends upon a vacancy occurring or when the person next elected Premier assumes office.\n(2) No person may hold office as Premier for more than two terms, but when a person is elected to fill a vacancy in the office of Premier, the period between that election and the next election of a Premier is not regarded as a term.\n(3) The legislature of a province, by a resolution adopted with a supporting vote of at least two thirds of its members, may remove the Premier from office only on the grounds of—\n(a) a serious violation of the Constitution or the law;\n(b) serious misconduct; or\n(c) inability to perform the functions of office.\n(4) Anyone who has been removed from the office of Premier in terms of subsection (3)\n(a) or (b) may not receive any benefits of that office, and may not serve in any public office.",
+ "reason": "In the Sepedi text of s.130 the final subsection is labelled \"(2) Mang le mang yo a tlošitšwego setulong...\" although it follows (3) and corresponds to English \"(4)\". That leaves two different subsections labelled (2) in one section. A 4-to-2 change is not a plausible extraction artefact.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:028th8n2d",
+ "proof_ids": []
+}

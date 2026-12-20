@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c85994274c78c2fe83bc3754a1c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2015/19",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione autonoma Valle d'Aosta (Legge finanziaria per gli anni 2016/2018). Modificazioni di leggi regionali.",
+ "provision": "acts/legge-regionale/2015/19#art:27",
+ "quoted_words": "6. Per le finalita' di cui al presente articolo, la Regione promuove iniziative, sia (formative che di accompagnamento, dirette a creare e consolidare le migliori condizioni per l'applicazione della disciplina in materia di armonizzazione dei bilanci pubblici, rendendosi interlocutore nei confronti",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2016/05/28/16R00194/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bj0z726",
+ "proof_ids": []
+}

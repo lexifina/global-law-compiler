@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:38883d9e2236130509d83af25be74f03",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/1438",
+ "act_title": "DECRETO Nº 1438 DE 14 DE SETEMBRO DE 2023",
+ "provision": "acts/decreto/2023/1438#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ec7bd059-02b3-4210-9a25-b361a505ffe4/resource/e035f3fe-c0cc-4edb-a637-0604b6a280fe/download/cigadados_publicacoes_2023_09_15_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008zk7m35",
+ "proof_ids": []
+}

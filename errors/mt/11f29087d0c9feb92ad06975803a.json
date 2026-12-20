@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11f29087d0c9feb92ad06975803a",
+ "country": "mt",
+ "kind": "Wrong references",
+ "act": "EU Directive 2009/72/EC | Malta, Regulator for Energy and Water Services Act, Chapter 545",
+ "act_title": "Malta gives the new electricity directive the old date",
+ "provision": "title | 36(7)(a)",
+ "quoted_words": "Directive 2009/72/EC of the European Parliament and of the Council of 13 July 2009 concerning common rules for the internal market in electricity and repealing Directive 2003/54/EC | in the electricity sector, services covered by Directive 2009/72/EC of the European Parliament and of the Council of 26 June 2003 concerning common rules for the internal market in electricity",
+ "reason": "A visible mismatch in the wording we read, not a finding about the live law. An older version could explain how it arose, but cannot give the new directive that date.",
+ "official_url": "https://publications.europa.eu/resource/cellar/2bc4608a-6ff7-4442-a935-223df175f64f | https://legislation.mt/eli/cap/545/eng",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": []
+}

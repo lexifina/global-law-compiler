@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "34c5e69a94a2c7486b5a71b2d356",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/12/arrete-2024-12-20-830456",
+ "act_title": "Arrêté du 20 décembre 2024 reportant les épreuves d'admissibilité des concours de recrutement des personnels de direction d'établissement d'enseignement ou de formation relevant du ministre de l'éducation nationale (session 2025)",
+ "provision": "2024/12/arrete-2024-12-20-830456#text",
+ "quoted_words": "de formation relevant du ministre de l'éducation nationale, ouvert, au titre de l'année 2025, par arrêté du 24 septembre 2024, initialement prévue le mercredi 8 janvier 2024, est reportée au mercredi 29 janvier 2025.\n\nLa seconde épreuve d'admissibilité, note de synthèse, du concours de type troisièm",
+ "reason": "'mercredi 8 janvier 2024': 2024-01-08 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc8qy54",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_cd916c3c7e0840f1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

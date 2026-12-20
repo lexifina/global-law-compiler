@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "c29cbf7f8cfdf2e91bc0a9611cfc",
+ "country": "km",
+ "kind": "Contradictions",
+ "act": "km/lois/2012/12-12-au-code-du-travail-2012",
+ "act_title": "Art. 233 makes reasoned judgments final \"en premier et dernier ressort … lorsque le chiffre de la demande n'excède pas 150. 0",
+ "provision": "lois/2012/12-12-au-code-du-travail-2012#art:233",
+ "quoted_words": "- Les jugements du Tribunal du travail qui doivent être motivés sont rendus en premier et dernier ressort, sauf du chef de la compétence, lorsque le chiffre de la demande n’excède pas 150. 000 francs. Au-dessus de 60.000 francs, les jugements sont susceptibles d’appel devant la Cour d’appel.",
+ "reason": "Art. 233 makes reasoned judgments final \"en premier et dernier ressort … lorsque le chiffre de la demande n'excède pas 150. 000 francs\". The next sentence says \"Au-dessus de 60.000 francs, les jugements sont susceptibles d'appel devant la Cour d'appel\", so a 100,000 franc claim is both final and appealable. Neither sentence states priority or a derogation, art. 234 only addresses counterclaims, and the mismatch is between different numbers rather than a likely OCR slip, so no rule of interpretation reconciles the overlap from 60,000 to 150,000.",
+ "official_url": "https://justice.gouv.km/texte/code-du-travail/",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01ej0tg67",
+ "proof_ids": [
+  "pf-9ff562abca6e"
+ ]
+}

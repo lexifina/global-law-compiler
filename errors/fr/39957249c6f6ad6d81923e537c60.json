@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39957249c6f6ad6d81923e537c60",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618548",
+ "act_title": "Arrêté du 20 avril 1995 relatif à la réception communautaire (CE) de la béquille des véhicules à moteur à deux roues",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618548#art:2",
+ "quoted_words": "A partir du 1er juillet 2002, la réception communautaire (CE) visée au premier alinéa ne peut plus être accordée si les exigences de la directive 93/31/CEE susvisée, telle que modifiée par la directive 2000/72/CE du 22 novembre 2000, ne sont pas respectées.",
+ "reason": "cites directive 93/31/CEE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0078)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ne1qjf4",
+ "proof_ids": []
+}

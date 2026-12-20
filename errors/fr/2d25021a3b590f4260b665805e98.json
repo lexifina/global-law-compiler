@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d25021a3b590f4260b665805e98",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1984/arrete-1984-07-17-074918",
+ "act_title": "Arrêté du 17 juillet 1984 relatif aux contrôles des émissions de gaz polluants des moteurs effectués sur les véhicules automobiles avant leur mise en circulation",
+ "provision": "textes/arrete/1984/arrete-1984-07-17-074918#art:4",
+ "quoted_words": "7° En ce qui concerne les émissions polluantes visées par la directive 96/69/CE du 8 octobre 1996 et sous réserve des dispositions transitoires prévues par cette directive pour les véhicules équipés de moteurs Diesel à injection directe, à tous les véhicules des catégories N 1 et M assimilés (véhicu",
+ "reason": "cites directive 96/69/CE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1jhy50",
+ "proof_ids": []
+}

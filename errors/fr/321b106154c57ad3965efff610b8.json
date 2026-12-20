@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "321b106154c57ad3965efff610b8",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2016/decret-2016-2009",
+ "act_title": "Décret n° 2016-2009 du 30 décembre 2016 fixant pour les années 2016 à 2020 les modalités d'application de l'article L. 361-4 du code rural et de la pêche maritime en vue de favoriser le développement de l'assurance contre certains risques agricoles",
+ "provision": "textes/decret/2016/decret-2016-2009#art:1",
+ "quoted_words": "Le bénéficiaire final doit être un agriculteur actif au sens de l'article 9 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 susvisé.",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kg1g69c",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "defd8525ca747e323b296f64574a",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2017/2017-040-pr-mi-dates-douverture-et-de-fermeture-de-la-campagne",
+ "act_title": "Décret n° 2017-040/PR/MI fixant les dates d’ouverture et de fermeture de la campagne électorale pour les élections régionales et communales.",
+ "provision": "decrets/2017/2017-040-pr-mi-dates-douverture-et-de-fermeture-de-la-campagne#art:1",
+ "quoted_words": "La campagne électorale pour les élections régionales du 24 février 2017 commence le samedi 08 Février 2017 à minuit, et prend fin le Mercredi 22 Février 2017 à minuit pour le premier tour et éventuellement, pour le second tour, le jeudi 2 Mars 2017 à minuit jusqu’au Mercredi 15 Mars 2017 précédent l",
+ "reason": "'samedi 08 Février 2017': 2017-02-08 is not a samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n2017-040-pr-mi-fixant-les-dates-douverture-et-de-fermeture-de-la-campagne-electorale-pour-les-elections-regionales-et-communales/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00fa287e0",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_200494b1e93fae9c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0ff148c4df8b437385c4cb919ff0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/01/arrete-2021-01-14-046342",
+ "act_title": "Arrêté du 14 janvier 2021 portant ouverture d'un concours externe, d'un concours interne et d'un troisième concours d'accès au grade de rédacteur territorial organisés par le centre de gestion du Rhône et de la Métropole de Lyon (session 2021)",
+ "provision": "2021/01/arrete-2021-01-14-046342#text",
+ "quoted_words": "La date limite d'envoi au cdg69 du certificat médical, pour inscription à ce concours, est fixée au jeudi 2 septembre 2022.",
+ "reason": "'jeudi 2 septembre 2022': 2022-09-02 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmj7q3a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a72e73bc8db6ecb8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

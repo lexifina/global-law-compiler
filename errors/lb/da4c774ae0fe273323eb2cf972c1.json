@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da4c774ae0fe273323eb2cf972c1",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2013/09/10688",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة الصحة العامة - مديرية الصحة العامة لعام 2013 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2013/09/10688#text",
+ "quoted_words": "رة 1 - احتياطي لنفقات طارئة النبذة 1 - احتياطي لتغذية مختلف بنود الموازنة /23.024.000.000/ل.ل. فقط ثلاثة وعشرون مليار وأربعة وعشرون مليون ليرة لبنانية). الى الجزء الاول: الباب 12 - وزارة الصحة العامة الفصل 1 - مديرية الصحة العامة الوظيفة 221 - الشؤون الادارية العامة البند 11 - مواد استهلاكية الفقرة",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=235850&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h4b9acb",
+ "proof_ids": []
+}

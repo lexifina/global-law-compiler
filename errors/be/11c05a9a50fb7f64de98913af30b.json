@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11c05a9a50fb7f64de98913af30b",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "ordonnance/assemblee-reunie-commission-communautaire-commun/2006/2006031592",
+ "act_title": "21 novembre 2006. - Ordonnance portant les dispositions applicables au budget, à la comptabilité et au contrôle (Erratum, voir Moniteur belge du 21 décembre 2006, p. 73571)",
+ "provision": "ordonnance/assemblee-reunie-commission-communautaire-commun/2006/2006031592#art:46",
+ "quoted_words": "La constatation d'un droit est (acte par lequel l'ordonnateur compétent établit le droit constaté, conformément à l'article 36.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2006031592.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004vzge5e",
+ "proof_ids": []
+}

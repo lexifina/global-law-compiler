@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:09d09fa40dabc4f7526f7e9c724d5ea4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/54546_PLU_20230127",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vandières",
+ "provision": "acts/reglement/2023/54546_PLU_20230127#doc:3/chap:iii",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_54546/5004137bcbb45abd1ad5f9d5619d630a/54546_reglement_20230127.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02abh1cdf",
+ "proof_ids": []
+}

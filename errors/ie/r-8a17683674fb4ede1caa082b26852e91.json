@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8a17683674fb4ede1caa082b26852e91",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/statutory-instrument/1989/78",
+ "act_title": "S.I. No. 78/1989 - European Communities (Undertakings For Collective Investment in Transferable Securities) Regulations, 1989",
+ "provision": "acts/statutory-instrument/1989/78#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/1989/si/78/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vt3va86",
+ "proof_ids": []
+}

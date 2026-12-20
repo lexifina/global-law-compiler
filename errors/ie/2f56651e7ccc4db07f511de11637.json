@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f56651e7ccc4db07f511de11637",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1992/7-environmental-protection-agency-act-1992",
+ "act_title": "Environmental Protection Agency Act 1992",
+ "provision": "acts/1992/7-environmental-protection-agency-act-1992#sec:52",
+ "quoted_words": "(e) liaison with the European Environment Agency provided for under Council Regulation 1210/90/EEC,",
+ "reason": "cites Regulation 1210/90/EEC, which is repealed since 2009-06-09 (replaced by CELEX 32009R0401)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1992/act/7/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vt7rge0",
+ "proof_ids": []
+}

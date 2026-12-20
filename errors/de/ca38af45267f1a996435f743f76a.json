@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca38af45267f1a996435f743f76a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kredwg",
+ "act_title": "Gesetz über das Kreditwesen",
+ "provision": "bund/gesetze/kredwg#par:3",
+ "quoted_words": "inanziellen Vermögenswerte im Sinne von Nummer 4.1. des International Financial Reporting Standard 9 in der jeweils geltenden Fassung des Anhangs zur Verordnung (EG) Nr. 1126/2008 der Kommission vom 3. November 2008 zur Übernahme bestimmter internationaler Rechnungslegungsstandards gemäß der Verordn",
+ "reason": "cites Verordnung (EG) Nr. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3g8085",
+ "proof_ids": []
+}

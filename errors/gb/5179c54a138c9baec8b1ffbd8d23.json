@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5179c54a138c9baec8b1ffbd8d23",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2011/2240",
+ "act_title": "The M3 Motorway (Junction 5, Eastbound Entry Slip Road) (Temporary Prohibition of Traffic) Order 2011",
+ "provision": "acts/uksi/2011/2240#sec:2",
+ "quoted_words": "(ii) 9 hours starting at 2100 hours on Saturday 2nd October 2011 or on any subsequent Saturday,",
+ "reason": "'Saturday 2nd October 2011': 2011-10-02 is not a Saturday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2011/2240",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qhnw317",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f76cdb2ce8958025",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

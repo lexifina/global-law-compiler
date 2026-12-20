@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c89de2c5f618af71cdafce7bd3c1d26d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/73221_PLU_20260227",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Alban-des-Villards",
+ "provision": "acts/reglement/2026/73221_PLU_20260227#doc:2/art:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_73221/3c72f6535ef2f6043185f4cfc072ea6e/73221_reglement_20260227.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1hwcf0",
+ "proof_ids": []
+}

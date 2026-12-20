@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3b38b95144eb0385d92e962edbe9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/596",
+ "act_title": "Approvazione dello statuto del Consorzio della provincia di Siracusa per la zona sud dell'area di sviluppo industriale della Sicilia orientale.",
+ "provision": "normativa/dpr/1964/596#art:1",
+ "quoted_words": "Visto l'atto aggiuntivo del notaio avv. Biagio Bellassai di Siracusa, dell'11 gennaio 1963, n. 44113 del repertorio) generale, con il quale vengono apportate alcune modifiche allo statuto del Consorzio;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cg4y40f",
+ "proof_ids": []
+}

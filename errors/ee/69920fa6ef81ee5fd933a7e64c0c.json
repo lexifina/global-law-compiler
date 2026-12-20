@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69920fa6ef81ee5fd933a7e64c0c",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/aos",
+ "act_title": "Asjaõigusseadus (AÕS)",
+ "provision": "seadused/aos#para:314b-1",
+ "quoted_words": "(4) Krediidinõue käesoleva seaduse tähenduses on nõue, mis tuleneb krediidiasutuse või Euroopa Parlamendi ja nõukogu direktiivi 2006/48/EÜ krediidiasutuste asutamise ja tegevuse kohta (ELT L 177, 30.6.2006, lk 1–200) 2. artiklis nimetatud isiku või organisatsiooni poolt väljaantud laenust või kredii",
+ "reason": "cites direktiivi 2006/48/EÜ, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026005",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grd2hb3",
+ "proof_ids": []
+}

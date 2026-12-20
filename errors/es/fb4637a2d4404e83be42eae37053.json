@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb4637a2d4404e83be42eae37053",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-3511",
+ "act_title": "Real Decreto 35/2023, de 24 de enero, por el que se aprueba la revisión de los planes hidrológicos de las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Ceuta, Melilla, Segura y Júcar, y de la parte española de las demarcaciones hidrográficas del Cantábrico Oriental, Miño-Sil, Duero, Tajo, Guadiana y Ebro.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-3511#art:7-27",
+ "quoted_words": "Las concentraciones límite para cada parámetro y nivel de calidad figuran en el Anexo II de la Directiva 75/440/CEE, y son las que se recogen en la tabla que se adjunta.",
+ "reason": "cites Directiva 75/440/CEE, which is repealed since 2007-12-21 (replaced by CELEX 32000L0060)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-3511",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw3vjab",
+ "proof_ids": []
+}

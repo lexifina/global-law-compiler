@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d60ed2aea876f3e3414cbd2166d",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2024/resolucion-upme-1041-2024",
+ "act_title": "Resolución 1041 de 2024 UPME",
+ "provision": "acts/resolution/2024/resolucion-upme-1041-2024#pre",
+ "quoted_words": "Que el numeral 17 del artículo 9o del del Decreto número 2121 de 2023 señala como función del Director General de la UPME “Dirigir los estudios necesarios para conceptuar sobre (…) conexiones al Sistema Interconectado Nacional en el marco de la expansión de generación y transacción (sic) de energía,",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_upme_1041_2024.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cym7036",
+ "proof_ids": []
+}

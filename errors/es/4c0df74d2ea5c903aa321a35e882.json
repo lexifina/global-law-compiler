@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c0df74d2ea5c903aa321a35e882",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "ley/1990/003",
+ "act_title": "Ley 3/1990, de 4 de abril, del Consejo Aragonés de la Tercera Edad.",
+ "provision": "ley/1990/003#art:3",
+ "quoted_words": "2. Las distintas Administraciones Públicas facilitarán al Consejo Aragonés de de las Personas Mayores la información necesaria para el cumplimiento de dichas funciones.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-9745",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0k8e82",
+ "proof_ids": []
+}

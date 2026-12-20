@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09f9813c3712e11065e8992d1696",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "leyes/1910/sn-1115-15-de-noviembre-de-1910",
+ "act_title": "Ley de 15 de noviembre de 1910",
+ "provision": "leyes/1910/sn-1115-15-de-noviembre-de-1910#sig",
+ "quoted_words": "Por tanto: lo promulgo para que se tenga y cumpla como ley de de la República. Palacio de Gobierno.- La Paz, á 15 de noviembre de 1910.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-L-19101115.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005z1sy6c",
+ "proof_ids": []
+}

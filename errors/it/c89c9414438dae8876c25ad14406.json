@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c89c9414438dae8876c25ad14406",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1959/1461",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'agricoltura in Cuneo.",
+ "provision": "normativa/dpr/1959/1461#art:4",
+ "quoted_words": "Le sezioni sono di durata variabile (da due a cinque anni in relazione alle esigenze professionali e possono essere diurne e serali.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6n0e45",
+ "proof_ids": []
+}

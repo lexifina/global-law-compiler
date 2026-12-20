@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f5ad7b38be883e155acc4357b5e0708c",
+ "country": "ni",
+ "kind": "Numbers and dates",
+ "act": "codigos/codigo-civil-de-la-republica-de-nicaragua",
+ "act_title": "CÓDIGO CIVIL DE LA REPÚBLICA DE NICARAGUA",
+ "provision": "codigos/codigo-civil-de-la-republica-de-nicaragua#pre",
+ "quoted_words": "viernes 6 de febrero de 1904",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01n47n329",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_dba3a4b943b07b43",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

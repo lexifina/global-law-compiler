@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:40f3704156afac7988e90c9aaf5a7ab2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/22134_PLU_20250801",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Louannec",
+ "provision": "acts/reglement/2025/22134_PLU_20250801#ann:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22134/60be25db85d4df68b498da4b87afe8a3/22134_reglement_20250801.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz2at7f",
+ "proof_ids": []
+}

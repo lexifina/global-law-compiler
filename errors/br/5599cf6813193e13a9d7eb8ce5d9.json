@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5599cf6813193e13a9d7eb8ce5d9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/63728",
+ "act_title": "DECRETO Nº 63.728, DE 10 DE SETEMBRO DE 2024",
+ "provision": "acts/decreto/2024/63728#art:31",
+ "quoted_words": "anização de áreas;  (Revogado pelo pelo Decreto nº 64.901, de 09 de j",
+ "reason": "The word “pelo” appears twice.",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=21614&TipArq=1",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0094czj6f",
+ "proof_ids": []
+}

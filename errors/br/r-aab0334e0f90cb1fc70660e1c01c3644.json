@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aab0334e0f90cb1fc70660e1c01c3644",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/046",
+ "act_title": "DECRETO 046/2017",
+ "provision": "acts/decreto/2017/046#par:5~2",
+ "quoted_words": "70 (oitenta)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ab44c0db-8093-4022-9a8d-74e4ab884a9b/resource/a15b5b98-4ac9-40bd-b72e-afc594f6a128/download/cigadados_publicacoes_2017_06_22.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008694h33",
+ "proof_ids": []
+}

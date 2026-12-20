@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:acbe5f05f2289ea2e9c1a81937bede27",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2008",
+ "act_title": "",
+ "provision": "acts/reglamento/2008#scjn:62122",
+ "quoted_words": "viernes 23 de julio de 2008",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ksb035a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_647a218e8823f2ed",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

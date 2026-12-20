@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e9af1113e38ecd3084926ea1d195",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/04/arrete-2024-04-08-402297",
+ "act_title": "Arrêté du 8 avril 2024 autorisant au titre de l'année 2024 l'ouverture de l'examen professionnel pour l'accès au grade de greffier principal du corps des greffiers des services judiciaires",
+ "provision": "2024/04/arrete-2024-04-08-402297#text",
+ "quoted_words": "Les registres d'inscription seront ouverts du mercredi 24 mai 2024 jusqu'au vendredi 28 juin 2024 à 23 h 59, heure de Paris. La date limite de retrait et de dépôt des dossiers est fixée au vendredi 28 juin 2024, terme de rigueur.",
+ "reason": "'mercredi 24 mai 2024': 2024-05-24 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kka846e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b1210a9aeb4f5137",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "153b3b0f6a9191cbe9db4086cfef",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "guideline/2014/60",
+ "act_title": "GUIDELINE (EU) 2015/510 OF THE EUROPEAN CENTRAL BANK",
+ "provision": "guideline/2014/60#art:185",
+ "quoted_words": "(b) 'spot rate' means, in relation to a specific transaction, the rate (as calculated in accordance with Article 175 applied to convert the euro amount into such amount in the foreign currency relevant for that transaction as one party shall be obliged to transfer to the other at the transfer date a",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014O0060",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3wvkac",
+ "proof_ids": []
+}

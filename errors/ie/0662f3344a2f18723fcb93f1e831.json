@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0662f3344a2f18723fcb93f1e831",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2007/30-water-services-act-2007",
+ "act_title": "Water Services Act 2007",
+ "provision": "acts/2007/30-water-services-act-2007#sec:5",
+ "quoted_words": "(j) Council Directive 76/464/EEC of 4 May 1976 on pollution caused by certain dangerous substances discharged into the aquatic environment of the Community ,",
+ "reason": "cites Directive 76/464/EEC, which is repealed since 2006-03-23 (replaced by CELEX 32000L0060, 32006L0011)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2007/act/30/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvc6z42",
+ "proof_ids": []
+}

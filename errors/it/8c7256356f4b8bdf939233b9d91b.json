@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c7256356f4b8bdf939233b9d91b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1978/102",
+ "act_title": "Norme sulla Universita' statale di Udine e sulla istituzione ed il potenziamento di strutture per la ricerca scientifica e tecnologica, di alta cultura ed universitarie in Trieste.",
+ "provision": "normativa/dpr/1978/102#art:4",
+ "quoted_words": "entifiche dell'Universita' predetta, assicurate anche da parte di enti locali e ad privati riuniti eventualmente in consorzio mediante le convenzioni (di cui all'art. 9 proporranno al Ministro della pubblica istruzione la graduale entrata in funzione dei corsi di laurea a partire dall'anno accademic",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfvtx85",
+ "proof_ids": []
+}

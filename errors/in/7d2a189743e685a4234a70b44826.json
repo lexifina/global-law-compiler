@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7d2a189743e685a4234a70b44826",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2016/06/03",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2016/06/03#jharkhand:316",
+ "quoted_words": "Jharkhand Gazette (Extraordinary), Wednesday, 18th March, 2016",
+ "reason": "'Wednesday, 18th March, 2016': 2016-03-18 is not a Wednesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00z621e8c",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9a360d42633b7438",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

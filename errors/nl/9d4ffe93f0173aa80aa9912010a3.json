@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d4ffe93f0173aa80aa9912010a3",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/26383",
+ "act_title": "Regeling handhaving en overige zaken Wet dieren",
+ "provision": "ministeriele-regeling/2012/26383#art:1-1",
+ "quoted_words": "verordening (EG) nr. 616/2009: verordening (EG) nr. 616/2009 van de Commissie van de Europese Gemeenschappen van 13 juli 2009 houdende uitvoeringsbepalingen van Richtlijn 2005/94/EG wat betreft de goedkeuring van compartimenten voor pluimvee en compartimenten voor andere in gevangenschap levende vog",
+ "reason": "cites verordening (EG) nr. 616/2009, which is repealed since 2021-04-20 (replaced by CELEX 32021R0620)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032523",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv98mb7",
+ "proof_ids": []
+}

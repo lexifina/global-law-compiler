@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "00202ae3a2b946f24575a984ca4d",
+ "country": "oecd",
+ "kind": "Punctuation",
+ "act": "OECD-LEGAL-0265",
+ "act_title": "",
+ "provision": "OECD-LEGAL-0265#text",
+ "quoted_words": "[C/M(90)17(Final, Item 208];",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legalinstruments.oecd.org/api/download/?uri=/public/doc/297/8d69d94a-cb1e-41bb-88f6-65c44e4f629b.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

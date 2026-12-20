@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "67b20c9d22f05d2db2fbcdf240ce",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-04-22-509223",
+ "act_title": "Arrêté du 22 avril 2025 autorisant au titre de l'année 2025 l'ouverture d'un examen professionnel d'accès au corps des attachés d'administration de l'Etat relevant du ministère chargé de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche et fixant le nombre de poste offerts pour cet examen",
+ "provision": "textes/arrete/2025/arrete-2025-04-22-509223#art:4",
+ "quoted_words": "Le dossier de reconnaissance des acquis et de l'expérience professionnelle (RAEP) sera à remettre pour le mardi 5 novembre 2025 à 23 h 59 (heure de Paris), terme de rigueur.",
+ "reason": "'mardi 5 novembre 2025': 2025-11-05 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz90x12",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8be7707201d51df2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

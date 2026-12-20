@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b5986a836c6f0f3825eb1b167e5",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/agrarzahlverpflg",
+ "act_title": "Gesetz zur Regelung der Einhaltung von Anforderungen und Standards im Rahmen unionsrechtlicher Vorschriften über Agrarzahlungen",
+ "provision": "bund/gesetze/agrarzahlverpflg#par:1",
+ "quoted_words": "1. Stützungsregelungen im Sinne des Anhangs I der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufheb",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f13d3c2",
+ "proof_ids": []
+}

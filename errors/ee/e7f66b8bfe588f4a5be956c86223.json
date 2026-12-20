@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7f66b8bfe588f4a5be956c86223",
+ "country": "ee",
+ "kind": "Repeated word",
+ "act": "seadused/rsvs",
+ "act_title": "Riigisaladuse ja salastatud välisteabe seadus (RSVS)",
+ "provision": "seadused/rsvs#para:50",
+ "quoted_words": "(4) Õigusliku aluseta salastatud välisteabena töödeldava teabe salastatus kustutatakse või valel tasemel või õiguslikul alusel või vale tähtajaga salastatud salastatud välisteabe tase, õiguslik alus või tähtaeg muudetakse käesoleva seaduse §-s 15 ettenähtud korras, kui selleks on eelnevalt saadud sa",
+ "reason": "'salastatud salastatud': the word is printed twice",
+ "official_url": "https://www.riigiteataja.ee/akt/111072026163",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpve54c",
+ "proof_ids": []
+}

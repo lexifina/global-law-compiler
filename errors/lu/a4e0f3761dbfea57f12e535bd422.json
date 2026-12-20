@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a4e0f3761dbfea57f12e535bd422",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgc/1986/1986-06-20-n1",
+ "act_title": "Règlement du Gouvernement en Conseil du 20 juin 1986 concernant l'octroi d'une subvention aux particuliers pour la promotion des véhicules à moteurs moins polluants.",
+ "provision": "acts/rgc/1986/1986-06-20-n1#art:1",
+ "quoted_words": "3)Les valeurs ci-avant sont celles relevées lors des essais prévus pour l'établissement des réceptions sur base de la directive modifiée 70/220/CEE du Conseil du 20 mars 1970 concernant le rapprochement des législations des Etats membres relatives aux mesures à prendre contre la pollution de l'air p",
+ "reason": "cites directive modifiée 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgc/1986/06/20/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hwqq5db",
+ "proof_ids": []
+}

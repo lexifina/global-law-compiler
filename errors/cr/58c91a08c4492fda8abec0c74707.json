@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58c91a08c4492fda8abec0c74707",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1990/19700",
+ "act_title": "Decreto Ejecutivo 19700",
+ "provision": "decretos-ejecutivos/1990/19700#art:2",
+ "quoted_words": "mericanos y a la SIECA a efecto de dar cumplimiento a lo dispuesto en el Convenio sobre el Régimen Arancelario y Aduanero Centroamericano ley N° 6986 del del 3 de mayo de 1985 y la ley N° 7134 del 17 de octubre de 1989.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=9028&param2=9686&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dm7sg94",
+ "proof_ids": []
+}

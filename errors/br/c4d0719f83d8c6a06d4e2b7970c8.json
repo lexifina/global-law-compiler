@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4d0719f83d8c6a06d4e2b7970c8",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1867/decreto-3902-de-1867",
+ "act_title": "Decreto nº 3.902, de 26/06/1867",
+ "provision": "decreto/1867/decreto-3902-de-1867#text",
+ "quoted_words": "Art. 1º Fica desligada do Commando Superior do districto de Taubaté e annexos, da Provincia de de S. Paulo, a Guarda National pertencente aos Municipios de, Pindamonhangaba, S. Bento de Sapucahy-mirim, S. Luiz de Parahytinga e Ubatuba, da mesma Provincia, e com ella creado um outro Commando Superior",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009ndj782",
+ "proof_ids": []
+}

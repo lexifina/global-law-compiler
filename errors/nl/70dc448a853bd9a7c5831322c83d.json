@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70dc448a853bd9a7c5831322c83d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/563-BWBR0011982",
+ "act_title": "Besluit personenvervoer 2000",
+ "provision": "amvb/2000/563-BWBR0011982#art:1",
+ "quoted_words": "richtlijn nr. 2004/18/EG: richtlijn nr. 2004/18/EG van het Europees Parlement en de Raad van de Europese Unie van 31 maart 2004 betreffende de coördinatie van de procedures voor het plaatsen van overheidsopdrachten voor werken, leveringen en diensten (PbEU L 134),",
+ "reason": "cites richtlijn nr. 2004/18/EG, which is repealed since 2016-04-18 (replaced by CELEX 32014L0024)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011982",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns1hr6c",
+ "proof_ids": []
+}

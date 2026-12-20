@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1eb662bbda5b8713348a42d078a93dd4",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2010/1065-2010-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1065/2010 - SE RESUELVE RECHAZAR EL RECURSO DE RECONSIDERACION INCOADO POR LITORAL GAS S.A. CONTRA LA RESOL. I/882 DE FECHA 29 DE SETIEMBRE DE 2009 RATIFICANDO SU CONTENIDO EN TODAS SUS PARTES.-",
+ "provision": "acts/resolucion/2010/1065-2010-t0-r9#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1065&Ano=2010&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cf8181",
+ "proof_ids": []
+}

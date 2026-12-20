@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0e0a206108880561ba8a487ec8ab",
+ "country": "ml",
+ "kind": "Numbers and dates",
+ "act": "arretes/2018/2018-2540-mspc-sg-portant-creation-de-postes-de-secours-routiers",
+ "act_title": "Arrêté n°2018-2540/MSPC-SG du 17 juillet 2018 portant création de postes de secours routiers",
+ "provision": "arretes/2018/2018-2540-mspc-sg-portant-creation-de-postes-de-secours-routiers#art:7/title-none",
+ "quoted_words": "La date de clôture des candidatures est fixée au jeudi 07 Septembre 2018 à 12h00. Pour les dossiers affranchis, il sera tenu compte du cachet de la poste. Les dossiers incomplets ne sont pas acceptés.",
+ "reason": "'jeudi 07 Septembre 2018': 2018-09-07 is not a jeudi",
+ "official_url": "https://sgg-mali.ml/JO/2018/mali-jo-2018-29.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01k5qtwc4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4bd8ca0f9f68734a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

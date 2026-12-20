@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:33701fd5d856fc6fccb4d475910be3f8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-defense",
+ "act_title": "Code de la défense",
+ "provision": "codes/code-de-la-defense#art:r2311-9-2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n4j5d4f",
+ "proof_ids": []
+}

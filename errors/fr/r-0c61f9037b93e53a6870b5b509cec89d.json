@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0c61f9037b93e53a6870b5b509cec89d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/80164_PLU_20250901",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Camon",
+ "provision": "acts/reglement/2025/80164_PLU_20250901#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_80164/f21a481fbbe5d4ad36c5b2d071228745/80164_reglement_20250901.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tzhjb5",
+ "proof_ids": []
+}

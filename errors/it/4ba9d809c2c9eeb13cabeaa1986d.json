@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ba9d809c2c9eeb13cabeaa1986d",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/2013/55",
+ "act_title": "Regolamento in materia di emissione, trasmissione e ricevimento della fattura elettronica da applicarsi alle amministrazioni pubbliche ai sensi dell'articolo 1, commi da 209 a 213, della legge 24 dicembre 2007, n. 244. (13G00097)",
+ "provision": "normativa/decreto/2013/55#ann:c",
+ "quoted_words": "Tali specifiche vengono predisposte ed aggiornate dal dal MEF - Ragioneria Generale dello Stato, sentite le strutture competenti del Ministero dell'economia e finanze e l'Agenzia per l'Italia digitale.",
+ "reason": "'dal dal': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf86195",
+ "proof_ids": []
+}

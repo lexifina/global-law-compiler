@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "180effaed655d366f02fc06f5c70",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d665-30",
+ "quoted_words": "aitement de ces données ainsi que les modalités de calcul des cotations. Elle sélectionne les marchés à suivre en application du 3 de l'article 19 du règlement (CE) n° 436/2009 de la Commission du 26 mai 2009, correspondant aux cotations les plus représentatives des vins blancs et rouges produits su",
+ "reason": "cites règlement (CE) n° 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b7kc3",
+ "proof_ids": []
+}

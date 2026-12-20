@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "672bf5eb7e468dc0cb80381b00f5",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:1",
+ "quoted_words": "(n) Commission Implementing Regulation (EU) 2019/628 of 8 April 2019 concerning model official certificates for certain animals and goods and amending Regulation (EC) No 2074/2005 and Implementing Regulation (EU) 2016/759 as regards these model certificates (OJ L 131, 17.5.2019, p. 101);",
+ "reason": "cites Regulation (EU) 2019/628, which is repealed since 2021-04-20 (replaced by CELEX 32020R2235)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5t3e4",
+ "proof_ids": []
+}

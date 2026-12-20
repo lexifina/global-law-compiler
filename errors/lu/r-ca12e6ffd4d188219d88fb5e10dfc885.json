@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ca12e6ffd4d188219d88fb5e10dfc885",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/a/1901/1901-04-16-n1",
+ "act_title": "Arrêté du 16 avril 1901 concernant l'examen des taureaux et des verrats destinés à la saillie des animaux d'autrui.",
+ "provision": "acts/a/1901/1901-04-16-n1#art:10~2",
+ "quoted_words": "mardi, 23 avril 1904",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1901/04/16/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hn24h8b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_86e3267285a37ce2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

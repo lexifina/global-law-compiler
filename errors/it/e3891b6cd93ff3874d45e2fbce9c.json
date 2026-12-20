@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3891b6cd93ff3874d45e2fbce9c",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2011/118",
+ "act_title": "Disposizioni in materia di armonizzazione dei sistemi contabili e degli schemi di bilancio delle Regioni, degli enti locali e dei loro organismi, a norma degli articoli 1 e 2 della legge 5 maggio 2009, n. 42. (11G0160)",
+ "provision": "normativa/decreto-legislativo/2011/118#ann:4/ann:4-3",
+ "quoted_words": "b) i beni librari qualificabili come \"beni culturali\", ai sensi dell'art. 2 del del D.lgs.42/2004, sono iscritti nello stato patrimoniale alla voce \"Altri beni demaniali\" e non sono assoggettati ad ammortamento;",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c9tz225",
+ "proof_ids": []
+}

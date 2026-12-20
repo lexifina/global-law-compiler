@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff28774934355ae6823955fe0fb2",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2022/015-official-controls-animals-food-feed-and-plant-health-etc-reg",
+ "act_title": "Official Controls (Animals, Food, Feed and Plant Health etc.) (Jersey) Regulations 2022",
+ "provision": "regulations-and-orders/2022/015-official-controls-animals-food-feed-and-plant-health-etc-reg#reg:13",
+ "quoted_words": "(e) Commission Regulation (EC) No 1881/2006 of 19 December 2006 setting maximum levels for certain contaminants in foodstuffs (OJ L 364, 20.12.2006, p. 5);",
+ "reason": "cites Regulation (EC) No 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_15_2022",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw3z41d",
+ "proof_ids": []
+}

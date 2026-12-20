@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ffaace78e84b437b698668f77639",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2006/708-insolvency",
+ "act_title": "Insolvency Act, 2006 (Act 708)",
+ "provision": "acts/2006/708-insolvency#sec:24",
+ "quoted_words": "(c) obtain credit exceeding ten million cedis, or",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2006-04-18",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1870",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzfpb9",
+ "proof_ids": []
+}

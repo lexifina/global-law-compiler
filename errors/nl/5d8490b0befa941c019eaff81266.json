@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d8490b0befa941c019eaff81266",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:6",
+ "quoted_words": "a. vlees, gehakt vlees en separatorvlees van pluimvee, met inbegrip van loopvogels en vrij vederwild, eieren en eiproducten vindt plaats met inachtneming van de ter zake bij of krachtens verordening (EG) 798/2008 gestelde voorschriften;",
+ "reason": "cites verordening (EG) 798/2008, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6qf5",
+ "proof_ids": []
+}

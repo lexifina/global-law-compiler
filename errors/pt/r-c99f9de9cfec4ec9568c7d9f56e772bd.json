@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c99f9de9cfec4ec9568c7d9f56e772bd",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/2003/30",
+ "act_title": "Decreto-Lei n.º 30/2003",
+ "provision": "legislacao/decreto-lei/2003/30#art:8~3",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2003-197909",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yy93605",
+ "proof_ids": []
+}

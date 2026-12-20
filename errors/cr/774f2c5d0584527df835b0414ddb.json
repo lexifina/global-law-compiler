@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "774f2c5d0584527df835b0414ddb",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2019/42111",
+ "act_title": "Decreto Ejecutivo 42111",
+ "provision": "decretos-ejecutivos/2019/42111#art:14",
+ "quoted_words": "b) Coordinar con las dependencias del Ministerio de Obras Públicas y Transportes involucradas en la articulación de políticas y planes de movilidad activa para que estos resulten congruentes con con otros instrumentos de planificación nacional.",
+ "reason": "'con con': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=90312&param2=118861&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dm8053e",
+ "proof_ids": []
+}

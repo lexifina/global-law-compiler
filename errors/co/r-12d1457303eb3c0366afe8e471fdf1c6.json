@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:12d1457303eb3c0366afe8e471fdf1c6",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decree/2015/decreto-1820-2015",
+ "act_title": "DECRETO <LEGISLATIVO> 1820 DE 2015",
+ "provision": "acts/decree/2015/decreto-1820-2015#pre",
+ "quoted_words": "treinta (3)",
+ "reason": "values disagree",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1820_2015.html",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czyha18",
+ "proof_ids": []
+}

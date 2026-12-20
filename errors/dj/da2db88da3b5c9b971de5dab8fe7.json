@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "da2db88da3b5c9b971de5dab8fe7",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1947/2163-date-de-la-reunion-et-lordre-du-jour-de-la-commi",
+ "act_title": "Arrêté n° 2163 fixant la date de la réunion et l’ordre du jour de la commission permanente du Conseil représentatif de la Côte française des Somalis.",
+ "provision": "arretes/1947/2163-date-de-la-reunion-et-lordre-du-jour-de-la-commi#art:1",
+ "quoted_words": "— La commission permanente du Conseil représentatif de la Cote française des Somalis et dépendances se reunira à Djibouti (ancienne bibliothèque municipale), le mercredi 4 décembre 1947, à 8 heures.",
+ "reason": "'mercredi 4 décembre 1947': 1947-12-04 is not a mercredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-2163-fixant-la-date-de-la-reunion-et-lordre-du-jour-de-la-commission-permanente-du-conseil-representatif-de-la-cote-francaise-des-somalis/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8h1ma7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_5f8b8dfd2d4ead11",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

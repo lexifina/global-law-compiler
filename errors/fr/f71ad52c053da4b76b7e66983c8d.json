@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f71ad52c053da4b76b7e66983c8d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-02-12-622925",
+ "act_title": "Arrêté du 12 février 1997 relatif aux parasites radioélectriques (compatibilité électromagnétique) produits par les véhicules à moteur",
+ "provision": "textes/arrete/1997/arrete-1997-02-12-622925#art:7",
+ "quoted_words": "Au sens du point 4.3.2.3 de l'annexe I de la directive 95/54/CE susvisée, les appareils de communication ne sont pas concernés par le présent arrêté.",
+ "reason": "cites directive 95/54/CE, which is repealed since 2014-10-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvxx387",
+ "proof_ids": []
+}

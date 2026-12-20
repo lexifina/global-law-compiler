@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "20d5d1a0bcef6aaae9dbf780340d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/02/arrete-2022-02-18-244888",
+ "act_title": "Arrêté du 18 février 2022 autorisant au titre de l'année 2022 l'ouverture d'un examen professionnel d'accès au grade d'adjoint administratif principal de deuxième classe du ministère de la transition écologique",
+ "provision": "2022/02/arrete-2022-02-18-244888#text",
+ "quoted_words": "L'épreuve orale se déroulera à partir du lundi 18 octobre 2022.",
+ "reason": "'lundi 18 octobre 2022': 2022-10-18 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kw1as0b",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fa160632d4728d76",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

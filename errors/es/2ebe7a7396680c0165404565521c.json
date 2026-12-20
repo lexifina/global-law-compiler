@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ebe7a7396680c0165404565521c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2023/BOE-A-2023-9624",
+ "act_title": "Orden APA/379/2023, de 8 de abril, por la que se que establecen las bases reguladoras de la concesión de los Premios Alimentos de España.",
+ "provision": "estatal/orden/2023/BOE-A-2023-9624#art:1-9",
+ "quoted_words": "5. Los aceites seleccionados deberán cumplir con los requisitos físico-químicos del Reglamento (CEE) número 2568/91 de la Comisión, de 11 de julio de 1991, así como con la reglamentación europea de general aplicación de residuos de pesticidas. Todos los análisis serán realizados por el Laboratorio A",
+ "reason": "cites Reglamento (CEE) número 2568/91, which is repealed since 2022-11-23 (replaced by CELEX 32022R2104)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-9624",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw76696",
+ "proof_ids": []
+}

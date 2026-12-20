@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9d9f84d06802e9e2d81ee99cbde3",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "acts",
+ "act_title": "",
+ "provision": "acts#rule:1347178e-551c",
+ "quoted_words": "'                 CHANDIGARH, THURSDAY, OCTOBER 31, 2012‘",
+ "reason": "'THURSDAY, OCTOBER 31, 2012': 2012-10-31 is not a THURSDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00w3d0g62",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_86369601a7b85887",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

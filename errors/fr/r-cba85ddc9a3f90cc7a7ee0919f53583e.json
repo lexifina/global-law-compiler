@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cba85ddc9a3f90cc7a7ee0919f53583e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/200067361_PLUi_20250624",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC Grand-Figeac",
+ "provision": "acts/reglement/2025/200067361_PLUi_20250624#text",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200067361/7fc9f1e4e6a3357d7d7730549ae050d1/200067361_reglement_20250624.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwe8jfb",
+ "proof_ids": []
+}

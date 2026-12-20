@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "792b3f36953e01e407197492fc34",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2018/24-public-health-alcohol-act-2018",
+ "act_title": "Public Health (Alcohol) Act 2018",
+ "provision": "acts/2018/24-public-health-alcohol-act-2018#sec:12",
+ "quoted_words": "(b) “Tax-free shop” means a tax-free shop within the meaning of Article 14 of Council Directive 2008/118/EC of 16 December 200822 OJ No. L 9, 14.01.2009 p.12.",
+ "reason": "cites Directive 2008/118/EC, which is repealed since 2023-02-12 (replaced by CELEX 32020L0262)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2018/act/24/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vw8bq66",
+ "proof_ids": []
+}

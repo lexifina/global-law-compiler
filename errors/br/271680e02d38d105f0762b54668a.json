@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "271680e02d38d105f0762b54668a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/58",
+ "act_title": "DECRETO Nº 58/20",
+ "provision": "acts/decreto/2020/58#pre",
+ "quoted_words": "CONSIDERANDO que a retomada do transporte rodoviário rodoviário, inclusivo o com características urbanas (intermunicipal), configura-se um meio de combate ao próprio coronavírus, eis que, ao cumprir as disposições previstas na Portaria SIE nº 321/2020, de 03/06/2020, trará mais segurança às próprias",
+ "reason": "'rodoviário rodoviário': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d21b1d7b-52ec-4b57-b846-0f2555dd7af4/resource/424b1687-ce0c-4526-b2c2-61e415163563/download/cigadados_publicacoes_2020_06_08.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009je2n7b",
+ "proof_ids": []
+}

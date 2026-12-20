@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d85312f8fdf11528b141deb6c76",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16386",
+ "act_title": "Real Decreto 1643/2008, de 10 de octubre, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas al sector equino.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16386#ar:5",
+ "quoted_words": "4. Inversiones destinadas a la adaptación y mejora de las normas mínimas en materia de medio ambiente, higiene y bienestar animal relacionadas con la especie equina, conforme a lo previsto en el artículo 4 del Reglamento (CE) N.º 1857/2006 de la Comisión, de 15 de diciembre de 2006.",
+ "reason": "cites Reglamento (CE) N.º 1857/2006, which is repealed since 2014-06-30 (replaced by CELEX 32014R0702)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16386",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr93yf5",
+ "proof_ids": []
+}

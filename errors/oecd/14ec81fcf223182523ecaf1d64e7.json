@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14ec81fcf223182523ecaf1d64e7",
+ "country": "oecd",
+ "kind": "Dead references",
+ "act": "OECD-LEGAL-0222",
+ "act_title": "",
+ "provision": "OECD-LEGAL-0222#text",
+ "quoted_words": "Schengen member country, follows the EU common visa policy. Council Regulation",
+ "reason": "cites Regulation\n(EC) No. 539/2001, which is repealed since 2018-12-17 (replaced by CELEX 32018R1806)",
+ "official_url": "https://legalinstruments.oecd.org/api/download/?uri=/public/doc/169/c3eecd5a-5ec3-4c00-a074-a5f68412bda9.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

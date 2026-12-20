@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b61d3655abcf5d75872b4cc5dd3",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/emploi-travail-concertation-sociale/2003/2003012260",
+ "act_title": "22 mai 2003. - Arrêté royal rendant obligatoire la convention collective de travail du 6 novembre 2001, conclue au sein de la Commission paritaire des services de santé, concernant la conversion à l'euro des barèmes de la Commission paritaire des services de santé (305), de la Sous-commission paritaire pour les hôpitaux privés (305.01), de la Sous-commission paritaire pour les établissements et les services de santé (305.02) et les règles techniques mathématiques d'arrondi qui seront appliquées à partir du 1er janvier 2002 (n° 62138/CO/305)",
+ "provision": "arrete/emploi-travail-concertation-sociale/2003/2003012260#art:7",
+ "quoted_words": "Si la limite F1 < base annuelle <= limite F2 l'allocation foyer s'élève à ([(plafond 1 x 0,925) + forfait) - (base annuelle x 0,925)] x indice) x 1/12. Le résultat de cette opération est arrondi au cent le plus proche et au cent supérieur si le montant atteint 0,5 cent. Les opérations intermédiaires",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2003012260.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004r9zw7f",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0d8aa14be0c875a067675d8a65b1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-11-632960",
+ "act_title": "Arrêté du 11 décembre 2015 portant ouverture des concours d'admission au cycle de formation des élèves attachés d'administration hospitalière",
+ "provision": "2015/12/arrete-2015-12-11-632960#text",
+ "quoted_words": "La période des inscriptions est fixée du lundi 8 février au lundi 8 mars 2016.",
+ "reason": "'lundi 8 mars 2016': 2016-03-08 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvbx113",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_99a0153959a74a14",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

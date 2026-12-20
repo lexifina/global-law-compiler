@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fd7fb66bbc3a4a0a571c9f9cd486b508",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2011/02217_PLU_20110330",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Coucy-le-Château-Auffrique",
+ "provision": "acts/reglement/2011/02217_PLU_20110330#doc:2/title:v~10",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_02217/a10990ac92f07063103c1f7bdf9b7d23/02217_reglement_20110330.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v67hdb",
+ "proof_ids": []
+}

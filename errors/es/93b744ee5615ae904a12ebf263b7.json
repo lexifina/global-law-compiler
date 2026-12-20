@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93b744ee5615ae904a12ebf263b7",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-12101",
+ "act_title": "Real Decreto 969/2014, de 21 de noviembre, por el que se regula el reconocimiento de las organizaciones de productores, la extensión de las normas, las relaciones contractuales y la comunicación de información en el sector del tabaco crudo.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-12101#art:1",
+ "quoted_words": "d) La notificación de información, conforme al Reglamento (CE) N.º 2095/2005 de la Comisión, de 20 de diciembre de 2005, por el que se establecen disposiciones de aplicación del Reglamento (CEE) N.º 2075/92 del Consejo en lo que se refiere a la comunicación de información sobre tabaco.",
+ "reason": "cites Reglamento (CE) N.º 2095/2005, which is repealed since 2017-07-10 (replaced by CELEX 32017R1185)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12101",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsnam18",
+ "proof_ids": []
+}

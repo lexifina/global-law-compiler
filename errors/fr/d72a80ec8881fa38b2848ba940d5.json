@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d72a80ec8881fa38b2848ba940d5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-12-12-341623",
+ "act_title": "Arrêté du 12 décembre 2013 relatif à l'enregistrement et à la certification de la parenté des bovins",
+ "provision": "textes/arrete/2013/arrete-2013-12-12-341623#art:8",
+ "quoted_words": "mbryon, échangé ou importé. Ce certificat, établi par un organisme agréé d'un Etat membre de l'Union européenne ou d'un pays tiers, conformément à la décision 2005/379/CE susmentionnée, permet de certifier la parenté de l'animal.\n\nLes organismes de sélection agréés veillent également à la transmissi",
+ "reason": "cites décision 2005/379/CE, which is repealed since 2020-07-03 (replaced by CELEX 32020R0602)",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf9g28d",
+ "proof_ids": []
+}

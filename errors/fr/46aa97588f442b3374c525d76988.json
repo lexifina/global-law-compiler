@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "46aa97588f442b3374c525d76988",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2022/decret-2022-776",
+ "act_title": "Décret n° 2022-776 du 3 mai 2022 relatif à la régularisation des montants d'aides perçues pour compenser les coûts fixes non couverts des entreprises dont l'activité est particulièrement affectée par l'épidémie de covid-19",
+ "provision": "textes/decret/2022/decret-2022-776#art:2",
+ "quoted_words": "Ce taux de 70 % est porté à 90 % pour les petites entreprises au sens du règlement (CE) n° 70/2001 de la Commission du 12 janvier 2001 susvisé.",
+ "reason": "cites règlement (CE) n° 70/2001, which is expired since 2008-06-30",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k88j862",
+ "proof_ids": []
+}

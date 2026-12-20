@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a10fb0875719e9fa693f9b3a97a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1348",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle materie plastiche.",
+ "provision": "normativa/dpr/1960/1348#ccnl:7/novembre:1958/part:i/art:44",
+ "quoted_words": "Qualsiasi ritenuta per risarcimento di danni dovra' essere autorizzata in modo da non superare il 10% (dieci per cento della retribuzione mensile salvo che non intervenga la risoluzione del rapporto di lavoro.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8t3x47",
+ "proof_ids": []
+}

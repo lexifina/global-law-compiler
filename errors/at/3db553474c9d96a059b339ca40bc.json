@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3db553474c9d96a059b339ca40bc",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/eu-quadg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/eu-quadg#par:14",
+ "quoted_words": "§ 14. (1) Beim BAVG sind folgende Anträge betreffend garantiert traditionelle Spezialitäten gemäß der Verordnung (EU) Nr. 1151/2012 einzubringen und von diesem zu prüfen:",
+ "reason": "cites Verordnung (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hyxf53",
+ "proof_ids": []
+}

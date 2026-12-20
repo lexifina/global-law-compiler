@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d91bd55615363596d9614d35e87a",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2026/1407",
+ "act_title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo lotnicze",
+ "provision": "acts/DU/2026/1407#art:53a",
+ "quoted_words": "2. Statkiem powietrznym kategorii specjalnej jest statek powietrzny, o którym mowa w załączniku II do rozporządzenia",
+ "reason": "cites rozporządzenia\nnr 216/2008/WE, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "https://eli.gov.pl/eli/DU/2026/1407/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xx1ag97",
+ "proof_ids": []
+}

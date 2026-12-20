@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d1d5ec9252a68932ad919b8f9895",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-8849",
+ "act_title": "Real Decreto 704/2011, de 20 de mayo, por el que se aprueba el Reglamento de protección de las infraestructuras críticas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-8849#art:7",
+ "quoted_words": "l) Ejecutar las acciones derivadas del cumplimiento de la Directiva 2008/114/CE en representación de la Secretaría de Estado de Seguridad.",
+ "reason": "cites Directiva 2008/114/CE, which is repealed since 2024-10-17 (replaced by CELEX 32022L2557)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-8849",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs7652e",
+ "proof_ids": []
+}

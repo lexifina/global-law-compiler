@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ea01a0ebc160a6e8785496782be",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2015/104",
+ "act_title": "Besluit HSL-heffing 2015",
+ "provision": "amvb/2015/104#art:1",
+ "quoted_words": "diensten: diensten, bedoeld in bijlage II, eerste en tweede lid, behorende bij richtlijn 2001/14/EG;",
+ "reason": "cites richtlijn 2001/14/EG, which is repealed since 2015-06-16 (replaced by CELEX 32012L0034)",
+ "official_url": "https://wetten.overheid.nl/BWBR0036412",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvt6658",
+ "proof_ids": []
+}

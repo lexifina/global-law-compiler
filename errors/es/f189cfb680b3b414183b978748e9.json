@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f189cfb680b3b414183b978748e9",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1996/BOE-A-1996-21311",
+ "act_title": "Real Decreto 2066/1996, de 13 de septiembre, por el que se aprueba el Reglamento Técnico y de Prestación del Servicio de Telecomunicaciones por Cable.",
+ "provision": "estatal/real-decreto/1996/BOE-A-1996-21311#art:4-3",
+ "quoted_words": "o a la carta, corresponderá a las Comunidades Autónomas dentro del respeto a la libertad de retransmisión de radiodifusión televisiva que reconoce la Directiva 89/552/CEE.",
+ "reason": "cites Directiva 89/552/CEE, which is repealed since 2010-05-04 (replaced by CELEX 32010L0013)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-21311",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hp8a39f",
+ "proof_ids": []
+}

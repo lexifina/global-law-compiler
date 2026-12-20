@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d1203bdec455d8fa223fe05a65e60590",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2000/law-2000-c2607-013323-75054942",
+ "act_title": "福島町介護保険運営協議会規則",
+ "provision": "acts/regulation/2000/law-2000-c2607-013323-75054942#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-013323-75054942&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d9rrk79",
+ "proof_ids": []
+}

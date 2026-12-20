@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a6e25be901ceb2943b79ebd2a32d",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/regeling/undated/regeling-2026-CVDR392443",
+ "act_title": "Gemeenschappelijke regeling Samenwerkingsverband Noord-Nederland",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR392443#art:17",
+ "quoted_words": "- het vertegenwoordigen van de de belangen van Noord-Nederland bij andere overheidsorganen, rechtspersonen en natuurlijke personen op regionaal, nationaal en internationaal niveau;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR392443/1",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n874r4c",
+ "proof_ids": []
+}

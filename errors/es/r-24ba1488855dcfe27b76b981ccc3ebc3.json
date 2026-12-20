@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24ba1488855dcfe27b76b981ccc3ebc3",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2015/BOE-A-2015-4947",
+ "act_title": "Orden DEF/810/2015, de 4 de mayo, por la que se aprueban las directrices generales para la elaboración de los currículos de la enseñanza de formación para el acceso a las diferentes escalas de oficiales de los cuerpos de las Fuerzas Armadas.",
+ "provision": "estatal/orden/2015/BOE-A-2015-4947#art:12",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-4947",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht64r30",
+ "proof_ids": []
+}

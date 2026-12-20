@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aeca009409d6ac120a81be25ac17",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/1996/06/100",
+ "act_title": "تعيين لجنة تسعير الكتب المدرسية",
+ "provision": "القرارات/1996/06/100#art:3",
+ "quoted_words": "(بالتكليف)- عضوا مقررا ثلاثة ممثلين عن نقابة المطابع (اثنان عن المطابع- واحد زنكوغراف)- اعضاء ممثل عن نقابة الناشرين المدرسيين- عضوا الدكتور علي برو (اقتصادي- عضوا مهمتها تحديد اسعار بيع الكتب المدرسية المنشورة في لبنان.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=178781&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01gy8hhf0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6fc417f6dc316a3a422502c2cb6",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1987/22",
+ "act_title": "Decreto-Lei n.º 22/87",
+ "provision": "legislacao/decreto-lei/1987/22#art:162",
+ "quoted_words": "2.º Na fronteira terrestre - numa faixa de de 60 m a partir da linha limite da área onde se encontrem instalados serviços aduaneiros e suas dependências.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-1987-663515",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ywgwgf6",
+ "proof_ids": []
+}

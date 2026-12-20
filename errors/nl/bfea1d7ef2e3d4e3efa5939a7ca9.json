@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bfea1d7ef2e3d4e3efa5939a7ca9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2025/12",
+ "act_title": "Energiewet",
+ "provision": "wet/2025/12#art:1-1",
+ "quoted_words": "verordening 715/2009: Verordening (EG) 715/2009 van het Europees Parlement en de Raad van 13 juli 2009 betreffende de voorwaarden voor de toegang tot aardgastransmissienetten en tot intrekking van Verordening (EG) 1775/2005 (PbEU 2009, L 211);",
+ "reason": "cites Verordening (EG) 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://wetten.overheid.nl/BWBR0050714",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01ny4vm45",
+ "proof_ids": []
+}

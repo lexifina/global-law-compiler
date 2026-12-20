@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7cadb79ae70b4360fc7ec835b069",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2025/BOE-A-2025-6601",
+ "act_title": "Real Decreto 255/2025, de 1 de abril, por el que se regula el Documento Nacional de Identidad.",
+ "provision": "estatal/real-decreto/2025/BOE-A-2025-6601#art:1-4",
+ "quoted_words": "El Documento Nacional de Identidad, además de lo específicamente dispuesto por el Reglamento (UE) 2019/1157 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, contendrá la siguiente información:",
+ "reason": "cites Reglamento (UE) 2019/1157, which is expired since 2025-07-09",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hwhmxf1",
+ "proof_ids": []
+}

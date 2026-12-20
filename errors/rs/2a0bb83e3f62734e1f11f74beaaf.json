@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a0bb83e3f62734e1f11f74beaaf",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2014/145-3",
+ "act_title": "Закон о енергетици",
+ "provision": "zakon/2014/145-3#art:183-11",
+ "quoted_words": "6) време отварања и затварања јединственог спајања унутар дневног тржишта између између зона трговања;",
+ "reason": "'између између': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/bef328e1-5f99-4aad-a71d-113618be680b",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020p83a49",
+ "proof_ids": []
+}

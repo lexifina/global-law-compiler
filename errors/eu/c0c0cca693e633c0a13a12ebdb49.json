@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "c0c0cca693e633c0a13a12ebdb49",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EC) No 261/2004 (air passenger rights)",
+ "act_title": "A re-routed arrival exactly two hours late: EN, FR, IT, ES, NL say \"less than two hours\" (compensation due), DE, DA, PL,",
+ "provision": "Art. 5(1)(c)(iii)",
+ "quoted_words": "EN: they are informed of the cancellation less than seven days before the scheduled time of departure and are offered re-routing, allowing them to depart no more than one hour before the scheduled time of departure and to reach their final destination less than two hours after the scheduled time of arrival || DE: sie werden über die Annullierung weniger als sieben Tage vor der planmäßigen Abflugzeit unterrichtet und erhalten ein Angebot zur anderweitigen Beförderung, das es ihnen ermöglicht, nicht mehr als eine Stunde vor der planmäßigen Abflugzeit abzufliegen und ihr Endziel höchstens zwei Stunden nach der planmäßigen Ankunftszeit",
+ "reason": "A re-routed arrival exactly two hours late: EN, FR, IT, ES, NL say \"less than two hours\" (compensation due), DE, DA, PL, PT, SV and CS say \"at most two hours\" (no compensation).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261 | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32004R0261",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en, de",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-07278804da19"
+ ]
+}

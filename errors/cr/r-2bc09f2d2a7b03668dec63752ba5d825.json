@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:2bc09f2d2a7b03668dec63752ba5d825",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/montes-de-oca/2008/reglamento-de-donaciones-de-la-municipalidad-de-montes-de-oc",
+ "act_title": "Reglamento municipal (2008-01-21)",
+ "provision": "municipal/montes-de-oca/2008/reglamento-de-donaciones-de-la-municipalidad-de-montes-de-oc#art:22",
+ "quoted_words": "lunes 20 de diciembre del 2007",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=62597&param2=71569&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00ddf2b11",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_67c5b24a0553f7f6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7eb0d89421b801b2d02544a1071f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2005/226-BWBR0018989",
+ "act_title": "Uitvoeringsregeling Meststoffenwet",
+ "provision": "ministeriele-regeling/2005/226-BWBR0018989#art:98",
+ "quoted_words": "De in het derde lid bedoelde toepasselijke methoden zijn de methoden die ten minste dezelfde waarborgen bieden als de methoden zijn voorgeschreven in Richtlijn 93/28/EEG van de Commissie van 4 juni 1993 (Pb.EG L 179) tot wijziging van bijlage I bij Derde Richtlijn 72/199/EEG betreffende de vaststell",
+ "reason": "cites Richtlijn 93/28/EEG, which is repealed since 2009-08-25",
+ "official_url": "https://wetten.overheid.nl/BWBR0018989",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nskaw21",
+ "proof_ids": []
+}

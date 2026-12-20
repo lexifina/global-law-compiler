@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b964b9d1e1d782d7fc7dafbd832",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/resolucao/2008/1",
+ "act_title": "Resolução nº 1, de 15 de dezembro de 2008",
+ "provision": "acts/resolucao/2008/1#art:129",
+ "quoted_words": "Art. 129. As sessões ordinárias serão às segundas-feiras, realizando-se nos dias úteis, com a duração de 02 (duas) horas, das 10 (oito) às 12 (doze) horas.",
+ "reason": "'10 (oito)': the words say 8, the figures 10",
+ "official_url": "https://sapl.eusebio.ce.leg.br/ta/10/text",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00770hba6",
+ "proof_ids": []
+}

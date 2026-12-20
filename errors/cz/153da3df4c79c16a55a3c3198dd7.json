@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "153da3df4c79c16a55a3c3198dd7",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2021/269",
+ "act_title": "Zákon o občanských průkazech",
+ "provision": "sb/2021/269#par:5",
+ "quoted_words": "11. biometrické údaje; biometrickými údaji se rozumí zobrazení obličeje a otisky prstů rukou pořízené podle nařízení Evropského parlamentu a Rady (EU) 2019/1157,",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) 2019/1157, which is expired since 2025-07-09",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2021/269",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dz0k610",
+ "proof_ids": []
+}

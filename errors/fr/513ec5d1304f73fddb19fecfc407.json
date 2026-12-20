@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "513ec5d1304f73fddb19fecfc407",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-02-628338",
+ "act_title": "Arrêté du 2 juin 1999 relatif à la réception des véhicules automobiles et de leurs équipements en matière de contrôle des émissions polluantes.",
+ "provision": "textes/arrete/1999/arrete-1999-06-02-628338#art:2",
+ "quoted_words": "Les catalyseurs de remplacement visés par l'article 1er du présent arrêté doivent satisfaire aux prescriptions de la directive 70/220/CEE modifiée, dans les conditions définies à l'article 3 ci-après et sous réserve des dispositions prévues à l'article 7, paragraphe 2, de la directive 70/156/CEE sus",
+ "reason": "cites directive 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42y0ea",
+ "proof_ids": []
+}

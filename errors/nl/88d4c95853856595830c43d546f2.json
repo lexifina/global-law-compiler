@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "88d4c95853856595830c43d546f2",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/2975",
+ "act_title": "Regeling afgedankte elektrische en elektronische apparatuur",
+ "provision": "ministeriele-regeling/2014/2975#art:1",
+ "quoted_words": "l. medisch hulpmiddel: medisch hulpmiddel of hulpstuk als bedoeld in artikel 1, tweede lid, onder a, of b, van richtlijn 93/42/EEG van de Raad van 14 juni 1993 betreffende medische hulpmiddelen (PbEG 1993, L 169), dat elektrische en elektronische apparatuur is;",
+ "reason": "cites richtlijn 93/42/EEG, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034782",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvgnqff",
+ "proof_ids": []
+}

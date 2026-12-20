@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:2d6411a85ab05cab9b9bd28c8946f6ae",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/1979/0015-aprueba-convenio-comercial-entre-gobierno-republica",
+ "act_title": "Ley 15 de 1979: POR LA CUAL SE APRUEBA EL CONVENIO COMERCIAL ENTRE EL GOBIERNO DE LA REPUBLICA DE PANAMA Y EL GOBIERNO DE LA REPUBLICA SOCIALISTA DE CHECOSLOVAQUIA.",
+ "provision": "leyes/1979/0015-aprueba-convenio-comercial-entre-gobierno-republica#art:1",
+ "quoted_words": "jueves 24 de abril de 1950",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/414e64e5-b2e8-4f0f-be68-bb0af17b8654",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pk5m61d",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_a5459246a87bd8c9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

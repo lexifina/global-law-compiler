@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "965932a1fa13ffa2ebf88da288e6",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1965/775",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Roma.",
+ "provision": "normativa/dpr/1965/775#art:1",
+ "quoted_words": "Art. 603. - La durata del corso degli studi per il del, diploma diploma di dirigenti dell'assistenza infermieristica e' di 2 anni.",
+ "reason": "'diploma diploma': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckb5fe2",
+ "proof_ids": []
+}

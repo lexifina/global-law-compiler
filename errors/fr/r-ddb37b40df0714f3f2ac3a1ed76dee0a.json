@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ddb37b40df0714f3f2ac3a1ed76dee0a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/31286_PLU_20250227",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lavelanet-de-Comminges",
+ "provision": "acts/reglement/2025/31286_PLU_20250227#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31286/c8c70bab256b0388c1a8478dc2e7405f/31286_reglement_20250227.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jypmf99",
+ "proof_ids": []
+}

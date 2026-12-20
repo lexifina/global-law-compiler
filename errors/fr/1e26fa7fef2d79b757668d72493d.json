@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1e26fa7fef2d79b757668d72493d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/01/arrete-2013-01-11-972126",
+ "act_title": "Arrêté du 11 janvier 2013 autorisant au titre de l'année 2013 l'ouverture de concours interne et externe de recrutement d'inspecteurs de l'action sanitaire et sociale",
+ "provision": "2013/01/arrete-2013-01-11-972126#text",
+ "quoted_words": "Jeudi 21 février 2012, à minuit",
+ "reason": "'Jeudi 21 février 2012': 2012-02-21 is not a Jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kvxmke1",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_62221d06112a099b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

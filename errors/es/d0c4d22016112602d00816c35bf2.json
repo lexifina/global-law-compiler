@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0c4d22016112602d00816c35bf2",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2013/BOE-A-2013-10843",
+ "act_title": "Orden ESS/1892/2013, de 8 de octubre, por la que se regula el tablón de edictos de la Inspección de Trabajo y Seguridad Social.",
+ "provision": "estatal/orden/2013/BOE-A-2013-10843#pre",
+ "quoted_words": "El Real Decreto 928/1998, de de 14 de mayo, por el que se aprueba el Reglamento general sobre procedimientos para la imposición de sanciones por infracciones de orden social y para los expedientes liquidatorios de cuotas de la Seguridad Social, prevé en el artículo 22 que el régimen de notificacione",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10843",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsdbpcb",
+ "proof_ids": []
+}

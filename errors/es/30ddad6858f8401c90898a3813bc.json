@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30ddad6858f8401c90898a3813bc",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1998/BOE-A-1998-21017",
+ "act_title": "Real Decreto 1649/1998, de 24 de julio, por la que se desarrolla el Título II de la Ley Orgánica 12/1995, de 12 de diciembre, de represión del contrabando, relativo a las infracciones administrativas de contrabando.",
+ "provision": "estatal/real-decreto/1998/BOE-A-1998-21017#art:1-4",
+ "quoted_words": "strativa de contrabando se hayan producido al amparo de las facilidades que ofrecen los procedimientos simplificados regulados en el artículo 253 del Reglamento (CEE) 2454/93, de la Comisión, de 2 de julio, los procedimientos informáticos previstos en el artículo 222 del mismo texto, el procedimient",
+ "reason": "cites Reglamento (CEE) 2454/93, which is repealed since 2016-04-30 (replaced by CELEX 32008R1192, 32013R1099, 32016R0481)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-21017",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpg3xc3",
+ "proof_ids": []
+}

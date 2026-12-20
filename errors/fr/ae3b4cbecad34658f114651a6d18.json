@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae3b4cbecad34658f114651a6d18",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-10-16-624533",
+ "act_title": "Arrêté du 16 octobre 1997 relatif à la protection des occupants des véhicules à moteur en cas de collision frontale",
+ "provision": "textes/arrete/1997/arrete-1997-10-16-624533#art:2",
+ "quoted_words": "Au sens du présent arrêté, on entend par véhicule à moteur tout véhicule appartenant à la catégorie internationale M 1 (voitures particulières) définie par la directive 70/156/CEE susvisée et satisfaisant aux conditions énoncées au paragraphe 1 de l'annexe II de la directive 96/79/CE susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqgeqce",
+ "proof_ids": []
+}

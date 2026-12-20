@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ed85656373c713ef39d6e178f1a3b7eb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2026/76246e0e-b796-4c39-9de1-4599cee2ba50",
+ "act_title": "Stationnement interdit aux poids lourds",
+ "provision": "acts/arrete/2026/76246e0e-b796-4c39-9de1-4599cee2ba50#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://publication-actes.fr/OpenData/213701543/Actes_reglementaires/2026/89421/1c1a0d0158ab398430b1599752eb65e73166b88581475df0111fc1e4106eb799.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzk1q8b",
+ "proof_ids": []
+}

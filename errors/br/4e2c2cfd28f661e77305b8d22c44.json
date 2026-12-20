@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e2c2cfd28f661e77305b8d22c44",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "lei-1978-01819",
+ "act_title": "Lei nº 1.819, de 30/10/1978",
+ "provision": "lei-1978-01819#art:79",
+ "quoted_words": "## requisitos gerais desta lei (Artigo 17), nos dias 24 e 25 de de",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.al.sp.gov.br/norma/30810",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:009ca4118",
+ "proof_ids": []
+}

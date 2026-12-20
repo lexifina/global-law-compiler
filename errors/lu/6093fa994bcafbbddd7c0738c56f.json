@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6093fa994bcafbbddd7c0738c56f",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/a/1936/1936-06-24-n1",
+ "act_title": "Arrêté du 24 juin 1936, portant règlement sur l'organisation de l'Ecole ménagère rurale ambulante.",
+ "provision": "acts/a/1936/1936-06-24-n1#art:32",
+ "quoted_words": "Les élèves sont obligées de suivre scrupuleusement les instructions) de leurs maîtresses, de se conformer ponctuellement à l'horaire, de remettre régulièrement les devoirs imposés, d'assister avec régularité aux exercices pratiques, de se conduire dignement et de respecter le matériel d'enseignement",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1936/06/24/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnh6t35",
+ "proof_ids": []
+}

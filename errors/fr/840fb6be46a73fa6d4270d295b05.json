@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "840fb6be46a73fa6d4270d295b05",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/05/arrete-2020-04-29-842243",
+ "act_title": "Arrêté du 29 avril 2020 autorisant au titre de l'année 2020 l'ouverture d'un concours professionnel pour l'accès au grade de contrôleur principal de l'Institut national de la statistique et des études économiques",
+ "provision": "2020/05/arrete-2020-04-29-842243#text",
+ "quoted_words": "ou numérique du dossier d'inscription à la section concours et examens de la direction générale de l'INSEE. La date limite de cet envoi est fixée au vendredi 15 juin 2020 (le cachet de la poste ou l'accusé de réception électronique de la section concours faisant foi). Les dossiers peuvent également",
+ "reason": "'vendredi 15 juin 2020': 2020-06-15 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00khvw281",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4e39e120e7a2c18f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e46965b5fc4875c2d222db3cdb4f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/2023/1047",
+ "act_title": "LEI COMPLEMENTAR Nº 1.047",
+ "provision": "acts/lei-complementar/2023/1047#art:12",
+ "quoted_words": "II - § 2º do art. 5º da Lei Complementar nº 565, de de 21 de julho de 2010;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/9625776",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:00758d2d5",
+ "proof_ids": []
+}

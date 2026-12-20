@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fbf2d3ac603f5e7b6f60063b7b9a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-09-08-252140",
+ "act_title": "Arrêté du 8 septembre 2025 autorisant au titre de l'année 2026 l'ouverture d'un concours pour le recrutement des inspecteurs de l'éducation nationale",
+ "provision": "textes/arrete/2025/arrete-2025-09-08-252140#art:6",
+ "quoted_words": "cat médical mentionné à l'article 2 dudit décret, mis à leur disposition dans leur espace candidat. Ce téléversement devra intervenir au plus tard le lundi 3 février 2026 (la date de téléversement faisant foi).\n\nLe certificat médical, qui doit avoir été établi moins de six mois avant le déroulement",
+ "reason": "'lundi 3 février 2026': 2026-02-03 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf4n5ec",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_54122eef8786669a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

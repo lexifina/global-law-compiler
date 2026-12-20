@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92bd006869a0a8cc43f883450f78",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2011",
+ "act_title": "",
+ "provision": "acts/reglamento/2011#scjn:83658",
+ "quoted_words": "VII. Generar el cálculo de la prenómina en el sistema de nómina meta cuatro, emite reportes y envía al jefe de de (sic) recursos humanos y materiales;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kmjmqdf",
+ "proof_ids": []
+}

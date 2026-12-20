@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a944f78851866f04bda1088784784b3c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/17449_PLU_20260622",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Tonnay-Charente",
+ "provision": "acts/reglement/2026/17449_PLU_20260622#doc:2/title:ii",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17449/7e7c2a149b867119ed5c238b53d980ef/17449_reglement_20260622.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6q9803",
+ "proof_ids": []
+}

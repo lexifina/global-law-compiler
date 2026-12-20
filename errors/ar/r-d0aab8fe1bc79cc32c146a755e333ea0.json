@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d0aab8fe1bc79cc32c146a755e333ea0",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2020/6636",
+ "act_title": "Convenio Coop. 17 de Julio - Mantenimiento y Limpieza de Espacios Verdes -",
+ "provision": "acts/ordenanza/2020/6636#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://digesto.carlospaz.gob.ar/api/documentos/1301",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02ae72810",
+ "proof_ids": []
+}

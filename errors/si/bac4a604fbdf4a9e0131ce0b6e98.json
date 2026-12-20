@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bac4a604fbdf4a9e0131ce0b6e98",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2005/ured3595",
+ "act_title": "Uredba o izvajanju uredb (ES) o predhodnih sestavinah za prepovedane droge",
+ "provision": "acts/uredba/2005/ured3595#art:6",
+ "quoted_words": "16.  ravna v nasprotju s tretjim odstavkom 27. člena Uredbe 1277/2005/ES;",
+ "reason": "cites Uredbe 1277/2005/ES, which is repealed since 2015-06-29 (replaced by CELEX 32015R1011)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED3595",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021js589b",
+ "proof_ids": []
+}

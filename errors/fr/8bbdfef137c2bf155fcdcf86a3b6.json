@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8bbdfef137c2bf155fcdcf86a3b6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/07/arrete-1999-06-23-211602",
+ "act_title": "Arrêté du 23 juin 1999 autorisant au titre de l'année 1999 l'ouverture d'un concours réservé pour l'accès au corps d'agents des services techniques des services déconcentrés du ministère de l'emploi et de la solidarité",
+ "provision": "1999/07/arrete-1999-06-23-211602#text",
+ "quoted_words": "La date de l'épreuve écrite est fixée au vendredi 30 septembre 1999 dans les centres suivants :",
+ "reason": "'vendredi 30 septembre 1999': 1999-09-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7wkpd7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c3e5b55e25ccb01e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

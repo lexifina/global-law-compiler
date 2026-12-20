@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:efa03bc79ea441856602cd98e37c06f6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/10165_PLU_20251117",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Géraudot",
+ "provision": "acts/reglement/2025/10165_PLU_20251117#art:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_10165/d0dadf207fdd10cd7e19422101c14b1e/10165_reglement_20251117.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxrw2ac",
+ "proof_ids": []
+}

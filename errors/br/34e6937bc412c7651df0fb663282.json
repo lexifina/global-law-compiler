@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "34e6937bc412c7651df0fb663282",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "lei/1953/lei-2009-de-1953",
+ "act_title": "Lei nº 2.009, de 05/10/1953",
+ "provision": "lei/1953/lei-2009-de-1953#text",
+ "quoted_words": "Antônio José Coelho de Almeida, catedrático, padrão “O\", da Faculdade de Medicina da Universidade do Recife, período de 1 de janeiro a 31 de setembro de 1951 .....................................12.150,00",
+ "reason": "'31 de setembro de 1951': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009ne2250",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_7fb0767a5bb4c13d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

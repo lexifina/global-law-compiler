@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a49ae89e81105459b9fd406ab70c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-12-15-664838",
+ "act_title": "Arrêté du 15 décembre 2023 portant conditions d'application du droit de l'Union européenne en matière bancaire et financière à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna",
+ "provision": "textes/arrete/2023/arrete-2023-12-15-664838#art:4",
+ "quoted_words": "Règlement d'exécution (UE) n° 1247/2012 de la Commission du 19 décembre 2012 définissant les normes techniques d'exécution en ce qui concerne le format et la fréquence des déclarations de transactions aux référentiels centraux conformément au règlement (UE) n° 648/2012 du Parlement européen et du Co",
+ "reason": "cites Règlement d'exécution (UE) n° 1247/2012, which is repealed since 2024-04-28 (replaced by CELEX 32022R1860)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpgre87",
+ "proof_ids": []
+}

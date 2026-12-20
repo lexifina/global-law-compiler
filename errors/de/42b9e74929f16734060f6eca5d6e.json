@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42b9e74929f16734060f6eca5d6e",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/hknrg",
+ "act_title": "Gesetz zur Ausstellung, Übertragung und Entwertung von Herkunftsnachweisen sowie zur Schaffung von Herkunftsnachweisregistern für Gas, Wärme oder Kälte aus erneuerbaren Energien",
+ "provision": "bund/gesetze/hknrg#par:2",
+ "quoted_words": "b) der Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG (ABl. L 211 vom 14.8.2009, S. 94) in der jeweils geltenden Fassung, sofern das in dieser Richtlinie in der jew",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez3abb6",
+ "proof_ids": []
+}

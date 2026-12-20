@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71c2e568b3c786dde7d635879a66",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2018/arrete-2018-10-22-532293",
+ "act_title": "Arrêté du 22 octobre 2018 relatif aux prescriptions générales applicables aux installations classées pour la protection de l'environnement soumises à déclaration sous la rubrique n° 1416 (station de distribution d'hydrogène gazeux) de la nomenclature des installations classées et modifiant l'arrêté du 26 novembre 2015 relatif aux prescriptions générales applicables aux installations mettant en œuvre l'hydrogène gazeux dans une installation classée pour la protection de l'environnement pour alimenter des chariots à hydrogène gazeux lorsque la quantité d'hydrogène présente au sein de l'établissement relève du régime de la déclaration pour la rubrique n° 4715 et modifiant l'arrêté du 4 août 2014 relatif aux prescriptions générales applicables aux installations classées pour la protection de l'environnement soumises à déclaration sous la rubrique n° 4802",
+ "provision": "textes/arrete/2018/arrete-2018-10-22-532293#art:4-1",
+ "quoted_words": "Le ou les points d'eau incendie sont en mesure de fournir un débit global minimal de 60 mètres cubes par heure durant deux heures, et se situent à moins de 200 mètres de l'installation (les distances sont mesurées par les voies praticables par les moyens des services d'incendie et de secours.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv67p96",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6ec4226b32f2b1bbd17e13a634f00a06",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1934/24xxx/24202",
+ "act_title": "Decreto-Lei n.º 24202",
+ "provision": "legislacao/decreto-lei/1934/24xxx/24202#art:1~2",
+ "quoted_words": "da da",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24202-1934-468007",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "97694b24200e0ae892fd7562391a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1959/128",
+ "act_title": "Norme di polizia delle miniere e delle cave.",
+ "provision": "normativa/dpr/1959/128#art:155",
+ "quoted_words": "Nell'escavazione e nell'approfondimento di un pozzo devono essere installati almeno due solidi impalcati per proteggere il personale (di eventuali cadute di materiali. L'impalcato prossimo al fondo deve seguire l'approfondimento del pozzo rimanendone a distanza, non superiore a 20 m.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfdwqeb",
+ "proof_ids": []
+}

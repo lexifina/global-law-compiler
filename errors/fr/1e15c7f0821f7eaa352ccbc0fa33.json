@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e15c7f0821f7eaa352ccbc0fa33",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1998/decret-98-196",
+ "act_title": "Décret n°98-196 du 20 mars 1998 instituant une prime au maintien des systèmes d'élevage extensifs",
+ "provision": "textes/decret/1998/decret-98-196#art:14",
+ "quoted_words": "En cas de fausse déclaration, l'exploitant en cause est exclu du bénéfice de toute aide dans le cadre du règlement (CEE) n° 2078/92. Il ne peut souscrire un nouvel engagement agri-environnemental qu'à l'issue d'un délai de deux ans.",
+ "reason": "cites règlement (CEE) n° 2078/92, which is repealed since 1999-07-02 (replaced by CELEX 31999R1257)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nc9ss31",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c333b79623e5495c5955ecd29c5",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2007/11/977",
+ "act_title": "احالة مشروع قانون الى مجلس النواب يتعلق بمشروع الموازنة العامة والموازنات الملحقة لعام 2008",
+ "provision": "المراسيم/2007/11/977#art:48",
+ "quoted_words": "1 ـ يقرأ في البند 2 من المقطع الأول من المادة 63 من القرار 189 تاريخ 26/3/1926 وتعديلاته (التفصيلات المتعلقة بتنفيذ القرار رقم 188/26 المختص بإنشاء السجل العقاري) (فيلزم عندئذ بدفع تعويض مقطوع قدره /20.000/ ليرة لبنانية عشرون ألف ليرة لبنانية بدلا من عشر ليرات لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=246313&language=ar",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h5xhbe7",
+ "proof_ids": []
+}

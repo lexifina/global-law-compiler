@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9a71f0e8d20b58da0d2bd7406234",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "decrets/2023/2023-865-fixant-les-modalites-d-organisation-de-l-election",
+ "act_title": "Décret n° 2023-865 du 11 juillet 2023 fixant les modalités d’organisation de l’élection présidentielle",
+ "provision": "decrets/2023/2023-865-fixant-les-modalites-d-organisation-de-l-election#art:9",
+ "quoted_words": "Aucune déclaration de faire campagne ne sera plus recevable soixante-douze heures avant la clôture de la campagne électorale, soit le samedi 05 novembre 2023 à zéro heure pour le premier tour, et le samedi 16 décembre 2023 à zéro heure pour le deuxième tour, le cas échéant.",
+ "reason": "'samedi 05 novembre 2023': 2023-11-05 is not a samedi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2023-865#id=52926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jxbypfd",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_b0b6bcaa29ee8691",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

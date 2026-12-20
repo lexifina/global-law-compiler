@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e7bc3f7f7cb2f68204700446879",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2009/384",
+ "act_title": "Lov om tjenesteydelser i det indre marked",
+ "provision": "lov/2009/384#par:7",
+ "quoted_words": "2) artikel 45, stk. 3, og artikel 46, 49 og 50 i Europa-Parlamentets og Rådets direktiv nr. 2004/18/EF af 31. marts 2004 om samordning af fremgangsmåderne ved indgåelse af offentlige vareindkøbskontrakter, offentlige tjenesteydelseskontrakter og offentlige bygge- og anlægskontrakter,",
+ "reason": "cites direktiv nr. 2004/18/EF, which is repealed since 2016-04-18 (replaced by CELEX 32014L0024)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2009/384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fetrkdc",
+ "proof_ids": []
+}

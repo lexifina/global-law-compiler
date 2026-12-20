@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ca7f4da5b4ad002b07f4d9cfcd4",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1964/45xxx/45603",
+ "act_title": "Decreto-Lei n.º 45603",
+ "provision": "legislacao/decreto-lei/1964/45xxx/45603#text",
+ "quoted_words": "Paços do Governo da República, 9 de Março de 1964. - AMÉRICO DEUS RODRIGUES THOMAZ - António de de Oliveira Salazar - José Gonçalo da Cunha Sottomayor Correia de Oliveira - Manuel Gomes de Araújo - Alfredo Rodrigues dos Santos Júnior - João de Matos Antunes Varela - António Manuel Pinto Barbosa - Jo",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45603-1964-470032",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z0w5h27",
+ "proof_ids": []
+}

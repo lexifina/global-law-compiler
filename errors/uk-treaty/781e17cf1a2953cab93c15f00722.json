@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "781e17cf1a2953cab93c15f00722",
+ "country": "uk-treaty",
+ "kind": "Repeated word",
+ "act": "UK-EU Delegation agreement (TS 11/2021)",
+ "act_title": "UK-EU Delegation agreement (TS 11/2021)",
+ "provision": "Art 27(2)",
+ "quoted_words": "between the the European Union",
+ "reason": "doubled 'the'; gov.uk issued a correction slip",
+ "official_url": "https://www.gov.uk/government/publications",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "treaty",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": []
+}

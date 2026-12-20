@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a7981fee0b048db805316defe1af",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2018/festlegung-einheitlicher-standards-beim",
+ "act_title": "",
+ "provision": "bundesgesetze/2018/festlegung-einheitlicher-standards-beim#par:4",
+ "quoted_words": "(2) Öffentlich zugängliche Wasserstofftankstellen, die seit 18. November 2017 errichtet oder erneuert worden sind, müssen den technischen Spezifikationen gemäß Anhang II Nummer 2 der Richtlinie 2014/94/EU entsprechen.",
+ "reason": "cites Richtlinie 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gd59a1",
+ "proof_ids": []
+}

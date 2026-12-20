@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c0e1d06993c665b5f35c8409c26",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-940",
+ "act_title": "Real Decreto 4/2001, de 12 de enero, por el que se establece un régimen de ayudas a la utilización de métodos de producción agraria compatibles con el medio ambiente.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-940#art:1-7",
+ "quoted_words": "1. Los controles, cuya realización corresponde a los órganos competentes de las Comunidades Autónomas, tienen como finalidad dar cumplimiento a lo establecido en los artículos 46 a 48 del Reglamento (CE) 1750/99.",
+ "reason": "cites Reglamento (CE) 1750/99, which is repealed since 2002-03-21 (replaced by CELEX 32002R0445)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq05gab",
+ "proof_ids": []
+}

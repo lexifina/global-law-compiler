@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b34f9faa9e400d0dc708eaab3e52",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/ins/2007/1",
+ "act_title": "Ordinul nr. 1/2007 privind Normele de completare a Declarației statistice Intrastat",
+ "provision": "ordin/ins/2007/1#ann:1/text",
+ "quoted_words": "nu trebuie completată declarație Intrastat pentru pentru",
+ "reason": "'pentru pentru': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/79018",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020g2ps66",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9839e7785a9decfcb30b12fafb72",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2025/156",
+ "act_title": "DECRETO Nº 156/2025",
+ "provision": "acts/decreto/2025/156#art:77",
+ "quoted_words": "§ 1º Os valores das parcelas não poderão ser inferiores a R$ 100,00 (duzentos reais).",
+ "reason": "'100,00 (duzentos reais)': the words say 200, the figures 100",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9dfa1ef7-518c-41cd-b9f8-6a71c99800c5/resource/4fc03dcc-6f3d-4e7f-90cc-b2d4dfe6431a/download/cigadados_publicacoes_2025_06_30_1600_2359.zip",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006f5p40b",
+ "proof_ids": []
+}

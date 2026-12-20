@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "688955bed108d308ccfbea8762d6",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "leyes/1961/2719",
+ "act_title": "Ley del Plan Vial",
+ "provision": "leyes/1961/2719#art:10",
+ "quoted_words": "2.- El Impuesto sobre al Azúcar a que se refiere el artículo 12 de esta ley.",
+ "reason": "cites artículo 12 de esta ley, which this act holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=3772&param2=97834&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8t8wf6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "485b410f154ace7dee09e07d2504",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/1994/94-035-portant-orientation-sur-leducation-decret-de",
+ "act_title": "Loi n° 94-035/AF du 20 décembre 1994 portant orientation sur l’éducation Décret de promulgation N°95-012/PR du 20 janvier 1995",
+ "provision": "lois/1994/94-035-portant-orientation-sur-leducation-decret-de#art:17",
+ "quoted_words": "salaires des personnels nommés par le Ministre de l’éducation et des fournitures scolaires obligatoires, doivent être pris en charge par les communes (ou communautés ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://web.archive.org/web/20240621190600id_/http://www.comores-droit.com/wp-content/dossier/Recueil.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ehxcyfb",
+ "proof_ids": []
+}

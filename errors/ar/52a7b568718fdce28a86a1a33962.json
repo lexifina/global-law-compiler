@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52a7b568718fdce28a86a1a33962",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley-25713",
+ "act_title": "Ley 25.713: METODOLOGIA DE CALCULO.EXCEPCIONES",
+ "provision": "ley-25713#ann",
+ "quoted_words": "Para la construcción del CER para los días comprendidos entre el primero de cada mes y el 6 del mismo, se empleará la tasa media geométrica calculada sobre la variación del IPC entre el segundo segundo y el tercer mes anterior al mes en curso.",
+ "reason": "'segundo segundo': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/80000-84999/81228/norma.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:002bgbx17",
+ "proof_ids": []
+}

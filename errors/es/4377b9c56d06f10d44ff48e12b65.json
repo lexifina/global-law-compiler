@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4377b9c56d06f10d44ff48e12b65",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2005/BOE-A-2005-19990",
+ "act_title": "Real Decreto 1417/2005, de 25 de noviembre, por el que se regula la utilización, instalación y comprobación del funcionamiento de dispositivos de limitación de velocidad en determinadas categorías de vehículos.",
+ "provision": "estatal/real-decreto/2005/BOE-A-2005-19990#art:2",
+ "quoted_words": "Se entenderá que las categorías M2, M3, N2 y N3 son las definidas en el anexo II de la Directiva 70/156/CEE del Consejo, de 6 de febrero de 1970, relativa a la aproximación de las legislaciones de los Estados miembros sobre la homologación de los vehículos a motor y de sus remolques, traspuesta al o",
+ "reason": "cites Directiva 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-19990",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqn1b17",
+ "proof_ids": []
+}

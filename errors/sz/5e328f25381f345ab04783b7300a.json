@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e328f25381f345ab04783b7300a",
+ "country": "sz",
+ "kind": "Wrong references",
+ "act": "sz/acts/2018/015-sexual-offences-and-domestic-violence",
+ "act_title": "Subsection (6) opens \"For the purposes of subsection (6) a reference to a step relationship...\", so it defines terms for",
+ "provision": "acts/2018/015-sexual-offences-and-domestic-violence#sec:4",
+ "quoted_words": "(1) A person who engages in an act of sexual penetration or attempts an act of sexual penetration with the offspring, sibling, parent, or grandparent of that person commits the offence of incest and shall, on conviction, be liable to the penalties specified in subsection (2).\n\n(2) A person who contravenes subsection (1) shall, on conviction, be liable to− (a) imprisonment without an option of a fine, for a term not exceeding twenty-five years, if the victim is less than the age of fourteen years; (b) imprisonment without an option of a fine, for a term not exceeding twenty years, if the victim is above the age of fourteen years but below the age of eighteen years; (c) to a fine not exceeding fifty thousand Emalangeni or imprisonment for a term not exceeding ten years or to both, if the victim is eighteen years old and above. (d) to a fine not exceeding twenty thousand Emalangeni or imprisonment for a term of four years or both if both parties agreed to commit the incest. (3) It shall be immaterial that the act or attempted act of sexual penetration happened with the consent of either person. (4) It shall be a defence to a charge under this section to prove that the accused person or persons were, at the time when the act or attempted act of sexual penetration happened, acting under the coercion of another person.\n\n(5) A reference to an off-spring or other lineal descendant includes a relationship of the type that is a half, adoptive or step.\n\n(6) For the purposes of subsection (6) a reference to a step relationship(a) includes a relationship corresponding to a step relationship arising because of cohabitation in a relationship akin to a marriage or because of a foster relationship or other legal arrangement; and (b) does not include a step relationship that first arose after the relevant persons became adults.\n\n(7) The institution of a prosecution of a person who is a child at the time of the alleged commission of the offence referred to in subsection (1) shall be authorised in writing by the Director of Public Prosecutions or a person authorised by the Director of Public Prosecutions for that purpose.\n\n(8) The Director of Public Prosecutions or a person authorised by the Director of Public Prosecutions for that purpose, unless there are compelling reasons, may not delegate the power to decide whether a prosecution in terms of this section should be instituted or not.",
+ "reason": "Subsection (6) opens \"For the purposes of subsection (6) a reference to a step relationship...\", so it defines terms for itself. The step relationship it defines is the one in subsection (5) (\"a half, adoptive or step\"), so the cross-reference should read subsection (5). Nothing shown suggests this is an extraction artefact.",
+ "official_url": "https://www.judiciary.org.sz/documents/court-rules/THE-SEXUAL-OFFENCES-AND-DOMESTIC-VIOLENCE-ACT-2018-1.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0226d3685",
+ "proof_ids": []
+}

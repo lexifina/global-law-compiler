@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb48ffb3694d4e77a0a43fc5aae0",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2011/456",
+ "act_title": "Lov om investeringsforeninger m.v.",
+ "provision": "lov/2011/456#par:3",
+ "quoted_words": "17) Reguleret marked: Et marked, som er omfattet af artikel 4, stk. 1, nr. 14, i Europa-Parlamentets og Rådets direktiv 2004/39/EF om markeder for finansielle instrumenter, om ændring af Rådets direktiv 85/611/EØF og 93/6/EØF samt Europa-Parlamentets og Rådets direktiv 2000/12/EF og om ophævelse af",
+ "reason": "cites direktiv 2004/39/EF, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2011/456",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fgqm97d",
+ "proof_ids": []
+}

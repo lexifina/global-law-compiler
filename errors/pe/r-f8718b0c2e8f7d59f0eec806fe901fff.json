@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f8718b0c2e8f7d59f0eec806fe901fff",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-092-2012-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 092-2012-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-092-2012-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2133199/am092-2012.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a80re17",
+ "proof_ids": []
+}

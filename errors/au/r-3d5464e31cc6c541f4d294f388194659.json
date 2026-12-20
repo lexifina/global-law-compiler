@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3d5464e31cc6c541f4d294f388194659",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B09831",
+ "act_title": "AD/F406/7 - Nose Landing Gear Actuator Attach Structure",
+ "provision": "acts/instrument/2006/F2006B09831#text",
+ "quoted_words": "19 September 20001",
+ "reason": "year length",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B09831',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00354head",
+ "proof_ids": []
+}

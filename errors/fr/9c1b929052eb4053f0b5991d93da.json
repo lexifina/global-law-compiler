@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9c1b929052eb4053f0b5991d93da",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1995/10/arrete-1995-10-20-738722",
+ "act_title": "Arrêté du 20 octobre 1995 autorisant au titre de l'année 1996 l'ouverture d'un concours pour le recrutement d'inspecteurs de la jeunesse, des sports et des loisirs (femmes et hommes)",
+ "provision": "1995/10/arrete-1995-10-20-738722#text",
+ "quoted_words": "- épreuve no 3: jeudi 11 janvier 1995, de 14 heures à 16 heures;",
+ "reason": "'jeudi 11 janvier 1995': 1995-01-11 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kv6te9c",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4c2fd9a88ea5b3e0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

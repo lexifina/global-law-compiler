@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "671e26b2ec14865f570837cf72ca",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/227",
+ "act_title": "DECRETO N° 227, DE 08 DE JUNHO DE 2021",
+ "provision": "acts/decreto/2021/227#art:1",
+ "quoted_words": "Art. 1º - Fica remanejado o valor de R$ 50.000,00 (cinquenta mil reais reais), com a seguinte classificação orçamentária e fonte de recurso, demonstrados nos quadros a seguir:",
+ "reason": "'reais reais': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d7c70784-1ed4-4ee8-b40b-df60b3f0e46e/resource/bcd7541f-ab3c-4c48-8005-ef5826c5f76a/download/cigadados_publicacoes_2021_06_10.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00619jncc",
+ "proof_ids": []
+}

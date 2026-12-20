@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d13b4cb0c2388530432585767c8c",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/1957/eisbg",
+ "act_title": "",
+ "provision": "bundesgesetze/1957/eisbg#par:18",
+ "quoted_words": "bahnunternehmen ist nach Maßgabe der Rechtsvorschriften und entsprechend der nach diesem Bundesgesetz erforderlichen Konzession, Verkehrsgenehmigung, einer einer Verkehrsgenehmigung gemäß § 41 gleichzuhaltenden Genehmigung oder Bewilligung oder Verkehrskonzession einerseits und sonstigen Genehmigung",
+ "reason": "'einer einer': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j86bf3",
+ "proof_ids": []
+}

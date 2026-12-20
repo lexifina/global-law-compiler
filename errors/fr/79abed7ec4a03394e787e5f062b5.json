@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "79abed7ec4a03394e787e5f062b5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/07/arrete-1999-06-21-577584",
+ "act_title": "Arrêté du 21 juin 1999 portant ouverture en 1999 d'examens professionnels d'accès au grade d'ingénieur subdivisionnaire territorial",
+ "provision": "1999/07/arrete-1999-06-21-577584#text",
+ "quoted_words": "Les épreuves écrites des examens professionnels mentionnés aux 1o et 4o de l'article 8 du décret no 90-126 du 9 février 1990 modifié auront lieu le mardi 23 et le mercredi 25 novembre 1999.",
+ "reason": "'mercredi 25 novembre 1999': 1999-11-25 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00megdxc7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3f9385330241674b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

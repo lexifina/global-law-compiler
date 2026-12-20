@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "287b227aaa30e5bae3f97225dc41",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2012/12/9655",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة الدفاع الوطني - الجيش لعام 2012 على أساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2012/12/9655#art:1",
+ "quoted_words": "ائية ومصالحات النبذة 1 - احكام قضائية ومصالحات 2.334.384.000/ل.ل فقط ملياران وثلاثماية وأربعة وثلاثون مليونا وثلاثماية وأربعة وثمانون ألف ليرة لبنانية) إلى: الباب 10 - وزارة الدفاع الوطني الفصل 2 - الجيش الوظيفة 122 - القوات المسلحة البند 16 - نفقات مختلفة الفقرة 1 - احكام قضائية ومصالحات النبذة 1 -",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=234230&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h469b8c",
+ "proof_ids": []
+}

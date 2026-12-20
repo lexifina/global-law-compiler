@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9aa7d1e17abeff5a60d516a3dbe7",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1991/89",
+ "act_title": "تصديق مشروع قانون الموازنة العامة والموازنات الملحقة لعام1991.",
+ "provision": "القوانين/1991/89#art:32",
+ "quoted_words": "تمدد لغاية 30/6/1992 ضمنا المهلة الواردة في المادتين الثانية والثالثة من مشروع القانون المنفذ بالمرسوم رقم 185 تاريخ 18/1/1983 (اعادة تنظيم مديرية المالية العامة ومفوضية الحكومة لدى مصرف لبنان في وزارة المالية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244467&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h5axwdf",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "13b42e43d89179a91b5f68b9a8c4",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1997/01/69-pr-midsm-portant-ouverture-de-la-campagne-electorale-et",
+ "act_title": "Décret N° 69/PR/MIDSM du 10/01/1997 portant ouverture de la campagne électorale et convocation du collège électoral pour l'élection des sénateurs.",
+ "provision": "decrets/1997/01/69-pr-midsm-portant-ouverture-de-la-campagne-electorale-et#art:2",
+ "quoted_words": "Elle est ouverte le lundi 26 janvier 1997 à zéro heure et close le samedi 8 février 1997 à vingt quatre heures pour le second tour.",
+ "reason": "'lundi 26 janvier 1997': 1997-01-26 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ns8mzf9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3d2942766bffde23",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e33e5fbe4f7aa5a065f7347ef128",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2023/388717",
+ "act_title": "COMANDO UNIFICADO DE LAS FUERZAS POLICIALES Y DE SEGURIDAD FEDERALES - CREASE",
+ "provision": "acts/resolution/2023/388717#text",
+ "quoted_words": "para integrar el el COMANDO UNIFICADO",
+ "reason": "Doubled 'el'.",
+ "official_url": "https://www.argentina.gob.ar/normativa/nacional/388717/texto",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:0023yra2c",
+ "proof_ids": []
+}

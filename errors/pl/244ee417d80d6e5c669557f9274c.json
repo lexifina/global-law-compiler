@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "244ee417d80d6e5c669557f9274c",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/uchwala/2018/547",
+ "act_title": "Uchwała nr XXXIII / 324 / 2017 Rady Gminy Chełm z dnia 28 grudnia 2017 r. w sprawie zmiany miejscowego planu zagospodarowania przestrzennego terenów zabudowy zagrodowej i sportu w miejscowości Srebrzyszcze",
+ "provision": "acts/uchwala/2018/547#par:6",
+ "quoted_words": "GZWP w granicach opracowania polega na zakazie lokalizacji inwestycji znacząco oddziałujących na na wody",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "https://edziennik.lublin.uw.gov.pl/GetActPdf.ashx?year=2018&book=0&position=547",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01qsbzm07",
+ "proof_ids": []
+}

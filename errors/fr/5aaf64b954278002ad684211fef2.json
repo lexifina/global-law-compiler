@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5aaf64b954278002ad684211fef2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-12-03-904747",
+ "act_title": "Arrêté du 3 décembre 2008 portant application des dispositions relatives à l'intégration au régime de paiement unique des secteurs de la tomate destinée à la transformation et de la cerise bigarreau destinée à la transformation",
+ "provision": "textes/arrete/2008/arrete-2008-12-03-904747#art:7",
+ "quoted_words": "Pour l'application du 4 de l'article 48 septies du règlement (CE) n° 795 / 2004 de la Commission du 21 avril 2004 susvisé, le taux de réduction appliqué aux montants de référence déterminés conformément aux VI et VII de l'article D. 615-62 du code rural est égal à 2, 2 %.",
+ "reason": "cites règlement (CE) n° 795 / 2004, which is repealed since 2009-12-31 (replaced by CELEX 32009R1120)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kv016bf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f43c92ec1111a71b396cc5ed4e3",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/4285",
+ "act_title": "DECRETO N. 4285/2020",
+ "provision": "acts/decreto/2020/4285#art:1",
+ "quoted_words": "23) 011(uma) persiana;",
+ "reason": "'011(uma)': the words say 1, the figures 11",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/8470d299-4fda-4b87-ad29-353462fee30f/resource/6e986e92-e635-44ae-bdc8-f01339719ca2/download/cigadados_publicacoes_2020_09_30.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007e81tb2",
+ "proof_ids": []
+}

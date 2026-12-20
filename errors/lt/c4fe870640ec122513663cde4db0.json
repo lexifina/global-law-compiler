@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c4fe870640ec122513663cde4db0",
+ "country": "lt",
+ "kind": "List numbering",
+ "act": "istatymai/meno-kurejo-ir-meno-kureju-organizaciju-statuso-istatymas-i-1494",
+ "act_title": "Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymas",
+ "provision": "istatymai/meno-kurejo-ir-meno-kureju-organizaciju-statuso-istatymas-i-1494#art:9",
+ "quoted_words": "2) įmonės kodas;",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://github.com/Yiin/lt-teises-aktai/blob/07c04fd65b34667de1bd0d6b205fb7b7a896bcba/istatymai/TAR.CB9B34EA4BA1.md",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hkw024b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d9f24b06fae74040",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

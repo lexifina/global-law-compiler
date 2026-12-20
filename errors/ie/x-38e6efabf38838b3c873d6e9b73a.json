@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:38e6efabf38838b3c873d6e9b73a",
+ "country": "ie",
+ "kind": "Wrong references",
+ "act": "acts/statutory-instrument/2010/533",
+ "act_title": "S.I. No. 533/2010 - European Union (Provision of Services) Regulations 2010.",
+ "provision": "acts/statutory-instrument/2010/533#text",
+ "quoted_words": "(EC) No. 1408/71",
+ "reason": "1408/71: 311/311 European mentions use EEC, consistent with 1971 numbering. Held title: Regulation (EEC) No 1408/71 of the Council of 14 June 1971 on the applic. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.irishstatutebook.ie/eli/2010/si/533/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vvnjt5d",
+ "proof_ids": []
+}

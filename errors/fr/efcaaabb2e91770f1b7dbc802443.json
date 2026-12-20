@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "efcaaabb2e91770f1b7dbc802443",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/10/arrete-2017-07-13-708303",
+ "act_title": "Arrêté du 13 juillet 2017 portant organisation d'un concours externe d'éducateur territorial de jeunes enfants, session 2018",
+ "provision": "2017/10/arrete-2017-07-13-708303#text",
+ "quoted_words": "Le nombre de postes est susceptible d'être modifié jusqu'à la date du mardi 8 février 2018.",
+ "reason": "'mardi 8 février 2018': 2018-02-08 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mjdsdfe",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_924f5357a806ba72",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "224b9bbb762b7eda20eb8074684f",
+ "country": "bh",
+ "kind": "Punctuation",
+ "act": "القرارات/قرار-وزير-المواصلات-والاتصالات/2018/11",
+ "act_title": "العنوان: \"قرار وزير المواصلات والاتصالات رقم (11) لسنة 2018 بشأن تنظيم تسجيل واستعمال أسماء النِّطَاق من المستويين الثاني والثالث في إطار اسم النِّطَاق لمملكة البحرين\"",
+ "provision": "القرارات/قرار-وزير-المواصلات-والاتصالات/2018/11#art:1",
+ "quoted_words": "اسم النِّطَاق من المستوى الثاني: اسم نِطَاق يتألف من تسمية فردية وِفْق النِّطَاق الأعلى في ترميز البلد (ccTDL، على سبيل المثال domainname.bh أو ما يقابل ذلك باللغة العربية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:005mgwr9b",
+ "proof_ids": []
+}

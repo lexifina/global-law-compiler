@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cdd6cc155f6fc182c8fa494eadc4067c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25200_PLU_20261105",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Devecey",
+ "provision": "acts/reglement/2026/25200_PLU_20261105#doc:2/chap:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25200/622ef30b8e917bff6f6a14387e69dd5f/25200_reglement_20261105.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v71m87",
+ "proof_ids": []
+}

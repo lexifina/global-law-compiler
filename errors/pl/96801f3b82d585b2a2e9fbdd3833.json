@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96801f3b82d585b2a2e9fbdd3833",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:47",
+ "quoted_words": "- 15) wykonanie czynności, o których mowa w art. 2 ust. 1 rozporządzenia (WE) nr 304/2008, bez posiadania wymaganego certyfikatu dla personelu, o którym mowa w art. 4 rozporządzenia (WE) nr 304/2008;",
+ "reason": "cites rozporządzenia (WE) nr 304/2008, which is repealed since 2025-04-19 (replaced by CELEX 32025R0625)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjdba",
+ "proof_ids": []
+}

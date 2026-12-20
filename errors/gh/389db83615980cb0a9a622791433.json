@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "389db83615980cb0a9a622791433",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1960/26-notaries-public",
+ "act_title": "Notaries Public Act, 1960 (Act 26)",
+ "provision": "acts/1960/26-notaries-public#sec:5",
+ "quoted_words": "Any person who purports to act in the capacity of notary public, other than a person authorised so to do by this Act, is guilty of an offence and is liable to a fine not exceeding fifty pounds.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1960-12-22",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2001",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv2gka6",
+ "proof_ids": []
+}

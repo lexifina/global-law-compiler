@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a91239c7a84c30103c72ba47067b",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2021/693",
+ "act_title": "REGULATION (EU) 2021/693 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+ "provision": "regulation/2021/693#art:10",
+ "quoted_words": "uropean Regional Development Fund or the European Social Fund Plus, in accordance with Article 73(4) of the Common Provisions Regulation for 2021-2027) if they comply with the following cumulative conditions:\n(a) they have been assessed in a call for proposals under the Programme;\n(b) they comply wi",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0693",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j5gcx70",
+ "proof_ids": []
+}

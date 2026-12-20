@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:df88669e07fd39bbd516ba9a6bed28c6",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2015/decreto-de-alcaldia-16-2015-mdp",
+ "act_title": "Decreto de Alcaldía N.° 16-2015-MDP",
+ "provision": "acts/decreto-de-alcaldia/2015/decreto-de-alcaldia-16-2015-mdp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/9498876/7776186-o2015-16.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a803621",
+ "proof_ids": []
+}

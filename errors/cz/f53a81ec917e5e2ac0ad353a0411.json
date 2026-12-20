@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f53a81ec917e5e2ac0ad353a0411",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "ul/1949/172",
+ "act_title": "Vyhláška ministerstva průmyslu o výrobě koženého zboží.",
+ "provision": "ul/1949/172#par:7",
+ "quoted_words": "2. sedla na jízdní kola a motocykly,",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1949/172",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e19kydf",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_be61239255766236",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

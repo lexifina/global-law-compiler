@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1692d78302de2b74bc1da5f72b426f9e",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/finance-code",
+ "act_title": "Texas Finance Code",
+ "provision": "code/finance-code#sec:201-5",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/FI/htm/FI.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026zcev99",
+ "proof_ids": []
+}

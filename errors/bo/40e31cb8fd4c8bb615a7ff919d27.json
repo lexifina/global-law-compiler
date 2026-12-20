@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40e31cb8fd4c8bb615a7ff919d27",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "leyes/1844/sn-1112-12-de-noviembre-de-1844",
+ "act_title": "Ley de 12 de noviembre de 1844",
+ "provision": "leyes/1844/sn-1112-12-de-noviembre-de-1844#sig",
+ "quoted_words": "Mandamos por tanto á todas las autoridades de la la República que la cumplan y la hagan cumplir. El Ministro de Hacienda la hará imprimir, publicar y circular á quienes corresponda. Ilustre y Heróica Sucre á 12 de Noviembre de 1844",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-L-18441112-1.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005ynse41",
+ "proof_ids": []
+}

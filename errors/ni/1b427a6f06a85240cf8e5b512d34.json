@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b427a6f06a85240cf8e5b512d34",
+ "country": "ni",
+ "kind": "Repeated word",
+ "act": "leyes/2006/566-codigo-penal-militar",
+ "act_title": "CÓDIGO PENAL MILITAR",
+ "provision": "leyes/2006/566-codigo-penal-militar#art:129",
+ "quoted_words": "su mando o que, teniendo conocimiento de que se comete o trata de cometer este delito, no lo denunciare a sus superiores, será castigado con la pena de de seis meses a tres años de prisión.\n\nTítulo IV\n\nDelitos contra la Disciplina Militar\n\nCapítulo Primero\n\nInsubordinación\n\nUltraje e Insultos a Sup",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01n5mdr05",
+ "proof_ids": []
+}

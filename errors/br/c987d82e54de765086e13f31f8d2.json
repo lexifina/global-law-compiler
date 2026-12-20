@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c987d82e54de765086e13f31f8d2",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "lei-2009-13801",
+ "act_title": "Lei nº 13.801, de 10/11/2009 (Declara de utilidade pública entidade que especifica.)",
+ "provision": "lei-2009-13801#art:2",
+ "quoted_words": "Assembleia Legislativa do Estado de São Paulo, aos 10 de de novembro de 2009.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.al.sp.gov.br/norma/158368",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:009an9820",
+ "proof_ids": []
+}

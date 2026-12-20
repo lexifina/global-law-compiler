@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bc23f9b1ff6b3364e91d0151f12",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "decretos-ejecutivos/1991/20604",
+ "act_title": "Decreto Ejecutivo 20604",
+ "provision": "decretos-ejecutivos/1991/20604#art:28",
+ "quoted_words": "ch) Constancia expedida por el CONICIT mediante la cual se declare que el beneficiario cumple con los requisitos establecidos en el artículo 44 de la ley N° 7169.",
+ "reason": "cites artículo 44 de la ley N° 7169, which Promoción Desarrollo Científico y Tecnológico y Creación del MICYT(Ministerio de Ciencia y Tecnología) holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=18385&param2=19611&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d756d0f",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "50b8c5d852584199e238dbede586",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2018/12/arrete-2018-12-11-815263",
+ "act_title": "Arrêté du 11 décembre 2018 autorisant au titre de l'année 2019 l'ouverture d'un concours pour le recrutement de directeurs de recherche de 1re classe à l'Institut national de la recherche agronomique",
+ "provision": "2018/12/arrete-2018-12-11-815263#text",
+ "quoted_words": "La date limite de retrait et de téléchargement du dossier de candidature est fixée au lundi 17 janvier 2019 à 17 heures au plus tard, heure de Paris.",
+ "reason": "'lundi 17 janvier 2019': 2019-01-17 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k54bgf8",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_992c46000705df3c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

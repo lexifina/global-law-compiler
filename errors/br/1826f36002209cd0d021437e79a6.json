@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1826f36002209cd0d021437e79a6",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/1992/20",
+ "act_title": "LEI COMPLEMENTAR Nº 20",
+ "provision": "acts/lei-complementar/1992/20#art:42",
+ "quoted_words": "c) verificar, periodicamente, o estado estado de conservação dos bens móveis e imóveis;",
+ "reason": "'estado estado': the word is printed twice",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/11498155",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0071fn01f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05fd76293702a1c19798dd10b747",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1996/10-waste-management-act-1996",
+ "act_title": "Waste Management Act 1996",
+ "provision": "acts/1996/10-waste-management-act-1996#sec:2",
+ "quoted_words": "European Parliament and Council Directive 2002/95/EC of 27 January 2003 on the restriction of the use of certain hazardous substances in electrical and electronic equipment European Parliament and Council Directive 2002/96/EC of 27 January 2003 on waste electrical and electronic equipment",
+ "reason": "cites Directive 2002/95/EC, which is repealed since 2013-01-03 (replaced by CELEX 32011L0065)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1996/act/10/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vteea5a",
+ "proof_ids": []
+}

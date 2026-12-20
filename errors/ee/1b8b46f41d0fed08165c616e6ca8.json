@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b8b46f41d0fed08165c616e6ca8",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/relvs",
+ "act_title": "Relvaseadus (RelvS)",
+ "provision": "seadused/relvs#para:62b-11",
+ "quoted_words": "Relva, laskemoona ja laskekõlbmatu relva edasitoimetamisele Euroopa Liidu välisesse riiki, millele kohaldub nõukogu 18. juuni 1991. aasta direktiiv 91/477/EMÜ relvade omandamise ja valduse kontrolli kohta (EÜT L 256, 13.09.1991, lk 51–58; ELT eriväljaanne 13/11, lk 3–10), ja sellisest riigist Eestis",
+ "reason": "cites direktiiv 91/477/EMÜ, which is repealed since 2021-04-25 (replaced by CELEX 32021L0555)",
+ "official_url": "https://www.riigiteataja.ee/akt/117112026008",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqa2f2e",
+ "proof_ids": []
+}

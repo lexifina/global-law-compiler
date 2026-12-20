@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c312dba54237b5c849c43a758ccd",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2009/3744",
+ "act_title": "Zakon o vodama",
+ "provision": "zakon/2009/3744#art:138",
+ "quoted_words": "Informacijski sustav voda dio je informacijskog sustava zaštite okoliša koji vodi Agencija za za zaštitu okoliša koji čini dio Europskog informacijskog sustava za vode i more (WISE).",
+ "reason": "'za za': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/153/3744",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rqabb7b",
+ "proof_ids": []
+}

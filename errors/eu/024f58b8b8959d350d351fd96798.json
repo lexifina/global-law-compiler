@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "024f58b8b8959d350d351fd96798",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2020/1294",
+ "act_title": "Commission Implementing Regulation (EU) 2020/1294 of 15 September 2020 on the Union renewable energy financing mechanism (Text with EEA relevance)",
+ "provision": "regulation/2020/1294#art:8",
+ "quoted_words": "(a) maximum capacity on the host Member States' territory available to projects supported by the mechanism, including per technology and year, where applicable);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R1294",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j5ax23a",
+ "proof_ids": []
+}

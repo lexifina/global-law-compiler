@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:61c914871dfd18124967640e1dac7b7e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/57630_PLU_20260209",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sarrebourg",
+ "provision": "acts/reglement/2026/57630_PLU_20260209#art:10",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57630/e0f7ce051a1f8cc5fab007c8242f13e6/57630_reglement_20260209.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2jam32",
+ "proof_ids": []
+}

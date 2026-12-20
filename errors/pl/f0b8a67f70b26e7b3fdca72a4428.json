@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0b8a67f70b26e7b3fdca72a4428",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2013/608",
+ "act_title": "Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dnia 14 maja 2013 r. w sprawie sposobu wyznaczania instytucji zapewniających służby żeglugi powietrznej",
+ "provision": "rozporzadzenie/2013/608#par:1",
+ "quoted_words": "- 4) rozporządzeniu nr 691/2010 - rozumie się przez to rozporządzenie Komisji (UE) nr 691/2010 z dnia 29 lipca 2010 r. ustanawiające system skuteczności działania dla służb żeglugi powietrznej i funkcji sieciowych oraz zmieniające rozporządzenie (WE) nr 2096/2005 ustanawiające wspólne wymogi dotyczą",
+ "reason": "cites rozporządzenie Komisji (UE) nr 691/2010, which is repealed since 2014-12-31 (replaced by CELEX 32013R0390)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2013/608",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkmcm27",
+ "proof_ids": []
+}

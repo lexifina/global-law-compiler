@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "634490edc1630179a2020f6a231d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/475",
+ "act_title": "Besluit etikettering energiegebruik personenauto's",
+ "provision": "amvb/2000/475#art:1",
+ "quoted_words": "c. richtlijn 2002/24/EG: richtlijn nr. 2002/24/EG van het Europees Parlement en de Raad van de Europese Unie van 18 maart 2002 (PbEG L 124) betreffende de goedkeuring van twee- of driewielige motorvoertuigen en de intrekking van richtlijn nr. 92/61/EEG van de Raad;",
+ "reason": "cites richtlijn nr. 2002/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns0qx34",
+ "proof_ids": []
+}

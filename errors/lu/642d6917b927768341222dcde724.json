@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "642d6917b927768341222dcde724",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rmin/1990/1990-11-20-n1",
+ "act_title": "Règlement ministériel du 20 novembre 1990 fixant les calendriers des vacances et congés scolaires pour les années scolaires 1990/91, 1991/92 et 1992/93.",
+ "provision": "acts/rmin/1990/1990-11-20-n1#art:1",
+ "quoted_words": "4. Les vacances de Pâques commencent le dimanche 5 avril 1992 et finissent le dimanche 20 avril 1992.",
+ "reason": "'dimanche 20 avril 1992': 1992-04-20 is not a dimanche",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1990/11/20/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzd3691",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_a4b1a636c6a34544",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

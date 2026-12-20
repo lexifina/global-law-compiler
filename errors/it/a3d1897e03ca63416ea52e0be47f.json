@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a3d1897e03ca63416ea52e0be47f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2006/47",
+ "act_title": "Modificazioni alla legge regionale 9 agosto 1994, n. 43, (norme di attuazione della legge 5 ottobre 1991, n. 317, ed interventi per il sostegno delle piccole e medie imprese).",
+ "provision": "acts/legge-regionale/2006/47#art:1",
+ "quoted_words": "1. L'Art. 6 della legge regionale 9 agosto 1994, n. 43, norme di attuazione della legge 5 ottobre 1991, n. 317, ed interventi per il sostegno delle piccole e medie imprese) e' sostituito dal seguente:",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2007/04/21/007R0040/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkwxv13",
+ "proof_ids": []
+}

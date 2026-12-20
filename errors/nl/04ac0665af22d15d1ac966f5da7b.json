@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "04ac0665af22d15d1ac966f5da7b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR614965",
+ "act_title": "Subsidieregeling Vrijetijdseconomie Drenthe 2019",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR614965#art:15~2",
+ "quoted_words": "De steun kan onder andere worden verleend in het kader van de de-minimisverordening, zoals geregeld in de Verordening (EG) Nr. 1407/2013 van de Commissie van 18 december 2013. Op grond van deze verordening mogen Gedeputeerde Staten aan midden- en kleinbedrijf-ondernemingen over een periode van drie",
+ "reason": "cites Verordening (EG) Nr. 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR614965/3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n87na63",
+ "proof_ids": []
+}

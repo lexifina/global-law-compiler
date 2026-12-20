@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c026f374c1065545a1059dc27ae88065",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/80020_PLU_20240318",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Allonville",
+ "provision": "acts/reglement/2024/80020_PLU_20240318#doc:2/title:ili",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_80020/c899bfef1ade5f83ca8e2eb82d2932fa/80020_reglement_20240318.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a646tae",
+ "proof_ids": []
+}

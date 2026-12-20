@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2dee9628fe256331bd75b9cbd49",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley/2014/2908",
+ "act_title": "Ley 2908: Presupuesto General de Gastos y Recursos de la Administración Provincial. Ejercicio 2014.",
+ "provision": "ley/2014/2908#all:1",
+ "quoted_words": "Corresponden a aquellas de de acuerdo a la legislación vigente y las que se implementen,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.legislaturaneuquen.gob.ar/SancionesBusquedaResultado?nro=2908&tipoNorma=1&descripTipoNorma=LEY",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:001nqd78e",
+ "proof_ids": []
+}

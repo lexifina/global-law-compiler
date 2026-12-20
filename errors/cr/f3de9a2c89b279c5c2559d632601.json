@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3de9a2c89b279c5c2559d632601",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1880/0",
+ "act_title": "Código Penal (1880)",
+ "provision": "leyes/1880/0#art:407",
+ "quoted_words": "Si lo hiciere hiciere intervenir con violencia ó intimidación, la pena será reclusión menor en sus grados medio á máximo ó multa de doscientos treinta y cuatro á quinientos pesos.",
+ "reason": "'hiciere hiciere': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=7306&param2=96724&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dfvqa72",
+ "proof_ids": []
+}

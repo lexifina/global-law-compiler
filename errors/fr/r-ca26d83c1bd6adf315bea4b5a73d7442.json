@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ca26d83c1bd6adf315bea4b5a73d7442",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/38527_PLU_20251107",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vaujany",
+ "provision": "acts/reglement/2025/38527_PLU_20251107#doc:2/art:2.4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38527/8f80a339c21cfc7ad96590bf7f7c3d50/38527_reglement_20251107.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3q84a4",
+ "proof_ids": []
+}

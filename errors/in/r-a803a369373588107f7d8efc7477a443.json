@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:a803a369373588107f7d8efc7477a443",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/bihar/gazette/2017/04/10",
+ "act_title": "",
+ "provision": "states/bihar/gazette/2017/04/10#bih-gazette:2017-278",
+ "quoted_words": "31st April 2017",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:016dcam5a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_ec4b088216c1f5aa",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

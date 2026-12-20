@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fa3eb19561fd8c47c989bd3a72e9",
+ "country": "at",
+ "kind": "Numbers and dates",
+ "act": "bundesgesetze/1977/alvg",
+ "act_title": "",
+ "provision": "bundesgesetze/1977/alvg#art:7/par:79",
+ "quoted_words": "und Abs. 6, § 42 sowie § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2017 treten mit 1. Juli 2018 in Kraft und gelten für Zeiträume nach dem 31. Juni 2018. Für Zeiträume vor dem 1. Juli 2018 gelten § 6 Abs. 2, § 36 Abs. 1, Abs. 2, Abs. 3 und Abs. 5 bis 8, § 42 sowie § 43 in der Fassung vor",
+ "reason": "'31. Juni 2018': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h3394c",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_e2950fbdd520d73c",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

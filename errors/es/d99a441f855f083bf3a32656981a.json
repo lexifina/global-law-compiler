@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d99a441f855f083bf3a32656981a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-14318",
+ "act_title": "Real Decreto 760/2021, de 31 de agosto, por el que se aprueba la norma de calidad de los aceites de oliva y de orujo de oliva.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-14318#art:9",
+ "quoted_words": "cada mil toneladas de aceite de oliva y de orujo de oliva comercializado a fin de verificar sus características de calidad según lo establecido en el Reglamento (CEE) n.º 2568/91 de la Comisión, de 11 de julio de 1991, relativo a las características de los aceites de oliva y de los aceites de orujo",
+ "reason": "cites Reglamento (CEE) n.º 2568/91, which is repealed since 2022-11-23 (replaced by CELEX 32022R2104)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-14318",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvcrh29",
+ "proof_ids": []
+}

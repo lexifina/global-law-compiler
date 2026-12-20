@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "23f092afa955b5b929daef6d3e34",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihocesky/mesto-vimperk/2024/6",
+ "act_title": "o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/jihocesky/mesto-vimperk/2024/6#art:6",
+ "quoted_words": "(2) Úleva se poskytuje osobě, které poplatková povinnost vznikla z důvodu přihlášení v obci a která",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPAYXUGVJTDZNTO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e24sjfe",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_6d5dbd37275a5dd8",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

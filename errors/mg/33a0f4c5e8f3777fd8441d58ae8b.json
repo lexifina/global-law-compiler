@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "33a0f4c5e8f3777fd8441d58ae8b",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2006/18411-2006-portant-ouverture-d-un-concours-professionnel-et",
+ "act_title": "Arrêté n° 18411/2006 du 26 octobre 2006 portant ouverture d'un concours professionnel et d'un concours direct pour le recrutement de 30 Contrôleurs du Trésor",
+ "provision": "arretes/2006/18411-2006-portant-ouverture-d-un-concours-professionnel-et#art:4",
+ "quoted_words": "Journée du Samedi 05 Janvier 2007",
+ "reason": "'Samedi 05 Janvier 2007': 2007-01-05 is not a Samedi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=18411/2006#id=38863",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jvetce7",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4fc02aad1267d331",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

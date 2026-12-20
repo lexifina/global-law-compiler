@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae77621b0f1120c8625480c8dd6d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/1995/16",
+ "act_title": "Reglement COKZ benamingen",
+ "provision": "zbo/1995/16#art:1",
+ "quoted_words": "d. EG-verordening 2082/92: de Verordening (EEG) nr. 2082/92 van de Raad van 14 juli 1992 inzake de specificiteitscertificering voor landbouwprodukten en levensmiddelen;",
+ "reason": "cites Verordening (EEG) nr. 2082/92, which is repealed since 2006-04-19 (replaced by CELEX 32006R0509)",
+ "official_url": "https://wetten.overheid.nl/BWBR0006916",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrgxzc7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c1bdaf6b3bb4266dab9dcfddb40",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1998/umweltkontrollgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1998/umweltkontrollgesetz#par:6",
+ "quoted_words": "- 10. Führung des Emissionsverzeichnisses gemäß Art. 15 Abs. 3 der Richtlinie 96/61/EG, Führung einer Datenbank über Emissionen von Dampfkessel als Grundlage für die Erfüllung der Berichtspflichten gemäß Art. 13 der Richtlinie 88/609/EWG;",
+ "reason": "cites Richtlinie 96/61/EG, which is repealed since 2008-02-17 (replaced by CELEX 32008L0001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gx2r0b",
+ "proof_ids": []
+}

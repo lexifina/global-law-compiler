@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "171933dca42df8cb3fb4700dc12b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2007/decret-2007-1303",
+ "act_title": "Décret n°2007-1303 du 3 septembre 2007 fixant les règles nationales d'éligibilité des dépenses des programmes cofinancés par les fonds structurels pour la période 2007-2013.",
+ "provision": "textes/decret/2007/decret-2007-1303#art:12",
+ "quoted_words": "Si cette estimation n'est pas possible ou en cas de découverte ultérieure de recettes, les dispositions respectivement de l'article 55, § 3 et § 4, du règlement (CE) n° 1083/2006 susvisé s'appliquent.",
+ "reason": "cites règlement (CE) n° 1083/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1303)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n72vd63",
+ "proof_ids": []
+}

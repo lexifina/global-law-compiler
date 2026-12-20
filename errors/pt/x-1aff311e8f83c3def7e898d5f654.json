@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:1aff311e8f83c3def7e898d5f654",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/resolucao-conselho-ministros/2021/132",
+ "act_title": "Resolução do Conselho de Ministros n.º 132/2021",
+ "provision": "legislacao/resolucao-conselho-ministros/2021/132#text",
+ "quoted_words": "(CE) n.º 2017/625",
+ "reason": "2017/625: 245/245 European mentions use EU, consistent with 2017 numbering. Held title: Regulation (EU) 2017/625 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/132-2021-171183636",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

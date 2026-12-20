@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "760eb55f9e8342aa3f41c5ac18b9",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2026/489",
+ "act_title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 marca 2026 r. w sprawie wzoru formularza wniosku o udzielenie ochrony międzynarodowej",
+ "provision": "acts/DU/2026/489#par:3",
+ "quoted_words": "5.   W części V w pkt 2 i 3 formularza członek rodziny oznacza, zgodnie z art. 2 lit. g rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 604/2013",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 604/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1351)",
+ "official_url": "https://eli.gov.pl/eli/DU/2026/489/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xxdwn61",
+ "proof_ids": []
+}

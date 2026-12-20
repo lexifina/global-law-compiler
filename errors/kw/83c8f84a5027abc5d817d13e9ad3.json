@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83c8f84a5027abc5d817d13e9ad3",
+ "country": "kw",
+ "kind": "Punctuation",
+ "act": "قرارات/2015/قرار-75-2015-هيئة-أسواق-المال",
+ "act_title": "قرار رقم (75) لسنة 2015 بشـأن التـرخيص لشركات الاستثمار التي قامت بتوفيق أوضاعها وفقاً للقانون رقم (7) لسنة 2010 بشأن إنشاء هيئة أسواق المال وتنظيم نشاط الأوراق المالية ولائحته التنفيذية",
+ "provision": "قرارات/2015/قرار-75-2015-هيئة-أسواق-المال#text",
+ "quoted_words": "- وسيط أوراق مالية غير مسجل في بورصة الأوراق المالية).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "",
+ "proof_ids": []
+}

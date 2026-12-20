@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "33ee08233376ff6802904e4c84bc",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1995/95-0360-pr-en-periodes-dinterruption-des-classes-pour-lannee-1",
+ "act_title": "Décision n° 95-0360/PR/EN fixant les périodes d’interruption des classes pour l’année 1995-1996 et la rentrée 1996-1997",
+ "provision": "decisions/1995/95-0360-pr-en-periodes-dinterruption-des-classes-pour-lannee-1#art:1",
+ "quoted_words": "e) Les chefs d’établissement du Lycée, du LIC et du CET resteront à leur Poste jusqu’au jeudi 30 juin 1996 inclus.",
+ "reason": "'jeudi 30 juin 1996': 1996-06-30 is not a jeudi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n95-0360-pr-en-fixant-les-periodes-dinterruption-des-classes-pour-lannee-1995-1996-et-la-rentree-1996-1997/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9fd42d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_51bfa647c8117577",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

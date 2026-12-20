@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cefc68d355d9a89465dfcb3dc69e",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2007/02/1-216168",
+ "act_title": "السماح لوزارة الداخلية والبلديات ـ المديرية العامة لقوى الأمن الداخلي والسجون استعمال اعتمادات النفقات الدائمة في الجزء الأول المرصدة في مشروع موازنة العام 2007 ضمن سقف مشروع موازنة العام 2006",
+ "provision": "القرارات/2007/02/1-216168#text",
+ "quoted_words": "ـ قرار مجلس الوزراء رقم 19 تاريخ 15/9/2006 (الموافقة على الاستمرار بعقد وصرف ودفع الرواتب وملحقاتها وسائر النفقات الدائمة التي تقتضي المصلحة العامة باستمرارها على أساس الاعتمادات الملحوظة في مشروع موازنة العام 2006.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=216168&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2k26cd",
+ "proof_ids": []
+}

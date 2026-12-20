@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38992e8a0927f05c39abcc69cb40",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/2005/05-002-portant-loi-des-finances-de-lunion-des-comores",
+ "act_title": "Loi n° 05-002/AU portant loi des Finances de l’Union des Comores, pour l’exercice 2005 (promulguée par le décret n° 05-006/PR du 24 janvier 2005)",
+ "provision": "lois/2005/05-002-portant-loi-des-finances-de-lunion-des-comores#art:121",
+ "quoted_words": "Seront punis d’un emprisonnement d’un à cinq ans, ceux qui auront introduit, fabriqué, employé ou détenu, sans autorisation des machines, appareil, instruments ou autres objets destinés par leur mesure à la coloration) à l’altération de monnaies ou à la fabrication de fausses monnaies.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://web.archive.org/web/20240621190600id_/http://www.comores-droit.com/wp-content/dossier/Recueil.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ehydg68",
+ "proof_ids": []
+}

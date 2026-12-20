@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7350495bf50e76d64c10636dec9",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-15377",
+ "act_title": "Real Decreto 940/2001, de 3 de agosto, por el que se establecen normas reguladoras de la ayuda a la transformación en el sector del lino y el cáñamo destinados a la producción de fibras.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-15377#art:8",
+ "quoted_words": "2. De conformidad con lo previsto en el apartado 2 del artículo 6 del Reglamento (CE) 245/2001, durante el primer período de seis meses transcurridos desde el inicio de la campaña de comercialización y, posteriormente, para cada período de cuatro meses, los primeros transformadores autorizados y los",
+ "reason": "cites Reglamento (CE) 245/2001, which is repealed since 2008-06-26 (replaced by CELEX 32008R0507)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-15377",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpx0f47",
+ "proof_ids": []
+}

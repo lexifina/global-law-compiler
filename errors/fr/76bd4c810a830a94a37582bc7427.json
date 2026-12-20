@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "76bd4c810a830a94a37582bc7427",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/02/arrete-2015-02-19-289935",
+ "act_title": "Arrêté du 19 février 2015 fixant les dates de l'examen du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière de la session 2016",
+ "provision": "2015/02/arrete-2015-02-19-289935#text",
+ "quoted_words": "- épreuve écrite d'admissibilité : le mercredi 18 novembre 2014 à 13 h 30 (heure de Paris). L'épreuve orale d'admissibilité est organisée le même jour ou les jours suivants ;",
+ "reason": "'mercredi 18 novembre 2014': 2014-11-18 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcw2s10",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ee1f373ed0c17e89",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

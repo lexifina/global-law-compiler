@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51939a1593ccc73727269b0e58ef",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "acts/gazette/2022/14",
+ "act_title": "Службен гласник на Општина Центар-Скопје — 14/2022",
+ "provision": "acts/gazette/2022/14#art:3",
+ "quoted_words": "година година.",
+ "reason": "'година година': the word is printed twice",
+ "official_url": "https://www.centar.gov.mk/wp-content/uploads/2022/11/14.-%D0%A1%D0%9B%D0%A3%D0%96%D0%91%D0%95%D0%9D-%D0%93%D0%9B%D0%90%D0%A1%D0%9D%D0%98%D0%9A-2022-%D0%93%D0%9E%D0%94%D0%98%D0%9D%D0%90.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "mk",
+ "provision_key": "p:01jzjgj74",
+ "proof_ids": []
+}

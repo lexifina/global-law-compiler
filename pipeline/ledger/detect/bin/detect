@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Public runner. One release per output tree. Do not mix incompatible receipts."""
+import json,os,sys,subprocess,pathlib
+P=pathlib.Path;home=P(__file__).resolve().parents[1];argv=sys.argv[1:]
+if os.getpriority(os.PRIO_PROCESS,0)<12:os.nice(12-os.getpriority(os.PRIO_PROCESS,0))
+os.environ.update(OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1');sys.dont_write_bytecode=True
+py=str(home/'../../venv/bin/python');exe={'current':'detect','next':'detect-wide','cjk':'detect-cjk'}
+if argv==['--catalogue']:
+ os.chdir(home);sys.path.insert(0,str(home));from families import family
+ def read(v):return json.loads(subprocess.check_output([py,exe[v],'--registry']))
+ releases={v:read(v) for v in exe};paths={'other':'Missing words by comparison','gap':'Missing words in parallel clauses','xref':'Missing local references','eu':'References to inactive European law','bands':'Gaps and overlaps in ranges'}
+ for g in releases.values():
+  for k,x in g['registry'].items():x['family']=family[paths.get(k,x['name'])]
+ # Sibling metadata only; never write to, or execute unreviewed code in, another operator's area.
+ f=home.parent/'formal-bulk'/'registry.json';extra={}
+ if f.exists():
+  catalog=json.loads(f.read_text());groups={'Text':'fbseq fbcal fbweek fbsum fbfig fbbr','Logic':'fbband fbtime fbguard fbexcept fbduty','References':'fbref fbterm'}
+  for name,ks in groups.items():
+   for k in ks.split():
+    if k in catalog:extra[k]=dict(catalog[k],family=name,owner_runner=str(f.parent/'detect'),role='Declared pipeline, not necessarily discovery')
+ print(json.dumps(dict(releases=releases,external=extra)));sys.exit()
+if argv and argv[0] in ('-h','--help'):
+ print('detect --catalogue | detect [--release current|next] [--registry | --plan FILE | --index PATH | --tree PATH] [options]. Paths relative to calling directory. Use one --out per release.',flush=True)
+v='current'
+if '--release' in argv:
+ i=argv.index('--release');v=argv[i+1] if len(argv)>i+1 else '';del argv[i:i+2]
+if v not in exe:sys.exit('unknown release; external entries are run by their owner')
+for i,a in enumerate(argv):
+ if a.split('=')[0] in ('--plan','--index','--tree','--out','--previous','--data'):
+  if '=' in a:
+   k,x=a.split('=',1);argv[i]=k+'='+str(P(x).resolve())
+  elif i+1<len(argv):argv[i+1]=str(P(argv[i+1]).resolve())
+for name,d in (('--out','output'),('--data','data')):
+ if not any(a.split('=')[0]==name for a in argv):argv.extend([name,str(P(d).resolve())])
+os.chdir(home);os.execv(py,[py,exe[v],*argv])

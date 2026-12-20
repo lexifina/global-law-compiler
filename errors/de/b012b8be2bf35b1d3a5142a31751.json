@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b012b8be2bf35b1d3a5142a31751",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/130040000000/ortsrecht/gebuehrensatzung-der-vhs-ehm-welk-gebuehrensatzung-der-volkshochschule-ehm-welk-schwerin-in-der-fassung-der-1",
+ "act_title": "Gebührensatzung der vhs „Ehm Welk“ Gebührensatzung der Volkshochschule „Ehm Welk“ Schwerin in der Fassung der 1. Änderungssatzung zur Änderung der Gebührensatzung der Volkshochschule „Ehm Welk“ der Landeshauptstadt Schwerin ab dem 1.1.2023",
+ "provision": "kommunen/130040000000/ortsrecht/gebuehrensatzung-der-vhs-ehm-welk-gebuehrensatzung-der-volkshochschule-ehm-welk-schwerin-in-der-fassung-der-1#par:2",
+ "quoted_words": "teht unter der weiteren Bedingung, dass die Mindestteilnehmerzahl (10 Personen) gemäß Weiterbildungsförderungsgesetz des Landes Mecklenburg-Vorpommern) erreicht wird. Eine Nachricht erfolgt nur, wenn der Kurs oder die Veranstaltung belegt ist, verlegt wird, wegen zu geringer Teilnehmerzahl im Einver",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00ew2c5cb",
+ "proof_ids": []
+}

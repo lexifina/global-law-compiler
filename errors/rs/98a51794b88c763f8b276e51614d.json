@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98a51794b88c763f8b276e51614d",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "akt/2023/2-101",
+ "act_title": "Упутство за коришћење подешавање и одржавање опреме",
+ "provision": "akt/2023/2-101#text",
+ "quoted_words": "метанола у вијале од 2 cm³. CC (Calibration Control) узорак је један од калибрационих ниво из средишњег дела калибрационе криве који се сипа у вијала од од 2 cm³.\nРуковање урађајем и испитивање узорака\n1. Поставити вијалу са узорком на подлогу за аутоматско узорковање у уређају HPLC\n2. У софтверу ур",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/73ecbd88-f9c6-4eeb-bc39-86d08e630cb9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020mxrr20",
+ "proof_ids": []
+}

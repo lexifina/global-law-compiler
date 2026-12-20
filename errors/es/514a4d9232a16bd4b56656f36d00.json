@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "514a4d9232a16bd4b56656f36d00",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2021/BOE-A-2021-15860",
+ "act_title": "Orden HFP/1030/2021, de 29 de septiembre, por la que se configura el sistema de gestión del Plan de Recuperación, Transformación y Resiliencia.",
+ "provision": "estatal/orden/2021/BOE-A-2021-15860#ai:15",
+ "quoted_words": "1. Que el artículo 61.3 «Conflicto de intereses», del Reglamento (UE, Euratom) 2018/1046 del Parlamento Europeo y del Consejo, de 18 de julio (Reglamento financiero de la UE) establece que «existirá conflicto de intereses cuando el ejercicio imparcial y objetivo de las funciones se vea comprometido",
+ "reason": "cites Reglamento (UE, Euratom) 2018/1046, which is repealed since 2024-09-29 (replaced by CELEX 32024R2509)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-15860",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvdgsa4",
+ "proof_ids": []
+}

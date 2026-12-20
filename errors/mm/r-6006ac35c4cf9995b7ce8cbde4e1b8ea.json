@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6006ac35c4cf9995b7ce8cbde4e1b8ea",
+ "country": "mm",
+ "kind": "Repeated word",
+ "act": "acts/law/1984/9870de3f-2e2d-47dd-9776-ddb114b5ac42",
+ "act_title": "Electricity Law (1984)",
+ "provision": "acts/law/1984/9870de3f-2e2d-47dd-9776-ddb114b5ac42#text",
+ "quoted_words": "for for",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01k7fzdae",
+ "proof_ids": []
+}

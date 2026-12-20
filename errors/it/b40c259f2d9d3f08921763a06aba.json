@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b40c259f2d9d3f08921763a06aba",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1965/713",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Pisa.",
+ "provision": "normativa/dpr/1965/713#art:1",
+ "quoted_words": "Lo statuto dell'Universita' degli studi di Pisa, approvato e modificato con i decreti sopraindicati) e' ulteriormente modificato come appresso:",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cmv02c9",
+ "proof_ids": []
+}

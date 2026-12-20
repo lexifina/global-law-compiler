@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6093a80b15bb3ca6ff7fb9cdfe2e",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/wallonia-service/2023/2024002233",
+ "act_title": "13 décembre 2023. - Décret contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2024",
+ "provision": "decret/wallonia-service/2023/2024002233#art:243",
+ "quoted_words": "nds de transition juste - Programme FEDER/FTJ Wallonie 2021-2027 adopté le 19 décembre 2022 par la Commission européenne par décision n° C (2022) 9908) dans le cadre de la Politique de cohésion 2021-2027 de l'Union européenne;2° de l'appel à projets relatif au soutien à la décarbonisation des entrep",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2024002233.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0056hyh88",
+ "proof_ids": []
+}

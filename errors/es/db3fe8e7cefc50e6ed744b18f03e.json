@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db3fe8e7cefc50e6ed744b18f03e",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-5591",
+ "act_title": "Real Decreto 356/2014, de 16 de mayo, por el que se establecen siete títulos de Formación Profesional Básica del catálogo de títulos de las enseñanzas de Formación Profesional.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-5591#ed",
+ "quoted_words": "– Normas de prevención de riesgos laborales y de protección ambiental en las operaciones auxiliares de de actividades.de prevención y control de daños forestales.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-5591",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsshjd8",
+ "proof_ids": []
+}

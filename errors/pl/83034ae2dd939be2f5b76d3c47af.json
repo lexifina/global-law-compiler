@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83034ae2dd939be2f5b76d3c47af",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2021/1733",
+ "act_title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 września 2021 r. w sprawie wzoru informacji o sprzedaży materiałów wybuchowych, broni palnej innej niż strzelecka broń palna, na posiadanie której jest wymagane pozwolenie, oraz strzeleckiej broni palnej i istotnych części",
+ "provision": "acts/DU/2021/1733#par:2",
+ "quoted_words": "Rozporządzenie Komisji (UE) nr 1106/2012 z dnia 27 listopada 2012 r. w sprawie wykonania rozporządzenia Parlamentu Europejskiego i Rady (WE)",
+ "reason": "cites Rozporządzenie Komisji (UE) nr 1106/2012, which is repealed since 2020-12-31 (replaced by CELEX 32020R1197, 32020R1470)",
+ "official_url": "https://eli.gov.pl/eli/DU/2021/1733/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xtm8d8e",
+ "proof_ids": []
+}

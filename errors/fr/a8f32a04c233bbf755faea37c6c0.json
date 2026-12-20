@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a8f32a04c233bbf755faea37c6c0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-01-02-349366",
+ "act_title": "Arrêté du 2 janvier 2026 portant ouverture de l'examen professionnel pour l'accès au grade de major pénitentiaire de la filière encadrement et fixant le nombre de postes ouverts au titre de l'année 2026",
+ "provision": "textes/arrete/2026/arrete-2026-01-02-349366#art:7",
+ "quoted_words": "Les résultats d'admission de cet examen professionnel pourront être consultés sur le site Apnet de l'administration pénitentiaire à partir du jeudi 10 juillet 2026.",
+ "reason": "'jeudi 10 juillet 2026': 2026-07-10 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvf15a7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_4b254aaf40741cc1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

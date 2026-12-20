@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c269eb091da4d36d207281cdff32",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1088",
+ "act_title": "Norme sul trattamento economico e normativo per i lavoratori addetti alle imprese degli alimenti zootecnici.",
+ "provision": "normativa/dpr/1960/1088#c:cnl/addetti-industria-alimenti-zootecnici-parte:iv/art:5",
+ "quoted_words": "ratore che ne fara' richiesta un certificato contenente l'indicazione del periodo di servizio prestato, delle mansioni svolte e della categoria nella (quale il lavoratore stesso e' stato inquadrato.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbra3d2",
+ "proof_ids": []
+}

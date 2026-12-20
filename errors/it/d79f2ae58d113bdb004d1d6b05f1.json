@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d79f2ae58d113bdb004d1d6b05f1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/328",
+ "act_title": "Approvazione del Regolamento per l'esecuzione del Codice della",
+ "provision": "normativa/dpr/1952/328#regolamento-per:l/art:392",
+ "quoted_words": "Quando la morte e' avvenuta per malattia trasmissibile o contagiosa, il comandante provvede alla immediata (distruzione degli effetti d'uso del defunto, che siano ritenuti pericolosi, e compila apposito processo verbale da, annotarsi sul giornale generale e di contabilita'.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7ykq97",
+ "proof_ids": []
+}

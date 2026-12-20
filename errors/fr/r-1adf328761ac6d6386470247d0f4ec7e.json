@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1adf328761ac6d6386470247d0f4ec7e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/62801_PLU_20181119",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Souchez",
+ "provision": "acts/reglement/2018/62801_PLU_20181119#art:10",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62801/78193264f0dd09ed05f06ef08cc65975/62801_reglement_20181119.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2t1g1f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac543b6ee6c5fe2fb199650ffb20",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/1997/sv061-4777",
+ "act_title": "Закон за сточарството",
+ "provision": "zakon/1997/sv061-4777#art:55",
+ "quoted_words": "Овој закон влегува во сила осмиот денот денот на објавувањето во \"Службен весник на Република Македонија\".",
+ "reason": "'денот денот': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=4777",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k2knnff",
+ "proof_ids": []
+}

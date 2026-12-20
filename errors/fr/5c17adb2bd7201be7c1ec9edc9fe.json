@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c17adb2bd7201be7c1ec9edc9fe",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-postes-et-des-communications-electroniques",
+ "act_title": "Code des postes et des communications électroniques",
+ "provision": "codes/code-des-postes-et-des-communications-electroniques#art:r20-3",
+ "quoted_words": "2° Aux équipements relevant de la directive 96/98/CE du Conseil du 20 décembre 1996 relative aux équipements marins ;",
+ "reason": "cites directive 96/98/CE, which is repealed since 2016-09-17 (replaced by CELEX 32014L0090)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mba8qfb",
+ "proof_ids": []
+}

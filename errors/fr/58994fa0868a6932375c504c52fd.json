@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "58994fa0868a6932375c504c52fd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/12/arrete-2021-12-09-501096",
+ "act_title": "Arrêté du 9 décembre 2021 portant ouverture d'un concours interne de lieutenant de 1re classe de sapeurs-pompiers professionnels au titre de l'année 2022",
+ "provision": "2021/12/arrete-2021-12-09-501096#text",
+ "quoted_words": "Ou, à défaut, également entre le mardi 18 janvier 2022 et le jeudi 16 février 2022 inclus auprès du service concours du CDG 34, soit durant les heures d'ouverture au public, soit par courrier à l'adresse précisée à l'article 2.",
+ "reason": "'jeudi 16 février 2022': 2022-02-16 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ke2w75d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_03e088d9e2d4f596",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

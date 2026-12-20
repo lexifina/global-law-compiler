@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66e0ec1a2908f027a562e3f06a43",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1996/16-1994-8833",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1996/16-1994-8833#parecer",
+ "quoted_words": "31) Acompanhou-se de perto o método expositivo do Parecer de de que este é complementar.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/8833",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmg5kb1",
+ "proof_ids": []
+}

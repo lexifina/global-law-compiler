@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94fa4f75068932472d7c0992e71e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/receita-federal/instrucoes-normativas/1992/instrucao-normativa-dprf-51-de-1992",
+ "act_title": "Instrução Normativa DPRF nº 51, de 7 de abril de 1992",
+ "provision": "reguladores/receita-federal/instrucoes-normativas/1992/instrucao-normativa-dprf-51-de-1992#art:1",
+ "quoted_words": "termo de responsabilidade em três vias, comprometendo-se a remeter à unidade do Departamento da Receita Federal e ao revendedor autorizado, no prazo de de 180 dias, a contar da data da aquisição, cópia autenticada do registro de licenciamento do veículo, do qual conste que o mesmo possui as mencion",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009pybf38",
+ "proof_ids": []
+}

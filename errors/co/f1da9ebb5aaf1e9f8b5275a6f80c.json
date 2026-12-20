@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1da9ebb5aaf1e9f8b5275a6f80c",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "ley/2017/1823",
+ "act_title": "Salas Amigas de la Familia Lactante del Entorno Laboral (Ley 1823 de 2017)",
+ "provision": "ley/2017/1823#art:5",
+ "quoted_words": "Las empresas privadas con menos de mil (1.000) empleados, contarán con 5 años para para realizar las adecuaciones físicas necesarias para cumplir con esta ley.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1823_2017.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d1d90cf",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e6307119352fc41a7290fbdcbfef",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/12/arrete-2014-12-19-964768",
+ "act_title": "Arrêté du 19 décembre 2014 portant réouverture du délai de dépôt de candidatures à un office d'huissier de justice déclaré vacant (officiers publics ou ministériels)",
+ "provision": "2014/12/arrete-2014-12-19-964768#text",
+ "quoted_words": "La date limite de dépôt des candidatures au parquet général près la cour d'appel de Douai est fixée au vendredi 27 février 2014.",
+ "reason": "'vendredi 27 février 2014': 2014-02-27 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kyyb3dc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_92fbab19e2be7566",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

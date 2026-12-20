@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f000119d79ffe8b8583b156e47ac",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- h) entgegen einer Beschränkung gemäß den Bestimmungen des Art. 11 Abs. 1 oder 5 oder des Art. 13 der Verordnung (EU) Nr. 517/2014 fluorierte Treibhausgase, oder Erzeugnisse oder Einrichtungen, die fluorierte Treibhausgase enthalten oder zu ihrem Funktionieren benötigen, in Verkehr bringt oder ve",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "896cc9db2e6ac8870fc0073346b5",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "leyes/1960/0028-cochabamba-quillacollo-urbanizacion",
+ "act_title": "Ley Nº 28, 5 de noviembre de 1960",
+ "provision": "leyes/1960/0028-cochabamba-quillacollo-urbanizacion#art:unic",
+ "quoted_words": "Artículo Único.- Elévase a rango de ley el Decreto Supremo Nº 4945 de fecha 21 de mayo de 1958, modificando el artículo artículo 1º con el siguiente texto:",
+ "reason": "'artículo artículo': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-L-28.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00601de79",
+ "proof_ids": []
+}

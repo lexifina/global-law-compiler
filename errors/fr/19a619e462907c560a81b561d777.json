@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19a619e462907c560a81b561d777",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2017/arrete-2017-05-03-768617",
+ "act_title": "Arrêté du 3 mai 2017 relatif à l'utilisation des aéronefs ultralégers non motorisés",
+ "provision": "textes/arrete/2017/arrete-2017-05-03-768617#art:1",
+ "quoted_words": "Est dit « aéronef ultraléger non motorisé » un aéronef non motopropulsé, monoplace ou biplace, qui répond à un ou plusieurs des critères de l'annexe II au règlement (CE) n° 216/2008 susvisé et à l'une des classes suivantes :",
+ "reason": "cites règlement (CE) n° 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr7wv1a",
+ "proof_ids": []
+}

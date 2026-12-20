@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7c0d35f1a585cede504e4b45905e51af",
+ "country": "ua",
+ "kind": "Repeated word",
+ "act": "acts/order/2016/2016-06-22-701-z0964-16",
+ "act_title": "Про внесення змін до наказу\\nМіністерства освіти і науки України\\nвід 12 травня 2015 року № 525",
+ "provision": "acts/order/2016/2016-06-22-701-z0964-16#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://data.gov.ua/dataset/c98e830c-e39e-4da6-a13c-f9ba32a79bec",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "uk",
+ "provision_key": "p:024c09y9c",
+ "proof_ids": []
+}

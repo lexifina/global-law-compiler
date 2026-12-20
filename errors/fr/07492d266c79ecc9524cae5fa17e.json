@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07492d266c79ecc9524cae5fa17e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-11-09-873075",
+ "act_title": "Arrêté du 9 novembre 2004 relatif aux conditions de police sanitaire régissant les échanges intracommunautaires d'ovins et de caprins",
+ "provision": "textes/arrete/2004/arrete-2004-11-09-873075#art:7",
+ "quoted_words": "le lieu de destination, d'un certificat sanitaire signé par un vétérinaire officiel et conforme au modèle, selon le cas, figurant à l'annexe E de la directive 91/68/CEE susvisée. Ce certificat doit être établi le jour de l'inspection prévue à l'article 3, en français et dans au moins une des langue",
+ "reason": "cites directive 91/68/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mmvbzde",
+ "proof_ids": []
+}

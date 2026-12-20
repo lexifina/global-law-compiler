@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bbdc60fd00ef2567cef11ed18bee",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive 2011/65/EU (RoHS)",
+ "act_title": "A renewal application is made at least 18 months before the exemption expires (Romanian; English \"no later than 18 month",
+ "provision": "Art. 5(5)",
+ "quoted_words": "RO: se depune cu cel puțin 18 de luni înainte de expirarea derogării || IT: La domanda di rinnovo di un’esenzione è presentata al massimo diciotto mesi prima della scadenza dell’esenzione",
+ "reason": "A renewal application is made at least 18 months before the exemption expires (Romanian; English \"no later than 18 months before\") but \"al massimo diciotto mesi prima\" in Italian (at most 18 months before).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32011L0065 | https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32011L0065",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "ro, it",
+ "provision_key": "",
+ "proof_ids": []
+}

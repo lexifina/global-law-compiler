@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6f352fb259777507f9480bad232",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/rgd/1974/1974-03-04-n1",
+ "act_title": "Règlement grand-ducal du 4 mars 1974 concernant certaines substances toxiques.",
+ "provision": "acts/rgd/1974/1974-03-04-n1#art:4",
+ "quoted_words": "4.Fenproporexum (alpha-méthyl phénéthylamino)-3 proprionitrile)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1974/03/04/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hwz2yfd",
+ "proof_ids": []
+}

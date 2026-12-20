@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54ec2c12c489544809ef09a4aa48",
+ "country": "jo",
+ "kind": "Punctuation",
+ "act": "القوانين/1968/26-قانون-الاثار-القديمة",
+ "act_title": "قانون الاثار القديمة",
+ "provision": "القوانين/1968/26-قانون-الاثار-القديمة#art:21",
+ "quoted_words": "3- الفا دينار لموقع يوناني روماني تاريخه من (330 ق م - 350 ق م.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://www.lob.gov.jo/ui/laws/general_law.jsp?no=26&year=1968&mod=0",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01cz9yp50",
+ "proof_ids": []
+}

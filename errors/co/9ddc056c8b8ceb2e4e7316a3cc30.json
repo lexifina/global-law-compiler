@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ddc056c8b8ceb2e4e7316a3cc30",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/code/2000/co-codigo-penal-colombia-01d076",
+ "act_title": "Código Penal (Ley 599 de 24 de Julio de 2000 y modificaciones)",
+ "provision": "acts/code/2000/co-codigo-penal-colombia-01d076#art:330",
+ "quoted_words": "poblaciones, incurrirá en prisión de dos (2) a seis (6) años y multa de trescientos (100) a diez mil",
+ "reason": "'trescientos (100)': the words say 300, the figures 100",
+ "official_url": "https://www.vertic.org/media/National%20Legislation/Colombia/CO_Codigo_Penal_Colombia.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d1w4y1a",
+ "proof_ids": []
+}

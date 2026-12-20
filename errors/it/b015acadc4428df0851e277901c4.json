@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b015acadc4428df0851e277901c4",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1993/412",
+ "act_title": "l'esercizio e la manutenzione degli impianti termici degli edifici ai fini del contenimento dei consumi di energia, in attuazione dell'art. 4, comma 4, della legge 9 gennaio 1991, n. 10.",
+ "provision": "normativa/dpr/1993/412#art:5",
+ "quoted_words": "norma tecnica UNI 8065, relativa ai sistemi di trattamento dell'acqua, e' prescritta, nei limiti e con le specifiche indicate nella norma stessa, per gli gli impianti termici di nuova installazione con potenza complessiva superiore o uguale a 350 kW.\n\n7.\n\nNegli impianti termici di nuova installazion",
+ "reason": "'gli gli': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cby7675",
+ "proof_ids": []
+}

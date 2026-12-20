@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69b9c6eab5fad366ace407de8616",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1965/1683",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Adria (Rovigo).",
+ "provision": "normativa/dpr/1965/1683#sig",
+ "quoted_words": "Il presente decreto, munito del sigillo dello Stato, sara' inserto nella Raccolta ufficiale delle leggi leggi e dei decreti della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.",
+ "reason": "'leggi leggi': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ca79cf9",
+ "proof_ids": []
+}

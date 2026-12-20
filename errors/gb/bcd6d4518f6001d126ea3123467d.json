@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "bcd6d4518f6001d126ea3123467d",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/nisr/2015/291",
+ "act_title": "The Road Races (POC NI Oils Stages Rally) Order (Northern Ireland) 2015",
+ "provision": "acts/nisr/2015/291#sch:1",
+ "quoted_words": "SPECIAL STAGES 1 & 4 — 'Golden Hollow' — Friday 25th July 2015 from 10:21 to 18:01",
+ "reason": "'Friday 25th July 2015': 2015-07-25 is not a Friday",
+ "official_url": "https://www.legislation.gov.uk/nisr/2015/291",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00nzq2ea1",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e6a65474e7d91354",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

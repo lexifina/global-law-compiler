@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fd922f0ce0aab153fabdf5cb2850af88",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/29032_PLU_20231214",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Clohars-Fouesnant",
+ "provision": "acts/reglement/2023/29032_PLU_20231214#doc:2/chap:i~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_29032/6ced6ea4cbe47bdf91d400e59968fad1/29032_reglement_20231214.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v59c37",
+ "proof_ids": []
+}

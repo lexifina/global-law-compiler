@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa4bd1218fc80b93d52169f2e37e",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/justice/2018/2018015631",
+ "act_title": "16 décembre 2018. - Arrêté royal portant exécution de l'article 1409, § 2, du Code judiciaire",
+ "provision": "arrete/justice/2018/2018015631#art:1",
+ "quoted_words": "= 1127,595009 EUR 2. (29.000 : 40,3399) x 175,26/104,03 = 1211,120559 EUR 3. (32.000 : 40,3399) x 175,26/104,03 = 1336,408968 EUR 4. 35.000 : 40,3399) x 175,26/104,03 = 1461,697208 EUR",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2018015631.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0054gvk2d",
+ "proof_ids": []
+}

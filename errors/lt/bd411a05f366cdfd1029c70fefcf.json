@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "bd411a05f366cdfd1029c70fefcf",
+ "country": "lt",
+ "kind": "List numbering",
+ "act": "istatymai/viesuju-istaigu-istatymas-i-1428",
+ "act_title": "Viešųjų įstaigų įstatymas",
+ "provision": "istatymai/viesuju-istaigu-istatymas-i-1428#art:25",
+ "quoted_words": "9. Jeigu viešoji įstaiga reorganizuojama, ji turi parengti reorganizavimo pabaigos finansinę ataskaitą pagal paskutinės savo veiklos dienos iki reorganizavimo pabaigos dienos duomenis. Šios ataskaitos turinys detalizuojamas Lietuvos finansinės atskaitomybės standarte.",
+ "reason": "two subdivisions of one list are designated (9)",
+ "official_url": "https://github.com/Yiin/lt-teises-aktai/blob/da8c7b52810dcace701cc51e8734509c04d71630/istatymai/TAR.1E52802BE548.md",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hmc1y60",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_5f729e490705d5f6",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

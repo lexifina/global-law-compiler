@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:35c1c06068ca8d5218fb06d86f417bd5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/27092_PLU_20211108",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bosguerard-De-Marcouville",
+ "provision": "acts/reglement/2021/27092_PLU_20211108#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_27092/13a517da393518ef2ffacd5d710fba74/27092_reglement_20211108.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvhft45",
+ "proof_ids": []
+}

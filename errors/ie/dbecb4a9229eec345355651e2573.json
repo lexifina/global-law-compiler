@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbecb4a9229eec345355651e2573",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1996/10-waste-management-act-1996",
+ "act_title": "Waste Management Act 1996",
+ "provision": "acts/1996/10-waste-management-act-1996#sec:2",
+ "quoted_words": "Council Directive 91/157/EEC of 18 March, 1991 on batteries and accumulators containing dangerous substances",
+ "reason": "cites Directive 91/157/EEC, which is repealed since 2008-09-25 (replaced by CELEX 32006L0066)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1996/act/10/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vteea5a",
+ "proof_ids": []
+}

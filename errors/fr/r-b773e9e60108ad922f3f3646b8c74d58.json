@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b773e9e60108ad922f3f3646b8c74d58",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/26124_PLU_20260130",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Étoile-sur-Rhône",
+ "provision": "acts/reglement/2026/26124_PLU_20260130#doc:3/art:5~2",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26124/d982e446a65cd45e3062e1fef3cee641/26124_reglement_20260130.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxg9q5d",
+ "proof_ids": []
+}

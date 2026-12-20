@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c4d13b98d2c9705f99f852334948",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2003/2003-338-chargeant-monsieur-gregoire-laourou-ministre-des",
+ "act_title": "Décret n° 2003-338 du 29 août 2003 Chargeant Monsieur Grégoire LAOUROU, Ministre des Finances et de I'Economie de I'intérim de Madame Léa D, AH0UGBENOU - HOUNKPE, Ministre de I'Enseignement Technique et de la Formation Professionnelle",
+ "provision": "decrets/2003/2003-338-chargeant-monsieur-gregoire-laourou-ministre-des#pre",
+ "quoted_words": "DE L'ETAT, CHEF DU GOUVERNEMENT, VU le Décret N\" 2003-209 du 12 juin 2003 portant composition du Gouvemement ; DECRETE A i.c-l.e 1u : Pour compter du samedi 31 août 2003, Monsieur Grégoire LAOUROU, Ministre des Finances et de l'Economie est chargé de l'intérim du Ministre de I'Enseignement Technique",
+ "reason": "'samedi 31 août 2003': 2003-08-31 is not a samedi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2003-338/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005rjr3aa",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3542a2d9e06c5315",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

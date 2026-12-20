@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1807cf00be599a0899be5e7441c95d73",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/67261_PLU_20250505",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lauterbourg",
+ "provision": "acts/reglement/2025/67261_PLU_20250505#text",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_67261/8ae18694b57b473bb4461d1d66380731/67261_reglement_20250505.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyp75c2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5bc6f7cde94a8f44f8d203cadf5",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-6607",
+ "act_title": "Real Decreto 284/2019, de 22 de abril, por el que se establecen las disposiciones de aplicación de la reglamentación de la Unión Europea en el sector del lúpulo, y se aprueban las bases reguladoras para la concesión de ayudas estatales de minimis destinadas a dicho sector.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-6607#art:3-10",
+ "quoted_words": "s en el caso de que el titular de la explotación reúna los requisitos para ser calificado como agricultor joven, conforme lo define el artículo 9 del Reglamento (CE) n.º 1307/2013 del Parlamente Europeo y el Consejo, de 17 de diciembre de 2013, y esté en sus primeros años de actividad.\n\n3. Las ayuda",
+ "reason": "cites Reglamento (CE) n.º 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6607",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htyhn0e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b410dd5e3b1e6507c9f947bc34b3",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2016/38296",
+ "act_title": "Beleidsregel ontheffing gerelateerde voertuigdocumenten 2016",
+ "provision": "zbo/2016/38296#art:15",
+ "quoted_words": "7,00 m bedraagt, moet zijn voorzien van zijn voorzien van gedwongen besturing dan wel zelfsturende besturing achterassen volgens ECE reglement R79 of richtlijn 70/311/EEG.\n2. Bij een getrokken kermis- of circusvoertuig waarbij niet wordt voldaan aan artikel 5.12.6, zesde lid van de Regeling voertuig",
+ "reason": "cites richtlijn 70/311/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0038343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw52za8",
+ "proof_ids": []
+}

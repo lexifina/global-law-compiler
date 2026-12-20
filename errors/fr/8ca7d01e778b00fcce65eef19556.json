@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ca7d01e778b00fcce65eef19556",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1995/decret-95-487",
+ "act_title": "Décret n°95-487 du 28 avril 1995 pris pour l'application, s'agissant d'organismes animaux génétiquement modifiés, du titre III de la loi n° 92-654 du 13 juillet 1992 relative au contrôle de l'utilisation et de la dissémination volontaire d'organismes génétiquement modifiés et modifiant la loi n° 76-663 du 19 juillet 1976 relative aux installations classées pour la protection de l'environnement",
+ "provision": "textes/decret/1995/decret-95-487#art:2",
+ "quoted_words": "L'autorité administrative compétente, mentionnée par le décret n° 2007-358 du 19 mars 2007 relatif à la dissémination volontaire à toute autre fin que la mise sur le marché de produits composés en tout ou partie d'organismes génétiquement m",
+ "reason": "cites textes/decret/2007/decret-2007-358, which is repealed since 2019-03-01",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n5vky0b",
+ "proof_ids": []
+}

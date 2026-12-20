@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:99d9d635c0a86895f3fc86b461e0da48",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2005/2005-12-29-p5297",
+ "act_title": "Acuerdo por el que se aprueba el Dictamen relativo a la Cuenta Pública del Municipio de Querétaro, Qro., correspondiente al periodo comprendido del 1 de enero al 30 de junio de 2004.",
+ "provision": "acts/acuerdo/2005/2005-12-29-p5297#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2005/20051275-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:029a2rc8c",
+ "proof_ids": []
+}

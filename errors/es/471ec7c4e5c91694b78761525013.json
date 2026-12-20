@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "471ec7c4e5c91694b78761525013",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/2000/002",
+ "act_title": "Ley 2/2000, de 28 de junio, del Juego de la Comunidad Autónoma de Aragón.",
+ "provision": "ley/2000/002#art:28",
+ "quoted_words": "c) Las acciones representativas del capital social deberán ser nominativas, de una cuantía mínima de diez mil pesetas y con los demás requisitos que reglamentariamente se establezcan.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2023-04-11",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-14238",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0mj70d",
+ "proof_ids": []
+}

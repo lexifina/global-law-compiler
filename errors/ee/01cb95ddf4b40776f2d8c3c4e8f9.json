@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01cb95ddf4b40776f2d8c3c4e8f9",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2007/105072023055",
+ "act_title": "Kastna maastikukaitseala kaitse alla võtmine ja kaitse-eeskiri",
+ "provision": "acts/maarus/2007/105072023055#par:1",
+ "quoted_words": "4) liiki, keda nõukogu direktiiv 79/409/EMÜ loodusliku linnustiku kaitse kohta nimetab II lisas. See liik on kiivitaja (Vanellus vanellus);",
+ "reason": "cites direktiiv 79/409/EMÜ, which is repealed since 2010-02-14 (replaced by CELEX 32009L0147)",
+ "official_url": "https://www.riigiteataja.ee/akt/105072023055",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00gp4j414",
+ "proof_ids": []
+}

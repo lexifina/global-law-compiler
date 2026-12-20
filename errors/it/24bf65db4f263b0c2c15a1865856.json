@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "24bf65db4f263b0c2c15a1865856",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/2000/396",
+ "act_title": "Entrata in vigore del decreto: 30-3-2001.L'atto è integrato con le correzioni apportate dall'avviso di rettifica pubblicato in G.U. 20/02/2001, n. 42 durante il periodo di \"vacatio legis\". È possibile visualizzare la versione originaria accedendo al pdf della relativa Gazzetta Ufficiale di pubblicazione.",
+ "provision": "normativa/dpr/2000/396#art:109",
+ "quoted_words": "4) le dichiarazioni di rinuncia alla cittadinanza italiana, prevedute nell'art. 7 della legge 31 giugno 1912, n. 555;",
+ "reason": "'31 giugno 1912': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ch3k64e",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1912_6_31",
+  "pf-8b831bd403dd#cal_6d65f683b1a2bd92",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

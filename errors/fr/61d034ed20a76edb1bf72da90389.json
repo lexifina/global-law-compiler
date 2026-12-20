@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61d034ed20a76edb1bf72da90389",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:322-6-1",
+ "quoted_words": "4. Toute substance nouvelle est soumise aux exigences de la directive 92/32/CEE (7e modification de la directive 67/548/CEE).",
+ "reason": "cites directive 92/32/CEE, which is repealed since 2015-05-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njnfx2c",
+ "proof_ids": []
+}

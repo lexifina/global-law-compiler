@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1d34539241d1c15674bc54c76e8b6be4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/05151_PLU_20240607",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Martin-de-Queyrières",
+ "provision": "acts/reglement/2024/05151_PLU_20240607#text",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_05151/3d9c06d991e3ad86d2bf9c760b6f135e/05151_reglement_20240607.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k22m752",
+ "proof_ids": []
+}

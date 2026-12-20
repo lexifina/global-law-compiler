@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "63c421b66e85ea9e72ad7605fdf6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2002/12/arrete-2002-11-27-416523",
+ "act_title": "Arrêté du 27 novembre 2002 autorisant au titre de l'année 2003 l'ouverture d'un concours pour le recrutement d'élèves ingénieurs des travaux publics de l'Etat (service de l'équipement) (femmes et hommes) et fixant la date des épreuves",
+ "provision": "2002/12/arrete-2002-11-27-416523#text",
+ "quoted_words": "- confié aux services postaux en temps utile pour que l'enveloppe soit oblitérée au plus tard le mardi 7 juillet 2003, à minuit (le cachet de la poste faisant foi), date de clôture des inscriptions.",
+ "reason": "'mardi 7 juillet 2003': 2003-07-07 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00net8d9e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8f0950b6c795cc80",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

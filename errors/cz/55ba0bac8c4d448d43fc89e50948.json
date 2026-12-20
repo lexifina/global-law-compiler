@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55ba0bac8c4d448d43fc89e50948",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2006/187",
+ "act_title": "Zákon o nemocenském pojištění",
+ "provision": "sb/2006/187#par:119",
+ "quoted_words": "(5) Pokud Komise Evropských společenství zjistila postupem podle čl. 31 odst. 2 směrnice Evropského parlamentu a Rady 95/46/ES, že členský stát Evropské unie nebo jiný stát nezajišťuje odpovídající úroveň ochrany osobních údajů, údaje požadované orgány tohoto státu se neposkytnou<sup>62</sup>).",
+ "reason": "cites směrnice Evropského parlamentu a Rady 95/46/ES, which is repealed since 2018-05-24 (replaced by CELEX 32016R0679)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2006/187",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dx796cf",
+ "proof_ids": []
+}

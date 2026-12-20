@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78cec3cc022ae1394b415654b020",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2014/40-0ad3c8b5fc9cc8",
+ "act_title": "Regolamento edilizio",
+ "provision": "acts/regolamento/2014/40-0ad3c8b5fc9cc8#art:76",
+ "quoted_words": "mt.0,30 zero virgola trenta) sulla quota 0,00 riferita al piano di campagna e comunque non inferiore",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.pgtonline.it/fastmap/get_regolamento_edilizio.php?c=F968",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01by2hq7f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5780589c47cea328b19502e4c3bc",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d665-4",
+ "quoted_words": "t arrêté précise, pour chaque critère, les conditions à satisfaire pour que celui-ci soit considéré comme rempli, conformément aux annexes I et II du règlement délégué (UE) 2015/560 de la Commission du 15 décembre 2014 complétant le règlement (UE) n° 1308/2013 du Parlement européen et du Conseil en",
+ "reason": "cites règlement délégué (UE) 2015/560, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b7x1b",
+ "proof_ids": []
+}

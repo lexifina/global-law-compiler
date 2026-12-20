@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1decc348ba32a36d01356633dd8b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2003/84-BWBR0015032",
+ "act_title": "Warenwetregeling Vrijstelling vitamine D",
+ "provision": "ministeriele-regeling/2003/84-BWBR0015032#art:1",
+ "quoted_words": "In deze regeling wordt verstaan onder gele vetsmeersels: margarines, halvarines en overige producten als bedoeld in de bijlage, onder B en C, van verordening (EG) nr. 2991/94 van de Raad van de Europese Unie van 5 december 1994 tot vaststelling van normen voor smeerbare vetproducten (PbEG L 316).",
+ "reason": "cites verordening (EG) nr. 2991/94, which is repealed since 2008-06-30 (replaced by CELEX 32007R1234)",
+ "official_url": "https://wetten.overheid.nl/BWBR0015032",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsa50fe",
+ "proof_ids": []
+}

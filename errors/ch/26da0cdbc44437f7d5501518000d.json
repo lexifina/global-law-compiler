@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26da0cdbc44437f7d5501518000d",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "311-1-bildungsgesetz-big",
+ "act_title": "Gesetz über das Bildungswesen",
+ "provision": "311-1-bildungsgesetz-big#art:38",
+ "quoted_words": "5. die Paragrafen 14, 20 und 26 der Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über die kantonale Mittelschule (Mittelschulverordnung.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://gesetze.nw.ch/app/de/texts_of_law/311.1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b5j7n4e",
+ "proof_ids": []
+}

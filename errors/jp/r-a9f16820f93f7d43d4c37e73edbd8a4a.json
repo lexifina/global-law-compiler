@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a9f16820f93f7d43d4c37e73edbd8a4a",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2002/law-2002-c2607-362042-73825592",
+ "act_title": "阿南市農機具倉庫条例",
+ "provision": "acts/ordinance/2002/law-2002-c2607-362042-73825592#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-362042-73825592&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d4pn55e",
+ "proof_ids": []
+}

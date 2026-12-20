@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "87005d81ba844a423f3a9db282b6",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2009/supplement-stcrt-106-BWBR0025958",
+ "act_title": "Binnenvaartregeling",
+ "provision": "ministeriele-regeling/2009/supplement-stcrt-106-BWBR0025958#art:12-1",
+ "quoted_words": "1. Op binnenschepen die niet onder het toepassingsbereik van richtlijn nr. 82/714/EEG van de Raad van de Europese Gemeenschappen van 4 oktober 1982 tot het vaststellen van de technische voorschriften voor binnenschepen (PbEG L 301) vielen, maar wel onder het toepassingsbereik van de richtlijn vallen",
+ "reason": "cites richtlijn nr. 82/714/EEG, which is repealed since 2008-12-29 (replaced by CELEX 32006L0087)",
+ "official_url": "https://wetten.overheid.nl/BWBR0025958",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nt6t8df",
+ "proof_ids": []
+}

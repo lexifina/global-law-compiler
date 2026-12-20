@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b957dbd47ee249bea59d84fd6ea5",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2022/BOE-A-2022-4972",
+ "act_title": "Real Decreto-ley 6/2022, de 29 de marzo, por el que se adoptan medidas urgentes en el marco del Plan Nacional de respuesta a las consecuencias económicas y sociales de la guerra en Ucrania.",
+ "provision": "estatal/real-decreto-ley/2022/BOE-A-2022-4972#disp-adicional:16",
+ "quoted_words": "y el Reto Demográfico», servicio 03 «Secretaria de Estado de Energía», programa 000X «Transferencia y libramientos internos», concepto 731 «A la CNMC para para actuaciones de almacenamiento subterráneo», con la correspondiente repercusión en el presupuesto de la Comisión Nacional de los Mercados y l",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4972",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvwbx50",
+ "proof_ids": []
+}

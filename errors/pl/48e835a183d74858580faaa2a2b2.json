@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48e835a183d74858580faaa2a2b2",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/uchwala/2009/1248",
+ "act_title": "Uchwała nr XXII/151/09 Rady Gminy Filipów z dnia 22 kwietnia 2009r. w sprawie ustalenia regulaminu wynagradzania nauczycieli.",
+ "provision": "acts/uchwala/2009/1248#art:73~2",
+ "quoted_words": "Traci moc uchwała uchwała XX/133/08 Rady Gminy Filipów z dnia 30 grudnia 2008 r.",
+ "reason": "'uchwała uchwała': the word is printed twice",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2009&book=111&position=1248",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01ra96pcf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be2890e2f4135aced0b75b8f89c3",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2010/arrete-2010-03-31-099180",
+ "act_title": "Arrêté du 31 mars 2010 portant création d'un traitement automatisé relatif au suivi des précurseurs de drogues",
+ "provision": "textes/arrete/2010/arrete-2010-03-31-099180#art:2",
+ "quoted_words": "― la liste des substances (dénomination, numéros CAS [∗] et codes NC [∗∗], pour lesquelles l'agrément est demandé ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kdgheb8",
+ "proof_ids": []
+}

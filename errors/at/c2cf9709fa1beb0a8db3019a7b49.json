@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2cf9709fa1beb0a8db3019a7b49",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- n) der in Art. 19 der Verordnung (EU) Nr. 517/2014 festgelegten Berichterstattungspflicht nicht vollständig nachkommt, die Prüfberichte nicht vorschriftsgemäß aufbewahrt oder nicht der Behörde auf Verlangen vorlegt,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

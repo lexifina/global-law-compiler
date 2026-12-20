@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6815a150c5b3c7d338b003528303",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/2020/2020-03-25-q453RG00000746",
+ "act_title": "西原村会計年度任用職員の給与に関する規則",
+ "provision": "acts/regulation/2020/2020-03-25-q453RG00000746#text",
+ "quoted_words": "4月1日から翌日の3月31日",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://www.vill.nishihara.kumamoto.jp/reiki/reiki_honbun/q453RG00000746.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dpkxd24",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15263cb8ce7d71353ef2f809343b",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo-civil",
+ "act_title": "CODIGO CIVIL PARA EL ESTADO DE COLIMA",
+ "provision": "codigo-civil#art:647",
+ "quoted_words": "ART. 647.- El mayor de edad dispone libremente de su persona y de de (sic) sus bienes.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=wWetTvXw5nNEwayrR24Hh5sBnEhuMHsM4uv557MebtBCchKhqrnLV8CNV0q3uzku",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01krn4k65",
+ "proof_ids": []
+}

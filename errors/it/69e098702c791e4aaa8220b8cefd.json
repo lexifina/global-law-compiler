@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69e098702c791e4aaa8220b8cefd",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1950/866",
+ "act_title": "Modificazioni allo statuto dell'Istituto nazionale di credito edilizio con sede in Roma.",
+ "provision": "normativa/dpr/1950/866#art:26",
+ "quoted_words": "In seconda convocazione, che non puo' aver luogo nello nello stesso giorno fissato per la prima, l'assemblea ordinaria e' valida qualunque sia la parte di capitale rappresentata; quella straordinaria e' valida soltanto se delibera con il voto favorevole di tanti soci che rappresentino piu' del terzo",
+ "reason": "'nello nello': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chh2849",
+ "proof_ids": []
+}

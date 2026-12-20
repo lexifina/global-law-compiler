@@ -1,0 +1,94 @@
+{
+ "case": "split",
+ "what": "Article 3 is split into articles 3a and 3b. Both parts get new provision keys; the key of article 3 ends with a tombstone and is never given out again.",
+ "generation": "g1",
+ "mint": [
+  [
+   "work",
+   "w"
+  ],
+  [
+   "expression",
+   "v1"
+  ],
+  [
+   "expression",
+   "v2"
+  ]
+ ],
+ "steps": [
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "tree-g1",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two",
+     "2"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ]
+  },
+  {
+   "op": "event",
+   "work": "w",
+   "from_version": "v1",
+   "version": "v2",
+   "relation": "split",
+   "before": [
+    "art:3"
+   ],
+   "after": [
+    "art:3a",
+    "art:3b"
+   ],
+   "on": "2021-07-01",
+   "basis": "reader_confirmed",
+   "evidence": {
+    "review": "fixture"
+   }
+  },
+  {
+   "op": "build",
+   "generation": "g2",
+   "tree": "tree-g2",
+   "work": "w",
+   "version": "v2",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two",
+     "2"
+    ],
+    [
+     "art:3a",
+     "thr",
+     "3a"
+    ],
+    [
+     "art:3b",
+     "ee",
+     "3b"
+    ]
+   ],
+   "from_version": "v1"
+  }
+ ]
+}

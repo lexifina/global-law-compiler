@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0c94ae746402ec42c83b01a54fa7e889",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/C2025A00022",
+ "act_title": "Transport Security Amendment (Security of Australia’s Transport Sector) Act 2025",
+ "provision": "acts/C2025A00022#sch:3~8",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2025A00022',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0034qf7fe",
+ "proof_ids": []
+}

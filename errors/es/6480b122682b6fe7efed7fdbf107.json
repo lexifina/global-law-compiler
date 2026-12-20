@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6480b122682b6fe7efed7fdbf107",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-6083",
+ "act_title": "Real Decreto 159/2023, de 7 de marzo, por el que se establecen disposiciones para la aplicación en España de la normativa de la Unión Europea sobre controles oficiales en materia de bienestar animal, y se modifican varios reales decretos.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-6083#disp-final:2",
+ "quoted_words": "una cantidad de animales superior al equivalente de 5 UGM, calculadas de acuerdo con lo establecido en el Real Decreto 1048/2022 de 27 de diciembre, sobre sobre la aplicación, a partir de 2023, de las intervenciones en forma de pagos directos y el establecimiento de requisitos comunes en el marco d",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-6083",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw57vfb",
+ "proof_ids": []
+}

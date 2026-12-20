@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0e78c2a933042cf05e95711c6cc6a5e8",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2009/BOE-A-2009-17493",
+ "act_title": "Ley 13/2009, de 3 de noviembre, de reforma de la legislación procesal para la implantación de la nueva Oficina judicial.",
+ "provision": "estatal/ley/2009/BOE-A-2009-17493#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17493",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrfjrab",
+ "proof_ids": []
+}

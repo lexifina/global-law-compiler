@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a22bea3d355f3d9ba54b73f7230",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2014/ured6715",
+ "act_title": "Uredba o izvajanju Uredbe 347/2013/EU o smernicah za vseevropsko energetsko infrastrukturo",
+ "provision": "acts/uredba/2014/ured6715#art:3",
+ "quoted_words": "Pravna oseba, ki predlaga projekt v skladu z določili Uredbe 347/2013/EU (v nadaljnjem besedilu: predlagatelj projekta), vzpostavi in redno posodablja spletno stran, na kateri objavi ustrezne informacije o projektu skupnega interesa. To spletno mesto je povezano s spletnim mestom Evropske komisije i",
+ "reason": "cites Uredbe 347/2013/EU, which is repealed since 2025-02-04 (replaced by CELEX 32022R0869, 32024R1789)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED6715",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021k8gmb7",
+ "proof_ids": []
+}

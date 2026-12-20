@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36a1400a27ac3f2cc646586e0ea4",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/1980/arrete-1980-06-25-303557",
+ "act_title": "Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP).",
+ "provision": "textes/arrete/1980/arrete-1980-06-25-303557#art:m29",
+ "quoted_words": "FR ROW 1: l'effectif du public reçu est inférieur à 4 000 personnes || FR ROW 2: l'effectif reçu est supérieur à 4 000 personnes",
+ "reason": "Gap at 4000: rows: 1 = agents designated by the operator; 2 = surveillance by fire safety agents under MS 46",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

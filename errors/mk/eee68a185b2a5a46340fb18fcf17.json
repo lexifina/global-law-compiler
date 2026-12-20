@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eee68a185b2a5a46340fb18fcf17",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2024/sv066-66390",
+ "act_title": "Закон за финансиски инструменти",
+ "provision": "zakon/2024/sv066-66390#art:177",
+ "quoted_words": "5) дава согласност на стратегиите и постапките за проценка на износот на сопствените сопствените средства на пазарниот оператор;",
+ "reason": "'сопствените сопствените': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=66390",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k3et02f",
+ "proof_ids": []
+}

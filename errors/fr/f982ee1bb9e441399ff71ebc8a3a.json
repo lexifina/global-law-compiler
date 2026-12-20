@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f982ee1bb9e441399ff71ebc8a3a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/12/arrete-2022-12-16-772614",
+ "act_title": "Arrêté du 16 décembre 2022 portant ouverture du concours pour l'accès au cycle d'études préparatoires aux concours internes et aux troisième concours d'accès au cycle de formation des élèves directeurs d'hôpital et au cycle de formation des élèves directeurs d'établissement sanitaire, social et médico-social",
+ "provision": "2022/12/arrete-2022-12-16-772614#text",
+ "quoted_words": "La période des inscriptions est fixée du lundi 9 janvier au vendredi 3 février 2022.",
+ "reason": "'vendredi 3 février 2022': 2022-02-03 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mabdh71",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_3fba1c80a120f8d2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

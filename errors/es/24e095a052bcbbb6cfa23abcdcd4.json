@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24e095a052bcbbb6cfa23abcdcd4",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-2001-012",
+ "act_title": "Ley 12/2001, de 20 de diciembre, de Tasas y Precios Públicos de la Comunidad de Castilla y León.",
+ "provision": "ley-2001-012#art:36",
+ "quoted_words": "a) Autorización de pruebas deportivas: 2.580 pesetas (15,51).",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2024-05-15",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-976",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4f2t40",
+ "proof_ids": []
+}

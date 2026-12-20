@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5321c5de1ed196bda7bb53bbea70",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-06-28-416872",
+ "act_title": "Arrêté du 28 juin 2010 établissant les normes minimales relatives à la protection des poulets destinés à la production de viande",
+ "provision": "textes/arrete/2010/arrete-2010-06-28-416872#art:1",
+ "quoted_words": "e) Aux poulets d'élevage biologique conformément au règlement (CEE) n° 2092/91 susvisé ;",
+ "reason": "cites règlement (CEE) n° 2092/91, which is repealed since 2008-12-31 (replaced by CELEX 32007R0834)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9s1g65",
+ "proof_ids": []
+}

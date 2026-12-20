@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "007a887180c4fe226bae126325aa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-12-30-024287",
+ "act_title": "Arrêté du 30 décembre 2004 relatif aux modalités de délivrance de l'autorisation d'exportation temporaire ou définitive de biens culturels et de l'autorisation d'exportation temporaire de trésors nationaux.",
+ "provision": "textes/arrete/2004/arrete-2004-12-30-024287#art:1",
+ "quoted_words": "'un formulaire en trois exemplaires dénommé \"Communauté européenne - biens culturels\" portant le numéro de CERFA 11033*03 conforme au modèle prévu au règlement (CEE) n° 3911/92 modifié susvisé dénommé \"règlement de base\" et mis en place par le règlement (CEE) n° 752/93 modifié susvisé dénommé \"règle",
+ "reason": "cites règlement (CEE) n° 3911/92, which is repealed since 2009-03-02 (replaced by CELEX 32009R0116)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ne4tr44",
+ "proof_ids": []
+}

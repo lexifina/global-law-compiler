@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c7847e8d5f2a7d6b99ef98cd43dd0a42",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto-legislativo/2026/2",
+ "act_title": "DECRETO LEGISLATIVO Nº 002/2026 - Ementa: Dispõe sobre a aprovação das Contas de Governo do",
+ "provision": "acts/decreto-legislativo/2026/2#art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/3301306/2026-04-09/27d41e58e750a1c17dcda1254eff47c2151cc179.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006r8et41",
+ "proof_ids": []
+}

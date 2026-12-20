@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "00593594ae700ee51e4d7a5b324c",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1959/1204",
+ "act_title": "Revoca della dichiarazione di endemia malarica per l'intero territorio del comune di Venezia.",
+ "provision": "normativa/dpr/1959/1204#art:1",
+ "quoted_words": "aio 1903 n. 31, per i gia' comuni di Burano e Murano; 14 giugno 1903, n. 255, per i gia' comuni di Mestre e di Favaro Veneto; 1 agosto 1904, n. 477 e 31 settembre 1924, n. 1721, per la parte di territorio del comune di Mira da questo ceduto al comune di Venezia, e 1 giugno 1905, n. 315, per il gia'",
+ "reason": "'31 settembre 1924': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjd5588",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1924_9_31",
+  "pf-8b831bd403dd#cal_5a0f011f8bbe7ba9",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

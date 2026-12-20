@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:14c1caf4a15b7729262103787366cc94",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1988/law-1988-rrs-c-c-50-2-reg-3-f7c64f00",
+ "act_title": "The Coal Disposition Regulations, 1988",
+ "provision": "acts/regulation/1988/law-1988-rrs-c-c-50-2-reg-3-f7c64f00#text",
+ "quoted_words": "or or",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahsdmc6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1bd547c6d9ddc98e8e59beea1b19",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2023/39-100",
+ "act_title": "Правилник о техничким условима подсистема инфраструктура",
+ "provision": "pravilnik/2023/39-100#art:122",
+ "quoted_words": "Непокретни објекти на перону до висине 3,05 m изнад ГИШ, су најмање 3 m удаљени од од осе колосека.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/58db3ce5-66a7-4f5a-8f7a-cd1d7870b575",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020mdtcee",
+ "proof_ids": []
+}

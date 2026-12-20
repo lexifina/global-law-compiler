@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:503b57445fad3803f183ced9c64e8554",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/provvedimento/2026/10257257",
+ "act_title": "Provvedimento del 17 aprile 2026 [10257257]",
+ "provision": "acts/provvedimento/2026/10257257#text",
+ "quoted_words": "della della",
+ "reason": "same token",
+ "official_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10257257",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cqyk8fd",
+ "proof_ids": []
+}

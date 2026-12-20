@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:93c5acb77b8f678a01a0c5e8ffe7cdee",
+ "country": "no",
+ "kind": "Numbers and dates",
+ "act": "acts/forskrift/1981/ncc-5540",
+ "act_title": "Forskrift om vern for Skaupsjøen/Hardangerjøkulen landskapsvernområde - Eidfjord og Ulvik kommunar, Hordaland, Hol, Nore og Uvdal kommunar, Buskerud",
+ "provision": "acts/forskrift/1981/ncc-5540#text",
+ "quoted_words": "31 april 2002",
+ "reason": "invalid date",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htsdx37",
+ "proof_ids": []
+}

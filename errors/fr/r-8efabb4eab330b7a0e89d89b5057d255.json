@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8efabb4eab330b7a0e89d89b5057d255",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/64483_PLU_20251206",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Jean-de-Luz",
+ "provision": "acts/reglement/2025/64483_PLU_20251206#art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_64483/5e87303cf7e7488d9a4213c1a3792470/64483_reglement_20250927.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1w7839",
+ "proof_ids": []
+}

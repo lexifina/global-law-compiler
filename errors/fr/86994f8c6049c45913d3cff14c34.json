@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86994f8c6049c45913d3cff14c34",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:10",
+ "quoted_words": "Les investissements immatériels, accordés au titre de l'article 4 (mesure a) du règlement (CE) n° 1257/1999 précité, sont limités à 12 % du volume des investissements matériels auxquels ils se rapportent.",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h1w58",
+ "proof_ids": []
+}

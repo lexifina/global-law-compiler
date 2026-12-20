@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8cfdd100b21ba1ddced66c788bd7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/12/arrete-2012-12-11-769816",
+ "act_title": "Arrêté du 11 décembre 2012 autorisant au titre de l'année 2013 l'ouverture d'un examen professionnel pour l'accès au grade d'attaché d'administration au sein des ministères économique et financier",
+ "provision": "2012/12/arrete-2012-12-11-769816#text",
+ "quoted_words": "Cette disposition s'applique également aux dossiers de RAEP parvenant au secteur des concours dans une enveloppe portant un cachet de la poste postérieur au mardi 16 avril 2012 ou parvenant après cette date dans une enveloppe ne comportant aucun cachet de la poste.",
+ "reason": "'mardi 16 avril 2012': 2012-04-16 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mgnehc0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_24c470a0fe4e213d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

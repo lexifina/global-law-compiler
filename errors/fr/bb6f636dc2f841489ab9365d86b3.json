@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb6f636dc2f841489ab9365d86b3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:2",
+ "quoted_words": "1. Les aides attribuées au titre de l'article 22 du chapitre VI du règlement (CE) n° 1257/1999 susvisé (mesure f) sont versées annuellement. Leur montant est arrêté pour chaque action, en respectant le plafond figurant dans la synthèse régionale agroenvironnementale. Ce montant est fondé sur le nive",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h2650",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6e52e9ba19bffd716d3dda1069f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2004/3",
+ "act_title": "Disposizioni in materia di programmazione negoziata con valenza territoriale.",
+ "provision": "acts/legge-regionale/2004/3#art:2",
+ "quoted_words": "1. Nel caso in cui l'accordo di programma, promosso dalla Regione ai sensi dell'Art. 6 della legge regionale 14 marzo 2003, n. 2 (Programmazione negoziata regionale, comporti variante agli strumenti urbanistici vigenti o adottati, la verifica di compatibilita' del progetto di variante urbanistica, p",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/05/22/004R0125/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bjay4fc",
+ "proof_ids": []
+}

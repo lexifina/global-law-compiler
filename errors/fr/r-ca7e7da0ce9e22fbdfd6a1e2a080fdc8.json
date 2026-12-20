@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ca7e7da0ce9e22fbdfd6a1e2a080fdc8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/33109_PLU_20220525",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Castres-Gironde",
+ "provision": "acts/reglement/2022/33109_PLU_20220525#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33109/6908012ada08ea20082f156e0a8877a8/33109_reglement_20220525.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aaxbd25",
+ "proof_ids": []
+}

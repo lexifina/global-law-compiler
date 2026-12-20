@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:d4045e23ccfa237c74ee3b15821c269b",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1915/1915-03-29-n1",
+ "act_title": "Règlement communal du 29 mars 1915 concernant l'exportation de vivres hors du territoire de la commune - Roeser.",
+ "provision": "acts/rc/1915/1915-03-29-n1#pre",
+ "quoted_words": "Mardi, 30 avril 1915",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1915/03/29/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hsg425a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_d34c6c3e3bd1b025",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

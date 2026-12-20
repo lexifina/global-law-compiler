@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18765a0082e76da315c2facd9514",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-784-10-2023216000",
+ "act_title": "Gesetz vom 5. April 2023 über die elektronische Kommunikation (Kommunikationsgesetz; KomG)",
+ "provision": "lr-784-10-2023216000#art:3",
+ "quoted_words": "alteter Glasfaserkabel, sowie Komponenten von Netzen, die für die Versorgung mit Wasser für den menschlichen Gebrauch im Sinne von Art. 2 Ziff. 1 der Richtlinie 98/83/EG genutzt werden, sind keine physischen Infrastrukturen im Sinne dieser Richtlinie;\n\n- 54. \"Hochgeschwindigkeitsnetz für die elektro",
+ "reason": "cites Richtlinie 98/83/EG, which is repealed since 2023-01-12 (replaced by CELEX 32020L2184)",
+ "official_url": "https://www.gesetze.li/konso/2023216000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbzra6c",
+ "proof_ids": []
+}

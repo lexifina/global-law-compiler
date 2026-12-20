@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:63de0142614b8f2e7ef3727c090ea55f",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2010/reglamento-2010-mun001-038",
+ "act_title": "Reglamento Interior de la Policía Preventiva y Tránsito del Municipio de Ahome",
+ "provision": "acts/reglamento/2010/reglamento-2010-mun001-038#art:56",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://iip.congresosinaloa.gob.mx/docs/reg_mun/001/038.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05fkmfx5d",
+ "proof_ids": []
+}

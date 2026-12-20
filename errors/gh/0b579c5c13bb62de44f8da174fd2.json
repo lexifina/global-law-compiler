@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0b579c5c13bb62de44f8da174fd2",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2006/708-insolvency",
+ "act_title": "Insolvency Act, 2006 (Act 708)",
+ "provision": "acts/2006/708-insolvency#sec:71",
+ "quoted_words": "(5) Funeral expenses in excess of one million cedis shall rank as a Class D debt.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2006-04-18",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1870",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzha99",
+ "proof_ids": []
+}

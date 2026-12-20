@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d30b2ebe5f5454782ae4ac4ca41",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/regio-decreto/1931/773",
+ "act_title": "Approvazione del testo unico delle leggi di pubblica sicurezza.",
+ "provision": "normativa/regio-decreto/1931/773#testo:unic/delle-leggi:di/art:181",
+ "quoted_words": "L'assegnazione al confino di polizia non puo' essere ordinata quando, per lo stesso fatto fatto , sia stato iniziato procedimento penale e, se sia stata disposta l'assegnazione al confino, questa e' sospesa.",
+ "reason": "'fatto fatto': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjf1n88",
+ "proof_ids": []
+}

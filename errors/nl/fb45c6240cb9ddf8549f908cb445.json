@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb45c6240cb9ddf8549f908cb445",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2011/225",
+ "act_title": "Besluit toegankelijkheid van het openbaar vervoer",
+ "provision": "amvb/2011/225#art:10a",
+ "quoted_words": "diensten voor personenvervoer per trein: alle diensten voor treinreizigers als bedoeld in artikel 2, eerste lid, van Verordening (EG) nr. 1371/2007, met uitzondering van de in artikel 2, tweede lid, van die verordening bedoelde diensten;",
+ "reason": "cites Verordening (EG) nr. 1371/2007, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029974",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ntzmycf",
+ "proof_ids": []
+}

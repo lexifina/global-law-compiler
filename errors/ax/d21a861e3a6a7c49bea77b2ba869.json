@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d21a861e3a6a7c49bea77b2ba869",
+ "country": "ax",
+ "kind": "Punctuation",
+ "act": "landskapslagar/2024/2024-100-tillampning-av-13-och-14-kap-i-lagen-om",
+ "act_title": "",
+ "provision": "landskapslagar/2024/2024-100-tillampning-av-13-och-14-kap-i-lagen-om#par:1",
+ "quoted_words": "6:8) om arbetsmarknadspolitisk verksamhet tillämpas 13 och 14 kap. i lagen om ordnande av arbetskraftsservice (FFS 380/2023), arbetskraftsservicelagen) då i arbetskraftsservicelagen avsedda uppgifter behandlas och informationssystemtjänster används av myndigheten, om inte annat följer av denna lag.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "sv",
+ "provision_key": "p:00jm8pke2",
+ "proof_ids": []
+}

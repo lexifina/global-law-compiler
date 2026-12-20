@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0847a1b7db032433819ff2bc511e",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "710-111-ab-vk",
+ "act_title": "Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht",
+ "provision": "710-111-ab-vk#art:2",
+ "quoted_words": "y. sowie Neu- und Umbauten von Bädern (Art. 14 Abs. 1 AB über die Berufe und die Einrichtungen des Gesundheitswesens sowie die öffentlichen Bäder.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://gdb.ow.ch/app/de/texts_of_law/710.111",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b67evc8",
+ "proof_ids": []
+}

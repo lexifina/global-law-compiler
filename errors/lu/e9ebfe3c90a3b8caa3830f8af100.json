@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9ebfe3c90a3b8caa3830f8af100",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/1976/1976-02-27-n1",
+ "act_title": "Règlement grand-ducal du 27 février 1976 fixant les sanctions pénales applicables aux infractions à la réglementation des Communautés européennes:\\\\n1. dans le secteur des fruits et légumes, des plantes vivantes et des produits de la floriculture;\\\\n2. dans le secteur des oeufs, des oeufs à couver et des poussins de volailles de basse-cour.",
+ "provision": "acts/rgd/1976/1976-02-27-n1#art:2",
+ "quoted_words": "le règlement (CEE) n° 1619/68 du Conseil du 15 octobre 1968 concernant certaines normes de commercialisation applicables aux oeufs, modifié par le règlement (CEE) n° 1348/72 du Conseil du 27 juin 1972;",
+ "reason": "cites règlement (CEE) n° 1619/68, which is repealed since 1975-11-01 (replaced by CELEX 31975R2772)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1976/02/27/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hx0gp28",
+ "proof_ids": []
+}

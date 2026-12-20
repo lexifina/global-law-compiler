@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:abed42bb8b818bdcbf09448bd5e02807",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2009/law-2009-c2607-435066-62605005",
+ "act_title": "介護サービス事業者の業務管理体制の整備の届出に関する規則",
+ "provision": "acts/regulation/2009/law-2009-c2607-435066-62605005#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-435066-62605005&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d634hcf",
+ "proof_ids": []
+}

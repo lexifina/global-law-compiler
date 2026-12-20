@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:067e753469e4efe72c6a7ee64fb28e08",
+ "country": "no",
+ "kind": "Repeated word",
+ "act": "acts/forskrift/1947/ncc-141",
+ "act_title": "Forskrift om endringer i prestegjeld, Østre Aker prestegjeld, Vestre Aker prestegjeld, Oslo",
+ "provision": "acts/forskrift/1947/ncc-141#text",
+ "quoted_words": "for for",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htvabe8",
+ "proof_ids": []
+}

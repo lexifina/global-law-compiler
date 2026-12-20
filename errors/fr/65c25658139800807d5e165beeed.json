@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65c25658139800807d5e165beeed",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-10-10-621921",
+ "act_title": "Arrêté du 10 octobre 1996 relatif aux installations spécialisées d'incinération et aux installations de coïncinération de certains déchets industriels spéciaux",
+ "provision": "textes/arrete/1996/arrete-1996-10-10-621921#art:26",
+ "quoted_words": "- le cas échéant, de la présence du formulaire de mouvement/accompagnement établi en application des dispositions du règlement (CEE) n° 259/93 du Conseil du 1er février 1993 concernant la surveillance et le contrôle des transferts de déchets à l'entrée et à la sortie de la Communauté européenne ;",
+ "reason": "cites règlement (CEE) n° 259/93, which is repealed since 2007-07-11 (replaced by CELEX 32006R1013)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mww7xfe",
+ "proof_ids": []
+}

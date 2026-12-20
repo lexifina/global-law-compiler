@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "73a86ba15012dde60a00ad35f35f",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/2026/396944",
+ "act_title": "Zakon o lokalnim službenicima i namještenicima",
+ "provision": "zakon/2026/396944#art:42",
+ "quoted_words": "4) je jedinica lokalne lokalne samouprave za to obezbijedila finansijska sredstva.",
+ "reason": "'lokalne lokalne': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/396944",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01js85yb5",
+ "proof_ids": []
+}

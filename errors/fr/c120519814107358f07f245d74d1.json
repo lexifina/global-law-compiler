@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c120519814107358f07f245d74d1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2018/12/arrete-2018-11-24-789972",
+ "act_title": "Arrêté du 24 novembre 2018 portant ouverture des concours externe, interne et 3e concours de technicien territorial (session 2020) organisé par le centre de gestion de Martinique",
+ "provision": "2018/12/arrete-2018-11-24-789972#text",
+ "quoted_words": "Soit postés avant minuit au plus tard à la date de clôture des inscriptions, le vendredi 1er mars 2017 (le cachet de la poste faisant foi).",
+ "reason": "'vendredi 1er mars 2017': 2017-03-01 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz6gcc5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_3e36da35df5441ea",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

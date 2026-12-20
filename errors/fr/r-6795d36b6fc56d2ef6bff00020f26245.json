@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6795d36b6fc56d2ef6bff00020f26245",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/78442_PLU_20250127",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Neauphle-le-Château",
+ "provision": "acts/reglement/2025/78442_PLU_20250127#art:l~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78442/f55db75de85f97246f49d915e3a4b8cc/78442_reglement_20250127.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzxks58",
+ "proof_ids": []
+}

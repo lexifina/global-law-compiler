@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94fae1c97a81dfaa80c7907f2bf4",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2026/1.479",
+ "act_title": "LEI Nº 1.479/2026",
+ "provision": "acts/lei/2026/1.479#art:1",
+ "quoted_words": "I – Veículo Chevrolet Classic LS, ano/modelo, 2013/2014, placa MLU-9I366, avaliado em R$ 14.700,00 (catorze mil e setecentos mil reais)",
+ "reason": "'14.700,00 (catorze mil e setecentos mil reais)': the words say 714000, the figures 14700",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/201e1a88-3b01-4f2c-bac8-d50ee7a8646c/resource/885587dd-5e76-40a7-a3d0-768d891a26f0/download/cigadados_publicacoes_2026_08_11_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0062szc8a",
+ "proof_ids": []
+}

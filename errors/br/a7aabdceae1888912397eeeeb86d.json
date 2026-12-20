@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a7aabdceae1888912397eeeeb86d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2012/38876",
+ "act_title": "DECRETO Nº 38.876, DE 22 DE NOVEMBRO DE 2012.",
+ "provision": "acts/decreto/2012/38876#ann:único",
+ "quoted_words": "oram calculados no plano de projeção UTM. Inicia-se a descrição deste perímetro no vértice S - 538, de coordenadas N 9,102,567.660m e E 264,898.668m, situado situado em Moreno, neste Estado; deste, segue confrontando com , com os seguintes azimutes e distâncias: 103°01'31\" e 480.07 m até o vértice S",
+ "reason": "'situado situado': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=15516&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0088rb1d9",
+ "proof_ids": []
+}

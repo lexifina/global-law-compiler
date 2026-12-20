@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5a083dc5549262ca3f22264386a223cf",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/alajuela/2007/reforma-reglamento-interno-para-el-otorgamiento-de-aportes-y",
+ "act_title": "Reglamento municipal (2007-07-30)",
+ "provision": "municipal/alajuela/2007/reforma-reglamento-interno-para-el-otorgamiento-de-aportes-y#art:1",
+ "quoted_words": "martes 30 de julio del 2007",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61353&param2=69603&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dd1h47e",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_2d513d0943411c96",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fde6046cefe348c46c71670c2d3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-02-12-622925",
+ "act_title": "Arrêté du 12 février 1997 relatif aux parasites radioélectriques (compatibilité électromagnétique) produits par les véhicules à moteur",
+ "provision": "textes/arrete/1997/arrete-1997-02-12-622925#art:5",
+ "quoted_words": "Les dispositions de la directive 2005/83/CE susvisée leur sont applicables à partir du 1er octobre 2006.",
+ "reason": "cites directive 2005/83/CE, which is repealed since 2014-10-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvxx10b",
+ "proof_ids": []
+}

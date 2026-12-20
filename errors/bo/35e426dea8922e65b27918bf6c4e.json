@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35e426dea8922e65b27918bf6c4e",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-civil",
+ "act_title": "Código Civil (Decreto Ley N° 12760 de 6 de agosto de 1975)",
+ "provision": "codigos/codigo-civil#part:2/art:1002",
+ "quoted_words": "ARTICULO 1002.- (Delación de la herencia y clases de sucesores) I. La herencia se defiere por la ley o por voluntad del de cujus manifestada en testamento. En el primer caso el el sucesor es legal; en el segundo, testamentario.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "http://www.silep.gob.bo/norma/4451/ley_actualizada",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:0060wtgf8",
+ "proof_ids": []
+}

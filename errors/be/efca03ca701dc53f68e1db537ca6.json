@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "efca03ca701dc53f68e1db537ca6",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/french-community/2023/2023045066",
+ "act_title": "24 août 2023. - Arrêté du Gouvernement de la Communauté française relatif à l'approbation de quinze profils métiers et de formation produits par le Service francophone des Métiers et des Qualifications",
+ "provision": "arrete/french-community/2023/2023045066#art:14",
+ "quoted_words": "Le Gouvernement de la Communauté française approuve les profils de métier et de formation de l'assistant logistique en milieu hospitalier et collectivités (SOIN ASSIS PERSO-assis.log-V01-2023, tels que validés par la ChaCA en séance du 11 juillet 2023.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2023045066.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005684dde",
+ "proof_ids": []
+}

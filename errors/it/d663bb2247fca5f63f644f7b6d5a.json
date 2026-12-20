@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d663bb2247fca5f63f644f7b6d5a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/1978/028",
+ "act_title": "Legge regionale 3 luglio 1978, n. 28 - Integrazione dello stanziamento dela legge regionale 8 febbraio 1974, n. 9. Contributi in conto capitale ad imprese artigiane. (1) (2)",
+ "provision": "lr/1978/028#art:2",
+ "quoted_words": "ALL'ONERE RELATIVO SI FARA' FRONTE RIDUCENDO DI LIRE 600 MILIONI GLI STANZIAMENTI DI COMPETENZA E DI CASSA DEL CAPITOLO N.103299 FONDO GLOBALE) DEL MEDESIMO STATO DI PREVISIONE.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.consiglio.regione.lazio.it/?vw=leggiregionalidettaglio&id=8261&sv=vigente",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bp6w670",
+ "proof_ids": []
+}

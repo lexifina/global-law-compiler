@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a411c5e238dcd5f69f3294fc02bf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r616-4",
+ "quoted_words": "its concernés sont les fruits et légumes destinés à être vendus à l'état frais au consommateur qui sont mentionnés dans la partie IX de l'annexe I du règlement (CE) n° 1234/2007 du Conseil du 22 octobre 2007 portant organisation commune des marchés dans le secteur agricole et dispositions spécifique",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h397a",
+ "proof_ids": []
+}

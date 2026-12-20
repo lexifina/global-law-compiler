@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d459f0afdf66c59d93c2a184dc06",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2021/sv215-57544",
+ "act_title": "Закон за управување со пакување и отпад од пакување",
+ "provision": "zakon/2021/sv215-57544#art:52",
+ "quoted_words": "(3) Постапките за порамнување и спогодување се водат согласно со со одредбите од Законот за прекршоците и Законот за животната средина.",
+ "reason": "'со со': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=57544",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k347rdc",
+ "proof_ids": []
+}

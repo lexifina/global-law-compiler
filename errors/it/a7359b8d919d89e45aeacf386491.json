@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a7359b8d919d89e45aeacf386491",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/1708",
+ "act_title": "Trasferimento in proprieta' all'Ente per lo sviluppo dell'irrigazione e la trasformazione fondiaria in Puglia e Lucania - Sezione speciale per la riforma fondiaria - di terreni di proprieta' di Bollettieri Pasquale di Gregorio, in comune di Calciano (Matera).",
+ "provision": "normativa/dpr/1952/1708#art:1",
+ "quoted_words": "- Sezione speciale per la riforma fondiaria - nei confronti di Bollettieri Pasquale di Gregorio, relativo ai terreni ricadenti nel comune di Calciano (provincia di Matera, per una superficie di ettari 105.3515, specificamente descritti nell'elenco n. 1 allegato al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01caysv91",
+ "proof_ids": []
+}

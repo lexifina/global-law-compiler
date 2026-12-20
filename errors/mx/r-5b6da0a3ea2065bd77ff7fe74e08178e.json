@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5b6da0a3ea2065bd77ff7fe74e08178e",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2008/2008-09-26-p6274",
+ "act_title": "Acuerdo por el que se decreta la extinción de la concesión 1436 para el servicio público de transporte de personas en su modalidad de colectivo.",
+ "provision": "acts/acuerdo/2008/2008-09-26-p6274#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2008/20080951-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:029a1b0bb",
+ "proof_ids": []
+}

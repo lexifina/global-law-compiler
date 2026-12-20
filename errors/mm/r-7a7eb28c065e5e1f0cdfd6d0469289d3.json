@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7a7eb28c065e5e1f0cdfd6d0469289d3",
+ "country": "mm",
+ "kind": "Repeated word",
+ "act": "acts/1860/india-act-045-penal-code",
+ "act_title": "The Penal Code (India Act XLV, 1860), as applied in Myanmar",
+ "provision": "acts/1860/india-act-045-penal-code#sec:161",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://sherloc.unodc.org/cld/uploads/res/document/mmr/1861/myanmar_penal_code_html/The_Penal_Code_incorporating_amendments_to_25_March_2019.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "my",
+ "provision_key": "p:01k8xppa6",
+ "proof_ids": []
+}

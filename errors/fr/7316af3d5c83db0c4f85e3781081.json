@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7316af3d5c83db0c4f85e3781081",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-12-22-686137",
+ "act_title": "Arrêté du 22 décembre 2009 relatif aux modalités d'octroi de l'aide à la restructuration et à la reconversion du vignoble pour la campagne 2009-2010",
+ "provision": "textes/arrete/2009/arrete-2009-12-22-686137#art:9",
+ "quoted_words": "La garantie est libérée après la régularisation de l'avance de l'aide, et le cas échéant après reversement de l'excédent d'avance, conformément aux dispositions de l'article 19, paragraphe 1 b, du règlement (CE) n° 2220/1985 et de l'article 97 du règlement (CE) n° 555/2008.",
+ "reason": "cites règlement (CE) n° 2220/1985, which is repealed since 2012-04-18 (replaced by CELEX 31993R3403, 32012R0282)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m8k0j1c",
+ "proof_ids": []
+}

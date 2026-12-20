@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4c72a85837f7f21f71bba8bf5ec1",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2020/2020-320-pr-mi-organisation-du-scrutin-presidentiel-du-09-avril",
+ "act_title": "Décret n° 2020-320/PR/MI portant organisation du scrutin présidentiel du 09 Avril 2021.2020-320/PR/MI portant organisation du scrutin présidentiel du 09 Avril 2021.",
+ "provision": "decrets/2020/2020-320-pr-mi-organisation-du-scrutin-presidentiel-du-09-avril#art:6",
+ "quoted_words": "Le Ministre de l’Intérieur assure la publication de la liste des candidats déclarés éligibles par le Conseil Constitutionnel le MARDI 15 MARS 2021.",
+ "reason": "'MARDI 15 MARS 2021': 2021-03-15 is not a MARDI",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n2020-320-pr-mi-portant-organisation-du-scrutin-presidentiel-du-09-avril-2021-2020-320-pr-mi-portant-organisation-du-scrutin-presidentiel-du-09-avril-2021/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00fa44fff",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8df2cc02b7ddd6a3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

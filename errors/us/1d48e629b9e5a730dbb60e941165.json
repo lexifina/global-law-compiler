@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d48e629b9e5a730dbb60e941165",
+ "country": "us",
+ "kind": "List numbering",
+ "act": "code/health-and-safety-code",
+ "act_title": "Texas Health and Safety Code",
+ "provision": "code/health-and-safety-code#sec:361-111",
+ "quoted_words": "(c) To qualify for an exemption under this section, an applicant must hold a public meeting about the siting of the facility in the municipality or county in which the facility is or will be located.",
+ "reason": "two subdivisions of one list are designated (c)",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:02701rp02",
+ "proof_ids": []
+}

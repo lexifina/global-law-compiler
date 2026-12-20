@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cc00c6782a34aeb5fdac2178bad5c315",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/34300_PLU_20230926",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Servian",
+ "provision": "acts/reglement/2023/34300_PLU_20230926#doc:2/art:2au-9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34300/b9ea5989bf7b2b46450b0d9a1f89e5f6/34300_reglement_20230926.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2r5d8c",
+ "proof_ids": []
+}

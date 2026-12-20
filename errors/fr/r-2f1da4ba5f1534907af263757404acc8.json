@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2f1da4ba5f1534907af263757404acc8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/arrete/2020/arrete-2020-11-07-584325",
+ "act_title": "Arrêté du 7 novembre 2020 relatif aux modalités de gestion de l'aide en faveur des investissements de décarbonation des outils de production industrielle",
+ "provision": "textes/arrete/2020/arrete-2020-11-07-584325#art:5",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mq0c73c",
+ "proof_ids": []
+}

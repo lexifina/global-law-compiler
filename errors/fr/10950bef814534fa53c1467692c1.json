@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10950bef814534fa53c1467692c1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2020/decret-2020-1690",
+ "act_title": "Décret n° 2020-1690 du 25 décembre 2020 autorisant la création d'un traitement de données à caractère personnel relatif aux vaccinations contre la covid-19",
+ "provision": "textes/decret/2020/decret-2020-1690#art:1",
+ "quoted_words": "nnel placé sous sa responsabilité, et la délivrance du justificatif de statut vaccinal pouvant être présenté dans les cas mentionnés à l'article 5 du règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif au certificat COVID numérique de l'Union européenne, ainsi qu'aux",
+ "reason": "cites règlement (UE) 2021/953, which is expired since 2023-06-30",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mt0r362",
+ "proof_ids": []
+}

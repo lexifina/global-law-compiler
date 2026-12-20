@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4bd396c2d5ad7d38973ba9f09c18019e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/arrete/2013/arrete-2013-08-12-839461",
+ "act_title": "Arrêté du 12 août 2013 relatif aux missions et à l'organisation du service de la protection",
+ "provision": "textes/arrete/2013/arrete-2013-08-12-839461#art:14",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mva5bb4",
+ "proof_ids": []
+}

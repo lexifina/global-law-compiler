@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c36595fcacd19877ddc85462e728",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624264",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) en ce qui concerne le niveau sonore admissible et le dispositif d'échappement des véhicules à moteur à deux ou trois roues et des quadricycles à moteur",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624264#art:1",
+ "quoted_words": "Le présent arrêté s'applique aux véhicules à moteur à deux ou trois roues et quadricycles à moteur tels que définis à l'article 1er de la directive 92/61/CEE susvisée ainsi qu'à leurs dispositifs d'échappement non d'origine.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nag2y42",
+ "proof_ids": []
+}

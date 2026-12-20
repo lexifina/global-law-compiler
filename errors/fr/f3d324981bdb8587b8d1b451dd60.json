@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3d324981bdb8587b8d1b451dd60",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2016/arrete-2016-09-15-138849",
+ "act_title": "Arrêté du 15 septembre 2016 portant désignation du site Natura 2000 L'Ourbise (zone spéciale de conservation)",
+ "provision": "textes/arrete/2016/arrete-2016-09-15-138849#art:1",
+ "quoted_words": "Est désigné sous l'appellation « site Natura 2000 L'Ourbise » (zone spéciale de conservation FR 7200738 l'espace délimité sur la carte au 1/100 000 ci-jointe, qui s'étend dans le département du Lot-et-Garonne sur une partie du territoire des communes suivantes : Anzex, Caubeyres, Fargues-sur-Ourbise",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njvj433",
+ "proof_ids": []
+}

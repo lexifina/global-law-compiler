@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f0bb4f9902f13719e4255a58b2c2dbb3",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1983/ss-1983-c-p-30-01-3a433834",
+ "act_title": "The Provincial Auditor Act",
+ "provision": "acts/statute/1983/ss-1983-c-p-30-01-3a433834#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahsyd80",
+ "proof_ids": []
+}

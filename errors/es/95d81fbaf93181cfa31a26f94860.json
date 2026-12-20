@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "95d81fbaf93181cfa31a26f94860",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2022/BOE-A-2022-10557",
+ "act_title": "Real Decreto-ley 11/2022, de 25 de junio, por el que se adoptan y se prorrogan determinadas medidas para responder a las consecuencias económicas y sociales de la guerra en Ucrania, para hacer frente a situaciones de vulnerabilidad social y económica, y para la recuperación económica y social de la isla de La Palma.",
+ "provision": "estatal/real-decreto-ley/2022/BOE-A-2022-10557#art:2-6",
+ "quoted_words": "4. El Ministerio de Agricultura, Pesca y Alimentación realizará las oportunas modificaciones presupuestarias con cargo a su presupuesto para para dotar a la partida 21.01.411M.770 de la diferencia entre los importes anteriores y el importe máximo señalado en los artículos 21 y 22 de este real decret",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10557",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvmsf34",
+ "proof_ids": []
+}

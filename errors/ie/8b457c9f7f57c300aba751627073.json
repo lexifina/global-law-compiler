@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b457c9f7f57c300aba751627073",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1996/10-waste-management-act-1996",
+ "act_title": "Waste Management Act 1996",
+ "provision": "acts/1996/10-waste-management-act-1996#sec:2",
+ "quoted_words": "European Parliament and Council Directive 2000/76/EC of 4 December, 2000 on the incineration of waste",
+ "reason": "cites Directive 2000/76/EC, which is repealed since 2014-01-06 (replaced by CELEX 32010L0075)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1996/act/10/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vteea5a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f01784558b1b97499f5bc516411",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "ustawa/2012/1513",
+ "act_title": "Ustawa z dnia 16 listopada 2012 r. o zmianie ustawy o odpadach wydobywczych oraz niektórych innych ustaw",
+ "provision": "ustawa/2012/1513#art:1",
+ "quoted_words": "- a) po lit. a dodaje się się lit. aa w brzmieniu: „ aa) przedsięwzięć mogących zawsze znacząco oddziaływać na środowisko w rozumieniu ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływa",
+ "reason": "'się się': the word is printed twice",
+ "official_url": "https://eli.gov.pl/api/acts/DU/2012/1513",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y1p6x12",
+ "proof_ids": []
+}

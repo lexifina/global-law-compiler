@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40f28e3b4f5b31a3785cae74afc6",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eaeg",
+ "act_title": "Anlegerentschädigungsgesetz",
+ "provision": "bund/gesetze/eaeg#par:3",
+ "quoted_words": "rlaubnis gemäß § 1 Absatz 1 Satz 2 Nummer 1 und 2 des Kreditwesengesetzes erteilt ist, Wertpapierfirmen im Sinne des Artikels 4 Absatz 1 Nummer 1 der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f2tp391",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc4306949a1e6b1fd800d3ff18babac4",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1985/47",
+ "act_title": "Decreto-Lei n.º 47/85",
+ "provision": "legislacao/decreto-lei/1985/47#art:5",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-1985-327143",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z154f37",
+ "proof_ids": []
+}

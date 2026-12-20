@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:73ba9ac0fd63b6054537a1a049f3",
+ "country": "pl",
+ "kind": "Wrong references",
+ "act": "ustawa/2017/1567",
+ "act_title": "Ustawa z dnia 12 lipca 2017 r. o zmianie ustawy o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych oraz niektórych innych ustaw",
+ "provision": "ustawa/2017/1567#art:1",
+ "quoted_words": "(WE) nr 517/2014",
+ "reason": "517/2014: 21/21 European mentions use EU, consistent with 2014 numbering. Held title: REGULATION (EU) No 517/2014 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eli.gov.pl/api/acts/DU/2017/1567",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y29wg34",
+ "proof_ids": []
+}

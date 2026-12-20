@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "142074f29470049515b125c09ae6",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/2013",
+ "act_title": "Istituzione di un Istituito professionale di Stato per l'agricoltura in Nuoro.",
+ "provision": "normativa/dpr/1960/2013#art:10",
+ "quoted_words": "Le condizioni di ammissione ai corsi di cui alle lettere a), b) e c) (dell'anzidetto art. 3, saranno stabilite dal Consiglio di amministrazione ed approvate dal competente Consorzio provinciale per l'istruzione tecnica.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdba8bb",
+ "proof_ids": []
+}

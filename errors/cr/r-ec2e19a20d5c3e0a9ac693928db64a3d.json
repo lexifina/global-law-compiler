@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ec2e19a20d5c3e0a9ac693928db64a3d",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "tratados/2007/tratado-de-libre-comercio-republica-dominicana",
+ "act_title": "Tratado de Libre Comercio República Dominicana - Centroamérica - Estados Unidos (TLC)",
+ "provision": "tratados/2007/tratado-de-libre-comercio-republica-dominicana#art:1",
+ "quoted_words": "sábado 07 de octubre de 2005",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=62270&param2=151021&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "es",
+ "provision_key": "p:00ddb5e95",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ca3fbbed35707c57",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

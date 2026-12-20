@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ded1ed036e483ae7e262cee04e7c5f51",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/77534_PLU_20231130",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Yèbles",
+ "provision": "acts/reglement/2023/77534_PLU_20231130#text",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77534/a7ca104548103c808e942adee6635568/77534_reglement_20231130.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k43k712",
+ "proof_ids": []
+}

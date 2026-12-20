@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "621755c731b7422c8def974dc1d4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-04-25-056164",
+ "act_title": "Arrêté du 25 avril 2007 fixant le cahier des charges pour l'agrément en vin de pays Vignobles de France.",
+ "provision": "textes/arrete/2007/arrete-2007-04-25-056164#art:3",
+ "quoted_words": "es propre à l'entreprise. La reproductibilité des résultats des analyses doit être inférieure ou au plus égale à la reproductibilité R définie par le règlement (CE) 2676/90 susvisé ;\n\n- un certificat de la dégustation réalisée par au moins deux personnes attestant de la bonne qualité du produit et d",
+ "reason": "cites règlement (CE) 2676/90, which is repealed since 2009-07-31 (replaced by CELEX 32009R0606)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n4cw911",
+ "proof_ids": []
+}

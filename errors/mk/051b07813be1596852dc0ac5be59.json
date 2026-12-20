@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "051b07813be1596852dc0ac5be59",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2013/sv070-28379",
+ "act_title": "Закон за изменување и дополнување на Законот за едношалтерски систем и водење на трговскиот регистар и регистар на други правни лица",
+ "provision": "zakon/2013/sv070-28379#art:34g",
+ "quoted_words": "(1) Барањето од членот 34-в став (1) од овој закон се одбива со решение на Централниот регистар во рок од 15 дена од денот на поднесувањето на барањето, доколку не бидат исполнети критериумите уврдени согласно со со овој закон.",
+ "reason": "'со со': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=28379",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1heab9",
+ "proof_ids": []
+}

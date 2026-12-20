@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca0391f20bc5ef82f7807d87f4d7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-07-10-844300",
+ "act_title": "Arrêté du 10 juillet 2023 relatif aux règles techniques et de sécurité applicables sur les infrastructures destinées à un usage local de transport de voyageurs",
+ "provision": "textes/arrete/2023/arrete-2023-07-10-844300#art:17",
+ "quoted_words": "Les règles techniques ou de sécurité définies par l'annexe du règlement (UE) 2016/919 du 27 mai 2016 susvisé sont applicables aux infrastructures et aux véhicules relevant du champ d'application du décret n° 2022-664 du 25 avril 2022 susvisé au titre de la réglementation nationale, à l'exclusion :",
+ "reason": "cites règlement (UE) 2016/919, which is repealed since 2023-09-27 (replaced by CELEX 32023R1695)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxyhnab",
+ "proof_ids": []
+}

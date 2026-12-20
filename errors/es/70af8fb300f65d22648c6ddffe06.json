@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70af8fb300f65d22648c6ddffe06",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-11153",
+ "act_title": "Real Decreto 865/2010, de 2 de julio, sobre sustratos de cultivo.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-11153#art:20",
+ "quoted_words": "humano no superarán los contenidos en metales pesados de la clase A, indicada en el anexo VI, sin perjuicio del cumplimiento de lo establecido en el Reglamento (CE) n.º 1881/2006 de la Comisión, de 19 de diciembre de 2006, por el que se fija el contenido máximo de determinados contaminantes en los",
+ "reason": "cites Reglamento (CE) n.º 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-11153",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrmqnd8",
+ "proof_ids": []
+}

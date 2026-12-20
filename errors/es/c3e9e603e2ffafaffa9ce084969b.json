@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3e9e603e2ffafaffa9ce084969b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-10951",
+ "act_title": "Real Decreto 638/2007, de 18 de mayo, por el que se regulan las Capitanías Marítimas y los Distritos Marítimos.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-10951#an",
+ "quoted_words": "La descripción del ámbito territorial de de las Capitanías Marítimas y de las aguas de su competencia, y de los Distritos Marítimos de ellas dependientes, es la siguiente:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-10951",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqy8d0e",
+ "proof_ids": []
+}

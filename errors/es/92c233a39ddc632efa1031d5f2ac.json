@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92c233a39ddc632efa1031d5f2ac",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2021/BOE-A-2021-7938",
+ "act_title": "Orden AUC/462/2021, de 28 de abril, por la que se fijan los límites para administrar gastos y de delegación de competencias.",
+ "provision": "estatal/orden/2021/BOE-A-2021-7938#oc",
+ "quoted_words": "b) La celebración de acuerdos, convenios y protocolos con entidades públicas, y con personas físicas y jurídicas, y la celebración de de encargos a medios propios, encomiendas de gestión y convenios con otras Administraciones Públicas, así como de convenios con Universidades Públicas, con organismos",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-7938",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvk9262",
+ "proof_ids": []
+}

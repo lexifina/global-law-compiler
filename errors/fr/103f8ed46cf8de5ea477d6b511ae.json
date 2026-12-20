@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "103f8ed46cf8de5ea477d6b511ae",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/01/arrete-2014-01-02-443150",
+ "act_title": "Arrêté du 2 janvier 2014 autorisant au titre de l'année 2014 l'ouverture de concours pour le recrutement d'inspecteurs du permis de conduire et de la sécurité routière de 3e classe",
+ "provision": "2014/01/arrete-2014-01-02-443150#text",
+ "quoted_words": "La date limite d'envoi du curriculum vitae est fixée au vendredi 27 mai 2014, terme de rigueur, le cachet de la poste faisant foi.",
+ "reason": "'vendredi 27 mai 2014': 2014-05-27 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mafdv5d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_7da585b32a363b78",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

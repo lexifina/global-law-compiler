@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:58ccf325e946722f57632bcb86956067",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/120",
+ "act_title": "DECRETO 120/2020",
+ "provision": "acts/decreto/2020/120#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/cba969db-bcdb-499d-9c2b-1c2d97edb83a/resource/14a108c2-245f-4761-8371-b31a57ebe2d7/download/cigadados_publicacoes_2020_12_31.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006bnq78e",
+ "proof_ids": []
+}

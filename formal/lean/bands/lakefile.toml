@@ -1,0 +1,8 @@
+name = "proofbands"
+version = "0.1.0"
+defaultTargets = ["ProofBands"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofBands"
+roots = ["AuditBridge", "AuditCells", "AuditLimits", "Bands", "Bridge", "Calendar", "Cells", "Civil", "Fault", "Juris", "Juris.Certificate", "Juris.Checks", "Juris.Diff", "Juris.Finite", "Juris.Intervals", "Juris.Literal", "Juris.Parts", "Juris.Paths", "Juris.Reading", "Juris.Table", "Juris.Walk", "Probe", "Reordered", "RunBands", "SignSlice", "Steps", "Use", "Week", "substance.Limits", "substance.Transitions"]

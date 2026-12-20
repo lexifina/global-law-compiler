@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac1ca9bab10e8db875987c0ddd81",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1961/1303",
+ "act_title": "Istituzione di un posto di professore di ruolo presso la Facolta' di medicina e chirurgia dell'Universita' degli studi di Firenze.",
+ "provision": "normativa/dpr/1961/1303#convenzione-per:l/istituzione:di/un-posto:di/ruolo-universita:di/art:4",
+ "quoted_words": "ersare all'Universita' degli studi di Firenze, oltre a quanto indicato negli articoli precedenti, un'ulteriore somma, pari al 20% del contributo annuo) di cui all'art 2, corrispondente all'importo di L. 648.000 (seicentoquarantottomila), per costituire uno speciale fondo destinato a provvedere all'e",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgqzn5f",
+ "proof_ids": []
+}

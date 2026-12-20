@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1485eb9cf8e722c6ff20fcbe406f",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-733-2-2003218000",
+ "act_title": "Gesetz vom 18. September 2003 über den Erdgasmarkt (Gasmarktgesetz; GMG)",
+ "provision": "lr-733-2-2003218000#art:22",
+ "quoted_words": "ktes und zur Schaffung gleicher Wettbewerbsbedingungen zusammen; bei der Zusammenarbeit werden die Bestimmungen und Verfahren nach Art. 42 und 43 der Richtlinie 2009/73/EG befolgt.\n\n- 20. Sie setzt alle rechtsverbindlichen Entscheide der ESA um.\n\n- 21. Sie schlichtet in Streitfällen nach Art. 28.\n\n-",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "https://www.gesetze.li/konso/2003218000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbatj81",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:83fa4585f0a63012a0f20c371c7c3d7b",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/santo-domingo/2021/reglamento-de-la-bodega-municipal",
+ "act_title": "Reglamento municipal (2021-11-02)",
+ "provision": "municipal/santo-domingo/2021/reglamento-de-la-bodega-municipal#art:46",
+ "quoted_words": "Domingo, 04 de noviembre, 2021",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=95789&param2=127937&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dnksk9f",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_91a19d30a045c408",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

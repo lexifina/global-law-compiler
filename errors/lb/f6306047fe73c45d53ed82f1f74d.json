@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6306047fe73c45d53ed82f1f74d",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم-الاشتراعية/1952/4",
+ "act_title": "قانون المطبوعات",
+ "provision": "المراسيم-الاشتراعية/1952/4#art:17",
+ "quoted_words": "بسبب ذلك جاز لصاحب مطبوعة جديدة ان يستعمل اسمها وعنوانها. كل مخالفة لاحكام الفقرة الاولى من هذه المادة يعاقب مرتكبها بالغرامة من (25) خمس وعشرين الى (500 خمسماية ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244666&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h5ggaaf",
+ "proof_ids": []
+}

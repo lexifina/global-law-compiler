@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0b8ad6c568800670e0ecad5514e5",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2015/1064",
+ "act_title": "LEI N.1064/2015",
+ "provision": "acts/lei/2015/1064#art:4",
+ "quoted_words": "Artigo 4º. Fica o Poder Executivo Municipal autorizado a pagar Premiações, na forma de dinheiro, no valor total de R$ 2.000,00 (dois mil reais) aos 03 (três) melhores colocados da Categoria Residências e aos 03 (dois) melhores colocados na Categoria Comercio e Serviços, assim distribuído:",
+ "reason": "'03 (dois)': the words say 2, the figures 3",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/11d46046-2265-4a17-a3c1-cc7a8ea98f05/resource/57e7c758-c7f3-4dbd-95af-db325914108d/download/cigadados_publicacoes_2015_12_02.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009jkt2ed",
+ "proof_ids": []
+}

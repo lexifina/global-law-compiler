@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a79f00066635beb132f07351633e",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/resolucao/1997/014",
+ "act_title": "RESOLUÇÃO N° 014/17",
+ "provision": "acts/resolucao/1997/014#art:2",
+ "quoted_words": "Videira, 31 de novembro de 2017.",
+ "reason": "'31 de novembro de 2017': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2ad2d558-121e-4de0-90d1-206a5b7f6ba5/resource/f48ac1a7-9d8b-4155-a66e-7a25a698fb84/download/cigadados_publicacoes_2018_01_02.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009k1jm97",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_2c9c317e7b9289ce",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

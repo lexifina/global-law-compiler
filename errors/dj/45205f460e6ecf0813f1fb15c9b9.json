@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "45205f460e6ecf0813f1fb15c9b9",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1973/73-686-sg-dates-de-la-deuxieme-session-1973-des-epreuves-a",
+ "act_title": "Décision n° 73-686/SG fixant les dates de la deuxième session 1973 des épreuves au certificat d’aptitude professionnelle et pédagogique à l’emploi de moniteur d’enseignement de conduite des véhicules à moteur.",
+ "provision": "decisions/1973/73-686-sg-dates-de-la-deuxieme-session-1973-des-epreuves-a#text",
+ "quoted_words": "Mercredi 30 octobre 1973 à 15 h. 30, à l’école de la zone portuaire sud (épreuve écrite).",
+ "reason": "'Mercredi 30 octobre 1973': 1973-10-30 is not a Mercredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n-73-686-sg-fixant-les-dates-de-la-deuxieme-session-1973-des-epreuves-au-certificat-daptitude-professionnelle-et-pedagogique-a-lemploi-de-moniteur-denseignement-de-conduit/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9eyk20",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_883da16bc1552408",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

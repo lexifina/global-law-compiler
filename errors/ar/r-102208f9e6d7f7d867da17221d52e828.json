@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:102208f9e6d7f7d867da17221d52e828",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/312-2018-t0-r9",
+ "act_title": "Resolución ENARGAS N° 312/2018 - RESUELVE:1º- SANCIONAR A DISTRIBUIDORA DE GAS CUYANA S.A. CON UNA MULTA DE PESOS TREINTA MIL ($ 30000) POR HABER INCURRIDO EN EL INCUMPLIMIENTO DE LO ESTABLECIDO EN LA SECCION 614 - PLAN DE PREVENCION DE DAÑOS - DE LAS NORMAS ARGENTINAS MINIMAS DE SEGURIDAD PARA EL TRANSPORTE Y DISTRIBUCION DE GAS N",
+ "provision": "acts/resolucion/2018/312-2018-t0-r9#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=312&Ano=2018&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002d81h32",
+ "proof_ids": []
+}

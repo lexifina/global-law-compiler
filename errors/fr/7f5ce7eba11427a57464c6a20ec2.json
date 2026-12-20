@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f5ce7eba11427a57464c6a20ec2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-04-23-880528",
+ "act_title": "Arrêté du 23 avril 2012 fixant les modalités pratiques de l'examen du permis de conduire des catégories BE, C1, C1E, C, CE, D1, D1E, D et DE",
+ "provision": "textes/arrete/2012/arrete-2012-04-23-880528#art:1",
+ "quoted_words": "― d'un chronotachygraphe homologué et en état de fonctionnement selon les dispositions du règlement (CEE) n° 3821/85 modifié du Conseil du 20 décembre 1985 concernant l'appareil de contrôle ;",
+ "reason": "cites règlement (CEE) n° 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kddfb81",
+ "proof_ids": []
+}

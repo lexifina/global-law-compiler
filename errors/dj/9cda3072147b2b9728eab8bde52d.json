@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9cda3072147b2b9728eab8bde52d",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1975/75-426-sg-iam-autorisation-de-loterie-au-profit-des-uvres-soci",
+ "act_title": "Arrêté n° 75-426/SG/IAM autorisation de loterie au profit des Œuvres sociales de la 13° D.B.L.E. « Camerone ».",
+ "provision": "arretes/1975/75-426-sg-iam-autorisation-de-loterie-au-profit-des-uvres-soci#art:2",
+ "quoted_words": "Le tirage aura lieu le jeudi 3 mai 1975 à 17 h, à Djiibouti.",
+ "reason": "'jeudi 3 mai 1975': 1975-05-03 is not a jeudi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-75-426-sg-iam-autorisation-de-loterie-au-profit-des-oeuvres-sociales-de-la-13-d-b-l-e-camerone/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8y9430",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_acd6f134999ca36b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

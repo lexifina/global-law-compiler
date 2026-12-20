@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e82d577b59d03d09c8ef10d31d3a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2014/arrete-2014-09-24-553145",
+ "act_title": "Arrêté du 24 septembre 2014 fixant les modalités de certification des validateurs UE de sûreté aérienne",
+ "provision": "textes/arrete/2014/arrete-2014-09-24-553145#art:1",
+ "quoted_words": "II. - Les validateurs réalisent, dans les domaines d'exercice de la certification qui leur a été délivrée, des validations UE de sûreté aérienne, dénommées ci-après « validations », conformes aux dispositions de l'annexe du règlement (UE) n° 185/2010 susvisé, notamment de son point 11.6.",
+ "reason": "cites règlement (UE) n° 185/2010, which is repealed since 2015-11-14 (replaced by CELEX 32015R1998)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kvb5k96",
+ "proof_ids": []
+}

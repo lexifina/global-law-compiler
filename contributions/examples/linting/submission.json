@@ -1,0 +1,14 @@
+{
+ "schema": "glc-contribution/1",
+ "type": "linting",
+ "title": "Example: the same label twice in a row",
+ "contributor": {"credit_as": "anonymous"},
+ "licence": "CC0-1.0",
+ "interface": "glc-macro/1",
+ "area": "internal-consistency",
+ "form": "rule",
+ "entry": "same_label.py",
+ "files": ["same_label.py"],
+ "description": "Flags a unit whose printed label is the same as the label of the unit before it in the same act.",
+ "languages": ["*"]
+}

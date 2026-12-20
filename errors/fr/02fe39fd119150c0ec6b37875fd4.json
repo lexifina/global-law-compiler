@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "02fe39fd119150c0ec6b37875fd4",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/02/arrete-2025-02-13-163628",
+ "act_title": "Arrêté du 13 février 2025 modifiant l'arrêté du 13 janvier 2025 portant ouverture des concours d'admission au cycle de formation des élèves directeurs d'hôpital",
+ "provision": "2025/02/arrete-2025-02-13-163628#text",
+ "quoted_words": "I. - La période d'inscription en ligne est prolongée jusqu'au lundi 3 mars 2005.",
+ "reason": "'lundi 3 mars 2005': 2005-03-03 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knyn6ea",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c475c0b4ef605af8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

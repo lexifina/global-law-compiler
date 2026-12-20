@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6239c5ca55f7ebd88ee98fada0c4",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2007/05/121-216853",
+ "act_title": "مشاركة وزارة الأشغال العامة والنقل في اجتماع المجلس التنفيذي للهيئة العربية للطيران المدني عقد يومي 14ـ15/5/2007 في الرباط (على سبيل التسوية)",
+ "provision": "القرارات/2007/05/121-216853#text",
+ "quoted_words": "ـ قرار مجلس الوزراء رقم 25 تاريخ 4/5/2005 الدعوات الموجهة لحضور اجتماعات وندوات ومؤتمرات في الخارج).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=216853&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2me6a6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e4c521937e061989b1e4f4ccf2308cb2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2025/481f796c-854b-4000-914f-02539f4228fc",
+ "act_title": "Portant interdiction de la circulation sur la RD 136 durant 2 jours pendant la période du du 5 novembre au 14 novembre 2025 en raison de travaux de dérasement d'accotement sur la commune de Sours",
+ "provision": "acts/arrete/2025/481f796c-854b-4000-914f-02539f4228fc#pre",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://publication-actes.fr/OpenData/222800013/Actes_reglementaires/2025/63977/0f1c4f1db6fcd512525f78390b03bf4a5e80b283d18fce1865bd7be1c3038dbe.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:05gt32p23",
+ "proof_ids": []
+}

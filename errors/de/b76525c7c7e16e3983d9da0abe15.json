@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b76525c7c7e16e3983d9da0abe15",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/gwb",
+ "act_title": "Gesetz gegen Wettbewerbsbeschränkungen",
+ "provision": "bund/gesetze/gwb#par:47c",
+ "quoted_words": "a) Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15),",
+ "reason": "cites Verordnung (EG) Nr. 714/2009, which is repealed since 2019-12-31 (replaced by CELEX 32019R0943)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f4kch29",
+ "proof_ids": []
+}

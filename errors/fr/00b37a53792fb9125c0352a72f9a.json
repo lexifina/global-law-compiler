@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "00b37a53792fb9125c0352a72f9a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-01-29-454533",
+ "act_title": "Arrêté du 29 janvier 2026 autorisant au titre de l'année 2026 l'ouverture d'un concours professionnel pour le recrutement des secrétaires d'administration et de contrôle du développement durable de classe supérieure, spécialité administration générale",
+ "provision": "textes/arrete/2026/arrete-2026-01-29-454533#art:3",
+ "quoted_words": "Le dossier de reconnaissance des acquis de l'expérience professionnelle (RAEP) établi en cas d'admissibilité est à remettre pour le vendredi 2 novembre 2026 à 23 h 59 (heure de Paris), terme de rigueur.",
+ "reason": "'vendredi 2 novembre 2026': 2026-11-02 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mq1s77b",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_e4bbf9b46878b7ec",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

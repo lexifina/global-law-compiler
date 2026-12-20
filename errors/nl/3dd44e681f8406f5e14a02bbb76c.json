@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3dd44e681f8406f5e14a02bbb76c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:9",
+ "quoted_words": "Marktdeelnemers als bedoeld in artikel 10, tweede lid, van verordening (EU) 543/2011 verstrekken de in het vijfde en zesde lid van dat artikel bedoelde gegevens aan de Stichting KCB ten behoeve van de gegevensbank, bedoeld in het eerste lid van dat artikel, die wordt beheerd door deze Stichting.",
+ "reason": "cites verordening (EU) 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxq128",
+ "proof_ids": []
+}

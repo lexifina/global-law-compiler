@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:59f1920eec397422505ed7d4cebcaad7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/74229_PLU_20260226",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Cergues",
+ "provision": "acts/reglement/2026/74229_PLU_20260226#title:6~2",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74229/f8ec9b058886e94e778f8826f6ff412b/74229_reglement_20260226.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fms8b",
+ "proof_ids": []
+}

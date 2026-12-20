@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc414b8e0cb79e30651a430c2f3b",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/provvedimento/2016/25910",
+ "act_title": "AGCM, provvedimento n. 25910: IP216 - EXPO-DEPURATORI D'ACQUA",
+ "provision": "acts/provvedimento/2016/25910#text",
+ "quoted_words": "0055777, del 28 novembre 2014; doc. n. 7, prot. n. 0058716 del del 17 dicembre 2014; doc. n. 10, prot. n. 0026083 del 30 marzo",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.agcm.it/dotcmsCustom/tc/2021/3/getDominoAttach?urlStr=81.126.91.44:8080/C12560D000291394/0/0CC438D63F2E6937C1257F85004DAE1A/$File/p25910.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cn56mac",
+ "proof_ids": []
+}

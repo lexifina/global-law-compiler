@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2fb3fa22a988c426059bf04d2c7a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-15766",
+ "act_title": "Real Decreto 837/2002, de 2 de agosto, por el que se regula la información relativa al consumo de combustible y a las emisiones de CO2 de los turismos nuevos que se pongan a la venta o se ofrezcan en arrendamiento financiero en territorio español.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-15766#art:2",
+ "quoted_words": "a) Turismo: Cualquier vehículo de motor de la categoría M1 definido en el anexo II de la Directiva 70/156/CEE y que corresponda al ámbito de aplicación de la Directiva 80/1268/CEE. Quedarán excluidos los vehículos incluidos en el ámbito de aplicación de la Directiva 92/61/CEE y los vehículos especia",
+ "reason": "cites Directiva 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-15766",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1ek2b",
+ "proof_ids": []
+}

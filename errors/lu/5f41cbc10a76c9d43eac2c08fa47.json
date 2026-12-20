@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5f41cbc10a76c9d43eac2c08fa47",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rmin/1988/1988-09-20-n1",
+ "act_title": "Règlement ministériel du 20 septembre 1988 ayant pour objet de fixer le calendrier des vacances et congés scolaires à l'Institut supérieur de technologie pour l'année scolaire 1988/1989.",
+ "provision": "acts/rmin/1988/1988-09-20-n1#art:2",
+ "quoted_words": "1.Congé de la Toussaint: du mercredi 1er au jeudi 2 novembre 1988.",
+ "reason": "'jeudi 2 novembre 1988': 1988-11-02 is not a jeudi",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1988/09/20/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzcfm70",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_74a6952b314e4c57",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

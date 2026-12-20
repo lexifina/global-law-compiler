@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "67d64d96d7a4d279718fe59d1cda",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1957/12799-sustituyendo-los-derechos-senalados-con-los-numeros-de-tarifa",
+ "act_title": "Ley N° 12799, Sustituyendo los derechos señalados con los números de Tarifa 22, 23, 25, 28, 29, 48 y 50 de la Tarifa de Derechos Consulares por un solo derecho denominado \"Derecho único por Despacho Consular de Naves\"",
+ "provision": "leyes/1957/12799-sustituyendo-los-derechos-senalados-con-los-numeros-de-tarifa#art:42",
+ "quoted_words": "Artículo 5%— Las actuaciones consulares solicitadas en días feriados 0 fuera de las horas de despacho ordinario abonarán un derecho suplementario consistente en una suma igual a la que les corresponda según Tarifa y que se aplicarán únicamente sobre sobre los derechos fijos.",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/12799.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01px9zbbb",
+ "proof_ids": []
+}

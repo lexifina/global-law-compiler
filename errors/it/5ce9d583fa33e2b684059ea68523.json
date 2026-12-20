@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ce9d583fa33e2b684059ea68523",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-2017-017",
+ "act_title": "Legge regionale 3 agosto 2017, n. 17 - Modifiche alla legge regionale n. 17 del 1999. Abbattimento dei costi per la partecipazione alle trasferte sportive nelle isole minori della Sardegna",
+ "provision": "lr-2017-017#art:1",
+ "quoted_words": "Modifiche all'articolo 29 della legge regionale n. 17 del 1999 (Convenzioni con il CONI, le",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://leggiregionali.regione.sardegna.it/2017-08-03/17",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01brg8vd3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e97de3b9c0e5796f6dfa6211f7a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-22763",
+ "act_title": "Real Decreto 813/2023, de 8 de noviembre, sobre el régimen jurídico de las empresas de servicios de inversión y de las demás entidades que prestan servicios de inversión.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-22763#art:1-69",
+ "quoted_words": "3. Los proveedores de servicios de suministro de datos que externalicen actividades deberán atenerse a lo dispuesto en el artículo 6 del Reglamento Delegado (UE) 2017/571, de 2 de junio de 2016.",
+ "reason": "cites Reglamento Delegado (UE) 2017/571, which is repealed since 2025-11-22 (replaced by CELEX 32025R1143)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22763",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw1q738",
+ "proof_ids": []
+}

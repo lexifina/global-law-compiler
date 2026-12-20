@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4f75871a44092b74d008426169c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1389",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese idro-termali (terme ed imbottigliamento).",
+ "provision": "normativa/dpr/1960/1389#ccnl:12/dicembre:1952/per:i/art:1",
+ "quoted_words": "Ai lavoratori intermedi definiti e ripartiti in categorie in base alle norme dei concordati interconfederali (art. 31 e art. 32 1° e 2° comma del concordato 23 maggio 1946 per l'Italia Centro Meridionale e art. 3 del concordato 27 ottobre 1946 per l'estensione alle provincie dell'Italia Settentriona",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cg57n3a",
+ "proof_ids": []
+}

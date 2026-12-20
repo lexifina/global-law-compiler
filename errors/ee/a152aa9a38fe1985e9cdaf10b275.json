@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a152aa9a38fe1985e9cdaf10b275",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:13",
+ "quoted_words": "(1) EÜ Nõukogu direktiivi 89/662/EMÜ lisas A nimetatud direktiividega hõlmatud loomne toit, millega kaubeldakse, peab olema Euroopa Liidu õigusaktides sihtkohaliikmesriigi suhtes selle loomse toidu päritolu, kontrolli, tervise- või identifitseerimismärgiga tähistamise ja märgistamise kohta kehtestat",
+ "reason": "cites direktiivi 89/662/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsf4ae",
+ "proof_ids": []
+}

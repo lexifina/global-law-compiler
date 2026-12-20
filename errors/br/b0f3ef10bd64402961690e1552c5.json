@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b0f3ef10bd64402961690e1552c5",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/1956/1093",
+ "act_title": "LEI Nº 1.093",
+ "provision": "acts/lei/1956/1093#art:1",
+ "quoted_words": "Art. 1º - Fica o Poder Executivo autorizado a organizar e instalar sociedade imobiliária por ações, com capital não inferior a Cr$ 500.000,00 (quinhentos milhões de cruzeiros), do qual o Estado subscreverá obrigatoriamente, o mínimo de 51% (cinqüenta e um por cento).",
+ "reason": "'500.000,00 (quinhentos milhões de cruzeiros)': the words say 500000000, the figures 500000",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7140296",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0073g20d8",
+ "proof_ids": []
+}

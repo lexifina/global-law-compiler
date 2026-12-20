@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "636cb3bf9252344aca7925c155f0",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2018/92",
+ "act_title": "Besluit informatie-uitwisseling bovengrondse en ondergrondse netten en netwerken",
+ "provision": "amvb/2018/92#art:6a",
+ "quoted_words": "c. landbouwactiviteit: landbouwactiviteit als bedoeld in artikel 4, eerste lid, onderdeel c, van Verordening (EU) nr. 1307/2013 van het Europees Parlement en de Raad van 17 december 2013 tot vaststelling van voorschriften voor rechtstreekse betalingen aan landbouwers in het kader van de steunregelin",
+ "reason": "cites Verordening (EU) nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040786",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwfrp0c",
+ "proof_ids": []
+}

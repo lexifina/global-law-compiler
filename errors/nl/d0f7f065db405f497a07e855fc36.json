@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0f7f065db405f497a07e855fc36",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/35704",
+ "act_title": "Regeling garanties van oorsprong",
+ "provision": "ministeriele-regeling/2014/35704#art:1",
+ "quoted_words": "hoogrenderende warmtekrachtkoppeling: warmtekrachtkoppeling die voldoet aan bijlage I bij richtlijn 2012/27/EU;",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035971",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvqwt80",
+ "proof_ids": []
+}

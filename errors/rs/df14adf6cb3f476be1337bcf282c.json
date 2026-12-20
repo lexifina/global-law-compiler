@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df14adf6cb3f476be1337bcf282c",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "statut/2006/111-82",
+ "act_title": "Статут Лекарске коморе Србије",
+ "provision": "statut/2006/111-82#art:108",
+ "quoted_words": "По једног члана члана Централне изборне комисије Скупштини Коморе предлажу Скупштине регионалних лекарских комора.",
+ "reason": "'члана члана': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6482311e-822a-4372-8432-c2c6bc4d44fa",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020mmf66f",
+ "proof_ids": []
+}

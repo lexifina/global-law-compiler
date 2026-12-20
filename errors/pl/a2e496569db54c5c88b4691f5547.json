@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2e496569db54c5c88b4691f5547",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2011/168",
+ "act_title": "Ustawa z dnia 5 grudnia 2008 r. o organizacji rynku rybnego",
+ "provision": "ustawa/2011/168#art:5",
+ "quoted_words": "- b) art. 9 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 640/2010 z dnia 7 lipca 2010 r. w sprawie programu dokumentacji połowów tuńczyka błękitnopłetwego Thunnus thynnus i zmiany rozporządzenia Rady (WE) nr 1984/2003 (Dz. Urz. UE L 194 z 24.07.2010, str. 1), zwanego dalej „rozporządzeni",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 640/2010, which is repealed since 2024-01-08 (replaced by CELEX 32023R2833)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2011/168",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkh8hbc",
+ "proof_ids": []
+}

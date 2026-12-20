@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d2d1598df87c16ef5e4048c8267",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r67669",
+ "act_title": "Resolución 2002 -E ENACOM/17",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r67669#text",
+ "quoted_words": "(400.000 UT) por el incumplimiento de de lo ordenado en la NOTACNCDECHACO N° 1622/12.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res2002.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00277jpac",
+ "proof_ids": []
+}

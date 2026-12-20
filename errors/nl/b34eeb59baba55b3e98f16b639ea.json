@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b34eeb59baba55b3e98f16b639ea",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/1996/125",
+ "act_title": "Regeling taken Dienst Wegverkeer",
+ "provision": "ministeriele-regeling/1996/125#art:1",
+ "quoted_words": "beschikking 2009/750/EG: Beschikking 2009/750/EG van de Commissie van 6 oktober 2009 tot definiëring van de Europese elektronische tolheffingsdienst en de bijbehorende technische onderdelen (PbEU 2009, L 268);",
+ "reason": "cites Beschikking 2009/750/EG, which is repealed since 2021-10-18 (replaced by CELEX 32020R0204)",
+ "official_url": "https://wetten.overheid.nl/BWBR0008144",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrns55d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "966aa74b47121d471dada5ee3b68",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/emog",
+ "act_title": "Gesetz zur Bevorrechtigung der Verwendung elektrisch betriebener Fahrzeuge",
+ "provision": "bund/gesetze/emog#par:1",
+ "quoted_words": "1. der Klassen M1 und N1 im Sinne des Anhangs II Teil A der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technisch",
+ "reason": "cites Richtlinie 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f21q4ac",
+ "proof_ids": []
+}

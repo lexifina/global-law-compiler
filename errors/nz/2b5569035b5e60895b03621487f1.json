@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2b5569035b5e60895b03621487f1",
+ "country": "nz",
+ "kind": "Numbers and dates",
+ "act": "local-legislation-act-1967",
+ "act_title": "Local Legislation Act 1967",
+ "provision": "local-legislation-act-1967#sec:2",
+ "quoted_words": "Whereas, by an Order in Council made on 31 June 1961, and published in the *Gazette* on 29 June 1961, at page 915, consent was given to the stopping of certain portions of road pursuant to section 149 of the Public Works Act 1928:",
+ "reason": "'31 June 1961': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "en",
+ "provision_key": "p:01p85kd86",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e6ee5c28905c#date_1961_6_31"
+ ]
+}

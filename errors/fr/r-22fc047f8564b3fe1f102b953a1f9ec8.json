@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22fc047f8564b3fe1f102b953a1f9ec8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/38264_PLU_20260305",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Morte",
+ "provision": "acts/reglement/2026/38264_PLU_20260305#doc:2/chap:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38264/7b02e136e90528b1663f63c7b8dd3664/38264_reglement_20260305.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a68c6e6",
+ "proof_ids": []
+}

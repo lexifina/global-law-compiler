@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2cbffdd6b810167b5e1d41741116",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/judiciaire",
+ "act_title": "Code judiciaire (10 octobre 1967)",
+ "provision": "code/judiciaire#art:500-999/art:699",
+ "quoted_words": "Celui qui, par des déclarations sciemment inexactes ou par d'autres moyens frauduleux, aura obtenu ou tenté d'obtenir le bénéfice de l'assistance sans y avoir droit, est puni d'un emprisonnement de huit jours à un an et d'une amende de 100 à 5 000 francs, ou de l'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-02-26",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101052/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040mx814",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ba129c63cf663e471bb86bbdbe587465",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/59629_PLU_20251210",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vred",
+ "provision": "acts/reglement/2025/59629_PLU_20251210#ann:3",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_59629/9e277afcbb36efb8984c7fa25e0a0a99/59629_reglement_20251210.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k41m2e1",
+ "proof_ids": []
+}

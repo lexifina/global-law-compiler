@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "46597d747e84155a0204108f5fb5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1951/1335",
+ "act_title": "Modificazioni allo statuto della Universita' degli studi di Messina.",
+ "provision": "normativa/dpr/1951/1335#art:5",
+ "quoted_words": "Entro il mese di giugno di ogni anno la (Facolta' stabilira' il numero massimo di allievi da ammettere al primo ed ai successivi corsi delle diverse scuole di specializzazione.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdqxy90",
+ "proof_ids": []
+}

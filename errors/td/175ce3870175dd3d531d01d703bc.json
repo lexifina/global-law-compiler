@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "175ce3870175dd3d531d01d703bc",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/2011/11-014-portant-code-d-hygiene",
+ "act_title": "Ordonnance n° 11-014 du 28 février 2011",
+ "provision": "ordonnances/2011/11-014-portant-code-d-hygiene#art:187",
+ "quoted_words": "s’assurant que les déchets les plus dangereux (objets tranchants et piquants, infectieux ou hautement infectieux soient correctement traités et éliminés dans les établissements ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-11-014-2011-02-28-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228rdce7",
+ "proof_ids": []
+}

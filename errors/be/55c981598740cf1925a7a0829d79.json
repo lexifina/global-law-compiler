@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55c981598740cf1925a7a0829d79",
+ "country": "be",
+ "kind": "Contradictions",
+ "act": "17 septembre 2018. - Arrêté ministériel portant délégation de certains pouvoirs au sein du Service fédéral d'Audit interne en matière de passation et d'exécution de marchés publics de travaux, de fournitures et de services et en matière d'exécution du budget [arrete/chancellerie-premier-ministre/2018/2018205026]",
+ "act_title": "Gap at 30000: rows: 1 = prior approval of the contract subject by the Prime Minister; 2 = prior approval of the contract",
+ "provision": "arrete/chancellerie-premier-ministre/2018/2018205026#art:1",
+ "quoted_words": "FR ROW 1: pour les marchés dont la dépense dépasse le montant de 30.000 euros, le Premier Ministre ait approuvé l'objet du marché au préalable || FR ROW 2: pour les marchés dont la dépense est inférieure à 30.000 euros, que le responsable de l'audit interne ait approuvé l'objet du marché au préalable",
+ "reason": "Gap at 30000: rows: 1 = prior approval of the contract subject by the Prime Minister; 2 = prior approval of the contract subject by the head of internal audit",
+ "official_url": "https://etaamb.openjustice.be/fr/2018205026.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

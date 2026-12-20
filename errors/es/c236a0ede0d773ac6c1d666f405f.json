@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c236a0ede0d773ac6c1d666f405f",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-13182",
+ "act_title": "Real Decreto 907/2007, de 6 de julio, por el que se aprueba el Reglamento de la Planificación Hidrológica.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-13182#art:51",
+ "quoted_words": "as medidas consisten, entre otras, en el requisito de autorización de todos los vertidos de aguas residuales con sustancias prioritarias del anexo IV del del Real Decreto 817/2015, de 11 de septiembre se limitarán conforme a lo establecido en el artículo 100.2 del texto refundido de la Ley de Aguas.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13182",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqz5me3",
+ "proof_ids": []
+}

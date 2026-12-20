@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff133f017e116eb901c4c0737ab2",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:1",
+ "quoted_words": "i. uitvoeringsverordening (EU) 2016/759: Uitvoeringsverordening (EU) 2016/759 van de Commissie van 28 april 2016 tot vaststelling van lijsten van derde landen, delen van derde landen en gebieden waaruit de lidstaten het binnenbrengen in de Unie van bepaalde voor menselijke consumptie bestemde produc",
+ "reason": "cites uitvoeringsverordening (EU) 2016/759, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6mfe",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7316254d27738e64cbca52414b66",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-07-22-823509",
+ "act_title": "Arrêté du 22 juillet 2004 portant modalités d'application du règlement (CE) n° 1535/03 de la Commission du 29 août 2003 relatif au régime d'aide aux produits transformés à base de fruits et légumes",
+ "provision": "textes/arrete/2004/arrete-2004-07-22-823509#art:15",
+ "quoted_words": "a) Les versements au titre du paiement de la matière première prévus à l'article 22, paragraphe 1 b et c, du règlement (CE) n° 1535/03 susvisé sont effectués par virement bancaire ou postal dans les quinze jours ouvrables suivant la réception du virement du transformateur.",
+ "reason": "cites règlement (CE) n° 1535/03, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma6j30d",
+ "proof_ids": []
+}

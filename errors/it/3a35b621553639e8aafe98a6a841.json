@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3a35b621553639e8aafe98a6a841",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1952/4434",
+ "act_title": "Riconoscimento della personalita' giuridica della Cassa Mutua di previdenza fra il personale dipendente dal Ministero dell'industria e del commercio, con sede in Roma, ed approvazione dello statuto.",
+ "provision": "normativa/dpr/1952/4434#statuto-cassa-mutua:di/art:24",
+ "quoted_words": "In nessun caso possono essere intaccati per le sovvenzioni il capitale sociale, ed i conti \"C.I.A. di di cui all'art. 31.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgpes75",
+ "proof_ids": []
+}

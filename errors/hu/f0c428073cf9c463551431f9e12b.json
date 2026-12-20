@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0c428073cf9c463551431f9e12b",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/am/2022/11-2022-am-rendelet",
+ "act_title": "11/2022. (III. 25.) AM rendelet",
+ "provision": "rendeletek/miniszteri/am/2022/11-2022-am-rendelet#art:2",
+ "quoted_words": "(2)[^8] A támogatás keretösszege legfeljebb 2600 millió forint forint.",
+ "reason": "'forint forint': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2022-11-20-7R",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00ss4z272",
+ "proof_ids": []
+}

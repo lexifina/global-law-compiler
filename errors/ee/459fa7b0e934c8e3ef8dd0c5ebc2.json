@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "459fa7b0e934c8e3ef8dd0c5ebc2",
+ "country": "ee",
+ "kind": "Repeated word",
+ "act": "voru-linnavolikogu/407092021003",
+ "act_title": "Jäätmehoolduseeskiri",
+ "provision": "voru-linnavolikogu/407092021003#para:32",
+ "quoted_words": "(1) Kui vastavalt käesoleva käesoleva määruse § 14 lõigetes 1, 2 ja 3 sätestatud jäätmemahutite tühjendamise sagedusele vaatamata on jäätmemahuti üle täitunud või levitab tugevat haisu või kui on suurenenud kahjurite tekke või ümbruskonna reostuse oht, tuleb jäätmemahutit tühjendada sagedamini.",
+ "reason": "'käesoleva käesoleva': the word is printed twice",
+ "official_url": "https://www.riigiteataja.ee/akt/407092021003",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "et",
+ "provision_key": "p:00gkptq9e",
+ "proof_ids": []
+}

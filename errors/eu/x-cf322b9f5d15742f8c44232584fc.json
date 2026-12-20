@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:cf322b9f5d15742f8c44232584fc",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2014/907",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) No 907/2014",
+ "provision": "regulation/2014/907#art:31",
+ "quoted_words": "(EU) No 1234/2007",
+ "reason": "1234/2007: 228/228 European mentions use EC, consistent with 2007 numbering. Held title: COUNCIL REGULATION (EC) No 1234/2007. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0907",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j40q426",
+ "proof_ids": []
+}

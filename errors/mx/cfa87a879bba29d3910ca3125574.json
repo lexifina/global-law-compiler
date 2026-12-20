@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cfa87a879bba29d3910ca3125574",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "constitucion-politica",
+ "act_title": "CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO",
+ "provision": "constitucion-politica#transitorios:1977-7-28",
+ "quoted_words": "ARTICULO UNICO.- Este Decreto surtirá efectos efectos (sic) a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado.",
+ "reason": "'efectos efectos': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=WVhKjmhCYz0ufl+8glULlB7mQw31eYEHdqG1dNVIcd7azwANgFnnOPCiDjyZ5UC0",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01kv6pr93",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59583534a8fc993edb3ecd173ec4",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/lfgb",
+ "act_title": "Lebensmittel-, Bedarfsgegenstände- und Futtermittelgesetzbuch",
+ "provision": "bund/gesetze/lfgb#par:38b",
+ "quoted_words": "2. nach Artikel 11 oder 12 der Richtlinie 2001/95/EG des Europäischen Parlaments und des Rates vom 3. Dezember 2001 über die allgemeine Produktsicherheit (ABl. L 11 vom 15.1.2002, S. 4), die zuletzt durch die Verordnung (EG) Nr. 596/2009 (ABl. L 188 vom 18.7.2009, S. 14) geändert worden ist,",
+ "reason": "cites Richtlinie 2001/95/EG, which is repealed since 2024-12-12 (replaced by CELEX 32023R0988)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f4v3nc6",
+ "proof_ids": []
+}

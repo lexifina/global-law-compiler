@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd3469910f4a86264363c499bcd7",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "bund/gesetze/einigvtr",
+ "act_title": "Vertrag zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik über die Herstellung der Einheit Deutschlands",
+ "provision": "bund/gesetze/einigvtr#ann:ii/kap:veii",
+ "quoted_words": "3. Die \"Richtlinie über die Gewährung finanzieller Hilfen zur Erfüllung von Exportverträgen mit den RGW-Ländern im 2. Halbjahr 1990\" vom 27. Juni 1990 gilt bis zum zum 31. Dezember 1990 fort.",
+ "reason": "'zum zum': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "de",
+ "provision_key": "p:00eybrecf",
+ "proof_ids": []
+}

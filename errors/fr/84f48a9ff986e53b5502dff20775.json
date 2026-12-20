@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "84f48a9ff986e53b5502dff20775",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/11/arrete-2010-10-26-105397",
+ "act_title": "Arrêté du 26 octobre 2010 portant ouverture d'un examen professionnel d'accès au grade d'attaché principal territorial",
+ "provision": "2010/11/arrete-2010-10-26-105397#text",
+ "quoted_words": "Les candidats devront ensuite imprimer leur dossier d'inscription ainsi rempli, le signer, le compléter des pièces justificatives demandées jusqu'au mardi 2 février 2011, à minuit ;\n\n― soit par demande adressée par voie postale auprès du centre de gestion de la fonction publique territoriale de l'I",
+ "reason": "'mardi 2 février 2011': 2011-02-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5gnp0f",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_11de66715e3de6d8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

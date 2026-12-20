@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "793eff3e39c843225ccdb095d29e",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:34",
+ "quoted_words": "- 2) wzór certyfikatu dla przedsiębiorców i jego opis, kierując się potrzebą zapewnienia kompletności danych zawartych w certyfikacie, zgodnie z rozporządzeniem (UE) 2015/2067 oraz rozporządzeniem (WE) nr 304/2008, oraz potrzebą wydawania certyfikatu dla przedsiębiorców w formie odpornej na zniszcze",
+ "reason": "cites rozporządzeniem (UE) 2015/2067, which is repealed since 2024-09-28 (replaced by CELEX 32024R2215)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrhz00",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7d80ae8e565213c6e8938f6e9c9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2005/166",
+ "act_title": "Wet rol werknemers bij Europese rechtspersonen",
+ "provision": "wet/2005/166#art:2-2",
+ "quoted_words": "5. Geen moederonderneming is een onderneming als bedoeld in artikel 3, vijfde lid, onder a of c, van verordening (EEG) 4064/89 van de Raad van 21 december 1989 (PbEG L 395) betreffende de controle op concentraties van ondernemingen.",
+ "reason": "cites verordening (EEG) 4064/89, which is repealed since 2004-04-30 (replaced by CELEX 32004R0139)",
+ "official_url": "https://wetten.overheid.nl/BWBR0018115",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nsg9c20",
+ "proof_ids": []
+}

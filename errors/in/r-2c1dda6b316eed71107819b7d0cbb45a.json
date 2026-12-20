@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:2c1dda6b316eed71107819b7d0cbb45a",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "instruments",
+ "act_title": "",
+ "provision": "instruments#rule:3c-60a-7e-8f-74",
+ "quoted_words": "MONDAY, DECEMBER 31, 2011",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00ywmjhb5",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_bfd5466758374e7b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

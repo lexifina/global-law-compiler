@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c5802d24783ee1b4d657a17689b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1994/BOE-A-1994-10419",
+ "act_title": "Real Decreto 323/1994, de 28 de febrero, sobre los documentos que acompañan el transporte de productos vitivinícolas y los registros que se deben llevar en el sector vitivinícola.",
+ "provision": "estatal/real-decreto/1994/BOE-A-1994-10419#art:7",
+ "quoted_words": "enes posean o comercialicen productos, exclusivamente en las condiciones de presentación previstas en el párrafo a) del apartado 2 del artículo 4 del Reglamento (CEE) 2238/93, de conformidad con el artículo 11, apartado 2, párrafo b), del Reglamento citado, siempre que conserven, a disposición de lo",
+ "reason": "cites Reglamento (CEE) 2238/93, which is repealed since 2001-04-24 (replaced by CELEX 32001R0884)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10419",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnz3cda",
+ "proof_ids": []
+}

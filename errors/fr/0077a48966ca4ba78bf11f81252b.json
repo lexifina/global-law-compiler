@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0077a48966ca4ba78bf11f81252b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/04/arrete-2015-04-02-464694",
+ "act_title": "Arrêté du 2 avril 2015 autorisant au titre de l'année 2015 l'ouverture de concours externes et interne pour le recrutement de professeurs de sport",
+ "provision": "2015/04/arrete-2015-04-02-464694#text",
+ "quoted_words": "Les inscriptions par voie postale devront obligatoirement être transmises à l'adresse suivante, au plus tard le mardi 13 mai 2015 à minuit, terme de rigueur, le cachet de la poste faisant foi : ministère de la ville, de la jeunesse et des sports, direction des ressources humaines, bureau du recrutem",
+ "reason": "'mardi 13 mai 2015': 2015-05-13 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwga028",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_3f6233466cd107b4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

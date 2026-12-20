@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "534252cf9cb1d7133aa0657f26b8",
+ "country": "br",
+ "kind": "Gaps in coverage",
+ "act": "Constituição da República Federativa do Brasil de 1988",
+ "act_title": "No spending row covers exactly 8,000,001 residents",
+ "provision": "Art. 29-A, I–VI; Emenda Constitucional 58/2009, arts. 2–3",
+ "quoted_words": "V - 4% (quatro por cento) para Municípios com população entre 3.000.001 (três milhões e um) e 8.000.000 (oito milhões) de habitantes;\nVI - 3,5% (três inteiros e cinco décimos por cento) para Municípios com população acima de 8.000.001 (oito milhões e um) habitantes.",
+ "reason": "A gap in the words of both texts, not a finding that spending is unlimited. Both digits and words exclude equality. The same amendment uses “more than 8,000,000” for seats. Neither the start date nor a different reading of row II fills this gap.",
+ "official_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

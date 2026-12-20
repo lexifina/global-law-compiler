@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:789ad50f6916a09b8689f381dd1d4e3a",
+ "country": "tt",
+ "kind": "Numbers and dates",
+ "act": "acts/order/2012/26",
+ "act_title": "Traffic Restriction (Temporary Provisions) (Carnival) Order, 2012",
+ "provision": "acts/order/2012/26#text",
+ "quoted_words": "Sunday 20th February,\n2012",
+ "reason": "weekday",
+ "official_url": "https://www.printery.gov.tt/e-gazette/2012/Legal%20Notice/Legal%20Notice%20No.%2026%20of%202012.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:023ymmr0f",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_1b4472be9fcbe6fe",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b07622b0986cabbb810ca9d529a",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1996/110",
+ "act_title": "Decreto-Lei n.º 110/96",
+ "provision": "legislacao/decreto-lei/1996/110#art:2",
+ "quoted_words": "Visto e aprovado em Conselho de Ministros de 20 de de Junho de 1996. - António Manuel de Oliveira Guterres - Fernando Manuel Van-Zeller Gomes da Silva - Elisa Maria da Costa Guimarães Ferreira.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1996-407734",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yt3q4d5",
+ "proof_ids": []
+}

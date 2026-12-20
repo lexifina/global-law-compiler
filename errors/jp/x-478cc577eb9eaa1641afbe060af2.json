@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:478cc577eb9eaa1641afbe060af2",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/1983/law-1983-c2607-404012-68613943",
+ "act_title": "小竹町ひとり親家庭等医療費の支給に関する条例施行規則",
+ "provision": "acts/regulation/1983/law-1983-c2607-404012-68613943#text",
+ "quoted_words": "日の属する日の末日",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-404012-68613943&all=true&wt=json",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d5d31a1",
+ "proof_ids": []
+}

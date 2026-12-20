@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5116617b520bfe9a0fbc5721294f",
+ "country": "kr",
+ "kind": "List numbering",
+ "act": "제17조 제2항",
+ "act_title": "충청북도 청년 기본 조례 (Chungcheongbuk-do Youth Basic Ordinance)",
+ "provision": "제17조 제2항",
+ "quoted_words": "3. 지역의 청년발전 또는 청년지원과 관련한 조사 4. 삭제 <2024.9.27.> 4. 청년희망센터 운영계획의 수립 및 시행 5. ...",
+ "reason": "item 4 is shown as deleted and then a new item 4 follows; Korean drafting keeps a deleted number and gives an inserted item a 의2 number (4의2), so two items 4 stand in paragraph 2 on the official law.go.kr text (Chungcheongbuk-do, provincial level)",
+ "official_url": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2194229&gubun=ELIS",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "ko",
+ "provision_key": "p:01fmv2w96",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3901bd594786275864e4575e124",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2009/384",
+ "act_title": "Lov om tjenesteydelser i det indre marked",
+ "provision": "lov/2009/384#par:1",
+ "quoted_words": "a) direktiv nr. 2002/19/EF af 7. marts 2002 om adgang til og samtrafik mellem elektroniske kommunikationsnet og tilhørende faciliteter,",
+ "reason": "cites direktiv nr. 2002/19/EF, which is repealed since 2020-12-20 (replaced by CELEX 32018L1972)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2009/384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fetr363",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2086143ce8b8de4982a7799e8df0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/12/arrete-2021-12-02-401631",
+ "act_title": "Arrêté du 2 décembre 2021 portant interdiction de déplacement des supporters du club de football du Paris-Saint-Germain lors de la rencontre du samedi 4 décembre 2021 à 21 h 00 avec le Racing-Club de Lens",
+ "provision": "2021/12/arrete-2021-12-02-401631#pre",
+ "quoted_words": "de Châteauroux) et en dernier lieu le 18 septembre 2021 (RC Lens - LOSC) ; que, de même, lors de la dernière rencontre entre le RC Lens et le PSG le samedi 1er mai 2020, le bus de l'équipe lensoise a été dégradé par les supporters parisiens violents ;\n\nConsidérant que, dans ces conditions, un risqu",
+ "reason": "'samedi 1er mai 2020': 2020-05-01 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kb6k963",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f727f70d60a9d3be",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7231b3d7ff9b71ff785aa9b65527",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/287",
+ "act_title": "Ustawa z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej",
+ "provision": "ustawa/2004/287#art:31",
+ "quoted_words": "- 9) wydanie decyzji, o której mowa w art. 35 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 576/2013 z dnia 12 czerwca 2013 r. w sprawie przemieszczania o charakterze niehandlowym zwierząt domowych oraz uchylającego rozporządzenie (WE) nr 998/2003 (Dz. Urz. UE L 178 z 28.06.2013, str",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/287",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbf519",
+ "proof_ids": []
+}

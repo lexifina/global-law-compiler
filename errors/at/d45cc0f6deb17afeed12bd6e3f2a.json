@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d45cc0f6deb17afeed12bd6e3f2a",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/sicherheitsmassnahmen-bei-auslaendischen",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/sicherheitsmassnahmen-bei-auslaendischen#par:5",
+ "quoted_words": "(3) Legt die Europäische Kommission im Rahmen eines Verfahrens gemäß Art.5 und 7 des Beschlusses 1999/468/EG zur Festlegung der Modalitäten für die Ausübung der der Kommission übertragenen Durchführungsbefugnisse, ABl. Nr.L184 vom 17.07.1999S.23, fest, dass angemessene Vorfeldinspektionen oder ander",
+ "reason": "cites Beschlusses 1999/468/EG, which is repealed since 2011-02-28 (replaced by CELEX 32011R0182)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdmq1a",
+ "proof_ids": []
+}

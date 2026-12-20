@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ff03545445e4646d785bb19d25a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2006/233",
+ "act_title": "Nadere regeling gedragstoezicht financiële ondernemingen Wft",
+ "provision": "zbo/2006/233#art:1-1",
+ "quoted_words": "3°. richtlijn nr. 2002/13/EG van het Europees Parlement en de Raad van de Europese Unie van 5 maart 2002 tot wijziging van Richtlijn 73/239/EEG van de Raad op het gebied van de solvabiliteitsmargevereisten voor schadeverzekeringsondernemingen (PbEG L 228);",
+ "reason": "cites richtlijn nr. 2002/13/EG, which is expired since 2015-12-31",
+ "official_url": "https://wetten.overheid.nl/BWBR0020540",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nssfyfc",
+ "proof_ids": []
+}

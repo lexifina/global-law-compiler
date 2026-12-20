@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a22df98397976d8573a6aed9567c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-08-24-756105",
+ "act_title": "Arrêté du 24 août 2026 relatif aux modalités d'organisation du vote électronique par internet des personnels relevant de la juridiction administrative pour l'élection des représentants des personnels aux comités sociaux d'administration, aux commissions administratives paritaires et à la commission consultative paritaire de la juridiction administrative pour les élections professionnelles fixées du 3 décembre 2026 au 10 décembre 2026",
+ "provision": "textes/arrete/2026/arrete-2026-08-24-756105#art:8",
+ "quoted_words": "'intranet de la juridiction administrative, ou en cas de nécessité par affichage sous format papier dans les locaux des juridictions, au plus tard le jeudi 3 novembre 2026. Elles sont également accessibles sur la solution de vote électronique.",
+ "reason": "'jeudi 3 novembre 2026': 2026-11-03 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksgy644",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_851f97b47fb67b0f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

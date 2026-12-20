@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7023edf8c857dc2863556a040c8",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2009/sv123-17853",
+ "act_title": "Правилник за граничните вредности на емисии при горење и согорување на отпад и условите и начинот на работа на инсталациите за горење и согорување",
+ "provision": "pravilnik/2009/sv123-17853#art:4",
+ "quoted_words": "оизводителот и потврден од операторот, при што соодветно се води сметка, пред си, за топлинската вредност на отпадот, изразен како количество изгорен отпад отпад на час, (kg/h);\n3. „Мешан комунален отпад“ е отпадот од домаќинствата, како и комерцијалниот и индустрискиот отпад и отпадот од установи,",
+ "reason": "'отпад отпад': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=17853",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0bn05b",
+ "proof_ids": []
+}

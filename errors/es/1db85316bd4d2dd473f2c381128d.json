@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1db85316bd4d2dd473f2c381128d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2016/BOE-A-2016-2578",
+ "act_title": "Real Decreto 98/2016, de 11 de marzo, por el que se regulan los requisitos de seguridad, técnicos y de comercialización de las motos náuticas, embarcaciones deportivas y sus componentes.",
+ "provision": "estatal/real-decreto/2016/BOE-A-2016-2578#art:10",
+ "quoted_words": "e instalación facilitadas por la persona que realiza la adaptación del motor; dicho motor siga cumpliendo los requisitos de emisiones de escape de la Directiva 97/68/CE o bien el Reglamento (CE) n.º 595/2009, con arreglo a lo declarado por el fabricante del motor. La persona que efectúe la adaptació",
+ "reason": "cites Directiva 97/68/CE, which is repealed since 2016-12-31 (replaced by CELEX 32016R1628)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-2578",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htccyf3",
+ "proof_ids": []
+}

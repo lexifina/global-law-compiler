@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f35976bdfa4e41bb1da428649489",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/2908",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' di Ricci Nardina fu Ulderico, in comune di Manciano (Grosseto).",
+ "provision": "normativa/dpr/1952/2908#art:2",
+ "quoted_words": "I terreni indicati nel precedente articolo sono trasferiti in proprieta' all'Ente (per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5a0y29",
+ "proof_ids": []
+}

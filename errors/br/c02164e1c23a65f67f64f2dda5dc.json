@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c02164e1c23a65f67f64f2dda5dc",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/leis/1851/lei-628-de-1851",
+ "act_title": "FIXANDO A DESPESA E ORÇANDO A RECEITA PARA O EXERCICIO DE 1852 - 1853 (Lei nº 628, de 17/09/1851)",
+ "provision": "federal/leis/1851/lei-628-de-1851#art:6",
+ "quoted_words": "Arsenaes de Guerra e armazens de de artigos bellicos",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1851-09-17;628",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xrazb9",
+ "proof_ids": []
+}

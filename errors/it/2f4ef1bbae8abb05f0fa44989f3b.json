@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f4ef1bbae8abb05f0fa44989f3b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2017/8",
+ "act_title": "Modifiche di leggi provinciali in materia di cultura, procedimento amministrativo, ordinamento degli uffici e personale, istruzione, enti locali, agricoltura, tutela del paesaggio e dell'ambiente, foreste e caccia, sanita', politiche sociali, edilizia abitativa agevolata, apprendistato, trasporti, artigianato, turismo e industria alberghiera, rifugi alpini, commercio, appalti pubblici e altre disposizioni.",
+ "provision": "acts/legge-provinciale/2017/8#art:23",
+ "quoted_words": "4. Dopo la lettera g) del comma 2 dell'art. 94 della legge provinciale 17 dicembre 1998, n. 13, e' aggiunta la seguente lettera):",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2018/02/03/17R00376/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bsw4qd9",
+ "proof_ids": []
+}

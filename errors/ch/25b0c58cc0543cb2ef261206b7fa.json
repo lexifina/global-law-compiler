@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "25b0c58cc0543cb2ef261206b7fa",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "213-32-lapea",
+ "act_title": "Loi concernant les autorités de protection de l'enfant et de l'adulte (LAPEA)",
+ "provision": "213-32-lapea#art:41",
+ "quoted_words": "10. Loi sur les bourses d'études et de formation, du 1er février 1994)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://rsn.ne.ch/DATA/program/books/rsne/htm/213.32.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "fr",
+ "provision_key": "p:00b4y0md4",
+ "proof_ids": []
+}

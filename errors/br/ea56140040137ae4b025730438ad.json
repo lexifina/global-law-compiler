@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea56140040137ae4b025730438ad",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/8684",
+ "act_title": "DECRETO Nº 8684-2020",
+ "provision": "acts/decreto/2020/8684#par:2",
+ "quoted_words": "tabela anterior, será deduzido o valor recolhido na forma de aporte das cotas nas competências Junho e Julho de 2020, sendo o saldo apurado divido em 5 (três) parcelas, com vencimento mensal, recolhido até o 20 (vinte) de cada mês, a partir de 20/08/2020.",
+ "reason": "'5 (três)': the words say 3, the figures 5",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/1af4de4f-d34f-40d0-a445-ddb0bb51e8af/resource/a4340c43-3bd1-4d1b-a645-88b31d5992c9/download/cigadados_publicacoes_2020_08_17.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006j3zz9c",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7a9820178e1c92181a35ea145e8c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-11-06-083040",
+ "act_title": "Arrêté du 6 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours externe sur titres pour le recrutement d'éducateurs de la protection judiciaire de la jeunesse",
+ "provision": "textes/arrete/2026/arrete-2026-11-06-083040#art:2",
+ "quoted_words": "adresser leurs pièces justificatives, listées dans la notice du concours disponible sur le site internet du ministère de la justice, au plus tard le lundi 8 janvier 2027 (le cachet de la poste faisant foi), en recommandé avec accusé de réception à l'adresse de la direction interrégionale d'inscript",
+ "reason": "'lundi 8 janvier 2027': 2027-01-08 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m29wd6d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_dcac3c9bec19cb8b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

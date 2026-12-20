@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9120e2958e2386df08a257a6f73a",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2013/2480",
+ "act_title": "The M42 Motorway and A5 Trunk Road (M42 Junction 10) (Temporary Restriction and Prohibition of Traffic) Order 2013",
+ "provision": "acts/uksi/2013/2480#sec:2",
+ "quoted_words": "\"the works period\" means the period starting at 00:01 hours on Friday 23rd September 2013 and ending when the said works have been completed;",
+ "reason": "'Friday 23rd September 2013': 2013-09-23 is not a Friday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2013/2480",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qk9rnd9",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_a4145f1d392342e6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

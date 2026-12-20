@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e55dd7e0f6d9c3c34cd426218e35",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/1992/decreto-1834-1992",
+ "act_title": "DECRETO 1834 DE 1992",
+ "provision": "acts/decree/1992/decreto-1834-1992#art:1o",
+ "quoted_words": "ará la protección y asistencia social adecuadas cuando se encuentren en riesgo de sufrir agresión o sus vidas corran peligro por causas o con ocasión de de su intervención en procesos de competencia de los jueces regionales.\n\nLa protección y asistencia social referida, se podrá extender al cónyuge,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1834_1992.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czyja7c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7195190fa5e639ff26b70ff27dd0a8d3",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1993/7336",
+ "act_title": "Convenio de Crédito entre el Instituto de Crédito Español y RECOPE",
+ "provision": "leyes/1993/7336#art:1",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=18734&param2=19982&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d76556d",
+ "proof_ids": []
+}

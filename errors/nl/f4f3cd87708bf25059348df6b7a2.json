@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f4f3cd87708bf25059348df6b7a2",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/223-BWBR0012978",
+ "act_title": "Regeling aanwijzing bromfietsen of motorfietsen ten behoeve van vrijstelling van de helmdraagplicht",
+ "provision": "ministeriele-regeling/2001/223-BWBR0012978#art:4",
+ "quoted_words": "g. een test betreffende de uitstekende delen, bedoeld in het derde hoofdstuk van richtlijn 97/24/EG.",
+ "reason": "cites richtlijn 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012978",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns4pxbb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b8ba5c202ccc626be6b6a19cb52",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-statutaria/2007/1",
+ "act_title": "Modifiche alla legge statutaria 3 maggio 2005, n. 1 (Statuto della Regione Liguria).",
+ "provision": "acts/legge-statutaria/2007/1#art:4",
+ "quoted_words": "Assemblea legislativa della Liguria).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2008/05/31/008R0327/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkxdxa6",
+ "proof_ids": []
+}

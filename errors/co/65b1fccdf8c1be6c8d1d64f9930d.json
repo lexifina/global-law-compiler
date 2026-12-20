@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65b1fccdf8c1be6c8d1d64f9930d",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2015/decreto--1073-2015",
+ "act_title": "Decreto 1073 de 2015",
+ "provision": "acts/decree/2015/decreto--1073-2015#art:2.2.9.2.1",
+ "quoted_words": "tiva sean financiados parcialmente con recursos públicos, la CREG determinará el esquema para la asignación del subsidio por menor tarifa, en función del del porcentaje de participación de los recursos públicos y en función de la cantidad de energía entregada por la solución energética.\n\nPARÁGRAFO 3",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/decreto_1073_2015.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cxw2ka1",
+ "proof_ids": []
+}

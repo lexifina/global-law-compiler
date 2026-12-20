@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7878e0d08a06976ae4c64f99e132",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r543-174",
+ "quoted_words": "6° \" Dispositif médical implantable actif \" : un dispositif médical implantable actif au sens de l'article 1er, paragraphe 2, point c, de la directive 90/385/CEE du Conseil du 20 juin 1990 concernant le rapprochement des législations des Etats membres relatives aux dispositifs médicaux implantables",
+ "reason": "cites directive 90/385/CEE, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n63p2fb",
+ "proof_ids": []
+}

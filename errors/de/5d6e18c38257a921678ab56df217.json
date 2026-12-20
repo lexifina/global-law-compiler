@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d6e18c38257a921678ab56df217",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:57a",
+ "quoted_words": "gerüstet ist. In diesem Fall ist das Kontrollgerät nach Maßgabe des Absatzes 2 zu betreiben; bei Verwendung eines Kontrollgerätes nach Anhang I B der Verordnung (EWG) Nr. 3821/85 muss die Fahrerkarte nicht gesteckt werden. Im Falle des Einsatzes von Kraftomnibussen im Linienverkehr bis 50 Kilometer",
+ "reason": "cites Verordnung (EWG) Nr. 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9qd8",
+ "proof_ids": []
+}

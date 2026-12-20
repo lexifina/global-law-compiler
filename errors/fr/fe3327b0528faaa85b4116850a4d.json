@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe3327b0528faaa85b4116850a4d",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2026/arrete-2026-06-01-214271",
+ "act_title": "Arrêté du 1er juin 2026 portant création d'un traitement de données à caractère personnel dénommé « Suivi informatisé des affaires juridiques nouvelle génération (SIAJ-NG) module contentieux »",
+ "provision": "textes/arrete/2026/arrete-2026-06-01-214271#art:2",
+ "quoted_words": "8° Données relatives aux avocats et autres : coordonnées bancaires telles que titulaire du compte, code IBAN, code BIC).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kw0s2e1",
+ "proof_ids": []
+}

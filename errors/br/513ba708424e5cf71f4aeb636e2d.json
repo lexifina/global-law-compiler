@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "513ba708424e5cf71f4aeb636e2d",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2014/0822",
+ "act_title": "Lei 0822",
+ "provision": "acts/lei/2014/0822#art:2",
+ "quoted_words": "(vinte e quatro mil reais) em 12 (dez) parcelas iguais, mensais e",
+ "reason": "'12 (dez)': the words say 10, the figures 12",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c2244dab-d9e1-4bd3-8a48-e17077a657fd/resource/8497c54c-ca16-4754-9875-40558654c0eb/download/cigadados_publicacoes_2014_12_18.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006gwgz14",
+ "proof_ids": []
+}

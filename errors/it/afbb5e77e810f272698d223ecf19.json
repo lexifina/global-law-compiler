@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "afbb5e77e810f272698d223ecf19",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1963/677",
+ "act_title": "Istituzione di un posto di assistente di ruolo convenzionato presso la cattedra di \"Gerontologia\" della Facolta' di medicina e chirurgia dell'Universita' di Firenze.",
+ "provision": "normativa/dpr/1963/677#art:3",
+ "quoted_words": "concessione dei miglioramenti economici per opera dei quali il costo del mantenimento del posto avra' superato la spesa annua di L. 1.600.000 un milione seicentomila).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgkh23f",
+ "proof_ids": []
+}

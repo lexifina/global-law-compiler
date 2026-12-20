@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "90c5d0faf630b99411b1b0903395",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2005/2005-04-29-n3",
+ "act_title": "Règlement grand-ducal du 29 avril 2005 fixant certaines modalités d'application des régimes de soutien communautaires en faveur des producteurs de protéagineux, de fruits à coque et de cultures énergétiques.",
+ "provision": "acts/rgd/2005/2005-04-29-n3#art:20",
+ "quoted_words": "Le Ministre peut renoncer à demander le remboursement de montants indûment versés, par agriculteur et par période de référence de primes, pour autant que le montant prévu à l'article 49 du règlement (CE) n° 2419/2001 ne soit pas dépassé.",
+ "reason": "cites règlement (CE) n° 2419/2001, which is repealed since 2004-05-06 (replaced by CELEX 32004R0796)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2005/04/29/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxxkvd4",
+ "proof_ids": []
+}

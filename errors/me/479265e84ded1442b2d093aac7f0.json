@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "479265e84ded1442b2d093aac7f0",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "zakon/2024/374133",
+ "act_title": "Zakon o elektronskim komunikacijama",
+ "provision": "zakon/2024/374133#art:211",
+ "quoted_words": "(3) Poslovi inspekcijskog nadzora iz st. 1 i 2 ovog člana smatraju se poslovima kod kojih postoje posebni uslovi rada.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://www.sluzbenilist.me/propisi/374133",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jq5js81",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_eadd7cca56deb45e",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

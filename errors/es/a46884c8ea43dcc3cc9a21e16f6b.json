@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a46884c8ea43dcc3cc9a21e16f6b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-5936",
+ "act_title": "Real Decreto 458/2011, de 1 de abril, sobre actuaciones en materia de espectro radioeléctrico para el desarrollo de la sociedad digital.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-5936#pr",
+ "quoted_words": "e licitación pública, en la que no podrán participar los operadores que ya tengan asignados bloques de frecuencias en la banda de 1.800 MHz, a efecto de de contribuir a neutralizar los potenciales efectos distorsionadores de la competencia derivados de la introducción del principio de neutralidad te",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-5936",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs5zf47",
+ "proof_ids": []
+}

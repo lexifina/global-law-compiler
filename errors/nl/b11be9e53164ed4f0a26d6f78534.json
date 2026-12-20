@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b11be9e53164ed4f0a26d6f78534",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2005/24-BWBR0017959",
+ "act_title": "Regeling verstrekkingen asielzoekers en andere categorieën vreemdelingen 2005",
+ "provision": "ministeriele-regeling/2005/24-BWBR0017959#art:22d",
+ "quoted_words": "2. Onze Minister verleent de toestemming slechts indien naar zijn oordeel is voldaan aan de normen in Richtlijn 2013/33/EU van het Europees Parlement en de Raad van 26 juni 2013 tot vaststelling van normen voor de opvang van verzoekers om internationale bescherming (herschikking), deze regeling en d",
+ "reason": "cites Richtlijn 2013/33/EU, which is repealed since 2026-06-11 (replaced by CELEX 32024L1346)",
+ "official_url": "https://wetten.overheid.nl/BWBR0017959",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsfr2cf",
+ "proof_ids": []
+}

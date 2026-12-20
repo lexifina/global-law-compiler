@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09e83a8e0978f39df083151422c6",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1992/15",
+ "act_title": "Nuove norme per il funzionamento dell'organo regionale di controllo.",
+ "provision": "acts/legge-regionale/1992/15#art:4",
+ "quoted_words": "7. I casi di incompatibilita' e di ineleggibilita' con la funzione di componente dell'organo di controllo sono stabiliti stabiliti dall'art. 43 della legge n. 142/90.",
+ "reason": "'stabiliti stabiliti': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1992/09/26/092R0600/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq6rv78",
+ "proof_ids": []
+}

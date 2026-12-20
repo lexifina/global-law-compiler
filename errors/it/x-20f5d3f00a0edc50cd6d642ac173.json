@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:20f5d3f00a0edc50cd6d642ac173",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/dpcm/2023/198",
+ "act_title": "Regolamento recante l'organizzazione degli uffici di diretta collaborazione del Ministro delle infrastrutture e dei trasporti e dell'Organismo indipendente di valutazione della performance. (23G00207)",
+ "provision": "normativa/dpcm/2023/198#art:10",
+ "quoted_words": "decreto legislativo 30 aprile 2001, n. 165",
+ "reason": "2001-04-30; 1149/1168 act-date pairs for this number give 2001-03-30. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6vcqd2",
+ "proof_ids": []
+}

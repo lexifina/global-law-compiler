@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2e655c5372980a974e859bf556eb",
+ "country": "hk",
+ "kind": "Dead references",
+ "act": "acts/regulation/2025/60g",
+ "act_title": "Import and Export (Strategic Commodities) Regulations",
+ "provision": "acts/regulation/2025/60g#sec:1c",
+ "quoted_words": "Defined in Annex I(2) EC Directive 2005/94/EC (O.J. L. 10, 14.1.2006, p.16) as having high pathogenicity, as follows:",
+ "reason": "cites Directive 2005/94/EC, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.elegislation.gov.hk/hk/cap60G!en",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00r9ce137",
+ "proof_ids": []
+}

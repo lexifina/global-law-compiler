@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "886dc96c052fc4df47f140ddce11",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/1985/301",
+ "act_title": "Reglement minimummaten en gesloten tijden 1985",
+ "provision": "amvb/1985/301#art:9",
+ "quoted_words": "a. afkomstig is uit een viskwekerij als bedoeld in artikel 3, eerste lid, onderdeel h, van richtlijn nr. 2006/88/EG van de Raad van 24 oktober 2006, betreffende veterinairrechtelijke voorschriften van aquacultuurdieren en de producten daarvan betreffende de preventie en bestrijding van bepaalde ziek",
+ "reason": "cites richtlijn nr. 2006/88/EG, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0003805",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nr0687b",
+ "proof_ids": []
+}

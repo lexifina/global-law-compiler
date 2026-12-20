@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d8960466c83308b80ac50b90abc",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32013R1311.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32013R1311.md#text",
+ "quoted_words": "In the event of of the reunification of Cyprus between 2014 and 2020, the MFF shall be revised to take account of the comprehensive settlement of the Cyprus problem and the additional financial needs resulting from the reunification.",
+ "reason": "'of of': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1311",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6390bdb3f87076824914b523a5b",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1955/12426-transferencia-a-la-partida-no-28-del-pliego-de",
+ "act_title": "Ley N° 12426, Transferencia a la Partida Nº 28 del Pliego de Relaciones Exteriores del Presupuesto de 1955",
+ "provision": "leyes/1955/12426-transferencia-a-la-partida-no-28-del-pliego-de#text",
+ "quoted_words": "Transferencia a la Partida N? 28 del del Pliego de Relaciones Exteriores del Presupuesto de 1955.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/12426.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01px948ce",
+ "proof_ids": []
+}

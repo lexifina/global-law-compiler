@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "7c8a5369e6bfa41fecd5d2d2ab8a",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/decreto-lei/2007/206",
+ "act_title": "Decreto-Lei n.º 206/2007",
+ "provision": "legislacao/decreto-lei/2007/206#art:4",
+ "quoted_words": "1 - As autorizações de colocação no mercado concedidas para produtos fitofarmacêuticos contendo a substância activa warfarina ou tolilfluanida são revistas até 31 de Junho de 2007, em conformidade com as disposições do Decreto-Lei n.º 94/98, de 15 de Abril, verificando-se, em especial:",
+ "reason": "'31 de Junho de 2007': no such date",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2007-638512",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yw8rs53",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_533dc47cb476d8da",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar",
+  "pf-f4759f7dd271#date_2007_6_31"
+ ]
+}

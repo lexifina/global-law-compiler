@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66076bb142572e626cfab48c0476",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto-ley/2021/BOE-A-2021-17910",
+ "act_title": "Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea en las materias de bonos garantizados, distribución transfronteriza de organismos de inversión colectiva, datos abiertos y reutilización de la información del sector público, ejercicio de derechos de autor y derechos afines aplicables a determinadas transmisiones en línea y a las retransmisiones de programas de radio y televisión, exenciones temporales a determinadas importaciones y suministros, de personas consumidoras y para la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes.",
+ "provision": "estatal/real-decreto-ley/2021/BOE-A-2021-17910#art:8-11",
+ "quoted_words": "ransportar viajeros de pie y que esté provisto de asientos y preparado para viajeros de pie), tal como se definen en el artículo 3, puntos 2 y 3, del Reglamento (CE) n.º 661/2009 del Parlamento Europeo y del Consejo, de 13 de julio de 2009, relativo a los requisitos de homologación de tipo referente",
+ "reason": "cites Reglamento (CE) n.º 661/2009, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvech35",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5c1d06cd4beb8a2bc19238d4f22",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2000/574-political-parties",
+ "act_title": "Political Parties Act, 2000 (Act 574)",
+ "provision": "acts/2000/574-political-parties#sec:2",
+ "quoted_words": "(b) requires any person to join any particular political party contrary to subsection (2),commits an offence and shall on summary conviction be liable to a minimum fine of two million cedis or to imprisonment for a term not exceeding five years or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2000-02-23",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1905",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv11e3e",
+ "proof_ids": []
+}

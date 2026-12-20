@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9eff5b21249fef8520eca49db4ba",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1998/1998-03-09-n1",
+ "act_title": "Règlement ministériel du 9 mars 1998 autorisant l'importation de pommes de terre autres que les pommes de terre de semence originaires de la république de Slovénie.",
+ "provision": "acts/rmin/1998/1998-03-09-n1#art:2",
+ "quoted_words": "l)les inspections requises à l'article 12 de la directive 77/93/CEE doivent être effectuées par les agents du service;",
+ "reason": "cites directive 77/93/CEE, which is repealed since 2000-07-29 (replaced by CELEX 32000L0029)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1998/03/09/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzfz9c9",
+ "proof_ids": []
+}

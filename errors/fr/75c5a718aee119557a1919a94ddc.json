@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75c5a718aee119557a1919a94ddc",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-17-630581",
+ "act_title": "Arrêté du 17 janvier 2001 relatif aux ceintures de sécurité et aux systèmes de retenue des véhicules à moteur.",
+ "provision": "textes/arrete/2001/arrete-2001-01-17-630581#art:6",
+ "quoted_words": "nte séparément des véhicules auxquels ils sont destinés, conformément aux paragraphes 2.1.5.2, 2.2 et 2.9 de l'annexe 1 et des annexes 10 et 17 de la directive 2000/3/CE susvisée.\n\nLes sièges passagers des véhicules munis d'airbag doivent être munis d'une étiquette d'avertissement conformément aux p",
+ "reason": "cites directive 2000/3/CE, which is repealed since 2014-10-30",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ner4b82",
+ "proof_ids": []
+}

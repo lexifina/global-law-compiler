@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3ea45f94c54bf7097c681dc0052",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "statut/2006/111-82",
+ "act_title": "Статут Лекарске коморе Србије",
+ "provision": "statut/2006/111-82#art:162",
+ "quoted_words": "Иницијативу за опозив председника извршног одбора одбора, уз писано образложење, може поднети најмање једна трећина чланова скупштине регионалне коморе, или једна трећина чланова извршног одбора.",
+ "reason": "'одбора одбора': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/6482311e-822a-4372-8432-c2c6bc4d44fa",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020mmh36c",
+ "proof_ids": []
+}

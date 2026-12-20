@@ -1,0 +1,6 @@
+Private lawspec research, 17 Dec 2026. Not for distribution.
+This extension uses the adapted checks in ../src/Audit.lean; see ../NOTICE
+and the unchanged Apache License 2.0 at ../LICENSE. CheckIO.lean invokes
+those local checks; no new text or code copied from upstream. Inherited
+arithmetic, proofs, snapshots and input profile: see ../NOTICE, ../PRIOR.sha256,
+../METHOD.md and ../bound/NOTICE. Saved outputs are for internal verification.

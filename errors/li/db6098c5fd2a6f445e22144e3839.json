@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db6098c5fd2a6f445e22144e3839",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-784-10-2023216000",
+ "act_title": "Gesetz vom 5. April 2023 über die elektronische Kommunikation (Kommunikationsgesetz; KomG)",
+ "provision": "lr-784-10-2023216000#art:35",
+ "quoted_words": "1) Netzbetreiber im Sinne von Art. 2 Ziff. 1 der Richtlinie 2014/61/EU haben das Recht und auf schriftlichen Antrag eines gemeldeten Anbieters die Pflicht, Zugang zu ihren physischen Infrastrukturen anzubieten bzw. zu gewähren.",
+ "reason": "cites Richtlinie 2014/61/EU, which is repealed since 2026-05-12 (replaced by CELEX 32024R1309)",
+ "official_url": "https://www.gesetze.li/konso/2023216000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbzrg12",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18a45722ba4410f9a71528693c79",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/receita-federal/instrucoes-normativas/1992/instrucao-normativa-dprf-67-de-1992",
+ "act_title": "Instrução Normativa DPRF nº 67, de 26 de maio de 1992",
+ "provision": "reguladores/receita-federal/instrucoes-normativas/1992/instrucao-normativa-dprf-67-de-1992#art:7",
+ "quoted_words": "II - tratando-se de débito vencido antes de 1o de janeiro de 1992, far-se-á, inicialmente, a sua consolidação em 2 de janeiro de 1992.O montante assim apurado será convertido em em quantidade de UFIR, mediantedivisão pelo valor desta em 2 de janeiro de 1992, correspondente a Cr$ 597,06.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009s55e3e",
+ "proof_ids": []
+}

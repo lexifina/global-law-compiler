@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "202862a79c0cac316c723fe14541",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1967/1199-autorisation-de-tombola",
+ "act_title": "Arrêté n° 1199 portant autorisation de tombola",
+ "provision": "arretes/1967/1199-autorisation-de-tombola#text",
+ "quoted_words": "Le tirage aura lieu en une seule fois le mercredi 15 octobre 1967. Tout billet invendu dont le numéro sortira au tirage sera immédiatement annulé et il sera procédé à des tirages successifs",
+ "reason": "'mercredi 15 octobre 1967': 1967-10-15 is not a mercredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-1199-portant-autorisation-de-tombola/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8c2yde",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_99bd3db5b97105aa",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

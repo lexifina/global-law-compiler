@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56252bd08aadf0d142cd1d77f924",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1961/13725-derogando-el-art-12o-de-la-ley-de-ascensos",
+ "act_title": "Ley N° 13725, Derogando el Art. 12º, de la Ley de Ascensos del Ejército, Nº 13440",
+ "provision": "leyes/1961/13725-derogando-el-art-12o-de-la-ley-de-ascensos#text",
+ "quoted_words": "ARTICULO UNICO.— Derógase el el artículo 12%, de la Ley de Ascensos del Ejército, N 13440.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/13725.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxdcr51",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6f56a3b8059a14f3db90992cacd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1304",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della birra e del malto.",
+ "provision": "normativa/dpr/1960/1304#ccnl-industria-della-birra-e-malto-parte:i/art:22",
+ "quoted_words": "Le parti danno atto che l'anzianita' valida) agli effetti del diritto al premio dei anzianita' non deve essere stata interrotta da risoluzioni del rapporto di lavoro, salvo naturalmente il caso che tale risoluzione sia stata revocata dall'azienda; con riconoscimento di anzianita' pregressa.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ccpvx9c",
+ "proof_ids": []
+}

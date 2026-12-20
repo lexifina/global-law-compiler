@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39f0e652eeeac88e058169e4ad4b",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2012/arrete-2012-07-04-175915",
+ "act_title": "Arrêté du 4 juillet 2012 fixant les modalités d'organisation et la nature des épreuves de l'examen professionnel prévu à l'article 5 du décret n° 2011-489 du 4 mai 2011 relatif au corps des techniciens supérieurs du ministère chargé de l'agriculture (recrutement dans le grade de technicien)",
+ "provision": "textes/arrete/2012/arrete-2012-07-04-175915#art:3",
+ "quoted_words": "L'épreuve orale d'admission consiste en une épreuve de reconnaissance des acquis de l'expérience professionnelle (durée : quarante minutes maximum.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mk6vdc3",
+ "proof_ids": []
+}

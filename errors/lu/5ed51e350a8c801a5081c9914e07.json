@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ed51e350a8c801a5081c9914e07",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1991/1991-01-07-n1",
+ "act_title": "Règlement ministériel du 7 janvier 1991 fixant les critères d'attribution des autorisations aux transporteurs luxembourgeois pour l'admission aux transports nationaux de marchandises par route dans un autre Etat membre des Communautés Européennes.",
+ "provision": "acts/rmin/1991/1991-01-07-n1#art:5",
+ "quoted_words": "Il en est de même si des infractions graves ou répétées au règlement (CEE) no 4059/89 du Conseil des Communautés Européennes du 21 décembre 1989 fixant les conditions d'admission de transporteurs non-résidents aux transports nationaux de marchandises par route dans un Etat membre ont été constatées.",
+ "reason": "cites règlement (CEE) no 4059/89, which is expired since 1992-12-31",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1991/01/07/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzd52c0",
+ "proof_ids": []
+}

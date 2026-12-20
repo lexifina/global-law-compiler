@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "eb26e2508c888da5a52e1109aa19",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/transporturi/2012/1359",
+ "act_title": "Ordinul nr. 1.359/2012 pentru modificarea și completarea Normativului feroviar \"Vehicule de cale ferată. Tipuri de revizii și reparații planificate. Normele de timp sau normele de kilometri parcurși pentru efectuarea reviziilor și reparațiilor planificate\", aprobat prin Ordinul ministrului transporturilor și infrastructurii nr. 315/2011",
+ "provision": "ordin/transporturi/2012/1359#ann:4/text",
+ "quoted_words": "ul SR CEI 60050(191):2002/A1:2005 [10] Convenția privind transporturile internaționale feroviare (COTIF), anexa la \"Protocolul 1999\" Vilnius 26 mai - 31 iunie 1999 [11] Ordinul ministrului transporturilor nr. 535/2007 privind aprobarea normelor pentru acordarea licenței de transport feroviar și a ce",
+ "reason": "'31 iunie 1999': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/141197",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zy4zm1e",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_f1f06aa2a0d667c0",
+  "pf-a05ca6f52d0b#date_1999_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0efb36657608dcd2fd067f4824e8",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r69590",
+ "act_title": "Resolución 5046 -E ENACOM/17",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r69590#art:21",
+ "quoted_words": "El aumento o disminución de los contratos, en en los términos del artículo 12 del Decreto Delegado",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res5046.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027fnh56",
+ "proof_ids": []
+}

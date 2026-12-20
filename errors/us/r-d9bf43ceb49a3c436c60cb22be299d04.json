@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d9bf43ceb49a3c436c60cb22be299d04",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/krs-chapter-423",
+ "act_title": "Kentucky Revised Statutes, Chapter 423: Notaries Public And Commissioners Of Foreign Deeds",
+ "provision": "code/krs-chapter-423#sec:423-390",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=39284",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025nbdxfe",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "acb2e370cb820eef733144bf4434",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rmin/1994/1994-07-20-n1",
+ "act_title": "Règlement ministériel du 20 juillet 1994 ayant pour objet de fixer le calendrier des vacances et congés scolaires à l'Institut supérieur de technologie pour l'année académique 1994/95.",
+ "provision": "acts/rmin/1994/1994-07-20-n1#art:2",
+ "quoted_words": "4.Vacances de Pâques: du dimanche 9 avril au lundi 23 avril 1995",
+ "reason": "'lundi 23 avril 1995': 1995-04-23 is not a lundi",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1994/07/20/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzeksed",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_18d6e9df7761873b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ffbd5009d198bf83cf8ed1579c0",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "clinical-trials-regulation",
+ "act_title": "Regulation (EU) No 536/2014 of the European Parliament and of the Council of 16 April 2014 on clinical trials on medicinal products for human use, and repealing Directive 2001/20/EC Text with EEA relevance",
+ "provision": "clinical-trials-regulation#art:35",
+ "quoted_words": "or her legally designated representative, whichever is sooner and the information referred to in Article 29(2) shall be given as soon as possible to the the subject or his or her legally designated representative, whichever is sooner.\nFor the purposes of point (b), where informed consent has been o",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0536",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3yzh38",
+ "proof_ids": []
+}

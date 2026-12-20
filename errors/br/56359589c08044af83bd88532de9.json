@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56359589c08044af83bd88532de9",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "estados/acre/leis/2021/lei-3730-de-2021",
+ "act_title": "Lei nº 3.730, de 20 de abril de 2021, do Estado do Acre",
+ "provision": "estados/acre/leis/2021/lei-3730-de-2021#art:18",
+ "quoted_words": "c) R$ 300,00 (duzentos reais) por metro cúbico;",
+ "reason": "'300,00 (duzentos reais)': the words say 200, the figures 300",
+ "official_url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/6175",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0075q5cd0",
+ "proof_ids": []
+}

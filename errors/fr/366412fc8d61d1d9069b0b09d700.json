@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "366412fc8d61d1d9069b0b09d700",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-01-25-866714",
+ "act_title": "Arrêté du 25 janvier 2010 relatif aux méthodes et critères d'évaluation de l'état écologique, de l'état chimique et du potentiel écologique des eaux de surface pris en application des articles R. 212-10, R. 212-11 et R. 212-18 du code de l'environnement",
+ "provision": "textes/arrete/2010/arrete-2010-01-25-866714#art:7",
+ "quoted_words": "lité de l'état écologique des eaux douces de surface sont établis à l'annexe 3 au présent arrêté. Ces indicateurs et valeurs seuils sont conformes la décision du 2018/229/CE de la Commission européenne du 12 février 2018. Ces valeurs numériques précisent pour ces éléments de qualité la limite entre",
+ "reason": "cites décision du 2018/229/CE, which is repealed since 2024-02-26 (replaced by CELEX 32024D0721)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mm4n62f",
+ "proof_ids": []
+}

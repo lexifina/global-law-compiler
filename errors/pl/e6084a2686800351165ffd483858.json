@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6084a2686800351165ffd483858",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2025/201",
+ "act_title": "Obwieszczenie Ministra Sprawiedliwości z dnia 17 stycznia 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie ustroju i organizacji Centralnej Informacji Krajowego Rejestru Sądowego oraz trybu i sposobu udzielania informacji z Rejestru, wydawania dokumentów oraz kopii dokumentów z katalogu, udostępniania dokumentów z repozytorium dokumentów finansowych, a także struktury udostępnianych informacji o podmiotach wpisanych do Rejestru",
+ "provision": "acts/DU/2025/201#par:4",
+ "quoted_words": "w rozporządzeniu wykonawczym Komisji (UE) 2015/884 z dnia 8 czerwca 2015 r. ustanawiającym specyfikacje techniczne",
+ "reason": "cites rozporządzeniu wykonawczym Komisji (UE) 2015/884, which is repealed since 2021-01-17 (replaced by CELEX 32020R2244)",
+ "official_url": "https://eli.gov.pl/eli/DU/2025/201/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xwe4026",
+ "proof_ids": []
+}

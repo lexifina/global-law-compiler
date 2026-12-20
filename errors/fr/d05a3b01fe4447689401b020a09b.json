@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d05a3b01fe4447689401b020a09b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/03/arrete-2006-03-03-264431",
+ "act_title": "Arrêté du 3 mars 2006 portant ouverture de concours pour le recrutement d'ingénieurs en chef territoriaux et fixant la liste des centres d'épreuves écrites (session 2006)",
+ "provision": "2006/03/arrete-2006-03-03-264431#text",
+ "quoted_words": "Les candidats pourront également se préinscrire à ces concours sur le site internet du CNFPT (www.cnfpt.fr), du lundi 2 mai 2006 au vendredi 26 mai 2006. Les candidats devront ensuite imprimer leur dossier d'inscription ainsi rempli, le signer, le compléter des pièces justificatives demandées et fai",
+ "reason": "'lundi 2 mai 2006': 2006-05-02 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ms7e6d9",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5c1ed2b2bdc0c5ea",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

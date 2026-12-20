@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "854c50e0a511fb09ba1ef4e22df5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/06/arrete-2015-05-12-664157",
+ "act_title": "Arrêté du 12 mai 2015 portant ouverture de concours d'animateur par le centre de gestion de la Guyane",
+ "provision": "2015/06/arrete-2015-05-12-664157#text",
+ "quoted_words": "Epreuves écrites d'admissibilité : à compter du mercredi 17 septembre 2015 à Cayenne (Guyane française).",
+ "reason": "'mercredi 17 septembre 2015': 2015-09-17 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqwnv1e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ac3af2c3907aec69",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

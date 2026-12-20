@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "540e545bf5626a91c310909e79c8",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2020/42678",
+ "act_title": "Decreto Ejecutivo 42678",
+ "provision": "decretos-ejecutivos/2020/42678#art:1",
+ "quoted_words": "Ver detalles de la información de los Centros de meteorología espacial en el Apéndice 2 del presente RAC, punto 6. 6.1 y Tabla A2-3. Plantilla para mensaje de aviso sobre sobre las condiciones meteorológicas espaciales.",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=93047&param2=123366&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dmtrwbd",
+ "proof_ids": []
+}

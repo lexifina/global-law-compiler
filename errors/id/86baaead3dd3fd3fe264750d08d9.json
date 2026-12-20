@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86baaead3dd3fd3fe264750d08d9",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "acts/perda/2018/31",
+ "act_title": "PENGELOLAAN BARANG MILIK DAERAH",
+ "provision": "acts/perda/2018/31#art:473",
+ "quoted_words": "dimaksud pada pada ayat (2)",
+ "reason": "doubled 'pada' in 2 places",
+ "official_url": "https://jdih.kotawaringinbaratkab.go.id/dokumen/920.pdf",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00tjech41",
+ "proof_ids": []
+}

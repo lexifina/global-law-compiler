@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 532" width="980" height="532" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" role="img" aria-label="How a contribution is checked and counted">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker></defs>
+<rect x="0" y="0" width="980" height="532" fill="#f7f8fa"/>
+<text x="101.0" y="30" text-anchor="middle" fill="#5b6475" font-size="12.5" font-weight="600">Submit</text>
+<text x="285.0" y="30" text-anchor="middle" fill="#5b6475" font-size="12.5" font-weight="600">Intake</text>
+<text x="470.0" y="30" text-anchor="middle" fill="#5b6475" font-size="12.5" font-weight="600">Check</text>
+<text x="662.0" y="30" text-anchor="middle" fill="#5b6475" font-size="12.5" font-weight="600">Decide</text>
+<text x="866.0" y="30" text-anchor="middle" fill="#5b6475" font-size="12.5" font-weight="600">Record</text>
+<rect x="206" y="50" width="158" height="384" rx="8" fill="#ffffff" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="285.0" y="158.0" text-anchor="middle" fill="#1d2330" font-weight="600">Intake, every 30 minutes</text>
+<text x="285.0" y="174.0" text-anchor="middle" fill="#5b6475"></text>
+<text x="285.0" y="190.0" text-anchor="middle" fill="#5b6475">form or file read</text>
+<text x="285.0" y="206.0" text-anchor="middle" fill="#5b6475">schema checked</text>
+<text x="285.0" y="222.0" text-anchor="middle" fill="#5b6475">act found:</text>
+<text x="285.0" y="238.0" text-anchor="middle" fill="#5b6475">held: provision key</text>
+<text x="285.0" y="254.0" text-anchor="middle" fill="#5b6475">and link</text>
+<text x="285.0" y="270.0" text-anchor="middle" fill="#5b6475">not held: official</text>
+<text x="285.0" y="286.0" text-anchor="middle" fill="#5b6475">source lookup queued</text>
+<text x="285.0" y="302.0" text-anchor="middle" fill="#5b6475">routed to its lane</text>
+<text x="285.0" y="318.0" text-anchor="middle" fill="#5b6475">draft reply and</text>
+<text x="285.0" y="334.0" text-anchor="middle" fill="#5b6475">status table written</text>
+<rect x="16" y="50" width="170" height="84" rx="8" fill="#eef1f6" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="101.0" y="80.0" text-anchor="middle" fill="#1d2330" font-weight="600">A new error</text>
+<text x="101.0" y="96.0" text-anchor="middle" fill="#5b6475">act, provision, exact words,</text>
+<text x="101.0" y="112.0" text-anchor="middle" fill="#5b6475">what is wrong, official link</text>
+<line x1="186" y1="92.0" x2="204" y2="92.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="364" y1="92.0" x2="382" y2="92.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="384" y="50" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="470.0" y="88.0" text-anchor="middle" fill="#1d2330" font-weight="600">Two blind readers</text>
+<text x="470.0" y="104.0" text-anchor="middle" fill="#5b6475">see the words, not the claim</text>
+<line x1="556" y1="92.0" x2="574" y2="92.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="576" y="50" width="172" height="84" rx="8" fill="#ffffff" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="662.0" y="88.0" text-anchor="middle" fill="#1d2330" font-weight="600">Adjudication if they differ;</text>
+<text x="662.0" y="104.0" text-anchor="middle" fill="#5b6475">official page checked</text>
+<line x1="748" y1="92.0" x2="766" y2="92.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="768" y="50" width="196" height="84" rx="8" fill="#ffffff" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="866.0" y="80.0" text-anchor="middle" fill="#1d2330" font-weight="600">Counted once, credited</text>
+<text x="866.0" y="96.0" text-anchor="middle" fill="#5b6475">same key, same error;</text>
+<text x="866.0" y="112.0" text-anchor="middle" fill="#5b6475">withdrawn if disproved</text>
+<rect x="16" y="150" width="170" height="84" rx="8" fill="#eef1f6" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="101.0" y="180.0" text-anchor="middle" fill="#1d2330" font-weight="600">A detection method</text>
+<text x="101.0" y="196.0" text-anchor="middle" fill="#5b6475">text units in, flags out;</text>
+<text x="101.0" y="212.0" text-anchor="middle" fill="#5b6475">its own precision if run</text>
+<line x1="186" y1="192.0" x2="204" y2="192.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="364" y1="192.0" x2="382" y2="192.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="384" y="150" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="470.0" y="180.0" text-anchor="middle" fill="#1d2330" font-weight="600">Sandbox run on a seeded</text>
+<text x="470.0" y="196.0" text-anchor="middle" fill="#5b6475">sample: no network, no keys,</text>
+<text x="470.0" y="212.0" text-anchor="middle" fill="#5b6475">CPU, memory and time limits</text>
+<line x1="556" y1="192.0" x2="574" y2="192.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="576" y="150" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="662.0" y="180.0" text-anchor="middle" fill="#1d2330" font-weight="600">Blind random test, as for</text>
+<text x="662.0" y="196.0" text-anchor="middle" fill="#5b6475">our own kinds: 300 drawn,</text>
+<text x="662.0" y="212.0" text-anchor="middle" fill="#5b6475">at most 1 wrong</text>
+<line x1="748" y1="192.0" x2="766" y2="192.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="768" y="150" width="196" height="84" rx="8" fill="#ffffff" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="866.0" y="180.0" text-anchor="middle" fill="#1d2330" font-weight="600">Certified kind: counted in bulk.</text>
+<text x="866.0" y="196.0" text-anchor="middle" fill="#5b6475">Otherwise its flags join the</text>
+<text x="866.0" y="212.0" text-anchor="middle" fill="#5b6475">reading queue one by one</text>
+<rect x="16" y="250" width="170" height="84" rx="8" fill="#eef1f6" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="101.0" y="280.0" text-anchor="middle" fill="#1d2330" font-weight="600">A formal library entry</text>
+<text x="101.0" y="296.0" text-anchor="middle" fill="#5b6475">Lean lemma or theory,</text>
+<text x="101.0" y="312.0" text-anchor="middle" fill="#5b6475">or a Z3 encoding</text>
+<line x1="186" y1="292.0" x2="204" y2="292.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="364" y1="292.0" x2="382" y2="292.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="384" y="250" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="470.0" y="280.0" text-anchor="middle" fill="#1d2330" font-weight="600">Sandbox compile: no sorry,</text>
+<text x="470.0" y="296.0" text-anchor="middle" fill="#5b6475">admit or new axioms;</text>
+<text x="470.0" y="312.0" text-anchor="middle" fill="#5b6475">every check-sat answers</text>
+<line x1="556" y1="292.0" x2="574" y2="292.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="576" y="250" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="662.0" y="280.0" text-anchor="middle" fill="#1d2330" font-weight="600">Review: the statement says</text>
+<text x="662.0" y="296.0" text-anchor="middle" fill="#5b6475">what is claimed and is</text>
+<text x="662.0" y="312.0" text-anchor="middle" fill="#5b6475">reusable across countries</text>
+<line x1="748" y1="292.0" x2="766" y2="292.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="768" y="250" width="196" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="866.0" y="280.0" text-anchor="middle" fill="#1d2330" font-weight="600">Library index, credited.</text>
+<text x="866.0" y="296.0" text-anchor="middle" fill="#5b6475">A claimed defect in a law</text>
+<text x="866.0" y="312.0" text-anchor="middle" fill="#5b6475">goes to adjudication</text>
+<rect x="16" y="350" width="170" height="84" rx="8" fill="#eef1f6" stroke="#c3cad6" stroke-width="1.2"/>
+<text x="101.0" y="380.0" text-anchor="middle" fill="#1d2330" font-weight="600">A linting or macro rule</text>
+<text x="101.0" y="396.0" text-anchor="middle" fill="#5b6475">bill impact, collisions,</text>
+<text x="101.0" y="412.0" text-anchor="middle" fill="#5b6475">internal inconsistency</text>
+<line x1="186" y1="392.0" x2="204" y2="392.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="364" y1="392.0" x2="382" y2="392.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="384" y="350" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="470.0" y="380.0" text-anchor="middle" fill="#1d2330" font-weight="600">Scored on the frozen</text>
+<text x="470.0" y="396.0" text-anchor="middle" fill="#5b6475">held-out samples our own</text>
+<text x="470.0" y="412.0" text-anchor="middle" fill="#5b6475">engines are scored on</text>
+<line x1="556" y1="392.0" x2="574" y2="392.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="576" y="350" width="172" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="662.0" y="380.0" text-anchor="middle" fill="#1d2330" font-weight="600">Adopted only if it lifts</text>
+<text x="662.0" y="396.0" text-anchor="middle" fill="#5b6475">the held-out score and keeps</text>
+<text x="662.0" y="412.0" text-anchor="middle" fill="#5b6475">the precision floor</text>
+<line x1="748" y1="392.0" x2="766" y2="392.0" stroke="#5b6475" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="768" y="350" width="196" height="84" rx="8" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4" stroke-width="1.2"/>
+<text x="866.0" y="388.0" text-anchor="middle" fill="#1d2330" font-weight="600">Engine release, credited;</text>
+<text x="866.0" y="404.0" text-anchor="middle" fill="#5b6475">its score published with it</text>
+<path d="M 798 150 C 798 143, 500.0 143, 470.0 136" fill="none" stroke="#2f5fb3" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M 782 250 C 774 240, 788 240, 702.0 136" fill="none" stroke="#2f5fb3" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#a)"/>
+<text x="384" y="44" fill="#2f5fb3" font-size="11.5">Our own error pipeline: same readers, same checks, same counting rule</text>
+<rect x="16" y="457" width="26" height="14" rx="3" fill="#ffffff" stroke="#c3cad6"/><text x="50" y="468" fill="#1d2330">runs automatically now</text>
+<rect x="220" y="457" width="26" height="14" rx="3" fill="#ffffff" stroke="#5b6475" stroke-dasharray="5 4"/><text x="254" y="468" fill="#1d2330">manual for now, or built but switched off</text>
+<line x1="520" y1="464" x2="550" y2="464" stroke="#2f5fb3" stroke-width="1.3" marker-end="url(#a)"/><text x="558" y="468" fill="#1d2330">joins our error pipeline</text>
+<text x="16" y="498" fill="#5b6475">Nothing is loosened for contributions: the same readers, official checks and counting rule apply, and each error counts once.</text>
+<text x="16" y="516" fill="#5b6475">Credit: every record keeps the contributor (as they choose to be named), the issue or pull request and the date.</text>
+</svg>

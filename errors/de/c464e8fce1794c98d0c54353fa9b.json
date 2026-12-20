@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c464e8fce1794c98d0c54353fa9b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/dgbanksa",
+ "act_title": "Satzung DG BANK AG",
+ "provision": "bund/gesetze/dgbanksa#par:2",
+ "quoted_words": "3. Die Aktiengesellschaft betreibt als Zentralkreditinstitut den Liquiditätsausgleich entsprechend Art. 4 Abs. 7 lit. n der EG-Großkreditrichtlinie (Richtlinie 92/121/EWG des Rates vom 21. Dezember 1992 über die Überwachung und Kontrolle der Großkredite von Kreditinstituten) für die angeschlossenen",
+ "reason": "cites Richtlinie 92/121/EWG, which is repealed since 2000-06-14 (replaced by CELEX 32000L0012)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f64zrfc",
+ "proof_ids": []
+}

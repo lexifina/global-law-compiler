@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63f79b3c7c3c0ec095fd9c1b15e3",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "rijkswet/1995/51",
+ "act_title": "Rijksoctrooiwet 1995",
+ "provision": "rijkswet/1995/51#art:54c",
+ "quoted_words": "d. de handelingen die zijn toegestaan op grond van artikel 13, zesde lid, van Richtlijn 2001/82/EG van het Europees Parlement en de Raad van 6 november 2001 tot vaststelling van een communautair wetboek betreffende geneesmiddelen voor diergeneeskundig gebruik (PbEG 2001, L 311) of artikel 10, zesde",
+ "reason": "cites Richtlijn 2001/82/EG, which is repealed since 2022-01-27 (replaced by CELEX 32019R0006)",
+ "official_url": "https://wetten.overheid.nl/BWBR0007118",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrhrb60",
+ "proof_ids": []
+}

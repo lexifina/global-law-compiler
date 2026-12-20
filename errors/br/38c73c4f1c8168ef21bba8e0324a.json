@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38c73c4f1c8168ef21bba8e0324a",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "federal/leis/1977/lei-6448-de-1977",
+ "act_title": "Dispõe sobre a organização política e administrativa dos Municípios dos Territórios Federais, e dá outras providências (Lei nº 6.448, de 11 de outubro de 1977)",
+ "provision": "federal/leis/1977/lei-6448-de-1977#art:17",
+ "quoted_words": "Parágrafo único - O número de Vereadores será de 9 (nove) nos Municípios das Capitais e de 5 (cinco) nos demais, acrescentando-se mais um para cada 30.00 (trinta mil) habitantes do Município, não podendo ultrapassar, respectivamente, o número de 15 (quinze) e de 9 (nove) Vereadores.",
+ "reason": "'30.00 (trinta mil)': the words say 30000, the figures 30",
+ "official_url": "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l6448.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009zy14fb",
+ "proof_ids": []
+}

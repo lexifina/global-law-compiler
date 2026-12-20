@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ef1f44085999d685bebc42f596b3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/07/arrete-2011-07-12-403978",
+ "act_title": "Arrêté du 12 juillet 2011 portant ouverture de concours de technicien territorial au titre de l'année 2012 organisés par le centre de gestion de la fonction publique territoriale de la Loire-Atlantique en convention avec les centres de gestion de Maine-et-Loire, de la Mayenne, de la Sarthe et de la Vendée",
+ "provision": "2011/07/arrete-2011-07-12-403978#text",
+ "quoted_words": "La demande d'inscription se fera auprès du centre de gestion du jeudi 3 au vendredi 30 novembre 2011 :",
+ "reason": "'vendredi 30 novembre 2011': 2011-11-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpr8k9c",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_9433f610cdcc6518",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

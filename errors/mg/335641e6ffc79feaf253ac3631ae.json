@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "335641e6ffc79feaf253ac3631ae",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "decrets/2010/2010-814-declarant-chomee-et-payee-la-journee-du-mercredi",
+ "act_title": "Décret n° 2010-814 du 20 septembre 2010 déclarant chômée et payée la journée du mercredi 17 novembre 2010, jour de la tenue de référendum constitutionnel",
+ "provision": "decrets/2010/2010-814-declarant-chomee-et-payee-la-journee-du-mercredi#art:1",
+ "quoted_words": "La journée du jeudi 17 novembre 2010, jour de la tenue du référendum constitutionnel, est déclarée chômée et payée.",
+ "reason": "'jeudi 17 novembre 2010': 2010-11-17 is not a jeudi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2010-814#id=40474",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jw6pra0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_bd8e2d0cddde993f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

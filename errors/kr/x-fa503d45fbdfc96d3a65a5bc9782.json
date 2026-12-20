@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fa503d45fbdfc96d3a65a5bc9782",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/2001/의료급여법시행규칙",
+ "act_title": "",
+ "provision": "부령/2001/의료급여법시행규칙#art:35-2",
+ "quoted_words": "법 제32조제4항에서 “보건복지부령으로 정하는 사항이 기재된 서류”",
+ "reason": "Act 32(4) concerns ministerial power to have the review service assist, under a Presidential Decree. Only Act 32(5) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288079&efYd=20260710&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

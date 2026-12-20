@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0475e566d438fb8ec20ef2e15c4",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2015/461",
+ "act_title": "Besluit implementatie richtlijn 2012/34/EU tot instelling van één Europese spoorwegruimte",
+ "provision": "amvb/2015/461#art:1",
+ "quoted_words": "uitvoeringsverordening (EU) 2015/429: uitvoeringsverordening (EU) 2015/429 van de Europese Commissie van 13 maart 2015 tot vaststelling van de modaliteiten voor het opleggen van heffingen voor de kosten van geluidshinder (PbEU 2015, L 70/36);",
+ "reason": "cites uitvoeringsverordening (EU) 2015/429, which is repealed since 2024-02-10 (replaced by CELEX 32024R0327)",
+ "official_url": "https://wetten.overheid.nl/BWBR0037315",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvz3q48",
+ "proof_ids": []
+}

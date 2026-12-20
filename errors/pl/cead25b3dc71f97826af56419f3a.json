@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cead25b3dc71f97826af56419f3a",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2018/4024",
+ "act_title": "Uchwała nr XLIII/279/18 Rady Powiatu Kolneńskiego z dnia 8 października 2018 r. w sprawie uchwalenia statutu Powiatu Kolneńskiego",
+ "provision": "acts/uchwala/2018/4024#par:2~2",
+ "quoted_words": "6) statucie - należy przez to rozumieć Statut Powiatu Kolneńskiego;",
+ "reason": "two subdivisions of one list are designated (6)",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2018&book=0&position=4024",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01s6mrea2",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_340498de04ba5ba5",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

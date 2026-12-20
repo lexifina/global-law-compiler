@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ebf4e735ba43cf9e0f432e139ed",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2006/506",
+ "act_title": "Besluit Markttoegang financiële ondernemingen Wft",
+ "provision": "amvb/2006/506#art:3a",
+ "quoted_words": "betaaldienstverlener of elektronischgeldinstelling heeft opgezet om de in de Wet ter voorkoming van witwassen en financieren van terrorisme en de in Verordening (EU) 2015/847 van het Europees Parlement en de Raad van 20 mei 2015 betreffende bij geldovermakingen te voegen informatie en tot intrekkin",
+ "reason": "cites Verordening (EU) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020413",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsra063",
+ "proof_ids": []
+}

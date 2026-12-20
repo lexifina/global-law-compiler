@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "860a522acff0aea755c218e6702c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-2223",
+ "act_title": "Real Decreto 175/2004, de 30 de enero, por el que se designa la autoridad de coordinación a efectos del Reglamento (CE) n.º 1148/2001 de la Comisión, de 12 de junio de 2001, sobre los controles de conformidad con las normas de comercialización aplicables en el sector de las frutas y hortalizas frescas.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-2223#art:1",
+ "quoted_words": "Se designa al Secretario General de Comercio Exterior como la autoridad de coordinación a que se refiere el Reglamento (CE) n.º 1148/2001 de la Comisión, de 12 de junio de 2001, encargada de la coordinación y los contactos en lo relativo a los controles de conformidad con las normas de comercializac",
+ "reason": "cites Reglamento (CE) n.º 1148/2001, which is repealed since 2007-12-31 (replaced by CELEX 32007R1580)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2223",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqgfqfd",
+ "proof_ids": []
+}

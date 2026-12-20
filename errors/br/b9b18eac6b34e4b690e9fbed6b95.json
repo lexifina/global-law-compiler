@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b9b18eac6b34e4b690e9fbed6b95",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/48745",
+ "act_title": "DECRETO Nº 48.745, DE 28 DE FEVEREIRO DE 2020.",
+ "provision": "acts/decreto/2020/48745#art:2",
+ "quoted_words": "c) de 1º de setembro de 2011 a 31 de junho de 2021, renovação do incentivo, nos termos do inciso III do caput e o § 15 do inciso II do art. 5º da Lei nº 11.675, de 11 de outubro de 1999; e (NR)",
+ "reason": "'31 de junho de 2021': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=49303&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008d7t884",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_faf72383ecb0399e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

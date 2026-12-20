@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "308eb792b6e34d8a1b1d8c602d5c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/08/arrete-2022-08-16-203427",
+ "act_title": "Arrêté du 16 août 2022 autorisant au titre de l'année 2023 l'ouverture d'un concours externe, d'un concours interne et d'un troisième concours pour le recrutement des greffiers des services judiciaires",
+ "provision": "2022/08/arrete-2022-08-16-203427#text",
+ "quoted_words": "S'agissant du concours externe et du concours interne, les registres d'inscription seront ouverts du vendredi 10 novembre 2022 jusqu'au lundi 9 janvier 2023 à 23 h 59, heure de Paris.",
+ "reason": "'vendredi 10 novembre 2022': 2022-11-10 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mbe9202",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_481d4dcb979ac0e8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b56d3717e8de58b36128d8a614e0",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mgs",
+ "act_title": "Maagaasiseadus (MGS)",
+ "provision": "seadused/mgs#para:37",
+ "quoted_words": "dades selle kolmanda riigi asjaomase ametiasutusega, kust tootmisetapi torustik alguse saab, et tagada torustiku suhtes Euroopa Parlamendi ja nõukogu direktiivides (EL) 2019/692 ja 2009/73/EÜ sätestatud põhimõtete kohaldamine.",
+ "reason": "cites direktiivides (EL) 2019/692, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026095",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grfw9df",
+ "proof_ids": []
+}

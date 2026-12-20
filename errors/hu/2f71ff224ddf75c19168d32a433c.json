@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f71ff224ddf75c19168d32a433c",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2011/4-2011-korm-rendelet",
+ "act_title": "4/2011. (I. 28.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2011/4-2011-korm-rendelet#art:100",
+ "quoted_words": "szegekről, a behajtási eljárás megindításának éve szerinti csoportosításban, valamint a behajthatatlan követelésekről. Ha a monitoring és információs rendszer rendszer nem tartalmazza teljes körűen a kimutatás elkészítéséhez szükséges információkat, akkor a közreműködő szervezet köteles az adatokat",
+ "reason": "'rendszer rendszer': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2011-4-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00spc1e57",
+ "proof_ids": []
+}

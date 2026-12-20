@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83ca3ac3cebb7353b8c1a3cc5219",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "reglement/parlement-communaute-germanophone/2004/2005033003",
+ "act_title": "18 octobre 2004. - Règlement d'ordre intérieur de la Commission de contrôle des dépenses électorales engagées pour l'élection du Conseil ainsi que de contrôle des communications des autorités publiques de la Communauté germanophone adopté le 18 octobre 2004.",
+ "provision": "reglement/parlement-communaute-germanophone/2004/2005033003#art:7",
+ "quoted_words": "dispositions de la loi du 19 mai 1994 ont été violées, elle somme le (les) présidents du (des) parti(s) politique(s) concerné(s) ou le (les) candidats) à émettre un avis écrit.\n\nLa sommation de remettre un avis écrit est communiquée par le président par lettre recommandée.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2005033003.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004v2w796",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:23c3c67e7324f488f24f7c9dd36207ba",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2021/yoic-2021-25-316bfc07",
+ "act_title": "Access to Information and Protection of Privacy Regulation",
+ "provision": "acts/regulation/2021/yoic-2021-25-316bfc07#text",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akpk47c",
+ "proof_ids": []
+}

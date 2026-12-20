@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "82b7763384188b4301a62d6e148c",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "codes/code-d-hygiene",
+ "act_title": "Ordonnance 11-014 2011 du 28 février 2011 portant code d'hygiène",
+ "provision": "codes/code-d-hygiene#art:187",
+ "quoted_words": "s'assurant que les déchets les plus dangereux (objets tranchants et piquants, infectieux ou hautement infectieux soient correctement traités et éliminés dans les établissements ; s'assurant que les options de traitement/destruction soient celles prévues par le plan de gestion des déchets biomédicaux",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://faolex.fao.org/en/documents/LEX-FAOC185842/ordonnance-11-014-2011-du-28-fevrier-2011-portant-code-d-hyg-tcd-2011",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0226yw09d",
+ "proof_ids": []
+}

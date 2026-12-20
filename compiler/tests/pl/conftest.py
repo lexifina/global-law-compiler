@@ -1,0 +1,4 @@
+import sys, pathlib
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "frontends"))
+FIX = pathlib.Path(__file__).resolve().parent / "fixtures"

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b7aaa464cb737beef7f11e82f5c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-14165",
+ "act_title": "Real Decreto 1528/2012, de 8 de noviembre, por el que se establecen las normas aplicables a los subproductos animales y los productos derivados no destinados al consumo humano.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-14165#art:18",
+ "quoted_words": "onterizo de introducción hasta el primer establecimiento de destino del Documento Veterinario Común de Entrada (DVCE) establecido en el anexo III del Reglamento (CE) n.º 136/2004, de la Comisión de 22 de enero de 2004 por el que se establecen los procedimientos de control veterinario en los puestos",
+ "reason": "cites Reglamento (CE) n.º 136/2004, which is repealed since 2021-04-20 (replaced by CELEX 32019R2130)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14165",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs9av96",
+ "proof_ids": []
+}

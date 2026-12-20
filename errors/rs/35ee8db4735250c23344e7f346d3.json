@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35ee8db4735250c23344e7f346d3",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2026/32-3",
+ "act_title": "Уредба о условима и критеријумима усклађености хоризонталне државне помоћи",
+ "provision": "uredba/2026/32-3#art:17",
+ "quoted_words": "Државна помоћ МСП за учешће у пројектима европске територијалне сарадње додељује се за оправдане трошкове, као што су трошкови трошкови запослених, административни трошкови, трошкови пружања саветодавних услуга и услуга подршке које пружају спољни консултанти и пружаоци услуга, трошкови опреме и тро",
+ "reason": "'трошкови трошкови': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bae9245-2ea0-4cec-9d4a-a3d4a5414ae8",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020kxw8f8",
+ "proof_ids": []
+}

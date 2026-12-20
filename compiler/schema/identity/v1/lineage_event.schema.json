@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Lineage event",
+ "description": "One line of the lineage log, in the form a release holds: an event between two different versions of one work, naming addresses in the earlier version (predecessors) and in the later one (successors). The row is written once and never rewritten; a correction is a new event that names the one it supersedes. Checked by compiler/ids/lineage.py and compiler/ids/manifest.py and not here: the two versions differ; a renumbering or a move changes the address; addresses are in NFC and sorted; the day is a day of the calendar; event_id is the hash of the twelve other fields; work and versions are registered (the event constructor alone takes any name there, a release takes registered keys only).",
+ "type": "object", "additionalProperties": false,
+ "required": ["work", "from_version", "to_version", "relation", "predecessors", "successors", "date", "source", "evidence", "confidence", "state", "supersedes", "event_id"],
+ "properties": {
+  "work": {"$ref": "defs.schema.json#/$defs/work_key"},
+  "from_version": {"$ref": "defs.schema.json#/$defs/expression_key"},
+  "to_version": {"$ref": "defs.schema.json#/$defs/expression_key"},
+  "relation": {"enum": ["renumbered", "moved", "split", "merged"]},
+  "predecessors": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "defs.schema.json#/$defs/text"}},
+  "successors": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "defs.schema.json#/$defs/text"}},
+  "date": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/date"}]},
+  "source": {"enum": ["publisher_marks", "amending_act", "text_comparison", "reader_confirmed"]},
+  "evidence": {"oneOf": [{"$ref": "defs.schema.json#/$defs/span_evidence"}, {"$ref": "defs.schema.json#/$defs/identifier_evidence"}, {"$ref": "defs.schema.json#/$defs/review_evidence"}]},
+  "confidence": {"description": "In thousandths; stated by a text comparison and by nothing else.", "oneOf": [{"type": "null"}, {"type": "integer", "minimum": 0, "maximum": 1000}]},
+  "state": {"enum": ["candidate", "accepted"]},
+  "supersedes": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/lineage_key"}]},
+  "event_id": {"$ref": "defs.schema.json#/$defs/lineage_key"}
+ },
+ "allOf": [
+  {
+   "description": "A split has one predecessor and two or more successors.",
+   "if": {"properties": {"relation": {"const": "split"}}},
+   "then": {"properties": {"predecessors": {"maxItems": 1}, "successors": {"minItems": 2}}}
+  },
+  {
+   "description": "A merger has two or more predecessors and one successor.",
+   "if": {"properties": {"relation": {"const": "merged"}}},
+   "then": {"properties": {"predecessors": {"minItems": 2}, "successors": {"maxItems": 1}}}
+  },
+  {
+   "description": "A renumbering or a move has one of each.",
+   "if": {"properties": {"relation": {"enum": ["renumbered", "moved"]}}},
+   "then": {"properties": {"predecessors": {"maxItems": 1}, "successors": {"maxItems": 1}}}
+  },
+  {
+   "description": "A text comparison states its confidence and never gives more than a candidate; every other source is accepted and states none.",
+   "if": {"properties": {"source": {"const": "text_comparison"}}},
+   "then": {"properties": {"confidence": {"type": "integer"}, "state": {"const": "candidate"}}},
+   "else": {"properties": {"confidence": {"type": "null"}, "state": {"const": "accepted"}}}
+  },
+  {
+   "description": "Only a reader's confirmation points at a review, and it points at nothing else.",
+   "if": {"properties": {"source": {"const": "reader_confirmed"}}},
+   "then": {"properties": {"evidence": {"$ref": "defs.schema.json#/$defs/review_evidence"}}},
+   "else": {"properties": {"evidence": {"not": {"$ref": "defs.schema.json#/$defs/review_evidence"}}}}
+  }
+ ]
+}

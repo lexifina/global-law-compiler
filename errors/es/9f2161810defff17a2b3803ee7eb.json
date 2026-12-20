@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9f2161810defff17a2b3803ee7eb",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-1789",
+ "act_title": "Real Decreto 46/2019, de 8 de febrero, por el que se regula la pesquería de atún rojo en el Atlántico Oriental y el Mediterráneo.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-1789#art:8",
+ "quoted_words": "1. Conforme a lo dispuesto en el artículo 32 del Reglamento (UE) n.º 2016/1627 del Parlamento Europeo y el Consejo de 14 de septiembre de 2016, los buques autorizados a pescar atún rojo y aquellos que lo pescan de manera accesoria solo podrán transbordar sus capturas, previa autorización de la Secre",
+ "reason": "cites Reglamento (UE) n.º 2016/1627, which is repealed since 2023-10-16 (replaced by CELEX 32023R2053)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-1789",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htvgq04",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "91645c28ef960221d11965751012",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1981/arrete-1981-07-06-071937",
+ "act_title": "Arrêté du 6 juillet 1981 relatif aux modalités de vérification et d'essais des conditions de sécurité auxquelles doivent satisfaire les tracteurs agricoles et forestiers en cas de renversement",
+ "provision": "textes/arrete/1981/arrete-1981-07-06-071937#art:6-1",
+ "quoted_words": "rotection est du type arceau à deux montants en position avancée, rabattable ou non, selon la méthode décrite aux annexes I (point 1), II et VI de la directive 87/402/CEE du Conseil du 25 juin 1987 relative aux dispositifs de protection en cas de renversement, montés à l'avant des tracteurs agricole",
+ "reason": "cites directive 87/402/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0167)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nbgqc9d",
+ "proof_ids": []
+}

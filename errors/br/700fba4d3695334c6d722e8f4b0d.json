@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "700fba4d3695334c6d722e8f4b0d",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2017/1909",
+ "act_title": "LEI Nº 1909/2017 DE 08 DE MAIO DE 2017",
+ "provision": "acts/lei/2017/1909#art:3",
+ "quoted_words": "b) de 06 (cinco) a 10 (dez) anos: 04 (quatro) pontos;",
+ "reason": "'06 (cinco)': the words say 5, the figures 6",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/fdede24f-a2ad-4d03-808f-79053632920f/resource/bd38ff79-0018-4059-a4b6-71cd0702db40/download/cigadados_publicacoes_2017_05_09.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006e06169",
+ "proof_ids": []
+}

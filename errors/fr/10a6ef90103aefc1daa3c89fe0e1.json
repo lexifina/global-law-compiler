@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10a6ef90103aefc1daa3c89fe0e1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-04-30-789040",
+ "act_title": "Arrêté du 30 avril 2004 relatif aux prescriptions applicables aux installations classées pour la protection de l'environnement soumises à autorisation sous la rubrique n° 2210 abattage d'animaux",
+ "provision": "textes/arrete/2004/arrete-2004-04-30-789040#art:2",
+ "quoted_words": "- agrément des usines de compostage, de production de biogaz, d'incinération ou de transformation : l'agrément au sens du règlement (CE) n° 1774/2004 susvisé.",
+ "reason": "cites règlement (CE) n° 1774/2004, which is repealed since 2008-07-31",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1kbw1c",
+ "proof_ids": []
+}

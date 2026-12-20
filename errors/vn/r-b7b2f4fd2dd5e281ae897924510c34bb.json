@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b7b2f4fd2dd5e281ae897924510c34bb",
+ "country": "vn",
+ "kind": "Repeated word",
+ "act": "acts/quyet-dinh/2023/163-QĐ-UBND",
+ "act_title": "QUYẾT ĐỊNH Ban hành Chương trình công tác năm 2023 của Ủy ban nhân dân tỉnh",
+ "provision": "acts/quyet-dinh/2023/163-QĐ-UBND#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://congkhaivanban.angiang.gov.vn/api/files/download (POST token, file signed-163-qdub-16022023-ban hanh chuong trinh cong tac-2023.pdf)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "vi",
+ "provision_key": "p:028ebvk43",
+ "proof_ids": []
+}

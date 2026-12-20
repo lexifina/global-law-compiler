@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17c4e6a0f8411a1d70f8522b5da9",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16387",
+ "act_title": "Real Decreto 1644/2008, de 10 de octubre, por el que se establecen las normas para la comercialización y puesta en servicio de las máquinas.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16387#art:1",
+ "quoted_words": "2.º Los vehículos de motor y sus remolques cubiertos por la Directiva 70/156/CEE del Consejo, de 6 de febrero de 1970, relativa a la aproximación de las legislaciones de los Estados miembros sobre la homologación de vehículos a motor y de sus remolques, y sus modificaciones, transpuesta por Real Dec",
+ "reason": "cites Directiva 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16387",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr9527a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79372804816cfac45af17494bb07",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bleg",
+ "act_title": "Gesetz über die Errichtung einer Bundesanstalt für Landwirtschaft und Ernährung",
+ "provision": "bund/gesetze/bleg#par:2",
+ "quoted_words": "2. die Bereitstellung der zur Durchführung von Maßnahmen nach Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1290/2005 des Rates vom 21. Juni 2005 über die Finanzierung der Gemeinsamen Agrarpolitik (ABl. L 209 vom 11.08.2005, S. 1) in der jeweils geltenden Fassung erforderlichen Finanzmittel im Rahmen d",
+ "reason": "cites Verordnung (EG) Nr. 1290/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1306)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sc9fb",
+ "proof_ids": []
+}

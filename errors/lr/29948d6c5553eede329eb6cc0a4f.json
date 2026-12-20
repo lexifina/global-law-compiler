@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "29948d6c5553eede329eb6cc0a4f",
+ "country": "lr",
+ "kind": "Numbers and dates",
+ "act": "acts/2022/witness-protection-act",
+ "act_title": "Witness Protection Act",
+ "provision": "acts/2022/witness-protection-act#sec:5",
+ "quoted_words": "Thursday, July 21, 2021 @ 17:18 G.M.T.",
+ "reason": "'Thursday, July 21, 2021': 2021-07-21 is not a Thursday",
+ "official_url": "https://www.lacc.gov.lr/sites/default/files/documents/WITNESS-PROTECTION-ACT1-OF-2021.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01hj8nacc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_ae4a1b3dc8f29cc7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

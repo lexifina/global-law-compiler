@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7861fa7a92794f41fbb62646741640bd",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "act/1994/reforma-del-presupuesto",
+ "act_title": "Reforma de la Ley Orgánica de Presupuesto (Ley 179 de 1994)",
+ "provision": "act/1994/reforma-del-presupuesto#art:40",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0179_1994.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d0ccne0",
+ "proof_ids": []
+}

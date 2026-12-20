@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2ab32ba6577281bdcc0c17563a7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-energie",
+ "act_title": "Code de l'énergie",
+ "provision": "codes/code-de-l-energie#art:d342-15",
+ "quoted_words": "icables pour le raccordement d'un réseau public de distribution d'électricité, lorsqu'il n'est pas soumis aux codes de réseau prévus à l'article 6 du règlement (CE) n° 714/2009 du Parlement européen et du Conseil du 13 juillet 2009 sur les conditions d'accès au réseau pour les échanges transfrontali",
+ "reason": "cites règlement (CE) n° 714/2009, which is repealed since 2019-12-31 (replaced by CELEX 32019R0943)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n3bm101",
+ "proof_ids": []
+}

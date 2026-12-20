@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3196b15d3c34d4228cce7d74e9fc",
+ "country": "jo",
+ "kind": "Punctuation",
+ "act": "التعليمات/2018/2-التعليمات-التنفيذية-الخاصة-بالاقتراع-والفرز-وجمع-الاصوات-لانتخاب-اعضاء",
+ "act_title": "التعليمات التنفيذية الخاصة بالاقتراع والفرز وجمع الاصوات لانتخاب اعضاء مجالس ادارة الغرف وممثلي القطاعات التجارية لسنة 2018",
+ "provision": "التعليمات/2018/2-التعليمات-التنفيذية-الخاصة-بالاقتراع-والفرز-وجمع-الاصوات-لانتخاب-اعضاء#art:5",
+ "quoted_words": "\\3. التحقق من توفر التجهيزات اللازمة لإجراء الاقتراع قبل يوم الاقتراع من حيث (الاجهزة الحاسوبية ومستلزماتها، الكهرباء، شبكة الربط الالكتروني بالتنسيق مع رئيس لجنة الاشراف .",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.lob.gov.jo/?v=2&lang=ar#!/LegislationDetails?LegislationID=94&LegislationType=5&isMod=false",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01cy23g0d",
+ "proof_ids": []
+}

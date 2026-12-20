@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c0527f23ba0bf5d3426598c45aa",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2021/161",
+ "act_title": "LEI COMPLEMENTAR N. 161, DE 15 DE JUNHO DE 2021",
+ "provision": "acts/lei-complementar/2021/161#art:12",
+ "quoted_words": "II – em até 36 (dez) parcelas fixas, mensais e consecutivas, sem desconto.",
+ "reason": "'36 (dez)': the words say 10, the figures 36",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d7c70784-1ed4-4ee8-b40b-df60b3f0e46e/resource/50d893b0-070a-4f69-8518-6b9baada1f44/download/cigadados_publicacoes_2021_06_30.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007xc2q1c",
+ "proof_ids": []
+}

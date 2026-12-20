@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "28bac2d2a5113c15ff55f0f92e50",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "pravilnik/2010/2863",
+ "act_title": "Pravilnik o evidenciji davatelja usluga certifiiciranja u Republici Hrvatskoj",
+ "provision": "pravilnik/2010/2863#art:4",
+ "quoted_words": "(2) Potvrda o primitku ne podrazumijeva kontrolu ili potvrdu urednosti sadržaja prijava.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/107/2863",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rqp9fbe",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_eb278de962962bb1",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

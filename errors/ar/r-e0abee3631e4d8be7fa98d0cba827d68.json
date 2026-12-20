@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:e0abee3631e4d8be7fa98d0cba827d68",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "ordenanza/2026/6800",
+ "act_title": "Ordenanza 6800/2026: DISPONGASE la instauración de un monolito en repudio al último Golpe de Estado Cívico-Militar acaecido el día 24 de Marzo de 1976, en la Plazoleta situada en la actual Avenida Néstor Carlos Kirchner (Ex Avenida Mitre) y",
+ "provision": "ordenanza/2026/6800#pre",
+ "quoted_words": "martes 24 de marzo de 1976",
+ "reason": "weekday",
+ "official_url": "https://sibom.slyt.gba.gob.ar/bulletins/15450/contents/2420668",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:000twcc29",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_defc823a3de97400",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

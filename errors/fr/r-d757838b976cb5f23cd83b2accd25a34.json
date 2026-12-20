@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d757838b976cb5f23cd83b2accd25a34",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/34182_PLU_20261126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Nézignan-l'Évêque",
+ "provision": "acts/reglement/2026/34182_PLU_20261126#text",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34182/162a33a94809390849643369dd6fd3e0/34182_reglement_20261126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzyp2ca",
+ "proof_ids": []
+}

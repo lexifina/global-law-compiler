@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4fc4681fee00ef8c6c9f61068fdf",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/12/19/n12",
+ "act_title": "",
+ "provision": "loi/2008/12/19/n12#art:2",
+ "quoted_words": "- (17) «mesures d'exécution»: les mesures prises par la Commission européenne en vertu de l'article 15 de la directive 2005/32/CE établissant un cadre pour la fixation d'exigences en matière d'écoconception applicables aux produits consommateurs d'énergie et modifiant la directive 92/42/CEE du Conse",
+ "reason": "cites directive 2005/32/CE, which is repealed since 2009-11-19 (replaced by CELEX 32009L0125)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g2fa9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50711be73b5930bc221b7407c83e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-22764",
+ "act_title": "Real Decreto 814/2023, de 8 de noviembre, sobre instrumentos financieros, admisión a negociación, registro de valores negociables e infraestructuras de mercado.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-22764#art:1-42",
+ "quoted_words": "a) De conformidad con el Reglamento delegado (UE) 2017/591 de la Comisión, de 1 de diciembre de 2016, por el que se completa la Directiva 2014/65/UE, de 15 de mayo de 2014, en lo relativo a las normas técnicas de regulación para la aplicación de límites a las posiciones en derivados sobre materias p",
+ "reason": "cites Reglamento delegado (UE) 2017/591, which is repealed since 2022-08-14 (replaced by CELEX 32022R1302)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22764",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw1wx3a",
+ "proof_ids": []
+}

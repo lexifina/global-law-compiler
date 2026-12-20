@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:352ceddd4a240913a65feb1fdcf4707b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25397_PLU_20260420",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montferrand-le-Château",
+ "provision": "acts/reglement/2026/25397_PLU_20260420#doc:3/art:11",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25397/8f9d410e4f9fe4329172050fa49eef8a/25397_reglement_20260420.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzmca26",
+ "proof_ids": []
+}

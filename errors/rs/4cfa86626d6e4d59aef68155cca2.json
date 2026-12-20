@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4cfa86626d6e4d59aef68155cca2",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2024/6-89",
+ "act_title": "Правилник о захтевима еко-дизајна за енергетске трансформаторе",
+ "provision": "pravilnik/2024/6-89#art:3",
+ "quoted_words": "13) назначена снага снага (Sn) је договорена вредност привидне снаге утврђене за намотаје која, заједно са назначеним напоном намотаја, одређује назначену струју;",
+ "reason": "'снага снага': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b906fd55-f656-4461-b141-d03231bc1ee4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020p4rq0b",
+ "proof_ids": []
+}

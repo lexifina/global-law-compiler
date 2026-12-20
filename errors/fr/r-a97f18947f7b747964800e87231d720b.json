@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a97f18947f7b747964800e87231d720b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/77453_PLU_20200224",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sivry-Courtry",
+ "provision": "acts/reglement/2020/77453_PLU_20200224#sec:ii~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77453/e222d80ea4b309b19088d42adc52b6e3/77453_reglement_20200224.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2s8m26",
+ "proof_ids": []
+}

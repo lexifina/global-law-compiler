@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "30916b7cf3f806af1c5ed28f3ce2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/03/arrete-2006-03-03-264431",
+ "act_title": "Arrêté du 3 mars 2006 portant ouverture de concours pour le recrutement d'ingénieurs en chef territoriaux et fixant la liste des centres d'épreuves écrites (session 2006)",
+ "provision": "2006/03/arrete-2006-03-03-264431#text",
+ "quoted_words": "ivement effectuées sur les formulaires du Centre national de la fonction publique territoriale. Le retrait des dossiers de candidature, fixé entre le lundi 2 mai 2006 et le vendredi 26 mai 2006 dernier délai, s'effectue soit directement auprès du siège du CNFPT, soit par courrier adressé par voie po",
+ "reason": "'lundi 2 mai 2006': 2006-05-02 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ms7e6d9",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_0b45a911d1841344",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

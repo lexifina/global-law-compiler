@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3ebed65e3b26084f6f1a0f5f3808e3d9",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "local/new-york-city/rcny-5bdeff56e812252e",
+ "act_title": "COVID Relief Grants for Small Businesses",
+ "provision": "local/new-york-city/rcny-5bdeff56e812252e#text-text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://rules.cityofnewyork.us/rule/covid-relief-grants-for-small-businesses/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026b7pyfa",
+ "proof_ids": []
+}

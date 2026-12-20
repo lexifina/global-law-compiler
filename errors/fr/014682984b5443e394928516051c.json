@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "014682984b5443e394928516051c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-12-08-627125",
+ "act_title": "Arrêté du 8 décembre 1998 relatif à la réception des véhicules à moteur et de leurs remorques en ce qui concerne le freinage",
+ "provision": "textes/arrete/1998/arrete-1998-12-08-627125#art:4",
+ "quoted_words": "réception CE n'est plus accordée pour un nouveau type de véhicule, pour des motifs liés aux systèmes de freinage des véhicules si les exigences de la directive 71/320/CEE, modifiée en dernier lieu par la directive 98/12/CE, ou modifiée par la directive 2002/78/CE ne sont pas satisfaites.",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8b6jf0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "28e1a98da29ef97e6bab9649b0a2",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/astg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/astg#par:29",
+ "quoted_words": "§ 29. Nimmt ein Unternehmer in die gemäß § 19 oder Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013 gebotenen Informationen falsche Angaben auf oder erfüllt er die Informationspflichten gemäß § 19 oder Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013 nicht oder nicht vollständig, beg",
+ "reason": "cites Verordnung (EU) Nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jc3b49",
+ "proof_ids": []
+}

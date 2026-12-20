@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "891914dd168ba09b6dc6ab1fc8be",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR610887",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Fryslân houdende regels omtrent de subsidiëring van activiteiten in het kader van het Regionaal Programma KRW Landbouw in de provincie Fryslân Subsidieregeling Regionaal Programma KRW Landbouw Fryslân",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR610887#art:4.1",
+ "quoted_words": "Subsidie voor het stimuleren van niet-productieve investeringen in KRW-maatregelen en/of klimaat zoals bedoeld in artikel 14 derde lid onder d van Verordening (EU) 702/2014, kan uitsluitend verstrekt worden binnen de volgende thema’s:",
+ "reason": "cites Verordening (EU) 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR610887/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8dcdd9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:31107ca6d23797ea2b2f1df90496ab54",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/10349_PLU_20230130",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Lyé",
+ "provision": "acts/reglement/2023/10349_PLU_20230130#ann:6",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_10349/b66a852772865b901262d074db089810/10349_reglement_20230130.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k210ke1",
+ "proof_ids": []
+}

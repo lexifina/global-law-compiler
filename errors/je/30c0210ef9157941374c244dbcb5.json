@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30c0210ef9157941374c244dbcb5",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2020/020-eu-legislation-plant-health-regulations",
+ "act_title": "EU Legislation (Plant Health) (Jersey) Regulations 2020",
+ "provision": "regulations-and-orders/2020/020-eu-legislation-plant-health-regulations#reg:2",
+ "quoted_words": "(a) Commission Decision 98/109/EC authorising Member States temporarily to take emergency measures against the dissemination of Thrips palmi Karny as regards Thailand (OJ L 27, 3.2.1998, p.47);",
+ "reason": "cites Decision 98/109/EC, which is repealed since 2022-04-10 (replaced by CELEX 32021R2285)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_20_2020",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw4gt96",
+ "proof_ids": []
+}

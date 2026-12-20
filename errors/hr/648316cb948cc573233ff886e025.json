@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "648316cb948cc573233ff886e025",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2011/3144",
+ "act_title": "Zakon o trgovačkim društvima (pročišćeni tekst)",
+ "provision": "zakon/2011/3144#art:245",
+ "quoted_words": "(3) Član uprave kojega imenuje sud ima pravo na na doknadu troškova koje ima u obavljanju toga posla i na nagradu za rad. Ako se tako imenovani član uprave i društvo ne mogu o tome sporazumjeti. o nadoknadi troškova i o plaćanju nagrade odlučuje sud.",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/152/3144",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rrbqne2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4716b03d362db845b9e112a3289",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2024/sv066-66390",
+ "act_title": "Закон за финансиски инструменти",
+ "provision": "zakon/2024/sv066-66390#art:3",
+ "quoted_words": "5) „Преодна институција“ е правно лице кое ги исполнува исполнува следниве услови:",
+ "reason": "'исполнува исполнува': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=66390",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k3ey80b",
+ "proof_ids": []
+}

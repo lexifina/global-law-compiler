@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4ae242a526e6bb267601b4e96b9",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1960/1360",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese saccarifere.",
+ "provision": "normativa/dpr/1960/1360#ccnl:16/settembre:1958/art:26",
+ "quoted_words": "Ogni stabilimento deve essere munito di impianto di doccia e di una cassetta o armadietto contenente i medicinali per per un immediato soccorso e, durante la lavorazione, disporre di un infermiere o persona pratica dei servizi di infermeria per le eventuali prestazioni di Pronto Soccorso.",
+ "reason": "'per per': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf6cz37",
+ "proof_ids": []
+}

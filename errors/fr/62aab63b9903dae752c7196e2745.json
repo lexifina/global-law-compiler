@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62aab63b9903dae752c7196e2745",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-du-travail",
+ "act_title": "Code du travail",
+ "provision": "codes/code-du-travail#art:r4311-5",
+ "quoted_words": "12° Produits électriques et électroniques ci-après, dans la mesure où ils sont visés par les dispositions de transposition de la directive 73/23/CEE du Conseil du 19 février 1973 modifiée concernant le rapprochement des législations des Etats membres relatives au matériel électrique destiné à être e",
+ "reason": "cites directive 73/23/CEE, which is repealed since 2007-01-15 (replaced by CELEX 32006L0095)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n0x8z2a",
+ "proof_ids": []
+}

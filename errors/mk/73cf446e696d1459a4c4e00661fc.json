@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "73cf446e696d1459a4c4e00661fc",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "zakon/2012/sv098-25996",
+ "act_title": "Закон за пензиското и инвалидското осигурување",
+ "provision": "zakon/2012/sv098-25996#art:166",
+ "quoted_words": "(3) Лицата кои за прв пат се вработуваат во единствената стручна служба, филијалите и деловниците на Фондот за вршење на работи од јавен интерес и лицата кои се вработуваат на повисоко работно место од претходното во стручната служба, задолжително извршуваат пробна работа. Пробната работа за избрани",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=25996",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k18s6d7",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_7c4b0723fec9d210",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

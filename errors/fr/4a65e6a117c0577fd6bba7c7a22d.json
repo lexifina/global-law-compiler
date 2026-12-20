@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4a65e6a117c0577fd6bba7c7a22d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-07-28-054192",
+ "act_title": "Arrêté du 28 juillet 2006 relatif à l'utilisation de systèmes de protection frontale sur les véhicules à moteur.",
+ "provision": "textes/arrete/2006/arrete-2006-07-28-054192#art:5",
+ "quoted_words": "ème de protection frontale est réceptionné et des instructions de montage claires conformément aux dispositions du paragraphe 2.2 de l'annexe I de la directive 2005/66/CE susvisée.",
+ "reason": "cites directive 2005/66/CE, which is repealed since 2009-11-24 (replaced by CELEX 32009R0078)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7s0a6b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f220236ffe802d4aff127c45299",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-5591",
+ "act_title": "Real Decreto 356/2014, de 16 de mayo, por el que se establecen siete títulos de Formación Profesional Básica del catálogo de títulos de las enseñanzas de Formación Profesional.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-5591#art:3-5",
+ "quoted_words": "h) Se mantiene en buen uso las válvulas y equipos de de los sistemas.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-5591",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hssg7c0",
+ "proof_ids": []
+}

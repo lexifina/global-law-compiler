@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fac62b6e097aef8192f9202177b6",
+ "country": "sm",
+ "kind": "Punctuation",
+ "act": "decreti/2005/32-norme-di-igiene-per-i-prodotti-alimentari",
+ "act_title": "Vista la delibera del Congresso di Stato in data 28 febbraio 2005 n.45;",
+ "provision": "decreti/2005/32-norme-di-igiene-per-i-prodotti-alimentari#art:2",
+ "quoted_words": "Controllo).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:021vtbh9e",
+ "proof_ids": []
+}

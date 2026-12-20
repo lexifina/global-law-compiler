@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ba7c2855ec11608ae6dd71ac37c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2020/9",
+ "act_title": "Disposizioni di adeguamento della normativa regionale.",
+ "provision": "acts/legge-regionale/2020/9#art:26",
+ "quoted_words": "Modifica alla legge regionale 6 giugno 2017, n. 13 (Modifiche alla",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2020/10/03/20R00223/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm3c3c4",
+ "proof_ids": []
+}

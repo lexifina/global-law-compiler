@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "06e99bb81f03fb53e79b208deaf2",
+ "country": "ee",
+ "kind": "Outdated name",
+ "act": "seadused/eraks",
+ "act_title": "Erakooliseadus (EraKS)",
+ "provision": "seadused/eraks#para:37",
+ "quoted_words": "kuu jooksul käesolevas lõikes nimetatud käskkirja andmisest arvates käskkirjas kindlaksmääratud summas tagatisraha, mis ei või olla suurem kui 10 000 krooni ning mis tagastatakse juhul, kui ekspertiisi tulemus on positiivne. Kui ekspertiisi tulemus on negatiivne, kannab ekspertiisi teostamise kulud",
+ "reason": "states an amount in EEK, which ceased on 2011-01-14 (kroon, replaced by the euro (15.6466:1)), in text in force from 2025-09-01",
+ "official_url": "https://www.riigiteataja.ee/akt/109012025023",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpee028",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d60d0859ab911ee28c5c5624d45",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/1994/arrete-1994-05-31-616042",
+ "act_title": "Arrêté du 31 mai 1994 fixant les dispositions techniques destinées à rendre accessibles aux personnes handicapées les établissements recevant du public et les installations ouvertes au public lors de leur construction, leur création ou leur modification, pris en application de l'article R. 111-19-1 du code de la construction et de l'habitation",
+ "provision": "textes/arrete/1994/arrete-1994-05-31-616042#art:2",
+ "quoted_words": "FR ROW 1: lorsqu'elles desservent un local pouvant recevoir plus de cent personnes || FR ROW 2: des locaux pouvant recevoir moins de cent personnes est de 0,90 mètre",
+ "reason": "Gap at 100: rows: 1 = minimum door width 1.40 m; 2 = minimum door width 0.90 m",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

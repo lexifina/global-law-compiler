@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a470ef3f97d1a29efc51ab50ecc",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2013",
+ "act_title": "",
+ "provision": "acts/reglamento/2013#scjn:95716",
+ "quoted_words": "Los oficiales que depositen su recaudación en las cajas foráneas de hacienda deberán llenar el formato oficial de de (sic) liquidación que el área de recaudación determine cada año, sin alteraciones, en cinco tantos, con el sello de la Oficialía, y distribuirlos de la manera siguiente:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01mksfk69",
+ "proof_ids": []
+}

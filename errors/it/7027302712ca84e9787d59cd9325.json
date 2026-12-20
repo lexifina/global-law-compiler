@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7027302712ca84e9787d59cd9325",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1962/1931",
+ "act_title": "Revoche delle dichiarazioni di zone di endemia malarica per i comuni di Castelbelforte, Curtatone e Roverbella della provincia di Mantova.",
+ "provision": "normativa/dpr/1962/1931#art:1",
+ "quoted_words": "he ha poi ceduto parte del proprio territorio al comune di Mantova) e Roverbella: 1 febbraio 1903, n. 30, di Castelbelforte della provincia di Mantova); Considerato che la dichiarazione di zona, di endemia malarica per il comune di Gonzaga e' stata revocata con regio decreto 28 giugno 1923, n. 1928;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ca2sw65",
+ "proof_ids": []
+}

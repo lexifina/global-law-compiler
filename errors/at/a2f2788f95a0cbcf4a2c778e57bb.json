@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2f2788f95a0cbcf4a2c778e57bb",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1984/uwg",
+ "act_title": "",
+ "provision": "bundesgesetze/1984/uwg#par:14",
+ "quoted_words": "ich, so kann der Anspruch auf Unterlassung auch von jeder der im Amtsblatt der Europäischen Gemeinschaften von der Kommission gemäß Art. 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, veröffentlichten Stellen un",
+ "reason": "cites Richtlinie 98/27/EG, which is repealed since 2009-12-29 (replaced by CELEX 32009L0022)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gyj46d",
+ "proof_ids": []
+}

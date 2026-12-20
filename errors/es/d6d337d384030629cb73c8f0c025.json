@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6d337d384030629cb73c8f0c025",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17174",
+ "act_title": "Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17174#art:15",
+ "quoted_words": "En aplicación de lo dispuesto en el artículo 118 septvicies, apartado 2, letra b), del Reglamento (CE) n.º 1234/2007 del Consejo, de 22 de octubre de 2007, las variedades excluidas de ser empleadas en el etiquetado de los vinos sin denominación de origen o indicación geográfica protegidas figuran en",
+ "reason": "cites Reglamento (CE) n.º 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17174",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs1tde0",
+ "proof_ids": []
+}

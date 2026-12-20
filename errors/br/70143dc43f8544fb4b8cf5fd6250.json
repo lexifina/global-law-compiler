@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70143dc43f8544fb4b8cf5fd6250",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/1516",
+ "act_title": "DECRETO Nº 1516/2025",
+ "provision": "acts/decreto/2025/1516#art:1",
+ "quoted_words": "signados os servidores abaixo relacionados, para acompanhar e fiscalizar o Contrato n° CT25PMF23, Processo Administrativo n° 12/2025, cujo objeto é a contratação contratação de empresa do ramo para ministrar os seguintes cursos de capacitação para os munícipes de Fraiburgo conforme proposta do SENAI",
+ "reason": "'contratação contratação': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/eaab6f04-8175-4c51-9ad5-bd34cba181ab/resource/68b30218-c52b-4c9a-ba2f-5baf06c86dbd/download/cigadados_publicacoes_2025_04_14_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0078tq671",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "817607a43d1668035354934b93ff",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihomoravsky/mesto-pohorelice/2022/2",
+ "act_title": "Obecně závazná vyhláška o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/jihomoravsky/mesto-pohorelice/2022/2#art:8",
+ "quoted_words": "4) Soustřeďování jedlých tuků a olejů podléhá požadavkům stanoveným v čl. 3 odst. 6 a 7.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP2MSZAEHAFXTOA",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e2csv46",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_0b6a5e2297878279",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

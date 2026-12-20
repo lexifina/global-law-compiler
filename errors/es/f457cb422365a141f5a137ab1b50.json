@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f457cb422365a141f5a137ab1b50",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-899",
+ "act_title": "Real Decreto 1755/2007, de 28 de diciembre, de prevención de riesgos laborales del personal militar de las Fuerzas Armadas y de la organización de los servicios de prevención del Ministerio de Defensa.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-899#art:15",
+ "quoted_words": "2. Si la naturaleza del puesto no permite adoptar variaciones para eliminar el riesgo o si, a pesar de de las adoptadas, el riesgo siguiera existiendo según determine el informe vinculante del servicio de prevención, se le asignará un puesto de trabajo o un puesto orgánico distinto del que viniere o",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-899",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrdcv53",
+ "proof_ids": []
+}

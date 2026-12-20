@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "f61607bb2f555783b714cdc80c8e",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/finante/2008/2969",
+ "act_title": "Ordinul nr. 2.969/2008 pentru modificarea anexei la Ordinul ministrului economiei și comerțului nr. 440/2004 privind aprobarea Listei cuprinzând standardele române care adoptă standardele europene armonizate, ale căror prevederi se referă la echipamente sub presiune",
+ "provision": "ordin/finante/2008/2969#ann:1/text",
+ "quoted_words": "31 iunie 2006",
+ "reason": "'31 iunie 2006': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/98624",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020hpsy0b",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_fb18e7a989bced0c",
+  "pf-a05ca6f52d0b#date_2006_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

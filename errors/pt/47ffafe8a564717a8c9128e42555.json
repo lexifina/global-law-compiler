@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "47ffafe8a564717a8c9128e42555",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/parecer/pgr/1973/31-1973",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1973/31-1973#parecer",
+ "quoted_words": "1 - Nos termos dos artigos 6 do Decreto-Lei n 34800, de 31 de Junho de 1945, e 8 do Decreto-Lei n 41654, de 23 de Maio de 1958, e de 30 dias o prazo para um militar interpor recurso da deliberação da Caixa Geral de Depositos que, reconhecendo-lhe o direito a pensão de reforma, a fixa em determinado",
+ "reason": "'31 de Junho de 1945': no such date",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/5265",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmdcdfb",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-f4759f7dd271#date_1945_6_31"
+ ]
+}

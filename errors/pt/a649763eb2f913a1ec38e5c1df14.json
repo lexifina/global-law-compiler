@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a649763eb2f913a1ec38e5c1df14",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1969/24xxx/24035",
+ "act_title": "Portaria n.º 24035",
+ "provision": "legislacao/portaria/1969/24xxx/24035#text",
+ "quoted_words": "Tornando-se necessário fixar fixar a lotação normal provisória do navio de apoio logístico S. Rafael:",
+ "reason": "'fixar fixar': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/24035-1969-526013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zd7qp32",
+ "proof_ids": []
+}

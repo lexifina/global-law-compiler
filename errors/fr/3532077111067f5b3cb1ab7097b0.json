@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3532077111067f5b3cb1ab7097b0",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-05-10-618913",
+ "act_title": "Arrêté du 10 mai 1995 constatant la liste des denrées ne pouvant pas entrer dans la composition de l'indice des fermages",
+ "provision": "textes/arrete/1995/arrete-1995-05-10-618913#art:1",
+ "quoted_words": "Riz, tel que figurant à l'annexe A du règlement (CE) n° 3072/95 du Conseil du 22 décembre 1995. Tabac figurant au règlement (CE) n° 415/96 du Conseil du 4 mars 1996 modifiant le règlement (CEE) n° 2075/92 portant organisation commune de marché dans le secteur du tabac brut ;",
+ "reason": "cites règlement (CE) n° 3072/95, which is repealed since 2004-08-31 (replaced by CELEX 32003R1785)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf4s3f3",
+ "proof_ids": []
+}

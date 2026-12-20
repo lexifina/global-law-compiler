@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3fcf061d1b3d489e8043a4acf1a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2023/BOE-A-2023-9624",
+ "act_title": "Orden APA/379/2023, de 8 de abril, por la que se que establecen las bases reguladoras de la concesión de los Premios Alimentos de España.",
+ "provision": "estatal/orden/2023/BOE-A-2023-9624#art:1-7",
+ "quoted_words": "n común de mercados de los productos agrarios. Dichos aceites deberán cumplir los requisitos que para los aceites de oliva virgen extra, establece el Reglamento (CEE) número 2568/91 de la Comisión, de 11 de julio de 1991, relativo a las características de los aceites de oliva y de los aceites de oru",
+ "reason": "cites Reglamento (CEE) número 2568/91, which is repealed since 2022-11-23 (replaced by CELEX 32022R2104)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-9624",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw764d4",
+ "proof_ids": []
+}

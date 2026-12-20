@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a0fa944ad17aee12db41738cd7543937",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2021/F2021L01116",
+ "act_title": "Financial Sector (Collection of Data) (reporting standard) determination No. 35 of 2021",
+ "provision": "acts/instrument/2021/F2021L01116#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2021L01116',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035tpwd7",
+ "proof_ids": []
+}

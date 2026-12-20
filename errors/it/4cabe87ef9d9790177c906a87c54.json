@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4cabe87ef9d9790177c906a87c54",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1979/407",
+ "act_title": "Trasferimento di un posto di assistente ordinario dalla facolta' di giurisprudenza dell'Universita' di Sassari alla stessa facolta' dell'Universita' di Milano.",
+ "provision": "normativa/dpr/1979/407#art:1",
+ "quoted_words": "l posto di assistente ordinario assegnato alla cattedra di diritto penale della facolta' di giurisprudenza dell'Universita' di Sassari con il decreto (del Presidente della Repubblica n. 1504 sopracitato, risulta attualmente ricoperto dal dott. Giuseppe Carboni e che lo stesso ha espresso il proprio",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6y8e9b",
+ "proof_ids": []
+}

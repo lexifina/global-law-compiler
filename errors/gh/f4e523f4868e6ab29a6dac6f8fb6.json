@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f4e523f4868e6ab29a6dac6f8fb6",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1994/473-district-assembly-elections",
+ "act_title": "District Assembly Elections Act, 1994 (Act 473)",
+ "provision": "acts/1994/473-district-assembly-elections#sec:6",
+ "quoted_words": "(2) A person who contravenes the provision of subsection (1) of this section commits an offence and is liable on conviction to a fine of not exceeding ¢ 100,000.00 or to a term of imprisonment not exceeding one year.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1994-02-14",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1805",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtxcd8b",
+ "proof_ids": []
+}

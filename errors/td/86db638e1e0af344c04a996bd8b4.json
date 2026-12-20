@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86db638e1e0af344c04a996bd8b4",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "lois/1962/62-015-portant-organisation-municipale-dans-la",
+ "act_title": "Loi n° 62-015 du 22 mai 1962",
+ "provision": "lois/1962/62-015-portant-organisation-municipale-dans-la#art:103",
+ "quoted_words": "Les dépenses, afférentes à l’hospitalisation des malades assistés par la commune dans les conditions fixées par arrêté suivant le principe admis pour les dépenses correspondantes incombant à la ‘République au titre des personnes résidant dans les centres non érigés en communes);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/lois/loi-62-015-1962-05-22/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228kxnab",
+ "proof_ids": []
+}

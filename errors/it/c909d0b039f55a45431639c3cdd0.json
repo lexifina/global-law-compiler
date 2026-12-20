@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c909d0b039f55a45431639c3cdd0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1955/986",
+ "act_title": "Modificazioni agli articoli 7, 8, 10, 11 e 12 dello statuto dell'ente Circoli della Marina militare, approvato con decreto del Presidente della Repubblica 1 gennaio 1949, n. 83.",
+ "provision": "normativa/dpr/1955/986#art:1",
+ "quoted_words": "Le cariche di presidente, di vice presidente e di questore sono conferite dalla presidenza dell'ente Circoli, su segnalazione (della superiore, Autorita' militari marittima della sede, che scegliera' gli elementi fra i piu' idonei ad assolvere le cariche sopracitate.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdydm4f",
+ "proof_ids": []
+}

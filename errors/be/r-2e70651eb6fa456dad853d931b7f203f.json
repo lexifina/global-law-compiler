@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2e70651eb6fa456dad853d931b7f203f",
+ "country": "be",
+ "kind": "Repeated word",
+ "act": "wetboek/strafwetboek",
+ "act_title": "Strafwetboek (8 juni 1867)",
+ "provision": "wetboek/strafwetboek#art:433quater",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=nl&lg_txt=n&cn_search=1867060801",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004j855c0",
+ "proof_ids": []
+}

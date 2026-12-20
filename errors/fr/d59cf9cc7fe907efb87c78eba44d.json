@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d59cf9cc7fe907efb87c78eba44d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625592",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des véhicules à moteur et de leurs remorques en ce qui concerne l'installation des dispositifs d'éclairage et de signalisation lumineuse",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625592#art:2",
+ "quoted_words": "Au sens du présent arrêté, on entend par véhicules à moteur et leurs remorques les véhicules appartenant aux catégories définies à l'annexe II de la directive 70/156/CEE susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mx8cc01",
+ "proof_ids": []
+}

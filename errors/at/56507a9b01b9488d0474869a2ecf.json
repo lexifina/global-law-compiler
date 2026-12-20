@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56507a9b01b9488d0474869a2ecf",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1998/aerzteg-1998",
+ "act_title": "",
+ "provision": "bundesgesetze/1998/aerzteg-1998#par:3a",
+ "quoted_words": "- 9. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiert eines Mitgliedstaates aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtm",
+ "reason": "cites Richtlinie 2011/98/EU, which is repealed since 2026-05-21 (replaced by CELEX 32024L1233)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jdv12c",
+ "proof_ids": []
+}

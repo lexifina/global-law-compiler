@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "698594b3cabaf87b1445eaf98e57",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1967/22xxx/22682",
+ "act_title": "Portaria n.º 22682",
+ "provision": "legislacao/portaria/1967/22xxx/22682#text",
+ "quoted_words": "É dispensada a instalação de som e a porta de de emergência.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/22682-1967-313229",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

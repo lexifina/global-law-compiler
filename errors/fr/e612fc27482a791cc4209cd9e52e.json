@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e612fc27482a791cc4209cd9e52e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-09-25-619692",
+ "act_title": "Arrêté du 25 septembre 1995 relatif aux conditions sanitaires régissant les échanges intracommunautaires de certains produits d'origine animale",
+ "provision": "textes/arrete/1995/arrete-1995-09-25-619692#art:2",
+ "quoted_words": "d) Maladie transmissible grave : toute maladie prévue par la directive 82/894/CEE susvisée ;",
+ "reason": "cites directive 82/894/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2t8r04",
+ "proof_ids": []
+}

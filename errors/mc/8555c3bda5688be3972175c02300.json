@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8555c3bda5688be3972175c02300",
+ "country": "mc",
+ "kind": "Punctuation",
+ "act": "ordonnances-souveraines/1963/3.103-reglementant-la-fabrication-et-le-commerce-des",
+ "act_title": "Ordonnance Souveraine n° 3.103 du 12 décembre 1963 réglementant la fabrication et le commerce des glaces",
+ "provision": "ordonnances-souveraines/1963/3.103-reglementant-la-fabrication-et-le-commerce-des#art:6",
+ "quoted_words": "Seront considérées comme impropres à la consommation les glaces ayant un arrière-goût prononcé salé, métallique, pourri, moisi, rance, suiffé, amer) ou une odeur anormale ou comportant des impuretés.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legimonaco.mc/tnc/ordonnance/1963/12-12-3.103@1966.03.04/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01jf9kyd0",
+ "proof_ids": []
+}

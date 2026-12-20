@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5141a38b4d170d918f9067bed631",
+ "country": "ee",
+ "kind": "Outdated name",
+ "act": "seadused/ees",
+ "act_title": "Eluruumide erastamise seadus (EES)",
+ "provision": "seadused/ees#para:10",
+ "quoted_words": "Üks tööaasta on ekvivalentne üheksakorruselise paneelelamu (tüüp 121-02-E) korteri üldpinna ühe ruutmeetriga. Ühe tööaasta arvestuslik väärtus on 300 krooni. Isik võib omada ainult ühte Vabariigi Valitsuse poolt kehtestatud korras registreeritud arvestuskaarti.\n\n(2) Samuti antakse rahvakapitali obli",
+ "reason": "states an amount in EEK, which ceased on 2011-01-14 (kroon, replaced by the euro (15.6466:1)), in text in force from 2026-10-01",
+ "official_url": "https://www.riigiteataja.ee/akt/108042025006",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpcrb5f",
+ "proof_ids": []
+}

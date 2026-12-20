@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61b8436be072df31c5b9cd32aeff",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:47",
+ "quoted_words": "Kraftfahrzeuge, die in den Anwendungsbereich der Richtlinie 97/24/EG fallen, müssen hinsichtlich ihres Abgasverhaltens den Vorschriften dieser Richtlinie entsprechen.",
+ "reason": "cites Richtlinie 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8ta8",
+ "proof_ids": []
+}

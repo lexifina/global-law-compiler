@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9142dbf3dec989b882c6080148d4",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B10433",
+ "act_title": "AD/HS 125/152 - Hydraulic Pipes",
+ "provision": "acts/instrument/2006/F2006B10433#text",
+ "quoted_words": "By 31 June 1995.",
+ "reason": "'31 June 1995': no such date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B10433',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00354zk80",
+ "proof_ids": []
+}

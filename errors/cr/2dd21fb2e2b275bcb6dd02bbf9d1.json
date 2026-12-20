@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2dd21fb2e2b275bcb6dd02bbf9d1",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1981/6700",
+ "act_title": "Ley de Presupuesto para 1982",
+ "provision": "leyes/1981/6700#art:9",
+ "quoted_words": "ón de comprobantes. Igual procedimiento se seguirá para la tramitación de los gastos de las oficinas consulares, gastos de oficinas de cancillerías y los los gastos de la Oficina Económica en Washington.\n22.- No podrán decretarse ni hacerse efectivos aumentos o modificaciones a los salarios asignado",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=5513&param2=113376&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dbng6b1",
+ "proof_ids": []
+}

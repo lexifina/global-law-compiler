@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fe6c3977d4f48414bf05723e3d2ee538",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/09015_PLU_20220131",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Arignac",
+ "provision": "acts/reglement/2022/09015_PLU_20220131#art:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_09015/838b5f07b245d8ed58c76dfa9ab19ab9/09015_reglement_20220131.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jtybnc9",
+ "proof_ids": []
+}

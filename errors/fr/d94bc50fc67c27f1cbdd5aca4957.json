@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d94bc50fc67c27f1cbdd5aca4957",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-10-16-624533",
+ "act_title": "Arrêté du 16 octobre 1997 relatif à la protection des occupants des véhicules à moteur en cas de collision frontale",
+ "provision": "textes/arrete/1997/arrete-1997-10-16-624533#art:4",
+ "quoted_words": "Pour les véhicules réceptionnés par type à dater du 1er avril 2001, les dispositions de la directive 96/79/CE, modifiée en dernier lieu par la directive 1999/98/CE susvisée, sont applicables.",
+ "reason": "cites directive 96/79/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqges65",
+ "proof_ids": []
+}

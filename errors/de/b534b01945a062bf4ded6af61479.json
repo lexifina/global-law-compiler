@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b534b01945a062bf4ded6af61479",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/zkg",
+ "act_title": "Gesetz über die Vergleichbarkeit von Zahlungskontoentgelten, den Wechsel von Zahlungskonten sowie den Zugang zu Zahlungskonten mit grundlegenden Funktionen",
+ "provision": "bund/gesetze/zkg#par:2",
+ "quoted_words": "Europäischer Zahlungsdienstleister ist ein in einem anderen Mitgliedstaat der Europäischen Union ansässiger Zahlungsdienstleister im Sinne des Artikels 4 Nummer 9 der Richtlinie 2007/64/EG.",
+ "reason": "cites Richtlinie 2007/64/EG, which is repealed since 2018-01-12 (replaced by CELEX 32015L2366)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ey0bdff",
+ "proof_ids": []
+}

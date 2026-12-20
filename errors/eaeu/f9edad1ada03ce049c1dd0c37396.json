@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9edad1ada03ce049c1dd0c37396",
+ "country": "eaeu",
+ "kind": "Punctuation",
+ "act": "acts/eaeu-indonesia-fta-2025",
+ "act_title": "Free Trade Agreement with Indonesia",
+ "provision": "acts/eaeu-indonesia-fta-2025#art:10.2",
+ "quoted_words": "(i)    (promotion of the implementation of joint projects and initiatives",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eec.eaeunion.org/upload/medialibrary/55b/9dmz6366bg6jo1yi9yylz50gcngnul5a/FTA-EAEU-_-INDONESIA.PDF",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00gbq0pcb",
+ "proof_ids": []
+}

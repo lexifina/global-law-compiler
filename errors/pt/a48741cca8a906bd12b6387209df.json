@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a48741cca8a906bd12b6387209df",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/lei/1986/45",
+ "act_title": "Lei n.º 45/86",
+ "provision": "legislacao/lei/1986/45#art:9",
+ "quoted_words": "resses patrimoniais, nomeadamente de adjudicação de empreitadas de obras públicas ou de fornecimento de bens ou serviços, de aquisição e de alienação de de bens patrimoniais ou de pagamento de indemnizações, de importação ou exportação de bens e serviços, de outorga ou recusa de créditos ou de perdã",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/lei/45-1986-221701",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z9q6h78",
+ "proof_ids": []
+}

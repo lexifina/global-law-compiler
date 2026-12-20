@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "cc098ec9af6d44dbcd408930ec80",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/decret/2015/decret-2015-1877",
+ "act_title": "Décret n° 2015-1877 du 30 décembre 2015 relatif au régime d'assurance vieillesse complémentaire des artistes et auteurs professionnels",
+ "provision": "textes/decret/2015/decret-2015-1877#art:3",
+ "quoted_words": "Toutefois, dans les conditions prévues par le règlement mentionné à l'article 5 du décret du 11 avril 1962 susvisé et jusqu'au 31 novembre 2017, l'assujetti peut opter pour l'application immédiate d'un taux de 8 %.",
+ "reason": "'31 novembre 2017': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kaarg6d",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_f81eaaa7bdc59770",
+  "pf-a8adc65b198a#date_2017_11_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

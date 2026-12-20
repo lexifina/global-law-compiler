@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8bd502275bfb187e080c60aa3f83",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1972/4964",
+ "act_title": "Reforma Ley Instituto Costarricense de Puertos del Pacífico ( INCOP )",
+ "provision": "leyes/1972/4964#art:2",
+ "quoted_words": "transitorio IX, el Instituto ejercerá sus funciones inicialmente el el",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=2935&param2=3109&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d82ra45",
+ "proof_ids": []
+}

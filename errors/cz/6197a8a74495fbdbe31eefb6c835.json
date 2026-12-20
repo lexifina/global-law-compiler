@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6197a8a74495fbdbe31eefb6c835",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/karlovarsky/mesto-olovi/2018/2",
+ "act_title": "Obecně závazná vyhláška č.2/2018 o vedení technické mapy obce",
+ "provision": "local/karlovarsky/mesto-olovi/2018/2#art:4",
+ "quoted_words": "(2) Podmínky zpracování geodetické části dokumentace skutečného provedení stavby upravuje provozní dokumentace technické mapy obce zveřejněná na internetových stránkách obce.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPR3JIYUPW2EARM",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e9zdd26",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_7fc1ebf43fc660dd",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

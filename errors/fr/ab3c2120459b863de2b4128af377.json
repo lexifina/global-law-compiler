@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab3c2120459b863de2b4128af377",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1997/decret-97-1195",
+ "act_title": "Décret n°97-1195 du 24 décembre 1997 pris pour l'application du 2° de l'article 2 du décret n° 97-34 du 15 janvier 1997 relatif à la déconcentration des décisions administratives individuelles relevant du ministre de l'économie, des finances et de l'industrie",
+ "provision": "textes/decret/1997/decret-97-1195#art:10",
+ "quoted_words": "2 quinquies : Retenue des marchandises prévue au 2 de l'article 10 du règlement (CE) n° 1236/2005 du Conseil du 27 juin 2005 ;",
+ "reason": "cites règlement (CE) n° 1236/2005, which is repealed since 2019-02-19 (replaced by CELEX 32019R0125)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n3ehv3d",
+ "proof_ids": []
+}

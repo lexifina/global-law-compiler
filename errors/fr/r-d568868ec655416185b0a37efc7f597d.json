@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d568868ec655416185b0a37efc7f597d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/69052_PLU_20200130",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chazay-d'Azergues",
+ "provision": "acts/reglement/2020/69052_PLU_20200130#title:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69052/0697f504084042457cd2d8aaae20621a/69052_reglement_20200130.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v4g5c9",
+ "proof_ids": []
+}

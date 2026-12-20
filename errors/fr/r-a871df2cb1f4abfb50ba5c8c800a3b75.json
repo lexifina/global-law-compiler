@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a871df2cb1f4abfb50ba5c8c800a3b75",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/56188_PLU_20250506",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Quistinic",
+ "provision": "acts/reglement/2025/56188_PLU_20250506#art:8",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_56188/8f15ab84db28eb79e4c47873a73b353b/56188_reglement_20250506.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k12zpa7",
+ "proof_ids": []
+}

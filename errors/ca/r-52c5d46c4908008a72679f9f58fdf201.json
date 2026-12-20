@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:52c5d46c4908008a72679f9f58fdf201",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1989/rsns-1989-c-194-6300338c",
+ "act_title": "Atlantic Provinces Special Education Authority Act",
+ "provision": "acts/statute/1989/rsns-1989-c-194-6300338c#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aeqnyfa",
+ "proof_ids": []
+}

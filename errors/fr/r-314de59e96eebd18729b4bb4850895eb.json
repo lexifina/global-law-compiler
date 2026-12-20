@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:314de59e96eebd18729b4bb4850895eb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2016/09235_PLU_20070516",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Prat-Bonrepaux",
+ "provision": "acts/reglement/2016/09235_PLU_20070516#art:2au~14",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_09235/ea73de4d7bee38ddc9ba3ecb5f2c4c16/09235_reglement_20070516.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0ybf09",
+ "proof_ids": []
+}

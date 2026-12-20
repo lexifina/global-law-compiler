@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a8f32d8131a828508d0507357a16",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1998/decret-98-196",
+ "act_title": "Décret n°98-196 du 20 mars 1998 instituant une prime au maintien des systèmes d'élevage extensifs",
+ "provision": "textes/decret/1998/decret-98-196#art:14",
+ "quoted_words": "pas les conditions de fertilisation ou d'entretien fixées aux articles 4 et 5, la prime est suspendue pour l'année en cours. Les pénalités prévues au règlement (CEE) n° 3887/92 s'appliquent en cas de retard du dépôt de la demande initiale ou des confirmations des engagements. Si le bénéficiaire ne r",
+ "reason": "cites règlement (CEE) n° 3887/92, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nc9ss31",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17d99c438da701ef82d5d4adb253",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2014/126",
+ "act_title": "Disposizioni integrative e correttive del decreto legislativo 23 giugno 2011, n. 118, recante disposizioni in materia di armonizzazione dei sistemi contabili e degli schemi di bilancio delle Regioni, degli enti locali e dei loro organismi, a norma degli articoli 1 e 2 della legge 5 maggio 2009, n. 42. (14G00138)",
+ "provision": "normativa/decreto-legislativo/2014/126#ann:c/ann:c-2-2",
+ "quoted_words": "2.2.3.01.99.999 Svalutazione di di altri mezzi di trasporto ad uso civile, di sicurezza e di ordine pubblico",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ceqxsa3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "211151eee12b2c1a3baa2afdbdea",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2001/29441",
+ "act_title": "Decreto Ejecutivo 29441",
+ "provision": "decretos-ejecutivos/2001/29441#art:1",
+ "quoted_words": "17. Inciso Arancelario de de la mercancía:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=46304&param2=48874&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d9pqg74",
+ "proof_ids": []
+}

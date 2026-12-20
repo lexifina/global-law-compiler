@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2509c17219bdd89e2d2d2a88d531",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/ktks",
+ "act_title": "Kalandusturu korraldamise seadus (KTKS)",
+ "provision": "seadused/ktks#para:79",
+ "quoted_words": "(1) Nõukogu määruse (EÜ) nr 1198/2006 Euroopa Kalandusfondi kohta (ELT L 223, 15.08.2006, lk 1–44) artikli 58 lõikes 1 nimetatud korraldusasutuse, sertifitseerimisasutuse ja auditeerimisasutuse ülesandeid täidab Regionaal- ja Põllumajandusministeerium, kui käesolevas paragrahvis ei ole sätestatud te",
+ "reason": "cites määruse (EÜ) nr 1198/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0508)",
+ "official_url": "https://www.riigiteataja.ee/akt/121102026005",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqng18d",
+ "proof_ids": []
+}

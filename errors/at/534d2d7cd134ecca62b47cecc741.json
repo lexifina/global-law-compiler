@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "534d2d7cd134ecca62b47cecc741",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/eu-quadg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/eu-quadg#par:3",
+ "quoted_words": "- 1. Produktspezifikation gemäß Art. 36 Abs. 3 lit. a der Verordnung (EU) Nr. 1151/2012,",
+ "reason": "cites Verordnung (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hyxsb4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b600978648c775b550cb800bcbd3",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "50-4111",
+ "act_title": "Ausführungsbestimmungen zum Bundesgesetz über die Luftfahrt",
+ "provision": "50-4111#art:3",
+ "quoted_words": "1 Als Vertreter des Kantons in der Rekurskommission (Artikel 82 Absatz 3 VV amten die Präsidenten der Landgerichte Uri und Ursern.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://rechtsbuch.ur.ch/app/de/texts_of_law/50.4111",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ba6q849",
+ "proof_ids": []
+}

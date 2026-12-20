@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "81352e68b11b07b70f65d83233ff",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1877/decreto-6479-de-1877",
+ "act_title": "Decreto nº 6.479, de 18/01/1877",
+ "provision": "decreto/1877/decreto-6479-de-1877#art:25",
+ "quoted_words": "Ficam provisoriamente em vigor na parte em que não são alterados pelo presente Regulamento, emquanto as escolas normaes não estiverem estiverem funccionando e a respectiva congregação não tiver cumprido o dispostos no art. 11§ 2º do Decreto n. 6379 de 30 de Novembro de 1876, os programmas de ensino",
+ "reason": "'estiverem estiverem': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009v29m7f",
+ "proof_ids": []
+}

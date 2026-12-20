@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9b1664ca5d92ce718640c20d7aa84b8e",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1933/22xxx/22622",
+ "act_title": "Decreto-Lei n.º 22622",
+ "provision": "legislacao/decreto-lei/1933/22xxx/22622#art:3",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22622-1933-320104",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ywnm132",
+ "proof_ids": []
+}

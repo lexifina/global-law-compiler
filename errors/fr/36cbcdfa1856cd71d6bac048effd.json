@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36cbcdfa1856cd71d6bac048effd",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "acts/deliberation/2021/deliberation-2021-del-21-1168",
+ "act_title": "Convention de concession pour la construction et l'exploitation du Parking Jeanne d'Arc - Parc de stationnement souterrain : adoption de l'avenant n°10",
+ "provision": "acts/deliberation/2021/deliberation-2021-del-21-1168#art:4",
+ "quoted_words": "délibération concernant le stationnement résidant en vigueur) auprès de l'opérateur pour",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://deliberations.toulouse.fr/data/archive/20211223_DELIBERATION_DEL-21-1168.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k32vre0",
+ "proof_ids": []
+}

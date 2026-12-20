@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aef03e46cf4dec5db09df6e55862",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2007/BOE-A-2007-93",
+ "act_title": "Orden ITC/4037/2006, de 21 de diciembre, por la que se establecen las especificaciones técnicas que deben cumplir ciertos espejos u otros dispositivos de visión indirecta a instalar por determinados autobuses utilizados en el transporte escolar y de menores.",
+ "provision": "estatal/orden/2007/BOE-A-2007-93#art:1",
+ "quoted_words": "obstante, no se exigirá un retrovisor frontal de la clase VI si el conductor, teniendo en cuenta las obstrucciones de los pilares A, definidos en la Directiva 77/649/CEE del Consejo, de 27 de septiembre, incorporada al ordenamiento jurídico español mediante el Real Decreto 2028/1986, de 6 de junio,",
+ "reason": "cites Directiva 77/649/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-93",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr7mpd5",
+ "proof_ids": []
+}

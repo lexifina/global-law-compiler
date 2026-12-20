@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f078c995d3eff3ddf1f1c4601f1d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/legge/1994/59",
+ "act_title": "Ordinamento della professione di tecnologo alimentare.",
+ "provision": "normativa/legge/1994/59#art:47",
+ "quoted_words": "Il ricorso e' corredato dalla ricevuta del versamento della tassa prevista dall'articolo) 1 del decreto legislativo del Capo provvisorio dello Stato 13 settembre 1946, n. 261, e successive modificazioni. In caso di omessa presentazione della ricevuta, viene assegnato al ricorrente un termine perento",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cbt1va4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "213f5128cd43d0b6038764a52c2b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2001/decret-2001-241",
+ "act_title": "Décret n°2001-241 du 20 mars 2001 relatif à la prime d'abandon définitif de superficies viticoles",
+ "provision": "textes/decret/2001/decret-2001-241#art:3",
+ "quoted_words": "Le versement de la prime peut avoir lieu sous forme d'avance avant contrôle de l'arrachage. L'avance ne pourra être versée que sous réserve de la constitution par le demandeur d'une garantie, conformément à l'article 8.2 du règlement (CE) n° 1227/2000 susvisé.",
+ "reason": "cites règlement (CE) n° 1227/2000, which is repealed since 2008-07-31 (replaced by CELEX 32008R0555)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nj3bhb8",
+ "proof_ids": []
+}

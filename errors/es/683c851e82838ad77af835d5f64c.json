@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "683c851e82838ad77af835d5f64c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-942",
+ "act_title": "Real Decreto 6/2001, de 12 de enero, sobre fomento de la forestación de tierras agrícolas.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-942#art:12",
+ "quoted_words": "actividades de control de las ayudas comprenderán tanto controles administrativos como inspecciones sobre el terreno, en los términos previstos en el Reglamento (CEE) 3887/1992, de la Comisión, de 23 de diciembre, por el que se establecen las normas de aplicación del sistema integrado de gestión y c",
+ "reason": "cites Reglamento (CEE) 3887/1992, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-942",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq0768e",
+ "proof_ids": []
+}

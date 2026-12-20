@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c0645d1e9f276530a6913a6fb4c22e55",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdos/2009/acuerdo-2009-70-3-p35",
+ "act_title": "ACUERDO Municipal, mediante el cual, se reforman, adicionan y derogan diversas disposiciones del Reglamento para la Integración de Organizaciones de Participación Ciudadana de la Zona Urbana del Municipio de León, Gto.",
+ "provision": "acts/acuerdos/2009/acuerdo-2009-70-3-p35#art:73",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoQr/files_migrados/200905071136240.PO_70_3ra_Parte.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0297z91f4",
+ "proof_ids": []
+}

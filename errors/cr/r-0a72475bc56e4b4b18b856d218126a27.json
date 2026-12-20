@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:0a72475bc56e4b4b18b856d218126a27",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/esparza/2020/adhesion-de-la-municipalidad-de-esparza-al-manual-de-valores",
+ "act_title": "Acuerdo municipal (2020-08-12)",
+ "provision": "municipal/esparza/2020/adhesion-de-la-municipalidad-de-esparza-al-manual-de-valores#art:1",
+ "quoted_words": "jueves 20 de julio del 2020",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92301&param2=122170&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dmnk5f6",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_9926b0b4759543ce",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

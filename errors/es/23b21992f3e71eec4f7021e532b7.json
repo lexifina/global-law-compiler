@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23b21992f3e71eec4f7021e532b7",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/1994/BOE-A-1994-8489",
+ "act_title": "Ley 3/1994, de 14 de abril, por la que se adapta la legislación española en materia de entidades de crédito a la Segunda Directiva de Coordinación Bancaria y se introducen otras modificaciones relativas al sistema financiero.",
+ "provision": "estatal/ley/1994/BOE-A-1994-8489#asegundo",
+ "quoted_words": "en detrimento de la gestión sana y prudente de la misma, que dañe gravemente su situación financiera, el Ministro de Economía y Hacienda, a propuesta del del Banco de España, podrá adoptar alguna o algunas de las siguientes medidas:\n\na) Las previstas en los párrafos a) y b) del artículo 59, si bien",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-8489",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hp1xkb4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aa4d4a5d3d57721f18f7a8ef39e34242",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/rs-title-40-public-health-and-safety",
+ "act_title": "Louisiana Revised Statutes, Title 40: Public Health and Safety",
+ "provision": "code/rs-title-40-public-health-and-safety#rs:40-1738",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025nnfq1a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d70af9e03336685bf9dbae71822a9adb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/60601_PLU_20191223",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Vaast-lès-Mello",
+ "provision": "acts/reglement/2019/60601_PLU_20191223#doc:2/chap:2",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60601/cabbccf0bb1dc087a57e092bc58cdb25/60601_reglement_20191223.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6kxq50",
+ "proof_ids": []
+}

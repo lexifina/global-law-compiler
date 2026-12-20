@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ed105170860f2968e4fbb6b4d26f",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/ordinance/1959/1959-03-15-m267RG00000098",
+ "act_title": "奈義町職員の給与に関する条例",
+ "provision": "acts/ordinance/1959/1959-03-15-m267RG00000098#text",
+ "quoted_words": "日の属する日の末日",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://www.town.nagi.okayama.jp/reiki_int/reiki_honbun/m267RG00000098.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dng5sda",
+ "proof_ids": []
+}

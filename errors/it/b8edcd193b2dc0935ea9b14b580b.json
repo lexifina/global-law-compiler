@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8edcd193b2dc0935ea9b14b580b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2011/12",
+ "act_title": "Modifiche ed integrazioni alla legge regionale n. 7 del 4 marzo 2005, recante «nuove norme per la protezione dei cani e per l'istituzione dell'anagrafe canina».",
+ "provision": "acts/legge-regionale/2011/12#art:1",
+ "quoted_words": "1. All'art. 1 della legge regionale 4 marzo 2005, n. 7 (Nuove norme per la protezione dei cani e per l'istitu-zione dell'anagrafe canina) sono apportate le seguenti) modifiche:",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2011/07/16/011R0321/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqcpa01",
+ "proof_ids": []
+}

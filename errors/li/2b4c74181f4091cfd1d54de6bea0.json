@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b4c74181f4091cfd1d54de6bea0",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-733-2-2003218000",
+ "act_title": "Gesetz vom 18. September 2003 über den Erdgasmarkt (Gasmarktgesetz; GMG)",
+ "provision": "lr-733-2-2003218000#art:22a",
+ "quoted_words": "- h) Sie beobachtet die Umsetzung der Vorschriften betreffend die Aufgaben und Verantwortlichkeiten der Fernleitungsnetzbetreiber, Verteilernetzbetreiber, Versorgungsunternehmen und Kunden sowie anderer Marktteilnehmer nach der Verordnung (EG) Nr. 715/2009.",
+ "reason": "cites Verordnung (EG) Nr. 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://www.gesetze.li/konso/2003218000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbatkef",
+ "proof_ids": []
+}

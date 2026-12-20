@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e93008a69d294b1f411eb0ff081f",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "2001/01-17391",
+ "act_title": "Drawbridge Operating Regulation; Lower Grand River, LA",
+ "provision": "2001/01-17391#text",
+ "quoted_words": "This deviation is effective from 7 a.m. until 5 p.m. on Monday, July 24, 2001.",
+ "reason": "'Monday, July 24, 2001': 2001-07-24 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:027w45730",
+ "proof_ids": []
+}

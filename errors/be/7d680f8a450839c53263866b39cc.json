@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d680f8a450839c53263866b39cc",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/interieur-fonction-publique/1990/1990000365",
+ "act_title": "2 AOUT 1990. - Arrêté royal portant le règlement général de la comptabilité communale.",
+ "provision": "arrete/interieur-fonction-publique/1990/1990000365#art:27",
+ "quoted_words": "Toutefois, lorsque le solde est inférieur à 1 pour cent du montant initial de l'emprunt, sans excéder 30 000 francs, il alimente directement le service extraordinaire.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2018-06-25",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1990000365&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004dd3h0e",
+ "proof_ids": []
+}

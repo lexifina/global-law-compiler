@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0c911788a9318b90ee4d42d46b2",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1958/05035-ley-general-de-sociedades-cooperativas-dl-no-5035",
+ "act_title": "Ley General de Sociedades Cooperativas, DL Nº 5035, 13 de septiembre de 1958",
+ "provision": "decretos-leyes/1958/05035-ley-general-de-sociedades-cooperativas-dl-no-5035#art:127",
+ "quoted_words": "2. Reglamentar la organización y funcionamiento de la sociedades cooperativas e instituciones auxiliares, en desarrollo de los los principios consagrados en esta ley;",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-DL-5035.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005w8hj9e",
+ "proof_ids": []
+}

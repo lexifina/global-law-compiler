@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c5084ee8853a32000a19fdab599",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "1993/06/arrete-1993-05-03-346445",
+ "act_title": "Arrêté du 3 mai 1993 relatif aux cimenteries",
+ "provision": "1993/06/arrete-1993-05-03-346445#art:11",
+ "quoted_words": "Les réseaux de collecte des effluents séparent les eaux pluviales (et les eaux non polluées s’il y en a et les diverses catégories d’eaux polluées.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m55mab5",
+ "proof_ids": []
+}

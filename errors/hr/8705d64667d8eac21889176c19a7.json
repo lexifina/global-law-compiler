@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8705d64667d8eac21889176c19a7",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "statut/2003/1049",
+ "act_title": "Statut Hrvatskog zavoda za zapošljavanje",
+ "provision": "statut/2003/1049#art:35",
+ "quoted_words": "Pomoćnikom ravnatelja za za pravne i opće poslove i prava po osnovi nezaposlenosti može biti imenovana osoba koja ima visoku stručnu spremu pravnog smjera i pet godina radnog iskustva u struci.",
+ "reason": "'za za': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/86/1049",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rn5as2b",
+ "proof_ids": []
+}

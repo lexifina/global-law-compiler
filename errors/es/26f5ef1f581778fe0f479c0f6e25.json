@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26f5ef1f581778fe0f479c0f6e25",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-24079",
+ "act_title": "Real Decreto 1378/2001, de 7 de diciembre, por el que se aprueban los Estatutos del Colegio Oficial de Geólogos.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-24079#art:63",
+ "quoted_words": "3. Igualmente, es el órgano designado por el ICOG para informar a la Administración competente en todo lo referente a la Directiva 89/48/CEE y, más concretamente, al desarrollo que de la misma hace el Real Decreto 1665/1991, de 25 de octubre, y la Orden ministerial de 2 de octubre de 1995, artículo",
+ "reason": "cites Directiva 89/48/CEE, which is repealed since 2007-10-19 (replaced by CELEX 32005L0036)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-24079",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpybn74",
+ "proof_ids": []
+}

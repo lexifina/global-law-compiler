@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cfe0c04a0b407e9d368daf3dd9b4",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:1",
+ "quoted_words": "- 1. die Durchführung und Vollziehung der Verordnung (EU) Nr. 517/2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, ABl. Nr. L 150 vom 20.05.2014 S. 195, sowie aller weiteren in § 2 angeführten Verordnungen, die zur Durchführung dieser Verordnung dienen, sicherzu",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmt868",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78e2f390e62513ccc872055f3826",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/resolucao-assembleia-republica/2015/41-a",
+ "act_title": "Resolução da Assembleia da República n.º 41-A/2015",
+ "provision": "legislacao/resolucao-assembleia-republica/2015/41-a#art:232",
+ "quoted_words": "b) O disposto na alínea a) do presente artigo artigo deve ser aplicável mutatis mutandis aos titulares de direitos conexos com o direito de autor, relativamente à matéria sujeita a proteção.",
+ "reason": "'artigo artigo': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/41-a-2015-67058845",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zj2f14e",
+ "proof_ids": []
+}

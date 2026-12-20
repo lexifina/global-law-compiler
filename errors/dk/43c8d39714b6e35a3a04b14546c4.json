@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "43c8d39714b6e35a3a04b14546c4",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/1993/1104",
+ "act_title": "Lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.",
+ "provision": "lov/1993/1104#par:2",
+ "quoted_words": "§ 2. Det ved lov om sikring af kulturværdier i Danmark nedsatte Kulturværdiudvalg fungerer som central myndighed og udfører de opgaver, som efter direktiv 93/7/EØF påhviler de centrale myndigheder.",
+ "reason": "cites direktiv 93/7/EØF, which is repealed since 2015-12-18 (replaced by CELEX 32014L0060)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/1993/1104",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fc5xp62",
+ "proof_ids": []
+}

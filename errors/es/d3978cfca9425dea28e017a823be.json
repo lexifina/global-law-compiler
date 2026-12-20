@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d3978cfca9425dea28e017a823be",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-15820",
+ "act_title": "Real Decreto 1027/2007, de 20 de julio, por el que se aprueba el Reglamento de Instalaciones Térmicas en los Edificios.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-15820#it:1-2",
+ "quoted_words": "que no dispongan de conducto de evacuación a cubierta o éste no sea adecuado al nuevo generador objeto de la reforma, la evacuación se realizará por la la cubierta del edificio mediante un nuevo conducto adecuado.\n\nComo excepción a los anteriores casos generales anteriores se permitirá siempre que",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr0624b",
+ "proof_ids": []
+}

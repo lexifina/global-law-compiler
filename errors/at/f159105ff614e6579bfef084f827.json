@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f159105ff614e6579bfef084f827",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/eu-quadg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/eu-quadg#par:8",
+ "quoted_words": "isse der Kontrolle gemäß § 3 Abs. 2 zu unterstellen. Der Landeshauptmann ist darüber unverzüglich zu informieren. Diese Meldung kann in Bezug auf die Verordnung (EU) Nr. 1151/2012 oder (EU) 2019/787 von der Kontrollstelle vorgenommen werden. Unternehmer gemäß Art. 35 Abs. 8 der Verordnung (EU) 2018/",
+ "reason": "cites Verordnung (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hyxy13",
+ "proof_ids": []
+}

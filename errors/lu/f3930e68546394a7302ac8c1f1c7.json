@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3930e68546394a7302ac8c1f1c7",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/a/1911/1911-03-30-n1",
+ "act_title": "Arrêté du 30 mars 1911 concernant l'examen des taureaux et des verrats destinés à la saillie des animaux d'autrui ainsi que l'allocation de subsides pour boucs et chèvres.",
+ "provision": "acts/a/1911/1911-03-30-n1#art:11",
+ "quoted_words": "Pendant les deux dimanches précédant le jour fixé pour le concours (art. 2 ci-dessus, l'administration communale préviendra les habitants de toutes les localités du ressort au moyen de publications et d'affiches, du jour auquel auront lieu l'examen d'admission des taureaux et des verrats destinés à",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1911/03/30/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hn61ca1",
+ "proof_ids": []
+}

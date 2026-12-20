@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a213a3b7960908198e3c0cd68aebbb22",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/83097_PLU_20240620",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pourrières",
+ "provision": "acts/reglement/2024/83097_PLU_20240620#doc:2/chap:1",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83097/077269dbffeedff164272d2b02701af8/83097_reglement_20240620.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6d1fdf",
+ "proof_ids": []
+}

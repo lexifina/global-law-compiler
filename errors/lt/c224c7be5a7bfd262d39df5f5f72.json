@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c224c7be5a7bfd262d39df5f5f72",
+ "country": "lt",
+ "kind": "List numbering",
+ "act": "istatymai/akciniu-bendroviu-istatymas-i-528",
+ "act_title": "Akcinių bendrovių įstatymas",
+ "provision": "istatymai/akciniu-bendroviu-istatymas-i-528#art:10",
+ "quoted_words": "9. Apie numatomą reorganizavimą kiekviena bendrovė privalo viešai paskelbti ir kiekvienam kreditoriui pranešti raštu ne vėliau kaip prieš 30 dienų iki visuotinio akcininkų susirinkimo, kurio darbotvarkėje numatyta svarstyti jos reorganizavimą. Kiekvienas akcininkas turi teisę per tą laikotarpį susip",
+ "reason": "two subdivisions of one list are designated (9)",
+ "official_url": "https://github.com/Yiin/lt-teises-aktai/blob/42c7df62fe50ce595ffe1b018ca8f5fd49b7f4fe/istatymai/TAR.0C2D1F38F3A7.md",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hm0p015",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8cb8f1fcbf8b102e",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

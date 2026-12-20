@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "0a14a02c924e52580361a1732d03",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "sb/2006/340",
+ "act_title": "Zákon o činnosti institucí zaměstnaneckého penzijního pojištění",
+ "provision": "sb/2006/340#par:10g",
+ "quoted_words": "(2) V oznámení podle odstavce 2 uvede instituce se sídlem v České republice tyto informace:",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2006/340",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dx9s18f",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3d7b262497197ad8",
+  "pf-930d342b7ba2#par_repeat_b26b3f671a4e",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

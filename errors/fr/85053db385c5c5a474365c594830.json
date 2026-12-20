@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "85053db385c5c5a474365c594830",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/02/arrete-2010-01-28-809323",
+ "act_title": "Arrêté du 28 janvier 2010 fixant la date des élections des représentants du personnel à la commission consultative paritaire des agents non titulaires de la juridiction administrative",
+ "provision": "2010/02/arrete-2010-01-28-809323#text",
+ "quoted_words": "Par arrêté du vice-président du Conseil d'Etat en date 28 janvier 2010, la date des élections pour la désignation des représentants du personnel à la commission consultative paritaire des agents non titulaires de la juridiction administrative est fixée au mardi 15 avril 2010.",
+ "reason": "'mardi 15 avril 2010': 2010-04-15 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9s4wd4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fcae8b1599cf4db9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

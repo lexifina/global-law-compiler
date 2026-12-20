@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e10ee85beb3c19e32e704ae51e60",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/4535",
+ "act_title": "DECRETO Nº 4535-R, DE 19 DE NOVEMBRO DE 2019",
+ "provision": "acts/decreto/2019/4535#pre",
+ "quoted_words": "s pactuadas no Contrato de Empréstimo Externo nº 3.279/OC-BR, junto ao Banco Interamericano de Desenvolvimento - BID, aprovado pela Lei nº 10.186, de 31 de abril de 2014 e pela Resolução do Senado nº 22, de 29 de novembro de 2017, e com as informações constantes do processo nº 2019-CMX1H;\n\nDECRETA:",
+ "reason": "'31 de abril de 2014': no such date",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7075361",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:00735me74",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_fd9b3ba8cf3812e2",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a245375e3d041d6d0da3e55c0f9f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:17",
+ "quoted_words": "a. een aanvraag tot registratie als bedoeld in artikel 49 van verordening (EU) 1151/2012;",
+ "reason": "cites verordening (EU) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxped7",
+ "proof_ids": []
+}

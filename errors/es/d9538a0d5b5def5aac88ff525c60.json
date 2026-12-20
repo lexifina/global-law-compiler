@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9538a0d5b5def5aac88ff525c60",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-18099",
+ "act_title": "Real Decreto 842/2002, de 2 de agosto, por el que se aprueba el Reglamento electrotécnico para baja tensión.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-18099#ib:42",
+ "quoted_words": "Se excluyen de este campo de aplicación aquellas embarcaciones afectadas por la Directiva 94/25/CEE.",
+ "reason": "cites Directiva 94/25/CEE, which is repealed since 2016-01-17 (replaced by CELEX 32013L0053)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1k8e1",
+ "proof_ids": []
+}

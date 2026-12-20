@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b6e92b8227115fc7f32b43f636c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-511",
+ "act_title": "Real Decreto 1801/2003, de 26 de diciembre, sobre seguridad general de los productos.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-511#art:14",
+ "quoted_words": "particular, cuando se trate de la adopción de una de las medidas requeridas por la Comisión Europea en virtud de lo previsto en el artículo 13 de la Directiva 2001/95/CE del Parlamento Europeo y del Consejo, de 3 de diciembre de 2001, relativa a la seguridad general de los productos.\n\nb) Cuando ant",
+ "reason": "cites Directiva 2001/95/CE, which is repealed since 2024-12-12 (replaced by CELEX 32023R0988)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-511",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqhzf95",
+ "proof_ids": []
+}

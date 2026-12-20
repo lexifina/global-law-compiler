@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:6748a3bf946ff4fd8dc6082e341103f6",
+ "country": "py",
+ "kind": "Numbers and dates",
+ "act": "acts/ordenanza/2017/76",
+ "act_title": "Ordenanza 76/2017",
+ "provision": "acts/ordenanza/2017/76#pre",
+ "quoted_words": "martes 12 de enero\nde 2017",
+ "reason": "weekday",
+ "official_url": "https://www.asuncion.gov.py/wp-content/uploads/2017/04/ord-76-17-Fijacion-de-Multas.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01zmppy3c",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_5ffc444de6b6e084",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

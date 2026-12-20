@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "748241c307bb182f0a011a1b3989",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625593",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des catadioptres des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625593#art:3",
+ "quoted_words": "La réception des véhicules et des catadioptres visés à l'article 2 du présent arrêté doit être effectuée conformément aux dispositions administratives et techniques des directives 70/156/CEE et 76/757/CEE susvisées.",
+ "reason": "cites directives 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9d2ge9",
+ "proof_ids": []
+}

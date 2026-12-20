@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6550b84961657155b5791e002b7a",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2026/45785",
+ "act_title": "Decreto Ejecutivo 45785",
+ "provision": "decretos-ejecutivos/2026/45785#art:36",
+ "quoted_words": "la resolución administrativa caben los recursos ordinarios de revocatoria y de apelación, de acuerdo con lo establecido en los artículos 342 y 343 de la la Ley General de la Administración Pública, Ley Nº 6227 del 2 de mayo de 1978",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107188&param2=151269&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d5xg27a",
+ "proof_ids": []
+}

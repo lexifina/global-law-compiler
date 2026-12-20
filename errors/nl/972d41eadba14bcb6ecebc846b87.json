@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "972d41eadba14bcb6ecebc846b87",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2006/591-BWBR0020586",
+ "act_title": "Wet handhaving consumentenbescherming",
+ "provision": "wet/2006/591-BWBR0020586#art:1-1",
+ "quoted_words": "Verordening (EU) nr. 524/2013: verordening (EU) nr. 524/2013 van het Europees parlement en de Raad van 21 mei 2013 betreffende onlinebeslechting van consumentengeschillen en tot wijziging van Verordening (EG) nr. 2006/2004 en Richtlijn 2009/22/EG (PbEU 2013, L 165);",
+ "reason": "cites verordening (EU) nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020586",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nssp38b",
+ "proof_ids": []
+}

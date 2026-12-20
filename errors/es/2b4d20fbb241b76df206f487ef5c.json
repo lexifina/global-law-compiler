@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b4d20fbb241b76df206f487ef5c",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1995-005",
+ "act_title": "Ley 5/1995, de 6 de abril, de promoción de la accesibilidad y supresión de barreras.",
+ "provision": "ley-1995-005#art:39",
+ "quoted_words": "c) Por faltas leves, multa de 25.000 a 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2021-06-30",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-15188",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h1vc551",
+ "proof_ids": []
+}

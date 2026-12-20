@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "955170fc8baffbd64133930ea6aa",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/elts",
+ "act_title": "Elektrituruseadus (ELTS)",
+ "provision": "seadused/elts#para:92b-5",
+ "quoted_words": "(3) Koostööprojektiga ei tohi takistada Euroopa Parlamendi ja nõukogu direktiivi 2009/28/EÜ I lisas sätestatud taastuvast energiaallikast toodetud energia osakaalu saavutamist.",
+ "reason": "cites direktiivi 2009/28/EÜ, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grdtm1b",
+ "proof_ids": []
+}

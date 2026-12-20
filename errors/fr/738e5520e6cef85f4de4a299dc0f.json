@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "738e5520e6cef85f4de4a299dc0f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d344-2",
+ "quoted_words": "loitation en respectant l'environnement et les normes relatives au bien-être et à l'hygiène des animaux, dans les conditions prévues à l'article 5 du règlement (CE) n° 1257/1999 du Conseil du 17 mai 1999 modifié concernant le soutien au développement rural par le Fonds européen d'orientation et de g",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7a6545",
+ "proof_ids": []
+}

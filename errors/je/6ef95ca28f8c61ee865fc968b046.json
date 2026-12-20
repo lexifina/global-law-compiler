@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ef95ca28f8c61ee865fc968b046",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:1",
+ "quoted_words": "(a) the following expressions have the same meaning as in Directive 2006/88/EC -",
+ "reason": "cites Directive 2006/88/EC, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5t3e4",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:970f3b9cffd8673e45b5b53b60bc0f3e",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "leyes/1986/24513-declaran-de-necesidad-y-utilidad-publicas-y-de-preferente",
+ "act_title": "Ley N° 24513, DECLARAN DE NECESIDAD Y UTILIDAD PUBLICAS Y DE PREFERENTE INTERES SOCIAL, EL SANEAMIENTO DE LA ESTRUCTURA FISICO LEGAL DE LOS ASENTAMIENTOS HUMANOS, DENOMINADOS PUEBLOS JOVENES",
+ "provision": "leyes/1986/24513-declaran-de-necesidad-y-utilidad-publicas-y-de-preferente#sig",
+ "quoted_words": "Viernes 6 de Junio de 1985",
+ "reason": "weekday",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24513.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pyd7sdf",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_82a8674c50800ea6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

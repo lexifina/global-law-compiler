@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb63b6a0abe2f6a19dc4c9d6de1c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1950/epig",
+ "act_title": "",
+ "provision": "bundesgesetze/1950/epig#par:5",
+ "quoted_words": "(4) Im Zusammenhang mit der Ermittlung von Kontaktpersonen im Rahmen des Beschlusses Nr. 1082/2013/EU zu schwerwiegenden grenzüberschreitenden Gesundheitsgefahren und zur Aufhebung der Entscheidung Nr. 2119/98/EG, ABl. L 293 vom 5.11.2013 S 1, sind alle natürlichen und juristischen Personen, die übe",
+ "reason": "cites Beschlusses Nr. 1082/2013/EU, which is repealed since 2022-12-25 (replaced by CELEX 32022R2371)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jf3d99",
+ "proof_ids": []
+}

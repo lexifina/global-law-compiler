@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6163246894b35bcea2a228132e4",
+ "country": "es",
+ "kind": "List numbering",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-13727",
+ "act_title": "Real Decreto 1044/2013, de 27 de diciembre, por el que se aprueba el Estatuto de la Entidad Pública Empresarial ADIF-Alta Velocidad.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-13727#art:3-5",
+ "quoted_words": "9. Los recursos financieros procedentes de operaciones de endeudamiento, cuyo límite anual será fijado en las Leyes de Presupuestos Generales del Estado de cada ejercicio.",
+ "reason": "two subdivisions of one list are designated (9)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13727",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsfb35d",
+ "proof_ids": []
+}

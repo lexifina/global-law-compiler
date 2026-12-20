@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "deaf50e0992d40a27dbdfebc437b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/03/arrete-2006-03-13-818968",
+ "act_title": "Arrêté du 13 mars 2006 autorisant au titre de l'année 2006 l'ouverture et fixant la date des épreuves écrites des concours pour le recrutement d'inspecteurs des affaires maritimes, option technique (femmes et hommes)",
+ "provision": "2006/03/arrete-2006-03-13-818968#text",
+ "quoted_words": "Tout dossier déposé après cette date ou parvenant au bureau RCF 2 dans une enveloppe portant un cachet de la poste postérieur au lundi 18 avril 2006 ou parvenant après cette date dans une enveloppe ne portant aucun cachet de la poste sera refusé.",
+ "reason": "'lundi 18 avril 2006': 2006-04-18 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mamv958",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_2914173c603590df",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

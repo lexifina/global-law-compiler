@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "060a9126afe22ee287fdfda094d1",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:47",
+ "quoted_words": "8. der Richtlinie 98/69/EG des Europäischen Parlaments und des Rates vom 13. Oktober 1998 über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen und zur Änderung der Richtlinie 70/220/EWG des Rates (ABl. L 350 vom 28.12.1998, S. 1) oder",
+ "reason": "cites Richtlinie 98/69/EG, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8ta8",
+ "proof_ids": []
+}

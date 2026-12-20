@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a0fe0297ffad2356e0a25205af01",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/1974/12/656",
+ "act_title": "تصحيح خطأ مادي في القرار رقم 279-1 تاريخ 27-5-1972 المتعلق بتعديل الفقرة ب من المادة الاولى من القرار رقم 130-1 تاريخ 18-3-1969 المتعلق بتحديد مواقيت العمل والفتح والاقفال لاصحاب محلات التزيين للرجال الكائنة في: جونية صربا- ضبية- انطلياس",
+ "provision": "القرارات/1974/12/656#art:1",
+ "quoted_words": "مادة 1 جديدة: يستثنى اصحاب التزيين للرجال في جونية وصربا فقط (نطاق محافظة جبل لبنان من احكام الفقرة ب - مواقيت الاقفال لجهة يوم الاحد فقط.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=243869&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h4ycg67",
+ "proof_ids": []
+}

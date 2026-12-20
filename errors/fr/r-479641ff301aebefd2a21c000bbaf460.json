@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:479641ff301aebefd2a21c000bbaf460",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/38449_PLU_20221128",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Quentin-Fallavier",
+ "provision": "acts/reglement/2022/38449_PLU_20221128#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38449/8254c9212142fac83ff6b4c9d609033a/38449_reglement_20221128.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6keb0f",
+ "proof_ids": []
+}

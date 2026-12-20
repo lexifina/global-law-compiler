@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b84d5d4ab9ebe165a95e0fb44270f4d0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/35069_PLU_20230403",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Châteaugiron",
+ "provision": "acts/reglement/2023/35069_PLU_20230403#doc:2/title:ii~64",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_35069/579944336db0ef249f06d65bd67aedb0/35069_reglement_20230403.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v47fac",
+ "proof_ids": []
+}

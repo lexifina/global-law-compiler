@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14ffb2c6755dcdbed0d388c00f9a",
+ "country": "ch",
+ "kind": "Dead references",
+ "act": "812.21",
+ "act_title": "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)",
+ "provision": "812.21#art:87",
+ "quoted_words": "liesslich für den Eigengebrauch bestimmt ist oder es sich um frei verkäufliche Arzneimittel oder um Medizinprodukte der Klasse I gemäss Anhang IX der Richtlinie 93/42/EWG über Medizinprodukte handelt;\n\n  - g. gegen eine unter Hinweis auf die Strafandrohung dieses Artikels gegen ihn erlassene Verfügu",
+ "reason": "cites Richtlinie 93/42/EWG, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "https://fedlex.data.admin.ch/eli/cc/2001/422",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00beg409d",
+ "proof_ids": []
+}

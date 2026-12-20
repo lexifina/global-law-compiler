@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "239549e479941e90908f43d5d74c",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:40",
+ "quoted_words": "8. W przypadku gdy fluorowany gaz cieplarniany lub pozostały fluorowany gaz cieplarniany jest mieszaniną w rozumieniu rozporządzenia (UE) nr 517/2014, w sprawozdaniu podaje się oznaczenie ASHRAE - Amerykańskiego Stowarzyszenia Inżynierów Ogrzewnictwa, Chłodnictwa i Klimatyzacji i procentowy skład wa",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrj62b",
+ "proof_ids": []
+}

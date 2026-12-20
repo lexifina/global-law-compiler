@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59348c8dc51d9a94e17b1d383c15",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-12-18-747214",
+ "act_title": "Arrêté du 18 décembre 2007 relatif aux déclarations faites par voie électronique",
+ "provision": "textes/arrete/2007/arrete-2007-12-18-747214#art:24",
+ "quoted_words": "La déclaration simplifiée comporte au moins les indications nécessaires à l'identification des marchandises, conformément aux dispositions contenues aux annexes 37 et 38 du règlement (CEE) n° 2454/93/CE de la Commission du 2 juillet 1993.",
+ "reason": "cites règlement (CEE) n° 2454/93/CE, which is repealed since 2016-04-30 (replaced by CELEX 32008R1192, 32013R1099, 32016R0481)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nb5cpef",
+ "proof_ids": []
+}

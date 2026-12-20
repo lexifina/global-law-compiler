@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "aa52d0d0cc89120dc931a0daab68",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/1932",
+ "act_title": "",
+ "provision": "acts/reglamento/1932#scjn:6071",
+ "quoted_words": "El programa detallado, para el desarrollo de cada una de las asignaturas correspondientes a los tres ciclos que comprende la educación Primaria, será el que la Dirección General dio a conocer a los maestros por medio de su circular número 61 del día 31 de noviembre de 1929.",
+ "reason": "'31 de noviembre de 1929': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kzd1s4d",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_0f4f7f07d3b2bab1",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

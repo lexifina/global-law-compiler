@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:d6f2123e4a4390f527ded4ab05ee",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2002/1112",
+ "act_title": "Commission Regulation (EC) No 1112/2002 of 20 June 2002 laying down the detailed rules for the implementation of the fourth stage of the programme of work referred to in Article 8(2) of Council Directive 91/414/EEC (Text with EEA relevance)",
+ "provision": "regulation/2002/1112#art:8",
+ "quoted_words": "91/414/EC",
+ "reason": "91/414: 162/163 European mentions use EEC, consistent with 1991 numbering. Held title: Council Directive 91/414/EEC of 15 July 1991 concerning the placing of pl. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002R1112",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j1wbx20",
+ "proof_ids": []
+}

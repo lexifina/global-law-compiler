@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ef19dc6382dceffe6422f703209",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR653848",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Fryslân houdende regels omtrent subsidie voor het verbeteren van de natuurlijke- en ruimtelijke infrastructuur van de provincie Fryslân (Subsidieregeling agrarische bedrijfsverplaatsing Fryslân 2021)",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR653848#art:2.9",
+ "quoted_words": "2. Op grond van artikel 16 in samenhang met artikel 14 van Verordening (EU) 702/2014 bedraagt de subsidie voor met de verplaatsing samenhangende investeringen maximaal 40% van de subsidiabele investeringskosten voor zover noodzakelijk en adequaat in relatie tot het doel van dergelijke werkzaamheden:",
+ "reason": "cites Verordening (EU) 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR653848/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8dy4d8",
+ "proof_ids": []
+}

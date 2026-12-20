@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a57598b2d18a984bc34426156f2c",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1967/67-022-portant-decision-de-participation-de-la",
+ "act_title": "Ordonnance n° 67-022 du 5 août 1967",
+ "provision": "ordonnances/1967/67-022-portant-decision-de-participation-de-la#art:2",
+ "quoted_words": "rt dont le montant nominal sera égal à la valeur de l’actif net du semable tel qu’il ressortira du bilan arrêté au 31 juillet 1967 après réévaluation (les éléments de ce bilan.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-67-022-1967-08-05-pr-cgp-dpd/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228wny04",
+ "proof_ids": []
+}

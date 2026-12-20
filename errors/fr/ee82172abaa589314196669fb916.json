@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee82172abaa589314196669fb916",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-02-16-274397",
+ "act_title": "Arrêté du 16 février 2009 définissant les conditions de mise en œuvre des mesures de promotion dans les pays tiers, éligibles au financement par les enveloppes nationales définies par le règlement (CE) n° 479/2008 du Conseil du 29 avril 2008 portant organisation commune du marché vitivinicole",
+ "provision": "textes/arrete/2009/arrete-2009-02-16-274397#art:5bis",
+ "quoted_words": "Les modalités d'acquisition de la garantie sont celles prévues à l'article 29 du règlement (CEE) n° 2220/85.",
+ "reason": "cites règlement (CEE) n° 2220/85, which is repealed since 2012-04-18 (replaced by CELEX 31993R3403, 32012R0282)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvr5a77",
+ "proof_ids": []
+}

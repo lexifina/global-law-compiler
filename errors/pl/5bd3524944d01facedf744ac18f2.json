@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bd3524944d01facedf744ac18f2",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/1999/549",
+ "act_title": "Ustawa z dnia 21 maja 1999 r. o broni i amunicji.",
+ "provision": "ustawa/1999/549#art:10a",
+ "quoted_words": "ia i posiadania broni (Dz. Urz. UE L 256 z 13.09.1991, str. 51; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 11, str. 3), w brzmieniu nadanym dyrektywą Parlamentu Europejskiego i Rady nr 2008/51/WE z dnia 21 maja 2008 r. (Dz. Urz. UE L 179 z 08.07.2008, str. 5).\n\n6. Europejska karta broni pa",
+ "reason": "cites dyrektywą Parlamentu Europejskiego i Rady nr 2008/51/WE, which is repealed since 2021-04-25 (replaced by CELEX 32021L0555)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1999/549",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk64rf2",
+ "proof_ids": []
+}

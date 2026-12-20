@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:af874abcfc61acddbb48420648ff4392",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-r-15-1-r-6-5c81ba9b",
+ "act_title": "Regulation respecting supplemental pension plans",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-r-15-1-r-6-5c81ba9b#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahftyb4",
+ "proof_ids": []
+}

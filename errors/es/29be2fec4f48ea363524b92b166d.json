@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29be2fec4f48ea363524b92b166d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-11879",
+ "act_title": "Real Decreto 1178/2008, de 11 de julio, por el que se establecen las bases reguladoras de las ayudas destinadas a las explotaciones ganaderas, las industrias agroalimentarias y establecimientos de gestión de subproductos para la mejora de la capacidad técnica de gestión de subproductos de origen animal no destinados al consumo humano.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-11879#art:6",
+ "quoted_words": "o de las inversiones subvencionables en las regiones desfavorecidas o en las zonas indicadas en el artículo 36, letra a), incisos i), ii) y iii), del Reglamento (CE) n.º 1698/2005 y el 60 por ciento de las mismas en otras regiones.",
+ "reason": "cites Reglamento (CE) n.º 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-11879",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr83w29",
+ "proof_ids": []
+}

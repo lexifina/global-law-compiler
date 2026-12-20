@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "81f2cfaed077717db9b8be61431c",
+ "country": "al",
+ "kind": "Contradictions",
+ "act": "al/vendim/2016/119",
+ "act_title": "The 38 autumn entries (56+40+86+…+16+51) sum to 1,498, as does the spring column, yet the table prints \"TOTALI 1,500\" and poi",
+ "provision": "vendim/2016/119#ann",
+ "quoted_words": "MINISTRIA E ARSIMIT DHE SPORTIT\nTabela nr. 1. Numri i praktikantëve “Për kryerjen e praktikës profesionale”, me kontratë të përkohshme, sipas njësive arsimore vendore dhe afati kohor i kontraktimit të praktikantëve për vitin 2016\nKodi i institucionit\nEmërtimi i institucionit arsimore\n(njësitë arsimore vendore)\nNumri i praktikantëve me kontratë të përkohshme për periudhën 01 janar - 15 qershor 2016\nNumri i praktikantëve me kontratë të përkohshme për periudhën 15 shtator - 31 dhjetor 2016\n1011002\nDrejtoria Arsimore Rajonale Berat\n56\n56\n1011006\nDrejtoria Arsimore Rajonale Dibër\n40\n40\n1011007\nDrejtoria Arsimore Rajonale Durrës\n86\n86\n1011008\nDrejtoria Arsimore Rajonale Elbasan\n104\n104\n1011009\nDrejtoria Arsimore Rajonale Fier\n83\n83\n1011011\nDrejtoria Arsimore Rajonale Gjirokastër\n21\n21\n1011015\nDrejtoria Arsimore Rajonale Korçë\n63\n63\n1011018\nDrejtoria Arsimore Rajonale Kukës\n37\n37\n1011020\nDrejtoria Arsimore Rajonale Lezhë\n35\n35\n1011033\nDrejtoria Arsimore Rajonale Shkodër\n90\n90\n1011035\nDrejtoria Arsimore e Qytetit Tiranë\n157\n157\n1011036\nDrejtoria Arsimore e Qarkut Tiranë\n67\n67\n1011038\nDrejtoria Arsimore Rajonale Vlorë\n74\n74\n1011088\nZyra Arsimore Kuçovë\n15\n15\n1011089\nZyra Arsimore Skrapar\n13\n13\n1011090\nZyra Arsimore Bulqizë\n20\n20\n1011092\nZyra Arsimore Mat\n31\n31\n1011096\nZyra Arsimore Krujë\n32\n32\n1011100\nZyra Arsimore Gramsh\n22\n22\n1011101\nZyra Arsimore Librazhd\n40\n40\n1011102\nZyra Arsimore Peqin\n16\n16\n1011105\nZyra Arsimore Lushnjë\n66\n66\n1011106\nZyra Arsimore Mallakastër\n16\n16\n1011109\nZyra Arsimore Përmet\n14\n14\n1011110\nZyra Arsimore Tepelenë\n19\n19\n1011111\nZyra Arsimore Devoll\n14\n14\n1011112\nZyra Arsimore Kolonjë\n8\n8\n1011117\nZyra Arsimore Pogradec\n37\n37\n1011118\nZyra Arsimore Has\n12\n12\n1011120\nZyra Arsimore Tropojë\n20\n20\n1011121\nZyra Arsimore Kurbin\n26\n26\n1011123\nZyra Arsimore Mirditë\n18\n18\n1011124\nZyra Arsimore Malësia e Madhe\n20\n20\n1011125\nZyra Arsimore Pukë\n16\n16\n1011130\nZyra Arsimore Kavajë\n36\n36\n1011132\nZyra Arsimore Delvinë\n7\n7\n1011133\nZyra Arsimore Sarandë\n16\n16\n1011159\nZyra Arsimore Kamzë, Tiranë\n51\n51\nTOTALI\n1,500\n1,500",
+ "reason": "The 38 autumn entries (56+40+86+…+16+51) sum to 1,498, as does the spring column, yet the table prints \"TOTALI 1,500\" and point 1 says the number \"është 1 500\". The rows cover all 36 former districts plus the Tirana city/county split and Kamzë, so no unit appears to be missing from the copy we read. Point 2 makes the table binding (\"sipas tabelës nr. 1\"), so the printed total cannot be reconciled with the unit figures.",
+ "official_url": "https://qbz.gov.al/eli/vendim/2016/02/17/119",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:000a21xc1",
+ "proof_ids": [
+  "pf-fdc356655858"
+ ]
+}

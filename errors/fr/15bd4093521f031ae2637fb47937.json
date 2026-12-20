@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15bd4093521f031ae2637fb47937",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-07-02-056557",
+ "act_title": "Arrêté du 2 juillet 2007 relatif aux transferts de droits à prime à la vache allaitante et à la brebis.",
+ "provision": "textes/arrete/2007/arrete-2007-07-02-056557#art:2",
+ "quoted_words": "- secteur ovin : 4,76 % de la part maintenue couplée du montant de la prime à la brebis mentionnée à l'article 113 (4) du règlement (CE) n° 1782/2003 du 29 septembre 2003 modifié susvisé ;",
+ "reason": "cites règlement (CE) n° 1782/2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42f191",
+ "proof_ids": []
+}

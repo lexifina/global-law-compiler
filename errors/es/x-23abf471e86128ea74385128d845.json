@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:23abf471e86128ea74385128d845",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "estatal/orden/2025/BOE-A-2025-15979",
+ "act_title": "Orden APA/827/2025, de 22 de julio, por la que se publican las nuevas relaciones de zonas de producción de moluscos y otros invertebrados marinos en el litoral español.",
+ "provision": "estatal/orden/2025/BOE-A-2025-15979#pr",
+ "quoted_words": "(CEE) n.º 853/2004",
+ "reason": "853/2004: 213/213 European mentions use EC, consistent with 2004 numbering. Held title: REGULATION (EC) No 853/2004 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15979",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hwerb8a",
+ "proof_ids": []
+}

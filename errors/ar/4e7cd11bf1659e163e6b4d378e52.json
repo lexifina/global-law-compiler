@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e7cd11bf1659e163e6b4d378e52",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley-20744",
+ "act_title": "Ley de Contrato de Trabajo (Ley 20.744, texto ordenado 1976)",
+ "provision": "ley-20744#art:251",
+ "quoted_words": "Si la quiebra del empleador motivara la la extinción del contrato de trabajo y aquélla fuera debida a causas no imputables al mismo, la indemnización correspondiente al trabajador será la prevista en el artículo 247. En cualquier otro supuesto dicha indemnización se calculará conforme a los previsto",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:002a0t3c0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "888c67f1c22d22f766d8e21aabaf",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2017/03/arrete-2017-02-27-104578",
+ "act_title": "Arrêté du 27 février 2017 relatif à la formation continue des agents privés de sécurité",
+ "provision": "2017/03/arrete-2017-02-27-104578#art:5",
+ "quoted_words": "- un rappel (dans un terrain ou bâtiment clos, chien en liberté ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4v4f69",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d9c934b6a9f4c3a1d1cbd07e4cae",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1966/1511-23-septembre-1966",
+ "act_title": "Arrêté n° 1511 DU 23 SEPTEMBRE 1966",
+ "provision": "arretes/1966/1511-23-septembre-1966#art:1",
+ "quoted_words": "— Est rapporté pour compter du vendredi 23 septembre 1900 l’arrêté n° 1478 au 14 septembre 1966 susvisé.",
+ "reason": "'vendredi 23 septembre 1900': 1900-09-23 is not a vendredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-1511-du-23-septembre-1966/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8ebr75",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c9387b49eb60e10b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

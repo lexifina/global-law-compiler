@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0c2fa43cc871af4c3297f2087a2aa25e",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1989/961",
+ "act_title": "Portaria n.º 961/89",
+ "provision": "legislacao/portaria/1989/961#art:33",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/961-1989-550055",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zgvx5b5",
+ "proof_ids": []
+}

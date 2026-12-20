@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca25de39460ceb6f70ffa2f46d8f",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32013R0809.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32013R0809.md#text",
+ "quoted_words": "loroisocyanuric acid and preparations thereof, also referred to as 'symclosene' under the international non-proprietary name (INN), currently falling within within CN codes ex 2933 69 80 and ex 3808 94 20 (TARIC codes 2933 69 80 70 and 3808 94 20 20), originating in the People's Republic of China, p",
+ "reason": "'within within': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0809",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

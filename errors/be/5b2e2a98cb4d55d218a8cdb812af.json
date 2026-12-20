@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "5b2e2a98cb4d55d218a8cdb812af",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2001/2001029571",
+ "act_title": "19 octobre 2001. - Arrêté du Gouvernement de la Communauté française portant agrément du Centre local de Promotion de la Santé du Brabant wallon pour la période du 1er octobre 2001 au 30 septembre 2003.",
+ "provision": "arrete/french-community/2001/2001029571#pre",
+ "quoted_words": "19 OCTOBRE 2001. - Arrêté du Gouvernement de la Communauté française portant agrément du Centre local de Promotion de la Santé du Brabant wallon pour la période du 1er octobre 2001 au 31 septembre 2003",
+ "reason": "'31 septembre 2003': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2001029571.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004phe6a3",
+ "proof_ids": [
+  "pf-1402003c310f#date_2003_9_31",
+  "pf-7460665ea9f2#cal_15dace4442619121",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

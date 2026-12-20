@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19a467f399e0e7e1858aace2602f",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/urhg",
+ "act_title": "Gesetz über Urheberrecht und verwandte Schutzrechte",
+ "provision": "bund/gesetze/urhg#par:54b",
+ "quoted_words": "erbringen der Waren tätig wird, ist nicht Einführer. Wer die Gegenstände aus Drittländern in eine Freizone oder in ein Freilager nach Artikel 166 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. EG Nr. L 302 S. 1) verbringt oder ve",
+ "reason": "cites Verordnung (EWG) Nr. 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f398bf2",
+ "proof_ids": []
+}

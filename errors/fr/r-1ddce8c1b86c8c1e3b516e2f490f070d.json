@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1ddce8c1b86c8c1e3b516e2f490f070d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/31459_PLU_20231114",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Roquesérière",
+ "provision": "acts/reglement/2023/31459_PLU_20231114#doc:2/title:v",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31459/ec7ed36bccfb6fa3a6306f275a3db2d5/31459_reglement_20231114.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6er4a3",
+ "proof_ids": []
+}

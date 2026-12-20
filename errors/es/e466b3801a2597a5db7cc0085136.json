@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e466b3801a2597a5db7cc0085136",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2021/BOE-A-2021-16231",
+ "act_title": "Real Decreto-ley 20/2021, de 5 de octubre, por el que se adoptan medidas urgentes de apoyo para la reparación de los daños ocasionados por las erupciones volcánicas y para la reconstrucción económica y social de la isla de La Palma.",
+ "provision": "estatal/real-decreto-ley/2021/BOE-A-2021-16231#disp-adicional:5",
+ "quoted_words": "ores que hubieran solicitado la suspensión de sus obligaciones o la prórroga de la misma en virtud de lo dispuesto en la disposición adicional cuarta del del Real Decreto-ley 20/2021, de 5 de octubre, por el que se adoptan medidas urgentes de apoyo para la reparación de los daños ocasionados por las",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-16231",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvdqv88",
+ "proof_ids": []
+}

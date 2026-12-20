@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3979d2eb1ea5109e1df33d7524e",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2016/20161126-34197-p15-6",
+ "act_title": "Resolución 788-2016",
+ "provision": "acts/resolucion/2016/20161126-34197-p15-6#art:2",
+ "quoted_words": "(20) de abril del 2016, y su domicilio será en en Barrio Abajo,",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:05h1z0h60",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f3e2daa05d653b9c601fa75ba2e",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wphg",
+ "act_title": "Gesetz über den Wertpapierhandel",
+ "provision": "bund/gesetze/wphg#par:3",
+ "quoted_words": "a) ausschließlich lokale Elektrizitätsunternehmen im Sinne des Artikels 2 Nummer 35 der Richtlinie 2009/72/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG (ABl. L 211 vom 14.8.2",
+ "reason": "cites Richtlinie 2009/72/EG, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez7sp1e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "524d5cc7a791d92b81a45bedfb18",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2009/384",
+ "act_title": "Lov om tjenesteydelser i det indre marked",
+ "provision": "lov/2009/384#par:12",
+ "quoted_words": "12) områder, der er omfattet af Rådets forordning (EØF) nr. 259/93 af 1. februar 1993 om overvågning af og kontrol med overførsel af affald inden for, til og fra Det Europæiske Fællesskab,",
+ "reason": "cites forordning (EØF) nr. 259/93, which is repealed since 2007-07-11 (replaced by CELEX 32006R1013)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2009/384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fetr632",
+ "proof_ids": []
+}

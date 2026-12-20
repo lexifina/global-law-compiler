@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e1bcc33542239d94200d98732c8",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2018/1861 (SIS, border checks)",
+ "act_title": "Offline technical copies of SIS data may be kept \"for a period not exceeding 48 hours\" (English and four others) but \"un",
+ "provision": "Art. 41(3)",
+ "quoted_words": "EN: which result in offline databases may be retained for a period not exceeding 48 hours || FR: qui deviennent des bases de données hors ligne ne peuvent être conservées que pour une durée inférieure à 48 heures",
+ "reason": "Offline technical copies of SIS data may be kept \"for a period not exceeding 48 hours\" (English and four others) but \"une durée inférieure à 48 heures\" (French).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1861 | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R1861",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, fr",
+ "provision_key": "",
+ "proof_ids": []
+}

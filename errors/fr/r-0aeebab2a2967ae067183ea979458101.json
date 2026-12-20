@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0aeebab2a2967ae067183ea979458101",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/1996/loi-96-987",
+ "act_title": "Loi n° 96-987 du 14 novembre 1996 relative à la mise en oeuvre du pacte de relance pour la ville",
+ "provision": "textes/loi/1996/loi-96-987#art:28",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n84f5be",
+ "proof_ids": []
+}

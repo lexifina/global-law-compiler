@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "165800faa957dee978598dd9b359",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/lei/1914/119",
+ "act_title": "Lei n.º 119",
+ "provision": "legislacao/lei/1914/119#art:1",
+ "quoted_words": "º A verba de 1.500%, antorizada por lei de 26 de de Junho de 1913, passa a ter a seguinte descriminação:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/lei/119-1914-664487",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z8t8209",
+ "proof_ids": []
+}

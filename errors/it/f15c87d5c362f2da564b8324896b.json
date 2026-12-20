@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f15c87d5c362f2da564b8324896b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1956/302",
+ "act_title": "Norme di prevenzione degli infortuni sul lavoro integrative di quelle generali emanate con decreto del Presidente della Repubblica 27 aprile 1955, n. 547.",
+ "provision": "normativa/dpr/1956/302#art:4",
+ "quoted_words": "773, e quelle del relativo regolamento di esecuzione, approvato con regio (decreto 6 maggio 1940, n. 635, e successive modificazioni.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbheae6",
+ "proof_ids": []
+}

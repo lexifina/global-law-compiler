@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba88ab368c9c7f404afe411b4189",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1998/umweltkontrollgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1998/umweltkontrollgesetz#par:6",
+ "quoted_words": "Richtlinie 90/220/EWG, Mitwirkung an fachlichen Angelegenheiten betreffend Arbeiten mit GVO im geschlossenen System;",
+ "reason": "cites Richtlinie 90/220/EWG, which is repealed since 2002-10-17 (replaced by CELEX 32001L0018)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gx2r0b",
+ "proof_ids": []
+}

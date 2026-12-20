@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ed03f16920ab6b096bb45d5af78ee545",
+ "country": "id",
+ "kind": "Numbers and dates",
+ "act": "acts/perdes/2022/1",
+ "act_title": "PERATURAN DESA DALEMAN NOMOR 1 TAHUN 2022 TENTANG RENCANA KERJA PEMERINTAH DESA DALEMAN TAHUN 2023",
+ "provision": "acts/perdes/2022/1#art:8",
+ "quoted_words": "Senin, 24 Agustus 2022",
+ "reason": "weekday",
+ "official_url": "https://jdih.sukoharjokab.go.id/produk-hukum/6487/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00v1ppdad",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_1e794c17dfcdc6c3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

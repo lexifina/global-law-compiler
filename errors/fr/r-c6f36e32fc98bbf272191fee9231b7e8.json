@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c6f36e32fc98bbf272191fee9231b7e8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200058790_PLUi_20260930",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — PLUI GRAND PARIS - GRAND EST",
+ "provision": "acts/reglement/2026/200058790_PLUi_20260930#ann:1",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200058790/1e91a9ffdb4cf43667905010b77437ab/200058790_reglement_20260930.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0rz49d",
+ "proof_ids": []
+}

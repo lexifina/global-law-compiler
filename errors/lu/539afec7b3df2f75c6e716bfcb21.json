@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "539afec7b3df2f75c6e716bfcb21",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/rgd/1990/1990-12-07-n3",
+ "act_title": "Règlement grand-ducal du 7 décembre 1990 complétant le règlement grand-ducal du 26 mars 1974 établissant la liste des stupéfiants, tel qu'il a été modifié dans la suite.",
+ "provision": "acts/rgd/1990/1990-12-07-n3#art:1",
+ "quoted_words": "b. ALPHA-METHYLTHIOFENTANYL (N[methyl-1(thienyl-2)-2ethyl]-1 piperidyl-4)propionanilide)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1990/12/07/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxc6rb8",
+ "proof_ids": []
+}

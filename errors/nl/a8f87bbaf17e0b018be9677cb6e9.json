@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a8f87bbaf17e0b018be9677cb6e9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2018/28",
+ "act_title": "Besluit energie-etikettering energiegerelateerde producten",
+ "provision": "amvb/2018/28#art:3",
+ "quoted_words": "Bij ministeriële regeling kunnen regels worden gesteld ter implementatie van Richtlijn nr. 96/60/EG van de Commissie van 19 september 1996 houdende uitvoeringsbepalingen van Richtlijn 92/75/EEG van de Raad wat de etikettering van het energieverbruik van huishoudelijke was-droogcombinaties betreft (P",
+ "reason": "cites Richtlijn nr. 96/60/EG, which is repealed since 2021-02-28 (replaced by CELEX 32019R2014)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040614",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nweyz0b",
+ "proof_ids": []
+}

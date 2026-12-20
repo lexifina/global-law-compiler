@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08431d41ee51682a2fd0b5f780ce",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/aktg",
+ "act_title": "Aktiengesetz",
+ "provision": "bund/gesetze/aktg#par:111a",
+ "quoted_words": "Nahestehende Personen sind nahestehende Unternehmen oder Personen im Sinne der internationalen Rechnungslegungsstandards, die durch die Verordnung (EG) Nr. 1126/2008 der Kommission vom 3. November 2008 zur Übernahme bestimmter internationaler Rechnungslegungsstandards gemäß der Verordnung (EG) Nr. 1",
+ "reason": "cites Verordnung (EG) Nr. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f7kyc09",
+ "proof_ids": []
+}

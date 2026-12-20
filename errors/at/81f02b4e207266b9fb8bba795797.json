@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "81f02b4e207266b9fb8bba795797",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2021/tkg-2021",
+ "act_title": "",
+ "provision": "bundesgesetze/2021/tkg-2021#par:1",
+ "quoted_words": "- 3. Verordnung (EU) Nr. 531/2012 über das Roaming in öffentlichen Mobilfunknetzen in der Union, ABl. 2012 L 172/10 idF der Verordnung (EU) 2017/920, ABl. 2017 L 147/1.",
+ "reason": "cites Verordnung (EU) Nr. 531/2012, which is repealed since 2022-06-30 (replaced by CELEX 32022R0612)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h3tm9f",
+ "proof_ids": []
+}

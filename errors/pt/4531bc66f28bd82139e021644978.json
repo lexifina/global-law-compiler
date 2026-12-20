@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4531bc66f28bd82139e021644978",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1995/27-1995",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1995/27-1995#parecer",
+ "quoted_words": "Essa era, como se disse, a solução adoptada pelas Ordenações Filipinas e pelo direito alemão anterior, continuando a vigorar nas leis brasileira e suíça. Porém, não basta a presença de de todos aqueles requisitos para que se preencha o tipo objectivo do artigo 329.º, n.º 3.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/8855",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmg6451",
+ "proof_ids": []
+}

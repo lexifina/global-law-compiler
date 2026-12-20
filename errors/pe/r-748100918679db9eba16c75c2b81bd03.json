@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:748100918679db9eba16c75c2b81bd03",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto-de-alcaldia/2014/decreto-de-alcaldia-027-2014-mph-a",
+ "act_title": "Decreto de Alcaldía N.° 027-2014-MPH/A..",
+ "provision": "acts/decreto-de-alcaldia/2014/decreto-de-alcaldia-027-2014-mph-a#text",
+ "quoted_words": "Sábado 02 de octubre de 2014",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/10108652/8233350-decreto-de-alcaldia-n-027-2014-mph-a.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pnrst7c",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_5bdb02e21abbc2e8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

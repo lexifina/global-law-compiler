@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96583ecbebe6bc138dead7310c5e",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/enacom-resolucion-2018-r79418",
+ "act_title": "Resolución 833 -E ENACOM/18",
+ "provision": "acts/resolucion/2018/enacom-resolucion-2018-r79418#text",
+ "quoted_words": "correspondiente Orden de Pago hasta la suma total de de PESOS VEINTIÚN MIL QUINIENTOS ($",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2018/res833.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027xs005",
+ "proof_ids": []
+}

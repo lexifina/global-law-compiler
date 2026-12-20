@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cebe9690af829f76bdc36767d2d9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2004/04/12283",
+ "act_title": "نقل اعتماد من احتياطي الموازنة الى موازنة الطاقة والمياه - المديرية العامة للاستثمار لعام 2004 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2004/04/12283#art:1",
+ "quoted_words": "ـ المخصصات والرواتب والأجور وملحقاتها. الفقرة 9 ـ نفقات أخرى للمخصصات والرواتب والأجور وملحقاتها. النبذة 2 ـ احتياطي لعطاءات مختلفة. /111368000/ل.ل. (فقط ماية واحد عشر مليونا وثلاثماية وثمانية وستون ألف ليرة لبنانية. إلى: الباب الثامن عشر ـ وزارة الطاقة والمياه. الفصل 3 ـ المديرية العامة للاستثمار.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=208156&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h1vfp44",
+ "proof_ids": []
+}

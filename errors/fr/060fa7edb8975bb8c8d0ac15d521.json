@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "060fa7edb8975bb8c8d0ac15d521",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/07/arrete-2008-07-21-246206",
+ "act_title": "Arrêté du 21 juillet 2008 autorisant au titre de l'année 2008 l'ouverture et fixant le nombre d'emplois d'un examen professionnel pour l'accès au grade d'assistant des bibliothèques de classe exceptionnelle",
+ "provision": "2008/07/arrete-2008-07-21-246206#text",
+ "quoted_words": "La clôture des inscriptions, c'est-à-dire la limite de dépôt ou d'envoi des dossiers (le cachet de la poste faisant foi), est fixée au jeudi 27 septembre 2008.",
+ "reason": "'jeudi 27 septembre 2008': 2008-09-27 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kma5w4e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_202758377047ec6a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

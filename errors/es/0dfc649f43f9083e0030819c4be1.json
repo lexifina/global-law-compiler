@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0dfc649f43f9083e0030819c4be1",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-9174",
+ "act_title": "Real Decreto 388/2021, de 1 de junio, por el que se establecen las bases reguladoras de las subvenciones destinadas a la obtención de avales de la Sociedad Anónima Estatal de Caución Agraria S.M.E. (SAECA) por titulares de explotaciones agrarias, de operadores económicos del sector pesquero o de industrias agroalimentarias que garanticen préstamos para su financiación.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-9174#art:8",
+ "quoted_words": "referida a las ayudas de minimis obtenidas durante los dos ejercicios fiscales anteriores y durante el ejercicio fiscal en curso que estén sujetas al Reglamento (UE) n.º 1407/2013, de 18 de diciembre de 2013, al Reglamento (UE) n.º 1408/2013, de 18 de diciembre de 2013, al Reglamento (UE) n.º 717/20",
+ "reason": "cites Reglamento (UE) n.º 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvm40a6",
+ "proof_ids": []
+}

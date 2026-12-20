@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd5a1583739e23446291e3a87f07",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2022/2554 (DORA)",
+ "act_title": "Pension institutions whose schemes \"do not have more than 15 members in total\" are outside DORA in English (Dutch, Roman",
+ "provision": "Art. 2(3)(c)",
+ "quoted_words": "EN: institutions for occupational retirement provision which operate pension schemes which together do not have more than 15 members in total || DE: Einrichtungen der betrieblichen Altersversorgung, die Altersversorgungssysteme mit insgesamt weniger als 15 Versorgungsanwärtern betreiben",
+ "reason": "Pension institutions whose schemes \"do not have more than 15 members in total\" are outside DORA in English (Dutch, Romanian alike); German says \"weniger als 15\": an institution with exactly 15 members.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554 | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R2554",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, de",
+ "provision_key": "",
+ "proof_ids": []
+}

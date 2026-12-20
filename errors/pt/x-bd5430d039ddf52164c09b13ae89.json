@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:bd5430d039ddf52164c09b13ae89",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/decreto-regulamentar/1981/3",
+ "act_title": "Decreto Regulamentar n.º 3/81",
+ "provision": "legislacao/decreto-regulamentar/1981/3#pre",
+ "quoted_words": "Lei n.º 55/78, de 27 de Junho",
+ "reason": "1978-06-27; 107/111 act-date pairs for this number give 1978-07-27. Held start field also gives 1978-07-27. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1981-390388",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z48rpd5",
+ "proof_ids": []
+}

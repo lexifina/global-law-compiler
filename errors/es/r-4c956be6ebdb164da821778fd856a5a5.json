@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4c956be6ebdb164da821778fd856a5a5",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-8045",
+ "act_title": "Real Decreto 701/2015, de 17 de julio, por el que se aprueba el Plan Hidrológico de la Demarcación Hidrográfica de las Illes Balears.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-8045#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8045",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht8tncd",
+ "proof_ids": []
+}

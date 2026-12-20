@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d180681595a989300726085dd0a",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/MP/1991/159",
+ "act_title": "Uchwała Państwowej Komisji Wyborczej z dnia 11 lipca 1991 r. w sprawie ustalenia regulaminu Państwowej Komisji Wyborczej.",
+ "provision": "acts/MP/1991/159#par:19",
+ "quoted_words": "w składzie Komisji, powiadamia się o tym niezwłocznie             cego Komisji lub jego zastępcy przekazuje się się do publicz-",
+ "reason": "'się się': the word is printed twice",
+ "official_url": "https://eli.gov.pl/eli/MP/1991/159/ogl",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01xy23g77",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:620aba0ab01724a05b789849760c6e3e",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2021/393-2021-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 393/2021 - RESUELVE: ARTICULO 1°.- DESESTIMAR LA OFERTA DE LA FIRMA FUEGOTECNIC S.R.L. PARA LA CONTRATACIÓN DIRECTA IDENTIFICADA BAJO EL PROCEDIMIENTO N° 55-0046-CDI21 CUYO OBJETO ES LA CONTRATACIÓN DE UN UN SERVICIO DE MANTENIMIENTO DE INSTALACIONES FIJAS CONTRA INCENDIO PARA EL ENARGAS POR NO CUMPLIR CON LOS",
+ "provision": "acts/resolucion/2021/393-2021-t9-r9#text",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=393&Ano=2021&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002db9h70",
+ "proof_ids": []
+}

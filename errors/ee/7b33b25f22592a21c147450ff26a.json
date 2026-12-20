@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b33b25f22592a21c147450ff26a",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mgs",
+ "act_title": "Maagaasiseadus (MGS)",
+ "provision": "seadused/mgs#para:37",
+ "quoted_words": "(4) Konkurentsiamet teeb koostööd Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 713/2009 alusel loodud energeetikasektorit reguleerivate asutuste koostööameti, Euroopa Komisjoni ning teiste liikmesriikide reguleerivate asutustega, et:",
+ "reason": "cites määruse (EÜ) nr 713/2009, which is repealed since 2019-07-03 (replaced by CELEX 32019R0942)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026095",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grfw9df",
+ "proof_ids": []
+}

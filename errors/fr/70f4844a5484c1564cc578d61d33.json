@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70f4844a5484c1564cc578d61d33",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-postes-et-des-communications-electroniques",
+ "act_title": "Code des postes et des communications électroniques",
+ "provision": "codes/code-des-postes-et-des-communications-electroniques#art:l36-7",
+ "quoted_words": "b) Du règlement (UE) n° 531/2012 du Parlement européen et du Conseil du 13 juin 2012, concernant l'itinérance sur les réseaux publics de communications mobiles à l'intérieur de l'Union ;",
+ "reason": "cites règlement (UE) n° 531/2012, which is repealed since 2022-06-30 (replaced by CELEX 32022R0612)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mba0gf2",
+ "proof_ids": []
+}

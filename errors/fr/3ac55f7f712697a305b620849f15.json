@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ac55f7f712697a305b620849f15",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-06-26-634741",
+ "act_title": "Arrêté du 26 juin 2003 relatif à l'exploitation de services de transport aérien",
+ "provision": "textes/arrete/2003/arrete-2003-06-26-634741#art:2",
+ "quoted_words": "Sur les liaisons auxquelles s'applique le règlement (CEE) n° 2408/92 du 23 juillet 1992 susvisé, la société peut exercer des droits de trafic, sous réserve des dispositions de ce règlement, en particulier de son article 3, paragraphe 1, et de ses articles 4, 6, 8, 9 et 10, des textes pris pour son a",
+ "reason": "cites règlement (CEE) n° 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knpz3b5",
+ "proof_ids": []
+}

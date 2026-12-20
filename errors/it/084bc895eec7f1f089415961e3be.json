@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "084bc895eec7f1f089415961e3be",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2013/29",
+ "act_title": "Modifiche alla L.R. 14 giugno 2012, n. 26 (Istituzione della Commissione regionale per la realizzazione delle pari opportunita' e della parita' giuridica e sostanziale tra donne e uomini), modifiche alla L.R. 14.09.1999, n. 77 e modifica alla L.R. 28.01.2004, n. 10.",
+ "provision": "acts/legge-regionale/2013/29#art:1",
+ "quoted_words": "Integrazioni alla legge regionale 14 giugno 2012, n. 26 (Istituzione",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2013/10/26/13R00487/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq0scfa",
+ "proof_ids": []
+}

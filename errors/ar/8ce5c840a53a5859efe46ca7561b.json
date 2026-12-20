@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ce5c840a53a5859efe46ca7561b",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "codigo-procesal-civil-y-comercial",
+ "act_title": "Código Procesal Civil y Comercial de la Nación (Ley 17.454, texto ordenado 1981)",
+ "provision": "codigo-procesal-civil-y-comercial#art:407",
+ "quoted_words": "ociedades con participación estatal mayoritaria Nacional, Provincial o municipal, entes interestaduales de carácter nacional o internacional asi como entidades entidades bancarias oficiales nacionales o internacionales, asi como entidades bancarias oficiales nacionales, provinciales o municipales, l",
+ "reason": "'entidades entidades': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16547/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00294k754",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba18b2b3672a3303bab05e4f4e60",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2005/2005-04-29-n3",
+ "act_title": "Règlement grand-ducal du 29 avril 2005 fixant certaines modalités d'application des régimes de soutien communautaires en faveur des producteurs de protéagineux, de fruits à coque et de cultures énergétiques.",
+ "provision": "acts/rgd/2005/2005-04-29-n3#art:16",
+ "quoted_words": "(2)Les contrôles administratifs et sur place sont effectués selon les principes applicables et sur base des données disponibles en vertu des règlements modifiés (CEE) n° 3508/92 et (CE) n° 2419/2001.",
+ "reason": "cites règlements modifiés (CEE) n° 3508/92, which is repealed since 2003-10-27 (replaced by CELEX 32003R1782)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2005/04/29/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxxkpeb",
+ "proof_ids": []
+}

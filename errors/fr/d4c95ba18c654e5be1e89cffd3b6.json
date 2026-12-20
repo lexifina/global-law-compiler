@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d4c95ba18c654e5be1e89cffd3b6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/04/arrete-2020-04-23-828807",
+ "act_title": "Arrêté du 23 avril 2020 autorisant l'ouverture au titre de l'année 2021 d'un examen professionnel pour l'avancement au grade d'attaché principal au ministère de la justice",
+ "provision": "2020/04/arrete-2020-04-23-828807#text",
+ "quoted_words": "Ce dossier dûment complété devra être retourné par voie postale à l'adresse indiquée ci-dessus, au plus tard le mardi 7 juillet 2021, à 23 h 59, heure de Paris (le cachet de la poste faisant foi). Il en va de la responsabilité du candidat de faire une demande de dossier en amont afin de le recevoir",
+ "reason": "'mardi 7 juillet 2021': 2021-07-07 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k5a9k69",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_1f8e30b69e41c946",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

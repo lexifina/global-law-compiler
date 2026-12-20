@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d55657d02f8196f6b414b937dbb7d9e4",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/1897",
+ "act_title": "DECRETO 1897/2026",
+ "provision": "acts/decreto/2026/1897#art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/5e3e3c51-48ba-4a4c-9bcc-8f51155e58a2/resource/f75a5c21-7f73-4fb5-8e09-a433ce8dd26b/download/cigadados_publicacoes_2026_03_02_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007h4ce56",
+ "proof_ids": []
+}

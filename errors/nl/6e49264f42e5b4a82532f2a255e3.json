@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6e49264f42e5b4a82532f2a255e3",
+ "country": "nl",
+ "kind": "Numbers and dates",
+ "act": "acts/amsterdam/regeling/2019/regeling-2019-CVDR641449",
+ "act_title": "Subsidieregeling duurzame Amsterdamse gebouwen",
+ "provision": "acts/amsterdam/regeling/2019/regeling-2019-CVDR641449#art:3a.4",
+ "quoted_words": "gemaakt na 31 juni 2021 en gemaakt voor de aanvraagdatum van de subsidie;",
+ "reason": "'31 juni 2021': no such date",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR641449/30",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nea9p3b",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_6c1b54c0af5696fe",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6db38787f87c6b8c8c9c4f964b5f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/20679-BWBR0035474",
+ "act_title": "Regeling nationale EZ-, LVVN- en KGG-subsidies",
+ "provision": "ministeriele-regeling/2014/20679-BWBR0035474#art:2-3-2",
+ "quoted_words": "e. investeringen met het oog op de productie, op het landbouwbedrijf, van biobrandstoffen in de zin van Richtlijn 2009/28/EG van het Europees Parlement en de Raad van 23 april 2009 ter bevordering van het gebruik van energie uit hernieuwbare bronnen en houdende wijziging en intrekking van Richtlijn",
+ "reason": "cites Richtlijn 2009/28/EG, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035474",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvn7ddc",
+ "proof_ids": []
+}

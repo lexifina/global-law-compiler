@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e5f1b96e2292bb34fa8e07782a44",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/10/arrete-2016-10-21-313031",
+ "act_title": "Arrêté du 21 octobre 2016 autorisant l'ouverture au titre de l'année 2017 d'un concours professionnel pour l'accès au grade de premier surveillant de l'administration pénitentiaire",
+ "provision": "2016/10/arrete-2016-10-21-313031#text",
+ "quoted_words": "Les registres d'inscription seront ouverts du lundi 1er novembre 2016 jusqu'au lundi 2 janvier 2017, à minuit, heure de Paris.",
+ "reason": "'lundi 1er novembre 2016': 2016-11-01 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksg8yce",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_0baaec0f2e92efe5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

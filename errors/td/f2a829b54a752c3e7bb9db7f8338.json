@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2a829b54a752c3e7bb9db7f8338",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/2014/14-195-portant-creation-d-un-centre-commun-d",
+ "act_title": "Décret n° 14-195 du 21 mars 2014",
+ "provision": "decrets/2014/14-195-portant-creation-d-un-centre-commun-d#art:5",
+ "quoted_words": "De l’intervention Professionnelle (IP) ou du Geste Technique Professionnel d’intervention (GTPQ ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-14-195-2014-03-21-pr-pm-misp-2014/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0227r1e8e",
+ "proof_ids": []
+}

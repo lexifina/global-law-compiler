@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b836a7ba4ea3ce6e36bedadcf7c8",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/23695",
+ "act_title": "Regeling gevaarlijke stoffen in elektrische en elektronische apparatuur",
+ "provision": "ministeriele-regeling/2012/23695#art:1",
+ "quoted_words": "y. medisch hulpmiddel voor in-vitrodiagnostiek: medisch hulpmiddel voor in-vitrodiagnostiek in de zin van artikel 1, tweede lid, onder b, van richtlijn 98/79/EG van het Europees Parlement en de Raad van 27 oktober 1998 betreffende medische hulpmiddelen voor in-vitrodiagnostiek (PbEU 1998, L 331/1);",
+ "reason": "cites richtlijn 98/79/EG, which is repealed since 2022-05-25 (replaced by CELEX 32017R0746)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032405",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8pbd2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c7905e94b9e424f133ba249fa46",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1995/decret-95-1276",
+ "act_title": "Décret n°95-1276 du 7 décembre 1995 concernant l'octroi d'une indemnité à l'abandon définitif total ou partiel de la production laitière",
+ "provision": "textes/decret/1995/decret-95-1276#art:7",
+ "quoted_words": "- à ne pas faire usage des dispositions figurant à l'article 7 du règlement (CEE) n° 3950/92 susvisé et à ne procéder à aucun transfert foncier jusqu'à la date de la décision préfectorale.",
+ "reason": "cites règlement (CEE) n° 3950/92, which is repealed since 2004-03-31 (replaced by CELEX 32003R1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9s9f25",
+ "proof_ids": []
+}

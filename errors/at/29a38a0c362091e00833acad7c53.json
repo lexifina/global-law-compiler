@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29a38a0c362091e00833acad7c53",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- b) seine Pflicht missachtet, Anlagen oder Einrichtungen im Sinne des Art. 4 der Verordnung (EU) Nr. 517/2014 in der festgelegten Art und Weise auf Dichtheit überprüfen zu lassen,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

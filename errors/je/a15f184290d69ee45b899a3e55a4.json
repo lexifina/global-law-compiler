@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a15f184290d69ee45b899a3e55a4",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:19",
+ "quoted_words": "(3) The Minister must, in considering whether to exercise the power conferred by paragraph (2), have regard to whether the disease is specified in any of the Annexes to Decision 2010/221/EU in relation to a state or area other than Jersey.",
+ "reason": "cites Decision 2010/221/EU, which is repealed since 2021-04-20 (replaced by CELEX 32021D0260)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5tddc",
+ "proof_ids": []
+}

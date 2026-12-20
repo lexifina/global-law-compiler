@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dfab7796630bd12675cf33c5b62c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/09/reglement-2019-09-27-138671",
+ "act_title": "Additif temporaire au règlement de l'offre de paris sportifs à cotes de La Française des jeux proposée en points de vente et au règlement des jeux de la gamme de jeux « Loto Sports » dénommés « Loto Foot », « Loto Rugby » et « Loto Basket » relatif à l'opération dénommée « BAV Parionssport point de vente - octobre 2019 »",
+ "provision": "2019/09/reglement-2019-09-27-138671#art:3",
+ "quoted_words": "3.1. Les bons de réduction émis à compter du lundi 1er octobre 2019 sont valables dès le lendemain de leur émission et jusqu'à la date indiquée sur le bon de réduction.",
+ "reason": "'lundi 1er octobre 2019': 2019-10-01 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksm9966",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_693102ab4cc82b68",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

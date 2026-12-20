@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7b1b7e9763ff5ef5ddb8908a9539ff10",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/38100_PLU_20250624",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Cheylas",
+ "provision": "acts/reglement/2025/38100_PLU_20250624#ann:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38100/022e267fb19c50ff2ef22180a31261e2/38100_reglement_20250624.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyqyc08",
+ "proof_ids": []
+}

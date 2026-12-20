@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2844654b8f93dd0bef65d19894a7",
+ "country": "ch",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2001/4.3.1-3-fr",
+ "act_title": "Ordonnance sur la fondation gérée des écoles enfantines",
+ "provision": "acts/regulation/2001/4.3.1-3-fr#art:3",
+ "quoted_words": "2 En outre, la fondation gérée est financée par des contributions de tiers tiers ainsi que par les intérêts de la fondation.",
+ "reason": "'tiers tiers': the word is printed twice",
+ "official_url": "https://biel-bienne.tlex.ch/app/fr/texts_of_law/4.3.1-3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de,fr",
+ "provision_key": "p:00ay52da8",
+ "proof_ids": []
+}

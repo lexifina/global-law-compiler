@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bdeb188a81bd7749a2d413dc79ca",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-8190",
+ "act_title": "Real Decreto 560/2010, de 7 de mayo, por el que se modifican diversas normas reglamentarias en materia de seguridad industrial para adecuarlas a la Ley 17/2009, de 23 de noviembre, sobre el libre acceso a las actividades de servicios y su ejercicio, y a la Ley 25/2009, de 22 de diciembre, de modificación de diversas leyes para su adaptación a la Ley sobre el libre acceso a las actividades de servicios y su ejercicio.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-8190#adecimosexto",
+ "quoted_words": "3. El órgano competente de la comunidad autónoma, asignará, de oficio, un número de identificación al centro de de inspección visual de botellas y remitirá los datos necesarios para su inclusión en el Registro Integrado Industrial regulado en el título IV de la Ley 21/1992, de 16 de julio, de Indust",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-8190",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrvrqab",
+ "proof_ids": []
+}

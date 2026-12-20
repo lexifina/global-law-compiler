@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "84b891c822d59d353a7359a8d795",
+ "country": "gt",
+ "kind": "Dead references",
+ "act": "codigos/codigo-de-trabajo",
+ "act_title": "Código de Trabajo (Decreto 1441 del Congreso de la República)",
+ "provision": "codigos/codigo-de-trabajo#art:239",
+ "quoted_words": "ARTÍCULO 238. *Derogado. | [ARTÍCULO 239 ...] Huelga ilegal es la que no llena los requisitos que establece el artículo 238.",
+ "reason": "A strike is unlawful by a test that is missing",
+ "official_url": "https://www.amsclae.gob.gt/wp-content/uploads/2026/08/10.-DECRETO-1441-CODIGO-DE-TRABAJO.pdf",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00r69p956",
+ "proof_ids": []
+}

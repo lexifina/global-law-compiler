@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4973f1e2693199d955d002654144",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/1994/035",
+ "act_title": "Legge regionale 25 luglio 1994, n. 35 - Variazione al bilancio di previsione della Regione Lazio per l'anno finanziario 1994, approvato con legge regionale n. 17 del 3 giugno 1994.",
+ "provision": "lr/1994/035#art:1",
+ "quoted_words": "cap. n. 22131: Concorso finanziario regionale al fondo rischi consortili di garanzia collettiva fidi in favore dei consorzi o società consortili industriali operanti nel territorio della Regione Lazio 8legge regionale n. 46 del 1993) - L. 700 milioni.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.consiglio.regione.lazio.it/?vw=leggiregionalidettaglio&id=7514&sv=vigente",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bp1bfc2",
+ "proof_ids": []
+}

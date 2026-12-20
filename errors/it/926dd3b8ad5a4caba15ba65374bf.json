@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "926dd3b8ad5a4caba15ba65374bf",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/231",
+ "act_title": "Prelevamento di lire 800.030.000 dal fondo di riserva per le spese",
+ "provision": "normativa/dpr/1964/231#art:1",
+ "quoted_words": "Viste le leggi 21 agosto 1963, n. 1197 e 31 ottobre 1963), n. 1422;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgwry43",
+ "proof_ids": []
+}

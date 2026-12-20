@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22e4b2c6bdc0a061e44fbbcd3f33",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1994/15-criminal-justice-act-1994",
+ "act_title": "Criminal Justice Act 1994",
+ "provision": "acts/1994/15-criminal-justice-act-1994#sec:64",
+ "quoted_words": "(III) an offence under section 31 of this Act, or",
+ "reason": "cites section 31 of this Act, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1994/act/15/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtazr58",
+ "proof_ids": []
+}

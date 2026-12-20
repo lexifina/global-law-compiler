@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b7ad0b2c09200f285237ff409fe",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2003/2221",
+ "act_title": "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw oraz rynku chmielu",
+ "provision": "ustawa/2003/2221#art:23",
+ "quoted_words": "- a) art. 5 rozporządzenia Komisji (WE) nr 1557/2006 z dnia 18 października 2006 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1952/2005 w odniesieniu do rejestracji umów i przekazywania danych odnoszących się do chmielu (Dz. Urz. UE L 288 z 19.10.2006, str. 18, z pó",
+ "reason": "cites rozporządzenia Komisji (WE) nr 1557/2006, which is repealed since 2017-07-10 (replaced by CELEX 32017R1185)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2003/2221",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkas520",
+ "proof_ids": []
+}

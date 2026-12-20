@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2dc020e51ce4d61a38e60b8f395e",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2000/2000-12-14-n1",
+ "act_title": "Règlement grand-ducal du 14 décembre 2000 concernant l'octroi d'une aide nationale pour la cession de lait et de certains produits laitiers aux élèves dans les établissements scolaires.",
+ "provision": "acts/rgd/2000/2000-12-14-n1#art:2",
+ "quoted_words": "(1)L'aide nationale est cumulée avec la subvention communautaire accordée en application de l'article 14 du règlement (CE) no 1255/99 du Conseil du 17 mai 1999 portant organisation commune des marchés dans le secteur du lait et des produits laitiers.",
+ "reason": "cites règlement (CE) no 1255/99, which is repealed since 2008-06-30 (replaced by CELEX 32007R1234)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2000/12/14/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxqwpd6",
+ "proof_ids": []
+}

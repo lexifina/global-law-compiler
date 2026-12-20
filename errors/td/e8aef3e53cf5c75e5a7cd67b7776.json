@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8aef3e53cf5c75e5a7cd67b7776",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1967/67-006-portant-reforme-de-l-organisation-judiciaire",
+ "act_title": "Ordonnance n° 67-006 du 21 mars 1967",
+ "provision": "ordonnances/1967/67-006-portant-reforme-de-l-organisation-judiciaire#art:29",
+ "quoted_words": "Suppression, ouverture de lettres confiées à la poste commise par un non fonctionnaire) (art. 187, par.2) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-67-006-1967-03-21-pr-mj/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228vcq16",
+ "proof_ids": []
+}

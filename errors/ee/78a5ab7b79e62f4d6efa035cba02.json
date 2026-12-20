@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78a5ab7b79e62f4d6efa035cba02",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/enks",
+ "act_title": "Energiamajanduse korralduse seadus (EnKS)",
+ "provision": "seadused/enks#para:8",
+ "quoted_words": "(1) Energiasäästu koordinaator esitab Euroopa Komisjonile tõhusa koostootmise ja tõhusa kaugkütte ning -jahutuse kohaldamise võimaluste kohta aruande, mille koostamisel järgitakse Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL VIII lisa.",
+ "reason": "cites direktiivi 2012/27/EL, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.riigiteataja.ee/akt/103072026021",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gnyrm10",
+ "proof_ids": []
+}

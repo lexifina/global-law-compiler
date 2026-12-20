@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:db83eabb3aa20afeaf7cf76fb746d484",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1921/358",
+ "act_title": "Ustawa z dnia 23 czerwca 1921 r. w przedmiocie zmiany ustawy depozytowej z dnia 21 kwietnia 1913 r.",
+ "provision": "ustawa/1921/358#art:5",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1921/358",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0dd1e5",
+ "proof_ids": []
+}

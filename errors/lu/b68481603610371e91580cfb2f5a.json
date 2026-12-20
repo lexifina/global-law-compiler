@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b68481603610371e91580cfb2f5a",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/01/11/n1",
+ "act_title": "",
+ "provision": "loi/2008/01/11/n1#art:5",
+ "quoted_words": "(2) Sans préjudice de l’article 6 de la directive 2003/6/CE du Parlement européen et du Conseil du 28 janvier 2003 sur les opérations d’initiés et les manipulations de marché, tout émetteur dont le Luxembourg est l’Etat membre d’origine et dont les actions sont admises à la négociation sur un marché",
+ "reason": "cites directive 2003/6/CE, which is repealed since 2016-07-02 (replaced by CELEX 32014R0596)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1kts85",
+ "proof_ids": []
+}

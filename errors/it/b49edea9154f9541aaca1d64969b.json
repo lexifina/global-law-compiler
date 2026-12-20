@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b49edea9154f9541aaca1d64969b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-1980-006",
+ "act_title": "Legge regionale 24 aprile 1980, n. 6 - Approvazione del bilancio di previsione della Regione per l’anno finanziario 1980",
+ "provision": "lr-1980-006#art:11",
+ "quoted_words": "spesa in conto capitale eliminati negli esercizi precedenti per perenzione amministrativa (capitolo 03011) del proprio stato di previsione della spesa) delle somme di volta in volta occorrenti) e la loro iscrizione ai pertinenti capitoli di provenienza, ovvero ad un capitolo di nuova istituzione nel",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://leggiregionali.regione.sardegna.it/1980-04-24/6",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01br5t7fa",
+ "proof_ids": []
+}

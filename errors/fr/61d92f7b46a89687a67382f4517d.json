@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "61d92f7b46a89687a67382f4517d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2024/arrete-2024-07-18-030536",
+ "act_title": "Arrêté du 18 juillet 2024 portant création à titre temporaire d'une zone interdite dans la région de Marseille (Bouches-du-Rhône), identifiée ZIT Marina 2, dans la région d'information de vol de Marseille",
+ "provision": "textes/arrete/2024/arrete-2024-07-18-030536#art:1",
+ "quoted_words": "Pour des motifs de sécurité publique, à l'occasion des Jeux olympiques, il est créé dans la région d'information de vol de Marseille, du lundi 22 juillet 2024 au mercredi 23 juillet 2024, une zone interdite à proximité immédiate de Marseille (Bouches-du-Rhône) identifiée ZIT Marina 2.",
+ "reason": "'mercredi 23 juillet 2024': 2024-07-23 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxjdf96",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_14963965d4b6f510",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

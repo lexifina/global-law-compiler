@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "da91558bbbf866c5be59c5281b24",
+ "country": "esa",
+ "kind": "Numbers and dates",
+ "act": "acts/169-20-COL",
+ "act_title": "EFTA Surveillance Authority Decision 169/20/COL — COVID-19 Compensation to Keflavík Airport",
+ "provision": "acts/169-20-COL#reg:238",
+ "quoted_words": "the operation of Keflavík Airport in the period 1 March 2020 to 31 June 2021 (“the",
+ "reason": "'31 June 2021': no such date",
+ "official_url": "https://www.eftasurv.int/cms/sites/default/files/documents/gopro/College%20Decision%20169%2020%20COL%20-%20%20COVID-19%20Compensation%20to%20Keflav%C3%ADk%20Airport.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hwtx3f2",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_33a7b3027e464a51",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f0555ca9346179bb3666cc50db9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-06-23-635007",
+ "act_title": "Arrêté du 23 juin 2003 fixant les mesures de lutte contre la peste porcine classique",
+ "provision": "textes/arrete/2003/arrete-2003-06-23-635007#art:42",
+ "quoted_words": "ées propres à la consommation humaine à l'issue de l'inspection post mortem effectuée conformément au chapitre VIII de la section IV de l'annexe 1 du règlement (CE) n° 854 / 2004 du 29 avril 2004 et sont identifiées.\n\ni. Soit au moyen de la marque de salubrité nationale conformément à la réglementat",
+ "reason": "cites règlement (CE) n° 854 / 2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m80ms49",
+ "proof_ids": []
+}

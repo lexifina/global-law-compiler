@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "35651e53ba202a4d8f1fd085d01e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-05-30-685682",
+ "act_title": "Arrêté du 30 mai 2025 autorisant au titre de l'année 2026 l'ouverture des concours externe et interne de recrutement direct dans le corps des magistrats des tribunaux administratifs et des cours administratives d'appel",
+ "provision": "textes/arrete/2025/arrete-2025-05-30-685682#art:6",
+ "quoted_words": "mpatibles avec leur situation. Le certificat doit être transmis par le candidat au service gestionnaire dans les plus brefs délais et au plus tard le jeudi 8 juillet 2025 inclus. La liste des médecins agréés, établie dans chaque département, est disponible auprès de la préfecture, de l'agence région",
+ "reason": "'jeudi 8 juillet 2025': 2025-07-08 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxqaxf0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_14ecaeb70cc54e3c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

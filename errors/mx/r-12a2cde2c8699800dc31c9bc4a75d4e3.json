@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:12a2cde2c8699800dc31c9bc4a75d4e3",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2019/8457",
+ "act_title": "Reglamento Interno de Contraloría Municipal",
+ "provision": "acts/reglamento/2019/8457#pre",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://periodicooficial.slp.gob.mx/api/publicacion/descargar/guest/8457/documento",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m9gmf28",
+ "proof_ids": []
+}

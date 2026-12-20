@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08eccc5834a71d9321695767af6c",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/127",
+ "act_title": "DECRETO 127/2020",
+ "provision": "acts/decreto/2020/127#art:2",
+ "quoted_words": "Prazo de entrega: Até 15 (dez) dias após a solicitação de entrega",
+ "reason": "'15 (dez)': the words say 10, the figures 15",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6ff9101e-c060-436a-bb9e-6c6b69ca4982/resource/d0792d71-fdcd-42a6-8e35-b6f51dba81bb/download/cigadados_publicacoes_2020_03_13.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009entjf0",
+ "proof_ids": []
+}

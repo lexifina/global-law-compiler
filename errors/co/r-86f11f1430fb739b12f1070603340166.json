@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:86f11f1430fb739b12f1070603340166",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decree/2015/decreto-1821-2015",
+ "act_title": "DECRETO <LEGISLATIVO> 1821 DE 2015",
+ "provision": "acts/decree/2015/decreto-1821-2015#pre",
+ "quoted_words": "treinta (3)",
+ "reason": "values disagree",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1821_2015.html",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00czyhf81",
+ "proof_ids": []
+}

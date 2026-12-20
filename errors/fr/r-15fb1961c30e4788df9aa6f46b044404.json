@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:15fb1961c30e4788df9aa6f46b044404",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/97414_PLU_20251218",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Louis",
+ "provision": "acts/reglement/2025/97414_PLU_20251218#title:iii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97414/74e23183063d4dc8af009e9f0a826ca6/97414_reglement_20251218.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6hr9e6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c30a0fab3b6f500f128333097754",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/amin/1913/1913-07-14-n1",
+ "act_title": "Ministérial Beschluss vom 14. Juli 1913, betreffend die Ausführungsvorschriften zum Viehseuchengesetz.",
+ "provision": "acts/amin/1913/1913-07-14-n1#art:32",
+ "quoted_words": "Das Schlachten der unter polizeiliche Beobachtung gestellten Tiere ist gestattet (vergl. jedoch Art. 34. Im Falle der Schlachtung sind Körperteile, an denen sich verdächtige Wunden oder Narben befinden, unschädlich zu beseitigen.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1913/07/14/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpfpeb1",
+ "proof_ids": []
+}

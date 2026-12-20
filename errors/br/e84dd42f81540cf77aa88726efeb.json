@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e84dd42f81540cf77aa88726efeb",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/1994/4929",
+ "act_title": "LEI Nº 4.929",
+ "provision": "acts/lei/1994/4929#art:1",
+ "quoted_words": "Valor: CR$ 125.365.000,00 (cento e vinte e cinco milhões, trezentos e sessenta mil cruzeiros reais)",
+ "reason": "'125.365.000,00 (cento e vinte e cinco milhões, trezentos e sessenta mil cruzeiros reais)': the words say 125360000, the figures 125365000",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7144163",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0074be153",
+ "proof_ids": []
+}

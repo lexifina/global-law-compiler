@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7dd0c101b2a1e31ead63f858cf26",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2018/3942",
+ "act_title": "LEI N° 3942/2018",
+ "provision": "acts/lei/2018/3942#art:5",
+ "quoted_words": "Este instrumento poderá ser rescindido por mútuo acordo ou unilateralmente por uma das partes, com aviso prévio de 60 (trinta) dias, se ocorrer comprovada inadimplência de qualquer de suas cláusulas e condições.",
+ "reason": "'60 (trinta)': the words say 30, the figures 60",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/752a870b-78e1-4ebb-b4c5-0f54b96b0fe3/resource/17b90039-d780-4350-a0cf-d46905b4d9fb/download/cigadados_publicacoes_2018_08_30.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008ykbpfa",
+ "proof_ids": []
+}

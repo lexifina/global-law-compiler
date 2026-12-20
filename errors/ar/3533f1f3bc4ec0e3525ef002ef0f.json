@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3533f1f3bc4ec0e3525ef002ef0f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ordenanza/1998/6543",
+ "act_title": "Ordenanza 6543/1998: Código de Tránsito",
+ "provision": "ordenanza/1998/6543#art:45",
+ "quoted_words": "La repartición correspondiente comunicará a la autoridad competente que tenga a cargo la gestión de los sistemas donde está contenida la constancia electrónica de la licencia de conducir válida para para circular, la resolución emitida sobre el recupero de la licencia y las condiciones ordenadas.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.rosario.gob.ar/mr/normativa/codigo-de-transito/ordenanza-no-6543-1998",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001pzh555",
+ "proof_ids": []
+}

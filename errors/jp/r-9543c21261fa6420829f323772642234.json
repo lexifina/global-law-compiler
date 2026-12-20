@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9543c21261fa6420829f323772642234",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1986/law-1986-c2607-112402-54521377",
+ "act_title": "幸手市老人福祉センター設置及び管理条例施行規則",
+ "provision": "acts/regulation/1986/law-1986-c2607-112402-54521377#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-112402-54521377&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dsnh1ad",
+ "proof_ids": []
+}

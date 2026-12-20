@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4a1577ebbb9afc3cc1266fc30960",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/04/arrete-2023-04-04-423750",
+ "act_title": "Arrêté du 4 avril 2023 autorisant au titre de l'année 2023 l'ouverture de concours externe et interne de recrutement pour l'accès au corps des techniciens sanitaires et de sécurité sanitaire dans le grade de technicien principal dans le domaine « Prévention santé-environnement »",
+ "provision": "2023/04/arrete-2023-04-04-423750#text",
+ "quoted_words": "La date limite d'envoi du dossier de reconnaissance des acquis de l'expérience professionnelle, est fixée au mardi 11 octobre 2023, avant minuit, heure de Paris (date de téléversement faisant foi).",
+ "reason": "'mardi 11 octobre 2023': 2023-10-11 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwb260a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_aa6c4d75e420e600",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

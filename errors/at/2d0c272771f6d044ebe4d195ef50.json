@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d0c272771f6d044ebe4d195ef50",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1997/pflanzgutgesetz-1997",
+ "act_title": "",
+ "provision": "bundesgesetze/1997/pflanzgutgesetz-1997#par:4",
+ "quoted_words": "- 1. in mindestens einem Vertragsstaat gemäß der Richtlinie 70/458/EWG (ABl. Nr. L 225 vom 12. 10. 1970, S 7) oder",
+ "reason": "cites Richtlinie 70/458/EWG, which is repealed since 2002-08-08 (replaced by CELEX 32002L0055)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j9mm3f",
+ "proof_ids": []
+}

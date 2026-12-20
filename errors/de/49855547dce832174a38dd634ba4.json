@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "49855547dce832174a38dd634ba4",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/infogesstatg",
+ "act_title": "Gesetz über die Statistik zur Informationsgesellschaft",
+ "provision": "bund/gesetze/infogesstatg#par:1",
+ "quoted_words": "Zur Erfüllung der Berichtspflichten der Europäischen Gemeinschaften nach der Verordnung (EG) Nr. 808/2004 des Europäischen Parlaments und des Rates vom 21. April 2004 über Gemeinschaftsstatistiken zur Informationsgesellschaft (ABl. EU Nr. L 143 S. 49) in der jeweils geltenden Fassung sowie den Veror",
+ "reason": "cites Verordnung (EG) Nr. 808/2004, which is repealed since 2020-12-31 (replaced by CELEX 32019R2152)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3tmf9a",
+ "proof_ids": []
+}

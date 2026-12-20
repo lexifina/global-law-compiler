@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52b578582d26422bb4056ac85111",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/stredocesky/obec-kozarovice/2018/1",
+ "act_title": "Požární řád obce",
+ "provision": "local/stredocesky/obec-kozarovice/2018/1#art:9",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany podle výpisu z požárního poplachového plánu Středočeského kraje kraje je uveden v příloze č. 1 vyhlášky.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPOEL57SLPEE5UO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e9358f4",
+ "proof_ids": []
+}

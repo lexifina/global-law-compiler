@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a40499ecd767405311f5ac97598",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2011/114",
+ "act_title": "Wet uitvoering EU-handelingen energie-efficiëntie",
+ "provision": "wet/2011/114#art:1",
+ "quoted_words": "k. richtlijn 2012/27/EU: richtlijn 2012/27/EU van het Europees Parlement en de Raad van 25 oktober 2012 betreffende energie-efficiëntie, tot wijziging van Richtlijnen 2009/125/EG en 2010/30/EU en houdende intrekking van de Richtlijnen 2004/8/EG en 2006/32/EG (PbEU 2012, L 315);",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029672",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01ntyvt12",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da0e19001498428e11825dc41089",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1993/21",
+ "act_title": "Modificazione alla legge regionale 29 dicembre 1988, n. 77 \"Norme procedurali per l'assunzione agli impieghi regionali\".",
+ "provision": "acts/legge-regionale/1993/21#art:1",
+ "quoted_words": "1. Le commissioni giudicatrici per l'accesso alla dirigenza e all'ottava qualifica funzionale sono istituite con decreto presidente della Giunta regionale regionale e sono composte da cinque esperti individuati in relazione alla materia oggetto della prova di selezione. Dei cinque esperti, due sono",
+ "reason": "'regionale regionale': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1994/02/12/093R0796/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkpjz34",
+ "proof_ids": []
+}

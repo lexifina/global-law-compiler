@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "r:a76f7e030897260ddac3427af28dc680",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "tratat/2008/10-30-contract",
+ "act_title": "Contractul DE FINANŢARE din 30 octombrie 2008 dintre România şi Banca Europeană de Investiţii referitor la Proiectul privind infrastructura municipală în domeniul protecţiei mediului, faza B",
+ "provision": "tratat/2008/10-30-contract#text",
+ "quoted_words": "31 septembrie 2011",
+ "reason": "invalid date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/109159",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "ro",
+ "provision_key": "p:01zvf3t45",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_ed65ee872ef8dbc1",
+  "pf-a05ca6f52d0b#date_2011_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

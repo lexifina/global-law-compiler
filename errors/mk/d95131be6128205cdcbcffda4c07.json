@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d95131be6128205cdcbcffda4c07",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2009/sv148-18303",
+ "act_title": "Правилник за содржината и начинот на подготвување на плановите за управување со речните сливови",
+ "provision": "pravilnik/2009/sv148-18303#art:17",
+ "quoted_words": "(2) Пристапите за имплементација на одредбите на Законот за конкретното подрачје на речниот слив од став (2) алинеа 1 од овој член подразбираат:",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=18303",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0cx145",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_049805e7315afbd6",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

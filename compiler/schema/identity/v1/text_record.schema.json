@@ -1,0 +1,35 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Text record",
+ "description": "One text that spans may point into: the bytes received themselves, or a text derived from them (markup stripped, a text layer, a page reading). Checked by compiler/ids/spans.py and not here: the text is UTF-8 in NFC with LF line ends; pages rise from 1; the first page starts at 0 and each page starts where the one before ended; a page ends on a UTF-8 boundary; the map covers the text exactly once; a text held as received has the hash of its source.",
+ "type": "object", "additionalProperties": false,
+ "required": ["text_sha256", "source_sha256", "acquisition", "extractor", "extractor_config", "method", "offset_unit", "bytes", "page_map"],
+ "properties": {
+  "text_sha256": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "source_sha256": {"description": "The bytes the text was derived from.", "$ref": "defs.schema.json#/$defs/sha256"},
+  "acquisition": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/acquisition_key"}]},
+  "extractor": {"description": "name@version of what derived the text.", "type": "string", "pattern": "^[^@]+@[\\s\\S]+$"},
+  "extractor_config": {"description": "The digest of the extractor's configuration.", "$ref": "defs.schema.json#/$defs/sha256"},
+  "method": {"enum": ["as_received", "markup_stripped", "text_layer", "page_reading"]},
+  "offset_unit": {"const": "utf8-bytes"},
+  "bytes": {"description": "The length of the text.", "type": "integer", "minimum": 0},
+  "page_map": {
+   "description": "One row a page: page number, start, end, in bytes of the text.",
+   "type": "array",
+   "items": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "integer", "minimum": 0}}
+  }
+ },
+ "allOf": [
+  {
+   "description": "A text read page by page says where each page lies; any other text has no page map.",
+   "if": {"properties": {"method": {"enum": ["text_layer", "page_reading"]}}},
+   "then": {"properties": {"page_map": {"minItems": 1}}},
+   "else": {"properties": {"page_map": {"maxItems": 0}}}
+  },
+  {
+   "description": "The bytes as received are their own text: no extractor ran.",
+   "if": {"properties": {"method": {"const": "as_received"}}},
+   "then": {"properties": {"extractor": {"type": "string", "pattern": "^identity@[\\s\\S]+$"}}}
+  }
+ ]
+}

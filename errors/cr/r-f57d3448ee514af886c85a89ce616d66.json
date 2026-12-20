@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f57d3448ee514af886c85a89ce616d66",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/heredia/2022/reglamento-para-el-cobro-de-tarifas-y-multas-por-omisiones-a",
+ "act_title": "Reglamento municipal (2022-02-28)",
+ "provision": "municipal/heredia/2022/reglamento-para-el-cobro-de-tarifas-y-multas-por-omisiones-a#art:1",
+ "quoted_words": "0 de abril de 1998",
+ "reason": "invalid date",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=96538&param2=129373&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dnts379",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_2d73a4e96f62548f",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

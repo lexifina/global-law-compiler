@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2164f3f2db05c782eeac2d16609d",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:2",
+ "quoted_words": "(4) Põllumajandusloomade aretuse järelevalve käigus tehtav kontroll käesoleva seaduse tähenduses on EÜ Nõukogu direktiivi 90/425/EMÜ artikli 2 punktis 2 sätestatud kontroll (edaspidi zootehniline kontroll). Zootehniline kontroll tehakse veterinaarjärelevalve käigus.",
+ "reason": "cites direktiivi 90/425/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32009L0156, 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfb1e",
+ "proof_ids": []
+}

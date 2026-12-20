@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e3c302145312e36d8a180a04adbd",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2013/2825-2013-portant-ouverture-et-organisation-du-concours-d",
+ "act_title": "Arrêté n° 2825/2013 du 12 février 2013 portant ouverture et organisation du concours d'entrée en L3 en Urbanisme et Aménagement pour la formation de Technicien Supérieur Spécialisé à l'Institut Supérieur de Technologie d'Antananarivo pour l'année d'études 2012-2013",
+ "provision": "arretes/2013/2825-2013-portant-ouverture-et-organisation-du-concours-d#art:8",
+ "quoted_words": "Le registre d’inscription est ouvert du lundi 01 février 2013 au samedi 23 février 2013 à 12 h. Les dossiers parvenus tardivement ne sont pas pris en considération et feront l’objet d’un renvoi immédiat.",
+ "reason": "'lundi 01 février 2013': 2013-02-01 is not a lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2825/2013#id=42331",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jy2qt9b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c406c4bad3e35539",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

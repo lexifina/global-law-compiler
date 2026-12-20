@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:eae621e9ebb8940e5469857dbb6f5bbd",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/portaria/1969/23xxx/23838",
+ "act_title": "Portaria n.º 23838",
+ "provision": "legislacao/portaria/1969/23xxx/23838#text",
+ "quoted_words": "0 de Janeiro de 1969",
+ "reason": "invalid date",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/23838-1969-241615",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zd6ky31",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_6856971078f8a88f",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

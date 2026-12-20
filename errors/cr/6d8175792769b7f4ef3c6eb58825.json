@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d8175792769b7f4ef3c6eb58825",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "decretos-ejecutivos/2010/36359",
+ "act_title": "Decreto Ejecutivo 36359",
+ "provision": "decretos-ejecutivos/2010/36359#art:11",
+ "quoted_words": "11.6 Contenido de metales pesados establecido en la norma UNE-EN-71-3:1995 Seguridad de los juguetes, bajo la Directiva 88/378/EEC (Unión Europea):",
+ "reason": "cites Directiva 88/378/EEC, which is repealed since 2013-07-19 (replaced by CELEX 32009L0048)",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=69609&param2=83691&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00df0j93d",
+ "proof_ids": []
+}

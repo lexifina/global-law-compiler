@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d58fe0d4172df4ad9d834c481ba7",
+ "country": "iq",
+ "kind": "Punctuation",
+ "act": "التشريعات/1943/قانون-60-التجارة",
+ "act_title": "قانون التجارة رقم (60) لسنة 1943",
+ "provision": "التشريعات/1943/قانون-60-التجارة#art:400",
+ "quoted_words": "2 - ان يظهر (يجير) البوليصة من جديد) على بياض او يظهرها (يجيرها) باسم شخص اخر .",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://iraqld.hjc.iq/LoadLawBook.aspx?SC=131020057151375",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01b9y9af7",
+ "proof_ids": []
+}

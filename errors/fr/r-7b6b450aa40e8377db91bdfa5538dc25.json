@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7b6b450aa40e8377db91bdfa5538dc25",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/34165_PLU_20251217",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montbazin",
+ "provision": "acts/reglement/2025/34165_PLU_20251217#title:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34165/71db1ed208e62d3124205df7a170be7b/34165_reglement_20251217.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6an788",
+ "proof_ids": []
+}

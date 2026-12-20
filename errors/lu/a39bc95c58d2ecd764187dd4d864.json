@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a39bc95c58d2ecd764187dd4d864",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/1999/1999-08-06-n3",
+ "act_title": "Règlement grand-ducal du 6 août 1999 fixant les principes relatifs à l'organisation des contrôles vétérinaires pour les produits en provenance des pays tiers introduits au Grand-Duché de Luxembourg.",
+ "provision": "acts/rgd/1999/1999-08-06-n3#art:4",
+ "quoted_words": "ue lot, le vétérinaire officiel consulte, sur la foi des informations visées à l'article 3, paragraphe 3, la base de données visée à l'annexe I de la décision 92/438/CEE du Conseil du 13 juillet 1992 relative à l'informatisation des procédures vétérinaires d'importation. En outre, pour chaque lot de",
+ "reason": "cites décision 92/438/CEE, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1999/08/06/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxpeya9",
+ "proof_ids": []
+}

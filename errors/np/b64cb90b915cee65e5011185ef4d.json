@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b64cb90b915cee65e5011185ef4d",
+ "country": "np",
+ "kind": "Wording",
+ "act": "np/bretton-woods-agreement-act/2018/1961",
+ "act_title": "Sub-section (3) reads \"Such moneys as required for the repayment ... shall paid out of the Consolidated Fund\". The modal",
+ "provision": "bretton-woods-agreement-act/2018/1961#sec:6",
+ "quoted_words": "shall paid out of the Consolidated Fund",
+ "reason": "Sub-section (3) reads \"Such moneys as required for the repayment ... shall paid out of the Consolidated Fund\". The modal \"shall\" is followed directly by the participle with the required \"be\" missing. That is an ungrammatical omission in the published text, not a layout or extraction artefact.",
+ "official_url": "https://www.lawcommission.gov.np/en/wp-content/uploads/2018/10/bretton-woods-agreement-act-2018-1961.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01p5wrja4",
+ "proof_ids": []
+}

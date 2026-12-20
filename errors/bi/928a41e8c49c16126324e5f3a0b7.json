@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "928a41e8c49c16126324e5f3a0b7",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "decrets/2021/100-240-nomination-de-l-administrateur-communal-elu-de",
+ "act_title": "",
+ "provision": "decrets/2021/100-240-nomination-de-l-administrateur-communal-elu-de#art:3-14",
+ "quoted_words": "la mort du Président Pierre NKURUNZIZA Samedi 11 juin 2022 Commémoration du 26ème Anniversaire des massacres des étudiants de l’Université du Burundi Lundi 21 juin 2022 Début des inscriptions des étudiants aux examens du semestre II Mardi 22 juin 2022 3ème Session du Conseil d’Administration Jeudi 3",
+ "reason": "'Lundi 21 juin 2022': 2022-06-21 is not a Lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005pf9d6e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_60782b2e74fb6cdc",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

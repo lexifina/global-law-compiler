@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8d348c0e2a7267be6c9779a50170003d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/43087_PLU_20260310",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Dunières",
+ "provision": "acts/reglement/2026/43087_PLU_20260310#art:2au~7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_43087/7463bf942fad3c6a4433c33ed303675a/43078_reglement_20260310.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxay980",
+ "proof_ids": []
+}

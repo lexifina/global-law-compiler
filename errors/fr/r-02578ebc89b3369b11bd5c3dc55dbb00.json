@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:02578ebc89b3369b11bd5c3dc55dbb00",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:239-1-2",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njmzz3c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "273a98da4a4d049646da7ed9ad28",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l641-12",
+ "quoted_words": "Peuvent être reconnus comme spécialité traditionnelle garantie les produits agricoles ou alimentaires qui satisfont aux conditions posées par le règlement (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novembre 2012 relatif aux systèmes de qualité applicables aux produits agricoles et a",
+ "reason": "cites règlement (UE) n° 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7dzz22",
+ "proof_ids": []
+}

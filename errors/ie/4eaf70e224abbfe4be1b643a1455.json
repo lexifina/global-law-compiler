@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4eaf70e224abbfe4be1b643a1455",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:12",
+ "quoted_words": "the host Member State before implementing the change to allow the competent authority of that Member State to exercise its obligations under Council Directive 93/22/EEC of 10 May 1993(1)(1) O.J. No. L.141 11/6/93\n\n.",
+ "reason": "cites Directive 93/22/EEC, which is repealed since 2007-10-31 (replaced by CELEX 31997L0009, 32004L0039)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcjqdd",
+ "proof_ids": []
+}

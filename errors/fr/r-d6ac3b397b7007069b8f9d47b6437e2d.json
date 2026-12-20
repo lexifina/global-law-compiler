@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d6ac3b397b7007069b8f9d47b6437e2d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/244500468_PLUi_20261001",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — Orléans Métropole",
+ "provision": "acts/reglement/2026/244500468_PLUi_20261001#chap:2~11",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_244500468/3d1129d3be676df7bf8bbc6f988715d8/244500468_reglement_20261001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vgzzbe",
+ "proof_ids": []
+}

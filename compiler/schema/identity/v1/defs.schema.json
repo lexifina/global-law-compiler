@@ -1,0 +1,50 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Shared written forms of the identity contract, version 1",
+ "description": "A schema checks the written form only. Whether a key is registered, a day is a day of the calendar, a name is in NFC, a list is sorted or a row hashes to its own key is checked by compiler/ids.",
+ "$defs": {
+  "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+  "work_key": {"type": "string", "pattern": "^w:[0123456789abcdefghjkmnpqrstvwxyz]{7,}[0-9a-f]{2}$"},
+  "expression_key": {"type": "string", "pattern": "^x:[0123456789abcdefghjkmnpqrstvwxyz]{7,}[0-9a-f]{2}$"},
+  "provision_key": {"type": "string", "pattern": "^p:[0123456789abcdefghjkmnpqrstvwxyz]{7,}[0-9a-f]{2}$"},
+  "minted_key": {"type": "string", "pattern": "^[wxp]:[0123456789abcdefghjkmnpqrstvwxyz]{7,}[0-9a-f]{2}$"},
+  "acquisition_key": {"type": "string", "pattern": "^q:[0-9a-f]{64}$"},
+  "rendition_key": {"type": "string", "pattern": "^m:[0-9a-f]{64}$"},
+  "node_key": {"type": "string", "pattern": "^n:[0-9a-f]{64}$"},
+  "pexpr_key": {"type": "string", "pattern": "^e:[0-9a-f]{64}$"},
+  "manifest_key": {"type": "string", "pattern": "^g:[0-9a-f]{64}$"},
+  "tombstone_key": {"type": "string", "pattern": "^z:[0-9a-f]{64}$"},
+  "lineage_key": {"type": "string", "pattern": "^l:[0-9a-f]{64}$"},
+  "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+  "utc_time": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+  "generation": {
+   "description": "A generation is named by visible ASCII (128 characters at most) or by a whole number.",
+   "oneOf": [{"type": "integer", "minimum": 0}, {"type": "string", "pattern": "^[!-~]{1,128}$"}]
+  },
+  "word": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,63}$"},
+  "text": {"description": "Kept exactly as published; never empty.", "type": "string", "minLength": 1},
+  "span_evidence": {
+   "description": "A span of an extracted text that we hold, in bytes of its UTF-8 form; start is before end.",
+   "type": "object", "additionalProperties": false, "required": ["text", "start", "end"],
+   "properties": {
+    "text": {"$ref": "#/$defs/sha256"},
+    "start": {"type": "integer", "minimum": 0},
+    "end": {"type": "integer", "minimum": 1}
+   }
+  },
+  "identifier_evidence": {
+   "description": "An official identifier, with the provision it was printed for when there is one.",
+   "type": "object", "additionalProperties": false, "required": ["scheme", "value"],
+   "properties": {
+    "scheme": {"$ref": "#/$defs/text"},
+    "value": {"$ref": "#/$defs/text"},
+    "provision": {"$ref": "#/$defs/text"}
+   }
+  },
+  "review_evidence": {
+   "description": "The review in which a reader confirmed the event.",
+   "type": "object", "additionalProperties": false, "required": ["review"],
+   "properties": {"review": {"$ref": "#/$defs/text"}}
+  }
+ }
+}

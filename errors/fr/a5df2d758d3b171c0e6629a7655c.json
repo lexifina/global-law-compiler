@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5df2d758d3b171c0e6629a7655c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2005/decret-2005-967",
+ "act_title": "Décret n°2005-967 du 9 août 2005 relatif à la répartition de l'enveloppe de flexibilité nationale octroyée au titre des bovins pour la campagne 2005",
+ "provision": "textes/decret/2005/decret-2005-967#art:6",
+ "quoted_words": "Un paiement supplémentaire à la prime à l'abattage telle que définie à l'article 130 du règlement (CE) n° 1782/2003 susvisé est octroyé aux éleveurs dont le siège d'exploitation est situé en Corse pour les femelles de plus de dix ans à la date d'abattage abattues en Corse.",
+ "reason": "cites règlement (CE) n° 1782/2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nds5c0a",
+ "proof_ids": []
+}

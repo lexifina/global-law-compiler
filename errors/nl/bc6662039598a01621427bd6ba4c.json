@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc6662039598a01621427bd6ba4c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1998/610-BWBR0009950",
+ "act_title": "Telecommunicatiewet",
+ "provision": "wet/1998/610-BWBR0009950#art:1-1",
+ "quoted_words": "an elementen van netwerken die worden gebruikt voor de voorziening met voor menselijke consumptie bestemd water als bedoeld in artikel 2, punt 1, van richtlijn 98/83/EG van de Raad van 3 november 1998 betreffende de kwaliteit van voor menselijke consumptie bestemd water (PbEG L 330);\ngebruiker: natu",
+ "reason": "cites richtlijn 98/83/EG, which is repealed since 2023-01-12 (replaced by CELEX 32020L2184)",
+ "official_url": "https://wetten.overheid.nl/BWBR0009950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrvg8f1",
+ "proof_ids": []
+}

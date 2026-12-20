@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69e0309c3205283381c8ae952323",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2021/9541",
+ "act_title": "Regeling fytosanitaire uitvoeringsbesluiten",
+ "provision": "ministeriele-regeling/2021/9541#art:8",
+ "quoted_words": "uitvoeringsbesluit 2015/893: Uitvoeringsbesluit nr. 2015/893/EU van de Commissie van 9 juni 2015 betreffende maatregelen om het binnenbrengen en de verspreiding in de Unie van Anoplophora glabripennis (Motschulsky) te voorkomen (PbEU 2015, L 146).",
+ "reason": "cites Uitvoeringsbesluit nr. 2015/893/EU, which is repealed since 2025-12-22 (replaced by CELEX 32025R1952)",
+ "official_url": "https://wetten.overheid.nl/BWBR0044858",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx6tr02",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0d4cbc08d0ea1537dca85b5b0a21",
+ "country": "mc",
+ "kind": "Numbers and dates",
+ "act": "arretes-ministeriels/2026/2026-406-portant-reglementation-de-la-circulation-des",
+ "act_title": "Arrêté ministériel n° 2026-406 du 23 juillet 2026 portant réglementation de la circulation des piétons, le stationnement et la circulation des véhicules à l'occasion du tournage d'une superproduction",
+ "provision": "arretes-ministeriels/2026/2026-406-portant-reglementation-de-la-circulation-des#art:3",
+ "quoted_words": "Du dimanche 23 août 2026 à 18 heures au samedi 28 août 2026 à 23 heures 59, le stationnement des véhicules est interdit sur l'Esplanade des Pêcheurs.",
+ "reason": "'samedi 28 août 2026': 2026-08-28 is not a samedi",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2026/07-23-2026-406@2026.08.01/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jesvgb2",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f2c14c2a8d2e05c8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

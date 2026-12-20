@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "90133eda6d73aa06d04e853faabb",
+ "country": "us",
+ "kind": "Past expiry",
+ "act": "code/title-21-education",
+ "act_title": "Wyoming Statutes Title 21: Education",
+ "provision": "code/title-21-education#art:21-7-701",
+ "quoted_words": "(m) The loan repayment program created by this section shall expire effective June 30, 2020.",
+ "reason": "limited to 2020-06-30 by its own words; that date has passed and the text is still printed as in force",
+ "official_url": "https://wyoleg.gov/statutes/compress/Title21.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:027a1fq24",
+ "proof_ids": []
+}

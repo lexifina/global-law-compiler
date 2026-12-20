@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fb857d4e3c5d493b8ddc3bd888a8307d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2015/52141_PLU_20150708",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Condes",
+ "provision": "acts/reglement/2015/52141_PLU_20150708#title:v",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_52141/a5a82db2e0d1de54f4a74e714b49990a/52141_reglement_20150708.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aaz4xef",
+ "proof_ids": []
+}

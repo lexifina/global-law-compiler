@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6e889045de656ae2417181137880",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/05/arrete-2021-05-06-492957",
+ "act_title": "Arrêté du 6 mai 2021 autorisant au titre de l'année 2022 l'ouverture d'un examen professionnel pour l'avancement au grade de secrétaire d'administration de classe exceptionnelle de la Caisse des dépôts et consignations",
+ "provision": "2021/05/arrete-2021-05-06-492957#text",
+ "quoted_words": "- ou encore : obtenu par courrier : la demande est à adresser en recommandé, à partir du mercredi 28 juin 2021 à 12 heures (cachet de la poste faisant foi) à :",
+ "reason": "'mercredi 28 juin 2021': 2021-06-28 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knpt294",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d36591769d5dab9c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

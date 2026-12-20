@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d740723347f0bb8766940fb9c02",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-09-25-619692",
+ "act_title": "Arrêté du 25 septembre 1995 relatif aux conditions sanitaires régissant les échanges intracommunautaires de certains produits d'origine animale",
+ "provision": "textes/arrete/1995/arrete-1995-09-25-619692#art:5",
+ "quoted_words": "- matières à haut risque visées aux lettres a, b, c, d, h, i et j de l'article 3 de la directive 90/667/CEE ;",
+ "reason": "cites directive 90/667/CEE, which is repealed since 2003-04-29 (replaced by CELEX 32002R1774)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2t8v0d",
+ "proof_ids": []
+}

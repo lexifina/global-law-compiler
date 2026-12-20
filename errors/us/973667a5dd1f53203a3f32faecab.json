@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "973667a5dd1f53203a3f32faecab",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/1992/subdivision-regulations",
+ "act_title": "Regulations Governing the Subdivision of Land",
+ "provision": "acts/regulation/1992/subdivision-regulations#sec:vi",
+ "quoted_words": "fixtures within forty (4) feet of the sidelines of such street.",
+ "reason": "'forty (4)': the words say 40, the figures 4",
+ "official_url": "https://www.worcesterma.gov/city-clerk/document-center/subdivision-regulations.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025rrer42",
+ "proof_ids": []
+}

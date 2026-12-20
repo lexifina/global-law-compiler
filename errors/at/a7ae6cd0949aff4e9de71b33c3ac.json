@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a7ae6cd0949aff4e9de71b33c3ac",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/e-geldgesetz-2010",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/e-geldgesetz-2010#par:37",
+ "quoted_words": "- 8. Verordnung (EG) Nr. 1781/2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers, ABl. Nr. L 345 vom 08.12.2006, S. 1;",
+ "reason": "cites Verordnung (EG) Nr. 1781/2006, which is repealed since 2015-06-25 (replaced by CELEX 32015R0847)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hx6n22",
+ "proof_ids": []
+}

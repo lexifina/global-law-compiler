@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c638b70c7d26a0c608cf339abcbda63c",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2023/59-2023-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 59/2023 - ARTÍCULO 1°: AUTORIZAR LA EJECUCIÓN DE LA OBRA DENOMINADA “PROVISIÓN DE GAS NATURAL A LAS LOCALIDADES DE RINCÓN Y CAPILLA DEL CARMEN - DC04312/777 DC04312/888 DC04312/001 – DC05291/777 DC05291/888 - DC05291/001 PROVINCIA DE CÓRDOBA” EN LOS TÉRMINOS DEL ARTÍCULO 16 DE LA LEY N° 24.076 SU REGLAMENTACI",
+ "provision": "acts/resolucion/2023/59-2023-t9-r9#text",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=59&Ano=2023&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dd6f86",
+ "proof_ids": []
+}

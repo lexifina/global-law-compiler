@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba2e2ff072cf40c5fa42926e4f3c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-15766",
+ "act_title": "Real Decreto 837/2002, de 2 de agosto, por el que se regula la información relativa al consumo de combustible y a las emisiones de CO2 de los turismos nuevos que se pongan a la venta o se ofrezcan en arrendamiento financiero en territorio español.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-15766#ani:1",
+ "quoted_words": "| CONSUMO OFICIAL (SEGUN LO DISPUESTO EN LA DIRECTIVA 80/1268/CEE) |",
+ "reason": "cites DIRECTIVA 80/1268/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-15766",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1ec9f",
+ "proof_ids": []
+}

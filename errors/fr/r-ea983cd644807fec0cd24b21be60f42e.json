@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ea983cd644807fec0cd24b21be60f42e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/91399_PLU_20191212",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mespuits",
+ "provision": "acts/reglement/2019/91399_PLU_20191212#art:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91399/999d7f8ec2090b4a24dc19677590d495/91399_reglement_20191212.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzcg0fb",
+ "proof_ids": []
+}

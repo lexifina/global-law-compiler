@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a2bca24e18cfc127eb2341a9c6f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2002/decret-2002-241",
+ "act_title": "Décret n°2002-241 du 21 février 2002 relatif à la société coopérative d'intérêt collectif",
+ "provision": "textes/decret/2002/decret-2002-241#art:12",
+ "quoted_words": "Lorsqu'une subvention est susceptible d'être accordée par référence au règlement (CE) n° 69/2001 du 12 janvier 2001 susvisé, la société coopérative d'intérêt collectif est tenue de fournir à l'autorité administrative la liste et le montant des aides dites de minimis qu'elle a reçu au cours des trois",
+ "reason": "cites règlement (CE) n° 69/2001, which is expired since 2006-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9r877a",
+ "proof_ids": []
+}

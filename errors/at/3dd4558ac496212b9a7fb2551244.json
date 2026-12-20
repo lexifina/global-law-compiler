@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3dd4558ac496212b9a7fb2551244",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/dlg",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/dlg#par:3",
+ "quoted_words": "icherung, betrieblicher oder individueller Altersversorgung, Wertpapieren, Geldanlagen, Zahlungen, Anlageberatung, einschließlich der in Anhang I der Richtlinie 2006/48/EG über die Aufnahme der Kreditinstitute, ABl. Nr. L 177 vom 30.06.2006 S. 1, angeführten Dienstleistungen;\n\n- 3. Dienstleistungen",
+ "reason": "cites Richtlinie 2006/48/EG, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hg3da2",
+ "proof_ids": []
+}

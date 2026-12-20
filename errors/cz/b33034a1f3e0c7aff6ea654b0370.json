@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b33034a1f3e0c7aff6ea654b0370",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/moravskoslezsky/mesto-hlucin/2024/4",
+ "act_title": "Obecně závazná vyhláška města Hlučín, kterou se stanoví školské obvody základních škol zřízených městem Hlučín",
+ "provision": "local/moravskoslezsky/mesto-hlucin/2024/4#art:1",
+ "quoted_words": "(pro žáky prvního a druhého stupně stupně) tvoří:",
+ "reason": "'stupně stupně': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPSCRGDNK26WWPS",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00ead1c2f",
+ "proof_ids": []
+}

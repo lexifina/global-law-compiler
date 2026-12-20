@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "da5a111176d6ce998e114a70cda4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-01-04-981171",
+ "act_title": "Arrêté du 4 janvier 2013 fixant les modalités d'établissement des cotations pour les marchés des veaux de boucherie",
+ "provision": "textes/arrete/2013/arrete-2013-01-04-981171#art:1",
+ "quoted_words": "(1) Conformément à l'annexe XI bis du règlement (CE) n° 1234/2007 du conseil.",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqt1de7",
+ "proof_ids": []
+}

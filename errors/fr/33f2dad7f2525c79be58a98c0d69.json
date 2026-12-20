@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "33f2dad7f2525c79be58a98c0d69",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/02/arrete-2016-02-17-101313",
+ "act_title": "Arrêté du 17 février 2016 autorisant au titre de l'année 2016 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire administratif de classe supérieure au sein des ministères économiques et financiers",
+ "provision": "2016/02/arrete-2016-02-17-101313#text",
+ "quoted_words": "es acquis de l'expérience professionnelle (RAEP) au secteur des concours du secrétariat général des ministères économiques et financiers est fixée au vendredi 15 avril 2015, jusqu'à 18 heures (heure de métropole), délai de rigueur.\n\nLe dossier de RAEP doit obligatoirement être établi sur la base du",
+ "reason": "'vendredi 15 avril 2015': 2015-04-15 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma7j46f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c4446a982dc7876a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

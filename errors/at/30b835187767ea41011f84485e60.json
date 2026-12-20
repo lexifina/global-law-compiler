@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30b835187767ea41011f84485e60",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2016/e-infrastrukturg",
+ "act_title": "",
+ "provision": "bundesgesetze/2016/e-infrastrukturg#par:1",
+ "quoted_words": "§ 1. Durch dieses Bundesgesetz werden begleitende Bestimmungen zur Verordnung (EU) Nr. 347/2013 zu Leitlinien für die transeuropäische Energieinfrastruktur und zur Aufhebung der Entscheidung Nr. 1364/2006/EG und zur Änderung der Verordnungen (EG) Nr. 713/2009, (EG) Nr. 714/2009 und (EG) Nr. 715/2009",
+ "reason": "cites Verordnung (EU) Nr. 347/2013, which is repealed since 2025-02-04 (replaced by CELEX 32022R0869, 32024R1789)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jvjv62",
+ "proof_ids": []
+}

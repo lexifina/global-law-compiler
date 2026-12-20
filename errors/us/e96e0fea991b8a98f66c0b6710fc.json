@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e96e0fea991b8a98f66c0b6710fc",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/bpc/7189",
+ "act_title": "California Business and Professions Code § 7189",
+ "provision": "code/bpc/7189#text",
+ "quoted_words": "a fine not not less than",
+ "reason": "doubled 'not'",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:024sw4wa6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "27724cb447055db5d8882ea5dd6c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/regio-decreto/1909/cclxxv",
+ "act_title": "Che erige in ente morale l'asilo infantile di Nembro. (0900275R)",
+ "provision": "normativa/regio-decreto/1909/cclxxv#art:1",
+ "quoted_words": "N. CCLXXV (Dato a Roma, il 27 giugno 1909, con cui l'asilo infantile di Nembro e' eretto in ente morale e ne e' approvato lo statuto organico relativo.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c61zw54",
+ "proof_ids": []
+}

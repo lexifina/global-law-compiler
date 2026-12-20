@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "852361336ac9c31c8019e5ff4df9",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1955/1860",
+ "act_title": "Ley Orgánica del Ministerio de Trabajo y Seguridad Social",
+ "provision": "leyes/1955/1860#art:141",
+ "quoted_words": "Todas las las dependencias del Ministerio mencionadas en esta ley, además de las funciones que específicamente aquí se determinan, realizarán las que fijen los reglamentos respectivos, que al efecto dicte el Poder Ejecutivo. NOTA: El artículo 3º de Ley Nº 3095 de 18 de febrero de 1963 corrió la nume",
+ "reason": "'las las': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=566&param2=143864&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dbzmm6f",
+ "proof_ids": []
+}

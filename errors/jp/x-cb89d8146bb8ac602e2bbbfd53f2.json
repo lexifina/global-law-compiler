@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:cb89d8146bb8ac602e2bbbfd53f2",
+ "country": "jp",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/2015/law-2015-c2607-282090-06244242",
+ "act_title": "豊岡市屋外広告物条例施行規則",
+ "provision": "acts/regulation/2015/law-2015-c2607-282090-06244242#text",
+ "quoted_words": "面積\n10メートル",
+ "reason": "Does the unit contradict the quantity? Rule out a second dimension, a table, a divisor and an area marker on the next line.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dy64m5d",
+ "proof_ids": []
+}

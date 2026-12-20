@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "74d5d67806408b975e9a7abca42a",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/1957/57-298-sur-la-propriete-litteraire-et-artistique",
+ "act_title": "Loi n° 57-298 du 11 mars 1957 sur la propriété littéraire et artistique",
+ "provision": "lois/1957/57-298-sur-la-propriete-litteraire-et-artistique#art:77",
+ "quoted_words": "- les articles 40, 41 (7°, 42, 43, 44 du décret du 5 février 1810 contenant règlement sur l’imprimerie et la librairie ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/fr/km/km003fr_1.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ejr12b9",
+ "proof_ids": []
+}

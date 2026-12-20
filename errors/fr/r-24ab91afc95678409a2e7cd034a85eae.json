@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24ab91afc95678409a2e7cd034a85eae",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/81245_PLU_20260721",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Christophe",
+ "provision": "acts/reglement/2026/81245_PLU_20260721#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81245/be9e1b88c1bdc511425c3ef82bb5b0f5/81245_reglement_20260721.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1mx8d6",
+ "proof_ids": []
+}

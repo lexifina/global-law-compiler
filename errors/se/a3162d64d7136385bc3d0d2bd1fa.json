@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "a3162d64d7136385bc3d0d2bd1fa",
+ "country": "se",
+ "kind": "Contradictions",
+ "act": "se/grundlagar/1974/1974-152-regeringsform",
+ "act_title": "RF 3:7 allows only parties with \"minst fyra procent av rösterna i hela riket\" to share the mandates, or, for fixed seats, tho",
+ "provision": "grundlagar/1974/1974-152-regeringsform#kap:3/art:2",
+ "quoted_words": "2 § Riksdagen består av en kammare med 349 ledamöter. För ledamöterna ska det finnas ersättare. Lag (2010:1408).",
+ "reason": "RF 3:7 allows only parties with \"minst fyra procent av rösterna i hela riket\" to share the mandates, or, for fixed seats, those with \"minst tolv procent\" in a constituency. With 26 equal parties at 2900/75400 (about 3.85%) nationally and 100/2600 locally, no party qualifies. Yet RF 3:2 and 3:6 fix 349 mandates and Vallag 14:1 says the authority \"ska ... fördela mandaten\"; none of the provisions shown supplies a fallback, so these rules cannot all be obeyed.",
+ "official_url": "https://data.riksdagen.se/dokument/sfs-1974-152.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0216dyz09",
+ "proof_ids": [
+  "pf-057f7bb60858"
+ ]
+}

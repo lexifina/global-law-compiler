@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5aea913b3292b2e09bfc608936ba",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2009/sv148-18299",
+ "act_title": "Правилник за содржината и начинот на подготвување на информациите и на картографските прикази за активностите за мониторинг на водите",
+ "provision": "pravilnik/2009/sv148-18299#art:2",
+ "quoted_words": "- температурата и pH вредноста не достигнуваат нивоа што се надвор од рамките на вредностите со кои се обезбедува функционирањето и постигнување на вредностите за елементите на биолошкиот квалитет определени за за одлична состојба на силно изменети или вештачко изменети водни тела.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=18299",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0cvv2a",
+ "proof_ids": []
+}

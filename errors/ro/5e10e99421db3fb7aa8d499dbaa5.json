@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e10e99421db3fb7aa8d499dbaa5",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/munca/2005/9",
+ "act_title": "Ordinul nr. 9/2005 privind completarea Clasificării ocupațiilor din România",
+ "provision": "ordin/munca/2005/9#ann:1/text",
+ "quoted_words": "48. Fochist la cazane de abur de joasă presiune înlocuiește fochist la căldări pentru pentru încălziri centrale industrial 816106 269",
+ "reason": "'pentru pentru': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/58838",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020dygwb8",
+ "proof_ids": []
+}

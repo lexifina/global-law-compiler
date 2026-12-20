@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15494fa7d39612b2c200499983e7",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2026/45481",
+ "act_title": "Decreto Ejecutivo 45481",
+ "provision": "decretos-ejecutivos/2026/45481#art:6",
+ "quoted_words": "Artículo 6.- Ámbito de aplicación. La Junta de Relaciones Laborales del del Instituto sobre Alcoholismo y Farmacodependencia no tendrá competencia para resolver asuntos que pudiesen presentarle personas trabajadoras contratadas para actividades específicas y ocasionales, que no sean del giro normal",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=106398&param2=149884&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d5kk965",
+ "proof_ids": []
+}

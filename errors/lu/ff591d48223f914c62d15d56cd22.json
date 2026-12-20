@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff591d48223f914c62d15d56cd22",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2010/12/17/n2",
+ "act_title": "",
+ "provision": "loi/2010/12/17/n2#art:1",
+ "quoted_words": "(1) Les opérateurs mettant à la consommation de l’essence et du gasoil routier doivent justifier de l’utilisation de biocarburants au sens de la directive 2009/28/CE du Parlement européen et du Conseil du 23 avril 2009 qui respectent les critères de durabilité y prévus, à raison d’au moins 2% calcul",
+ "reason": "cites directive 2009/28/CE, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0b1g5b",
+ "proof_ids": []
+}

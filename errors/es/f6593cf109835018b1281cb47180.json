@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6593cf109835018b1281cb47180",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2009/BOE-A-2009-9481",
+ "act_title": "Real Decreto 818/2009, de 8 de mayo, por el que se aprueba el Reglamento General de Conductores.",
+ "provision": "estatal/real-decreto/2009/BOE-A-2009-9481#pre",
+ "quoted_words": "ad de autorizar con el permiso de clase B la conducción de conjuntos de vehículos que excedan de 3500 kg, sin rebasar los 4250 kg, tras la superación de de una prueba de control de aptitudes y comportamientos que podrá ser sustituida por la superación de una formación específica, en los términos que",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrkcd30",
+ "proof_ids": []
+}

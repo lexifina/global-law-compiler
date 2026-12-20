@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db9eebe890c507be3effe67e2261",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/2025/2004-01-compiled",
+ "act_title": "Grant County Compiled Zoning Ordinances",
+ "provision": "acts/ordinance/2025/2004-01-compiled#sec:1219.03",
+ "quoted_words": "## 2. Fences, with a maximum height of not more than eight (80) inches, may be erected on any part of a lot",
+ "reason": "'eight (80)': the words say 8, the figures 80",
+ "official_url": "https://grantcounty.sd.gov/wp-content/uploads/2025-GC-ZO-with-notes.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026w1hv7c",
+ "proof_ids": []
+}

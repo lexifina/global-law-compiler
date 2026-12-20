@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "28cef8605989f48450f02d04b73f",
+ "country": "tr",
+ "kind": "Contradictions",
+ "act": "tr/regulation/hatay-mustafa-kemal-universitesi/2016/23069",
+ "act_title": "Art 12(1) says the board consists of \"Üniversite öğretim elemanlarından beş ve kamu ve özel sektör kurum ve kuruluşlarını tem",
+ "provision": "regulation/hatay-mustafa-kemal-universitesi/2016/23069#art:12",
+ "quoted_words": "Danışma Kurulu ve görevleri\nMADDE 12 – (1) Danışma Kurulu üyeleri; Yönetim Kurulu tarafından belirlenir. Danışma Kurulu, Merkezin faaliyetleri ile ilgili alanlarda bilgi ve deneyime sahip Üniversite öğretim elemanlarından beş ve kamu ve özel sektör kurum ve kuruluşlarını temsil edecek iki kişi olmak üzere toplam dokuz kişiden oluşur. Danışma Kurulu üyeleri üç yıl için görevlendirilir. Danışma Kurulu, Müdürün başkanlığında yazılı davet üzerine üye sayısının salt çoğunluğu ile toplanır ve katılanların oy çokluğu ile karar alınır.\n(2) Danışma Kurulu, Merkezin çalışma programının hazırlanmasına katkı sağlar ve çalışma önceliklerinin belirlenmesinde Yönetim Kuruluna tavsiyelerde bulunur.",
+ "reason": "Art 12(1) says the board consists of \"Üniversite öğretim elemanlarından beş ve kamu ve özel sektör kurum ve kuruluşlarını temsil edecek iki kişi olmak üzere toplam dokuz kişiden oluşur\", but 5 + 2 = 7, not 9. \"iki kişi\" is a single quota with no \"ikişer\", so reading it as two per sector is strained. The Director only presides and is not listed as a member, so even counting the Director reaches only 8; no other provision supplies the missing members.",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=8&MevzuatNo=23069&MevzuatTertip=5",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:023q3nx79",
+ "proof_ids": [
+  "pf-2638f735901f"
+ ]
+}

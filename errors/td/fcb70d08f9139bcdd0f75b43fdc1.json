@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fcb70d08f9139bcdd0f75b43fdc1",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1965/65-020-portant-reglementation-de-la-profession-bancaire",
+ "act_title": "Décret n° 65-020 du 4 février 1965",
+ "provision": "decrets/1965/65-020-portant-reglementation-de-la-profession-bancaire#art:8",
+ "quoted_words": "Se soumettre à certaines décisions de caractère individuel, inscription ou radiation de la liste des banques, fermetures des guichets) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/decrets/decret-65-020-1965-02-04-pr-et/",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02281qrcd",
+ "proof_ids": []
+}

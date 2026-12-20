@@ -1,0 +1,53 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Occurrence row",
+ "description": "One line of the crosswalk's occurrence log: for one generation, the old occurrence of a provision against the new one, and the provision key the new one is bound to. A side (occurrence, address, expression key of the words) is whole or empty. Not expressible here and checked by compiler/ids/crosswalk.py: kept means same words and same address, moved same words and another address, retexted other words; candidates and flags are sorted; every key is registered.",
+ "type": "object", "additionalProperties": false,
+ "required": ["generation", "previous_generation", "work", "from_version", "version", "rendition", "old_occurrence", "new_occurrence", "old_address", "address", "old_pexpr", "pexpr", "label", "provision_key", "outcome", "basis", "candidates", "flags"],
+ "properties": {
+  "generation": {"$ref": "defs.schema.json#/$defs/generation"},
+  "previous_generation": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/generation"}]},
+  "work": {"$ref": "defs.schema.json#/$defs/work_key"},
+  "from_version": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/expression_key"}]},
+  "version": {"$ref": "defs.schema.json#/$defs/expression_key"},
+  "rendition": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/rendition_key"}]},
+  "old_occurrence": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/node_key"}]},
+  "new_occurrence": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/node_key"}]},
+  "old_address": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/text"}]},
+  "address": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/text"}]},
+  "old_pexpr": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/pexpr_key"}]},
+  "pexpr": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/pexpr_key"}]},
+  "label": {"description": "The printed label; null when none is printed.", "oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/text"}]},
+  "provision_key": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/provision_key"}]},
+  "outcome": {"enum": ["kept", "moved", "retexted", "new", "missing", "ambiguous", "retired", "settled"]},
+  "basis": {"$ref": "defs.schema.json#/$defs/word"},
+  "candidates": {"type": "array", "uniqueItems": true, "items": {"$ref": "defs.schema.json#/$defs/provision_key"}},
+  "flags": {"type": "array", "uniqueItems": true, "items": {"$ref": "defs.schema.json#/$defs/word"}}
+ },
+ "allOf": [
+  {
+   "description": "Outcomes without an old occurrence leave the old side empty; every other outcome has it whole and names the generation and version it was seen in.",
+   "if": {"properties": {"outcome": {"enum": ["new", "ambiguous", "settled"]}}},
+   "then": {"properties": {"old_occurrence": {"type": "null"}, "old_address": {"type": "null"}, "old_pexpr": {"type": "null"}}},
+   "else": {"properties": {"old_occurrence": {"type": "string"}, "old_address": {"type": "string"}, "old_pexpr": {"type": "string"}, "previous_generation": {"type": ["integer", "string"]}, "from_version": {"type": "string"}}}
+  },
+  {
+   "description": "Outcomes without a new occurrence leave the new side empty; every other outcome has it whole.",
+   "if": {"properties": {"outcome": {"enum": ["missing", "retired"]}}},
+   "then": {"properties": {"new_occurrence": {"type": "null"}, "address": {"type": "null"}, "pexpr": {"type": "null"}}},
+   "else": {"properties": {"new_occurrence": {"type": "string"}, "address": {"type": "string"}, "pexpr": {"type": "string"}}}
+  },
+  {
+   "description": "An ambiguous match is given no key and lists its candidates; every other outcome has one provision key.",
+   "if": {"properties": {"outcome": {"const": "ambiguous"}}},
+   "then": {"properties": {"provision_key": {"type": "null"}}},
+   "else": {"properties": {"provision_key": {"type": "string"}}}
+  },
+  {
+   "description": "Candidates are listed only by an ambiguous match and by the row that settles it, and there by at least one.",
+   "if": {"properties": {"outcome": {"enum": ["ambiguous", "settled"]}}},
+   "then": {"properties": {"candidates": {"minItems": 1}}},
+   "else": {"properties": {"candidates": {"maxItems": 0}}}
+  }
+ ]
+}

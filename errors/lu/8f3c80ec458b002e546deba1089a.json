@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8f3c80ec458b002e546deba1089a",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2011/05/24/n1",
+ "act_title": "",
+ "provision": "loi/2011/05/24/n1#art:13",
+ "quoted_words": "La notification d’une norme ou réglementation technique conformément au texte national transposant la directive 98/34/CE vaut respect de l’obligation de notification prévue par la présente loi.",
+ "reason": "cites directive 98/34/CE, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0sha32",
+ "proof_ids": []
+}

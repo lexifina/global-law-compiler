@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7dba000ad79914b397d8194cb133",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/1996/413",
+ "act_title": "Regolamento concernente la disciplina degli esami di idoneita' nazionale all'esercizio delle funzioni di direzione.",
+ "provision": "normativa/decreto/1996/413#art:27",
+ "quoted_words": "In luogo della specializzazione in neuroradiologia sono ammesse le specializzazioni in radiologia diagnostica diagnostica, radiodiagnostica, radiologia e radiologia medica.",
+ "reason": "'diagnostica diagnostica': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ca3z06a",
+ "proof_ids": []
+}

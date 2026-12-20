@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:00c382041b438e253961ff0232b1d88c",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/2000/72",
+ "act_title": "Decreto-Lei n.º 72/2000",
+ "provision": "legislacao/decreto-lei/2000/72#ann:iii",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2000-275775",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z2v67eb",
+ "proof_ids": []
+}

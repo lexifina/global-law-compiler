@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b75c7e0481e153789425e5e69940",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "acts/ordenanzas/2016/ordenanza-2016-34540",
+ "act_title": "Ordenanza 34540/2016",
+ "provision": "acts/ordenanzas/2016/ordenanza-2016-34540#art:40",
+ "quoted_words": "conviene en cuatro (1)años, pero se considera",
+ "reason": "'cuatro (1)': the words say 4, the figures 1",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/18787",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0020cbec7",
+ "proof_ids": []
+}

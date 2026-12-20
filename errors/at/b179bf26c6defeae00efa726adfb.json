@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b179bf26c6defeae00efa726adfb",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2001/sortenschutzgesetz-2001",
+ "act_title": "",
+ "provision": "bundesgesetze/2001/sortenschutzgesetz-2001#par:7",
+ "quoted_words": "flanzen alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und die bereits erfolgte Zulassung nach der Richtlinie 90/220/EWG des Rates vom 23. April 1990 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt (ABl. Nr. L 117 vo",
+ "reason": "cites Richtlinie 90/220/EWG, which is repealed since 2002-10-17 (replaced by CELEX 32001L0018)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j0ms62",
+ "proof_ids": []
+}

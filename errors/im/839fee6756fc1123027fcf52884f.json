@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "839fee6756fc1123027fcf52884f",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2006/sd-0409-one-way-mountatn-road-nol-order-2006",
+ "act_title": "(oNE-WAY MOUNTATN ROAD) (NOl) ORDER 2006",
+ "provision": "statutory-documents/2006/sd-0409-one-way-mountatn-road-nol-order-2006#pre",
+ "quoted_words": "Thursday 1 June 2005 onwards and all races, no person shall drive or cause or permit any",
+ "reason": "'Thursday 1 June 2005': 2005-06-01 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00w13dp7e",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_07be3f8f9665e73a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

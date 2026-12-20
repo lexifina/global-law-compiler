@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cc65790e59bc784130f8eb00564",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/sebg",
+ "act_title": "Gesetz über die Beteiligung der Arbeitnehmer in einer Europäischen Gesellschaft",
+ "provision": "bund/gesetze/sebg#par:2",
+ "quoted_words": "ten sind rechtlich selbstständige Unternehmen, auf die eine andere Gesellschaft einen beherrschenden Einfluss im Sinne von Artikel 3 Abs. 2 bis 7 der Richtlinie 94/45/EG des Rates vom 22. September 1994 über die Einsetzung eines Europäischen Betriebsrats oder die Schaffung eines Verfahrens zur Unter",
+ "reason": "cites Richtlinie 94/45/EG, which is repealed since 2009-06-05 (replaced by CELEX 32009L0038)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f2hex78",
+ "proof_ids": []
+}

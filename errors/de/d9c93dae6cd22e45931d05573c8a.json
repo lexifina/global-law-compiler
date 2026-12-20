@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9c93dae6cd22e45931d05573c8a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:47",
+ "quoted_words": "10. der Richtlinie 2001/1/EG des Europäischen Parlaments und des Rates vom 22. Januar 2001 zur Änderung der Richtlinie 70/220/EWG des Rates über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen (ABl. L 35 vom 6.2.2001, S. 34) oder",
+ "reason": "cites Richtlinie 2001/1/EG, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8ta8",
+ "proof_ids": []
+}

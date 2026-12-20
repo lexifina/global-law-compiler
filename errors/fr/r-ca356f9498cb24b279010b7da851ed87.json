@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ca356f9498cb24b279010b7da851ed87",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/31346_PLU_20220329",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mirepoix-sur-Tarn",
+ "provision": "acts/reglement/2022/31346_PLU_20220329#doc:2/title:2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31346/9da7e74efc704be95de27e5f6dbee4c0/31346_reglement_20220329.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab7bze1",
+ "proof_ids": []
+}

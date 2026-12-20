@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "673f01cc81012b89be117b8526bf",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/1997/724",
+ "act_title": "Ustawa z dnia 21 sierpnia 1997 r. o ochronie zwierząt.",
+ "provision": "ustawa/1997/724#art:12j",
+ "quoted_words": "- 5) kurcząt utrzymywanych w systemie ekstensywnego chowu ściółkowego z dostępem do wolnego wybiegu, o których mowa w rozporządzeniu Komisji (WE) nr 543/2008 z dnia 16 czerwca 2008 r. wprowadzającym szczegółowe przepisy wykonawcze do rozporządzenia Rady (WE) nr 1243/2007 w sprawie niektórych norm ha",
+ "reason": "cites rozporządzeniu Komisji (WE) nr 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1997/724",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk5gg9c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:861c2ae0b4254e3ebe560aee48e9fc4c",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1988/ss-1988-89-c-a-18-02-186de66e",
+ "act_title": "The All Terrain Vehicles Act",
+ "provision": "acts/statute/1988/ss-1988-89-c-a-18-02-186de66e#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahsvn21",
+ "proof_ids": []
+}

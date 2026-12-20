@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "32b773c81a9cbcffd240c82ade1e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2015/33-urban-regeneration-and-housing-act-2015",
+ "act_title": "Urban Regeneration and Housing Act 2015",
+ "provision": "acts/2015/33-urban-regeneration-and-housing-act-2015#sec:23",
+ "quoted_words": "(a) for the payment of any costs, up to a total of 10 per cent of the total money received by the authority pursuant to section 15, incurred by the planning authority in giving effect to this Part, and",
+ "reason": "cites section 15, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/2015/act/33/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vw22f70",
+ "proof_ids": []
+}

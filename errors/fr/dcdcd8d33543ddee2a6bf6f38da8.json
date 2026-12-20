@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dcdcd8d33543ddee2a6bf6f38da8",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1992/arrete-1992-02-26-059998",
+ "act_title": "Arrêté du 26 février 1992 relatif à l'informatisation du suivi des personnes hospitalisées sans leur consentement en raison de troubles mentaux et au secrétariat des commissions départementales des hospitalisations psychiatriques",
+ "provision": "textes/arrete/1992/arrete-1992-02-26-059998#art:2",
+ "quoted_words": "- informations en rapport avec la justice (application de l'article L. 348 pour les personnes relevant de l'article 64 du code pénal ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nj42120",
+ "proof_ids": []
+}

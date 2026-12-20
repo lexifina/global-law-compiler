@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d284eaa90e37f1a05d0e1c13a741",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1966/land-und-forstwirtschaftliches-bundesschulgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1966/land-und-forstwirtschaftliches-bundesschulgesetz#par:31d",
+ "quoted_words": "- 4. Annahme von Förderungen und Weiterleitung dieser Förderungen oder von Teilen dieser an Begünstigte oder andere teilnehmende Einrichtungen sowie eigenständige Verfügung über diese Förderungen im Rahmen der Vorgaben der Verordnung (EU) Nr. 1288/2013 und daran anschließender Folgeprogramme und",
+ "reason": "cites Verordnung (EU) Nr. 1288/2013, which is repealed since 2020-12-31 (replaced by CELEX 32021R0817)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hsxv01",
+ "proof_ids": []
+}

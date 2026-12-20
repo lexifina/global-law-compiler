@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "725b3e79c931c793b1b2ef6884d4",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/2006/2006-02-14-n5",
+ "act_title": "Règlement ministériel du 14 février 2006 déterminant les normes et les spécifications relatives à un système de qualité dans l'établissement de transfusion sanguine.",
+ "provision": "acts/rmin/2006/2006-02-14-n5#art:4",
+ "quoted_words": "ne habilitée pour accomplir cette tâche. Lorsque c’est applicable, les matériels, les réactifs et l’équipement doivent satisfaire aux exigences de la directive 93/42/CEE du Conseil3 du 14 juin 1993 relative aux dispositifs médicaux pour les dispositifs médicaux, et de la directive 98/79/CE du Parlem",
+ "reason": "cites directive 93/42/CEE, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/2006/02/14/n5/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzhxq17",
+ "proof_ids": []
+}

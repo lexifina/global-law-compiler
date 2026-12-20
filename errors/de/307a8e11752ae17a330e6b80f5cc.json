@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "307a8e11752ae17a330e6b80f5cc",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/ifsg",
+ "act_title": "Gesetz zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen",
+ "provision": "bund/gesetze/ifsg#par:22a",
+ "quoted_words": "er eindeutigen Zertifikatkennung gemäß Nummer 1 Buchstabe a, b und k, Nummer 2 Buchstabe a, b und l und Nummer 3 Buchstabe a, b und i des Anhangs zur Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennun",
+ "reason": "cites Verordnung (EU) 2021/953, which is expired since 2023-06-30",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00eyk7y42",
+ "proof_ids": []
+}

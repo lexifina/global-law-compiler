@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "be26282af58046af94fa6ba1e467",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-07-30-598772",
+ "act_title": "Arrêté du 30 juillet 2026 autorisant au titre de l'année 2027 l'ouverture d'un examen professionnel pour l'avancement au grade d'ingénieur d'études hors classe du ministère chargé de l'agriculture",
+ "provision": "textes/arrete/2026/arrete-2026-07-30-598772#art:3",
+ "quoted_words": "La liste des résultats d'admission sera publiée à partir du lundi 3 décembre 2026 sur le site https://recrutement.agriculture.gouv.fr/nos-concours/, rubrique « résultats ».",
+ "reason": "'lundi 3 décembre 2026': 2026-12-03 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kv79g5f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ad320457652df652",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

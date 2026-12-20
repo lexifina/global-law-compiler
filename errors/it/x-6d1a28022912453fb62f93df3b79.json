@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6d1a28022912453fb62f93df3b79",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2003/238",
+ "act_title": "Disposizioni concernenti le procedure di omologazione dei filoveicoli per il trasporto di persone.",
+ "provision": "normativa/decreto/2003/238#pre~2",
+ "quoted_words": "70/156/CE",
+ "reason": "70/156: 75/75 European mentions use EEC, consistent with 1970 numbering. Held title: Council Directive 70/156/EEC of 6 February 1970 on the approximation of t. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7gxb36",
+ "proof_ids": []
+}

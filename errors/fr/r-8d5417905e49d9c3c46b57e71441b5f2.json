@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8d5417905e49d9c3c46b57e71441b5f2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/30241_PLU_20260219",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Chaptes",
+ "provision": "acts/reglement/2026/30241_PLU_20260219#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_30241/ddbc093adfa9f5c40f7e73122f4eee98/30241_reglement_20260219.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1mty23",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23d5e41330e81c7f04e42948f68b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2016/38296",
+ "act_title": "Beleidsregel ontheffing gerelateerde voertuigdocumenten 2016",
+ "provision": "zbo/2016/38296#art:25",
+ "quoted_words": "c. koppeling volgens ECE reglement R55 of richtlijn 94/20/EG;",
+ "reason": "cites richtlijn 94/20/EG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0038343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw53a6c",
+ "proof_ids": []
+}

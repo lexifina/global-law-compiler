@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b7fc1bbc6278d5c655033fb61a10",
+ "country": "ni",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-de-comercio-de-nicaragua",
+ "act_title": "CÓDIGO DE COMERCIO DE NICARAGUA",
+ "provision": "codigos/codigo-de-comercio-de-nicaragua#art:124",
+ "quoted_words": "DENOMINACIÓN.- No sólo la ley interior del país (Ley de Marcas de 21 de Noviembre de 1907), sino también la internacional del Convenio Marcado de de 4 de Septiembre de 1934 (Art. 14), protegen el derecho a la denominación de una sociedad.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01n4rec08",
+ "proof_ids": []
+}

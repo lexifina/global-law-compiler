@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa92dcf0f42514f319c5bb5a6423",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/778",
+ "act_title": "DECRETO Nº 778/2020",
+ "provision": "acts/decreto/2020/778#art:3",
+ "quoted_words": "Art. 3º Este Decreto entra em vigor na data de sua publicação, retroagindo seus efeitos a 31 de novembro de 2020.",
+ "reason": "'31 de novembro de 2020': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e72c93bb-8ade-4c7d-8dda-8b0e50e1b7ac/resource/969c11b8-44b5-442c-8aaf-c6b4ba696416/download/cigadados_publicacoes_2020_11_04.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007xwq379",
+ "proof_ids": []
+}

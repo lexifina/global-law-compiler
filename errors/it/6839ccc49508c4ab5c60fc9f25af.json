@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6839ccc49508c4ab5c60fc9f25af",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1956/176",
+ "act_title": "Inclusione dell'abitato di Perugia fra fra quelli da consolidare parzialmente a cura e spese dello Stato.",
+ "provision": "normativa/dpr/1956/176#pre",
+ "quoted_words": "Inclusione dell'abitato di Perugia fra fra quelli da consolidare parzialmente a cura e spese dello Stato.",
+ "reason": "'fra fra': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgv8v41",
+ "proof_ids": []
+}

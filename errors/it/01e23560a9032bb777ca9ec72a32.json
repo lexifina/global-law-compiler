@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01e23560a9032bb777ca9ec72a32",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1959/1108",
+ "act_title": "Proroga e modificazioni al regime daziario di alcuni prodotti.",
+ "provision": "normativa/dpr/1959/1108#art:1",
+ "quoted_words": "isura del 3% sul valore, sotto l'osservanza delle norme e condizioni da stabilirsi dal Ministro per le finanze, per gli sbozzi in rotoli per lamiere, di di acciaio, non placcati, di larghezza inferiore a metri 1,50 (voce della tariffa italiana 73.08-a-1), nei limiti di un contingente di tonnellate 3",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckfhgc5",
+ "proof_ids": []
+}

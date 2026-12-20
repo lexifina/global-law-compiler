@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "28f5854d858e3f7f84efa3088499",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/12/arrete-2023-12-15-621653",
+ "act_title": "Arrêté du 15 décembre 2023 portant modification de l'arrêté du 20 avril 2023 portant ouverture des épreuves de vérification des connaissances mentionnées à l'article L. 4111-2-I du code de la santé publique",
+ "provision": "2023/12/arrete-2023-12-15-621653#art:1",
+ "quoted_words": "4° Au deuxième alinéa, les mots : « le vendredi 22 décembre 2023 » sont remplacés par les mots : « le mercredi 12 février 2024 ».",
+ "reason": "'mercredi 12 février 2024': 2024-02-12 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mnwcgd7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e9e2e48ca52b047f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

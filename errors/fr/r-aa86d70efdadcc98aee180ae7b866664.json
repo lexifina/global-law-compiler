@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aa86d70efdadcc98aee180ae7b866664",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/44129_PLU_20251112",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pontchâteau",
+ "provision": "acts/reglement/2025/44129_PLU_20251112#sec:3~5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44129/a196d9a5feb39682ba83ab9cf4808731/44129_reglement_20251112.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0w1y21",
+ "proof_ids": []
+}

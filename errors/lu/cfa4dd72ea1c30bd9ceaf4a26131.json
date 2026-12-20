@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cfa4dd72ea1c30bd9ceaf4a26131",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2003/2003-03-17-n5",
+ "act_title": "Règlement grand-ducal du 17 mars 2003 établissant des mesures de lutte contre la peste porcine classique.",
+ "provision": "acts/rgd/2003/2003-03-17-n5#art:21",
+ "quoted_words": "Des experts de la Commission peuvent, dans la mesure où cela est nécessaire à l'application uniforme de la directive 2001/89/CE du Conseil, procéder à des contrôles sur place en collaboration avec les autorités compétentes. L'autorité compétente apporte toute l'aide nécessaire aux experts pour l'acc",
+ "reason": "cites directive 2001/89/CE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429, 32020R0687)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2003/03/17/n5/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxtg63c",
+ "proof_ids": []
+}

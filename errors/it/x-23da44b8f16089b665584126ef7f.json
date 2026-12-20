@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:23da44b8f16089b665584126ef7f",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2014/181",
+ "act_title": "Regolamento recante il Capitolato generale d'oneri per le forniture di beni e le prestazioni dei servizi occorrenti per il funzionamento del Corpo della Guardia di finanza. (14G00194)",
+ "provision": "normativa/decreto/2014/181#art:1",
+ "quoted_words": "decreto legislativo 5 marzo 2005, n. 82",
+ "reason": "2005-03-05; 575/576 act-date pairs for this number give 2005-03-07. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chgj92f",
+ "proof_ids": []
+}

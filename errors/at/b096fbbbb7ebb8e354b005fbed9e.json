@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b096fbbbb7ebb8e354b005fbed9e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:2",
+ "quoted_words": "- 10. der Durchführungsverordnung (EU) 2015/2065 zur Festlegung der Form der Mitteilung der Ausbildungs- und Zertifizierungsprogramme der Mitgliedstaaten gemäß der Verordnung (EU) Nr. 517/2014, ABl. Nr. L 301 vom 18.11.2015 S. 14 und",
+ "reason": "cites Durchführungsverordnung (EU) 2015/2065, which is repealed since 2025-09-24 (replaced by CELEX 32025R1907)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmt932",
+ "proof_ids": []
+}

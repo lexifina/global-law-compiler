@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e96898e5fbabde16b0e096eb26b",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2010/sv102-19965",
+ "act_title": "Правилник за техничките карактеристики на тахографот и начинот на употреба,вградување,поправање,проверка и контрола на тахографот(*)",
+ "provision": "pravilnik/2010/sv102-19965#art:20",
+ "quoted_words": "(б) датум и место на започнувањето и датум и место на завршувањето на на употребата на листот;",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=19965",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0j3wd1",
+ "proof_ids": []
+}

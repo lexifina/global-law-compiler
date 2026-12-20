@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4f8e89d46bd56bd9744fcc21d8b",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/aweg-2010",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/aweg-2010#par:11",
+ "quoted_words": "ndung von Fütterungsarzneimitteln in der Gemeinschaft, ABl. Nr. L 92 vom 7. 04. 1990, sofern der Sendung eine Bescheinigung im Sinne des Anhang B der Richtlinie 90/167/EWG beigeschlossen ist.\n\n(2) Die Ausnahme gemäß Abs. 1 Z 6 gilt nicht für in einem anderen Staat erworbene Arzneispezialitäten oder",
+ "reason": "cites Richtlinie 90/167/EWG, which is repealed since 2022-01-27 (replaced by CELEX 32019R0004)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gc3g6e",
+ "proof_ids": []
+}

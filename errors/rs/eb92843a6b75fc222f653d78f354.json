@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "eb92843a6b75fc222f653d78f354",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/2012/10-12",
+ "act_title": "Правилник о условима за израду галенских лекова",
+ "provision": "pravilnik/2012/10-12#art:15",
+ "quoted_words": "2) број серије галенског лека;",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/8167ca93-85e8-4e95-9730-65af42fea1d5",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020n4w5e4",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_58bbe9d2e6abdb7c",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

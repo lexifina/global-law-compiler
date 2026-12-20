@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1bf4a95cd79e5e99696273648c28",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- a) entgegen Art. 3 Abs. 4 der Verordnung (EU) Nr. 517/2014 Tätigkeiten im Sinne des Art. 10 Abs. 1 dieser Verordnung (Installation, Wartung, Instandhaltung, Reparatur, Stilllegung, Dichtheitskontrollen) durchführt, ohne das erforderliche Personalzertifikat im Sinne des § 3 Abs. 1 zu besitzen,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

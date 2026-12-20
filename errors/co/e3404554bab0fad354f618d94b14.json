@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "e3404554bab0fad354f618d94b14",
+ "country": "co",
+ "kind": "Contradictions",
+ "act": "co/ley/1994/152",
+ "act_title": "Art 10 fixes \"un período de ocho años\" (mirroring Const. art 340, \"Su período será de ocho años\"). It also orders that for an",
+ "provision": "ley/1994/152#art:10",
+ "quoted_words": "CALIDADES Y PERIODOS. Para efectos de la designación de los integrantes del Consejo Nacional de Planeación, se tendrán en cuenta, entre otros, los siguientes criterios:\nEl estar o haber estado vinculado a las actividades del respectivo sector o territorio y poseer conocimientos técnicos o experiencia en los asuntos del sector o región que se trate.\nLos integrantes del Consejo Nacional de Planeación serán designados para un período de ocho años y la mitad de sus miembros será renovado cada cuatro años. En el evento en que el número de integrantes del Consejo sea impar, el número de integrantes que será renovado será el equivalente al que resulte de aproximar el cociente al número entero siguiente.\nPARÁGRAFO. Para efectos de dar cumplimiento a lo anterior, la renovación de la mitad de los miembros designados para conformar el primer Consejo Nacional de Planeación a partir de la vigencia de la presente Ley se realizará a los cuatro años de haber sido designados, conforme a la determinación que tome el Gobierno Nacional.",
+ "reason": "Art 10 fixes \"un período de ocho años\" (mirroring Const. art 340, \"Su período será de ocho años\"). It also orders that for an odd membership each four-year renewal covers \"el cociente\" rounded \"al número entero siguiente\". With 2k+1 members, two consecutive renewals of k+1 seats each total 2k+2, so at least one seat designated for eight years must be renewed after four. Neither the parágrafo (limited to the first Council) nor art 340's delegation of only the \"forma\" of partial renewal reconciles the rounding rule with the eight-year term.",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0152_1994.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00d0bymdd",
+ "proof_ids": [
+  "pf-766f1ebceb57"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e3b8441a49be947eb9a0436d20ac054b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/49092_PLU_20260702",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chemillé-en-Anjou",
+ "provision": "acts/reglement/2026/49092_PLU_20260702#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_49092/585a626f9b06e0c17a593d14ba2f1112/49092_reglement_20260702.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jws1pdb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b82705f3554fc9a737e9471d53b4ed6c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/58102_PLU_20231109",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Donzy",
+ "provision": "acts/reglement/2023/58102_PLU_20231109#chap:iii",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_58102/ba2b7570ad0aa802cfb4d972226bea60/58102_reglement_20231109.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mxy8f7",
+ "proof_ids": []
+}

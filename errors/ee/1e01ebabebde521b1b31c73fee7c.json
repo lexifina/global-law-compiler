@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e01ebabebde521b1b31c73fee7c",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:7",
+ "quoted_words": "1) toimetamist ühendusevälisest riigist Euroopa Liidu territooriumile vabasse ringlusse lubamiseks EÜ Nõukogu määruse 2913/92/EMÜ artikli 79 tähenduses;",
+ "reason": "cites määruse 2913/92/EMÜ, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsgzd1",
+ "proof_ids": []
+}

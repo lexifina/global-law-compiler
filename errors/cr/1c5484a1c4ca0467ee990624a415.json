@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1c5484a1c4ca0467ee990624a415",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "reglamentos/instituto-costarricense-de-acueductos-y-alcantaril/2017/norma-tecnica-para-diseno-y-construccion-de-sistemas-de-abas",
+ "act_title": "Reglamento (2017-06-21)",
+ "provision": "reglamentos/instituto-costarricense-de-acueductos-y-alcantaril/2017/norma-tecnica-para-diseno-y-construccion-de-sistemas-de-abas#art:11/ann",
+ "quoted_words": "Todas las válvulas deben tener impresa la marca de fábrica, troquelada en el cuerdo de la válvula o de de la forma que indique la norma técnica de fabricación. Cada válvula debe permitir su integración con la tubería en donde debe ser instalada.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=84828&param2=109583&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00djsc8ee",
+ "proof_ids": []
+}

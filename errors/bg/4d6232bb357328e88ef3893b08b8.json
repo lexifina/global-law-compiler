@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d6232bb357328e88ef3893b08b8",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2005/dv082-938",
+ "act_title": "Наредба № 20 от 17 юни 2005 г. относно правилата за безопасност и стандартите за пътническите кораби",
+ "provision": "naredba/2005/dv082-938#text-text",
+ "quoted_words": "б) двигателите с вътрешно горене, използвани за други цели освен за главно задвижване, като общата им изходяща мощност е не по-малко от от 375 kW; или",
+ "reason": "'от от': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=938",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005h2a009",
+ "proof_ids": []
+}

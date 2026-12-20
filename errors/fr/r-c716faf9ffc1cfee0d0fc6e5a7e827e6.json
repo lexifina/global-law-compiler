@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c716faf9ffc1cfee0d0fc6e5a7e827e6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/77063_PLU_20250630",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Celle-sur-Morin",
+ "provision": "acts/reglement/2025/77063_PLU_20250630#art:l",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77063/0e9748b918baf0dd9d28824e10ddf8fd/77063_reglement_20250630.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy8ev29",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1aababec8ed3ae977b7174360d71e15f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/33077_PLU_20261207",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cabanac-et-Villagrains",
+ "provision": "acts/reglement/2026/33077_PLU_20261207#sec:d",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33077/43e7131cf74002044e605e1f25209425/33077_reglement_20261207.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvw9f99",
+ "proof_ids": []
+}

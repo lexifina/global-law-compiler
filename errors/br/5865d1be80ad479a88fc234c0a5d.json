@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5865d1be80ad479a88fc234c0a5d",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2015/1.879",
+ "act_title": "LEI Nº. 1.879, DE 09 DE JULHO DE 2015.",
+ "provision": "acts/lei/2015/1.879#art:9",
+ "quoted_words": "“Art. 9º O tributo elencado no artigo anterior poderá ser parcelado em até 06 (sete) vezes, com os vencimentos para 31 de Julho de 2015; 31 de agosto de 2015; 30 de Setembro de 2015; 30 de Outubro de 2015; 30 de Novembro de 2015; e 30 de Dezembro de 2015.” (NR)",
+ "reason": "'06 (sete)': the words say 7, the figures 6",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f412b302-0906-4576-a026-49a7d3b19b86/resource/9168174d-b858-40ce-b928-db13c1efc241/download/cigadados_publicacoes_2015_07_10.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007ftaf99",
+ "proof_ids": []
+}

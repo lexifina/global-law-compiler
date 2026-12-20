@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "879865c40ccbee88ba0bcb5d20fd",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2002/227",
+ "act_title": "Lov om tjenester i informationssamfundet, herunder visse aspekter af elektronisk handel",
+ "provision": "lov/2002/227#par:5",
+ "quoted_words": "2) Udstedelse af elektroniske penge af institutter, for hvilke medlemsstaterne har anvendt en af undtagelserne i artikel 8, stk. 1, i Europa-Parlamentets og Rådets direktiv 2000/46/EF om adgang til at optage og udøve virksomhed som udsteder af elektroniske penge og tilsyn med en sådan virksomhed.",
+ "reason": "cites direktiv 2000/46/EF, which is repealed since 2009-10-30 (replaced by CELEX 32009L0110)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2002/227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fcpqzf1",
+ "proof_ids": []
+}

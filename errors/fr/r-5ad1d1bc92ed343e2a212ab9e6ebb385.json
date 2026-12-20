@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5ad1d1bc92ed343e2a212ab9e6ebb385",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/60374_PLU_20211206",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Maignelay-Montigny",
+ "provision": "acts/reglement/2021/60374_PLU_20211206#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60374/bb81ff0ec355d032f063222a7e426043/60374_reglement_20211206.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz4kv51",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ef939b3fb07bb545130b5090378",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-11895",
+ "act_title": "Real Decreto 1334/2012, de 21 de septiembre, sobre las formalidades informativas exigibles a los buques mercantes que lleguen a los puertos españoles o que salgan de éstos.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-11895#art:4",
+ "quoted_words": "4. Sin perjuicio de las disposiciones específicas en materia de control aduanero y fronterizo establecidas en el Reglamento (CEE) n.º 2913/92, del Consejo de 12 de octubre, por el que se aprueba el Código Aduanero Comunitario y en el Reglamento (CE) 562/2006 del Parlamento Europeo y del Consejo, de",
+ "reason": "cites Reglamento (CEE) n.º 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11895",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs8eh33",
+ "proof_ids": []
+}

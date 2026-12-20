@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a64710807ad1aa0a58f9d121f639",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:196",
+ "quoted_words": "mission, les données fournies par les pièces ou documents qui peuvent être utilisés pour la confection des listes, sera punie d'une amende de 26 à 200 francs et d'un emprisonnement de huit à quinze jours. Si le délit a été commis dans le but de procurer à un citoyen l'électorat, l'emprisonnement ser",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnf02",
+ "proof_ids": []
+}

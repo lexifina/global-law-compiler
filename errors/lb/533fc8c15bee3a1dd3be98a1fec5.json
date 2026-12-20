@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "533fc8c15bee3a1dd3be98a1fec5",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2009/03/1500",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة رئاسة مجلس الوزراء - ديوان المحاسبة لعام 2009 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2009/03/1500#art:1",
+ "quoted_words": "وان المحاسبة الوظيفة 132 - الشؤون القضائية البند 13 - المخصصات والرواتب والاجور وملحقاتها الفقرة 1 - مخصصات ورواتب النبذة 2 - رواتب الموظفين الدائمين (000 917 14/ ل ل البند 13 - المخصصات والرواتب والاجور وملحقاتها الفقرة 3 - تعويضات النبذة 2 - تعويضات عن اعمال اضافية /000 947 3/ ل ل البند 13 - المخص",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=222464&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h32mw96",
+ "proof_ids": []
+}

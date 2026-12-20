@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "66a6d680414c9b2f9eff77cc5cf1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/06/arrete-2011-05-30-145823",
+ "act_title": "Arrêté du 30 mai 2011 autorisant au titre de l'année 2011 l'ouverture de concours pour le recrutement de directeurs de recherche de 2e classe à l'Institut national de la recherche agronomique",
+ "provision": "2011/06/arrete-2011-05-30-145823#text",
+ "quoted_words": "Les dossiers de candidature pourront être retirés ou téléchargés, du jeudi 30 juin 2011 au jeudi 1er septembre 2001, avant 17 heures, auprès du service recrutement et mobilité de l'Institut national de la recherche agronomique (INRA), 147, rue de l'Université, 75338 Paris Cedex 07, ou sur le site in",
+ "reason": "'jeudi 1er septembre 2001': 2001-09-01 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m66yebf",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_13ee965f8edbafaf",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4139cb77cb46e8265bc54a4c5f9a",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/2020/20-034-decret-n-21-i-o-s-pr",
+ "act_title": "DECRET N° 21-i)O., S!PR",
+ "provision": "lois/2020/20-034-decret-n-21-i-o-s-pr#art:26",
+ "quoted_words": "sanctionnées par un diplôme d'enseignement général ou professionnel (BTS,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://justice.gouv.km/wp-content/uploads/2025/03/decret-n-21-005pr-portant-promulgation-de-la-loi-n-20-034au-du-29-decembre-2020-portant-revision-de-la-loi-n-94-035af-relative-a-lorientation-et-a-leducation.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ejhxtfe",
+ "proof_ids": []
+}

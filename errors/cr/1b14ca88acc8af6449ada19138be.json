@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b14ca88acc8af6449ada19138be",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1971/4922",
+ "act_title": "Reforma Ley Orgánica del Consejo Nacional de Producción",
+ "provision": "leyes/1971/4922#art:1",
+ "quoted_words": "a los señalados en el artículo 443 del Código Fiscal como productos estancados, serán recaudados por el Banco Central de Costa Rica, el cual separará para para el Gobierno de la República, el monto correspondiente a los impuestos de consumo que de las ventas efectuadas resultaren, calculándose éstos",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=37980&param2=40042&param3=1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8tvab8",
+ "proof_ids": []
+}

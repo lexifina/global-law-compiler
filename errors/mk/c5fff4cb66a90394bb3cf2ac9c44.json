@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5fff4cb66a90394bb3cf2ac9c44",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2024/sv064-66376",
+ "act_title": "Закон за проспекти и обврски за транспарентност за издавачите на хартии од вредност",
+ "provision": "zakon/2024/sv064-66376#art:7",
+ "quoted_words": "(2) По исклучок на ставот (1) на овој член преносливите хартии од вредност издадени за монетарни цели согласно со членот 1 став (3) од од овој закон, се регистрираат во Народната банка на Република Северна Македонија.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=66376",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k3eerd0",
+ "proof_ids": []
+}

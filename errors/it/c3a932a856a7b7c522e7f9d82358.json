@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3a932a856a7b7c522e7f9d82358",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2000/267",
+ "act_title": "Testo unico delle leggi sull'ordinamento degli enti locali.",
+ "provision": "normativa/decreto-legislativo/2000/267#art:204",
+ "quoted_words": "deve essere rispettata la misura massima del tasso di interesse applicabile ai mutui, determinato periodicamente dal dal Ministro dell'economia e delle finanze con proprio decreto.(83)",
+ "reason": "'dal dal': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ccgwe6d",
+ "proof_ids": []
+}

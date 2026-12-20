@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6ee2025a6120bd2489f9593374ac",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2007/arrete-2007-06-26-056704",
+ "act_title": "Arrêté du 26 juin 2007 relatif à la mise en place de la juridiction disciplinaire compétente à l'égard des personnels enseignants et hospitaliers des centres de soins, d'enseignement et de recherche dentaires des centres hospitaliers et universitaires",
+ "provision": "textes/arrete/2007/arrete-2007-06-26-056704#art:8",
+ "quoted_words": "La date du scrutin est fixée au lundi 25 octobre 2007.",
+ "reason": "'lundi 25 octobre 2007': 2007-10-25 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjam2e1",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9b5aaa41aba9e38c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

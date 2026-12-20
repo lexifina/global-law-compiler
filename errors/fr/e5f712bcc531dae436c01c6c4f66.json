@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e5f712bcc531dae436c01c6c4f66",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1997/01/arrete-1996-12-20-197906",
+ "act_title": "Arrêté du 20 décembre 1996 portant ouverture d'un examen professionnel permettant l'intégration dans le cadre d'emplois des contrôleurs territoriaux de travaux",
+ "provision": "1997/01/arrete-1996-12-20-197906#text",
+ "quoted_words": "La date limite de dépôt des dossiers de candidature est fixée au mercredi 21 mars 1997. Ils devront être postés ou déposés au plus tard à cette date (le cachet de la poste faisant foi).",
+ "reason": "'mercredi 21 mars 1997': 1997-03-21 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtd2ebc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_8062c26601b56d3a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

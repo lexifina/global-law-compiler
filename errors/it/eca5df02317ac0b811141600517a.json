@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eca5df02317ac0b811141600517a",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1956/320",
+ "act_title": "Norme per la prevenzione degli infortuni e l'igiene del lavoro in sotterraneo.",
+ "provision": "normativa/dpr/1956/320#art:27",
+ "quoted_words": "Devono essere adottate misure contro il pericolo di di urti delle persone contro ostacoli.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c9fve39",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92d92803abae4335ffab66903be0",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-21",
+ "quoted_words": "2. Binnen vier weken na de kennisgeving, bedoeld in het eerste lid, kan een belanghebbende als bedoeld in artikel 49, derde lid, van verordening (EU) nr. 1151/2012 bedenkingen tegen de aanvraag of het verzoek kenbaar maken bij de minister.",
+ "reason": "cites verordening (EU) nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8we03",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba4728906d3785a48a6ab30892e1",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2003/BOE-A-2003-8223",
+ "act_title": "Orden APA/943/2003, de 16 de abril, por la que se desarrollan y concretan determinados aspectos del Reglamento (CE) 2182/2002 de la Comisión, en relación con las acciones de reconversión financiadas por el Fondo Comunitario del tabaco.",
+ "provision": "estatal/orden/2003/BOE-A-2003-8223#art:1-2",
+ "quoted_words": "ual al 120% del importe del anticipo. No obstante, las instituciones públicas podrán estar exentas de esta obligación. A efectos de la aplicación del Reglamento (CEE) 2220/85, la obligación consistirá en ejecutar el proyecto en el plazo fijado en el apartado 1.",
+ "reason": "cites Reglamento (CEE) 2220/85, which is repealed since 2012-04-18 (replaced by CELEX 31993R3403, 32012R0282)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8223",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqcw8b2",
+ "proof_ids": []
+}

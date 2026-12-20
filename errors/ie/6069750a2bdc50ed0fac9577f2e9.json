@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6069750a2bdc50ed0fac9577f2e9",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1996/10-waste-management-act-1996",
+ "act_title": "Waste Management Act 1996",
+ "provision": "acts/1996/10-waste-management-act-1996#sec:2",
+ "quoted_words": "Commission Directive 93/86/EEC of 4 October, 1993 adapting to technical progress Council Directive 91/157/EEC on batteries and accumulators containing certain dangerous substances",
+ "reason": "cites Directive 93/86/EEC, which is repealed since 2008-09-25",
+ "official_url": "https://www.irishstatutebook.ie/eli/1996/act/10/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vteea5a",
+ "proof_ids": []
+}

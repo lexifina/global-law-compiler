@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e36dfe87df7823999eb76488f223",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2006/5",
+ "act_title": "Disciplina delle funzioni amministrative in materia di demanio marittimo e di zone di mare territoriale.",
+ "provision": "acts/legge-regionale/2006/5#art:5",
+ "quoted_words": "3. E' fatto obbligo ai comuni di inviare alla Regione copia (dei modelli previsti dal Sistema informativo del demanio marittimo, anche su supporto magnetico, nonche' copia degli atti concessori, atti suppletivi, autorizzazioni e nulla-osta con relativi elaborati tecnici di volta in volta che questi",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2006/06/24/006R0281/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqb0q41",
+ "proof_ids": []
+}

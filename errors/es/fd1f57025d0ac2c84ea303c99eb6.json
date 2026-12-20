@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd1f57025d0ac2c84ea303c99eb6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-2907",
+ "act_title": "Real Decreto 117/2001, de 9 de febrero, por el que se establece la normativa básica de fomento de las inversiones para la mejora de las condiciones de transformación y comercialización de los productos agrarios, silvícolas y de la alimentación.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-2907#art:10",
+ "quoted_words": "ad con el presente Real Decreto, se deberá indicar la aportación financiera de cada Administración pública. Asimismo se cumplirá con lo dispuesto por Reglamento (CE) 1159/2000, sobre las actividades de publicidad que deberán llevar a cabo los Estados miembros en relación con las intervenciones de lo",
+ "reason": "cites Reglamento (CE) 1159/2000, which is repealed since 2007-01-15 (replaced by CELEX 32006R1828)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2907",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpz4b4e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c4bb14ed5add8c9be8fd50fd63490207",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-s-34-1-r-2-d2691a1d",
+ "act_title": "Regulation respecting petroleum exploration, production and storage on land",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-s-34-1-r-2-d2691a1d#text",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahh1609",
+ "proof_ids": []
+}

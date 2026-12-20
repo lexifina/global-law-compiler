@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "29ae683ae33a8133b0259b644e5f",
+ "country": "unts",
+ "kind": "Numbers and dates",
+ "act": "unts-i-46206",
+ "act_title": "",
+ "provision": "unts-i-46206#text",
+ "quoted_words": "FAIT à Ankara le lundi 30 mars 2008 en deux exemplaires originaux, chacun en",
+ "reason": "'lundi 30 mars 2008': 2008-03-30 is not a lundi",
+ "official_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202598/v2598.pdf#page=152",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4288a688fae3a269",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:01bce5bc891ea26ef4b475298352019b",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/law-jud",
+ "act_title": "",
+ "provision": "code/law-jud#sec:44",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026dghga3",
+ "proof_ids": []
+}

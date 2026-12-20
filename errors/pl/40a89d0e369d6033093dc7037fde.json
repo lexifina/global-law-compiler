@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "40a89d0e369d6033093dc7037fde",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2023/3214",
+ "act_title": "Uchwała nr LXXX/1091/23 Rady Miejskiej w Zawierciu z dnia 29 marca 2023 r. w sprawie miejscowego planu zagospodarowania przestrzennego miasta Zawiercie dla obszarów położonych w rejonie ulic: Inwestycyjnej, Zagłębiowskiej, Kromołowskiej",
+ "provision": "acts/uchwala/2023/3214#par:7",
+ "quoted_words": "7. Na całym obszarze planu ustala się zakaz lokalizacji obiektów tymczasowych, z wyjątkiem obiektów",
+ "reason": "two subdivisions of one list are designated (7)",
+ "official_url": "https://dzienniki.slask.eu/GetActPdf.ashx?year=2023&book=0&position=3214",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01xfxaybb",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_9f9b42e31ea469f6",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

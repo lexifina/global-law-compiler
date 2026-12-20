@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8df725999194d37d9b500a19518",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/344",
+ "act_title": "Landbouwkwaliteitsbesluit 2007",
+ "provision": "amvb/2007/344#art:14",
+ "quoted_words": "2. De Stichting KCB is de bevoegde autoriteit voor de officiële controles, bedoeld in artikel 36, derde lid, van verordening (EU) 1151/2012 ten aanzien van producten die op grond van het eerste lid onder haar bevoegdheid vallen.",
+ "reason": "cites verordening (EU) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022535",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxnn3a",
+ "proof_ids": []
+}

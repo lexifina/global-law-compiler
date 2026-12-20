@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:9423dc35b1ae0a67430e2b73b657",
+ "country": "de",
+ "kind": "Wrong references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#ann:xxvi",
+ "quoted_words": "98/69/EWG",
+ "reason": "98/69: 5/5 European mentions use EC, consistent with 1998 numbering. Held title: DIRECTIVE 98/69/EC OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c6p70",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "435df16751b6b101ae74f5e33f2c",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2009/BOE-A-2009-20384",
+ "act_title": "Orden EHA/3408/2009, de 17 de diciembre, por la que se crean sedes electrónicas en el Ministerio de Economía y Hacienda.",
+ "provision": "estatal/orden/2009/BOE-A-2009-20384#art:3",
+ "quoted_words": "normas reguladoras de la organización ministerial, sin perjuicio del acceso a través de los registros regulados en el artículo 38 de la Ley 30/1992, de de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común\n\n3.º Para la atención telefónica,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrgtmef",
+ "proof_ids": []
+}

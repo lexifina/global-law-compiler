@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38e2c86cc79410be614a4b44919d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/60367",
+ "act_title": "DECRETO Nº 60.367, DE 24 DE FEVEREIRO DE 2026.",
+ "provision": "acts/decreto/2026/60367#ann:único",
+ "quoted_words": "84 m, encerrando esta descrição. Todas as coordenadas aqui descritas estão georrefereciadas ao Sistema Geodésico Brasileiro, a partir da estação RBMC de de coordenadas E m e N m, localizada em, e encontram-se representadas no sistema UTM, referenciadas ao Meridiano Central -33, tendo como DATUM SIRG",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=87859&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008gnw3dc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f76f8ab9c5efd035740d5108db74",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1980/267",
+ "act_title": "A Lei n.º 21/80, de 26 de Julho, concedeu ao Governo autorização para rever o regime jurídico da eleição da Assembleia Regional dos Açores.",
+ "provision": "legislacao/decreto-lei/1980/267#art:54",
+ "quoted_words": "1 - O presidente da câmara municipal municipal entrega a cada presidente de assembleia ou secção de voto, até três dias antes do dia designado para as eleições, um caderno destinado às actas das operações eleitorais, com termo de abertura por ele assinado e com todas as folhas por ele rubricadas, be",
+ "reason": "'municipal municipal': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ygawbf2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5567bb113d670b8c01dcbc355cc6",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:47",
+ "quoted_words": "die Anlage XVI bezieht, müssen hinsichtlich der Emission verunreinigender Stoffe (feste Bestandteile – Dieselrauch) im Abgas der Anlage XVI oder der Richtlinie 72/306/EWG entsprechen.\n(3)\nPersonenkraftwagen sowie Wohnmobile mit Fremd- oder Selbstzündungsmotoren, die den Vorschriften\n1. der Anlage X",
+ "reason": "cites Richtlinie 72/306/EWG, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8ta8",
+ "proof_ids": []
+}

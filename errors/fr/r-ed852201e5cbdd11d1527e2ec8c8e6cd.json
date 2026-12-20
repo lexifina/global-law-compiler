@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ed852201e5cbdd11d1527e2ec8c8e6cd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-consommation",
+ "act_title": "Code de la consommation",
+ "provision": "codes/code-de-la-consommation#art:l351-3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mzzv343",
+ "proof_ids": []
+}

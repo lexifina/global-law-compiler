@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9003a0d048f68a67648e166f7a37f8a5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/95450_PLU_20250626",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Neuville-sur-Oise",
+ "provision": "acts/reglement/2025/95450_PLU_20250626#title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95450/5e172d1d6874ec13aff2db4ae949aadb/95450_reglement_20250626.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vgnke0",
+ "proof_ids": []
+}

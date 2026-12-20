@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e22976bb25703fcc095d5ff9dfb5",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:17",
+ "quoted_words": "(b) “quarantine facility” has the meaning given in Article 2(1) of Commission Decision 2008/946/EC on quarantine.",
+ "reason": "cites Decision 2008/946/EC, which is expired since 2022-07-01",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5tb00",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:c08cc7f686b5ceeba6096e602e39104a",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/carrillo/2023/reglamento-para-el-uso-de-carnet-institucional",
+ "act_title": "Reglamento municipal (2023-05-26)",
+ "provision": "municipal/carrillo/2023/reglamento-para-el-uso-de-carnet-institucional#art:1",
+ "quoted_words": "viernes 26 de mayo del 2024",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=101805&param2=140598&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00d41dnc4",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_3b9881efc6d59eff",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

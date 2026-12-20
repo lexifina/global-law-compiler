@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c6be563bf5650de6550586885a1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2020/law-2020-regolamento-di-contabilita-79c4a500",
+ "act_title": "Regolamento di contabilità",
+ "provision": "acts/regolamento/2020/law-2020-regolamento-di-contabilita-79c4a500#art:59",
+ "quoted_words": "la cui utilità si esaurisce al momento dell’utilizzo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.rumo.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-di-contabilita",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bzdv285",
+ "proof_ids": []
+}

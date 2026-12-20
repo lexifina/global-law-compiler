@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a04b41174dc93521159148356691",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-12-15-664838",
+ "act_title": "Arrêté du 15 décembre 2023 portant conditions d'application du droit de l'Union européenne en matière bancaire et financière à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna",
+ "provision": "textes/arrete/2023/arrete-2023-12-15-664838#art:1",
+ "quoted_words": "2° Les références au règlement (UE) n° 1031/2010 de la Commission du 12 novembre 2010 relatif au calendrier, à la gestion et aux autres aspects de la mise aux enchères des quotas d'émission de gaz à effet de serre conformément à la directive 2003/87/CE du Parlement européen et du Conseil établissant",
+ "reason": "cites règlement (UE) n° 1031/2010, which is repealed since 2023-12-20 (replaced by CELEX 32023R2830)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpgqh34",
+ "proof_ids": []
+}

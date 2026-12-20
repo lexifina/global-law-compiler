@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "954bb3744441d20433e78a213735",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-05-02-634452",
+ "act_title": "Arrêté du 2 mai 2003 relatif à la réception et à la réglementation technique des véhicules à moteur à deux ou trois roues et des quadricycles à moteur et de leurs systèmes et équipements.",
+ "provision": "textes/arrete/2003/arrete-2003-05-02-634452#art:15",
+ "quoted_words": "Pour chaque équipement non d'origine produit conformément au type homologué, un certificat de conformité, dont le modèle figure à l'annexe IV B de la directive 2002/24/CE modifiée par la directive 2013/60/UE modifiée par la directive 2005/30/ CE, est établi par le constructeur. Ce certificat n'est p",
+ "reason": "cites directive 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n84hfb4",
+ "proof_ids": []
+}

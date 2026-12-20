@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c1f0bf2d1e1b203894c2391658e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1949/631",
+ "act_title": "Approvazione del regolamento per la navigazione interna.",
+ "provision": "normativa/dpr/1949/631#art:14",
+ "quoted_words": "Gli stabilimenti e i depositi di sostanze infiammabili o esplosive di cui al terzo comma dell'art. 59 del Codice sono) costieri quando sono impiantati anche soltanto in parte entro i confini delle zone portuali della navigazione interna.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjkeyf1",
+ "proof_ids": []
+}

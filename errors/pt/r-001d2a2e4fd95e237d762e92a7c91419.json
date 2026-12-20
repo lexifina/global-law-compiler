@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:001d2a2e4fd95e237d762e92a7c91419",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1982/385",
+ "act_title": "Decreto-Lei n.º 385/82",
+ "provision": "legislacao/decreto-lei/1982/385#art:143",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/385-1982-375815",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yzmwn6f",
+ "proof_ids": []
+}
