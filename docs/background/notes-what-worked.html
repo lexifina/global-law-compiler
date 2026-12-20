@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legislation text to a canonical legal AST: what worked</title>
+<style>
+:root{--bg:#f9f9f9;--surf:#fff;--ink:#191919;--mut:#666;--line:#e3e3e0;--acc:#257de0;--acct:#eaf2fd;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0b0b;--surf:#191919;--ink:#efefef;--mut:#9c9c9c;--line:#333;--acc:#338ced;--acct:#16253a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 20px 60px}h1{font-size:22px;margin:0 0 4px;font-weight:600}
+h2{font-size:16px;margin:30px 0 10px;font-weight:600}.sub{color:var(--mut);font-size:13.5px;margin:0}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.flow{display:grid;grid-template-columns:1fr 26px 1fr 26px 1fr;align-items:stretch;margin-top:18px}
+.box{background:var(--surf);border:1.5px solid var(--acc);border-radius:10px;padding:10px 14px}.box.mid{background:var(--acct)}
+.box b{display:block;font-size:14px}.box span{color:var(--mut);font-size:12.5px}.arr{display:flex;align-items:center;justify-content:center;color:var(--mut)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.tile{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tl{color:var(--mut);font-size:12px}.tv{font-size:24px;font-weight:600;margin-top:2px}.ts{color:var(--mut);font-size:12px}
+ol{margin:0;padding-left:22px}ol>li{margin:0 0 14px}ol ul{margin:2px 0;padding-left:18px}ol ul li{margin:1px 0}ol li b.h{display:block}.ev{color:var(--mut);font-size:13px}
+.do{font-size:13px}.do::before{content:"So: ";font-weight:600;color:var(--acc)}
+ul.r{margin:0;padding-left:20px}ul.r li{margin:4px 0}
+@media (max-width:760px){.flow{grid-template-columns:1fr}.arr{transform:rotate(90deg);height:24px}.tiles{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><main>
+<h1>Legislation text to a canonical legal AST: what worked</h1>
+<p class="sub">15 Dec 2026. Our highest-value observations from building this step for US federal law (the whole US Code, and 40 CFR part 63 as a second format), with the measured evidence. Ranked by value.</p>
+
+<div class="flow">
+ <div class="box"><b>Legislation text</b><span>Immutable, in any published format. Here: USLM XML (US Code, release point 119-149), eCFR XML (40 CFR)</span></div>
+ <div class="arr">&#8594;</div>
+ <div class="box mid"><b>Adapters, then validators</b><span>One plain-code parser per format; validators prove nothing was lost or invented</span></div>
+ <div class="arr">&#8594;</div>
+ <div class="box"><b>Canonical legal AST</b><span>Same node shape whatever the format: id, kind, parent, span, sha256</span></div>
+</div>
+
+<div class="tiles">
+ <div class="tile"><div class="tl">Whole US Code to a tree</div><div class="tv">29.8 s</div><div class="ts">58 titles, 60,464 sections, 6.5 M nodes, 8 threads</div></div>
+ <div class="tile"><div class="tl">Reading needed for this step</div><div class="tv">none</div><div class="ts">plain code only</div></div>
+ <div class="tile"><div class="tl">Units with a permanent ID</div><div class="tv">768,427</div><div class="ts">indexed in 3.9 s</div></div>
+ <div class="tile"><div class="tl">Span mismatches on re-read</div><div class="tv">0</div><div class="ts">every span checked by sha256 against the official bytes</div></div>
+</div>
+
+<h2>Observations, highest value first</h2>
+<div class="card"><ol>
+<li><b class="h">Structure needs only plain code. Use the publisher's own structure and parse it with plain code.</b>
+<span class="ev">The whole Code (60,464 sections, 6.5 M nodes) takes 29.8 s. USLM already derives from Akoma Ntoso, so converting it would add nothing. Identifiers, offsets and raw reference targets come out of the same pass.</span><br>
+<span class="do">One deterministic adapter per published format.</span></li>
+
+<li><b class="h">Prove the adapter is lossless with a byte round trip and a count against the file.</b>
+<span class="ev">Every section written back from the tree equals the official bytes (titles 5 and 15, 3,865 sections), and the section count is checked against the file (0 missing of 1,163 and 2,702). The count check caught 678 sections the first adapter had silently dropped because they carried several identifiers.</span><br>
+<span class="do">"Parses without error" proves nothing. Write it back out and compare bytes.</span></li>
+
+<li><b class="h">The source is a registry row, and everything downstream points at it by span and hash.</b>
+<span class="ev">Each official file gets one row: release point, official address, sha256 and bytes, appended and never rewritten. Later layers cite (section, start, end, sha256) and never copy words. Results: 278 spans with 0 mismatches; 7 titles re-read byte-equal to the registry; lost spans 181 → 0 after re-anchoring.</span><br>
+<span class="do">Immutability is a test that re-reads the bytes, not a convention.</span></li>
+
+<li><b class="h">Broken references are the best validator an adapter has.</b>
+<span class="ev">Of 90,088 operative references across the Code, 1,527 point to a unit missing from the tree. Plain code explained most of them using the official editors' own notes:</span>
+<ul class="ev">
+<li>notes explaining how the cited law refers to other law: 411</li>
+<li>section ranges: 168</li>
+<li>numbered items running inside one paragraph: 153</li>
+<li>notes recording amendments to the cited section: 102</li>
+<li>a skipped level in the numbering: 58</li>
+<li>transferred sections: 44 of 44</li>
+<li>links cut short: 39</li>
+<li>tables of where former sections went: 23</li>
+<li>notes on former sections: 22</li>
+<li>a section number one character off: 18</li>
+</ul>
+<span class="ev">What is left is either a gap in the adapter or a real drafting fault.</span><br>
+<span class="do">Run the reference check right after the adapter, on the whole corpus. Each kind of explanation becomes its own pass, and the leftovers become findings for the stages after this one.</span></li>
+
+<li><b class="h">Structure hides inside the words.</b>
+<span class="ev">This covers numbered items "(1) … (2)" running inside one paragraph, a lead "(A)" in the opening words, and levels written as plain paragraphs (613 nodes in 13 sections). The running-items nodes alone explained 153 broken references. Four lead-designation nodes were added to title 15 without changing any existing node.</span><br>
+<span class="do">Add them as <i>inferred</i> nodes with new IDs only, and never alter an official node.</span></li>
+
+<li><b class="h">Official IDs are mostly right, but they still need a validator.</b>
+<span class="ev">The whole-Code ID test checks 6.5 M nodes in 13.8 s. Before the fix, 415 IDs sat outside their section and 182 were held twice; after it, both are 0. The causes were quoted units (an amendment quoting another section), units naming another section, and 7 sections enacted twice under one number.</span><br>
+<span class="do">Give such units IDs under the unit that contains them, keep the official ID as a field, and number a second copy of a section #2.</span></li>
+
+<li><b class="h">Don't trust the official links either.</b>
+<span class="ev">In the official files:</span>
+<ul class="ev">
+<li>341 links stop before an italic letter, and 276 of them land on a different section that does exist;</li>
+<li>22 range links are cut short;</li>
+<li>84 IDs skip a level, in 22 sections. Nine of those look like drafting defects (e.g. 42 U.S.C. 4332).</li>
+</ul>
+<span class="ev">After the fix, 0 of the 4,422 link targets in chapter 41 differ from what the words say.</span><br>
+<span class="do">Check each link target against the words it sits on.</span></li>
+
+<li><b class="h">When the ID scheme changes, downstream files go stale without any error.</b>
+<span class="ev">A renaming table plus a stale-ID finder found 152 ambiguous rows. 150 were settled by their spans and by the public law each note names; 2 are left.</span><br>
+<span class="do">Version the ID scheme, keep the old→new table, and settle ambiguous rows by hash, never by guessing.</span></li>
+
+<li><b class="h">Same shape whatever the format.</b>
+<span class="ev">The second format, eCFR XML for 40 CFR part 63, is a 157 MB file. Reading its bytes directly put it into the same node shape in 0.47 s (59,633 nodes). Six paragraph levels come from the paragraph labels ((a), (1), (i), (A), italic (1), italic (i)). A sister build on our law repos used one parser per source format for 2,375 law files from 186 countries: 204,583 sections, with 90 % of 406,738 cross-references resolved.</span><br>
+<span class="do">Fix the node shape first and write adapters to it. A new format means a new adapter, never a new shape.</span></li>
+
+<li><b class="h">Record what you don't read, and why.</b>
+<span class="ev">The title 5 appendix has 19 sections with no identifier, all repealed, omitted or transferred. They are marked "not read (decision)" rather than given invented IDs. The title 18 appendix was then read (0 → 26 sections). Grouped headings such as "§§ 32, 33. Repealed" are one element with a range ID: title 15 has 197 sections not in force, with 0 objects in them.</span><br>
+<span class="do">Every gap is a written decision with a test that names the gap.</span></li>
+
+<li><b class="h">Copies are not sources.</b>
+<span class="ev">State law, from our earlier federal and state work: 3,807 faults were found in unofficial copies. 1,514 were confirmed against an official text; 2,285 could not be checked, because no official machine-readable text exists.</span><br>
+<span class="do">Take the official publication. Where only a copy exists, label it as a copy, and record how it can be checked.</span></li>
+
+<li><b class="h">Diffs between releases come for free once IDs are stable.</b>
+<span class="ev">Two release points were diffed in 1.5 s: −199 / +1,991 units, and 498 sections with changed text.</span></li>
+
+<li><b class="h">Make it fast by reading less, not by reading faster.</b>
+<span class="ev">The tools parse only the lines whose section ID can matter, run 8 processes side by side, and cache results keyed by the sha256 of their inputs. Each new output was checked byte-identical to the old. Timings: 20.4 → 5.1 s, 12.6 → 1.5 s, 14.3 → 3.9 s, 31.5 → 3.1 s; span re-anchoring 76 → 0.6 s.</span></li>
+
+<li><b class="h">Every validator is shown failing once.</b>
+<span class="ev">Each test carries a planted fault (a moved span, a dropped section, an official ID planted twice) that must make it fail. There are 379 such tests now.</span><br>
+<span class="do">A validator that has never failed proves nothing.</span></li>
+</ol></div>
+
+<h2>The recipe for a new format</h2>
+<div class="card"><ul class="r">
+<li>Register the official file: address, release or as-of date, sha256, bytes.</li>
+<li>Write the adapter in plain code, to the fixed node shape (id, kind, parent, span, sha256).</li>
+<li>Byte round trip, and a section count against the file.</li>
+<li>Whole-corpus ID test: every ID sits under its section, and none is held twice.</li>
+<li>Reference check: list every target that is missing, then explain it with the publisher's own notes, one pass per kind of explanation.</li>
+<li>Add inferred nodes for structure hidden in the words. Write down what you don't read.</li>
+<li>Plant a fault in every validator and see it fail.</li>
+</ul></div>
+</main></body></html>

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a4deedbac2ce5169e6f416cab11e790b",
+ "country": "pl",
+ "kind": "Numbers and dates",
+ "act": "acts/uchwala/2011/186",
+ "act_title": "Uchwała nr 9/III/10 Rady Gminy Wysokie Mazowieckie z dnia 29 grudnia 2010r. sprawie zasad udzielania dotacji z budżetu gminy",
+ "provision": "acts/uchwala/2011/186#par:2~28",
+ "quoted_words": "31 czerwca\n2011",
+ "reason": "invalid date",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2011&book=12&position=186",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01x2nbg4b",
+ "proof_ids": []
+}

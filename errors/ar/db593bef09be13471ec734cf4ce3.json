@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db593bef09be13471ec734cf4ce3",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-1863",
+ "act_title": "Decreto 1863/2026",
+ "provision": "acts/decretos/2026/decreto-2026-1863#pre",
+ "quoted_words": "Que con fecha 18 de marzo de 2026 la la Dirección de Compras y Licitaciones presta conformidad para hacer uso de la",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/113002",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001yzy187",
+ "proof_ids": []
+}

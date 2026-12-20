@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:b77c711d68ba4568ddaef9b48fffc16e",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2016",
+ "act_title": "",
+ "provision": "acts/reglamento/2016#scjn:116873",
+ "quoted_words": "miércoles 18 de octubre de 2016",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m14mn8e",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_17d548fd453fd816",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

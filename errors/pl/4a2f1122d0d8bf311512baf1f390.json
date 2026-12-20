@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4a2f1122d0d8bf311512baf1f390",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:45",
+ "quoted_words": "rządzeń, nierejestrowanie się w elektronicznym rejestrze kontyngentów na wprowadzanie wodorofluorowęglowodorów do obrotu zgodnie z przepisami art. 17 rozporządzenia (UE) nr 517/2014,\n\n  - b) kategoria 2 - naruszenie obowiązków związanych z bezpośrednim oddziaływaniem na środowisko, takich jak: wykon",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjb6d",
+ "proof_ids": []
+}

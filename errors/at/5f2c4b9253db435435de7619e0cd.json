@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f2c4b9253db435435de7619e0cd",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:46",
+ "quoted_words": "(7) Die Bundeskellereiinspektion ist zuständige Behörde für die Durchführung der amtlichen Kontrollen von Erzeugnissen gemäß § 1 gemäß der Verordnung (EG) Nr. 882/2004; sie hat das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, anzuwenden. Die Bundeskellereiinspektion hat dem",
+ "reason": "cites Verordnung (EG) Nr. 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9efc4",
+ "proof_ids": []
+}

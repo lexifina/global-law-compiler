@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bc39099ee5a80ad4916d4b5f138",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قوانين/1982/23-قانون-بفتح-اعتماد-إضافى-بالموازنة-العامة-للدولة-للسنة-المالية-81-1982",
+ "act_title": "قانون رقم 23 لسنة 1982 بفتح اعتماد إضافى بالموازنة العامة للدولة للسنة المالية 81/ 1982",
+ "provision": "قوانين/1982/23-قانون-بفتح-اعتماد-إضافى-بالموازنة-العامة-للدولة-للسنة-المالية-81-1982#text",
+ "quoted_words": "338437000 ثلاثمائة وثمانية وثلاثون مليونا وأربعمائة وسبعة وثلاثون ألفا من الجنيهات).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=43752&Type=6&NID=56350",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gwkre7a",
+ "proof_ids": []
+}

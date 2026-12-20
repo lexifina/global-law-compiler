@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8ac9982b539c2b0d4c36dae95acd",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "pravilnik/1995/848",
+ "act_title": "Pravilnik o zaštiti pojedinih vrsta ptica (Aves)",
+ "provision": "pravilnik/1995/848#art:1",
+ "quoted_words": "43. muharice (Muscicapinae), sve vrste;",
+ "reason": "two subdivisions of one list are designated (43)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/1995/43/848",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rjy0j11",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_94ce86177f288ccb",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

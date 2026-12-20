@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39dbe3a6e394b55db60cce886c8b",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2001/44",
+ "act_title": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+ "provision": "ustawa/2001/44#art:40",
+ "quoted_words": "- 3) nie poddaje klasyfikacji tusz wieprzowych metodami klasyfikacji zatwierdzonymi decyzją Komisji 2005/240/WE z dnia 11 marca 2005 r. zatwierdzającą metody klasyfikacji tusz wieprzowych w Polsce (Dz. Urz. UE L 74 z 19.03.2005, str. 62, z późn. zm.),",
+ "reason": "cites decyzją Komisji 2005/240/WE, which is repealed since 2024-07-28 (replaced by CELEX 32024D1434)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2001/44",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk8f9c3",
+ "proof_ids": []
+}

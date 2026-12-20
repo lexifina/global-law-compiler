@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "064191b9d9c3e8d8effa6e6ef6b7",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- g) mit der Durchführung von in Art. 10 Abs. 1 der Verordnung (EU) Nr. 517/2014 angeführten Tätigkeiten Personen oder Unternehmen beauftragt, die das erforderliche Zertifikat nicht besitzen,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

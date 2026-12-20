@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8830260ed9179448c3b9e1503187",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2005/BOE-A-2005-7137",
+ "act_title": "Orden FOM/1190/2005, de 25 de abril, por la que se regula la implantación del tacógrafo digital.",
+ "provision": "estatal/orden/2005/BOE-A-2005-7137#art:26",
+ "quoted_words": "C...C: país con cuyo certificado se firman los datos de la VU. Campo variable de 1 a 3 caracteres. Codificado según el Anexo I B del Reglamento (CEE) número 3821/85 en su Apartado 2.71.",
+ "reason": "cites Reglamento (CEE) número 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-7137",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqq20a2",
+ "proof_ids": []
+}

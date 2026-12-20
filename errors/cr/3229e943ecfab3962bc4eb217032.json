@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3229e943ecfab3962bc4eb217032",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1969/4484",
+ "act_title": "Se crea la Casa de la Cultura en Nicoya",
+ "provision": "leyes/1969/4484#art:4",
+ "quoted_words": "para el Desarrollo Integral de de la Península de Nicoya, y dos",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=33087&param2=34905&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8edqdd",
+ "proof_ids": []
+}

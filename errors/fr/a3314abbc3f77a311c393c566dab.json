@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a3314abbc3f77a311c393c566dab",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r654-115",
+ "quoted_words": "L'autorisation de procéder au classement des oeufs est accordée aux centres d'emballage mentionnés à l'article 5 du règlement (CEE) n° 1907/90 du Conseil du 26 juin 1990 concernant certaines normes de commercialisation applicables aux oeufs par décision du ministre chargé de l'agriculture ou de son",
+ "reason": "cites règlement (CEE) n° 1907/90, which is repealed since 2007-06-30 (replaced by CELEX 32006R1028)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7hd82a",
+ "proof_ids": []
+}

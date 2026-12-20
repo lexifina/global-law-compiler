@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f22a3f8d105f8aa8eef0938ac31",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2012/sv070-25569",
+ "act_title": "Правилник за начинот на распоредување на ветеринарномедицинските препарати во одделни категории, начинот на препишување и издавање на ветеринарно-медицинските препарати (*)",
+ "provision": "pravilnik/2012/sv070-25569#art:12",
+ "quoted_words": "(1) Специјализираните продавници од член 3 став (2) точка 1 на овој правилник кои вршат малопродажба на препарати во слободен промет треба треба да обезбедат доказ за купување, поседување и продажба на препарати и да водат евиденција најмалку за следните податоци:",
+ "reason": "'треба треба': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=25569",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k17cta0",
+ "proof_ids": []
+}

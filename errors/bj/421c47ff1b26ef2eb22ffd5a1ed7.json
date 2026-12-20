@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "421c47ff1b26ef2eb22ffd5a1ed7",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2014/2014-793-portant-attribution-d-un-permis-d-exploration-sur",
+ "act_title": "Décret n° 2014-793 du 31 décembre 2014 portant attribution d'un permis d'exploration sur le bloc 2 du Bassin Sédimentaire Côtier du Bénin",
+ "provision": "decrets/2014/2014-793-portant-attribution-d-un-permis-d-exploration-sur#pre",
+ "quoted_words": "Vu le contrat d'exploration et d'exploitation pétrolières signé avec le consortium SOBEH-HUNT-CENTURY le vendredi 24 aoÛt 2013 ' Sur proposition du Ministre de l'Energie, des Recherches Pétrolières et Minières, de l'Eau et du Développement des Energies Renouvelables ;",
+ "reason": "'vendredi 24 aoÛt 2013': 2013-08-24 is not a vendredi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2014-793/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005s970a2",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_135d10078acdb1fc",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

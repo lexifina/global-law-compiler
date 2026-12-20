@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ad32e0abd4833d881e94d1998b5d",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/wallonia-service/2025/2026001113",
+ "act_title": "19 DECEMBRE 2025. - Décret contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2026",
+ "provision": "decret/wallonia-service/2025/2026001113#art:88",
+ "quoted_words": "Les dépenses visées à charge du Fonds SAP 3008 - FEDER programmation 2021-2027) logé au sein de la section particulière peuvent être engagées et liquidées selon le dispositif mis en place par l'application du décret du 21 décembre 2016 portant octroi d'aides, au moyen d'un portefeuille intégré d'aid",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/decret/2025/12/19/2026001113/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0040bfm9c",
+ "proof_ids": []
+}

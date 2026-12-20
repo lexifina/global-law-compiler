@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6bbaaa1deb6326146c52831f990",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-procedure-penale",
+ "act_title": "Code de procédure pénale",
+ "provision": "codes/code-de-procedure-penale#art:d8-2",
+ "quoted_words": "Elle est également l'autorité nationale chargée de la vérification des demandes d'accès à la base EURODAC à des fins répressives en vertu du règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d'Eurodac pour la comparaison des empreintes digitales aux",
+ "reason": "cites règlement (UE) n° 603/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1358)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mnpfy1f",
+ "proof_ids": []
+}

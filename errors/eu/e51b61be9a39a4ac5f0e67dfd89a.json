@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e51b61be9a39a4ac5f0e67dfd89a",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32017R0590.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32017R0590.md#text",
+ "quoted_words": "compliant with the ISO 17442 standard and that the code is included in the Global LEI database maintained by the Central Operating Unit appointed by the the Legal Entity Identifier Regulatory Oversight Committee and pertains to the client concerned.\n\n\n# Article 14\nReporting transactions executed by",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0590",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

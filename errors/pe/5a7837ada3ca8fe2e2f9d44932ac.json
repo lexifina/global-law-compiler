@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a7837ada3ca8fe2e2f9d44932ac",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1970/18358-crean-junta-reguladora-de-los-precios-de-productos-agricolas",
+ "act_title": "Decreto Ley N° 18358, Crean Junta Reguladora de los precios de Productos Agrícolas",
+ "provision": "decretos-leyes/1970/18358-crean-junta-reguladora-de-los-precios-de-productos-agricolas#art:32",
+ "quoted_words": "—El Inspector de Subsistencias de de Lima; .",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/18358.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxvay20",
+ "proof_ids": []
+}

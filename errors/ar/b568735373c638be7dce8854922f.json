@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b568735373c638be7dce8854922f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanzas/2016/ordenanza-2016-35100",
+ "act_title": "Ordenanza 35100/2016",
+ "provision": "acts/ordenanzas/2016/ordenanza-2016-35100#doc:2/art:40",
+ "quoted_words": "que para el supuesto de incumplimiento y/o falta de suscripción del plan de de pago que",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/26451",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0020g06f7",
+ "proof_ids": []
+}

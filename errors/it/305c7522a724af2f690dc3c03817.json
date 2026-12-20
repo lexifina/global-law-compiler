@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "305c7522a724af2f690dc3c03817",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1366",
+ "act_title": "Norme sul trattamento economico e normativo degli impiegati ed operai dipendenti dalle imprese esercenti la fabbricazione di tende da campo, tele e copertoni impermeabili, manufatti e indumenti impermeabili ed affini per uso industriale, civile e militare.",
+ "provision": "normativa/dpr/1960/1366#ccnl:20/aprile:1952/art:12",
+ "quoted_words": "a) stipendio minimo contrattuale - aumenti periodici di anzianita' - eventuali aumenti di merito ed eventuali altre eccedenze sul minimo contrattuale);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cac8299",
+ "proof_ids": []
+}

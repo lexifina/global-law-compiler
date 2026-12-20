@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "008736fe886f31a791570364460a",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1987/BOE-A-1987-26716",
+ "act_title": "Real Decreto 1453/1987, de 27 de noviembre, por el que se aprueba el Reglamento regulador de los servicios de limpieza, conservación y teñido de productos textiles, cueros, pieles y sintéticos.",
+ "provision": "estatal/real-decreto/1987/BOE-A-1987-26716#ai:2",
+ "quoted_words": "a) La presente Hoja de Reclamación es el el medio que la Administración pone a disposición de los usuarios de los servicios de limpieza, conservación y teñido de productos textiles, cueros, pieles y sintéticos, a fin de que puedan formular sus quejas en el mismo lugar en que se produzcan los hechos.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-26716",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hng2y55",
+ "proof_ids": []
+}

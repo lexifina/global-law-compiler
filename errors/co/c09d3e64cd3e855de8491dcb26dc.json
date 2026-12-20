@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c09d3e64cd3e855de8491dcb26dc",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2015/decreto--1076-2015",
+ "act_title": "Decreto 1076 de 2015",
+ "provision": "acts/decree/2015/decreto--1076-2015#art:2.2.2.3.2.2",
+ "quoted_words": "b) Los proyectos, obras o actividades señalados en los los artículos 2.2.2.3.2.2 y 2.2.2.3.2.3 del presente decreto, localizados en las zonas amortiguadoras del Sistema de Parques Nacionales Naturales previamente determinadas, siempre y cuando sean compatibles con el plan de manejo ambiental de dich",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/decreto_1076_2015.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cy0t866",
+ "proof_ids": []
+}

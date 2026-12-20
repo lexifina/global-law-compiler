@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:411b88adc63e0ac82c141a26a6df6710",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/78071_PLU_20260629",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Boinville-le-Gaillard",
+ "provision": "acts/reglement/2026/78071_PLU_20260629#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78071/9fec0f9ae21e6e3d39f0c746414166b8/78071_reglement_20260629.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvfareb",
+ "proof_ids": []
+}

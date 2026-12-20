@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e5b6963bdb989a2e8b9005bbb9d",
+ "country": "dz",
+ "kind": "Punctuation",
+ "act": "decret-executif/2019/19-235",
+ "act_title": "Décret exécutif n° 19-235 du 23 Dhou El Hidja 1440 correspondant au 24 août 2019 modifiant la répartition par secteur des dépenses d'équipement de l'Etat pour 2019",
+ "provision": "decret-executif/2019/19-235#art:1",
+ "quoted_words": "dépenses à caractère définitif prévues par la loi n° 18-18 du 19 Rabie Ethani 1440 correspondant au 27 décembre 2018 portant loi de finances pour 2019), conformément au tableau \"A\" annexé au présent décret.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2019/F2019052.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00g9cyz33",
+ "proof_ids": []
+}

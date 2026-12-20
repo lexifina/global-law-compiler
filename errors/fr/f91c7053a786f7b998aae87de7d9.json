@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f91c7053a786f7b998aae87de7d9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-05-13-625882",
+ "act_title": "Arrêté du 13 mai 1998 relatif à la réception communautaire (CE) et à la réception nationale des véhicules à moteur en ce qui concerne les émissions de polluants provenant des moteurs Diesel destinés à la propulsion des véhicules (opacité des fumées)",
+ "provision": "textes/arrete/1998/arrete-1998-05-13-625882#art:3",
+ "quoted_words": "e qui concerne les émissions polluantes des moteurs Diesel, doivent être effectuées conformément aux dispositions administratives et techniques de la directive 70/156/CEE et de la directive 72/306/CEE du 2 août 1972, modifiée en dernier lieu par la directive 2005/21/CE du 7 mars 2005 susvisée.\n\nLes",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00khev67f",
+ "proof_ids": []
+}

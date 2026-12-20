@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2771e72855b5f979b8b182ae3558",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/amin/1955/1955-05-10-n1",
+ "act_title": "Arrêté du 10 mai 1955, portant désignation des maladies contagieuses dont la déclaration est obligatoire.",
+ "provision": "acts/amin/1955/1955-05-10-n1#art:1",
+ "quoted_words": "4.les affections cutanées contagieuses (gale, impétigo, trichophytie.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1955/05/10/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpp5jea",
+ "proof_ids": []
+}

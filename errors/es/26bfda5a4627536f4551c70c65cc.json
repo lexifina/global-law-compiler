@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26bfda5a4627536f4551c70c65cc",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-3511",
+ "act_title": "Real Decreto 35/2023, de 24 de enero, por el que se aprueba la revisión de los planes hidrológicos de las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Ceuta, Melilla, Segura y Júcar, y de la parte española de las demarcaciones hidrográficas del Cantábrico Oriental, Miño-Sil, Duero, Tajo, Guadiana y Ebro.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-3511#art:7-29",
+ "quoted_words": "enominada Canal de Albacete. 7 Este volumen deberá ir reduciéndose hasta los 275 hm3/año durante el presente ciclo de planificación. 8 Procedentes de las las EDAR de Tarazona de la Mancha (0,7 hm3/año), Motilla del Palancar (0,4 hm3/año), Madrigueras-Motilleja (0,4 hm3/año) y Quintanar del Rey (0,5",
+ "reason": "'las las': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-3511",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw3vm53",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:05a8e48c5b9a1d2270c09db0684edbec",
+ "country": "no",
+ "kind": "Repeated word",
+ "act": "acts/forskrift/2001/ncc-25971",
+ "act_title": "Forskrift om vann- og avløpsgebyr, Larvik kommune, Vestfold",
+ "provision": "acts/forskrift/2001/ncc-25971#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htsz37e",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f9865bd3106537540a52db01d25a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/09/arrete-2006-09-05-271999",
+ "act_title": "Arrêté du 5 septembre 2006 autorisant au titre de l'année 2007 l'ouverture de concours pour le recrutement de psychologues de la protection judiciaire de la jeunesse",
+ "provision": "2006/09/arrete-2006-09-05-271999#text",
+ "quoted_words": "L'épreuve orale d'admission se déroulera à partir du lundi 29 mai 2007.",
+ "reason": "'lundi 29 mai 2007': 2007-05-29 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kgfhp69",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_1aab08065b596e26",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

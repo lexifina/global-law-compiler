@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc93ea4acfa38e87372ff91057b5",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/1987/002",
+ "act_title": "Ley 2/1987, de 16 de febrero, Electoral de la Comunidad Autónoma de Aragón.",
+ "provision": "ley/1987/002#art:10",
+ "quoted_words": "no sean constitutivas de delito y no estén reservadas a los Tribunales o a la Junta Electoral Central, e imponer multas hasta la cantidad de 150.000 pesetas, de acuerdo con lo establecido por la Ley del Régimen Electoral General.\ne) Cualesquiera otras que le atribuya la legislación electoral.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2023-02-28",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-5339",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0k5438",
+ "proof_ids": []
+}

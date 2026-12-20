@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c85f73166a01dfa9f6d678f7c0d",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/2019/144",
+ "act_title": "الموازنة العامة والموازنات الملحقة عام 2019",
+ "provision": "القوانين/2019/144#art:31",
+ "quoted_words": "2. فوائد وعائدات الودائع وسائر الالتزامات المصرفية بأي عملة كانت بما فيها تلك العائدة لغير المقيمين، باستثناء الودائع بين المصارف الخاصة (Interbank deposits.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=282709&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h74834f",
+ "proof_ids": []
+}

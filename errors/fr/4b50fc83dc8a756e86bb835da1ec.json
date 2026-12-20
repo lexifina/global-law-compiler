@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b50fc83dc8a756e86bb835da1ec",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:6",
+ "quoted_words": "Le montant maximal de l'assiette d'investissements éligibles au titre de l'article 4 du règlement (CE) n° 1257/1999 susvisé est fixé à 150000 euros par projet d'investissement et par unité de travail humain, y compris les avenants éventuels.",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h2ea4",
+ "proof_ids": []
+}

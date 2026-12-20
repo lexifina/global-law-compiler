@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4d9243ff59c845d61b352d31bcb",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/vms",
+ "act_title": "Välismaalaste seadus (VMS)",
+ "provision": "seadused/vms#para:126",
+ "quoted_words": "uroopa Liidu ühtsesse viisaruumi kuuluv liikmesriik kohaldab välismaalase suhtes Schengeni sissesõidukeeldu ning see on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1987/2006, mis käsitleb teise põlvkonna Schengeni infosüsteemi (SIS II) loomist, toimimist ja kasutamist (ELT L 381, 28.12.2006, lk 4–",
+ "reason": "cites määruse (EÜ) nr 1987/2006, which is repealed since 2023-03-06 (replaced by CELEX 32018R1861)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026103",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grgfwba",
+ "proof_ids": []
+}

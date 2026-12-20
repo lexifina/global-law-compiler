@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:139c3d8ee2b538d9ef3eac954f9eb7df",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/3.081",
+ "act_title": "DECRETO Nº 3.081, DE 22 DE OUTUBRO DE 2018.",
+ "provision": "acts/decreto/2018/3.081#art:1",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/acc5eec5-8f47-4d8b-aa06-80ab1a8c42ab/resource/20ee2f5e-ad76-4411-b8e8-e8280b9cafbb/download/cigadados_publicacoes_2018_10_24.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007tgw494",
+ "proof_ids": []
+}

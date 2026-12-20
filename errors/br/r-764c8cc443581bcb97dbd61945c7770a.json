@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:764c8cc443581bcb97dbd61945c7770a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/5.047",
+ "act_title": "DECRETO Nº. 5.047/2018",
+ "provision": "acts/decreto/2018/5.047#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/752a870b-78e1-4ebb-b4c5-0f54b96b0fe3/resource/c5a8365b-e6ff-40e4-87ae-1dd9de02d57a/download/cigadados_publicacoes_2018_08_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007sbf878",
+ "proof_ids": []
+}

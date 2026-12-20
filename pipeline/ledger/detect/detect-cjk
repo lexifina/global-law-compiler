@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Batch, single-index, provision-tree and stdin runner. Paths relative to release directory."""
+from common import *
+import sys,argparse,ctypes as ct,gzip,shutil,bisect,traceback,multiprocessing as mp,socket
+import pyarrow as pa,pyarrow.parquet as pq,pyarrow.compute as pc
+pa.set_cpu_count(1);pa.set_io_thread_count(1)
+import rules_cjk as r
+files=['provisions.parquet','acts.parquet','levels.parquet','META.json']
+inputs=[Path(__file__).name,'rules_cjk.py','gate-cjk.cpp','gate-cjk.so','common.py','tax.re']+[str(q) for q in Path('deps').rglob('*') if q.is_file() and '__pycache__' not in str(q)]
+version=uid([(p,hashlib.sha256(Path(p).read_bytes()).hexdigest()) for p in sorted(inputs)])
+def safe(q):
+ if 'coe-ecthr' in str(q.resolve()) or any((a/'SEALED.md').exists() for a in (q.resolve(),*q.resolve().parents)):raise ValueError('restricted')
+def sig(p):return uid([(q.st_size,q.st_mtime_ns) for q in ((p/f).stat() for f in files if (p/f).exists())])
+def busy():return os.getenv('GLC') and os.getloadavg()[0]>=87.5
+def ready():
+ while busy():time.sleep(20)
+def columns(p,cols):
+ for b in pq.ParquetFile(p).iter_batches(columns=cols,batch_size=16384,use_threads=False):
+  yield from zip(*(a.to_pylist() for a in b.columns))
+private=re.compile(r'(?i)private (?:act|bill)|naturaliz|naturalis|appointment of|nominatif|individual petition|expropriation of|citizenship of|personal relief|personal data of|honoran|réintégration de|nomination de|change of name')
+def language(l):return (l or 'und').lower().split(',')[0].split('-')[0].split('_')[0].strip() or 'und'
+def policy(a,t,f):
+ s=' '.join([a or '',t or '',f or '']);return 'tax' if tax.search(s) else 'personal' if private.search(s) else 'ok'
+def acts(p,x):
+ table={a:k for a,k in columns(p/'levels.parquet',['act_id','level']) if k in x['levels'] and k in levels}
+ out={}
+ for a,t,l,f,url in columns(p/'acts.parquet',['act_id','title','language','corpus_path','official_url']):
+  if a not in table:continue
+  out[a]=table[a],language(l),policy(a,t,f),url or ''
+ return out
+def batches(p,act,x):
+ f=pq.ParquetFile(p/'provisions.parquet');idx=f.schema_arrow.get_field_index('act_id');sel=sorted(act);cols=['act_id','prov_id','text']
+ if not sel:return
+ keys=pa.array(sel);groups=[]
+ for i in range(f.num_row_groups):
+  s=f.metadata.row_group(i).column(idx).statistics
+  if s and s.has_min_max and bisect.bisect_left(sel,s.min)==bisect.bisect_right(sel,s.max):continue
+  groups.append(i)
+ for b in f.iter_batches(columns=cols,batch_size=2048,row_groups=groups,use_threads=False):
+  keep=pc.is_in(b.column('act_id'),value_set=keys);b=b.filter(keep)
+  if not len(b):continue
+  yield b.column('prov_id').to_pylist(),b.column('act_id').to_pylist(),b.column('text')
+def tree(p,act,x):
+ # Each node is one provision. JSONL rows or nested document with children, explicit text (not rendered markup).
+ def visit(node,d={}):
+  a={**d,**{k:v for k,v in node.items() if k!='children'}};k=a.get('level');y=a.get('act_id')
+  if k in levels and 'text' in node:
+   if not y or not node.get('prov_id'):raise ValueError('IDs required')
+   act[y]=k,language(a.get('language')),policy(y,a.get('title'),a.get('file')),a.get('official_url','')
+   yield [node['prov_id']],[y],pa.array([node['text']],type=pa.string())
+  for n in node.get('children',[]):yield from visit(n,a)
+ for row in lines(p):yield from visit(row)
+# Keep no source copies. Matches carry exact offsets, a safe short quotation or anchor and a retrieval key.
+def quote(t,m):
+ k=m['k'];a,b=m['a'],m['b'];z=m['anchor'];raw=t[a:b]
+ if k=='dup':return raw if raw.split()[0].lower() in r.func else None
+ if k=='other':return None
+ if k=='sum':return str(z)
+ if k=='seq':return str(z)
+ if k=='bands':return str(z)
+ if k=='gap' and b==a:return None
+ if k in ('num','par','xref','eu','gap'):return raw[:145]
+def evaluate(t,l,c,v):
+ if len(t)<=60000:return r.run(t,l,c,v)
+ out=[]
+ for i in range(0,len(t),58000):
+  s=max(0,i-1000);frag=t[s:i+59000]
+  for m in r.run(frag,l,c):
+   if m['k']!='par' and i<=m['a']+s<i+58000:
+    m.update(a=m['a']+s,b=m['b']+s);out.append(m)
+  if len(out)>=48:break
+ return out[:48]
+def detect(x):
+ ready();start=time.monotonic();cpu=time.process_time();p=Path(args.tree) if args.tree else Path(args.data)/x['path'];safe(p)
+ c=x['cc'];u=x['unit'];out=Path(args.out)/x['part']/u;out.parent.mkdir(exist_ok=True,parents=True)
+ if not args.tree:
+  stats=sig(p)
+  if x.get('sig') and stats!=x['sig']:raise ValueError('snapshot has changed '+stats)
+ else:stats=uid((p.stat().st_size,p.stat().st_mtime_ns))
+ prev=out
+ if not prev.exists() and args.previous:prev=Path(args.previous)/x['part']/u
+ if (prev/'done.json').exists():
+  d=json.loads((prev/'done.json').read_text())
+  if d['version']==version and d['cc']==c and d['levels']==x['levels']:
+   if d['sig']==stats and not args.recheck:
+    if out!=prev:shutil.copytree(prev,out,dirs_exist_ok=True)
+    return u,'unchanged',d['n'],0
+  else:prev=None
+ else:prev=None
+ temp=out.with_name(u+'.partial');temp.mkdir(exist_ok=True)
+ cnt=C.Counter();candidates=C.Counter();rescan=C.Counter();hits=C.Counter();quick=C.Counter();sizes=C.Counter();reused=0;old={};cached=C.defaultdict(list)
+ if prev:
+  with open(prev/'hash','rb') as f:old=set(iter(lambda:f.read(16),b''))
+  with gzip.open(prev/'hits.gz','rt') as f:
+   for line in f:
+    y=json.loads(line);cached[bytes.fromhex(y['fp'])].append(y)
+ act={} if args.tree else acts(p,x);n=0
+ with gzip.open(temp/'hits.gz','wt',compresslevel=2) as dst,open(temp/'hash','wb') as keys:
+  for ids,aa,t in (tree if args.tree else batches)(p,act,x):
+   if n%8192<2048:ready()
+   ms=r.masks(t) if len(t)>0 else [];texts=t.to_pylist()
+   for no,(i,a,txt,v) in enumerate(zip(ids,aa,texts,ms)):
+    k,l,q,url=act[a];n+=1
+    if q!='ok' or not txt or len(txt)>1500000:
+     cnt[k,l,q if q!='ok' else 'empty' if not txt else 'long']+=1;continue
+    cnt[k,l,'scanned']+=1
+    if len(txt)>60000:cnt[k,l,'windowed']+=1
+    sizes[k]+=len(txt)
+    key=hashlib.blake2b(('\0'.join([c,k,l,a,i or '',txt])).encode(),digest_size=16).digest();keys.write(key)
+    if key in old:
+     reused+=1;items=cached.get(key,[])
+    else:
+     v&=r.allowed(l)
+     if not v:continue
+     if not v & ~512:continue
+     rescan[v]+=1;items=evaluate(txt,l,c,v)
+     for m in items:
+      m.update(fp=key.hex(),level=k,lang=l,act=a,prov=i,words=quote(txt,m))
+    for m in items:
+     m['url']=url;hits[m['k']]+=1
+     if m['score']>=7:quick[m['k']]+=1
+     dst.write(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n')
+ if not args.tree and sig(p)!=stats:raise ValueError('changed during run')
+ summary=dict(**{**x,'sig':stats},version=version,n=n,counts=[[*k,v] for k,v in cnt.items()],fast={k:sum(i for m,i in rescan.items() if m&v['bit']) for k,v in r.registry.items()},hits=hits,high=quick,characters=sizes,reused=reused,at=now(),seconds=round(time.monotonic()-start,4),cpu=round(time.process_time()-cpu,4))
+ put(temp/'done.json',summary);out.mkdir(exist_ok=True);(out/'done.json').unlink(missing_ok=True)
+ for f in ['hash','hits.gz','done.json']:os.replace(temp/f,out/f)
+ temp.rmdir();return u,'done',n,sum(hits.values())
+def worker(x):
+ try:return detect(x)
+ except Exception as e:traceback.print_exc(limit=4);return x['unit'],'failure',0,0
+if __name__=='__main__':
+ parser=argparse.ArgumentParser();m=parser.add_mutually_exclusive_group(required=True)
+ for a in ['index','tree','plan']:m.add_argument('--'+a)
+ m.add_argument('--registry',action='store_true');parser.add_argument('--data',default='data');parser.add_argument('--out',default='output');parser.add_argument('--previous');parser.add_argument('--cc',default='und');parser.add_argument('--unit');parser.add_argument('--jobs',type=int,choices=range(1,6),default=1);parser.add_argument('--recheck',action='store_true');args=parser.parse_args()
+ if args.registry:print(json.dumps(dict(release=version,registry=r.registry)));raise SystemExit
+ if args.plan:xs=json.load(open(args.plan))
+ else:
+  path=Path(args.index or args.tree).resolve();xs=[dict(cc=args.cc,unit=args.unit or path.stem,part='custom',levels=levels,path=str(path))]
+ if isinstance(xs,dict):xs=xs['units']
+ for x in xs:
+  for k in ['unit','part']:
+   if not re.fullmatch('[a-zA-Z0-9_.-]+',x[k]) or x[k] in ['.','..']:raise ValueError(k)
+ ready();start=time.monotonic();results=[]
+ with mp.get_context('fork').Pool(min(len(xs),args.jobs)) as pool:
+  for row in pool.imap_unordered(worker,xs):results.append(row)
+ print(now(),version,C.Counter(y for x,y,n,h in results),sum(n for x,y,n,h in results),'provisions',sum(h for x,y,n,h in results),'hits',round(time.monotonic()-start,1),'s')
+ if bad:=[x for x,y,n,h in results if y=='failure']:print('errors',bad[:20]);sys.exit(1)

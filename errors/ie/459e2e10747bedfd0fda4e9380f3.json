@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "459e2e10747bedfd0fda4e9380f3",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1994/16-health-insurance-act-1994",
+ "act_title": "Health Insurance Act 1994",
+ "provision": "acts/1994/16-health-insurance-act-1994#sec:18f",
+ "quoted_words": "(f) if provision is required to be made for the first-mentioned person and another person in any consolidated accounts compiled in accordance with the Seventh Council Directive 83/349/EEC of 13 June 1983, that other person.",
+ "reason": "cites Directive 83/349/EEC, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1994/act/16/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtb1840",
+ "proof_ids": []
+}

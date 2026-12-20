@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a665030dde1df80308c038c86b8c",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "lege/2014/7",
+ "act_title": "Legea nr. 7/2014 pentru aprobarea Ordonanţei de urgenţă a Guvernului nr. 90/2013 privind unele măsuri speciale pentru compensarea şi decontarea unor creanţe reciproce rezultate din contractul de vânzare-cumpărare de acţiuni încheiat între Autoritatea pentru Administrarea Activelor Statului şi Ford Motor Company, precum şi pentru prorogarea unui termen",
+ "provision": "lege/2014/7#art:2",
+ "quoted_words": "ui și a Comisiei Naționale a Valorilor Mobiliare, publicată în Monitorul Oficial al României, Partea I, nr. 430 din 20 iunie 2011, se prorogă până la 31 iunie 2014.",
+ "reason": "'31 iunie 2014': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/154423",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ro",
+ "provision_key": "p:01zz6tc8f",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_87e0c8728b18dc21",
+  "pf-a05ca6f52d0b#date_2014_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

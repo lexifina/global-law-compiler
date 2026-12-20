@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:d16d4358cd96d298401bcd1af6ccd03d",
+ "country": "tt",
+ "kind": "Numbers and dates",
+ "act": "acts/order/1991/23",
+ "act_title": "Traffic Restriction (Temporary Provisions) (Carnival) Order",
+ "provision": "acts/order/1991/23#text",
+ "quoted_words": "Tuesday 11th February, 1991",
+ "reason": "weekday",
+ "official_url": "https://laws.gov.tt/ttdll-web/revision/download/101331?type=amendment",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:023ycwtcd",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_de1eebd8b09ef18a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

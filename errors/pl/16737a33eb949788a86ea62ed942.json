@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16737a33eb949788a86ea62ed942",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2002/1112",
+ "act_title": "Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze",
+ "provision": "acts/DU/2002/1112#art:5",
+ "quoted_words": "d)   rozporządzeniem (WE) nr 552/2004 Parlamentu Europejskiego i Rady",
+ "reason": "cites rozporządzeniem (WE) nr 552/2004, which is repealed since 2023-09-11 (replaced by CELEX 32018R1139)",
+ "official_url": "https://eli.gov.pl/eli/DU/2002/1112/ogl",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:029aphhaa",
+ "proof_ids": []
+}

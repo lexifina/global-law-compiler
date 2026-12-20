@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c21ee4f0fce7b8021b62974b236",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-17-630581",
+ "act_title": "Arrêté du 17 janvier 2001 relatif aux ceintures de sécurité et aux systèmes de retenue des véhicules à moteur.",
+ "provision": "textes/arrete/2001/arrete-2001-01-17-630581#art:4",
+ "quoted_words": "Les dispositions de la directive 77/541/CEE telles que modifiées par la directive 2000/3/CE susvisée, en ce qui concerne les indications d'installation des dispositifs de retenue pour enfants sur chaque siège passager et l'installation des ceintures de sécurité à toutes les places assises, y compris",
+ "reason": "cites directive 77/541/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ner49a4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "695bf41a6e11dd2c1a7819dbff14",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/1996/125",
+ "act_title": "Regeling taken Dienst Wegverkeer",
+ "provision": "ministeriele-regeling/1996/125#art:1",
+ "quoted_words": "verordening 19/2011: Verordening (EU) nr. 19/2011 van de Commissie van 11 januari 2011 betreffende typegoedkeuringsvoorschriften voor de voorgeschreven constructieplaat en voor het voertuigidentificatienummer van motorvoertuigen en aanhangwagens daarvan en tot uitvoering van Verordening (EG) nr. 661",
+ "reason": "cites Verordening (EU) nr. 19/2011, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://wetten.overheid.nl/BWBR0008144",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrns55d",
+ "proof_ids": []
+}

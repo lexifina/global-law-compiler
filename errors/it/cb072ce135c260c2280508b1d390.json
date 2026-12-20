@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb072ce135c260c2280508b1d390",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1365",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese cartotecniche e della trasformazione della carta e del cartone.",
+ "provision": "normativa/dpr/1960/1365#ccnl-aziende-cartotecniche-parte:iii/art:25",
+ "quoted_words": "quel che concerne lo stato giuridico il trattamento ai fini fiscali, previdenziali e assicurativi e le condizioni di miglior favore di cui al 50 comma) e l'art. 8 (conservazione delle condizioni individuali di miglior favore) dell'accordo interconfederale 30 marzo 1946 per le aziende dell'Italia Set",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chvf100",
+ "proof_ids": []
+}

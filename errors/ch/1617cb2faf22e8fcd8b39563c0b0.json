@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1617cb2faf22e8fcd8b39563c0b0",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-1-1",
+ "act_title": "Gemeindeordnung der Einwohnergemeinde der Stadt Solothurn",
+ "provision": "1-1-1#art:42",
+ "quoted_words": "1 Die Aufgaben der Baukommission richten sich nach dem Planungs- und Baugesetz vom 3. Dezember 1978 (PBG, BGS 711.1), der kantonalen Bauverordnung und dem Baureglement (BauV, BGS 711.61.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://reglemente.stadt-solothurn.ch/app/de/texts_of_law/1.1-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b89ewc1",
+ "proof_ids": []
+}

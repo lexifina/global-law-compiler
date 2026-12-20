@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b4aa57dcb77af54d5194edd6714d",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/2016/환경오염시설의 통합관리에 관한 법률 시행규칙",
+ "act_title": "",
+ "provision": "부령/2016/환경오염시설의 통합관리에 관한 법률 시행규칙#art:9-3",
+ "quoted_words": "법 제11조의4제1항제5호에서 “기후에너지환경부령으로 정하는 준수사항”",
+ "reason": "Act 11-4(1) item 5 concerns accuracy when preparing an annual report on behalf of an operator. Only Act 11-4(1) item 6 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292715&efYd=20261210&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

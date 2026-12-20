@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6bdb1e96d50da6439e818c56adfc",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2014/2014-03-31-bop-zamora-40-201401162",
+ "act_title": "Reglamento del servicio jurídico",
+ "provision": "acts/reglamento/2014/2014-03-31-bop-zamora-40-201401162#art:3",
+ "quoted_words": "c) En todo caso y con independencia de de lo dispuesto en los apartados precedentes, el Servicio Jurídico atenderá preferente a la Diputación Provincial",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/2014/20140331-40.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h6p6z9b",
+ "proof_ids": []
+}

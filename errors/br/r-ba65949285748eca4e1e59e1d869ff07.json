@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ba65949285748eca4e1e59e1d869ff07",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2016/5.565",
+ "act_title": "LEI N.º 5.565 DE 30 DE MAIO DE 2016",
+ "provision": "acts/lei/2016/5.565#art:1",
+ "quoted_words": "10\n(quinze)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/dbb8f97d-7834-4017-9962-ecbede528eec/resource/61a48d67-841b-431d-9303-056403bacb04/download/cigadados_publicacoes_2016_06_13.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0091j6cba",
+ "proof_ids": []
+}

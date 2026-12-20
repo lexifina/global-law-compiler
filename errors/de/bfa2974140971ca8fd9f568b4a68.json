@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bfa2974140971ca8fd9f568b4a68",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eregg",
+ "act_title": "Eisenbahnregulierungsgesetz",
+ "provision": "bund/gesetze/eregg#par:36",
+ "quoted_words": "n, die nicht mit ETCS ausgerüstet sind. Der Betreiber der Schienenwege kann die Differenzierung auch auf Schienenstrecken ausweiten, die nicht in der Verordnung (EU) 2016/919 genannt sind. Die Regulierungsbehörde kann dem Betreiber der Schienenwege Vorgaben zum Umfang und zur Art und Weise der Diffe",
+ "reason": "cites Verordnung (EU) 2016/919, which is repealed since 2023-09-27 (replaced by CELEX 32023R1695)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3t0d53",
+ "proof_ids": []
+}

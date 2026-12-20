@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fedb5c605b6f4b71510e14bc4276",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2008/744",
+ "act_title": "COUNCIL REGULATION (EC) No 744/2008",
+ "provision": "regulation/2008/744#art:21",
+ "quoted_words": "2. The Commission shall undertake the financial corrections provided for in Article 97 of Regulation (EC) No 1198/2006) if Member States fail to comply with the conditions laid down in this Regulation, in particular:",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0744",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j2qez8c",
+ "proof_ids": []
+}

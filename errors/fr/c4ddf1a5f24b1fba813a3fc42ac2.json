@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4ddf1a5f24b1fba813a3fc42ac2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2005/arrete-2005-07-06-052543",
+ "act_title": "Arrêté du 6 juillet 2005 relatif aux modalités de téléchargement des données de conduite en matière de transport par route.",
+ "provision": "textes/arrete/2005/arrete-2005-07-06-052543#art:2",
+ "quoted_words": "3 caractères comportant le code du pays de délivrance de la carte, tel que défini au point 2.71, appendice 1, de l'annexe 1 B au réglement (CEE) n° 3821/85 modifié, le cas échéant cadré à gauche et complété à droite du souligné ( ) ;",
+ "reason": "cites (CEE) n° 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00naszq11",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:59df5f2a4f75a29c9ef5f04e2269267e",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2023/15365",
+ "act_title": "Modificaciones al Reglamento Interno.",
+ "provision": "acts/reglamento/2023/15365#art:46",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://periodicooficial.slp.gob.mx/api/publicacion/descargar/guest/15365/documento",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m9n0801",
+ "proof_ids": []
+}

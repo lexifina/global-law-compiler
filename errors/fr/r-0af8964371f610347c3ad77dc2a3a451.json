@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0af8964371f610347c3ad77dc2a3a451",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/22101_PLU_20250801",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Langoat",
+ "provision": "acts/reglement/2025/22101_PLU_20250801#art:322-3-1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22101/f1d26ac5c42226556b924fd56ae35274/22101_reglement_20250801.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jymq750",
+ "proof_ids": []
+}

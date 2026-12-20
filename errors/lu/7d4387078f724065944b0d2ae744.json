@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d4387078f724065944b0d2ae744",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2022/12/07/a607",
+ "act_title": "",
+ "provision": "loi/2022/12/07/a607#art:16",
+ "quoted_words": "ément est délivré sur demande lorsqu’il est démontré que le simulateur satisfait aux normes applicables aux simulateurs énumérées à l’article 3 de la directive déléguée (UE) 2020/12 précitée telles que modifiées par les actes délégués de la Commission européenne pris en conformité de l’article 31 de",
+ "reason": "cites directive déléguée (UE) 2020/12, which is repealed since 2025-12-31 (replaced by CELEX 32026R0118)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1r2e53",
+ "proof_ids": []
+}

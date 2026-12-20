@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8c57ebca4b38574af90845aed481ca19",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/28357_PLU_20171220",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Piat",
+ "provision": "acts/reglement/2017/28357_PLU_20171220#doc:4/art:1au~12",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_28357/05c0f609a07814ad40f07d95b30454ee/28357_reglement_20171220.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2859a3",
+ "proof_ids": []
+}

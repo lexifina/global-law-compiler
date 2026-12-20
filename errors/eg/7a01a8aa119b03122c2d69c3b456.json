@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a01a8aa119b03122c2d69c3b456",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قرارات-وزارية/1975/165-قرار-وزارى-بإنشاء-شركة-مساهمة-متمتعة-بجنسية-جمهورية-مصر-العربية-باسم-شركة-النيل",
+ "act_title": "قرار وزارى رقم 165 لسنة 1975 بإنشاء شركة مساهمة متمتعة بجنسية جمهورية مصر العربية باسم \"شركة النيل العامة للنقل الثقيل\"",
+ "provision": "قرارات-وزارية/1975/165-قرار-وزارى-بإنشاء-شركة-مساهمة-متمتعة-بجنسية-جمهورية-مصر-العربية-باسم-شركة-النيل#art:2-2",
+ "quoted_words": "- اسم هذه الشركة هو شركة النيل العامة للنقل الثقيل، (إحدى شركات المؤسسة المصرية العامة للنقل البرى للبضائع.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=50121&Type=6&NID=63999",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00gx2xc56",
+ "proof_ids": []
+}

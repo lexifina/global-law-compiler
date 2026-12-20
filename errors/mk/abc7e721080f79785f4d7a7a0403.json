@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abc7e721080f79785f4d7a7a0403",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "upatstvo/2015/sv036-35910",
+ "act_title": "Упатство за практикување на медицина заснована на докази за метотрексат во терапијата на ревматските заболувања",
+ "provision": "upatstvo/2015/sv036-35910#art:1",
+ "quoted_words": "Со ова упатство се пропишува практикувањето на на медицина заснована на докази при терапијата на ревматските заболувања со метотраксат.",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=35910",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k218c0e",
+ "proof_ids": []
+}

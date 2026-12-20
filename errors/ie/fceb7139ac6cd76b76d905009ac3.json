@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fceb7139ac6cd76b76d905009ac3",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2006/8-sea-fisheries-and-maritime-jurisdiction-act-2006",
+ "act_title": "Sea-Fisheries and Maritime Jurisdiction Act 2006",
+ "provision": "acts/2006/8-sea-fisheries-and-maritime-jurisdiction-act-2006#sec:15",
+ "quoted_words": "(5) In this section “internal waters” means the internal waters of the State (within the meaning of section 86).",
+ "reason": "cites section 86, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/2006/act/8/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vv9yg60",
+ "proof_ids": []
+}

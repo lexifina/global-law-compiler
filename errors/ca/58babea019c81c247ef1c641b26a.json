@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "58babea019c81c247ef1c641b26a",
+ "country": "ca",
+ "kind": "Numbers and dates",
+ "act": "acts/bylaw/2005/2005-127",
+ "act_title": "2005-127 | City of North Bay",
+ "provision": "acts/bylaw/2005/2005-127#text",
+ "quoted_words": "which was passed by Council at its Regular Meeting held on Monday, March 29, 2005;",
+ "reason": "'Monday, March 29, 2005': 2005-03-29 is not a Monday",
+ "official_url": "https://northbay.ca/media/hp0llwsx/2005_127.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00aem6t92",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_651f5449a0a54602",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

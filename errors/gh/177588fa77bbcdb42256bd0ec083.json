@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "177588fa77bbcdb42256bd0ec083",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1960/32-legal-profession",
+ "act_title": "Legal Profession Act, 1960 (Act 32)",
+ "provision": "acts/1960/32-legal-profession#sec:43",
+ "quoted_words": "Every person who draws or prepares any legal document for reward shall endorse or cause to be endorsed thereon his name and address; and any person omitting so to do shall be liable on summary conviction to a fine not exceeding £G10.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1961-01-12",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1879",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv0be21",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b58d3cdbc5e97d698d284b532ee6",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/ordinance/1980/c1701-465241-08775027",
+ "act_title": "宇検村職員の給与に関する条例",
+ "provision": "acts/ordinance/1980/c1701-465241-08775027#text",
+ "quoted_words": "午後10時から翌日の午後５時",
+ "reason": "Compare the clock labels for overnight work. Extended periods can be deliberate.",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac1701-465241-08775027&all=true&wt=json",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dypz2b4",
+ "proof_ids": []
+}

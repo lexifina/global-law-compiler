@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7fceb5172b7d738583f6761ec1aa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-consommation",
+ "act_title": "Code de la consommation",
+ "provision": "codes/code-de-la-consommation#art:r412-26",
+ "quoted_words": "2° Les dispositions des articles 1er à 7 du règlement d'exécution (UE) n° 29/2012 de la Commission du 13 janvier 2012 modifié relatif aux normes de commercialisation de l'huile d'olive ;",
+ "reason": "cites règlement d'exécution (UE) n° 29/2012, which is repealed since 2022-11-23 (replaced by CELEX 32022R2104)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n00gne9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dea501d4e43ae64072f40b396596",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "1996/12/arrete-1996-12-05-179096",
+ "act_title": "Arrêté du 5 décembre 1996 relatif au transport des marchandises dangereuses par route (dit << arrêté ADR >>) (Matières dangereuses no 1)",
+ "provision": "1996/12/arrete-1996-12-05-179096#art:37",
+ "quoted_words": "Outre les produits visés au marginal 31 500 (2), le carburéacteur [classe 3, 31o c), code danger 30, code matière 1863) transporté dans des citernes à produits multiples peut être signalisé par des panneaux orange portant les codes 33-1203.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kczg778",
+ "proof_ids": []
+}

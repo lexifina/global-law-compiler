@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1bfd34d3b939ef47b2e1b2b8fc4c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2002/15",
+ "act_title": "Disposizioni per la formazione del bilancio annuale 2003 e pluriennale 2003-2005 della provincia autonoma di Trento (legge finanziaria).",
+ "provision": "acts/legge-provinciale/2002/15#art:13",
+ "quoted_words": "o, come individuati in termini complessivi secondo le modalita' di calcolo di cui all'Art. 29, comma 2, del decreto legislativo 30 marzo 2001, n. 165 (Norme generali sull'ordinamento del lavoro alle dipendenze delle amministrazioni pubbliche. Il predetto corso-concorso e' riservato a docenti iscritt",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/10/25/003R0423/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0hqh22",
+ "proof_ids": []
+}

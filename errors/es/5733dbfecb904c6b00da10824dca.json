@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5733dbfecb904c6b00da10824dca",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley-organica/2012/BOE-A-2012-15648",
+ "act_title": "Ley Orgánica 8/2012, de 27 de diciembre, de medidas de eficiencia presupuestaria en la Administración de Justicia, por la que se modifica la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+ "provision": "estatal/ley-organica/2012/BOE-A-2012-15648#aunico",
+ "quoted_words": "«1. Los funcionarios tendrán derecho a disfrutar, durante cada año natural, de unas vacaciones retribuidas de veintidós días hábiles, o de de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fuera menor. A estos efectos, no se considerarán como días hábiles los sáb",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-15648",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hs9prf2",
+ "proof_ids": []
+}

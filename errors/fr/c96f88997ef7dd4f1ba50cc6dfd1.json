@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c96f88997ef7dd4f1ba50cc6dfd1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/12/arrete-2016-12-14-623675",
+ "act_title": "Arrêté du 14 décembre 2016 portant ouverture des concours d'admission au cycle de formation des élèves attachés d'administration hospitalière",
+ "provision": "2016/12/arrete-2016-12-14-623675#text",
+ "quoted_words": "La troisième épreuve écrite d'admissibilité se déroulera le jeudi 9 juin 2017 de 13 heures à 16 heures (heure de Paris).",
+ "reason": "'jeudi 9 juin 2017': 2017-06-09 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfazzb9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7eaa7747204a00e5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

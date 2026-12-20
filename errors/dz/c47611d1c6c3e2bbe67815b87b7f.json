@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c47611d1c6c3e2bbe67815b87b7f",
+ "country": "dz",
+ "kind": "Punctuation",
+ "act": "loi/2013/13-07",
+ "act_title": "Loi n° 13-07 du 29 octobre 2013 portant organisation de la profession d'avocat",
+ "provision": "loi/2013/13-07#art:35",
+ "quoted_words": "— les magistrats ayant exercé de manière effective pendant au moins dix (10 années ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2013/F2013055.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00g869433",
+ "proof_ids": []
+}

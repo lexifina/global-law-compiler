@@ -1,0 +1,11 @@
+Private lawspec research, 16 December 2026. Not for distribution.
+Method and adapted audit: https://github.com/AxiomMath/lean-openssl
+revision a539d749c64cc7b23d894fa443c4c766e073c321 (Apache License 2.0,
+see LICENSE, unchanged). No top-level NOTICE in the snapshot. Audit.lean
+adapts spec-framework/Audit.lean (module inspection and constant checks);
+modified for the local module frontier, type and witness checks. Other new
+files use the ideas, not upstream code or text. data/openssl is the unmodified
+read-only source reference and is never in the build or transfer set.
+prior/Juris*.lean and prior/Juris/* from method-theory and prior/Replay.lean
+from formal-bulk, private, SHA-256 inventory PRIOR.sha256. Generated split
+files are rearrangements of these sources, not independently written law.

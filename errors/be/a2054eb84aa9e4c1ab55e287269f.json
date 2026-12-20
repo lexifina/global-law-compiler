@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2054eb84aa9e4c1ab55e287269f",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/affaires-economiques-agriculture/1981/1981000362",
+ "act_title": "26 FEVRIER 1981. - Arrêté royal portant des mesures d'encouragement de l'économie de combustibles dans les secteurs de l'horticulture et de la pêche maritime.",
+ "provision": "arrete/affaires-economiques-agriculture/1981/1981000362#art:2",
+ "quoted_words": "Autres legumes legerement chauffes) ............................... 28 F/",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1981000362&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004cskk23",
+ "proof_ids": []
+}

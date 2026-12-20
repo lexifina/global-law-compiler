@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d38a1fac509672816187737606f",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd-mladenovac/2026/64-2",
+ "act_title": "Одлука о завршном рачуну буџета Градске општине Младеновац за 2025. годину",
+ "provision": "local/beograd-mladenovac/2026/64-2#art:4",
+ "quoted_words": "III. Нето готовински ток из из пословних активности инвестирања (I - II) 49.892",
+ "reason": "'из из': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2026/64-2026.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020hzg528",
+ "proof_ids": []
+}

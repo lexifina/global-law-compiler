@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc4091cf5bc98569b8f886701956",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihomoravsky/obec-hlina/2023/2",
+ "act_title": "Požární řád obce Hlína",
+ "provision": "local/jihomoravsky/obec-hlina/2023/2#art:9",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany z požárního poplachového plánu Jihomoravského kraje kraje.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPSDVPLROEQL74E",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00eade67f",
+ "proof_ids": []
+}

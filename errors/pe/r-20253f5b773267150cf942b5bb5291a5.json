@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:20253f5b773267150cf942b5bb5291a5",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2022/acuerdo-de-concejo-83-2022-mph-acm",
+ "act_title": "Acuerdo de Concejo N.° 83 - 2022 - MPH/ACM",
+ "provision": "acts/acuerdo-de-concejo/2022/acuerdo-de-concejo-83-2022-mph-acm#text",
+ "quoted_words": "jueves 12 de agosto de 2022",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3542325/acm22083.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pnzgv11",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_2aa8e8d6f730a66f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

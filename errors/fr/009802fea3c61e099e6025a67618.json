@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "009802fea3c61e099e6025a67618",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/decret/1985/decret-85-1018",
+ "act_title": "Décret n°85-1018 du 24 septembre 1985 n° 85-1018 du 24 septembre 1985 fixant le régime financier des céréales pour la campagne 1985-1986",
+ "provision": "textes/decret/1985/decret-85-1018#art:5",
+ "quoted_words": "Les collecteurs agréés et les producteurs grainiers versent à la direction générale des impôts, dans les conditions fixées par l'article 25 du décret n° 59-909 du 31 juin 1959 :",
+ "reason": "'31 juin 1959': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mznsqf0",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_2b7794ad7a0ef1e8",
+  "pf-a8adc65b198a#date_1959_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

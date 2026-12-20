@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4a0308639841a723142f28555925",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2019/619",
+ "act_title": "Rozporządzenie Ministra Infrastruktury z dnia 27 grudnia 2018 r. w sprawie struktury polskiej przestrzeni powietrznej oraz szczegółowych warunków i sposobu korzystania z tej przestrzeni",
+ "provision": "rozporzadzenie/2019/619#par:2",
+ "quoted_words": "- 39) rozporządzenie nr 551/2004 - rozporządzenie (WE) nr 551/2004 Parlamentu Europejskiego i Rady z dnia 10 marca 2004 r. w sprawie organizacji i użytkowania przestrzeni powietrznej w Jednolitej Europejskiej Przestrzeni Powietrznej (Dz. Urz. UE L 96 z 31.03.2004, str. 20, z późn. zm. - Dz. Urz. UE",
+ "reason": "cites rozporządzenie (WE) nr 551/2004, which is repealed since 2024-12-01 (replaced by CELEX 32024R2803)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2019/619",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xm2vn79",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5cd2d1346008eb3baea2d00e7ce",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2020/139-61",
+ "act_title": "Правилник о Контном оквиру и финансијским извештајима за брокерско-дилерска друштва",
+ "provision": "pravilnik/2020/139-61#art:8",
+ "quoted_words": "убитак по основу обезвређења материјалне имовине књижи се вредносним усклађивањем отворених рачуна набавне вредности и исправке вредности, а на терет рачуна рачуна 681 - Расходи од усклађивања вредности материјалне имовине, односно на терет расположивих ревалоризационих резерви на рачуну 440 - Ревал",
+ "reason": "'рачуна рачуна': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ba1783a3-3648-4817-a8aa-9ac760dc138f",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020p54wb6",
+ "proof_ids": []
+}

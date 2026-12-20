@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "67165a4207c9e85743c8b6e52e67",
+ "country": "es",
+ "kind": "Numbers and dates",
+ "act": "estatal/acuerdo-internacional/1978/BOE-A-1978-26331",
+ "act_title": "Instrumento de Adhesión de España a la Convención sobre el Estatuto de los Refugiados, hecha en Ginebra el 28 de julio de 1951, y al Protocolo sobre el Estatuto de los Refugiados, hecho en Nueva York el 31 de enero de 1967.",
+ "provision": "estatal/acuerdo-internacional/1978/BOE-A-1978-26331#art:37",
+ "quoted_words": "5 de julio de 1922, 31 de mayo de 1921, 12 de mayo de 1926, 30 de junio de 1928 y 30 de julio de 1935, a las Convenciones de 28 de octubre de 1933 y 30 de febrero de 1938, al Protocolo del 14 de septiembre de 1939 y al Acuerdo del 15 de octubre de 1946.",
+ "reason": "'30 de febrero de 1938': no such date",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-26331",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "es",
+ "provision_key": "p:00hmrz8e8",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_a9f3f2a6622aa0a2",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

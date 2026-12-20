@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44692a05aae8f4152cb91af68565",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2014/126",
+ "act_title": "Disposizioni integrative e correttive del decreto legislativo 23 giugno 2011, n. 118, recante disposizioni in materia di armonizzazione dei sistemi contabili e degli schemi di bilancio delle Regioni, degli enti locali e dei loro organismi, a norma degli articoli 1 e 2 della legge 5 maggio 2009, n. 42. (14G00138)",
+ "provision": "normativa/decreto-legislativo/2014/126#ann-a-allegato:a3",
+ "quoted_words": "b) i beni librari qualificabili come \"beni culturali\", ai sensi dell'art. 2 del del D.lgs.42/2004, sono iscritti nello stato patrimoniale alla voce \"Altri beni demaniali\" e non sono assoggettati ad ammortamento;",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ceqx473",
+ "proof_ids": []
+}

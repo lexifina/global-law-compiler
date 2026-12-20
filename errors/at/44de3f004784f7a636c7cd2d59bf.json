@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44de3f004784f7a636c7cd2d59bf",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/1955/asvg",
+ "act_title": "",
+ "provision": "bundesgesetze/1955/asvg#par:700",
+ "quoted_words": "a, 301 Abs. 1, 307a Abs. 4, 366 Abs. 4, 367 Abs. 4, 459h Abs. 2, 471c und 665 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit mit 1. Jänner 2017 in Kraft.\n\n(2) Die §§ 53a Abs. 3b und 58 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2017 treten mit 1. Jänner 2018",
+ "reason": "'mit mit': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:05f2m8w2d",
+ "proof_ids": []
+}

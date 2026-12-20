@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f8d178b386a932326429a4af249",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2021/prav13680",
+ "act_title": "Pravilnik o delih in opremi vozil",
+ "provision": "acts/pravilnik/2021/prav13680#art:51",
+ "quoted_words": "(8) Plinska peč mora ustrezati zahtevam iz Uredbe (ES) št. 661/2009 Evropskega parlamenta in Sveta z dne 13. julija 2009 o zahtevah za homologacijo za splošno varnost motornih vozil, njihovih priklopnikov ter sistemov, sestavnih delov in samostojnih tehničnih enot, namenjenih za taka vozila (UL L št",
+ "reason": "cites Uredbe (ES) št. 661/2009, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV13680",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021h3ybe9",
+ "proof_ids": []
+}

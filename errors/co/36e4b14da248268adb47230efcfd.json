@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36e4b14da248268adb47230efcfd",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "code/codigo-penal",
+ "act_title": "Código Penal (Ley 599 de 2000)",
+ "provision": "code/codigo-penal#art:402",
+ "quoted_words": "etención en la fuente o quien encargado de recaudar tasas o contribuciones públicas no las consigne dentro del término legal, incurrirá en prisión de cuarenta (48) a ciento ocho (108) meses y multa equivalente al doble de lo no consignado sin que supere el equivalente a 1.020.000 UVT.\nEn la misma sa",
+ "reason": "'cuarenta (48)': the words say 40, the figures 48",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d0kzn65",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "959410c8bb0fcd7f020a09585700",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-1645",
+ "act_title": "Real Decreto 102/2011, de 28 de enero, relativo a la mejora de la calidad del aire.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-1645#art:16",
+ "quoted_words": "porcionados. En todo caso, estas medidas deberán ser compatibles con el Programa nacional de techos nacionales de emisión elaborado en el marco de la Directiva 2001/81/CE del Parlamento Europeo y del Consejo, de 23 de octubre de 2001, sobre techos nacionales de emisión de determinados contaminantes",
+ "reason": "cites Directiva 2001/81/CE, which is repealed since 2019-12-31 (replaced by CELEX 32016L2284)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1645",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs0zx2b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10c0cad40e9734efb46a5add4ec0",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1972/19646-establecen-en-salud-programa-piloto-de-servicio-social-en",
+ "act_title": "Decreto Ley N° 19646, Establecen en Salud programa piloto de servicio social en la Amazonía",
+ "provision": "decretos-leyes/1972/19646-establecen-en-salud-programa-piloto-de-servicio-social-en#pre",
+ "quoted_words": "Que es conveniente ampliar la capacitación profesional de los egresados mediante el el ejercicio práctico de ln proSesión en nuevos ambientes;",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/19646.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "",
+ "proof_ids": []
+}

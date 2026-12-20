@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "59c2813c7a4091e01f40beccdc56",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/01/arrete-2021-01-13-080511",
+ "act_title": "Arrêté du 13 janvier 2021 portant ouverture des concours externe, interne et troisième concours sur épreuves d'animateur territorial organisés par le centre interdépartemental de gestion de la grande couronne de la région Ile-de-France (session 2021)",
+ "provision": "2021/01/arrete-2021-01-13-080511#text",
+ "quoted_words": "En conséquence, le jury d'admission de ce concours est fixé au mercredi 13 janvier 2022.",
+ "reason": "'mercredi 13 janvier 2022': 2022-01-13 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9bsd7c",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_686188ea00436a4d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

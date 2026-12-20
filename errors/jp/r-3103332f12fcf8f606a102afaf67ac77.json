@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3103332f12fcf8f606a102afaf67ac77",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2013/law-2013-c2607-082279-06084464",
+ "act_title": "筑西市営住宅条例施行規則",
+ "provision": "acts/regulation/2013/law-2013-c2607-082279-06084464#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-082279-06084464&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d8svef8",
+ "proof_ids": []
+}

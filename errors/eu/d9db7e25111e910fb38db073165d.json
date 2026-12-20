@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9db7e25111e910fb38db073165d",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2022/1925 (Digital Markets Act)",
+ "act_title": "A national authority must send the Commission its draft measure on gatekeepers \"spätestens 30 Tage vor deren Erlass\" (Ge",
+ "provision": "Art. 38 (national measure on gatekeepers: communication of the draft)",
+ "quoted_words": "DE: so teilt sie der Kommission den Entwurf der Maßnahme spätestens 30 Tage vor deren Erlass unter Angabe der Gründe für die Maßnahme mit || ES: comunicará a la Comisión, en un plazo no superior a treinta días antes de su adopción, el proyecto de medidas",
+ "reason": "A national authority must send the Commission its draft measure on gatekeepers \"spätestens 30 Tage vor deren Erlass\" (German; Dutch and Romanian alike: at least 30 days before) but \"en un plazo no superior a treinta días antes\" in Spanish (at most 30 days before).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32022R1925 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32022R1925",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "de, es",
+ "provision_key": "",
+ "proof_ids": []
+}

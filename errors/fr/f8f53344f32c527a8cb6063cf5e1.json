@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f8f53344f32c527a8cb6063cf5e1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2016/arrete-2016-02-23-183877",
+ "act_title": "Arrêté du 23 février 2016 relatif aux fonctions de surveillance exercées par le directeur de la sécurité aéronautique d'Etat pour le compte de la direction de la sécurité de l'aviation civile",
+ "provision": "textes/arrete/2016/arrete-2016-02-23-183877#art:2",
+ "quoted_words": "6. De l'acceptation des changements apportés aux systèmes fonctionnels qu'il décide d'examiner conformément aux dispositions de l'article 10 du règlement (UE) n° 1034/2011 susvisé.",
+ "reason": "cites règlement (UE) n° 1034/2011, which is repealed since 2020-01-01 (replaced by CELEX 32016R1377, 32017R0373)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kapx046",
+ "proof_ids": []
+}

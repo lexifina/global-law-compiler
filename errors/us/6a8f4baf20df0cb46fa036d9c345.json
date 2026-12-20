@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6a8f4baf20df0cb46fa036d9c345",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/code/2026/6e98fd496e58",
+ "act_title": "White County Zoning Ordinance",
+ "provision": "acts/code/2026/6e98fd496e58#sec:4.3.4",
+ "quoted_words": "may not exceed twenty (25) pounds at adult weight.",
+ "reason": "'twenty (25)': the words say 20, the figures 25",
+ "official_url": "https://www.in.gov/counties/white/files/2008-Zoning-Ordinance-Updated-through-020926.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025gfym39",
+ "proof_ids": []
+}

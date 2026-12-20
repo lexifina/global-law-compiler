@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "945d60ea09247b647ed5eac6c024",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1984/24030-establecen-normas-relativas-al-financiamiento-del-sector-publico",
+ "act_title": "Ley N° 24030, ESTABLECEN NORMAS RELATIVAS AL FINANCIAMIENTO DEL SECTOR PUBLICO",
+ "provision": "leyes/1984/24030-establecen-normas-relativas-al-financiamiento-del-sector-publico#art:200",
+ "quoted_words": "isterio de Economía, Finanzas y Comercio reconocerá con cargo al Servicio de la Deuda Pública el monto total de las créditos de corto plazo otorgados por por el Banco de la Nación en moneda ex tranjera en apoyo al Tesoro Público hasta por US$ 340'000,000.00, Tal reconocimiento se efectuará mediante",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24030.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pybj81e",
+ "proof_ids": []
+}

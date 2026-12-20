@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "59190c125fa023b989fc49c91d0c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/02/arrete-2013-01-16-090505",
+ "act_title": "Arrêté du 16 janvier 2013 autorisant au titre de l'année 2013 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire administratif de classe supérieure relevant des ministres chargés des affaires sociales",
+ "provision": "2013/02/arrete-2013-01-16-090505#text",
+ "quoted_words": "Les dossiers d'inscription par voie postale devront obligatoirement être transmis à l'adresse ci-dessous, au plus tard le jeudi 28 mars 2012, à minuit, le cachet de la poste faisant foi :",
+ "reason": "'jeudi 28 mars 2012': 2012-03-28 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k7b9q69",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_0c43982bc314dd83",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

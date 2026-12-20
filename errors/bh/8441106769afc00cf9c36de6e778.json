@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8441106769afc00cf9c36de6e778",
+ "country": "bh",
+ "kind": "Punctuation",
+ "act": "القرارات/قرار-محافظ-مصرف-البحرين-المركزي/2017/9",
+ "act_title": "العنوان: \"قرار محافظ مصرف البحرين المركزي رقم (9) لسنة 2017 بشأن منْح ترخيص لشركة آي بي كابيتال ش.م.ب (مقفلة)\"",
+ "provision": "القرارات/قرار-محافظ-مصرف-البحرين-المركزي/2017/9#art:1",
+ "quoted_words": "تُمنح شركة آي بي كابيتال ش.م.ب (مقفلة) ترخيص (شركة استثمار- الفئة 1.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:005jvas68",
+ "proof_ids": []
+}

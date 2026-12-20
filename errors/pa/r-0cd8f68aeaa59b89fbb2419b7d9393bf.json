@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:0cd8f68aeaa59b89fbb2419b7d9393bf",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/2008/0045-aprueba-acuerdo-servicios-aereos-entre-gobierno",
+ "act_title": "Ley 45 de 2008: POR LA CUAL SE APRUEBA EL ACUERDO DE SERVICIOS AEREOS ENTRE EL GOBIERNO DE LA REPUBLICA DE PANAMA Y EL GOBIERNO DE LA REPUBLICA DE CUBA, HECHO EN LA HABANA, CUBA, EL 5 DE NOVIEMBRED DE 2007.",
+ "provision": "leyes/2008/0045-aprueba-acuerdo-servicios-aereos-entre-gobierno#art:11",
+ "quoted_words": "miércoles 16 de julio de 2006",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/5e27305b-648d-4a31-b7b5-636266f1e288",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pkbt1fc",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_c396e404d97a86d3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

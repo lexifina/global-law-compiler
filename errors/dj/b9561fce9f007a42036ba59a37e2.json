@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b9561fce9f007a42036ba59a37e2",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2017/2017-072-pr-mi-requisition-des-vehicules-administratifs-a-locca",
+ "act_title": "Décret n° 2017-072/PR/MI portant réquisition des véhicules administratifs à l’occasion des Elections Régionales et Communales du 24 février et 17 mars 2017.",
+ "provision": "decrets/2017/2017-072-pr-mi-requisition-des-vehicules-administratifs-a-locca#art:1",
+ "quoted_words": "ant à l’administration et aux établissements publics sont réquisitionnés en tant que de besoin pour une durée de trois jours (3 jours) du jeudi 23 au samedi 25 avril 2017 pour l’organisation des Elections Régionales et Communales du 24 février 2017.",
+ "reason": "'samedi 25 avril 2017': 2017-04-25 is not a samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n2017-072-pr-mi-portant-requisition-des-vehicules-administratifs-a-loccasion-des-elections-regionales-et-communales-du-24-fevrier-et-17-mars-2017/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00fa28w64",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c46bb4bec3a610a1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f78d6684dba6cbd672b490b48a82",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/051580032032/ortsrecht/abfallentsorgungssatzung",
+ "act_title": "(Abfallentsorgungssatzung)",
+ "provision": "kommunen/051580032032/ortsrecht/abfallentsorgungssatzung#par:6",
+ "quoted_words": "(2) Gefährliche Abfälle im Sinne des § 3 Abs. 5 KrWG i. V. m. § 48 KrWG sowie der Abfall-Verzeichnis-Verordnung) dürfen nur zu den von der TBV AöR bekannt gegebenen Terminen an den Sammelfahrzeugen angeliefert werden. Die Standorte der mobilen Sammelfahrzeuge werden von der TBV AöR bekannt gegeben u",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f0bkxd3",
+ "proof_ids": []
+}

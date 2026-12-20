@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b70cdd0b479bebd5f75da0090fb4",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2005/fpg",
+ "act_title": "",
+ "provision": "bundesgesetze/2005/fpg#par:2",
+ "quoted_words": "- 20. Visumpflichtverordnung: die Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie die Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl.",
+ "reason": "cites Verordnung (EG) Nr. 539/2001, which is repealed since 2018-12-17 (replaced by CELEX 32018R1806)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002ge1r5a",
+ "proof_ids": []
+}

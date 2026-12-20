@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ba75088fb25b63749d8166a215f",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2023/decreto-de-alcaldia-004-2023-mdsmm",
+ "act_title": "Aprueban las Bases del Sorteo para los Vecinos Puntuales de la Municipalidad Distrital de Santa María del Mar (Sorteo VPSMM Diciembre 2023)",
+ "provision": "acts/decreto-de-alcaldia/2023/decreto-de-alcaldia-004-2023-mdsmm#text",
+ "quoted_words": "Que, la Gerencia de Asesoría Jurídica emite opinión favorable respecto a la aprobación de las bases del del sorteo para los vecinos puntuales de la Municipalidad Distrital de Santa María del Mar-Sorteo VPSMM diciembre 2023.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://busquedas.elperuano.pe/dispositivo/NL/2199302-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqwrcf4",
+ "proof_ids": []
+}

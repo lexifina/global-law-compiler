@@ -1,0 +1,76 @@
+name: "A linting or macro library entry"
+description: "A rule or engine for bill impact, collisions or internal inconsistency (glc-macro/1). For more than one file, open a pull request instead."
+title: "[linting] "
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: "Format: [docs/contributing](https://github.com/lexifina/global-law-compiler/blob/main/docs/contributing/README.md). What happens next: [pipeline](https://github.com/lexifina/global-law-compiler/blob/main/docs/contributing/pipeline.md). Do not include personal data about anyone."
+  - type: input
+    id: l_title
+    attributes:
+      label: "Name"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area"
+      multiple: false
+      options: ["bill-impact", "collisions", "internal-consistency"]
+    validations:
+      required: true
+  - type: dropdown
+    id: form
+    attributes:
+      label: "Form"
+      multiple: false
+      options: ["rule", "engine"]
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "What it does"
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: "Code (one Python file, standard library only)"
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: metric
+    attributes:
+      label: "Your own score, if measured: metric"
+  - type: input
+    id: value
+    attributes:
+      label: "Value"
+  - type: input
+    id: on
+    attributes:
+      label: "Measured on"
+  - type: dropdown
+    id: credit
+    attributes:
+      label: "How to credit you"
+      description: "Shown with the record of what you contributed."
+      multiple: false
+      options: ["My GitHub handle", "The name below", "Anonymous"]
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: "Name to credit"
+      description: "Only if you chose a name above."
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: "Licence"
+      options:
+        - label: "I dedicate this contribution to the public domain (CC0 1.0), like the rest of this repository."
+          required: true

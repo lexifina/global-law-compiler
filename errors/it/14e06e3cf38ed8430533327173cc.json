@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14e06e3cf38ed8430533327173cc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2023/law-2023-regolamento-di-contabilita-2020-f49999ab",
+ "act_title": "Regolamento di contabilità 2020",
+ "provision": "acts/regolamento/2023/law-2023-regolamento-di-contabilita-2020-f49999ab#art:58",
+ "quoted_words": "la cui utilità si esaurisce al momento dell’utilizzo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.canazei.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-di-contabilita-2020",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bt8yj3e",
+ "proof_ids": []
+}

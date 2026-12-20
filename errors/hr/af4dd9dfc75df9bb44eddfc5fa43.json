@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af4dd9dfc75df9bb44eddfc5fa43",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2013/3154",
+ "act_title": "Zakon o izmjeni i dopuni Zakona o cestama",
+ "provision": "zakon/2013/3154#art:1",
+ "quoted_words": "(6) Ministarstvo je obvezno podatke dostavljene prema stavku 5. ovoga ovoga članka čuvati i koristiti se njima u skladu s propisima kojima se uređuje zaštita osobnih podataka. Ministarstvo nije dužno o traženju podataka obavijestiti osobe na koje se ti podaci odnose ako bi to onemogućilo, otežalo il",
+ "reason": "'ovoga ovoga': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/148/3154",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rs7w531",
+ "proof_ids": []
+}

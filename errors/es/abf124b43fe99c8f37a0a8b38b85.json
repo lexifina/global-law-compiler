@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abf124b43fe99c8f37a0a8b38b85",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2025/007949763",
+ "act_title": "ORDEN ECD/616/2025, de 4 de junio, por la que se regula el Programa de Bachillerato de Investigación/Excelencia en la Comunidad Autónoma de Aragón.",
+ "provision": "acts/order/2025/007949763#art:10",
+ "quoted_words": "6. Aquel alumno o alumna, a pesar de haber superado superado el proceso de selección del Programa de Bachillerato de Investigación/Excelencia y de haber participado en el proceso de escolarización ordinario, no obtuviera una plaza en el primer curso de Bachillerato en el centro que imparte el Progra",
+ "reason": "'superado superado': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/o/2025/06/04/ecd616/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h1kxr48",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef0a3d837d863b909b9b820b3662",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mgs",
+ "act_title": "Maagaasiseadus (MGS)",
+ "provision": "seadused/mgs#para:16",
+ "quoted_words": "- 2⁴) teeb koostööd Euroopa maagaasi ülekandesüsteemi haldurite võrgustiku raames piirkondlikul ja Euroopa Liidu tasandil maagaasituru tõhusaks toimimiseks Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 sätestatud nõuete kohaselt;",
+ "reason": "cites määruses (EÜ) nr 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026095",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grftp57",
+ "proof_ids": []
+}

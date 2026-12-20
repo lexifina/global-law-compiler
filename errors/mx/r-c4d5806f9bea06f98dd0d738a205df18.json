@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:c4d5806f9bea06f98dd0d738a205df18",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/ley/2020",
+ "act_title": "",
+ "provision": "acts/ley/2020#scjn:145366",
+ "quoted_words": "martes 27 de noviembre de 2020",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m37rzb5",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_701fa3510b7a38b1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

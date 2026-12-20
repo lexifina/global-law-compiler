@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c881a6d57ffea54ccde167845ae9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2001/03/arrete-2001-03-26-222396",
+ "act_title": "Arrêté du 26 mars 2001 portant ouverture au titre de l'année 2001 de concours pour le recrutement de conservateurs territoriaux du patrimoine",
+ "provision": "2001/03/arrete-2001-03-26-222396#text",
+ "quoted_words": "Ces dossiers devront être soit déposés (avant 17 heures), soit postés à l'adresse de l'Ecole nationale du patrimoine, au plus tard le vendredi 31 mai 2001 (date de clôture des inscriptions) (le cachet de la poste faisant foi).",
+ "reason": "'vendredi 31 mai 2001': 2001-05-31 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ks31769",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e4e46dd627ebfd70",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

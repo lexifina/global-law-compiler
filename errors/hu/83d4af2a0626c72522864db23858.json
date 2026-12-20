@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83d4af2a0626c72522864db23858",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2020/12-2020-korm-rendelet",
+ "act_title": "12/2020. (II. 7.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2020/12-2020-korm-rendelet#art:24e",
+ "quoted_words": "24/E. § (1)[^69] A szakképzési államigazgatási szerv az engedély megadásával egyidejűleg egyidejűleg az akkreditált szakképzési vizsgaközpontot felveszi az engedéllyel rendelkező akkreditált szakképzési vizsgaközpontok hatósági nyilvántartásába (a továbbiakban: nyilvántartás).",
+ "reason": "'egyidejűleg egyidejűleg': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2020-12-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00srm8bc0",
+ "proof_ids": []
+}

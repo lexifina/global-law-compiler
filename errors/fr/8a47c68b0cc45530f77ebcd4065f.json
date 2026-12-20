@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a47c68b0cc45530f77ebcd4065f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-03-12-634695",
+ "act_title": "Arrêté du 12 mars 2003 relatif à l'industrie du verre et de la fibre minérale",
+ "provision": "textes/arrete/2003/arrete-2003-03-12-634695#art:16",
+ "quoted_words": "locaux contenant des gaz inflammables liquéfiés, des liquides inflammables de première catégorie ou des solides facilement inflammables au sens de la directive \" étiquetage \" n° 67/548/CEE doivent être classées dans ces zones. Dans ces zones, les installations électriques doivent être réduites à ce",
+ "reason": "cites directive \" étiquetage \" n° 67/548/CEE, which is repealed since 2015-05-31 (replaced by CELEX 32008R1272)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mgyp8bb",
+ "proof_ids": []
+}

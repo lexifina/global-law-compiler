@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b666e6d728decb69d4bb13136995a839",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/1988/67",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e",
+ "provision": "normativa/legge/1988/67#tabella:d",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ckrp366",
+ "proof_ids": []
+}

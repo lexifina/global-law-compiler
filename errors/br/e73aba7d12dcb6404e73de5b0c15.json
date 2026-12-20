@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e73aba7d12dcb6404e73de5b0c15",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2021/275",
+ "act_title": "DECRETO N° 275 DE 17 DE MAIO DE 2021",
+ "provision": "acts/decreto/2021/275#art:1",
+ "quoted_words": "40 (vinte) horas semanais, a partir do dia 18 de maio de 2021.",
+ "reason": "'40 (vinte)': the words say 20, the figures 40",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6d439f5d-bf33-43b3-8e6b-e4ffff92ea0d/resource/0630df90-ee83-4bb5-b6ee-51b93f4ba69b/download/cigadados_publicacoes_2021_05_18.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008zj1ad9",
+ "proof_ids": []
+}

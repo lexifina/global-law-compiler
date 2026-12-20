@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:901086ab5d0f0a514908f40755f9a5c2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/57649_PLU_20260818",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Servigny-lès-Sainte-Barbe",
+ "provision": "acts/reglement/2026/57649_PLU_20260818#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57649/15e25c10c72cc46fa326e85834aa2ea4/57649_reglement_20260818.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2r6769",
+ "proof_ids": []
+}

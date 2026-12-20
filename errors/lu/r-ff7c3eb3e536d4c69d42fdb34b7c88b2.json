@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ff7c3eb3e536d4c69d42fdb34b7c88b2",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1921/1921-10-14-n2",
+ "act_title": "Règlement communal du 14 octobre 1921 concernant les jeux et amusements publics - Esch-s.-Alz.",
+ "provision": "acts/rc/1921/1921-10-14-n2#pre",
+ "quoted_words": "Samedi, 4 janvier 1922",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1921/10/14/n2/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01ht3m5d2",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_7dbd7ce01dfeccfd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

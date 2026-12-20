@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6174bd1eb2bb978f31f87e6f4280",
+ "country": "ua",
+ "kind": "Repeated word",
+ "act": "zakony/1998/330-xiv-zakhyst-natsionalnoho-tovarovyrobnyka-vid",
+ "act_title": "Про захист національного товаровиробника від демпінгового імпорту",
+ "provision": "zakony/1998/330-xiv-zakhyst-natsionalnoho-tovarovyrobnyka-vid#art:10",
+ "quoted_words": "авки; 3) надходження в країну імпорту імпорту, який може значно вплинути на",
+ "reason": "The word “import” appears twice.",
+ "official_url": "https://zakon.rada.gov.ua/laws/show/330-14",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "uk",
+ "provision_key": "p:024e967c2",
+ "proof_ids": []
+}

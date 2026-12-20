@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a52e37b9bb21f6eb1cdd2de1d5ff",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1963/1478",
+ "act_title": "Riconoscimento, agli effetti civili, della erezione della Parrocchia di San Giuseppe, in localita' Pilotti del comune di Penna San Giovanni (Macerata).",
+ "provision": "normativa/dpr/1963/1478#art:1",
+ "quoted_words": "arzo 1903, integrato con dichiarazione di pari data, relativo alla erezione della Parrocchia di San Giuseppe, in localita' Pilotti del comune di Penna) San Giovanni (Macerata).\n\nVisto, il Guardasigilli: BOSCO\n\nRegistrato alla Corte dei conti, addi' 29 ottobre 1963\n\nAtti del Governo, registro n. 175,",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjqpg90",
+ "proof_ids": []
+}

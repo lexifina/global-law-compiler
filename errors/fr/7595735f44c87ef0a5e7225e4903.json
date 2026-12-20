@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7595735f44c87ef0a5e7225e4903",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-02-09-243054",
+ "act_title": "Arrêté du 9 février 2009 fixant les caractéristiques et le mode de pose des plaques d'immatriculation des véhicules",
+ "provision": "textes/arrete/2009/arrete-2009-02-09-243054#art:3",
+ "quoted_words": "― du paragraphe 2 de l'annexe II à la directive 74/151/CEE susvisée pour les véhicules des catégories internationales T, R et S ;",
+ "reason": "cites directive 74/151/CEE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0063)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kd9t080",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c86fc18a8d248d8e8615c85a1a0c",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/2004/eu-jzg",
+ "act_title": "",
+ "provision": "bundesgesetze/2004/eu-jzg#par:140",
+ "quoted_words": "1 Z 3, § 97a samt Überschrift, § 120 Abs. 2 und die Änderung des Anhangs IV samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit mit 1. Juni 2020 in Kraft. Gleichzeitig treten § 38 samt Überschrift, § 64 Abs. 5 bis 7, § 68 samt Überschrift, § 68a Abs. 2 bis 4, § 140 Abs. 9 s",
+ "reason": "'mit mit': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jkaz58",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9969163443962bda3ad3a9de19af",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/11/arrete-2019-11-22-424526",
+ "act_title": "Arrêté du 22 novembre 2019 autorisant au titre de l'année 2020 l'ouverture d'un concours interne à caractère professionnel pour l'accès au corps des ingénieurs des ponts, des eaux et des forêts",
+ "provision": "2019/11/arrete-2019-11-22-424526#text",
+ "quoted_words": "Le dossier imprimé dûment complété devra être renvoyé obligatoirement par voie postale et en recommandé simple à la même adresse au plus tard le jeudi 31 janvier 2020 (date de clôture des inscriptions), le cachet de la poste faisant foi.",
+ "reason": "'jeudi 31 janvier 2020': 2020-01-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00myx7rba",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_c57a7bde78e31a8c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

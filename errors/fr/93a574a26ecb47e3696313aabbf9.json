@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93a574a26ecb47e3696313aabbf9",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/1965/arrete-1965-03-23-271908",
+ "act_title": "Arrêté du 23 mars 1965 portant approbation du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP)",
+ "provision": "textes/arrete/1965/arrete-1965-03-23-271908#art:ct2",
+ "quoted_words": "FR ROW 1: 3,5 mètres pour les établissements recevant moins de 1 500 personnes || FR ROW 2: 7 mètres pour les établissements recevant plus de 1 500 personnes",
+ "reason": "Gap at 1500: rows: 1 = access roads 3.5 m wide; 2 = access roads 7 m wide",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

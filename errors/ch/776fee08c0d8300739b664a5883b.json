@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "776fee08c0d8300739b664a5883b",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "5-3-2",
+ "act_title": "Vertrag über den gemeinsamen regionalen Bevölkerungsschutz und den Zivilschutz",
+ "provision": "5-3-2#art:1",
+ "quoted_words": "2 Sie setzen die Massnahmen des Zivilschutzes mit Ausnahme der Bestimmungen über die öffentlichen und privaten Personenschutzräume) gemeinsam um.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://reglemente.stadt-solothurn.ch/app/de/texts_of_law/5.3-2",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b8ack14",
+ "proof_ids": []
+}

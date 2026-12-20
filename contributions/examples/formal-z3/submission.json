@@ -1,0 +1,14 @@
+{
+ "schema": "glc-contribution/1",
+ "type": "formal",
+ "title": "Example: a gap between two bands, in SMT-LIB",
+ "contributor": {"credit_as": "anonymous"},
+ "licence": "CC0-1.0",
+ "system": "z3",
+ "files": ["band_gap.smt2"],
+ "statement": "Two bands [0, 1000] and [1002, 5000] leave exactly one uncovered amount in [0, 5000]; starting the second band at 1001 closes the gap.",
+ "declarations": ["band_gap.smt2"],
+ "expected": [{"file": "band_gap.smt2", "answers": ["sat", "unsat"]}],
+ "reuse": "The same two checks apply to any pair of bands of an amount, age or period: replace the four bounds.",
+ "claims_defect": false
+}

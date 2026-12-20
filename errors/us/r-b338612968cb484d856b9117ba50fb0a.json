@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b338612968cb484d856b9117ba50fb0a",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/title-65",
+ "act_title": "Oklahoma Statutes, Title 65: Public Libraries",
+ "provision": "code/title-65#sec:4-102",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os65.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026jsap4f",
+ "proof_ids": []
+}

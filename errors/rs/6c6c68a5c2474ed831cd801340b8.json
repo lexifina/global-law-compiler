@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c6c68a5c2474ed831cd801340b8",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2016/56-20",
+ "act_title": "Уредба o уговору о откупу електричне енергије",
+ "provision": "uredba/2016/56-20#pre",
+ "quoted_words": "1) ПРОДАВАЦ ће се ослободити свих обавеза које произлазе из или су у вези са Уговором о откупу после после Дана преноса;",
+ "reason": "'после после': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/cdafaf9b-aca1-4216-8bb6-018024c06766",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020pghn4f",
+ "proof_ids": []
+}

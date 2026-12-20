@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c42e8a335b3ee929456e667cc865",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "regulament/cnvm/2005/13",
+ "act_title": "Regulamentul nr. 13/2005 privind autorizarea și funcționarea depozitarului central, caselor de compensare și contrapărților centrale",
+ "provision": "regulament/cnvm/2005/13#art:221",
+ "quoted_words": "Regulamentul 12/1996 privind privind autorizarea și funcționarea societăților de compensare, decontare și depozitare pentru valori mobiliare, aprobat prin Ordinul Președintelui C.N.V.M. nr. 23 din 10 septembrie 1996 și publicat în Monitorul Oficial al României nr. 276 din 6 noiembrie 1996;",
+ "reason": "'privind privind': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/119051",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zw9a53a",
+ "proof_ids": []
+}

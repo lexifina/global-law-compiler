@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c90a0a2278ffb0b2a654eeae0486",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2021/1722",
+ "act_title": "Commission Delegated Regulation (EU) 2021/1722 of 18 June 2021 supplementing Directive (EU) 2015/2366 of the European Parliament and of the Council with regard to regulatory technical standards specifying the framework for cooperation and the exchange of information between competent authorities of the home and the host Member States in the context of supervision of payment institutions and electronic money institutions exercising cross-border provision of payment services (Text with EEA relevance)",
+ "provision": "regulation/2021/1722#art:1",
+ "quoted_words": "business activities carried out in their territories, including the frequency of such reporting, in accordance with Article 29(2), first subparagraph) of Directive (EU) 2015/2366.\n3. This Regulation shall also apply mutatis mutandis to the framework for cooperation, and for the exchange of informat",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R1722",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j5jy81d",
+ "proof_ids": []
+}

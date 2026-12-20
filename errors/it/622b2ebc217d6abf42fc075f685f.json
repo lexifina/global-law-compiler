@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "622b2ebc217d6abf42fc075f685f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1960/1443",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della carta e del cartone, della cellulosa, pasta legno, fibra vulcanizzata e presfibra.",
+ "provision": "normativa/dpr/1960/1443#ccnl-del:28/marzo:1958/part:v",
+ "quoted_words": "4) Assistente che sovraintende alla produzione di cloro e soda in in impianto complesso la cui produzione non sia, inferiore ai q.li 120 di idrato sodico fuso nelle 24 ore.",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01che4913",
+ "proof_ids": []
+}

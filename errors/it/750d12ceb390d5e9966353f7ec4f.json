@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "750d12ceb390d5e9966353f7ec4f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legge/2021/121",
+ "act_title": "Disposizioni urgenti in materia di investimenti e sicurezza delle infrastrutture, dei trasporti e della circolazione stradale, per la funzionalita' del Ministero delle infrastrutture e della mobilita' sostenibili, del Consiglio superiore dei lavori pubblici e dell'Agenzia nazionale per la sicurezza ((delle ferrovie e)) delle infrastrutture stradali",
+ "provision": "normativa/decreto-legge/2021/121#art:3",
+ "quoted_words": "della linea ferroviaria di cui al comma 6 definiscono il disciplinare di esercizio relativo alla parte del tracciato che, in ambito urbano, interseca il il traffico veicolare e i passaggi pedonali. Agli eventuali oneri derivanti dal disciplinare di esercizio di cui al primo periodo, il comune di Tir",
+ "reason": "'il il': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ccve018",
+ "proof_ids": []
+}

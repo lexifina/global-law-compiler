@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac53cf457bf3f9d58190628a9e07",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2019/decret-2019-525",
+ "act_title": "Décret n° 2019-525 du 27 mai 2019 relatif à la sécurité et à l'interopérabilité du système ferroviaire et modifiant ou abrogeant certaines dispositions réglementaires",
+ "provision": "textes/decret/2019/decret-2019-525#art:102",
+ "quoted_words": "rnit une assistance aux victimes en les aidant dans le cadre des procédures de plainte conformément au droit de l'Union européenne, en particulier le règlement (CE) n° 1371/2007 du 23 octobre 2007 sur les droits et obligations des voyageurs ferroviaires, sans préjudice des obligations des autres par",
+ "reason": "cites règlement (CE) n° 1371/2007, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ks9v6cb",
+ "proof_ids": []
+}

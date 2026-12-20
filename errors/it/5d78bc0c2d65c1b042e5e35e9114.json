@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d78bc0c2d65c1b042e5e35e9114",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2015/7",
+ "act_title": "Disposizioni di adeguamento a normative statali e di modifica di norme di carattere finanziario e organizzativo.",
+ "provision": "acts/legge-regionale/2015/7#art:2",
+ "quoted_words": "(Modifica alla legge regionale 21 dicembre 2012, n. 51 (Disposizioni per la formazione del bilancio annuale e pluriennale della Regione",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2015/07/11/15R00336/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm1a8a6",
+ "proof_ids": []
+}

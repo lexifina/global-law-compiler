@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39b74f718de979e2a4efabb344de",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:52",
+ "quoted_words": "1. Kto, wbrew zakazom lub bez dochowania warunków, o których mowa w art. 4-13, art. 15, art. 17, art. 20 i art. 24 rozporządzenia (WE) nr 1005/2009, produkuje, przywozi, wywozi, wprowadza do obrotu lub stosuje substancje zubożające warstwę ozonową lub produkty i urządzenia zawierające substancje kon",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjkc5",
+ "proof_ids": []
+}

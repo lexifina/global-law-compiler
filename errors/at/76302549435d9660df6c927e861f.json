@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76302549435d9660df6c927e861f",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2013/aifmg",
+ "act_title": "",
+ "provision": "bundesgesetze/2013/aifmg#par:9",
+ "quoted_words": "- 3. der AIFM die Richtlinie 2006/49/EG nicht mehr erfüllt, wenn seine Konzession sich auch auf die Dienstleistung der Portfolioverwaltung mit Ermessensspielraum gemäß § 4 Abs. 4 Z 1 erstreckt;",
+ "reason": "cites Richtlinie 2006/49/EG, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5zp9f",
+ "proof_ids": []
+}

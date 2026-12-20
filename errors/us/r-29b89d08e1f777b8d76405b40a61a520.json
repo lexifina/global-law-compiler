@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:29b89d08e1f777b8d76405b40a61a520",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/title-63",
+ "act_title": "Oklahoma Statutes, Title 63: Public Health and Safety",
+ "provision": "code/title-63#sec:1-205",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os63.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026jqfa48",
+ "proof_ids": []
+}

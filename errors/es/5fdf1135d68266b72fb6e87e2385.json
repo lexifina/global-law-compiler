@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5fdf1135d68266b72fb6e87e2385",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-14051",
+ "act_title": "Real Decreto 448/2023, de 13 de junio, por el que se aprueba el Reglamento del Registro Estatal de Asociaciones de Consumidores y Usuarios.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-14051#art:3-5",
+ "quoted_words": "rgano encargado de la gestión del Registro velará por el cumplimiento por parte de las entidades inscritas de los requisitos exigidos en el título II del del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legi",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-14051",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvz6v08",
+ "proof_ids": []
+}

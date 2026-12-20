@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8a011bb822b552ecd9b631486370ecc1",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1974/5550",
+ "act_title": "Acuerdo de Cooperación Suscrito Colombia - UNESCO",
+ "provision": "leyes/1974/5550#art:1",
+ "quoted_words": "el El",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=5589&param2=5928&param3=1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dbtgn14",
+ "proof_ids": []
+}

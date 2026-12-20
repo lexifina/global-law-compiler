@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a000083eed8f609e2d1abc7c7802",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) No 575/2013 (CRR)",
+ "act_title": "The add-on table row \"Over one year, not exceeding five years\" (English) is \"Más de un año pero menos de cinco\" in Spani",
+ "provision": "Art. 274(2), table (residual maturity)",
+ "quoted_words": "EN: Over one year, not exceeding five years || ES: Más de un año pero menos de cinco",
+ "reason": "The add-on table row \"Over one year, not exceeding five years\" (English) is \"Más de un año pero menos de cinco\" in Spanish, whose next row is \"Más de cinco años\": a five-year contract is in no Spanish row.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0575 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32013R0575",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, es",
+ "provision_key": "",
+ "proof_ids": []
+}

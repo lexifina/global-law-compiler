@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "13cf964dac617156db3755abf0d0",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-03-09-756187",
+ "act_title": "Arrêté du 9 mars 2012 fixant les conditions relatives à l'agrément sanitaire des établissements, à caractère fixe et permanent, détenant des spécimens vivants de la faune locale ou étrangère et procédant à des échanges d'animaux et de leurs spermes, embryons et ovules",
+ "provision": "textes/arrete/2012/arrete-2012-03-09-756187#art:22",
+ "quoted_words": "A l'exception des primates non humains, les animaux couverts par les articles 6 à 10 de la directive 92/65/CEE provenant d'un établissement non agréé peuvent être introduits dans un établissement agréé, à condition d'être préalablement soumis à une quarantaine d'au moins trente jours avant d'être in",
+ "reason": "cites directive 92/65/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4qbz87",
+ "proof_ids": []
+}

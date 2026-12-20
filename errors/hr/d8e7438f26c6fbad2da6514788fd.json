@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d8e7438f26c6fbad2da6514788fd",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2010/1222",
+ "act_title": "Pravilnik o tehničkim uvjetima vozila u prometu na cestama",
+ "provision": "pravilnik/2010/1222#art:34",
+ "quoted_words": "(2) Na vozilima iz stavka 1. ovoga članka postavljaju se dva gabaritna svjetla s prednje strane vozila i dva sa stražnje strane vozila sukladno sukladno Direktivi 76/756/EEC, osim L kategorije vozila.",
+ "reason": "'sukladno sukladno': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/51/1222",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rqzcg4c",
+ "proof_ids": []
+}

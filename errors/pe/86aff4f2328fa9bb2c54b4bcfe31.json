@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86aff4f2328fa9bb2c54b4bcfe31",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1986/24533-sustituyen-dos-articulos-del-decreto-ley-no-19846",
+ "act_title": "Ley N° 24533, SUSTITUYEN DOS ARTICULOS DEL DECRETO LEY No. 19846",
+ "provision": "leyes/1986/24533-sustituyen-dos-articulos-del-decreto-ley-no-19846#art:17",
+ "quoted_words": "b) Cuando la causal del retiro sea por limite de de edad, por renovación con menos de treinta años de servicios y el personal comprendido en los alcances del Artículo 4? de la presente Ley, la pensión será igual al 100% de la que percibía el titular al momento del fallecimiento; y,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24533.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pydb1c4",
+ "proof_ids": []
+}

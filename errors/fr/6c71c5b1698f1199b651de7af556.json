@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c71c5b1698f1199b651de7af556",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:5",
+ "quoted_words": "ront, compte tenu des caractéristiques de conception et de construction propres à ces véhicules, ne pas être conformes à certaines dispositions de la directive 76/115/CEE susvisée, notamment en ce qui concerne leur résistance et leur emplacement, pourvu que le nombre minimal d'ancrages requis soit r",
+ "reason": "cites directive 76/115/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfee47f",
+ "proof_ids": []
+}

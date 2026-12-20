@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:aa152eaf923ae49c11d908e1647be013",
+ "country": "cu",
+ "kind": "Numbers and dates",
+ "act": "decretos-leyes/1994/153-regulaciones-de-la-sanidad-vegetal",
+ "act_title": "Decreto Ley Nº 153 - Regulaciones de la sanidad vegetal",
+ "provision": "decretos-leyes/1994/153-regulaciones-de-la-sanidad-vegetal#pre",
+ "quoted_words": "LUNES 12 DE OCTUBRE DE 1996",
+ "reason": "weekday",
+ "official_url": "https://faolex.fao.org/docs/pdf/cub3372.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dqggj36",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d7e8227728708cad",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

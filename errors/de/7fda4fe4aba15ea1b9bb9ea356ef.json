@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7fda4fe4aba15ea1b9bb9ea356ef",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/053150000000/ortsrecht/satzung-zur-aenderung-der-satzung-der-stadt-koeln-ueber-die-erhebung-von-gebuehren-fuer-die-inanspruchnahme-vo",
+ "act_title": "Satzung zur Änderung der Satzung der Stadt Köln über die Erhebung von Gebühren für die Inanspruchnahme von Einrichtungen für obdachlose Personen",
+ "provision": "kommunen/053150000000/ortsrecht/satzung-zur-aenderung-der-satzung-der-stadt-koeln-ueber-die-erhebung-von-gebuehren-fuer-die-inanspruchnahme-vo#par:1",
+ "quoted_words": "(3) Die Wohnfläche wird nach der Verordnung zur Berechnung der Wohnfläche Wohnflächenverordnung), vom 25.11.2003 (BGBl. I S. 2346), in der jeweils geltenden Fassung, berechnet. Die Wohnfläche besteht aus der belegungsfähigen Fläche und – soweit vorhanden – der anteiligen Fläche der Räume, die zur al",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f3jrh63",
+ "proof_ids": []
+}

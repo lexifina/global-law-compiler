@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2e22eb4f26f4ab9f30cf67af57d0",
+ "country": "ua",
+ "kind": "List numbering",
+ "act": "kodeksy/kodeks-zakoniv-pro-pratsiu",
+ "act_title": "Кодекс законів про працю України (затверджений Законом № 322-VIII від 10 грудня 1971 року)",
+ "provision": "kodeksy/kodeks-zakoniv-pro-pratsiu#art:40",
+ "quoted_words": "13) набрання законної сили вироком суду, яким працівника засуджено (крім звільнення від відбування покарання з випробуванням) за вчинення злочину проти основ національної безпеки України;",
+ "reason": "two subdivisions of one list are designated (13)",
+ "official_url": "https://zakon.rada.gov.ua/laws/show/322-08",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "uk",
+ "provision_key": "p:024e8kyc3",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8b26c28f42ec2e26",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

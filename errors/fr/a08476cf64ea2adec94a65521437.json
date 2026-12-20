@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a08476cf64ea2adec94a65521437",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/05/decision-2024-423-584536",
+ "act_title": "Décision n° 2024-423 du 23 mai 2024 en application de l'article 19 de la loi n° 77-729 du 7 juillet 1977 modifiée relative à l'élection des représentants au Parlement européen fixant la durée et le nombre des émissions de la campagne officielle en vue de l'élection des représentants au Parlement européen les 8 et 9 juin 2024",
+ "provision": "2024/05/decision-2024-423-584536#pre",
+ "quoted_words": "10 et 24 avril 2022 et aux élections législatives des 12 et 19 juin 2022, des indications de sondages d'opinion publiés entre le mercredi 8 mai et le mardi 21 mai 2022 inclus, du nombre de conseillers régionaux, et de la contribution de chacune des listes de candidats et des partis et groupements po",
+ "reason": "'mardi 21 mai 2022': 2022-05-21 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ky90a2a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_afa4d1130b8ca13e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

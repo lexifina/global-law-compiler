@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8ca16d4b255eb14410c1b35082e",
+ "country": "es",
+ "kind": "Numbers and dates",
+ "act": "estatal/real-decreto/1990/BOE-A-1990-24442",
+ "act_title": "Real Decreto 1211/1990, de 28 de septiembre, por el que se aprueba el Reglamento de la Ley de Ordenación de los Transportes Terrestres.",
+ "provision": "estatal/real-decreto/1990/BOE-A-1990-24442#disposicionsobrederogacionesyvigencias",
+ "quoted_words": "Orden ministerial de 31 de septiembre de 1986 sobre liberalización de determinados servicios de transporte internacional de viajeros y mercancías.",
+ "reason": "'31 de septiembre de 1986': no such date",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnq2md2",
+ "proof_ids": []
+}

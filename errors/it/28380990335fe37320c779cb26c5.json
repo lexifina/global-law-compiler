@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "28380990335fe37320c779cb26c5",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1992/41",
+ "act_title": "Interventi finanziari della Regione per case di riposo convenzionate per anziani ed inabili.",
+ "provision": "acts/legge-regionale/1992/41#art:5",
+ "quoted_words": "3. L'ispettorato per l'attuazione dei piani e programmi regionali per l'assistenza e i servizi sociali e' responsabile del procedimento; la giunta regionale regionale provvede ad adottare il provvedimento di accoglimento o reiezione delle domande di contributo entro novanta giorni dalla presentazion",
+ "reason": "'regionale regionale': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1993/02/06/092R0973/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhnd882",
+ "proof_ids": []
+}

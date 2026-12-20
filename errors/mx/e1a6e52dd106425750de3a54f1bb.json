@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1a6e52dd106425750de3a54f1bb",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/ley/2009",
+ "act_title": "",
+ "provision": "acts/ley/2009#scjn:68021",
+ "quoted_words": "SEPTIMO. Todos los procedimientos, recursos administrativos y demás asuntos relacionados con la materia a que refiere la presente Ley, iniciados con anterioridad a la entrada en vigor de de (sic) la misma, se tramitarán y resolverán conforme a las disposiciones vigentes en ese momento.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ma08g26",
+ "proof_ids": []
+}

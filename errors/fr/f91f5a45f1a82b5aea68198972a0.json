@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f91f5a45f1a82b5aea68198972a0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/11/arrete-2004-10-26-445619",
+ "act_title": "Arrêté du 26 octobre 2004 fixant au titre de l'année 2005 la date des épreuves écrites de l'examen professionnel d'attaché(e) principal(e) de 2e classe des services déconcentrés de l'équipement",
+ "provision": "2004/11/arrete-2004-10-26-445619#text",
+ "quoted_words": "en professionnel d'attaché(e) principal(e) de 2e classe des services déconcentrés de l'équipement organisé au titre de l'année 2005 se dérouleront le mardi 2 février 2005.",
+ "reason": "'mardi 2 février 2005': 2005-02-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mm8t305",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_588971908108d5d5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

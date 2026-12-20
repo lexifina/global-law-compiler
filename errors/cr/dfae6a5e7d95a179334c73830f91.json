@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfae6a5e7d95a179334c73830f91",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2020/42737",
+ "act_title": "Decreto Ejecutivo 42737",
+ "provision": "decretos-ejecutivos/2020/42737#art:1",
+ "quoted_words": "Que se hace necesario emitir el presente Decreto, a los efectos de adecuar la asignación de recursos financieros a las necesidades y compromisos para los los Órganos del Gobierno de la República incluidos en el presente decreto, los cuales se requieren para cumplir con los objetivos y metas establec",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=93088&param2=123426&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dmv1m16",
+ "proof_ids": []
+}

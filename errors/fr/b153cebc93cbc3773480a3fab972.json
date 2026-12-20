@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b153cebc93cbc3773480a3fab972",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:a5332-713",
+ "quoted_words": "2° Chaque stagiaire formé : nom, prénom, résultat obtenu au test de compétence, copie de l'attestation individuelle de formation).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwbtx06",
+ "proof_ids": []
+}

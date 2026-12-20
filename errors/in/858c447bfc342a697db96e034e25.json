@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "858c447bfc342a697db96e034e25",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/tamil-nadu/gazette/2019/12/04",
+ "act_title": "",
+ "provision": "states/tamil-nadu/gazette/2019/12/04#tamilnadu-extraordinary:450/part:ii/sec:2",
+ "quoted_words": "No. 450] CHENNAI, TUESDAY, DECEMBER 4,  2019",
+ "reason": "'TUESDAY, DECEMBER 4,  2019': 2019-12-04 is not a TUESDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:019q5xxf6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_cd29ce6fe148c20e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

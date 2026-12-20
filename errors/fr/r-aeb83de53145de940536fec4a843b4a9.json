@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aeb83de53145de940536fec4a843b4a9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/69112_PLU_20250521",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lentilly",
+ "provision": "acts/reglement/2025/69112_PLU_20250521#doc:2/art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69112/a9402853e9a130f3157272234bd62074/69112_reglement_20250521.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vd7ydc",
+ "proof_ids": []
+}

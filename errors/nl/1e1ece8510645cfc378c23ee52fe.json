@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e1ece8510645cfc378c23ee52fe",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/1996/240",
+ "act_title": "Regeling etikettering energiegebruik was-droogcombinaties",
+ "provision": "ministeriele-regeling/1996/240#art:1",
+ "quoted_words": "a. uitvoeringsrichtlijn was-droogcombinaties: richtlijn nr. 96/60/EG van de Commissie van de Europese Gemeen-schappen van 19 september 1996 houdende uitvoeringsbepalingen van Richtlijn 92/75/EEG van de Raad wat de etikettering van het energieverbruik van huishoudelijke was-droogcombinaties betreft (",
+ "reason": "cites richtlijn nr. 96/60/EG, which is repealed since 2021-02-28 (replaced by CELEX 32019R2014)",
+ "official_url": "https://wetten.overheid.nl/BWBR0008393",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrpa862",
+ "proof_ids": []
+}

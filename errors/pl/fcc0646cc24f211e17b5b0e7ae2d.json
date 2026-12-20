@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fcc0646cc24f211e17b5b0e7ae2d",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2010/1598",
+ "act_title": "Rozporządzenie Ministra Rozwoju Regionalnego z dnia 15 grudnia 2010 r. w sprawie udzielania pomocy publicznej w ramach Programu Operacyjnego Kapitał Ludzki",
+ "provision": "rozporzadzenie/2010/1598#par:2",
+ "quoted_words": "ę leasingu w rozumieniu przepisów o podatkach dochodowych oraz w rozumieniu Międzynarodowych Standardów Sprawozdawczości Finansowej, o których mowa w rozporządzeniu Komisji (WE) nr 1126/2008 z dnia 3 listopada 2008 r. przyjmującym określone międzynarodowe standardy rachunkowości zgodnie z rozporządz",
+ "reason": "cites rozporządzeniu Komisji (WE) nr 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2010/1598",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkgb3a8",
+ "proof_ids": []
+}

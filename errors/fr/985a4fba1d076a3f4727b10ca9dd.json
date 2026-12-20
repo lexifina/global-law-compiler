@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "985a4fba1d076a3f4727b10ca9dd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/06/deliberation-2021-05-19-669898",
+ "act_title": "Délibération du 19 mai 2021 relative à une autorisation temporaire pour l'exploitation d'un service de radio",
+ "provision": "2021/06/deliberation-2021-05-19-669898#text",
+ "quoted_words": "riser l'association Radio Taillan Médoc à diffuser un service de radio par voie hertzienne terrestre dénommé RTM, pour les périodes du 31 mai 2021 au 31 juin 2021 et du 1er septembre 2021 au 30 novembre 2021.\n\nSite : Le Taillan Médoc (33).\n\nPuissance : 50 W.\n\nFréquence : 101,9 MHz.\n\nRDS Code PI : F3",
+ "reason": "'31 juin 2021': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n56t283",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_224709416aa315f8",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

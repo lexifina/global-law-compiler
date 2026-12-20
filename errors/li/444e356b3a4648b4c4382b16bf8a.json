@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "444e356b3a4648b4c4382b16bf8a",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:26",
+ "quoted_words": "- 6. Sie bestimmt einen oder mehrere Übertragungsnetzbetreiber nach Art. 11 der Richtlinie 2009/72/EG, die von Personen aus Drittstaaten kontrolliert werden.",
+ "reason": "cites Richtlinie 2009/72/EG, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba530a",
+ "proof_ids": []
+}

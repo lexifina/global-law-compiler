@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d056bb96efe248e64ff6a8a18a6",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2011/sv005-21189",
+ "act_title": "Правилник за формата и содржината на билансните шеми и детална содржина на годишниот извештај за работењето на друштвата за осигурување и/или реосигурување",
+ "provision": "pravilnik/2011/sv005-21189#art:3",
+ "quoted_words": "(1) Годишните финансиски извештаи на друштвата за осигурување од член 2, став 1, точка 1.1 од од овој правилник се состојат од следните извештаи:",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=21189",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0qg072",
+ "proof_ids": []
+}

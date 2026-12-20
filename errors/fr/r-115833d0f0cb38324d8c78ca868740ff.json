@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:115833d0f0cb38324d8c78ca868740ff",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/07298_PLU_20211201",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Symphorien-sous-Chomérac",
+ "provision": "acts/reglement/2021/07298_PLU_20211201#art:1.1~5",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07298/2ca63c64860d895ed648ebef427d7ff7/07298_reglement_20211201.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2c8544",
+ "proof_ids": []
+}

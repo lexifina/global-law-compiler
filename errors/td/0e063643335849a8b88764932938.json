@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e063643335849a8b88764932938",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1988/88-018-ordonne-n018-pr-88-modifiant-lordonnance-n029-pr",
+ "act_title": "Ordonnance n° 88-018 du 22 juillet 1988",
+ "provision": "ordonnances/1988/88-018-ordonne-n018-pr-88-modifiant-lordonnance-n029-pr#art:4",
+ "quoted_words": "era après ajustement des fiches d’engagement du service des dépenses engagées (Ministère des finances et de l’Informatique) et le service Budget Etat (Ministère Délégué à la Présidence de la République chargé de l’Inspection Générale et du Contrôle d’Etat.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonne-88-018-1988-07-22-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228zpn53",
+ "proof_ids": []
+}

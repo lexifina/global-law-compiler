@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7f8bf7faca63b76f1058c6166eff485d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/06029_PLU_20260402",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cannes",
+ "provision": "acts/reglement/2026/06029_PLU_20260402#doc:3/art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_06029/2fcfd07811ad67f3a2c7983cc3799635/06029_reglement_20260402.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v05a28",
+ "proof_ids": []
+}

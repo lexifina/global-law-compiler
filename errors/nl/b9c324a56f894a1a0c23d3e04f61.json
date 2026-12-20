@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9c324a56f894a1a0c23d3e04f61",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2003/264-BWBR0015007",
+ "act_title": "Spoorwegwet",
+ "provision": "wet/2003/264-BWBR0015007#art:26",
+ "quoted_words": "ende op grond van het eerste lid omvatten met betrekking tot gehandicapte personen en personen met beperkte mobiliteit de naleving van artikel 21 van Verordening (EU) nr. 1371/ 2007 van het Europees parlement en de Raad van 23 oktober 2007 betreffende de rechten en verplichtingen van reizigers in he",
+ "reason": "cites Verordening (EU) nr. 1371/ 2007, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "https://wetten.overheid.nl/BWBR0015007",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nsa1e7a",
+ "proof_ids": []
+}

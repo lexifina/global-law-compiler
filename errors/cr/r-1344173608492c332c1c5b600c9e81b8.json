@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:1344173608492c332c1c5b600c9e81b8",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/tibas/2005/deja-sin-efecto-el-reglamento-para-la-instalacion-de-casetas",
+ "act_title": "Reglamento municipal (2005-06-14)",
+ "provision": "municipal/tibas/2005/deja-sin-efecto-el-reglamento-para-la-instalacion-de-casetas#art:1",
+ "quoted_words": "lunes 05 de julio del 2000",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=56006&param2=61369&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dbvh539",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_c82b908a4bd2085f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

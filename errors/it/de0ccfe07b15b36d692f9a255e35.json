@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de0ccfe07b15b36d692f9a255e35",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1949/734",
+ "act_title": "Modificazione della tabella che determina il numero e la residenza dei notai, approvata con regio decreto 9 dicembre 1937, n. 2141.",
+ "provision": "normativa/dpr/1949/734#art:1",
+ "quoted_words": "Ritenuta l'opportunita' di sopprimere un posto (di notaio nella sede notarile di Tortorici, del distretto notarile di Patti;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckcrz12",
+ "proof_ids": []
+}

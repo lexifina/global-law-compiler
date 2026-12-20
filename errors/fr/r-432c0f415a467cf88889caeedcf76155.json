@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:432c0f415a467cf88889caeedcf76155",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/97117_PLU_20220210",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Moule",
+ "provision": "acts/reglement/2022/97117_PLU_20220210#doc:6/chap:xii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97117/78cc767bf723ad5a8749249e981013e2/97117_reglement_20220210.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029n0rgda",
+ "proof_ids": []
+}

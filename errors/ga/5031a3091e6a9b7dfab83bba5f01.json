@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5031a3091e6a9b7dfab83bba5f01",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1997/01/75-pr-midsm-portant-convocation-du-college-electoral-pour-le",
+ "act_title": "Décret N° 75/PR/MIDSM du 10/01/1997 portant convocation du collège électoral pour le deuxième tour de l'élection partielle des députés à l'Assemblée nationale dans le département de la Douigny, premier siège.",
+ "provision": "decrets/1997/01/75-pr-midsm-portant-convocation-du-college-electoral-pour-le#art:2",
+ "quoted_words": "Le collège électoral est convoqué le dimanche 19 janvier 1996. Le scrutin sera ouvert à 7 heures et clos à 18 heures.",
+ "reason": "'dimanche 19 janvier 1996': 1996-01-19 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nq5pd0f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_43714fa36d403eb6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

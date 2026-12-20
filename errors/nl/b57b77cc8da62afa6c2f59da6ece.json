@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b57b77cc8da62afa6c2f59da6ece",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2017/204",
+ "act_title": "Besluit infrastructuur alternatieve brandstoffen",
+ "provision": "amvb/2017/204#art:5",
+ "quoted_words": "c. een walstroomvoorziening als bedoeld in bijlage II, onderdelen 1.7 en 1.8, van richtlijn 2014/94/EU;",
+ "reason": "cites richtlijn 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "https://wetten.overheid.nl/BWBR0039567",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwaa009",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52afdd1ab91d2d0aba62f56c6a56",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2017/BOE-A-2017-1679",
+ "act_title": "Real Decreto 115/2017, de 17 de febrero, por el que se regula la comercialización y manipulación de gases fluorados y equipos basados en los mismos, así como la certificación de los profesionales que los utilizan y por el que se establecen los requisitos técnicos para las instalaciones que desarrollen actividades que emitan gases fluorados.",
+ "provision": "estatal/real-decreto/2017/BOE-A-2017-1679#art:1-5",
+ "quoted_words": "as obligaciones a las que se refieren los apartados 11 y 12 del artículo 9 del presente real decreto y del resto de las obligaciones impuestas por el Reglamento (UE) n.º 517/2014 del Parlamento Europeo y del Consejo, de 16 de abril de 2014, y su normativa de desarrollo, en particular, a la importaci",
+ "reason": "cites Reglamento (UE) n.º 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-1679",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htgr934",
+ "proof_ids": []
+}

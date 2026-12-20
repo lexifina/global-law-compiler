@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db330d30a1005aa2a5c1e376105c",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:181",
+ "quoted_words": "Sera puni d'un emprisonnement der huit jours à un mois et d'une amende de 50 à 500 francs, ou d'une de ces peines seulement, quiconque aura, directement ou indirectement, même sous forme de pari, donné, offert ou promis soit de l'argent, des valeurs ou avantages quelconques, soit des secours, sous l",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gmz04",
+ "proof_ids": []
+}

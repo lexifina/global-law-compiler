@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:a552d5cac059f00b8171e12f663f",
+ "country": "cz",
+ "kind": "Wrong references",
+ "act": "sb/2021/446",
+ "act_title": "Vyhláška, kterou se mění vyhláška č. 409/2005 Sb., o hygienických požadavcích na výrobky přicházející do přímého styku s vodou a na úpravu vody, ve znění pozdějších předpisů",
+ "provision": "sb/2021/446#art:i",
+ "quoted_words": "(EU) č. 1935/2004",
+ "reason": "1935/2004: 13/13 European mentions use EC, consistent with 2004 numbering. Held title: REGULATION (EC) No 1935/2004 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2021/446",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dz2g37e",
+ "proof_ids": []
+}

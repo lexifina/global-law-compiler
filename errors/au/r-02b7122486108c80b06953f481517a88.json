@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:02b7122486108c80b06953f481517a88",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2024/F2024L00257",
+ "act_title": "Radiocommunications (Interpretation – Technical Framework) Determination 2024",
+ "provision": "acts/instrument/2024/F2024L00257#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2024L00257',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035z6443",
+ "proof_ids": []
+}

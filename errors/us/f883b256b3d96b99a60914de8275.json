@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f883b256b3d96b99a60914de8275",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "statutes-at-large/vol-132/plaw-132-0015",
+ "act_title": "Public Law 115–132: To designate the health care system of the Department of Veterans Affairs in Lexington, Kentucky, as the “Lexington VA Health Care System” and to make certain other designations.",
+ "provision": "statutes-at-large/vol-132/plaw-132-0015#heading:1",
+ "quoted_words": "Private Sousley was promoted to a private first class on November 22, 1944. Pfc. Sousley landed on Iwo Jima on Friday, February 19, 1945, and actively fought in the battle for the islands. During the intense fighting, members of the United States Armed Forces secured Mount Suribachi and hoisted a Un",
+ "reason": "'Friday, February 19, 1945': 1945-02-19 is not a Friday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:027dbmp55",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_e2ee115cf7324015",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

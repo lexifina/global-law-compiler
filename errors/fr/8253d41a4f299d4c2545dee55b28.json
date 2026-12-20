@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8253d41a4f299d4c2545dee55b28",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-17-630581",
+ "act_title": "Arrêté du 17 janvier 2001 relatif aux ceintures de sécurité et aux systèmes de retenue des véhicules à moteur.",
+ "provision": "textes/arrete/2001/arrete-2001-01-17-630581#art:2",
+ "quoted_words": "Sous réserve des dispositions prévues aux articles ci-après, les prescriptions de la directive 77/541/CEE, modifiée par la directive 2000/3/CE susvisée, s'appliquent :",
+ "reason": "cites directive 77/541/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ner4735",
+ "proof_ids": []
+}

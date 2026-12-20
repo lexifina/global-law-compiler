@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac3216d54a84235823fd187ae753",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/am/2018/8-2018-am-rendelet",
+ "act_title": "8/2018. (VI. 29.) AM rendelet",
+ "provision": "rendeletek/miniszteri/am/2018/8-2018-am-rendelet#art:57",
+ "quoted_words": "57. § (1)[^114] Felmérési, térképezési vagy területszámítási hiba kijavítását ingatlanügyi hatósági hatósági eljárásban a következő esetekben lehet végrehajtani:",
+ "reason": "'hatósági hatósági': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2018-8-20-7R",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00srdd589",
+ "proof_ids": []
+}

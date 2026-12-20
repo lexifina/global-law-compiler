@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1efd60340fb05ccb409196fd7a03f70f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/disposicion/2014/19-2014-t2-r1",
+ "act_title": "Disposición GA ENARGAS N° 19/2014 - SE DISPONE DECLARAR DESIERTA LA CONTRATACION DIRECTA 38/14 CUYO OBJETO ES LACONTRATACION DEL SERVICIO DE RECLUTAMIENTO DE PERFILES LABORALES ONLINE.",
+ "provision": "acts/disposicion/2014/19-2014-t2-r1#pre",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=2&Numero=19&Ano=2014&Reparticion=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002crzf52",
+ "proof_ids": []
+}

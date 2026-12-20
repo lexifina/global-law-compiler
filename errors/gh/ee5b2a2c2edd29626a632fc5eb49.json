@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee5b2a2c2edd29626a632fc5eb49",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1997/540-ghana-highway-authority",
+ "act_title": "Ghana Highway Authority Act, 1997 (Act 540)",
+ "provision": "acts/1997/540-ghana-highway-authority#sec:14",
+ "quoted_words": "(3) Any person who constructs a bridge or crossing contrary to subsection (1) commits an offence and is liable on conviction to a fine not exceeding ¢2 million or a term of imprisonment not exceeding one year or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1997-12-31",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1848",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtyhm3f",
+ "proof_ids": []
+}

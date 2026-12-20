@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9df417f18733e0244b283937910d",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2020/12-2020-korm-rendelet",
+ "act_title": "12/2020. (II. 7.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2020/12-2020-korm-rendelet#art:267",
+ "quoted_words": "izsgán lebonyolításra kerülő vizsgatevékenységek helyszínéről és időpontjáról és a szakmai vizsgával kapcsolatos további tudnivalókról az akkreditált szakképzési szakképzési vizsgaközpont – a szakmai vizsga megkezdése előtt legalább hét nappal – tájékoztatja a vizsgafelügyelőt, a vizsgabizottság tag",
+ "reason": "'szakképzési szakképzési': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2020-12-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00srm97c6",
+ "proof_ids": []
+}

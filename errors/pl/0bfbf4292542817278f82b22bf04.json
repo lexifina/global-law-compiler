@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0bfbf4292542817278f82b22bf04",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2013/1471",
+ "act_title": "Rozporządzenie Ministra Rozwoju Regionalnego z dnia 26 listopada 2013 r. w sprawie udzielania pomocy de minimis przez fundusze rozwoju obszarów miejskich w ramach regionalnych programów operacyjnych",
+ "provision": "rozporzadzenie/2013/1471#par:3",
+ "quoted_words": "szu rozwoju obszarów miejskich ‒ należy przez to rozumieć fundusz na rzecz rozwoju obszarów miejskich, o którym mowa w art. 44 zdanie pierwsze lit. b rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, E",
+ "reason": "cites rozporządzenia Rady (WE) nr 1083/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1303)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2013/1471",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkktaa3",
+ "proof_ids": []
+}

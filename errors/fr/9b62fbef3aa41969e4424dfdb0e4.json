@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "9b62fbef3aa41969e4424dfdb0e4",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/decret/1991/decret-91-155",
+ "act_title": "Décret n° 91-155 du 6 février 1991 relatif aux dispositions générales applicables aux agents contractuels des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 modifiée portant dispositions statutaires relatives à la fonction publique hospitalière.",
+ "provision": "textes/decret/1991/decret-91-155#art:42",
+ "quoted_words": "FR ROW 1: Un mois pour ceux qui ont au moins six mois et au plus deux ans de services || FR ROW 2: Deux mois pour ceux qui ont au moins deux ans de services",
+ "reason": "Overlap at 2: row 1 = one month notice; row 2 = two months notice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-94870f649679"
+ ]
+}

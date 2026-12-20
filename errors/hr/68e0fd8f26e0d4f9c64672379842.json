@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68e0fd8f26e0d4f9c64672379842",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2012/1680",
+ "act_title": "Pravilnik o odobrenjima i dozvolama za uporabu i promet izvora ionizirajućeg zračenja",
+ "provision": "pravilnik/2012/1680#ann",
+ "quoted_words": "14. U slučaju obavljanja djelatnosti u području medicine ili dentalne medicine - mjere zaštite osoba osoba izloženih medicinskom ozračenju.",
+ "reason": "'osoba osoba': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2012/71/1680",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rs0y7c7",
+ "proof_ids": []
+}

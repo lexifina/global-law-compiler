@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "894ea8f6e6aab4c3cde2b5637c6f",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2024/sv207-67941",
+ "act_title": "Правилник за признати квалификации",
+ "provision": "pravilnik/2024/sv207-67941#art:7",
+ "quoted_words": "(3) Лицата кои согласно став 3 од овој член се избришани од регистарот, не смеат да из-вршуваат релевантни функции во периодот додека се избришани од регистарот на овлас-тени лица.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=67941",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k3gy67c",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_e81053aebcc7ef75",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

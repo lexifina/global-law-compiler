@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "81bc184243f4bcae62fd41c5d279",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2015/arrete-2015-06-10-711999",
+ "act_title": "Arrêté du 10 juin 2015 relatif à l'encadrement des opérations promotionnelles pour la vente de viande porcine fraîche",
+ "provision": "textes/arrete/2015/arrete-2015-06-10-711999#art:2",
+ "quoted_words": "Les opérations promotionnelles concernées par le présent arrêté sont celles relatives aux produits mentionnés à la « liste Prodcom » prévue par le règlement (CEE) n° 3924/91 du Conseil susvisé : « 10.11.2012. Viande de porc, fraîche ou réfrigérée », quand elles mettent en avant un prix de vente au c",
+ "reason": "cites règlement (CEE) n° 3924/91, which is repealed since 2020-12-31 (replaced by CELEX 32019R2152)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvs8e9e",
+ "proof_ids": []
+}

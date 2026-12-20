@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eee3350cb102bbd95d603b9993fe",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/1992/634",
+ "act_title": "Zákon o ochraně spotřebitele",
+ "provision": "sb/1992/634#par:23b",
+ "quoted_words": "(1) Dozor nad dodržováním povinností stanovených v § 4 až 5b, 6, 7, 12 a 14 tohoto zákona a čl. 14 nařízení Evropského parlamentu a Rady (EU) č. 524/2013, provádí Česká národní banka u osob podléhajících jejímu dohledu podle zákona upravujícího postavení a působnost České národní banky při výkonu či",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1992/634",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dvgm2e2",
+ "proof_ids": []
+}

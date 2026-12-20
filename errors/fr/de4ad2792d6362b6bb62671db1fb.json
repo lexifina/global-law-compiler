@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "de4ad2792d6362b6bb62671db1fb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2003/03/deliberation-2003-03-23-601466",
+ "act_title": "Délibération adoptée par le Conseil supérieur de l'audiovisuel le 28 janvier 2003",
+ "provision": "2003/03/deliberation-2003-03-23-601466#text",
+ "quoted_words": ", d'oeuvres cinématographiques interdites aux mineurs de douze ans les mercredis 2 octobre, 23 octobre, 30 octobre et 6 novembre 2002 sur Ciné FX, le mercredi 30 novembre 2002 sur Ciné Box et le mercredi 18 décembre 2002 sur Ciné Polar.\n\nLe Conseil a en outre relevé la diffusion, avant 20 h 30, d'oe",
+ "reason": "'mercredi 30 novembre 2002': 2002-11-30 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mnxsgec",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a37255bcda00cef5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

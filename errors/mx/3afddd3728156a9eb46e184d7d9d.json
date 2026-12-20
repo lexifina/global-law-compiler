@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3afddd3728156a9eb46e184d7d9d",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "ley/2012/ley-de-ejecucion-de-sanciones-penales-y-reinsercion-social",
+ "act_title": "LEY DE EJECUCION DE SANCIONES PENALES Y REINSERCION SOCIAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA",
+ "provision": "ley/2012/ley-de-ejecucion-de-sanciones-penales-y-reinsercion-social#art:42",
+ "quoted_words": "Recibidas las actuaciones, el presidente de la sala colegiada penal resolverá dentro de los tres días siguientes siguientes (sic) sobre la admisión del recurso, donde asignará el caso al magistrado que toque en turno y señalará fecha para la audiencia oral dentro de los cinco días siguientes, con ex",
+ "reason": "'siguientes siguientes': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=CZOfEcfRa+d28VszlCgNlF/tl3fdspxFloomWzBrgbKPeFiMqqvMhS0PzfYLhdgU",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01kpbp98f",
+ "proof_ids": []
+}

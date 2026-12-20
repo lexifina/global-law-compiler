@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b6e5c44527a7aa45fb7670edad42",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/dpr/2007/91",
+ "act_title": "Regolamento per il riordino degli organismi operanti nel Dipartimento per il coordinamento delle politiche comunitarie, a norma dell'articolo 29 del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248.",
+ "provision": "normativa/dpr/2007/91#art:1",
+ "quoted_words": "89/665/CE",
+ "reason": "89/665: 7/7 European mentions use EEC, consistent with 1989 numbering. Held title: Council Directive 89/665/EEC of 21 December 1989 on the coordination of t. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ch80sa4",
+ "proof_ids": []
+}

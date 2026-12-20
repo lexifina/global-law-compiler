@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3e787d3360bc27fa78b3913bcda",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "721-1-baugesetz",
+ "act_title": "Gesetz über die Raumplanung und das Baurecht",
+ "provision": "721-1-baugesetz#art:56f",
+ "quoted_words": "m Betrag von über Fr. 1 000.– stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://ar.clex.ch/app/de/texts_of_law/721.1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00awrv8ee",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33bd1952836d88ed401a1b6d971a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/agrstatg",
+ "act_title": "Gesetz über Agrarstatistiken",
+ "provision": "bund/gesetze/agrstatg#par:71",
+ "quoted_words": "2. in Jahren, in denen eine Erhebung der Rebflächen nach der Verordnung (EU) Nr. 1337/2011 des Europäischen Parlaments und des Rates vom 13. Dezember 2011 zu europäischen Statistiken über Dauerkulturen und zur Aufhebung der Verordnung (EWG) Nr. 357/79 des Rates und der Richtlinie 2001/109/EG des Eur",
+ "reason": "cites Verordnung (EU) Nr. 1337/2011, which is repealed since 2021-12-31 (replaced by CELEX 32018R1091)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f32jqf2",
+ "proof_ids": []
+}

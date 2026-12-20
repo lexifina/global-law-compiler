@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "16c9fcea2cb12e7bbbf94fa62082",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/1983/0017-le-entrega-directamente-trabajadores-sector-publico",
+ "act_title": "Ley 17 de 1983: POR LA CUAL SE LE ENTREGA DIRECTAMENTE A LOS TRABAJADORES DEL SECTOR PUBLICO Y PRIVADO LA SEGUNDA PARTIDA DEL DECIMO TERCER MES, SE CREA EL BANCO SEMIOFICIAL DE LOS TRABAJADORES Y SE DICTAN OTRAS DISPOSICIONES.",
+ "provision": "leyes/1983/0017-le-entrega-directamente-trabajadores-sector-publico#ann:1/art:5",
+ "quoted_words": "Artículo 5. Deróguese el ordinal \"m\" y el Parágrafo del artículo 31 del Decreto Ley 14 de 27 de agosto de 1954 modificado en la ley 15 de 31 de abril de 1975.",
+ "reason": "'31 de abril de 1975': no such date",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/71842ec5-fd4f-4819-b83e-d7361bd6c9c3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pkg1ne1",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_8da180b3e5ea0902",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

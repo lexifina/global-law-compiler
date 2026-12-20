@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c45eab0929df7a282ebe84adfcd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:iv/art:19",
+ "quoted_words": "Alle lavoratrici denominate maestre (ex specializzate ma non aventi le mansioni di cui sopra competera' la qualifica di operaia con il riconoscimento di un trattamento salariale non inferiore al minimo previsto per la prima categoria \"donne\" maggiorato del 9%.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczkya5",
+ "proof_ids": []
+}

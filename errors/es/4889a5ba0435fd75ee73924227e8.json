@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4889a5ba0435fd75ee73924227e8",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2015/BOE-A-2015-6789",
+ "act_title": "Ley 11/2015, de 18 de junio, de recuperación y resolución de entidades de crédito y empresas de servicios de inversión.",
+ "provision": "estatal/ley/2015/BOE-A-2015-6789#art:64",
+ "quoted_words": "de capital, de conversión de instrumentos de capital o de recapitalización interna, modificaciones estructurales o cualquier otra operación necesaria para para la aplicación de los instrumentos y medidas previstos en esta ley. Tampoco será necesaria la elaboración de los informes preceptivos que las",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-6789",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00ht6yvf0",
+ "proof_ids": []
+}

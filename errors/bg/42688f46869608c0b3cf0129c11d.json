@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42688f46869608c0b3cf0129c11d",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2003/dv090-118771",
+ "act_title": "Наредба № 3 от 24 септември 2003 г. за реда и начина за промяна на участие и за прехвърляне на натрупаните средства на осигурено лице от един фонд за допълнително пенсионно осигуряване в друг съответен фонд, управляван от друго пенсионноосигурително дружество",
+ "provision": "naredba/2003/dv090-118771#art:20",
+ "quoted_words": "5. дата на връщане на заявлението по чл. 5, ал. 3, т. 3 и номер и дата на писмото по по чл. 6, ал. 2;",
+ "reason": "'по по': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=118771",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:0059xz6dc",
+ "proof_ids": []
+}

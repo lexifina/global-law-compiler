@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1bedbfba5b808c3ceaaf4c1f1678",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2006/2006203371",
+ "act_title": "31 août 2006. - Arrêté du Gouvernement de la Communauté française modifiant l'arrêté royal du 19 mai 1981 relatif aux vacances et aux congés des membres stagiaires ou nommés à titre définitif du personnel technique des centres psycho-médico-sociaux de l'Etat, des centres de formation de l'Etat et des services d'inspection.",
+ "provision": "arrete/french-community/2006/2006203371#art:1~2",
+ "quoted_words": "nvier 2007 inclus;c) Congé de Carnaval : du lundi 19 février 2007 au vendredi 23 février 2007 inclus;d) Vacances de Pâques : du lundi 2 avril 2007 au lundi 13 avril 2007 inclus;e) Vacances d'été : les périodes de vacances d'été sont fixées comme suit, compte tenu du fait que pendant lesdites vacance",
+ "reason": "'lundi 13 avril 2007': 2007-04-13 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2006203371.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004w6r212",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fe669f41b72dbb9c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

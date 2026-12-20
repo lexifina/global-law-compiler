@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "817fff9ade033974f28500d37956",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive 2014/66/EU (intra-corporate transferees)",
+ "act_title": "Family benefits may be excluded for transferees authorised \"for a period not exceeding nine months\" (English) but \"infer",
+ "provision": "Art. 18(3)",
+ "quoted_words": "EN: who have been authorised to reside and work in the territory of a Member State for a period not exceeding nine months || ES: durante un período inferior a nueve meses",
+ "reason": "Family benefits may be excluded for transferees authorised \"for a period not exceeding nine months\" (English) but \"inferior a nueve meses\" (Spanish): exactly nine months.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0066 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32014L0066",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, es",
+ "provision_key": "",
+ "proof_ids": []
+}

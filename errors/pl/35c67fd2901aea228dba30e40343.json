@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35c67fd2901aea228dba30e40343",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2018/349",
+ "act_title": "Rozporządzenie Ministra Finansów z dnia 29 stycznia 2018 r. w sprawie warunków wykonywania kontroli celno-skarbowej przestrzegania przepisów prawa celnego oraz innych przepisów związanych z przywozem i wywozem towarów",
+ "provision": "rozporzadzenie/2018/349#par:30",
+ "quoted_words": "Kontrola podmiotu wnioskującego o udzielenie pozwolenia na prowadzenie składu celnego, w którym składowane będą towary na podstawie rozporządzenia Komisji (WE) nr 1741/2006 z dnia 24 listopada 2006 r. ustanawiającego warunki przyznawania specjalnych refundacji wywozowych do wołowiny bez kości z doro",
+ "reason": "cites rozporządzenia Komisji (WE) nr 1741/2006, which is repealed since 2023-12-27 (replaced by CELEX 32023R2835)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2018/349",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkztpcd",
+ "proof_ids": []
+}

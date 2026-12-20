@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f755f73fe944f2dc95350db03d10",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/1441",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' della Societa' anonima elettrochimica maremmana, con sede in Torino, in comune di Orbetello (Grosseto).",
+ "provision": "normativa/dpr/1952/1441#art:1",
+ "quoted_words": "del Fucino, nei confronti della Societa' anonima elettrochimica maremmana, con sede in Torino, relativo ai terreni ricadenti nel comune di Orbetello (provincia di Grosseto, per Una superficie di ettari 128.93.32, specificamente descritti nell'elenco n. 1 allegato al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chkad85",
+ "proof_ids": []
+}

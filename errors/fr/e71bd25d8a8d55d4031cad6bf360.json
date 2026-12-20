@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e71bd25d8a8d55d4031cad6bf360",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-04-10-746824",
+ "act_title": "Arrêté du 10 avril 2008 relatif au montage a posteriori de rétroviseurs sur certains véhicules poids lourds",
+ "provision": "textes/arrete/2008/arrete-2008-04-10-746824#art:1",
+ "quoted_words": "Les champs de vision au niveau du sol sont définis par les surfaces mentionnées aux points 5.4.2 et 5.5 de l'annexe III de la directive 2003/97/CE susvisée, respectivement pour les rétroviseurs de classe IV et de classe V.",
+ "reason": "cites directive 2003/97/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7a7rf4",
+ "proof_ids": []
+}

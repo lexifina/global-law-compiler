@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3e33dea80fadf7704082da8c35b",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "pravilnik/2017/323111",
+ "act_title": "Pravilnik o usaglašenim standardima za građevinske proizvode",
+ "provision": "pravilnik/2017/323111#ann",
+ "quoted_words": "MEST EN 13479:2009 Potrošni materijali za zavarivanje - Opšti standard za za dodatne materijale i prahove",
+ "reason": "'za za': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/323111",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01jjt9202",
+ "proof_ids": []
+}

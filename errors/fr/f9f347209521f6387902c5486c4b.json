@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9f347209521f6387902c5486c4b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2007/decret-2007-1303",
+ "act_title": "Décret n°2007-1303 du 3 septembre 2007 fixant les règles nationales d'éligibilité des dépenses des programmes cofinancés par les fonds structurels pour la période 2007-2013.",
+ "provision": "textes/decret/2007/decret-2007-1303#art:6",
+ "quoted_words": "erie financière, de garanties, de prêts, de capital risque, d'avances remboursables, ou de fonds à participations, tels que définis à l'article 44 du règlement (CE) n° 1083/2006 susvisé, constituent des dépenses effectivement payées aux conditions fixées à l'article 78.6 et 78.7 du même règlement.",
+ "reason": "cites règlement (CE) n° 1083/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1303)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n72vv0b",
+ "proof_ids": []
+}

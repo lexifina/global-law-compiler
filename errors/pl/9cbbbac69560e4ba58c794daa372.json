@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cbbbac69560e4ba58c794daa372",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:20",
+ "quoted_words": "1. Personel, o którym mowa w art. 2 ust. 1 rozporządzenia wykonawczego Komisji (UE) 2015/2067 z dnia 17 listopada 2015 r. ustanawiającego, zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 517/2014, minimalne wymagania i warunki wzajemnego uznawania certyfikacji osób fizycznych w odn",
+ "reason": "cites rozporządzenia wykonawczego Komisji (UE) 2015/2067, which is repealed since 2024-09-28 (replaced by CELEX 32024R2215)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrhg9b",
+ "proof_ids": []
+}

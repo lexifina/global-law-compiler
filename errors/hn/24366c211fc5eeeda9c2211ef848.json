@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24366c211fc5eeeda9c2211ef848",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/20190523-34951-p1-1",
+ "act_title": "Decreto 25-2019 (Congreso Nacional)",
+ "provision": "acts/decreto/2019/20190523-34951-p1-1#art:19",
+ "quoted_words": "CONSIDERANDO (8): Que en Oficio No. 003-CPYEIHSS de fecha 7 de febrero de 2019 suscrito por por el señor",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rc8m51d",
+ "proof_ids": []
+}

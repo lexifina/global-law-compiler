@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38f78799244f25544c7d660a1e94",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1973/19989-aeronaves-abandonadas-seran-entregadas-a-la-fuerza-aerea",
+ "act_title": "Decreto Ley N° 19989, Aeronaves abandonadas serán entregadas a la Fuerza Aérea",
+ "provision": "decretos-leyes/1973/19989-aeronaves-abandonadas-seran-entregadas-a-la-fuerza-aerea#text",
+ "quoted_words": "Que el Artículo 38 de la Ley No. 15720, al fijar los los requisitos para la declaración de abandono de aeronaves, no ha determinado la Autoridad competente que se encargue de las aeronaves en €stado de abandono;",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/19989.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxzhk7f",
+ "proof_ids": []
+}

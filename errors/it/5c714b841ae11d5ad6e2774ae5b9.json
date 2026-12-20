@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "5c714b841ae11d5ad6e2774ae5b9",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1961/1514",
+ "act_title": "Autorizzazione alla Camera di commercio, industria e agricoltura di Perugia all'acquisto di un lotto di terreno per la costruzione di uno o piu' capannoni da destinare a magazzino di deposito di materiale fieristico ed altro di sua proprieta'.",
+ "provision": "normativa/dpr/1961/1514#pre~2",
+ "quoted_words": "Visto il decreto legislativo luogotenenziale 31 settembre 1944, n. 315, sulla soppressione dei Consigli e degli Uffici provinciali dell'economia e la ricostituzione delle Camere di commercio, industria e agricoltura, nonche' degli Uffici provinciali del commercio e dell'industria;",
+ "reason": "'31 settembre 1944': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgn8r6f",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1944_9_31",
+  "pf-8b831bd403dd#cal_0af07326c52522b3",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

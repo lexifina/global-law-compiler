@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6bf2b154f9947f98866a8137184c",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1989/05/521-pr-portant-cloture-de-la-premiere-session-ordinaire",
+ "act_title": "Décret N° 521/PR du 23/05/1989 portant clôture de la première session ordinaire de l'Assemblée nationale",
+ "provision": "decrets/1989/05/521-pr-portant-cloture-de-la-premiere-session-ordinaire#art:1",
+ "quoted_words": "- Conformément à l'article 35 de la Constitution, la première session ordinaire de l'Assemblée nationale sera close le mardi 5 juin 1989.",
+ "reason": "'mardi 5 juin 1989': 1989-06-05 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00npypr1b",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_f70d6cc773f93002",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

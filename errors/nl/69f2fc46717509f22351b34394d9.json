@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69f2fc46717509f22351b34394d9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2011/225",
+ "act_title": "Besluit toegankelijkheid van het openbaar vervoer",
+ "provision": "amvb/2011/225#art:1",
+ "quoted_words": "k. richtlijn 2001/85/EG: Richtlijn 2001/85/EG van het Europees Parlement en de Raad van 20 november 2001 betreffende speciale voorschriften voor voertuigen bestemd voor het vervoer van passagiers, met meer dan acht zitplaatsen, die van de bestuurder niet meegerekend, en tot wijziging van richtlijn 7",
+ "reason": "cites Richtlijn 2001/85/EG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029974",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ntzmwfc",
+ "proof_ids": []
+}

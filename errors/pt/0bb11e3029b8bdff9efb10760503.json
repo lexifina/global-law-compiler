@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0bb11e3029b8bdff9efb10760503",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1996/71-1995",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1996/71-1995#parecer",
+ "quoted_words": "29) Significativamente, o \"Memorando\" citado citado supra, nota 15, refere que o artigo 6º foi \"aprovado sem discussão\".",
+ "reason": "'citado citado': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/8820",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmg59f8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f85e6c4928946e36fb991e8e0932346a",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1964/law-1964-c2607-406058-91064205",
+ "act_title": "川崎町青少年問題協議会設置条例",
+ "provision": "acts/ordinance/1964/law-1964-c2607-406058-91064205#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-406058-91064205&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d9ngpe8",
+ "proof_ids": []
+}

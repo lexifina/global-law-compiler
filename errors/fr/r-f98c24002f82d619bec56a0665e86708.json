@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f98c24002f82d619bec56a0665e86708",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/21210_PLU_20200910",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Créancey",
+ "provision": "acts/reglement/2020/21210_PLU_20200910#sec:2",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_21210/4d1a5289c849b50073de25a7c219e8f6/21210_reglement_20200910.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx4mj05",
+ "proof_ids": []
+}

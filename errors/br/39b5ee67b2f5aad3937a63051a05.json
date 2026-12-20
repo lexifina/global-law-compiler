@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39b5ee67b2f5aad3937a63051a05",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1871/decreto-4743-de-1871",
+ "act_title": "Decreto nº 4.743, de 23/06/1871",
+ "provision": "decreto/1871/decreto-4743-de-1871#art:17",
+ "quoted_words": "Palacio do Rio de Janeiro em 23 de de Junho de 1871. - Theodoro Machado Freire Pereira da Silva.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009rx8y60",
+ "proof_ids": []
+}

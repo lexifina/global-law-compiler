@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "041cea3355b13e4ae528030e6bd6",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1997-001",
+ "act_title": "Ley 1/1997, de 7 de febrero, de Atención Integral a los Menores.",
+ "provision": "ley-1997-001#art:111",
+ "quoted_words": "a) Infracciones leves: amonestación por escrito o multa de hasta 2.500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2020-12-28",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-5498",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4ypg50",
+ "proof_ids": []
+}

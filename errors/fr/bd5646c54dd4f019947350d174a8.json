@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd5646c54dd4f019947350d174a8",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618548",
+ "act_title": "Arrêté du 20 avril 1995 relatif à la réception communautaire (CE) de la béquille des véhicules à moteur à deux roues",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618548#art:2",
+ "quoted_words": "La réception communautaire (CE) en ce qui concerne la béquille des véhicules définis à l'article 1er, en tant qu'entité technique, est accordée par le ministre chargé des transports aux dispositifs répondant aux prescriptions de la directive 93/31/CEE susvisée.",
+ "reason": "cites directive 93/31/CEE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0078)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ne1qjf4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:113c91dd9d742634723d9d55f775b967",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/title-32B/32B-8b-301",
+ "act_title": "Utah Code § 32B-8b-301. Specific operational requirements for hotel license.",
+ "provision": "code/title-32B/32B-8b-301#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:02738w14a",
+ "proof_ids": []
+}

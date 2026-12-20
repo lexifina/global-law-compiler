@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fc6ecb2d88dc4db630de660781ad",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/gmovs",
+ "act_title": "Geneetiliselt muundatud organismide keskkonda viimise seadus (GMOVS)",
+ "provision": "seadused/gmovs#para:24",
+ "quoted_words": "htestada alammäära, millest väiksemate väärtuste korral kõnealuseid tooteid ei märgistata. Euroopa Komisjon määrab alammäärad, võttes arvesse nõukogu otsuses 1999/468/EÜ, millega kehtestatakse komisjoni rakendusvolituste kasutamise menetlused (EÜT L 184, 17.7.1999, lk 23–26), sätestatut.",
+ "reason": "cites otsuses 1999/468/EÜ, which is repealed since 2011-02-28 (replaced by CELEX 32011R0182)",
+ "official_url": "https://www.riigiteataja.ee/akt/112052026031",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpxjpbc",
+ "proof_ids": []
+}

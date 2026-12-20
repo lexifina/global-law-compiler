@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "581becc1f57190b13d7c9330cec3",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "riigikogu/seadused/2010/11-739-se",
+ "act_title": "Riikliku statistika seadus",
+ "provision": "riigikogu/seadused/2010/11-739-se#par:26",
+ "quoted_words": "(1) Põllumajandusloenduse statistiline üksus on Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1166/2008 sätestatud ning programmis märgitud muu üksus.",
+ "reason": "cites määruses (EÜ) nr 1166/2008, which is repealed since 2018-12-31 (replaced by CELEX 32018R1091)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gm972c3",
+ "proof_ids": []
+}

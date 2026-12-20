@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9d91907a746636278d766b8bdd6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-21841",
+ "act_title": "Real Decreto 2296/2004, de 10 de diciembre, por el que se aprueba el Reglamento sobre mercados de comunicaciones electrónicas, acceso a las redes y numeración.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-21841#art:17",
+ "quoted_words": "tal del conjunto mínimo de líneas susceptibles de arrendamiento publicado en el «Diario Oficial de la Unión Europea» con arreglo al artículo 17 de la Directiva 2002/21/CE del Parlamento Europeo y del Consejo, de 7 de marzo de 2002, relativa a un marco regulador común de las redes y de los servicios",
+ "reason": "cites Directiva 2002/21/CE, which is repealed since 2020-12-20 (replaced by CELEX 32018L1972)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21841",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqfzn8b",
+ "proof_ids": []
+}

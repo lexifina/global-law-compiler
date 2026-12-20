@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52a5c3584465d97c098225b43e08",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:48",
+ "quoted_words": "- 22) niezapewnienie, wbrew art. 20 ust. 4, dokonania odzysku halonów zawartych w innych produktach i urządzeniach niż określone w art. 22 ust. 1 rozporządzenia (WE) nr 1005/2009 przez personel posiadający odpowiedni certyfikat;",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrje7b",
+ "proof_ids": []
+}

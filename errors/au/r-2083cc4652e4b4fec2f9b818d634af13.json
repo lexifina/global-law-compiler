@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2083cc4652e4b4fec2f9b818d634af13",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2025/F2025L00253",
+ "act_title": "Nature Repair (Replanting Native Forest and Woodland Ecosystems) Methodology Determination 2025",
+ "provision": "acts/instrument/2025/F2025L00253#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2025L00253',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00361bsde",
+ "proof_ids": []
+}

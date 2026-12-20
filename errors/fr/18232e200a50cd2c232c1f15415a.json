@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "18232e200a50cd2c232c1f15415a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/01/arrete-2019-01-14-039912",
+ "act_title": "Arrêté du 14 janvier 2019 autorisant l'ouverture au titre de l'année 2020 de l'examen professionnel pour l'accès au deuxième grade de secrétaire administratif du ministère de la justice",
+ "provision": "2019/01/arrete-2019-01-14-039912#text",
+ "quoted_words": "Les pré-inscriptions seront enregistrées sur le portail intranet du secrétariat général du ministère de la justice et sur le site internet du ministère de la justice, du jeudi 1er février 2019 à partir de 10 heures jusqu'au lundi 4 mars 2019 à 23 h 59, heure de Paris, au plus tard.",
+ "reason": "'jeudi 1er février 2019': 2019-02-01 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2bv7a7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_95f400a4b0d922b7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

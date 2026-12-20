@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3f8425286a6c168ee0e2956d50d",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:18",
+ "quoted_words": "2. die Festlegung anderer als der in Artikel 46 Absatz 2 der Verordnung (EU) Nr. 1307/2013 bezeichneten Flächenarten, die nach Regelungen in einem Rechtsakt der Europäischen Kommission nach Artikel 46 Absatz 9 Buchstabe b der Verordnung (EU) Nr. 1307/2013 ergänzt werden können, als im Umweltinteress",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0ssqa5",
+ "proof_ids": []
+}

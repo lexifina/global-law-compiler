@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e514ddd211c871c71fcad4bacca",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-07-28-054192",
+ "act_title": "Arrêté du 28 juillet 2006 relatif à l'utilisation de systèmes de protection frontale sur les véhicules à moteur.",
+ "provision": "textes/arrete/2006/arrete-2006-07-28-054192#art:2",
+ "quoted_words": "t pas 3,5 tonnes, et tout véhicule à moteur de catégorie internationale N1. Les catégories internationales M1 et N1 sont définies à l'annexe II de la directive 70/156/CEE susvisée. Ces catégories de véhicules concernent les voitures particulières et les camionnettes définies à l'article R. 311-1 du",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7s070a",
+ "proof_ids": []
+}

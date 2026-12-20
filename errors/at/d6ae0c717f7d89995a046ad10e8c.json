@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6ae0c717f7d89995a046ad10e8c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/odgv-2011",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/odgv-2011#par:3",
+ "quoted_words": "- 31. „Richtlinie 84/526/EWG“: Richtlinie 84/526/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über nahtlose Gasflaschen aus unlegiertem Aluminium und Aluminiumlegierungen, ABl. Nr. L 300 vom 19.11.1984 S. 20, umgesetzt in österreichisches Recht mit der Anlage A.4.1 der VBV 2002;",
+ "reason": "cites Richtlinie 84/526/EWG, which is repealed since 2011-06-30 (replaced by CELEX 32010L0035)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jgghcf",
+ "proof_ids": []
+}

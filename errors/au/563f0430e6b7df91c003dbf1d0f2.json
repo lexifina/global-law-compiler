@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "563f0430e6b7df91c003dbf1d0f2",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2022/F2022L00556",
+ "act_title": "AD/CESSNA 150/31 Amdt 5 Vertical Fin Attach Brackets, Nutplates and Fittings",
+ "provision": "acts/instrument/2022/F2022L00556#reg:39.001~2",
+ "quoted_words": "31 November 1984, and thereafter at intervals not exceeding 100 hours’ time in",
+ "reason": "'31 November 1984': no such date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2022L00556',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035w1e19",
+ "proof_ids": []
+}

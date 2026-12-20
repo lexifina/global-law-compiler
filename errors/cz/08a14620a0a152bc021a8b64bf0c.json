@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08a14620a0a152bc021a8b64bf0c",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/mesto-vseruby/2023/2",
+ "act_title": "o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/plzensky/mesto-vseruby/2023/2#art:3",
+ "quoted_words": "6) Papír, plasty, sklo, kovy, biologické odpady lze také odevzdávat na sběrném místě, který je umístěn na adrese adrese Všeruby 445, parc. č.562/12, k.ú. Sběrné místo je zpřístupněno dle otevírací doby zveřejněné na webových stránkách města Všeruby.",
+ "reason": "'adrese adrese': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPEB5OSJJXZFMUQ",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5qkha9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66a02649989a16e5249ade26ed7f",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/enwg_2005",
+ "act_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+ "provision": "bund/gesetze/enwg_2005#par:28a",
+ "quoted_words": "2. es sich um größere neue Infrastrukturanlagen im Sinne des Artikel 36 Absatz 1 der Richtlinie 2009/73/EG handelt, bei denen insbesondere das mit der Investition verbundene Risiko so hoch ist, dass die Investition ohne eine Ausnahmegenehmigung nicht getätigt würde,",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewqre32",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6b68be07b071cd41cc780f05a0b",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/premier-ministre/1993/1993021259",
+ "act_title": "16 JUILLET 1993. - Loi ordinaire visant à achever la structure fédérale de l'Etat.",
+ "provision": "loi/premier-ministre/1993/1993021259#art:251",
+ "quoted_words": "§ 3. Quiconque n'étant ni membre du bureau ni électeur de la section, ni candidat, entrera pendant les opérations électorales dans le local de l'une des sections, sera expulsé par ordre du président ou de son délégué; s'il résiste ou s'il rentre, il sera puni d'une amende de 50 à 500 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-02-20",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1993021259&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004e01pcd",
+ "proof_ids": []
+}

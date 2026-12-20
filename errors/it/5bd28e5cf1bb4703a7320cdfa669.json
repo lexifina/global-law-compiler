@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bd28e5cf1bb4703a7320cdfa669",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2002/29",
+ "act_title": "Misure di sostegno per gli interventi di recupero e di riqualificazione dei centri storici e norme per lo snellimento delle procedure di rilascio dei titoli edilizi.",
+ "provision": "acts/legge-regionale/2002/29#art:5",
+ "quoted_words": "d autorizzazione o a concessione edilizia dalle disposizioni del capo I della legge 28 febbraio 1985 n. 47 e successive modificazioni ed integrazioni (norme in materia di controllo dell'attivita' urbanistico-edilizia, sanzioni, recupero e sanatoria delle opere abusive.\n10. Il comune, ove entro i ter",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/02/08/002R0785/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkvgc03",
+ "proof_ids": []
+}

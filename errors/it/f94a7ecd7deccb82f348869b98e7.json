@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f94a7ecd7deccb82f348869b98e7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2014/40",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione Liguria (legge finanziaria 2015).",
+ "provision": "acts/legge-regionale/2014/40#art:27",
+ "quoted_words": "Modifiche alla legge regionale 21 ottobre 2014, n. 27 (Modifiche alla",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2015/06/13/15R00208/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm16411",
+ "proof_ids": []
+}

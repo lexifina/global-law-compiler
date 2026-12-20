@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:879f77b46be52c76678fad75127f0c2e",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2005/2005-12-14-p4174",
+ "act_title": "Acuerdo por el que se aprueba el Dictamen relativo a la Cuenta Pública del Municipio de Landa de Matamoros, correspondiente al período comprendido del 1 de julio al 31 de diciembre de 2004.",
+ "provision": "acts/acuerdo/2005/2005-12-14-p4174#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2005/20051268-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:029a2th8f",
+ "proof_ids": []
+}

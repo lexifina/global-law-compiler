@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f83f1de88fd94885311c0191b50f",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2007/08/01/n14",
+ "act_title": "",
+ "provision": "loi/2007/08/01/n14#art:13bis",
+ "quoted_words": "Si l’autorité de régulation, l’autorité de concurrence ou la Commission européenne ont besoin d’accéder aux données détenues par des entités qui relèvent de la directive 2004/39/CE, les autorités responsables, en vertu de ladite directive, leur fournissent les données demandées.",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01hzvrkc2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc7a57b58ed1b532f187dc636e32",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wphg",
+ "act_title": "Gesetz über den Wertpapierhandel",
+ "provision": "bund/gesetze/wphg#par:119",
+ "quoted_words": "Ebenso wird bestraft, wer gegen die Verordnung (EU) Nr. 1031/2010 der Kommission vom 12. November 2010 über den zeitlichen und administrativen Ablauf sowie sonstige Aspekte der Versteigerung von Treibhausgasemissionszertifikaten gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rat",
+ "reason": "cites Verordnung (EU) Nr. 1031/2010, which is repealed since 2023-12-20 (replaced by CELEX 32023R2830)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez7qyf4",
+ "proof_ids": []
+}

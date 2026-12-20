@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2b6d78071880a8d0f16ef5885a419b9b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1962/44xxx/44239",
+ "act_title": "Decreto n.º 44239",
+ "provision": "legislacao/decreto/1962/44xxx/44239#art:58",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/44239-1962-518398",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z68az45",
+ "proof_ids": []
+}

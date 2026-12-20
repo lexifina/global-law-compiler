@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3fe73ff3e67d842cf730a9eecd59c52e",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2018/law-2018-c2607-143634-16702372",
+ "act_title": "松田町指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例",
+ "provision": "acts/ordinance/2018/law-2018-c2607-143634-16702372#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-143634-16702372&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d3sdp95",
+ "proof_ids": []
+}

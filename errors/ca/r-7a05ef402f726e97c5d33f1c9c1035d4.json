@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7a05ef402f726e97c5d33f1c9c1035d4",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2004/ss-2004-c-a-15-21-8efe7e5d",
+ "act_title": "The Agri-Food Act, 2004",
+ "provision": "acts/statute/2004/ss-2004-c-a-15-21-8efe7e5d#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aht7yc1",
+ "proof_ids": []
+}

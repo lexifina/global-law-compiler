@@ -1,0 +1,39 @@
+--- a/merge_test.sh
++++ b/merge_test.sh
+@@ -22,4 +22,6 @@
+ run refuse "$GOOD" '[{"id":"F1","status":"open","severity":"breaks","branches":"glc-p1-uk, glc-p2-ee"}]' branches-string
+ run refuse "$GOOD" '[{"id":"F1","status":"open","severity":"breaks","branches":["glc-p2-ee"]}]' branches-list
++run refuse "$GOOD" '[{"id":"F1","status":"open","severity":"breaks","branch":["glc-p1-uk,glc-p2-ee"]}]' list-comma
++run refuse "$GOOD" '[{"id":"F1","status":"open","severity":"breaks","branches":["glc-p2-ee glc-p1-uk"]}]' list-space
+ run allow  "$GOOD" '[{"id":"F1","status":"reconciled","severity":"breaks","branch":"glc-p2-ee"}]' reconciled
+ run allow  "$GOOD" '[{"id":"F1","status":"open","severity":"breaks","branch":"glc-p1-uk"}]' other-branch
+--- a/merge.sh
++++ b/merge.sh
+@@ -68,17 +68,16 @@
+     names, malformed = set(), False
+     for key in ('branch', 'branches'):
+-        val = f.get(key)
+-        if val is None:
++        if key not in f:
+             continue
+-        if isinstance(val, str):
+-            parts = [x for x in re.split(r'[\s,;]+', val) if x]
+-            if not parts and key == 'branch': malformed = True
++        val = f[key]
++        for item in val if isinstance(val, list) else [val]:
++            if not s_ok(item):
++                malformed = True
++                continue
++            parts = [p for p in re.split(r'[\s,;]+', item) if p]
++            if not parts: malformed = True
+             names.update(parts)
+-        elif isinstance(val, list):
+-            for x in val:
+-                if s_ok(x): names.add(x.strip())
+-                else: malformed = True
+-        else:
+-            malformed = True
++    if any(name != 'main' and not re.fullmatch(r'glc-[a-z0-9-]+', name) for name in names):
++        malformed = True
+     if malformed:
+         bad.append(f'{fid}: branch fields malformed'); continue

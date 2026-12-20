@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6301173ac35691c0a0cb661c006a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kredwg",
+ "act_title": "Gesetz über das Kreditwesen",
+ "provision": "bund/gesetze/kredwg#par:1",
+ "quoted_words": "Branchenvorschriften im Sinne dieses Gesetzes sind die Rechtsvorschriften der Europäischen Union im Bereich der Finanzaufsicht, insbesondere die Richtlinien 73/239/EWG, 98/78/EG, 2004/39/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG sowie Anhang V Teil A der Richtlinie 2002/83/EG, die darauf beruhenden",
+ "reason": "cites Richtlinien 73/239/EWG, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3g5c0d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d44c79ef3d58effa05f7d7f569d2ec7e",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/C2012A00043",
+ "act_title": "Telecommunications Universal Service Management Agency Act 2012",
+ "provision": "acts/C2012A00043#sec:22",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2012A00043',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:003415xee",
+ "proof_ids": []
+}

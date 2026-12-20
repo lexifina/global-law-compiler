@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ab1997a46f75f504c80b453b525",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR658941",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Groningen houdende regels omtrent de subsidie voor digitalisering (Subsidieregeling Digitalisering provincie Groningen 2021)",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR658941#art:16",
+ "quoted_words": "Het steunkader waarbinnen subsidie wordt verstrekt in het kader van deze regeling is de de-minimissteun en is geregeld n Verordening (EG) Nr. 1407/2013 van de Commissie van 18 december 2013. Op grond van deze verordening kan Gedeputeerde Staten aan MKB-ondernemingen over een periode van drie belasti",
+ "reason": "cites Verordening (EG) Nr. 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR658941/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8pybbf",
+ "proof_ids": []
+}

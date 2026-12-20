@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be452b7384ae4e803a549d68d1a9",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:36",
+ "quoted_words": "(2) Kaubasaadetise transiitveol maantee-, raudtee- või sadamapiiripunkti kaudu jääb kaubasaadetis tolli järelevalve alla EÜ Nõukogu määruses 2913/92/EMÜ nimetatud protseduuri T1 kohaselt kuni kaubasaadetise toimetamiseni ühendusevälisesse riiki.",
+ "reason": "cites määruses 2913/92/EMÜ, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfx73",
+ "proof_ids": []
+}

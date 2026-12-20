@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ddebbe560c7197cd48b8c5d688f8ad75",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/90099_PLU_20260629",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Valdoie",
+ "provision": "acts/reglement/2026/90099_PLU_20260629#title:6",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90099/1d40e117e604dc6ad5bbfffe83c8c602/90099_reglement_20260629.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6r9v39",
+ "proof_ids": []
+}

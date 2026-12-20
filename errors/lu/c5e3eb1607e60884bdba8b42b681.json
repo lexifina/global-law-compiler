@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5e3eb1607e60884bdba8b42b681",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2006/05/19/n1",
+ "act_title": "",
+ "provision": "loi/2006/05/19/n1#art:9",
+ "quoted_words": "n’applique pas ces mêmes articles ou par une société contrôlée directement ou indirectement par une telle société, conformément à l’article 1er de la directive 83/349/CEE.\n\n- (4) La Commission veille à ce que les dispositions applicables aux différentes sociétés soient divulguées sans délai.\n\n- (5)",
+ "reason": "cites directive 83/349/CEE, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g7721",
+ "proof_ids": []
+}

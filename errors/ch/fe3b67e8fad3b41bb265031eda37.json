@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe3b67e8fad3b41bb265031eda37",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "552-3-2",
+ "act_title": "Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N 1 und der N 7",
+ "provision": "552-3-2#art:3",
+ "quoted_words": "ebietskanton zur Verfügung gestellt und bilden integrierenden Bestandteil dieser Vereinbarung. Vorbehalten bleiben die Bestimmungen über die Nacheile (Art. 356 StGB.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/552.3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b92549f",
+ "proof_ids": []
+}

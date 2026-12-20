@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be1f814e9f21de7dff602ec69894",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2009/619",
+ "act_title": "Ustawa z dnia 3 kwietnia 2009 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Rybackiego",
+ "provision": "ustawa/2009/619#art:1",
+ "quoted_words": "sie wspierania zrównoważonego rozwoju sektora rybackiego z udziałem środków finansowych pochodzących z Europejskiego Funduszu Rybackiego określonym w rozporządzeniu Rady (WE) nr 1198/2006 z dnia 27 lipca 2006 r. w sprawie Europejskiego Funduszu Rybackiego (Dz. Urz. UE L 223 z 15.08.2006, str. 1), zw",
+ "reason": "cites rozporządzeniu Rady (WE) nr 1198/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0508)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2009/619",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkfxc0e",
+ "proof_ids": []
+}

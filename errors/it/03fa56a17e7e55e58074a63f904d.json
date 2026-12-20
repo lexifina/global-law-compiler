@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03fa56a17e7e55e58074a63f904d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2014/14",
+ "act_title": "Procedimento per il rilascio dei titoli abilitativi per interventi su immobili oggetto di programmi di alienazione e di valorizzazione. modifiche alla legge regionale 27 dicembre 2011, n. 37 (Disposizioni per la formazione del bilancio annuale e pluriennale della Regione Liguria (Legge finanziaria 2012)) e alla legge regionale 22 agosto 1984, n. 39 (Disciplina dei Piani territoriali di coordinamento).",
+ "provision": "acts/legge-regionale/2014/14#art:1",
+ "quoted_words": "Modifiche all'articolo 29 della legge regionale 27 dicembre 2011, n. 37 (Disposizioni per la formazione del bilancio annuale e pluriennale",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2015/04/11/15R00175/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm0x73f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c5693f1d5f72b54ba2da7cdae59",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) No 651/2014 (GBER)",
+ "act_title": "The \"undertaking in difficulty\" test carves out \"an SME that has been in existence for less than three years\" (English, ",
+ "provision": "Art. 2(18)(a)",
+ "quoted_words": "EN: (other than an SME that has been in existence for less than three years || RO: (alta decât un IMM care există de cel puțin trei ani",
+ "reason": "The \"undertaking in difficulty\" test carves out \"an SME that has been in existence for less than three years\" (English, French, Italian) but \"un IMM care există de cel puțin trei ani\" in Romanian (at least three years).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0651 | https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32014R0651",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, ro",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f1d58d57e419a4d5e7da45d445d6d774",
+ "country": "br",
+ "kind": "Punctuation",
+ "act": "acts/decreto/2021/001",
+ "act_title": "DECRETO Nº 001/2021 - CÂMARA DE VEREADORES",
+ "provision": "acts/decreto/2021/001#art:1",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f963e9f2-bcb2-404e-b45e-707dce4aadaa/resource/41c4f2c4-09cf-47b8-a385-cf7b29fe3aa0/download/cigadados_publicacoes_2021_01_07.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0066t58f6",
+ "proof_ids": []
+}

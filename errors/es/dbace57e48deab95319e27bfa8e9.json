@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbace57e48deab95319e27bfa8e9",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1985/BOE-A-1985-25592",
+ "act_title": "Real Decreto 2274/1985, de 4 de diciembre, por el que se regulan los Centros Ocupacionales para minusválidos.",
+ "provision": "estatal/real-decreto/1985/BOE-A-1985-25592#art:12",
+ "quoted_words": "subvenciones de sostenimiento que tengan establecidas para este fín las Administraciones Públicas en sus presupuestos, en cumplimiento de lo previsto el el Real Decreto 620/1981, de 5 de febrero, sobre régimen unificado de ayudas públicas a disminuidos y disposiciones de aplicación del mismo o las a",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-25592",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hn9976a",
+ "proof_ids": []
+}

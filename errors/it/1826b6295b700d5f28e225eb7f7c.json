@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1826b6295b700d5f28e225eb7f7c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1304",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della birra e del malto.",
+ "provision": "normativa/dpr/1960/1304#ccnl-industria-della-birra-e-malto-parte:iii/art:13",
+ "quoted_words": "18 giorni lavorativi in caso di anzianita' di servizio (di oltre 5 anni fino a 10 anni;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ccpxq67",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed7f5c10f6a84fdae2bf8929a0f2",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/1990/308",
+ "act_title": "Regolamento recante norme di attuazione dei commi da 2 a 8 dell'art. 1 della legge 25 ottobre 1989, n. 355, contenente disposizioni concernenti il personale, l'organizzazione, i servizi e le attivita' sociali ed assistenziali delle aziende dipendenti dal Ministero delle poste e delle telecomunicazioni.",
+ "provision": "normativa/decreto/1990/308#pre~2",
+ "quoted_words": "Visto il comma 9 dell'art. 1 della citata legge n. 355/1989 secondo il quale con decreto del Ministro delle poste e delle telecomunicazioni, sentito il consiglio di amministrazione, sono dettate le norme di attuazione dei commi da 2 a 8 dello dello stesso art. 1;",
+ "reason": "'dello dello': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6g4rde",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c61bc9033606bf1c59cf9d786b72",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2005/ured3595",
+ "act_title": "Uredba o izvajanju uredb (ES) o predhodnih sestavinah za prepovedane droge",
+ "provision": "acts/uredba/2005/ured3595#art:6",
+ "quoted_words": "14.  ne sprejme oziroma ne izvaja ustreznih ukrepov za zaščito poslovnih prostorov (6. člen Uredbe 1277/2005/ES);",
+ "reason": "cites Uredbe 1277/2005/ES, which is repealed since 2015-06-29 (replaced by CELEX 32015R1011)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED3595",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021js589b",
+ "proof_ids": []
+}

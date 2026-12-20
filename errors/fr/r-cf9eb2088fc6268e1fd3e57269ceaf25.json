@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cf9eb2088fc6268e1fd3e57269ceaf25",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/28360_PLU_20170522",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Sauveur-Marville",
+ "provision": "acts/reglement/2017/28360_PLU_20170522#art:3",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_28360/2538062b4a842eaff5f6205bc1887e81/28360_reglement_20170522.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2bgh0f",
+ "proof_ids": []
+}

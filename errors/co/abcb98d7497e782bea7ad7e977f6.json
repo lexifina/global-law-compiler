@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abcb98d7497e782bea7ad7e977f6",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2013/icbf-resolucion-4463-2013",
+ "act_title": "RESOLUCIÓN 4463 2013 Por la cual se deroga el Comité de Evaluación de las propuestas y de Seguimiento de la Ejecución del Proyecto de Apoyo al Fortalecimiento de Familias de Grupos Étnicos en la Dirección General del Instituto Colombiano",
+ "provision": "acts/resolución/2013/icbf-resolucion-4463-2013#text",
+ "quoted_words": "ARTÍCULO PRIMERO. Derogar el Comité de de <sic> Evaluación de las propuestas y de Seguimiento de la Ejecución del Proyecto de Apoyo al Fortalecimiento de Familias de Grupos Étnicos de la Dirección General del ICBF, de acuerdo con lo señalado en la parte motiva de la presente Resolución.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-4463-de-2013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cywr9fb",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:70fcc41b106d56f4e7579bd672485124",
+ "country": "id",
+ "kind": "Numbers and dates",
+ "act": "acts/perda/2010/2",
+ "act_title": "PERATURAN DAERAH KOTA SURAKARTA NOMOR 2 TAHUN 2010 TENTANG RENCANA PEMBANGUNAN JANGKA PANJANG DAERAH KOTA SURAKARTA TAHUN 2005 - 2025",
+ "provision": "acts/perda/2010/2#art:8~2",
+ "quoted_words": "31 November 1997",
+ "reason": "invalid date",
+ "official_url": "https://jdih.surakarta.go.id/dokumen-hukum/view-perpu/file-name?id=4kvd6lexgq7rzj7d3zbpa25wo8y9j3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00v47bc90",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_971962188d13b1ec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

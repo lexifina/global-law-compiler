@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "52d4d603409a2442075fbf160e46",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/09/arrete-2019-09-18-130935",
+ "act_title": "Arrêté du 18 septembre 2019 autorisant l'ouverture au titre de l'année 2020 de concours interne et externe pour le recrutement de directeurs des services pénitentiaires",
+ "provision": "2019/09/arrete-2019-09-18-130935#text",
+ "quoted_words": "Les candidats déclarés admissibles recevront une convocation aux épreuves d'admission qui auront lieu du lundi 4 juin 2020 au vendredi 22 mai 2020.",
+ "reason": "'lundi 4 juin 2020': 2020-06-04 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ktdzx15",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_015ce17dbd121a10",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c2a021d7e6daac33ad926e5f9af1",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/2003/2003-0818-pr-menesup-periodes-dinterruption-des-classes-pour-lannee-2",
+ "act_title": "Décision n° 2003-0818/PR/MENESUP fixant les périodes d’interruption des classes pour l’année 2003-2004 et la rentrée 2004-2005 du Pôle Universitaire de Djibouti.",
+ "provision": "decisions/2003/2003-0818-pr-menesup-periodes-dinterruption-des-classes-pour-lannee-2#art:1",
+ "quoted_words": "Au Samedi 10 Avril 2003 au matin.",
+ "reason": "'Samedi 10 Avril 2003': 2003-04-10 is not a Samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n2003-0818-pr-menesup-fixant-les-periodes-dinterruption-des-classes-pour-lannee-2003-2004-et-la-rentree-2004-2005-du-pole-universitaire-de-djibouti/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9f93aa",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_33b498dc155dddb4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

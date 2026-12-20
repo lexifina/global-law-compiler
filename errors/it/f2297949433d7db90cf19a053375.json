@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2297949433d7db90cf19a053375",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1953/748",
+ "act_title": "Istituzione in Napoli di un istituto professionale per l'industria e per l'artigianato.",
+ "provision": "normativa/dpr/1953/748#art:2",
+ "quoted_words": "elettricista elettricista istallatore;",
+ "reason": "'elettricista elettricista': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c59wy12",
+ "proof_ids": []
+}

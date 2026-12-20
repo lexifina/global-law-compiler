@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "395fa3b00bb916464d18e94d44af",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1984/84-007-portant-aval-du-gouvernement-de-la-republique-du",
+ "act_title": "Ordonnance n° 84-007 du 11 juillet 1984",
+ "provision": "ordonnances/1984/84-007-portant-aval-du-gouvernement-de-la-republique-du#art:1",
+ "quoted_words": "L’aval du Gouvernement de la République est accordé à l’OMVSD pour un prêt de 160 000 000 (cent soixante millions) francs CFA consenti) par un consortium bancaire représenté par la Banque Tchadienne de Crédits et de Dépôts (BTCD) pour le financement de campagne d’achat et de commercialisation du Pad",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-84-007-1984-07-11-pr-mf/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228xh1d2",
+ "proof_ids": []
+}

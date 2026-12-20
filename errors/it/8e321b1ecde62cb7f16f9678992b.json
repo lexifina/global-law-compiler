@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e321b1ecde62cb7f16f9678992b",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1950/1304",
+ "act_title": "Modificazioni allo statuto della Universita' degli studi di Firenze.",
+ "provision": "normativa/dpr/1950/1304#art:1",
+ "quoted_words": "gica generale. Per le discipline che non formano oggetto della Scuola, possono essere indicati su giudizio del direttore della scuola stessa, periodi di di internato nei rispettivi Istituti.\n\ne) Alla fine di ciascun anno di studio l'allievo deve sostenere una prova scritta sopra un argomento che gli",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cezfb6f",
+ "proof_ids": []
+}

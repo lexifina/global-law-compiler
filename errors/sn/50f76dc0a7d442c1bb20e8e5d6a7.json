@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50f76dc0a7d442c1bb20e8e5d6a7",
+ "country": "sn",
+ "kind": "Punctuation",
+ "act": "decrets/2010/decret-2010-654",
+ "act_title": "Décret n° 2010-654 du 7 juin 2010 fixant l'organisation et les règles de fonctionnement de l'Ecole des Officiers de la Gendarmerie nationale (EOGN) ainsi que les conditions particulières d'admission et le régime des études.",
+ "provision": "decrets/2010/decret-2010-654#art:32",
+ "quoted_words": "- des services administratifs et techniques (garage, casernement, transmissions, armement, munitions, ordinaire, mess etc... ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://web.archive.org/web/20150609202957/http://www.jo.gouv.sn/spip.php?article8255",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:021y3e9e7",
+ "proof_ids": []
+}

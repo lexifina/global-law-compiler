@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b6cae9e0c71ca514351e67d32053acbc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/60505_PLU_20240603",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pontarmé",
+ "provision": "acts/reglement/2024/60505_PLU_20240603#doc:2/chap:4",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60505/0bd4250f8176fdf840fb4ca543542ea0/60505_reglement_20240603.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vja32d",
+ "proof_ids": []
+}

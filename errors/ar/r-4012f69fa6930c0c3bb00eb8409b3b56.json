@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4012f69fa6930c0c3bb00eb8409b3b56",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/135-2025-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 135/2025 - RESUELVE: ARTÍCULO 1°: APROBAR LOS CUADROS TARIFARIOS DE TRANSICIÓN A APLICAR POR REDENGAS S.A. INCLUIDOS EN EL ANEXO N.° IF-2025-22155595-APN-GDYE#ENARGAS QUE FORMA PARTE DE LA PRESENTE. 2°: DISPONER QUE REDENGAS S.A. DEBERÁ CUMPLIR CON LO DISPUESTO EN EL ARTÍCULO 3° DE LA RESOLUCIÓN N.° RESOL-2025",
+ "provision": "acts/resolucion/2025/135-2025-t9-r9#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=135&Ano=2025&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002df5m49",
+ "proof_ids": []
+}

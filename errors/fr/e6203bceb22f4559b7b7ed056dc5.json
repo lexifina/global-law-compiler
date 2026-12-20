@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6203bceb22f4559b7b7ed056dc5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-12-15-664838",
+ "act_title": "Arrêté du 15 décembre 2023 portant conditions d'application du droit de l'Union européenne en matière bancaire et financière à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna",
+ "provision": "textes/arrete/2023/arrete-2023-12-15-664838#art:3",
+ "quoted_words": "Règlement délégué (UE) n° 148/2013 de la Commission du 19 décembre 2012 complétant le règlement (UE) n° 648/2012 du Parlement européen et du Conseil sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux en ce qui concerne les normes techniques de réglementat",
+ "reason": "cites Règlement délégué (UE) n° 148/2013, which is repealed since 2024-04-28 (replaced by CELEX 32022R1855)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpgr7cb",
+ "proof_ids": []
+}

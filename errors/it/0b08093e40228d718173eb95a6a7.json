@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0b08093e40228d718173eb95a6a7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1954/1089",
+ "act_title": "Approvazione dell'atto di concessione per l'impianto e l'esercizio della funicolare aerea Prestino-San Lorenzo, in comune di Bognanco (Novara).",
+ "provision": "normativa/dpr/1954/1089#art:1",
+ "quoted_words": "Visto il testo unico delle disposizioni di legge per le ferrovie concesse all'industria privata, le tramvie a trazione meccanica e le automobili, approvato con regio (decreto 9 maggio 1912, n. 1447, e successive modificazioni;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cg14a0f",
+ "proof_ids": []
+}

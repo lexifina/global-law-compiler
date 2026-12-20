@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "42c52bb0d239db70834c288e1539",
+ "country": "id",
+ "kind": "Contradictions",
+ "act": "id-jakarta-jdihn/acts/pergub/2014/2",
+ "act_title": "Art 14(2) fixes the member representation at \"seluruhnya berjumlah 28 (dua puluh delapan) orang\". Art 15 states that the \"Rin",
+ "provision": "acts/pergub/2014/2#art:14",
+ "quoted_words": "(1) Penetapan jumlah perwakilan anggota didasari atas perkembangan\njumlah Sinode Gereja Aras Daerah.\n\n(2) Perwakilan anggota sebagaimana dimaksud pada ayat (1)\nseluruhnya berjumlah 28 (dua puluh delapan) orang.",
+ "reason": "Art 14(2) fixes the member representation at \"seluruhnya berjumlah 28 (dua puluh delapan) orang\". Art 15 states that the \"Rincian jumlah perwakilan anggota sebagaimana dimaksud dalam Pasal 14 ayat (2) terdiri dari\" items a–h (7+4+4+3+2+2+2+3), which total only 27. Each line gives the figure in both digits and words, and the eight groups match art 7(1)(e), so neither an OCR slip nor a missing group explains the gap, and no provision shown reconciles the two binding figures.",
+ "official_url": "https://jdih.jakarta.go.id//dokumenPeraturanDirectory/0031/2014PERGUB00312.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00td2j1a1",
+ "proof_ids": [
+  "pf-491ecceec28e"
+ ]
+}

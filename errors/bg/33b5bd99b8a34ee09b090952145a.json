@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33b5bd99b8a34ee09b090952145a",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2004/dv090-18588",
+ "act_title": "Наредба № 3 от 9 юни 2004 г. за устройството на електрическите уредби и електропроводните линии",
+ "provision": "naredba/2004/dv090-18588#art:931",
+ "quoted_words": "рилага устройство за резервиране отказ на прекъсвачите (УРОП), избрано по условията в чл. 849, в случай на отказ на прекъсвач на ВЛ или кабелна линия при при к.с. се осигурява действието му на изключване на всички останали прекъсвачи от шинната система, към която е прекъсвачът с отказ.\n(2) Когато пр",
+ "reason": "'при при': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18588",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005c7cv21",
+ "proof_ids": []
+}

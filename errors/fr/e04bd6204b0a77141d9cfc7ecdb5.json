@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e04bd6204b0a77141d9cfc7ecdb5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/10/arrete-2023-10-02-193114",
+ "act_title": "Arrêté du 2 octobre 2023 portant homologation des prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer",
+ "provision": "2023/10/arrete-2023-10-02-193114#art:1",
+ "quoted_words": "prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer, annexée au présent arrêté, entre en vigueur le samedi 1er novembre 2023. La liste des prix est consultable sur le site internet de la direction générale des douanes et droits indirects dans la rubr",
+ "reason": "'samedi 1er novembre 2023': 2023-11-01 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m0v0mef",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4aaeaef6485ff6a3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

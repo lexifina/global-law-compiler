@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a332e4d851c74a0c555fd65e3295",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2006/591-BWBR0020586",
+ "act_title": "Wet handhaving consumentenbescherming",
+ "provision": "wet/2006/591-BWBR0020586#art:8-13",
+ "quoted_words": "tikel 14, eerste lid, van verordening (EU) nr. 524/2013 van toepassing is, nemen de verplichtingen uit artikel 14, eerste, tweede of zevende lid, van verordening (EU) nr. 524/2013 in acht.",
+ "reason": "cites verordening (EU) nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020586",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nssqnc7",
+ "proof_ids": []
+}

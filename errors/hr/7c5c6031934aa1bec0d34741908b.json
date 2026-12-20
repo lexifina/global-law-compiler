@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c5c6031934aa1bec0d34741908b",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2013/1891",
+ "act_title": "Pravilnik o tehničkim i mjeriteljskim zahtjevima koji se odnose na mjerila",
+ "provision": "pravilnik/2013/1891#ann",
+ "quoted_words": "8.4 Mjerni podaci, računalna podrška koja je kritična za mjerne značajke i mjeriteljski važni parametri koji se pohranjuju i prenose moraju biti na odgovarajući način zaštićeni od slučajnoga ili namjernoga pogrešnog prikaza prikaza.",
+ "reason": "'prikaza prikaza': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/85/1891",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rskc6c9",
+ "proof_ids": []
+}

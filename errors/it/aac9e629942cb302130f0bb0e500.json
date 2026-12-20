@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aac9e629942cb302130f0bb0e500",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/4083",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' della \"Ilva\" Atti Forni ed Acciaierie d'Italia Societa' Anonima, con sede in Genova, in comune di Piombino (Livorno).",
+ "provision": "normativa/dpr/1952/4083#art:1",
+ "quoted_words": "ei confronti della \"Ilva\" Alti Forni ed Acciaierie d'Italia Societa' Anonima con sede in Genova, relativo ai terreni ricadenti nel comune di Piombino (provincia di Livorno, per una superficie di ettari 39.79.77, specificamente descritti nell'elenco n. 1 allegato ai presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7a938e",
+ "proof_ids": []
+}

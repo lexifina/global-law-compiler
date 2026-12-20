@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c2caaec2cf7c57822a3b6ede1d99edfd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/33293_PLU_20261203",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montussan",
+ "provision": "acts/reglement/2026/33293_PLU_20261203#title:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33293/05fd8fb559fcdac0fb48f52262485086/33293_reglement_20261203.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vg7m40",
+ "proof_ids": []
+}

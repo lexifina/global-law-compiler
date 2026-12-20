@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22f08ebf427c835bcd364ddb1e00",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2011/13453",
+ "act_title": "Uitvoeringsregeling zeevisserij",
+ "provision": "ministeriele-regeling/2011/13453#art:1",
+ "quoted_words": "– verordening 2016/1627: Verordening (EU) 2016/1627 van het Europees Parlement en de Raad van 14 september 2016 betreffende een meerjarig herstelplan voor blauwvintonijn in het oostelijke deel van de Atlantische Oceaan en de Middellandse Zee en tot intrekking van Verordening (EG) nr. 302/2009 van de",
+ "reason": "cites Verordening (EU) 2016/1627, which is repealed since 2023-10-16 (replaced by CELEX 32023R2053)",
+ "official_url": "https://wetten.overheid.nl/BWBR0030288",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv19c96",
+ "proof_ids": []
+}

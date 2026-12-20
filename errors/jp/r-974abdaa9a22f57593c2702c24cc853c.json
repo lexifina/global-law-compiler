@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:974abdaa9a22f57593c2702c24cc853c",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1974/law-1974-c2607-223018-31734848",
+ "act_title": "東伊豆町災害弔慰金の支給等に関する条例",
+ "provision": "acts/ordinance/1974/law-1974-c2607-223018-31734848#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-223018-31734848&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01db6jr0c",
+ "proof_ids": []
+}

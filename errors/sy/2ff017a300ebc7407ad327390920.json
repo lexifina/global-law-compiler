@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ff017a300ebc7407ad327390920",
+ "country": "sy",
+ "kind": "Punctuation",
+ "act": "التشريعات/1966/مرسوم-تشريعي-29",
+ "act_title": "المرسوم التشريعي 29 لعام 1966 إحداث المصرف العقاري",
+ "provision": "التشريعات/1966/مرسوم-تشريعي-29#art:10",
+ "quoted_words": "2- خلافاً لأحكام المادة 167 من قانون التجارة ولأحكام القانون (342/ لسنة 1975 يحق للمصرف إصدار إسناد قرض بشكل إسناد ذات نصيب وأن يبيع هذه الإسناد بالتقسيط .",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://parliament.gov.sy/arabic/index.php?node=201&nid=16506",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:0225r8cb1",
+ "proof_ids": []
+}

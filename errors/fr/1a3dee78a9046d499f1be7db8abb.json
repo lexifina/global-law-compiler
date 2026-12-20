@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1a3dee78a9046d499f1be7db8abb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/10/arrete-2006-09-26-241106",
+ "act_title": "Arrêté du 26 septembre 2006 fixant la date des élections des représentants du personnel au sein des commissions administratives paritaires nationales et locales compétentes à l'égard des agents des systèmes d'information et de communication et des contrôleurs des systèmes d'information et de communication et au sein de la commission administrative paritaire nationale compétente à l'égard des inspecteurs des systèmes d'information et de communication",
+ "provision": "2006/10/arrete-2006-09-26-241106#text",
+ "quoted_words": "Après la vérification des conditions d'éligibilité des candidats qui se déroulera jusqu'au lundi 12 octobre 2006, les rectifications nécessaires éventuelles pourront être opérées jusqu'au lundi 16 octobre 2006, à 17 heures.",
+ "reason": "'lundi 12 octobre 2006': 2006-10-12 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjw30cc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_9f657d738d3d278f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

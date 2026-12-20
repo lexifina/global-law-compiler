@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9f1b3647cfa3928bb846a7a41f2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/22",
+ "act_title": "Riordino delle funzioni e dei compiti amministrativi della regione e degli enti locali.",
+ "provision": "acts/legge-regionale/2000/22#art:2",
+ "quoted_words": "2. Il conferimento avviene in base ai principi dettati dall'art. 4, comma 3, (della legge n. 59/1997.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/07/28/001R0181/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqmp7c0",
+ "proof_ids": []
+}

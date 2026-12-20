@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6cfd8c3ca008e8014e3020c3886",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1961/13714-ley-de-derechos-de-autor",
+ "act_title": "Ley N° 13714, Ley de Derechos de Autor",
+ "provision": "leyes/1961/13714-ley-de-derechos-de-autor#art:129",
+ "quoted_words": "tilizados para la representación ilícita, siempre que sólo puedan tener aplicación para dicha finalidad y así estén en poder de terceros adquirientes de de buena fé, quienes podrán repetir contra aquel que se los transfirió.\n\n32—REPARACION DE LAS\nOMISIONES\n\nLa autoridad podrá imponer al infractor la",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/13714.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxd67d5",
+ "proof_ids": []
+}

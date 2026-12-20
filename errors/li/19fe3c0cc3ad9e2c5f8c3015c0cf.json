@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19fe3c0cc3ad9e2c5f8c3015c0cf",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-215-211-8-2005036000",
+ "act_title": "Gesetz vom 15. Dezember 2004 über den Fernabsatz von Finanzdienstleistungen an Konsumenten (Fern-Finanzdienstleistungs-Gesetz; FernFinG)",
+ "provision": "lr-215-211-8-2005036000#art:8",
+ "quoted_words": "2) Die Rücktrittsfrist beträgt 14 Tage, bei Lebensversicherungen im Sinn der Richtlinie 2002/83/EG über Lebensversicherungen (EWR-Rechtssammlung: Anh. IX - 11.01) und bei Fernabsatzverträgen über die Altersversorgung von Einzelpersonen 30 Tage. Die Frist ist jedenfalls gewahrt, wenn der Rücktritt sc",
+ "reason": "cites Richtlinie 2002/83/EG, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "https://www.gesetze.li/konso/2005036000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hbbmv0c",
+ "proof_ids": []
+}

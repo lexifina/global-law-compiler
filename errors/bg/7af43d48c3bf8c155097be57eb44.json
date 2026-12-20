@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7af43d48c3bf8c155097be57eb44",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2018/dv029-124555",
+ "act_title": "Наредба № 3 от 20 март 2018 г. за определяне на пакета от здравни дейности, гарантиран от бюджета на Националната здравноосигурителна каса",
+ "provision": "naredba/2018/dv029-124555#ann:1",
+ "quoted_words": "ст, съгласно медицински стандарт \"Неврохирургия\", от обхвата на медицинската специалност \"Образна диагностика\", осъществявана най-малко на трето ниво на на компетентност.\n1.3. Основни процедури по МКБ-9 КМ:\n1.3.1. Основни инвазивни диагностични процедури: 37.21, 37.22, 37.23, 37.25, 37.26, 37.27, 88",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124555",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005a5rf5d",
+ "proof_ids": []
+}

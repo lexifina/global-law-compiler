@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09698a322e60d15f525df6528268",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2014/38-companies-act-2014",
+ "act_title": "Companies Act 2014",
+ "provision": "acts/2014/38-companies-act-2014#sec:891",
+ "quoted_words": "(4) The Registrar shall make available, through the system of interconnection of registers, electronic copies of the documents and particulars of companies referred to in Article 2 of Directive 2009/101/EC.",
+ "reason": "cites Directive 2009/101/EC, which is repealed since 2017-07-19 (replaced by CELEX 32017L1132)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2014/act/38/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vw01s7b",
+ "proof_ids": []
+}

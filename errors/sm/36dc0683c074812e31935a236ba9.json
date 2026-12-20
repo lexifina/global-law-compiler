@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36dc0683c074812e31935a236ba9",
+ "country": "sm",
+ "kind": "Punctuation",
+ "act": "leggi/1905/0-per-listituzione-dellanagrafe-e-dello-stato-civile/testo",
+ "act_title": "LEGGE E REGOLAMENTO",
+ "provision": "leggi/1905/0-per-listituzione-dellanagrafe-e-dello-stato-civile/testo#art:28",
+ "quoted_words": "sé e per gli individui che compongono la famiglia presenti od assenti) per i domestici e per gli",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:021v7wd70",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "685d2ca36d9213f922cda1536234",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2019/224",
+ "act_title": "LEI COMPLEMENTAR Nº 224, DE 20 DE DEZEMBRO DE 2019.",
+ "provision": "acts/lei-complementar/2019/224#art:557",
+ "quoted_words": "IV - 03 (dois) representantes de entidades profissionais, acadêmicas e de pesquisa;",
+ "reason": "'03 (dois)': the words say 2, the figures 3",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/82f0b240-4de9-4fc5-abf5-24098cddd5b4/resource/9c950af0-0591-4d66-b94b-ec58b4163982/download/cigadados_publicacoes_2019_12_23.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008yes158",
+ "proof_ids": []
+}

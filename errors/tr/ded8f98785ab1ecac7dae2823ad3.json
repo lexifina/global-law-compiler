@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ded8f98785ab1ecac7dae2823ad3",
+ "country": "tr",
+ "kind": "Outdated name",
+ "act": "regulation/bankacilik-duzenleme-ve-denetleme-kurumu-baskani/2007/11180",
+ "act_title": "BANKA KARTLARI VE KREDİ KARTLARI HAKKINDA YÖNETMELİK",
+ "provision": "regulation/bankacilik-duzenleme-ve-denetleme-kurumu-baskani/2007/11180#art:24",
+ "quoted_words": "b) Kredi kartı limitinden bin YTL tutarında kullanım olduğu varsayımı altında asgari tutarın ödenmesi ve hiç ödenmemesi halleri dikkate alınarak düzenlenecek örnek faiz hesaplamaları,",
+ "reason": "states an amount in YTL, which ceased on 2008-12-31 (new lira; the old lira was exchanged 1 000 000:1), in text in force from 2020-09-25",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11180&MevzuatTertip=5",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "tr",
+ "provision_key": "p:023me1060",
+ "proof_ids": []
+}

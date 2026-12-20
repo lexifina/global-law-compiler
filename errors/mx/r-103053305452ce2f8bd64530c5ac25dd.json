@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:103053305452ce2f8bd64530c5ac25dd",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdos/2007/acuerdo-2007-92-3-p34",
+ "act_title": "ACUERDO Municipal, mediante el cual, se adicionan los Artículos 24 al 29 de los Lineamientos Generales de Racionalidad, Austeridad y Disciplina Presupuestal para el Ejercicio 2007, del Municipio de Apaseo el Alto, Gto.",
+ "provision": "acts/acuerdos/2007/acuerdo-2007-92-3-p34#art:27",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://backperiodico.guanajuato.gob.mx/api/Periodico/DescargarPeriodicoQr/files_migrados/200706120907170.PO_92_3a_Parte.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kh8xz2f",
+ "proof_ids": []
+}

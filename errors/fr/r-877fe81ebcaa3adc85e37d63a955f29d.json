@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:877fe81ebcaa3adc85e37d63a955f29d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/01333_PLU_20260302",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-André-de-Corcy",
+ "provision": "acts/reglement/2026/01333_PLU_20260302#ann:1~2",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01333/2bd38c9db571a3f92acd703a4db8d3c8/01333_reglement_20260302.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1jhb70",
+ "proof_ids": []
+}

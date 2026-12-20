@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0def4c20d02f1c25752193cf3ea4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-sante-publique",
+ "act_title": "Code de la santé publique",
+ "provision": "codes/code-de-la-sante-publique#art:r1313-22",
+ "quoted_words": "lèvent de la compétence de l'agence, en application du titre IV du livre Ier de la cinquième partie du présent code, du décret n° 2007-358 du 19 mars 2007 relatif à la dissémination volontaire à toute autre fin que la mise sur le marché de",
+ "reason": "cites textes/decret/2007/decret-2007-358, which is repealed since 2019-03-01",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00kkhv904",
+ "proof_ids": []
+}

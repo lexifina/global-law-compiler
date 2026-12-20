@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a305cb8b3b5897f849d4c200cfe3",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/elts",
+ "act_title": "Elektrituruseadus (ELTS)",
+ "provision": "seadused/elts#para:59b-5",
+ "quoted_words": "rahvis või käesoleva seaduse §-s 59, 59⁴ või 59⁶ nimetatud toetust, ega energiat, mis vähempakkumise ajal juba panustab Euroopa Parlamendi ja nõukogu direktiivi 2009/28/EÜ I lisas sätestatud eesmärkide täitmisse.\n\n(3) Vähempakkumisele kohaldatakse käesoleva seaduse § 59⁴ lõikes 8 sätestatud tingimus",
+ "reason": "cites direktiivi 2009/28/EÜ, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026016",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grdrh0b",
+ "proof_ids": []
+}

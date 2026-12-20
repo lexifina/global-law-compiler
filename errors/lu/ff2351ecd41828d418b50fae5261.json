@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff2351ecd41828d418b50fae5261",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/01/11/n1",
+ "act_title": "",
+ "provision": "loi/2008/01/11/n1#art:1/er",
+ "quoted_words": "- 14) «société de gestion»: une société au sens de l’article 1 bis, point 2), de la directive 85/611/CEE du Conseil du 20 décembre 1985 portant coordination des dispositions législatives, réglementaires et administratives concernant certains organismes de placement collectif en valeurs mobilières («",
+ "reason": "cites directive 85/611/CEE, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1ksx4f",
+ "proof_ids": []
+}

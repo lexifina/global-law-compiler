@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c0239449851457a22c2142a9a2d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-14483",
+ "act_title": "Real Decreto 1066/2007, de 27 de julio, sobre el régimen de las ofertas públicas de adquisición de valores.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-14483#art:12",
+ "quoted_words": "2. Cuando dicha compra se realice según lo previsto en el Reglamento (CE) N.º 2273/2003 de la Comisión, de 22 de diciembre de 2003, por el que se aplica la Directiva 2003/6/CE del Parlamento Europeo y del Consejo en lo que se refiere a las exenciones para los programas de recompra y la estabilizació",
+ "reason": "cites Reglamento (CE) N.º 2273/2003, which is repealed since 2016-07-02 (replaced by CELEX 32014R0596)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-14483",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqzty9e",
+ "proof_ids": []
+}

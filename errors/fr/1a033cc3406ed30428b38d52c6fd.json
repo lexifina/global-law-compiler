@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a033cc3406ed30428b38d52c6fd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-02-628338",
+ "act_title": "Arrêté du 2 juin 1999 relatif à la réception des véhicules automobiles et de leurs équipements en matière de contrôle des émissions polluantes.",
+ "provision": "textes/arrete/1999/arrete-1999-06-02-628338#art:3",
+ "quoted_words": "talyseurs de remplacement neufs, destinés à être installés sur les véhicules des catégories M1 et N1 réceptionnés conformément aux dispositions de la directive 70/220/CEE susvisée qui ne sont pas équipés d'un système de diagnostic embarqué (OBD), mis en vente ou installés sur ces véhicules doivent ê",
+ "reason": "cites directive 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42y16c",
+ "proof_ids": []
+}

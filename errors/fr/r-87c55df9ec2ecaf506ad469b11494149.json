@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:87c55df9ec2ecaf506ad469b11494149",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/57224_PLU_20211105",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Folschviller",
+ "provision": "acts/reglement/2021/57224_PLU_20211105#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57224/265b6a9e79f66d6c1e8ba10c30a45180/57224_reglement_20211105.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab1dy1c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d80504d4cd6b7a611cb565fb7e8c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto-ley/2018/BOE-A-2018-12257",
+ "act_title": "Real Decreto-ley 12/2018, de 7 de septiembre, de seguridad de las redes y sistemas de información.",
+ "provision": "estatal/real-decreto-ley/2018/BOE-A-2018-12257#art:2",
+ "quoted_words": "Europea, así como los que, no estando establecidos en la Unión Europea, designen en España a su representante en la Unión para el cumplimiento de la Directiva (UE) 2016/1148 del Parlamento Europeo y del Consejo, de 6 de julio de 2016, relativa a las medidas destinadas a garantizar un elevado nivel",
+ "reason": "cites Directiva (UE) 2016/1148, which is repealed since 2024-10-17 (replaced by CELEX 32022L2555)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12257",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00htmzs8e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2408d5d13c6e60bce81feebdd153",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-14318",
+ "act_title": "Real Decreto 760/2021, de 31 de agosto, por el que se aprueba la norma de calidad de los aceites de oliva y de orujo de oliva.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-14318#art:7",
+ "quoted_words": "3. De conformidad con lo previsto en el artículo 2, apartado 1, del Reglamento de Ejecución (UE) n.º 29/2012 de la Comisión, los envases destinados a la venta al consumidor final incluyendo aquellos suministrados por las almazaras a los cosecheros para su consumo tendrán una capacidad máxima de cinc",
+ "reason": "cites Reglamento de Ejecución (UE) n.º 29/2012, which is repealed since 2022-11-23 (replaced by CELEX 32022R2104)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-14318",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvcrf49",
+ "proof_ids": []
+}

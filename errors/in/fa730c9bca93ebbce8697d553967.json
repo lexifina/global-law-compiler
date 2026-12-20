@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fa730c9bca93ebbce8697d553967",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/tamil-nadu/gazette/2012/11/06",
+ "act_title": "",
+ "provision": "states/tamil-nadu/gazette/2012/11/06#tamilnadu-extraordinary:312/part:vi/sec:2",
+ "quoted_words": "No. 312] CHENNAI, MONDAY, NOVEMBER 6, 2012",
+ "reason": "'MONDAY, NOVEMBER 6, 2012': 2012-11-06 is not a MONDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:011t563d3",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_fd4322e812e30d60",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

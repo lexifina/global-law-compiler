@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9930b41196f2eb3af082a0588bbd",
+ "country": "ly",
+ "kind": "Punctuation",
+ "act": "قوانين/1991/8-تعديل-القانون-رقم-5-لسنة-1988-بشأن-إنشاء-محكمة-الشعب",
+ "act_title": "",
+ "provision": "قوانين/1991/8-تعديل-القانون-رقم-5-لسنة-1988-بشأن-إنشاء-محكمة-الشعب#art:1",
+ "quoted_words": "تعدل المادة السادسة من القانون رقم (5) لسنة 88م بشأن إنشاء محكمة الشعب بحيث يجري نصها كالآتي (تتكون محكمة الشعب من /",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01j8h6h45",
+ "proof_ids": []
+}

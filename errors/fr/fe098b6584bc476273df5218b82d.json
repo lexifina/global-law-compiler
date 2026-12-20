@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe098b6584bc476273df5218b82d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-17-630581",
+ "act_title": "Arrêté du 17 janvier 2001 relatif aux ceintures de sécurité et aux systèmes de retenue des véhicules à moteur.",
+ "provision": "textes/arrete/2001/arrete-2001-01-17-630581#art:2",
+ "quoted_words": "- à la réception par type des véhicules de la catégorie internationale M 1, définie à l'annexe II de la directive 70/156/CEE susvisée, en ce qui concerne l'installation des ceintures de sécurité et des systèmes de retenue, y compris les systèmes intégrés de retenue pour enfants montés d'origine et l",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ner4735",
+ "proof_ids": []
+}

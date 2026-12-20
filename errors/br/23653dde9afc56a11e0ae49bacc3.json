@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23653dde9afc56a11e0ae49bacc3",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/20",
+ "act_title": "DECRETO Nº. 20, DE 20 DE ABRIL DE 2018.",
+ "provision": "acts/decreto/2018/20#art:5",
+ "quoted_words": "III – Para valores entre de R$20.000,01 (vinte mil reais e um centavo) e 30.000,00, em até 10 (quinze) parcelas.",
+ "reason": "'10 (quinze)': the words say 15, the figures 10",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/13b93841-fae9-4ec2-8ca5-3ded7b5c6d40/resource/7b958dec-60e4-4f2e-bb29-01d3de687411/download/cigadados_publicacoes_2018_04_24.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007t57v84",
+ "proof_ids": []
+}

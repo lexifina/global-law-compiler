@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3fa1e57cf275d5200ce7c5527097",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "statut/2011/85-78",
+ "act_title": "Статут Адвокатске коморе Србије",
+ "provision": "statut/2011/85-78#art:198",
+ "quoted_words": "Дисциплински органи адвокатске коморе су Дисциплински тужилац и Дисциплински суд, које бира скупштина адвокатске коморе коморе искључиво тајним гласањем.",
+ "reason": "'коморе коморе': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a8e4c3cb-f6a3-42e4-a1f7-ec82f931c295",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020nwcvc8",
+ "proof_ids": []
+}

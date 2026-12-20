@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22611b9fe772d12d7b39a81cf4ab",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1088",
+ "act_title": "Norme sul trattamento economico e normativo per i lavoratori addetti alle imprese degli alimenti zootecnici.",
+ "provision": "normativa/dpr/1960/1088#c:cnl/addetti-industria-alimenti-zootecnici-parte:ii/art:12",
+ "quoted_words": "In caso di passaggio dell'intermedio di II categoria o grado alla I categoria (passaggio che intervenga successivamente all'entrata in vigore del presente contratto la cifra corrispondente agli aumenti periodici gia' maturati nella precedente categoria o grado sara' riportata nella misura del 33 per",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbr85f1",
+ "proof_ids": []
+}

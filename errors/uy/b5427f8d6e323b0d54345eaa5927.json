@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5427f8d6e323b0d54345eaa5927",
+ "country": "uy",
+ "kind": "Repeated word",
+ "act": "leyes/1960/12761-seguridad-social-jubilaciones-y-pensiones",
+ "act_title": "SEGURIDAD SOCIAL. JUBILACIONES Y PENSIONES (Ley Nº 12.761)",
+ "provision": "leyes/1960/12761-seguridad-social-jubilaciones-y-pensiones#art:82",
+ "quoted_words": "nsiones Civiles y Escolares a efectuar un adelanto de hasta el 20% del valor del préstamo a que tenga derecho el respectivo funcionario, de acuerdo a la la ley Nº 12.108, de 21 de mayo de 1954, para formalizar los depósitos de garantía de los compromisos previos a la adquisición de fincas o terrenos",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.impo.com.uy/bases/leyes/12761-1960",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:0289n4j48",
+ "proof_ids": []
+}

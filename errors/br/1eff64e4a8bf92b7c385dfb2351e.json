@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1eff64e4a8bf92b7c385dfb2351e",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/384",
+ "act_title": "DECRETO 384/2020",
+ "provision": "acts/decreto/2020/384#art:2",
+ "quoted_words": "Art. 2º - O período do atestado médico é de 07 (seis) dias a contar do dia 22/06/2020.",
+ "reason": "'07 (seis)': the words say 6, the figures 7",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/50ca28d7-8478-4b3d-9b3a-d0ae7808ffaf/resource/30e92c67-1bae-428c-a209-689ec6676dc6/download/cigadados_publicacoes_2020_07_09.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008kv660f",
+ "proof_ids": []
+}

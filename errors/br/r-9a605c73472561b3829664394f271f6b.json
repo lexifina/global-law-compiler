@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9a605c73472561b3829664394f271f6b",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2017/1002",
+ "act_title": "LEI Nº1002",
+ "provision": "acts/lei/2017/1002#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d2fef39c-9456-4808-8f74-818588ff1742/resource/57f09eb8-9972-40ff-8201-dd6313f4fc49/download/cigadados_publicacoes_2017_10_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0084r55d4",
+ "proof_ids": []
+}

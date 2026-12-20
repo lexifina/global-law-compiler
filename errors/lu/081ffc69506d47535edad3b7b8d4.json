@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "081ffc69506d47535edad3b7b8d4",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/reg/2015/2015-12-07-n1",
+ "act_title": "Règlement du Commissariat aux Assurances N° 15/03 du 7 décembre 2015 relatif aux entreprises d’assurance et de réassurance.",
+ "provision": "acts/reg/2015/2015-12-07-n1#art:96",
+ "quoted_words": "Les règles sectorielles visées sont notamment: les articles 71 à 73 de la directive 2006/48/CE pour les établissements de crédit; le titre III, chapitre 1er de la directive 2009/138/CE pour les entreprises d’assurance et de réassurance et les articles 2 et 3 de la directive 2006/49/CE pour les entre",
+ "reason": "cites directive 2006/48/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/reg/2015/12/07/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hwpza4e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e1c3c7ccff0a29d568e99318dbb",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/receita-federal/instrucoes-normativas/2000/instrucao-normativa-srf-64-de-2000",
+ "act_title": "Instrução Normativa SRF nº 64, de 8 de junho de 2000",
+ "provision": "reguladores/receita-federal/instrucoes-normativas/2000/instrucao-normativa-srf-64-de-2000#art:1",
+ "quoted_words": "§ 1o O equipamento de Raio X (scanner) de que trata este artigo artigo poderá, a critério do administrador do local alfandegado, ser objeto de aquisição ou de contrato de arrendamento operacional, de aluguel ou de comodato.",
+ "reason": "'artigo artigo': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009sk5xd8",
+ "proof_ids": []
+}

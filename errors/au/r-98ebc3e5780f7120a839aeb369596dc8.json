@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:98ebc3e5780f7120a839aeb369596dc8",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/C2017A00049",
+ "act_title": "Copyright Amendment (Disability Access and Other Measures) Act 2017",
+ "provision": "acts/C2017A00049#sch:3~4",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2017A00049',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00349dwdd",
+ "proof_ids": []
+}

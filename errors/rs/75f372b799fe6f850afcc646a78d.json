@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75f372b799fe6f850afcc646a78d",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2016/104-148",
+ "act_title": "Правилник о бројилима активне електричне енергије класе тачности 0,2 S",
+ "provision": "pravilnik/2016/104-148#zz:1",
+ "quoted_words": "и термалном преоптерећењу делова под напоном, при контакту са њима. Како би се проверила отпорност на ове утицаје, изводи се испитивање према српском стандарду стандарду SRPS EN 60695-2-11 - Испитивања опасности од пожара - Део 2-11: Методе испитивања горивости са пламеном готових производа ужареном",
+ "reason": "'стандарду стандарду': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/a31cbac1-e33f-472d-8fa6-764e2bc8eed3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020nrkhbc",
+ "proof_ids": []
+}

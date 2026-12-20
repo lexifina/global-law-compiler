@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:56b44feb23ba692d199bef04a75d5b6c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/27204_PLU_20190702",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Doudeauville-en-Vexin",
+ "provision": "acts/reglement/2019/27204_PLU_20190702#title:ii~5",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_27204/6465770d277bcde288be2980a9adc9f3/27204_reglement_20190702.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a673097",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01035fade1cc47cc7318b9d25f21",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/7099",
+ "act_title": "Regeling toegankelijkheid van het openbaar vervoer",
+ "provision": "ministeriele-regeling/2012/7099#art:2-1-2",
+ "quoted_words": "Onverminderd artikel 2.1:1 heeft een bus ten minste één opstelplaats voor rolstoelen met de maximale afmetingen als bedoeld in richtlijn 2001/85/EG.",
+ "reason": "cites richtlijn 2001/85/EG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0031452",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv4p6f3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b88f0235db4196ed6af001759f8b4499",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/38422_PLU_20231220",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Martin-d'Uriage",
+ "provision": "acts/reglement/2023/38422_PLU_20231220#doc:8/title:v",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38422/59b6df22411ce2ac1b56ec969fcf6556/38422_reglement_20231220.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6j1eb3",
+ "proof_ids": []
+}

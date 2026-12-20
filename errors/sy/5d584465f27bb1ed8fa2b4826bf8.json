@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d584465f27bb1ed8fa2b4826bf8",
+ "country": "sy",
+ "kind": "Punctuation",
+ "act": "التشريعات/2014/مرسوم-تشريعي-21",
+ "act_title": "المرسوم التشريعي 21 لعام 2014 تعديل قانون خزانة تقاعد المهندسين رقم 23 لعام 2005",
+ "provision": "التشريعات/2014/مرسوم-تشريعي-21#art:2",
+ "quoted_words": "4. أن يكون قد مضى على تمتعه بجنسية الجمهورية العربية السورية خمس عشرة سنة (ويستثنى من هذا الشرط المتمتعون بالجنسية وفقاً لأحكام المادة الأولى من المرسوم التشريعي رقم /49/ لعام /2011/.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://parliament.gov.sy/arabic/index.php?node=201&nid=14226",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:0225krsdb",
+ "proof_ids": []
+}

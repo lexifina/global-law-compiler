@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b00143f85483dfb4c4ce11939874a236",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/78650_PLU_20251229",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Vésinet",
+ "provision": "acts/reglement/2025/78650_PLU_20251229#art:14",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78650/76e512eb3b96d02c0fbea32dbd768d8f/78650_reglement_20251229.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyv9m35",
+ "proof_ids": []
+}

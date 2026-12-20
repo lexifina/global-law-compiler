@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "cfad4d0a3a3f33282e4f37cadfda",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "hg/2000/987",
+ "act_title": "Hotărârea Guvernului nr. 987/2000 privind transmiterea unor bunuri, proprietate publică a statului, din administrarea Regiei Autonome \"Administraţia Patrimoniului Protocolului de Stat\" în administrarea Ministerului Apărării Naţionale şi comasarea prin absorbţie a Complexului Olăneşti cu Regia Autonomă \"Administraţia Patrimoniului Protocolului de Stat\"",
+ "provision": "hg/2000/987#art:3",
+ "quoted_words": "(1) Bunurile care constituie baza materială a Complexului Olanesti, județul Valcea, prevăzut la art. 2, se preiau de către Regia Autonomă \"Administrația Patrimoniului Protocolului de Stat\" la valoarea prevăzută în bilanțul contabil de la data de 31 iunie 2000.",
+ "reason": "'31 iunie 2000': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/24819",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:02069bbf0",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_975f2de96baa1bf0",
+  "pf-a05ca6f52d0b#date_2000_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "448c67fc2324343121fe6a09c2fe",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/tierschg",
+ "act_title": "Tierschutzgesetz",
+ "provision": "bund/gesetze/tierschg#par:4c",
+ "quoted_words": "3. für Stubenküken nach Artikel 1 Nummer 1 Buchstabe a der Verordnung (EG) Nr. 543/2008 der Kommission vom 16. Juni 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1234/2007 des Rates hinsichtlich der Vermarktungsnormen für Geflügelfleisch (ABl. L 157 vom 17.6.2008, S. 46; L 8 vom 13.1.20",
+ "reason": "cites Verordnung (EG) Nr. 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f7bvw36",
+ "proof_ids": []
+}

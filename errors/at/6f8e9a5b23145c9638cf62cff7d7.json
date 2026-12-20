@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f8e9a5b23145c9638cf62cff7d7",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2017/boerseg-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/boerseg-2018#par:42",
+ "quoted_words": "- 7. der gemäß § 46 gebilligte Prospekt oder der sonst gemäß der Richtlinie 2003/71/EG gebilligte Prospekt samt Bestätigung der FMA über die gemäß Art. 24 ff der Verordnung (EU) 2017/1129 erfolgte Notifizierung;",
+ "reason": "cites Richtlinie 2003/71/EG, which is repealed since 2019-07-20 (replaced by CELEX 32017R1129)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jtpe09",
+ "proof_ids": []
+}

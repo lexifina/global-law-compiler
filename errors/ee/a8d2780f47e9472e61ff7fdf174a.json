@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a8d2780f47e9472e61ff7fdf174a",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/taimks",
+ "act_title": "Taimekaitseseadus (TaimKS)",
+ "provision": "seadused/taimks#para:64b-1",
+ "quoted_words": "(2) Tunnustatud katseüksusena tegutsemiseks peab käesoleva paragrahvi lõikes 1 nimetatud isiku või asutuse katseüksus vastama komisjoni määruse (EL) nr 545/2011, millega rakendatakse Euroopa Parlamendi ja nõukogu määrust (EÜ) nr 1107/2009 seoses taimekaitsevahendite andmenõuetega (ELT L 155, 11.06.2",
+ "reason": "cites määruse (EL) nr 545/2011, which is repealed since 2013-12-31 (replaced by CELEX 32013R0284)",
+ "official_url": "https://www.riigiteataja.ee/akt/124112026002",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqxk2d0",
+ "proof_ids": []
+}

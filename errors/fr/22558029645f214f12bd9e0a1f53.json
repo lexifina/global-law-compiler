@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "22558029645f214f12bd9e0a1f53",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-06-04-211449",
+ "act_title": "Arrêté du 4 juin 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours externe et d'un concours interne pour le recrutement d'attachés d'administration de l'Etat relevant de l'Office français de protection des réfugiés et apatrides",
+ "provision": "textes/arrete/2026/arrete-2026-06-04-211449#art:7",
+ "quoted_words": "de la durée des épreuves, de composer dans des conditions compatibles avec leur situation. Le certificat médical devra être transmis au plus tard le vendredi 20 juillet 2026.",
+ "reason": "'vendredi 20 juillet 2026': 2026-07-20 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwak9ec",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fc4928ae2b60252c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

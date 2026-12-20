@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35196cd03b343bcceb62ec9587c2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2019/law-2019-regolamento-contabilita-af59e27e",
+ "act_title": "Regolamento contabilità",
+ "provision": "acts/regolamento/2019/law-2019-regolamento-contabilita-af59e27e#art:61",
+ "quoted_words": "utilità si esaurisce al momento dell’utilizzo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.rivadelgarda.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-contabilita",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bz1p514",
+ "proof_ids": []
+}

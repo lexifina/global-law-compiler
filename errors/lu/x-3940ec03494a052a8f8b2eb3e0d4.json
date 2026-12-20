@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:3940ec03494a052a8f8b2eb3e0d4",
+ "country": "lu",
+ "kind": "Wrong references",
+ "act": "acts/rgd/2008/2008-01-11-n1",
+ "act_title": "Règlement grand-ducal du 11 janvier 2008 relatif aux obligations de transparence sur les émetteurs de valeurs mobilières, transposant la directive 2007/14/CE de la Commission du 8 mars 2007 portant modalités d'exécution de certaines dispositions de la directive 2004/109/CE sur l'harmonisation des obligations de transparence concernant l'information sur les émetteurs dont les valeurs mobilières sont admises à la négociation sur un marché réglementé.",
+ "provision": "acts/rgd/2008/2008-01-11-n1#art:5",
+ "quoted_words": "78/660/CE",
+ "reason": "78/660: 49/49 European mentions use EEC, consistent with 1978 numbering. Held title: Fourth Council Directive 78/660/EEC of 25 July 1978 based on Article 54 (3) (g) . Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2008/01/11/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hy16s68",
+ "proof_ids": []
+}

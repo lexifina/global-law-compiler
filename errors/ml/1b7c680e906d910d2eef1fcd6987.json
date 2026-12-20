@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b7c680e906d910d2eef1fcd6987",
+ "country": "ml",
+ "kind": "Punctuation",
+ "act": "lois/2007/2007-003-portant-reglement-general-du-budget-d-etat-1997",
+ "act_title": "Loi n°07-003 du 29 janvier 2007 portant règlement général du budget d’Etat 1997",
+ "provision": "lois/2007/2007-003-portant-reglement-general-du-budget-d-etat-1997#art:3",
+ "quoted_words": "dotations budgétaires : QUATRE CENT ONZE MILLIARDS SIX CENT CINQ MILLIONS DEUX CENT QUATRE VINGT DIX MILLE 411 605 290 000) francs CFA ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://sgg-mali.ml/JO/2007/mali-jo-2007-07.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01k6f4a42",
+ "proof_ids": []
+}

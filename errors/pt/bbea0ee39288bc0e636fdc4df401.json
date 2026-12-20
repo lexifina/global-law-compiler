@@ -1,0 +1,22 @@
+{
+ "record": "error",
+ "key": "bbea0ee39288bc0e636fdc4df401",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/parecer/pgr/2002/142-2001",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/2002/142-2001#parecer",
+ "quoted_words": "17 de Dezembro de 1997, in “Cadernos de Justiça Administrativa”, nº 12, Novembro/Dezembro de 1998, págs. 3 e segs.; Acórdãos do STA (subsecções), de 31 de Novembro de 1995, Acórdãos Doutrinais, nº 408, pág. 1304, e de 31 de Novembro de 1994, Acórdãos Doutrinais, nº 407, pág. 1153.\n[60]) Cfr. AZEVED",
+ "reason": "'31 de Novembro de 1995': no such date",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/735",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmf4e73",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-f4759f7dd271#date_1994_11_31",
+  "pf-f4759f7dd271#date_1995_11_31"
+ ]
+}

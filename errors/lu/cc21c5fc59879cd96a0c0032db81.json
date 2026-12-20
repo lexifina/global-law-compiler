@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc21c5fc59879cd96a0c0032db81",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/2014/2014-03-31-a407",
+ "act_title": "Règlement ministériel du 31 mars 2014 portant institution d’une commission de visite.",
+ "provision": "acts/rmin/2014/2014-03-31-a407#art:1",
+ "quoted_words": "La commission de visite a pour mission d’effectuer les contrôles et visites de bateaux relatifs à la délivrance et au renouvellement des certificats requis par la législation luxembourgeoise et la directive 2006/87/EC établissant les prescriptions techniques des bateaux de navigation intérieure.",
+ "reason": "cites directive 2006/87/EC, which is repealed since 2018-10-06 (replaced by CELEX 32016L1629)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/2014/03/31/a407/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzm4d66",
+ "proof_ids": []
+}

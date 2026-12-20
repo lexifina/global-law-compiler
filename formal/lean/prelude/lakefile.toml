@@ -1,0 +1,8 @@
+name = "proofprelude"
+version = "0.1.0"
+defaultTargets = ["ProofPrelude"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofPrelude"
+roots = ["Birth", "Compose", "Core", "Relay"]

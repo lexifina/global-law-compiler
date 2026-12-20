@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ebc167eb5632d596e3611d2bfbb8",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-08-28-668954",
+ "act_title": "Arrêté du 28 août 2003 relatif à l'apposition d'une estampille dans le cadre d'extensions de règles.",
+ "provision": "textes/arrete/2003/arrete-2003-08-28-668954#art:1",
+ "quoted_words": "Il s'applique pour la période durant laquelle les règles sont rendues obligatoires en vertu de l'article 18 du règlement (CE) n° 2200/96 du 28 octobre 1996 susvisé.",
+ "reason": "cites règlement (CE) n° 2200/96, which is repealed since 2008-06-30 (replaced by CELEX 32008R0361)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8c4ec8",
+ "proof_ids": []
+}

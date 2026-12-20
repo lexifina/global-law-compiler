@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6bbf355bc8cb226f08de1abbfdf0",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2022/34-36",
+ "act_title": "Саобраћајни правилник",
+ "provision": "pravilnik/2022/34-36#art:3",
+ "quoted_words": "4) вишеколосечне - пруге са више од два колосека на којој возови саобраћају саобраћају по оном колосеку који је одређен за тај смер;",
+ "reason": "'саобраћају саобраћају': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2cd6d095-737f-4f88-a7dd-cab31692d1b1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020km6cd7",
+ "proof_ids": []
+}

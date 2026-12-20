@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9cef378cc22b8e70c48be4fd19f",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "reglamentos/2013/reglamento-sngp-008-2013-el-presente-reglamento-tiene-por",
+ "act_title": "SECRETARIA NACIONAL DE GESTIÓN DE LA",
+ "provision": "reglamentos/2013/reglamento-sngp-008-2013-el-presente-reglamento-tiene-por#pre",
+ "quoted_words": "Que, mediante Decreto Ejecutivo No. 918, de 20 de de 3 de marzo del mismo año, se expiden las normas para la organización y funcionamiento de las entidades que conforman la Función Ejecutiva;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gcr3v47",
+ "proof_ids": []
+}

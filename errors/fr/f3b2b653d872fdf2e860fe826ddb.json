@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3b2b653d872fdf2e860fe826ddb",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-11-22-929033",
+ "act_title": "Arrêté du 22 novembre 2011 fixant les modalités de présentation au contrôle officiel des aliments pour animaux d'origine non animale en provenance de pays tiers",
+ "provision": "textes/arrete/2011/arrete-2011-11-22-929033#art:12",
+ "quoted_words": "― ou réexpédiés hors de la Communauté conformément aux articles 19 et 21 du règlement n° (CE) 882/2004 susvisé ;",
+ "reason": "cites règlement n° (CE) 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mahaza3",
+ "proof_ids": []
+}

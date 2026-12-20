@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7b59b67c50e805cd9893ff11fba",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين-الأساسية/قانون-التجارة-البرية",
+ "act_title": "قانون التجارة البرية (Land Commerce Code, legislative decree no. 304 of 24 December 1942)",
+ "provision": "القوانين-الأساسية/قانون-التجارة-البرية#art:405",
+ "quoted_words": "- التظهير المادة 325 الى 335).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legiliban.ul.edu.lb/LawView.aspx?opt=&LawID=244586&TYPE=PRINT&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h9yed63",
+ "proof_ids": []
+}

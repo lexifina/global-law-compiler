@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df95282442df6ee10b46ed9ef21a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/loi/1986/loi-86-845",
+ "act_title": "Loi n° 86-845 du 17 juillet 1986 relative aux principes généraux du droit du travail et à l'organisation et au fonctionnement de l'inspection du travail et des tribunaux du travail en Polynésie française",
+ "provision": "textes/loi/1986/loi-86-845#art:116",
+ "quoted_words": "ée de la Polynésie française prises pour leur application sera punie d'un emprisonnement de deux mois à un an et d'une amende de 2.000 FF à 20.000 FF (36.360 FCFP à 363.600 FCFP ou de l'une de ces deux peines seulement.\n\nEn cas de récidive, l'emprisonnement pourra être porté à deux ans et l'amende à",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n4t8935",
+ "proof_ids": []
+}

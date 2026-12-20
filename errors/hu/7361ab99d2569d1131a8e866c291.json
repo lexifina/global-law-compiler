@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7361ab99d2569d1131a8e866c291",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/eum/2006/5-2006-eum-rendelet",
+ "act_title": "5/2006. (II. 7.) EüM rendelet",
+ "provision": "rendeletek/miniszteri/eum/2006/5-2006-eum-rendelet#ann:2",
+ "quoted_words": "2.2. Az ellátást szakképzett szakképzett mentőápoló, mentőtiszt, orvos, mentőorvos, vagy ezek közül több személy együttesen végzi.",
+ "reason": "'szakképzett szakképzett': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2006-5-20-0B",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00sndqh57",
+ "proof_ids": []
+}

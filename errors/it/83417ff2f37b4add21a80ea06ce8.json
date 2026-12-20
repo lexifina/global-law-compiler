@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83417ff2f37b4add21a80ea06ce8",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1957/3",
+ "act_title": "Testo unico delle disposizioni concernenti lo statuto degli impiegati civili dello Stato.",
+ "provision": "normativa/dpr/1957/3#art:208",
+ "quoted_words": "Agli impiegati che debbano trasferirsi fuori della sede di impiego per partecipare ad esami di promozione spetta) il rimborso delle spese di viaggio e la corresponsione dell'indennita' di missione dal giorno che precede gli esami fino al giorno successivo al loro espletamento.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbzva15",
+ "proof_ids": []
+}

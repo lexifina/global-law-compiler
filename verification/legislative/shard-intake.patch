@@ -1,0 +1,29 @@
+--- a/compiler/tests/glcv/baseline.py
++++ b/compiler/tests/glcv/baseline.py
+@@ -91,6 +91,16 @@
+         for shard, store in stores.items():
+             for d in store.rows("decision"):
+                 decisions[d.get("decision_id")].append((shard, d.get("tree_id")))
++    # read_inputs requires store. Map-only callers without declared stores
++    # exercise membership, not physical tree placement.
++    placement = None
++    if "store" in man:
++        if not isinstance(man["store"], list) or man["store"] != list(stores):
++            t.append((False, "store paths must list the loaded stores exactly once"))
++        placement = defaultdict(list)
++        for shard, store in stores.items():
++            for tree in store.rows("tree"):
++                placement[tree.get("tree_id")].append(shard)
+     seen = set()
+     for r in smap:
+         if r.get("id") not in sampled:
+@@ -99,6 +109,9 @@
+         if not tid or tid in seen:
+             t.append((False, "missing or repeated sampled tree; independent binding required: %s" % tid))
+         seen.add(tid)
++        # Do not infer a missing parent from a basename or tree id.
++        if placement is not None and placement.get(tid) != [r.get("shard")]:
++            t.append((False, "sample tree must occur once in the named shard: %s" % tid))
+         if decisions is not None and decisions.get(r["id"]) != [(r.get("shard"), tid)]:
+             t.append((False, "sample must match exactly one stored decision: %s" % r["id"]))
+     t.append((len(stores) > 0, "at least one store path"))

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:14a519a134a33e1de3f1fb5c22cadab7",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/101",
+ "act_title": "DECRETO Nº 101 DE 08 DE JUNHO DE 2026",
+ "provision": "acts/decreto/2026/101#pre",
+ "quoted_words": "que\nque",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/4e8f8325-1fdf-40fa-8546-55de5d29432c/resource/a3e0ce3a-45f6-4100-a402-f9880149645f/download/cigadados_publicacoes_2026_06_08_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007p22w9d",
+ "proof_ids": []
+}

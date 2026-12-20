@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:97edc4ce6319fa4b8eb8c3d44cb01b7b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2019/BOE-A-2019-6958",
+ "act_title": "Orden APA/524/2019, de 26 de abril, por la que se publican las nuevas relaciones de zonas de producción de moluscos y otros invertebrados marinos en el litoral español.",
+ "provision": "estatal/orden/2019/BOE-A-2019-6958#an",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6958",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htynwbc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "adee37a70ad180ff2e97e92100ac",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2005/2745",
+ "act_title": "Pravilnik o sigurnosnim zahtjevima za pirotehnička sredstva za zabavu i tehničku namjenu",
+ "provision": "pravilnik/2005/2745#art:16",
+ "quoted_words": "3. Ako pirotehničko sredstvo sadrži različite pirotehničke smjese, njihovi sastojci ne smiju, nakon skladištenja od od 72 sata pri temperaturi od 75 C reagirati tako da bi došlo do samozapaljenja ili neke druge opasnosti.",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/146/2745",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rnkjm20",
+ "proof_ids": []
+}

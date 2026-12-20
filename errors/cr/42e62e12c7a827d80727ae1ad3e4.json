@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42e62e12c7a827d80727ae1ad3e4",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1986/16887",
+ "act_title": "Decreto Ejecutivo 16887",
+ "provision": "decretos-ejecutivos/1986/16887#art:9",
+ "quoted_words": "d) Los artefactos fabricados a base de gases asfixiantes, venenosos, paralizantes, irritantes o lacrimógenos, así como los implementos destinados a su lanzamiento y sus similares a criterio el el Departamento.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=6679&param2=7113&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ded5m63",
+ "proof_ids": []
+}

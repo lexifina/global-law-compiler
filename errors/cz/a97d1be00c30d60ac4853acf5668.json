@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a97d1be00c30d60ac4853acf5668",
+ "country": "cz",
+ "kind": "Numbers and dates",
+ "act": "ul/1949/362",
+ "act_title": "Vyhláška ministerstva výživy o výdeji lístků na potraviny na měsíc březen 1949 (48. přídělové období).",
+ "provision": "ul/1949/362#par:1",
+ "quoted_words": "dětem od 4 do 6 měsíců včetně (narozené od 1. září 1948 do 31. listopadu 1948), nejsou-li samozásobiteli obilím, lístek „Dětská výživa I“, jsou-li samozásobiteli obilím, lístek „Dětská výživa I SZ“,",
+ "reason": "'31. listopadu 1948': no such date",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1949/362",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e19ybe2",
+ "proof_ids": [
+  "pf-930d342b7ba2#date_1948_11_31",
+  "pf-ba3abca734e9#calendar_spec"
+ ]
+}

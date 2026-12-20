@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:edd75b16ea7e029a90c6c43eb1064fa3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/47301_PLU_20210525",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Seyches",
+ "provision": "acts/reglement/2021/47301_PLU_20210525#art:11~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_47301/482e510c02aedde19d4035490a12a2e4/47301_reglement_20210525.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2rk1d2",
+ "proof_ids": []
+}

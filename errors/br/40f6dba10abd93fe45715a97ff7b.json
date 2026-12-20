@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "40f6dba10abd93fe45715a97ff7b",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/45075",
+ "act_title": "DECRETO Nº 45.075, DE 29 DE SETEMBRO DE 2017.",
+ "provision": "acts/decreto/2017/45075#art:1",
+ "quoted_words": "a)de 1º de outubro de 2017 a 31 de setembro de 2024; (Acrescido pelo art. 1º do Decreto nº 58.024, de 21 de janeiro de 2025.)",
+ "reason": "'31 de setembro de 2024': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=33116&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008b48p5b",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_942d45b13dd86a18",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

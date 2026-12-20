@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f4b1877f88e34c195413c49d835",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "codigo-sanitario",
+ "act_title": "Código Sanitario",
+ "provision": "codigo-sanitario#art:46",
+ "quoted_words": "Artículo 46°.- Corresponderá a los Servicios de Salud la la fiscalización de los laboratorios destinados al diagnóstico de las enfermedades del hombre y al control de factores ambientales y alimentos, como también la fiscalización de los laboratorios de certificación de calidad de éstos.",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=5595",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bmjx95e",
+ "proof_ids": []
+}

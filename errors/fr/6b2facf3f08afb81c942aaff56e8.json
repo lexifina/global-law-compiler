@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b2facf3f08afb81c942aaff56e8",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2015/arrete-2015-06-03-764882",
+ "act_title": "Arrêté du 3 juin 2015 portant création par la direction générale des finances publiques d'un traitement automatisé de données à caractère personnel relatif à l'assistance des utilisateurs de son système d'information dénommé « CONCURSIVE »",
+ "provision": "textes/arrete/2015/arrete-2015-06-03-764882#art:2",
+ "quoted_words": "- demandes d'assistance externe sur les incidents rencontrés, par les usagers professionnels, sur le site www.impots.gouv.fr à l'occasion de leurs télédéclarations (module TOSCANE et par les partenaires externes de la DGFiP.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knj505a",
+ "proof_ids": []
+}

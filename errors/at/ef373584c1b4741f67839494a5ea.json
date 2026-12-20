@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef373584c1b4741f67839494a5ea",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1966/land-und-forstwirtschaftliches-bundesschulgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1966/land-und-forstwirtschaftliches-bundesschulgesetz#par:31d",
+ "quoted_words": "§ 31d. (1) Öffentlichen Schulen kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, im eigenen Namen am Förderprogramm gemäß der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, ABl. Nr. L 347 vom 20.12.2013, und an daran anschließenden Folgeprogrammen teilzunehmen, und zwa",
+ "reason": "cites Verordnung (EU) Nr. 1288/2013, which is repealed since 2020-12-31 (replaced by CELEX 32021R0817)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hsxv01",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c090992c07076c231f4cabee3175",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-14245",
+ "act_title": "Real Decreto 1780/2004, de 30 de julio, sobre el desarrollo y seguimiento de las campañas de determinados cítricos enviados a la transformación.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-14245#art:8",
+ "quoted_words": "s donde estén ubicadas sus fábricas, al menos con siete días de antelación a la fecha límite a que se refiere el párrafo segundo del artículo 5.2 del Reglamento (CE) n.º 2111/2003 de la Comisión.\n\n3. Las autoridades competentes remitirán a la Dirección General de Agricultura del Ministerio de Agricu",
+ "reason": "cites Reglamento (CE) n.º 2111/2003, which is expired since 2014-03-12",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-14245",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqdsvf8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c0f247551b1d6dfb35cee29e2470a33a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/38314_PLU_20220922",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pontcharra",
+ "provision": "acts/reglement/2022/38314_PLU_20220922#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38314/39bd3738686302c880af2cbf8f7854cb/38314_reglement_20220922.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0w0yce",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f97dab3ef94683ae1ddf567d0464",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2000/BOE-A-2000-21432",
+ "act_title": "Real Decreto 1837/2000, de 10 de noviembre, por el que se aprueba el Reglamento de inspección y certificación de buques civiles.",
+ "provision": "estatal/real-decreto/2000/BOE-A-2000-21432#art:33",
+ "quoted_words": "b) Los certificados correspondientes a los buques no comprendidos en el ámbito de aplicación del Reglamento (CE) 613/91.",
+ "reason": "cites Reglamento (CE) 613/91, which is repealed since 2004-05-19 (replaced by CELEX 32004R0789)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-21432",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hprr778",
+ "proof_ids": []
+}

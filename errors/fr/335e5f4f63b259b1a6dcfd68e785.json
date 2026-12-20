@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "335e5f4f63b259b1a6dcfd68e785",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/12/arrete-2023-12-14-594994",
+ "act_title": "Arrêté du 14 décembre 2023 autorisant au titre de l'année 2024 l'ouverture d'un concours externe sur titres à affectation locale en Guyane pour le recrutement d'éducateurs de la protection judiciaire de la jeunesse",
+ "provision": "2023/12/arrete-2023-12-14-594994#text",
+ "quoted_words": "adresser leurs pièces justificatives, listées dans la notice du concours disponible sur le site internet du ministère de la justice, au plus tard le jeudi 15 janvier 2024 le cachet de la poste faisant foi, en recommandé avec accusé de réception à l'adresse de la direction interrégionale Ile-de-Fran",
+ "reason": "'jeudi 15 janvier 2024': 2024-01-15 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kj02g51",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ba8c8aba90c27fe2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dfba60748df93271c568ba932a38",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/09/arrete-2024-09-24-279541",
+ "act_title": "Arrêté du 24 septembre 2024 autorisant au titre de l'année 2025 l'ouverture du concours externe et du second concours interne de recrutement de professeurs des écoles à Mayotte",
+ "provision": "2024/09/arrete-2024-09-24-279541#text",
+ "quoted_words": "Le dossier d'inscription dûment complété devra impérativement être renvoyé par voie postale et en recommandé simple au plus tard le vendredi 7 novembre 2024, le cachet de la poste faisant foi. |",
+ "reason": "'vendredi 7 novembre 2024': 2024-11-07 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kkyy204",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_862fbb2bc749e7ad",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

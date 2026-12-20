@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "497059ec73c65a9a7e055c51b4d4",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2022/457-2022-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 457/2022 - RESUELVE: ARTÍCULO 1º: AUTORIZAR LA EJECUCIÓN DE LA OBRA DENOMINADA “PROVISIÓN DE GAS NATURAL A LAS LOCALIDADES DE LOS REARTES Y VILLA CIUDAD PARQUE– PROVINCIA DE CÓRDOBA - DC 05302/003” EN LOS TÉRMINOS DEL ARTÍCULO 16 DE LA LEY N° 24.076 SU REGLAMENTACIÓN Y DE LA RESOLUCIÓN ENARGAS N° I-910/09 PUDI",
+ "provision": "acts/resolucion/2022/457-2022-t9-r9#text",
+ "quoted_words": "solamente a la ejecución de las obras precedentemente descriptas, necesarias para para la distribución de Gas",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=457&Ano=2022&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dc5369",
+ "proof_ids": []
+}

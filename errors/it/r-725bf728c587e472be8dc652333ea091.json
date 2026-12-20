@@ -1,0 +1,24 @@
+{
+ "record": "error",
+ "key": "r:725bf728c587e472be8dc652333ea091",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/decreto-legislativo/2000/267",
+ "act_title": "Testo unico delle leggi sull'ordinamento degli enti locali.",
+ "provision": "normativa/decreto-legislativo/2000/267#art:259",
+ "quoted_words": "29 febbraio 2022",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ccgyh34",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_483e4b0196011ada",
+  "pf-6bae4d5da6de#date_2022_2_29",
+  "pf-6bae4d5da6de#date_2023_2_29",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "214ecd1b1887affe2b73b06619fd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:l613-70",
+ "quoted_words": "L'autorisation prévue au 3 de l'article 18 du règlement (UE) n° 1031/2010 de la Commission européenne du 12 novembre 2010 relatif au calendrier, à la gestion et aux autres aspects de la mise aux enchères des quotas d'émission de gaz à effet de serre est délivrée aux établissements de crédit et aux e",
+ "reason": "cites règlement (UE) n° 1031/2010, which is repealed since 2023-12-20 (replaced by CELEX 32023R2830)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7kjz71",
+ "proof_ids": []
+}

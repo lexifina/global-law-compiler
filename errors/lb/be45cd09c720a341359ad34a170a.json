@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be45cd09c720a341359ad34a170a",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2017/11/1868",
+ "act_title": "نقل اعتماد من احتياطي الـموازنة العامة الى موازنة وزارة الاقتصاد والتجارة لعام 2017",
+ "provision": "المراسيم/2017/11/1868#art:1",
+ "quoted_words": "(فقط مليار وتسعماية وتسعة وخمسون مليوناً وسبعماية وخمسون ألف ليرة لبنانية) أي ما يوازي /1.300/ مليون دولار اميركي).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=274586&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h6qjnb6",
+ "proof_ids": []
+}

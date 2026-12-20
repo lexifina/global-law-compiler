@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c8a1db3b58556621700a91f9cd5",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "lei-1963-08051",
+ "act_title": "Lei nº 8.051, de 31/12/1963 (Reorganiza o serviço judiciário do Estado, especialmente na comarca da Capital, e dá outras providências)",
+ "provision": "lei-1963-08051#art:18",
+ "quoted_words": "III - Itaquera, abrangendo o distrito de igual nome bem como o de de Guaianazes;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.al.sp.gov.br/norma/43663",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:009cx8wff",
+ "proof_ids": []
+}

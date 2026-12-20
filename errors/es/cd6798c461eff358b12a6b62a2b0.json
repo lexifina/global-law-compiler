@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd6798c461eff358b12a6b62a2b0",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1988/BOE-A-1988-11800",
+ "act_title": "Real Decreto 450/1988, de 6 de mayo, por el que se determina el mando de la Agrupación de Tráfico de la Guardia Civil.",
+ "provision": "estatal/real-decreto/1988/BOE-A-1988-11800#pr",
+ "quoted_words": "En su virtud, a propuesta de de los Ministros de Defensa y del Interior, con aprobación del Ministerio para las Administraciones Públicas y previa deliberación del Consejo de Ministros en su reunión del día 6 de mayo de 1988,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1988-11800",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnh1j12",
+ "proof_ids": []
+}

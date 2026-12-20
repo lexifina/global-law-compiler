@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3339a889fff72f6cde3e8757863fed09",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2019/6.101",
+ "act_title": "LEI Nº 6.101/2019",
+ "provision": "acts/lei/2019/6.101#art:2",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/b66d7917-1a15-4490-846e-2968d97be28b/resource/1734a281-e040-4c8e-99e7-44fd0e0dd169/download/cigadados_publicacoes_2019_03_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006z26275",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cdb0f5c2b4a56a81e389f12db33",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "reglamentos/2013/reglamento-000284-establecer-y-promover-principios-valores",
+ "act_title": "MINISTRA DE INCLUSIÓN ECONÓMICA Y",
+ "provision": "reglamentos/2013/reglamento-000284-establecer-y-promover-principios-valores#pre",
+ "quoted_words": "Que, mediante Decreto Ejecutivo No. 580, publicado en el el Ministerio de Inclusión Económica y Social, como organismo responsable de dictar y evaluar la aplicación de las políticas y las acciones en el área social;",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gfe8n46",
+ "proof_ids": []
+}

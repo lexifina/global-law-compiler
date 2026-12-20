@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:82a1fe75972583947d07bddaac8c4344",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2011/decreto-de-alcaldia-028-2011-a-mpp",
+ "act_title": "Decreto de Alcaldía N.° 028-2011-A/MPP",
+ "provision": "acts/decreto-de-alcaldia/2011/decreto-de-alcaldia-028-2011-a-mpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2139005/da028-2011.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqdjnb8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "89eb1ca6696b0c6ef7f2049238d9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/2003/497",
+ "act_title": "الموازنة العامة والموازنات الملحقة لعام 2003",
+ "provision": "القوانين/2003/497#art:51",
+ "quoted_words": "2. فوائد وعائدات الودائع وسائر الالتزامات المصرفية بأي عملة كانت بما فيها تلك العائدة لغير المقيمين، باستثناء الودائع بين المصارف الخاصة (Interbank deposits.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=205459&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h1hr7fd",
+ "proof_ids": []
+}

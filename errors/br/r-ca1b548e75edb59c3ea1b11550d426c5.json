@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ca1b548e75edb59c3ea1b11550d426c5",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/9955",
+ "act_title": "DECRETO Nº 9955/2023",
+ "provision": "acts/decreto/2023/9955#art:2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/de27deea-cbf9-4382-beec-e76dfdb58de7/resource/f1209da1-5651-40cd-9c72-f0049c2e1a9d/download/cigadados_publicacoes_2023_08_08_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006wpe17f",
+ "proof_ids": []
+}

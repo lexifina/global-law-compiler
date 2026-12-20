@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b0ebc978a3c8718990c3b35bb6cb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/04/arrete-2006-04-13-818665",
+ "act_title": "Arrêté du 13 avril 2006 autorisant au titre de l'année 2006 l'ouverture de concours pour le recrutement de professeurs dans les établissements d'enseignement supérieur publics relevant du ministre de l'agriculture et de la pêche (femmes et hommes)",
+ "provision": "2006/04/arrete-2006-04-13-818665#text",
+ "quoted_words": "- la date de clôture du dépôt des dossiers d'inscription est fixée au mardi 20 mai 2006, à minuit (le cachet de la poste faisant foi).",
+ "reason": "'mardi 20 mai 2006': 2006-05-20 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqwmy54",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d0019cf028b7c4dc",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

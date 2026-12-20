@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5778c248df81f1b4d41cd12228f",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2026/sv207-74798",
+ "act_title": "Правилник за обезбедување на услугите опфатени со универзална услуга",
+ "provision": "pravilnik/2026/sv207-74798#art:11",
+ "quoted_words": "(1) Податоците од крајните корисници кои што дале согласност за за вклучување на своите податоци во јавен именик. треба да им се достапни на службата за давање на информации за броевите на крајните корисници.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=74798",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k3zn0f7",
+ "proof_ids": []
+}

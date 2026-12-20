@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4dfaab460a26a364d83cde68a25b",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2010/106-community-provisions-bovine-embryos-regulations",
+ "act_title": "Community Provisions (Bovine Embryos) (Jersey) Regulations 2010",
+ "provision": "regulations-and-orders/2010/106-community-provisions-bovine-embryos-regulations#reg:15",
+ "quoted_words": "(2) An unlisted third country is one that does not appear in Annex I to Commission Decision 2006/168/EC of 4 January 2006 establishing the animal health and veterinary certification requirements for imports into the Community of bovine embryos (OJ L 57, 28.2.2006, p.19), as amended from time to time",
+ "reason": "cites Decision 2006/168/EC, which is repealed since 2021-04-20 (replaced by CELEX 32021R0404)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_106_2010",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw1za4f",
+ "proof_ids": []
+}

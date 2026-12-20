@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e53e089c10eb994921cf0f525255",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2018/1862 (SIS, police and judicial cooperation)",
+ "act_title": "The same SIS retention clause: \"not exceeding 48 hours\" versus \"inférieure à 48 heures\" (French).",
+ "provision": "Art. 56(3)",
+ "quoted_words": "EN: which result in offline databases may be retained for a period not exceeding 48 hours || FR: qui deviennent des bases de données hors ligne ne peuvent être conservées que pour une durée inférieure à 48 heures",
+ "reason": "The same SIS retention clause: \"not exceeding 48 hours\" versus \"inférieure à 48 heures\" (French).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1862 | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R1862",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, fr",
+ "provision_key": "",
+ "proof_ids": []
+}

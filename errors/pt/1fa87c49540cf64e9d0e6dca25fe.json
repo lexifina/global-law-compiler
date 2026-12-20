@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fa87c49540cf64e9d0e6dca25fe",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1967/47xxx/47580",
+ "act_title": "Decreto n.º 47580",
+ "provision": "legislacao/decreto/1967/47xxx/47580#art:5",
+ "quoted_words": "º O adicional a que se refere o alínea a) do artigo anterior é de 1 por cento sobre o valor de todas as mercadorias importadas na província, cujos direitos de de importação (taxa ou soma de taxa e sobretaxa) sejam superiores a 4 por cento ad valorem ou a $10 por qualquer outra unidade tributável.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/47580-1967-503631",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z6xjm8f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf44fa4334049cf0d56bd30fb53e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/eu-mediatg",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/eu-mediatg#par:2",
+ "quoted_words": "- 4. Wohnsitz: der Wohnsitz im Sinn der Art. 59 und 60 der Verordnung 2001/44/EG über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen, ABl. Nr. L 12 vom 16. Jänner 2001, S. 1;",
+ "reason": "cites Verordnung 2001/44/EG, which is repealed since 2015-01-09 (replaced by CELEX 32012R1215)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hczc9c",
+ "proof_ids": []
+}

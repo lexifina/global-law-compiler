@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ba0ae9e815fa8cbeb245bb61abc",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-940",
+ "act_title": "Real Decreto 4/2001, de 12 de enero, por el que se establece un régimen de ayudas a la utilización de métodos de producción agraria compatibles con el medio ambiente.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-940#art:1-8",
+ "quoted_words": "1. En los casos de incumplimiento de lo previsto en el presente Real Decreto, se estará a lo establecido en los artículos 9 y 10 del Reglamento (CEE) 3887/92 y en los artículos 81 y 82 de la Ley General Presupuestaria, texto refundido aprobado por el Real Decreto legislativo 1091/1988, de 23 de sept",
+ "reason": "cites Reglamento (CEE) 3887/92, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq05h07",
+ "proof_ids": []
+}

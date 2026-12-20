@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "0dbe4dd431f740a5f09c0700c14c",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1960/1098",
+ "act_title": "Norme per la perequazione delle retribuzioni dei lavoratori dipendenti dalle imprese industriali.",
+ "provision": "normativa/dpr/1960/1098#concordato:23/maggio:1946/art:31",
+ "quoted_words": "ano alle categorie specificate nel comma seguente (detti anche \"equiparati\") si conviene di applicare il trattamento previsto dal regio decreto-legge 31 novembre 1924, n. 1823, convertito in legge con legge 18 marzo 1926, a 562, sul rapporto d'impiego privato, senza pregiudizio del loro stato giurid",
+ "reason": "'31 novembre 1924': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c54gs95",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_5016e27810e03ee5",
+  "pf-6bae4d5da6de#date_1924_11_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

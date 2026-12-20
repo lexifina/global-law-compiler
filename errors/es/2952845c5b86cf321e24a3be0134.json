@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2952845c5b86cf321e24a3be0134",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2011/138",
+ "act_title": "DECRETO 138/2011, de 9 de junio, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de técnico superior en sistemas electrotécnicos y automatizados.",
+ "provision": "acts/decree/2011/138#art:5",
+ "quoted_words": "o) Generar ámbitos seguros en el desarrollo del trabajo propio y del del equipo, supervisando y aplicando los procedimientos de prevención de riesgos laborales y medioambientales de acuerdo con lo establecido por la normativa y con los objetivos de la empresa.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2011/20110711/AnuncioC3F1-170611-3346_es.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h8923d5",
+ "proof_ids": []
+}

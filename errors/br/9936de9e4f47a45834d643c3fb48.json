@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9936de9e4f47a45834d643c3fb48",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/portaria/2018/portaria-1683-2018",
+ "act_title": "Portaria n. 1.683, de 27 de junho de 2018",
+ "provision": "acts/portaria/2018/portaria-1683-2018#art:1",
+ "quoted_words": "§ 1° Metas setorizadas poderao ser definidas até 31 de de",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/13bb42d2-8847-466b-9807-c813e4f11c55/content",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:009vpj25c",
+ "proof_ids": []
+}

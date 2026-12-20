@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0642cd7827219af2350501fd84c0",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement-body-act/2006/0343",
+ "act_title": "DECISION No 2/2005 OF THE EC-ICELAND JOINT COMMITTEE",
+ "provision": "agreement-body-act/2006/0343#art:18",
+ "quoted_words": "'ISSUED RETROSPECTIVELY (Original EUR.1 No … [date and place of issue]'",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22006D0343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hzhac72",
+ "proof_ids": []
+}

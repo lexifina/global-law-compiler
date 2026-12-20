@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e05e4b3ce81f72c51bb47427544",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-01-22-115623",
+ "act_title": "Arrêté du 22 janvier 2007 relatif à l'autorisation d'exploitation des services aériens réguliers entre la France et les pays situés hors de l'Union européenne par des transporteurs aériens communautaires établis en France",
+ "provision": "textes/arrete/2007/arrete-2007-01-22-115623#art:2",
+ "quoted_words": "mmunautaire, souhaitant exploiter des services aériens réguliers sur des lignes comportant au moins un point d'escale en France et pour lesquelles le règlement (CEE) n° 2408/92 susvisé ne s'applique pas transmettent au ministre chargé de l'aviation civile un dossier comprenant :\n\na) La licence d'exp",
+ "reason": "cites règlement (CEE) n° 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mark420",
+ "proof_ids": []
+}

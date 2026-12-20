@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2aab88006652bcf129c38e39d2d3",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/1987/17721",
+ "act_title": "Decreto Ejecutivo 17721",
+ "provision": "decretos-ejecutivos/1987/17721#art:1",
+ "quoted_words": "la ley N§ 7033 del del 13 de agosto de 1986, t¡tulo d‚cimo,",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=8864&param2=9502&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dkth41a",
+ "proof_ids": []
+}

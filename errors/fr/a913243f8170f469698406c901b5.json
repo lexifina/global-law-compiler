@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a913243f8170f469698406c901b5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618573",
+ "act_title": "Arrêté du 20 avril 1995 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles en ce qui concerne l'installation des dispositifs d'éclairage et de signalisation lumineuse",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618573#art:3",
+ "quoted_words": "Le laboratoire de l'Union technique de l'automobile, du motocycle et du cycle (U.T.A.C.), autodrome de Linas-Montlhéry, 91310 Linas-Montlhéry, est chargé des essais permettant le contrôle des prescriptions de la directive 93/92/CEE susvisée.",
+ "reason": "cites directive 93/92/CEE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0067)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nbqds85",
+ "proof_ids": []
+}

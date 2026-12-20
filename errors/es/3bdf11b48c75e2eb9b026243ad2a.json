@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3bdf11b48c75e2eb9b026243ad2a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-14915",
+ "act_title": "Real Decreto 1507/2008, de 12 de septiembre, por el que se aprueba el Reglamento del seguro obligatorio de responsabilidad civil en la circulación de vehículos a motor.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-14915#art:21",
+ "quoted_words": "vehículos terrestres automóviles y al Consorcio de Compensación de Seguros, tendrá la consideración de oficina nacional de seguro a que se refiere la Directiva 72/166/CEE, del Consejo, de 24 de abril, relativa a la aproximación de las legislaciones de los Estados miembros, sobre el seguro de la resp",
+ "reason": "cites Directiva 72/166/CEE, which is repealed since 2009-10-26 (replaced by CELEX 32009L0103)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-14915",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr8jb90",
+ "proof_ids": []
+}

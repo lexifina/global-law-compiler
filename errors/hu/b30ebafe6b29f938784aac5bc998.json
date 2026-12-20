@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b30ebafe6b29f938784aac5bc998",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2010/77-2010-korm-rendelet",
+ "act_title": "77/2010. (III. 25.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2010/77-2010-korm-rendelet#art:3",
+ "quoted_words": "(2)[^5] A szakmai gyakorlat időtartamát közszolgálati, kormányzati szolgálati, adó- és vámhatósági szolgálati, állami szolgálati, közalkalmazotti, hivatásos szolgálati vagy nemzetbiztonsági szolgálati szolgálati jogviszonyban vagy munkaviszonyban álló kérelmező esetén a munkáltatója igazolja.",
+ "reason": "'szolgálati szolgálati': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2010-77-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00sp3hh34",
+ "proof_ids": []
+}

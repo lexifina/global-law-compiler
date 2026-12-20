@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83622b9f750234ade0878edd61ea",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1948/1505",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Genova.",
+ "provision": "normativa/dpr/1948/1505#art:1",
+ "quoted_words": "Art. 149. - L'esame e' dato davanti ad una Commissione, nominata dal preside e composta da cinque membri e cioe': dal (direttore della scuola, da un professore ordinario di ortopedia di altra universita', da due professori di materia affine e da un libero docente in clinica ortopedica.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm5bm20",
+ "proof_ids": []
+}

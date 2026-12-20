@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:360c60925b6f2fb18b2447a7668451c8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/81225_PLU_20260716",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rivières",
+ "provision": "acts/reglement/2026/81225_PLU_20260716#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81225/809b4ce7ba7fe67fb9ddedda316c6a85/81225_reglement_20260716.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1cw064",
+ "proof_ids": []
+}

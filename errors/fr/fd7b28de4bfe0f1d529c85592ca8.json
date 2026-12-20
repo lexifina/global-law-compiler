@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fd7b28de4bfe0f1d529c85592ca8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/09/arrete-2010-07-23-783192",
+ "act_title": "Arrêté du 23 juillet 2010 autorisant au titre de l'année 2011 l'ouverture du concours de recrutement des inspecteurs d'académie-inspecteurs pédagogiques régionaux",
+ "provision": "2010/09/arrete-2010-07-23-783192#text",
+ "quoted_words": "cription au concours, dûment complété, devra être renvoyé par voie postale et en recommandé simple au service chargé de l'inscription au plus tard le mardi 28 octobre 2010, avant minuit (le cachet de la poste faisant foi). Toute demande postée en dehors de ce délai sera rejetée.\n\nFait à, le\n\nSignatu",
+ "reason": "'mardi 28 octobre 2010': 2010-10-28 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpy8hf7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_01d387ce18553d90",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfbf0aa29aa27d2d125f6390b84b",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2020/07/24/a642",
+ "act_title": "",
+ "provision": "loi/2020/07/24/a642#art:8",
+ "quoted_words": "- 1° des aides de minimis pour autant que les plafonds prévus au règlement (UE) n° 1407/2013 précité demeurent respectés ;",
+ "reason": "cites règlement (UE) n° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0ezre7",
+ "proof_ids": []
+}

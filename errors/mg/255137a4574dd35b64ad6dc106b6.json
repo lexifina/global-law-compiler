@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "255137a4574dd35b64ad6dc106b6",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2003/163-2003-fixant-les-dates-des-examens-et-concours-relevant",
+ "act_title": "Arrêté n° 163/2003 du 9 janvier 2003 fixant les dates des examens et concours relevant de la Direction de l'enseignement du ministère de l'Enseignement secondaire et de l'Education de base pour l'année scolaire 2002-2003",
+ "provision": "arretes/2003/163-2003-fixant-les-dates-des-examens-et-concours-relevant#art:1",
+ "quoted_words": "Lundi 16 avril 2003 à 08 heures",
+ "reason": "'Lundi 16 avril 2003': 2003-04-16 is not a Lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=163/2003#id=36763",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jv9ym77",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_aa8bb47963a908fa",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

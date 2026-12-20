@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "7b4e7430108760e64aba1d4080e5",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1965/72",
+ "act_title": "Autorizzazione all'Istituto nazionale per l'addestramento ed il perfezionamento dei lavoratori dell'industria (INAPLI), con sede in Roma, ad acquistare un complesso immobiliare, sito in Napoli.",
+ "provision": "normativa/dpr/1965/72#art:1",
+ "quoted_words": "Registrato alla Corte dei conti, addi' 31 febbraio 1965",
+ "reason": "'31 febbraio 1965': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chpm75d",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1965_2_31",
+  "pf-8b831bd403dd#cal_79b18ddec56521d2",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

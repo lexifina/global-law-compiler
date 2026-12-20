@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "db3c52500c25bad148b2ecda31b9",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "federal/leis/1991/lei-8352-de-1991",
+ "act_title": "Dispõe sobre as disponibilidades financeiras do Fundo de Amparo ao Trabalhador (FAT) e dá outras providências (Lei nº 8.352, de 28 de dezembro de 1991)",
+ "provision": "federal/leis/1991/lei-8352-de-1991#art:2",
+ "quoted_words": "§ 1º O empréstimo de que trata o inciso II deste artigo não poderá exceder o valor corrente de Cr$ 220.000.000.000,00 (duzentos e vinte bilhões de cruzeiros), e terá prazo de vencimento até 31 de junho de 1992.",
+ "reason": "'31 de junho de 1992': no such date",
+ "official_url": "https://www.planalto.gov.br/ccivil_03/leis/l8352.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:00a0hcae9",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_68c13d820de779f0",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

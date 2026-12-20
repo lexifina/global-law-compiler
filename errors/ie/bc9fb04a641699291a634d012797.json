@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc9fb04a641699291a634d012797",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2013/26-central-bank-supervision-and-enforcement-act-2013",
+ "act_title": "Central Bank (Supervision and Enforcement) Act 2013",
+ "provision": "acts/2013/26-central-bank-supervision-and-enforcement-act-2013#sec:3",
+ "quoted_words": "(f) if provision is required to be made for the first-mentioned person and another person in any consolidated accounts compiled in accordance with the Seventh Council Directive 83/349/EEC of 13 June 1983 , that other person.",
+ "reason": "cites Directive 83/349/EEC, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2013/act/26/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvv1vcb",
+ "proof_ids": []
+}

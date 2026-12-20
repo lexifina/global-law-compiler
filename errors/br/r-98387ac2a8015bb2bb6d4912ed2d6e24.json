@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:98387ac2a8015bb2bb6d4912ed2d6e24",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2018/2.136",
+ "act_title": "LEI Nº 2.136/2018",
+ "provision": "acts/lei/2018/2.136#art:9",
+ "quoted_words": "0 de julho de 2018",
+ "reason": "invalid date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3b0ec9c-c35c-4ca4-b058-d253f41c2fc6/resource/fa95e1ab-66b3-4762-b8a1-92f6f8eaa4a5/download/cigadados_publicacoes_2018_12_21.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008zyc99c",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_a6f8b47b8ff002b5",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c9a3314de6d2c94c6119092c311",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-05-23-181213",
+ "act_title": "Arrêté du 23 mai 2011 pris en application des articles R. 521-59, R. 521-60, R. 521-61 et R. 521-63 du code de l'environnement pour le secteur des équipements fixes de protection contre l'incendie",
+ "provision": "textes/arrete/2011/arrete-2011-05-23-181213#art:10",
+ "quoted_words": "d) le numéro du certificat délivré dans le cadre du règlement (CE) n° 304/2008 ;",
+ "reason": "cites règlement (CE) n° 304/2008, which is repealed since 2025-04-19 (replaced by CELEX 32025R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kczpcfd",
+ "proof_ids": []
+}

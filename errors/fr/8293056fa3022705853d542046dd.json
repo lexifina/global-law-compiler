@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8293056fa3022705853d542046dd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/12/decision-2021-1352-548741",
+ "act_title": "Décision n° 2021-1352 du 15 décembre 2021 portant sanction à l'encontre de la SARL Chlorophylle FM",
+ "provision": "2021/12/decision-2021-1352-548741#pre",
+ "quoted_words": "Vu le compte rendu d'écoute des programmes diffusés sur le service « Chlorophylle FM » le jeudi 16 avril 2019 de 6 heures à 22 heures sur la fréquence 107,2 MHz à Moulins, réalisé à partir des enregistrements fournis par la société Chlorophylle FM ;",
+ "reason": "'jeudi 16 avril 2019': 2019-04-16 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmd58ad",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9aeca939a25e6ce4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

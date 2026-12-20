@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d701fec233b972c1fef92ad8ed3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regulation/undated/ee6b0d6c7730c7",
+ "act_title": "Regolamento comunale per la disciplina delle attività rumorose",
+ "provision": "acts/regulation/undated/ee6b0d6c7730c7#art:4",
+ "quoted_words": "riscaldamento, aerazione e condizionamento) utilizzati da uffici, attività scolastiche, strutture",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.rovigo.it/myportal/C_H620/api/content/download?id=664475c290ca6c008f539af3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bzck401",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bd97d9705a08ded1775bed803441",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/sprengg_1976",
+ "act_title": "Gesetz über explosionsgefährliche Stoffe",
+ "provision": "bund/gesetze/sprengg_1976#par:5",
+ "quoted_words": "1. pyrotechnische Gegenstände zur ausschließlichen Verwendung nach den Anlagen A.1 und A.2 der Richtlinie 96/98/EG des Rates vom 20. Dezember 1996 über Schiffsausrüstung (ABl. L 46 vom 17.2.1997, S. 25), die zuletzt durch die Richtlinie (EU) 2015/559 (ABl. L 95 vom 10.4.2015, S. 1) geändert worden i",
+ "reason": "cites Richtlinie 96/98/EG, which is repealed since 2016-09-17 (replaced by CELEX 32014L0090)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0za1f3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59a59fdc78a46bbd5f9f64024ee3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1987/49",
+ "act_title": "Nuove norme per la salvaguardia dell'ambiente naturale e per la protezione degli alberi e della flora spontanea.",
+ "provision": "acts/legge-regionale/1987/49#art:21",
+ "quoted_words": "2. Nella ipotesi di cui alle lettere a), b), e d) limitatamente alla raccolta) e' disposta da confisca delle piante e delle specie arboree ed arbustive.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1988/02/06/087R1225/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bn5q817",
+ "proof_ids": []
+}

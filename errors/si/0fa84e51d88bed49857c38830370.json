@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0fa84e51d88bed49857c38830370",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2016/ured7345",
+ "act_title": "Uredba o začasnih izrednih ukrepih na trgu s svežim sadjem in zelenjavo",
+ "provision": "acts/uredba/2016/ured7345#art:12",
+ "quoted_words": "razdelitev iz prvega odstavka tega člena morajo biti v skladu s prvim odstavkom 82. člena Uredbe 543/2011/EU in v skladu z drugim odstavkom 82. člena Uredbe 543/2011/EU opremljene z evropskim simbolom in navedbo »Proizvod, namenjen za prosto razdelitev (Izvedbena uredba (EU) št. 543/2011)«.",
+ "reason": "cites Uredbe 543/2011/EU, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED7345",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021kcrh14",
+ "proof_ids": []
+}

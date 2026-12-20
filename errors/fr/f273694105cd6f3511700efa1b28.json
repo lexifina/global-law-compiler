@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f273694105cd6f3511700efa1b28",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/05/arrete-2012-05-23-933343",
+ "act_title": "Arrêté du 23 mai 2012 autorisant au titre de l'année 2012 l'ouverture d'un concours professionnel pour l'accès au grade de contrôleur principal de l'Institut national de la statistique et des études économiques",
+ "provision": "2012/05/arrete-2012-05-23-933343#text",
+ "quoted_words": "L'inscription définitive sera validée par l'envoi du dossier d'inscription à la section concours et examens de la direction générale de l'INSEE. La date limite de cet envoi est fixée au jeudi 21 juin 2011 (le cachet de la poste faisant foi).",
+ "reason": "'jeudi 21 juin 2011': 2011-06-21 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7cgkbc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9f1b212a47f96316",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d1d44501e35a95df064d9cd4cc0c",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/autorite-flamande/2023/2023044110",
+ "act_title": "Decreet van 16 juni 2023 over de onderwijsinternaten",
+ "provision": "decret/autorite-flamande/2023/2023044110#art:21~6",
+ "quoted_words": "ril 2016 in verband met de verwerking van persoonsgegevens en betreffende het vrije verkeer van die gegevens en tot intrekking van Richtlijn 95/46/EG (algemene verordening gegevensbescherming.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1038659&param=inhoud",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0049x64b5",
+ "proof_ids": []
+}

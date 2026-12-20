@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "323697ac59fbd76eb4b066d8ef8a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2017/204",
+ "act_title": "Besluit infrastructuur alternatieve brandstoffen",
+ "provision": "amvb/2017/204#art:1",
+ "quoted_words": "richtlijn 2014/94/EU: richtlijn 2014/94/EU van het Europees Parlement en de Raad van 22 oktober 2014 betreffende de uitrol van infrastructuur voor alternatieve brandstoffen (PbEU 2014, L 307);",
+ "reason": "cites richtlijn 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "https://wetten.overheid.nl/BWBR0039567",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwa9v32",
+ "proof_ids": []
+}

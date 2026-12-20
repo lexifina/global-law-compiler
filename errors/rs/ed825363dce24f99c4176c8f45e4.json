@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed825363dce24f99c4176c8f45e4",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2023/23-80",
+ "act_title": "Правилник о Програму обавезне и препоручене имунизације становништва против одређених заразних болести",
+ "provision": "pravilnik/2023/23-80#art:5",
+ "quoted_words": "Трећа ревакцинација се спроводи вакцином која у свом саставу садржи компоненте против против дифтерије и тетануса, са или без ацелуларне пертусис компоненте, у завршном разреду основне школе, а најкасније до навршених 18 година живота.",
+ "reason": "'против против': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3bf76f3c-667e-4d28-be7a-6ff7924c2c76",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020kxzj5f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:79f79dfdbdea32834d2b6052290824e8",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2024/111-2024-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 111/2024 - ARTÍCULO 1°.- APROBAR EL “PROTOCOLO ENRG EC-TD” PARA REMISIÓN A TRAVÉS DEL SISTEMA AUTOMÁTICO DE REMISIÓN INFORMÁTICA (SARI) RELATIVA A: “INFORMACIÓN DE ESTADOS CONTABLES DE LAS LICENCIATARIAS DE TRANSPORTE Y DISTRIBUCIÓN DE GAS NATURAL” EN LOS TÉRMINOS Y CON EL ALCANCE ESTABLECIDO EN EL ANEXO IF-20",
+ "provision": "acts/resolucion/2024/111-2024-t9-r9#pre",
+ "quoted_words": "las las",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=111&Ano=2024&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002ddkca2",
+ "proof_ids": []
+}

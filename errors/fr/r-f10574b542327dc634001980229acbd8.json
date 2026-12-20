@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f10574b542327dc634001980229acbd8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/77243_PLU_20251216",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lagny-sur-Marne",
+ "provision": "acts/reglement/2025/77243_PLU_20251216#chap:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77243/a91751942f649de02a6fe745afe17d7d/77243_reglement_20251216.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vc8k8d",
+ "proof_ids": []
+}

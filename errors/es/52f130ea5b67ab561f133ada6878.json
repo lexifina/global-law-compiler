@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52f130ea5b67ab561f133ada6878",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2014/BOE-A-2014-10517",
+ "act_title": "Ley 18/2014, de 15 de octubre, de aprobación de medidas urgentes para el crecimiento, la competitividad y la eficiencia.",
+ "provision": "estatal/ley/2014/BOE-A-2014-10517#art:60",
+ "quoted_words": "periodo regulatorio no se llevase a cabo esta determinación del diferencial, se entenderá prorrogada la tasa máxima de retribución financiera fijada para para el periodo regulatorio anterior.\n\nExcepcionalmente, el referido valor podrá superarse por la Comisión, de forma motivada y previo informe de",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10517",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hsm94c6",
+ "proof_ids": []
+}

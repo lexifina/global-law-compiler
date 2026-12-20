@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50a57fc937e9bb660cae6330a3ea",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2011/37-86",
+ "act_title": "Правилник о поступању са уређајима и отпадом који садржи РСВ",
+ "provision": "pravilnik/2011/37-86#art:9",
+ "quoted_words": "3) податке о врсти и укупној количини количини РСВ отпада;",
+ "reason": "'количини количини': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/64e731f4-c43b-40fd-9746-84daebb98395",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020mmt911",
+ "proof_ids": []
+}

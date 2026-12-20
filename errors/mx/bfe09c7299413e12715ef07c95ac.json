@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bfe09c7299413e12715ef07c95ac",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo-electoral",
+ "act_title": "CODIGO ELECTORAL DEL ESTADO DE COLIMA",
+ "provision": "codigo-electoral#art:297",
+ "quoted_words": "I. Conocida la infracción, la la (sic) Comisión de Denuncias y Quejas del INSTITUTO un expediente que será remitido al superior jerárquico de la autoridad infractora, para que éste proceda en los términos de ley;",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=DoCOr7z6Du2Mrh7oxD/3ykXOGaG3SlvXPbAMc6Tqcsg1GaXsW3zaPAAuMVtA334U",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01kradd9f",
+ "proof_ids": []
+}

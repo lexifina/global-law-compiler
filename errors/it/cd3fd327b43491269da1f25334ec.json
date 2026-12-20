@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd3fd327b43491269da1f25334ec",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/1990/365",
+ "act_title": "Rendiconto generale dell'Amministrazione dello Stato per l'esercizio finanziario 1989.",
+ "provision": "normativa/legge/1990/365#ann:2",
+ "quoted_words": "2.-D.M. n.188581 del del 22 dicembre 1989, registrato alla Corte dei conti il 3 gennaio 1990, R.1, F.15",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ck6ys4f",
+ "proof_ids": []
+}

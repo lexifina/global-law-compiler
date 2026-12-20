@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8eafb2e69b82e4a4918948e9d87d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1992/11/arrete-1992-11-03-344741",
+ "act_title": "Arrêté du 3 novembre 1992 portant ouverture en 1993 d'une épreuve de sélection pour l'accès au cycle de préparation au troisième concours d'entrée à l'Ecole nationale d'administration",
+ "provision": "1992/11/arrete-1992-11-03-344741#text",
+ "quoted_words": "La partie écrite de l'épreuve de sélection se déroulera le mercredi 1er avril 1993, de 8h30 à 12h30 (heure de Paris).",
+ "reason": "'mercredi 1er avril 1993': 1993-04-01 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mbh26cc",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c3d20a7d975f2589",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

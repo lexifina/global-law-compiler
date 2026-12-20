@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:d46d2b78acc310003807783396c2b427",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/santo-domingo/2003/reglamento-del-archivo-central",
+ "act_title": "Reglamento municipal (2003-07-09)",
+ "provision": "municipal/santo-domingo/2003/reglamento-del-archivo-central#art:23",
+ "quoted_words": "Domingo, 9 de julio del 2003",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=51086&param2=55107&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00das17b4",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_32270e88f50b8c9b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

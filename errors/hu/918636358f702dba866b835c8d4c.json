@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "918636358f702dba866b835c8d4c",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "torvenyek/2012/2012-evi-c-torveny-btk",
+ "act_title": "2012. évi C. törvény a Büntető Törvénykönyvről",
+ "provision": "torvenyek/2012/2012-evi-c-torveny-btk#art:378",
+ "quoted_words": "(2) A büntetés bűntett miatt három évig terjedő szabadságvesztés, ha a jogtalan elsajátítást védett kulturális javak körébe tartozó tárgyra, régészeti leletre vagy külföldi védelemben részesített ingó kulturális örökségi elemre követik követik el.",
+ "reason": "'követik követik': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2012-100-00-00",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hu",
+ "provision_key": "p:00spf4t71",
+ "proof_ids": []
+}

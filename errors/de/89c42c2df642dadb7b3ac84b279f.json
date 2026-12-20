@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "89c42c2df642dadb7b3ac84b279f",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bgbeg",
+ "act_title": "Einführungsgesetz zum Bürgerlichen Gesetzbuche",
+ "provision": "bund/gesetze/bgbeg#art:250-6",
+ "quoted_words": "c) zur Online-Streitbeilegungsplattform gemäß Artikel 14 der Verordnung (EU) Nr. 524/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (ABl",
+ "reason": "cites Verordnung (EU) Nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ezqga68",
+ "proof_ids": []
+}

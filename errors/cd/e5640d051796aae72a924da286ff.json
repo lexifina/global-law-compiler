@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e5640d051796aae72a924da286ff",
+ "country": "cd",
+ "kind": "Numbers and dates",
+ "act": "arretes/2003/2003-10-30-convocation-conseil-superieur-magistrature",
+ "act_title": "Arrêté d’organisation judiciaire n° 531/CAB/MIN/J/ 2003 du 30 octobre 2003 portant convocation du Conseil Supérieur de la Magistrature",
+ "provision": "arretes/2003/2003-10-30-convocation-conseil-superieur-magistrature#art:1",
+ "quoted_words": "La réunion du Conseil Supérieur de la Magistrature est convoquée en matière administrative et disciplinaire de lundi 1er décembre au mardi 10 décembre 2003.",
+ "reason": "'mardi 10 décembre 2003': 2003-12-10 is not a mardi",
+ "official_url": "https://journalofficiel.cd/publication/019ee246-a19c-71af-862f-f3f80aab46fd/apercu",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00arbv06d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ff629d35fd1b1418",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

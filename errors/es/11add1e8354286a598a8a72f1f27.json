@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11add1e8354286a598a8a72f1f27",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-10572",
+ "act_title": "Real Decreto 804/2014, de 19 de septiembre, por el que se establecen el régimen jurídico y las normas de seguridad y prevención de la contaminación de los buques de recreo que transporten hasta doce pasajeros.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-10572#c:1-2",
+ "quoted_words": "10.9.3 Los aparatos de gas de llama desnuda dedicados a cocinar, calefacción o cualquier otro propósito, cumplirán con los requisitos de la Directiva 2009/142/CE o disposición equivalente.",
+ "reason": "cites Directiva 2009/142/CE, which is repealed since 2018-04-20 (replaced by CELEX 32016R0426)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10572",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsmgga5",
+ "proof_ids": []
+}

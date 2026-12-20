@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5263974f55bb6714451036e1effa",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2015/72",
+ "act_title": "Attuazione della direttiva 2013/36/UE, che modifica la direttiva 2002/87/CE e abroga le direttive 2006/48/CE e 2006/49/CE, per quanto concerne l'accesso all'attivita' degli enti creditizi e la vigilanza prudenziale sugli enti creditizi e sulle imprese di investimento.",
+ "provision": "normativa/decreto-legislativo/2015/72#art:5",
+ "quoted_words": "9, 10, 12, 13, comma 3, 21, 22, 24, comma 1, 25, 25-bis, commi 1 e 2, 27, commi 3 e 4, 28, comma 3, 30, commi 3, 4 e 5, 31, commi 1, 2, 5, 6 e 7, 32, comma comma 4, 35-bis, comma 6, 35-novies, 35-decies, 36, commi 2, 3 e 4, 37, commi 1, 2 e 3, 39, 40, commi 2, 4 e 5, 40-bis, comma 4, 40-ter, comma 4",
+ "reason": "'comma comma': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c68zm3f",
+ "proof_ids": []
+}

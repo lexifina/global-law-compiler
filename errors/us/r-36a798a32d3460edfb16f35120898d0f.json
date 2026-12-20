@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:36a798a32d3460edfb16f35120898d0f",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/chapter-0024",
+ "act_title": "New Hampshire Revised Statutes, Chapter 24: County Conventions (Title II: Counties)",
+ "provision": "code/chapter-0024#sec:16",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://gc.nh.gov/rsa/html/NHTOC/NHTOC-II-24.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0266r6d9e",
+ "proof_ids": []
+}

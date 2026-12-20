@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d54c19586de2e7cc14eb50967306",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2015/arrete-2015-04-03-468282",
+ "act_title": "Arrêté du 3 avril 2015 modifiant l'arrêté du 22 janvier 2015 créant un régime national de gestion pour la pêcherie de la sole commune (Solea solea) en Manche Est (division CIEM VII d)",
+ "provision": "textes/arrete/2015/arrete-2015-04-03-468282#art:2",
+ "quoted_words": "Conformément aux dispositions du règlement (CE) n° 850/98 du Conseil du 30 mars 1998 susvisé, et notamment à celles de son annexe I, les navires pratiquant la pêche en division CIEM VII d avec des engins traînants et dont les quantités de sole (Solea solea), de plie (Pleuronectes platessa), de merlu",
+ "reason": "cites règlement (CE) n° 850/98, which is repealed since 2019-08-13 (replaced by CELEX 32019R1241)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00my0bd3f",
+ "proof_ids": []
+}

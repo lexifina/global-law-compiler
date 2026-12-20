@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9b8da1fb5d05cda1de2cb2aaf79",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2013/arrete-2013-12-17-341612",
+ "act_title": "Arrêté du 17 décembre 2013 portant nomination au Conseil national des professions du spectacle",
+ "provision": "textes/arrete/2013/arrete-2013-12-17-341612#art:1",
+ "quoted_words": "― un représentant de la Confédération française de l'encadrement, Confédération générale des cadres de la culture, de la communication et du spectacle (Fédération culture communication CFE-CGC FCC.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ndckfae",
+ "proof_ids": []
+}

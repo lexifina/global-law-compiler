@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b48232c52c1719aa11114701f8cf",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:19",
+ "quoted_words": "(4) For the purpose of this Regulation, “Decision 2010/221/EU” means Commission Decision 2010/221/EU of 15 April 2010 (OJ L 98, 20.4.2010, p. 7) approving national measures for limiting the impact of certain diseases in aquaculture animals and wild aquatic animals in accordance with Article 43 of Co",
+ "reason": "cites Decision 2010/221/EU, which is repealed since 2021-04-20 (replaced by CELEX 32021D0260)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5tddc",
+ "proof_ids": []
+}

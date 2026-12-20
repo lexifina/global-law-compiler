@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "df9c9f0011de6cb09b9ccbe5e5ce",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/04/arrete-2014-04-03-823835",
+ "act_title": "Arrêté du 3 avril 2014 fixant la date d'un concours ouvert pour des inscriptions sur la liste nationale d'aptitude aux fonctions de médecin-conseil du contrôle médical des régimes agricoles de protection sociale",
+ "provision": "2014/04/arrete-2014-04-03-823835#text",
+ "quoted_words": "pation au concours ainsi que les pièces nécessaires à la constitution de leur dossier devront au plus tard être déposées ou adressées par la poste le mardi 10 juin 2013, terme de rigueur, le cachet de la poste faisant foi, au ministère de l'agriculture, de l'agroalimentaire et de la forêt, secrétari",
+ "reason": "'mardi 10 juin 2013': 2013-06-10 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kq5q8fe",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_50bb5bb0b3ee64d5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

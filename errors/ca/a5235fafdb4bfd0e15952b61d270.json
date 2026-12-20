@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a5235fafdb4bfd0e15952b61d270",
+ "country": "ca",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/2017/ns-reg-114-2017-24cbad2e",
+ "act_title": "Municipal Government Act Rules",
+ "provision": "acts/regulation/2017/ns-reg-114-2017-24cbad2e#text",
+ "quoted_words": "e.g. Wednesday, December 14, 2017",
+ "reason": "'Wednesday, December 14, 2017': 2017-12-14 is not a Wednesday",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aeqxa4e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_5ff94d1cc730db7d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

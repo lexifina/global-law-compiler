@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc368dc5bfeb91c7ac6a9fc84aba",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1107",
+ "act_title": "Norme sul trattamento economico e normativo del lavoratori dipendenti dalle imprese degli estratti alimentari, dadi per brodo e prodotti affini.",
+ "provision": "normativa/dpr/1960/1107#ccnl-del:18/aprile:1958/industria-degli-estratti-alimentari-parte:i/art:17",
+ "quoted_words": "E' ammesso il recupero a regime normale delle ore (di lavoro perdute a causa di forza maggiore e per le interruzioni di lavoro concordare fra le parti interessate purche' esso sia contenuto nei limiti di un'ora al giorno e si effettui entro 60 giorni immediatamente successivi a quello in cui e' avve",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8gsnfa",
+ "proof_ids": []
+}

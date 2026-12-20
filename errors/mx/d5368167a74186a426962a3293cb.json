@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d5368167a74186a426962a3293cb",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2024/scjn-174546",
+ "act_title": "REGLAMENTO DEL REGISTRO CIVIL DE LA CIUDAD DE MEXICO",
+ "provision": "acts/reglamento/2024/scjn-174546#art:157",
+ "quoted_words": "I. Nombre completo, Registro Federal de Contribuyentes y Clave Única de Registro de Población de de (sic) la persona deudora alimentaria morosa;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=174546&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m17kf8e",
+ "proof_ids": []
+}

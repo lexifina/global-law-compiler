@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02444bf543109680260e32c58b5b",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "loi/1930/03/15/n1",
+ "act_title": "",
+ "provision": "loi/1930/03/15/n1#art:1/er",
+ "quoted_words": "sé à contracter pour le compte de l'Etat un emprunt de 7.000.000 de florins = 101.010.000 fr. luxembourgeois par l'émission d'obligations productives (d'intérêts à 5% l'an, pour une durée de 50 ans, remboursable au pair par tirage annuel aux Pays-Bas en florins ou, à l'option des porteurs, à Luxembo",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j18dgdc",
+ "proof_ids": []
+}

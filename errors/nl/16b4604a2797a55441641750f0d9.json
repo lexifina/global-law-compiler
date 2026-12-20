@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16b4604a2797a55441641750f0d9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR610887",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Fryslân houdende regels omtrent de subsidiëring van activiteiten in het kader van het Regionaal Programma KRW Landbouw in de provincie Fryslân Subsidieregeling Regionaal Programma KRW Landbouw Fryslân",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR610887#art:3.4.3",
+ "quoted_words": "ma's die verband houden met mitigatie van en adaptatie aan de klimaatverandering, biodiversiteit en waterbescherming als vastgesteld in bijlage I bij Verordening (EU) nr. 1307/2013, of met de economische en de ecologische prestatie van het landbouwbedrijf, met inbegrip van de mededingingsaspecten. H",
+ "reason": "cites Verordening (EU) nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR610887/1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8dcad9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d3a383c4d476308d7ec4ae21709535a9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/67281_PLU_20260305",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Marckolsheim",
+ "provision": "acts/reglement/2026/67281_PLU_20260305#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_67281/17ea7c671fae36cad3dfe829cabe8989/67281_reglement_20260305.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz6ng0a",
+ "proof_ids": []
+}

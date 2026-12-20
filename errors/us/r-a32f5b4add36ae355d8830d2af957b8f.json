@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a32f5b4add36ae355d8830d2af957b8f",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "local/new-york-city/admin-code-title-t28",
+ "act_title": "New York City Administrative Code, t28 (historical 2017 snapshot)",
+ "provision": "local/new-york-city/admin-code-title-t28#sec:28-308-2",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://github.com/devinbalkind/nycadmincode/commit/f8d836de12690fa60b1789c0d0a0ea30df25992b",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026b765a6",
+ "proof_ids": []
+}

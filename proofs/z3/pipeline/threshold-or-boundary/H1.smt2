@@ -1,0 +1,45 @@
+; proof-id: pf-216369c49fc7
+(set-logic ALL)
+(declare-const v Int)
+; premises only
+(push)
+(assert (>= v 0))
+(check-sat)
+(get-value (v))
+(pop)
+; 17 -> [1]
+(push)
+(assert (and (>= v 0) (= v 17) (not (>= v 18)) (< v 20)))
+(check-sat)
+(get-value (v))
+(pop)
+; 18 -> [0, 1]
+(push)
+(assert (and (>= v 0) (= v 18) (>= v 18) (< v 20)))
+(check-sat)
+(get-value (v))
+(pop)
+; 19 -> [0, 1]
+(push)
+(assert (and (>= v 0) (= v 19) (>= v 18) (< v 20)))
+(check-sat)
+(get-value (v))
+(pop)
+; 20 -> [0]
+(push)
+(assert (and (>= v 0) (= v 20) (>= v 18) (not (< v 20))))
+(check-sat)
+(get-value (v))
+(pop)
+; 21 -> [0]
+(push)
+(assert (and (>= v 0) (= v 21) (>= v 18) (not (< v 20))))
+(check-sat)
+(get-value (v))
+(pop)
+; limit removed
+(push)
+(assert (and (< v 20) (= v (- 1))))
+(check-sat)
+(get-value (v))
+(pop)

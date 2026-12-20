@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "362c386024ac82b3cfece18afc3a",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "reglement/justel/1950/1950122850",
+ "act_title": "28 DECEMBRE 1950. - Règlement général sur les frais de justice en matière répressive. (Annexé à l'arrêté royal portant règlement sur les frais de justice en matière répressive, voir 1950-12-28/30 )",
+ "provision": "reglement/justel/1950/1950122850#art:29",
+ "quoted_words": "Les experts qui ont comparu en cette qualité reçoivent, par demi-jour de comparution, une indemnité de 1 017 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-09-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1950122850&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004bk6b91",
+ "proof_ids": []
+}

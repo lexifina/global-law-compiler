@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6a7b5fb046d0b3df2751c7e7b44",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/uchwala/2011/1754",
+ "act_title": "Uchwała nr X/93/11 Rady Miejskiej w Ropczycach z dnia 28 czerwca 2011r. w sprawie: zmiany uchwały Nr LI / 595 / 10 Rady Miejskiej w Ropczycach z dnia 27 sierpnia 2010 r. w sprawie zabezpieczenia środków finansowych przeznaczonych na pomoc zdrowotną dla nauczycieli korzystających z opieki zdrowotnej i określenia rodzajów świadczeń przyznawanych w ramach tej pomocy oraz warunków i sposobów ich przyznawania.",
+ "provision": "acts/uchwala/2011/1754#art:777~2",
+ "quoted_words": "4350   zakup usług dostępu do do sieci Internet                              3 000,00",
+ "reason": "'do do': the word is printed twice",
+ "official_url": "https://edziennik.rzeszow.uw.gov.pl/GetActPdf.ashx?year=2011&book=114&position=1754",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01vdv2632",
+ "proof_ids": []
+}

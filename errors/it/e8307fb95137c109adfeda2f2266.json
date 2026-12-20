@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8307fb95137c109adfeda2f2266",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1326",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese grafiche e affini.",
+ "provision": "normativa/dpr/1960/1326#ccnl-aziende-grafiche-parte:iv/art:14",
+ "quoted_words": "d) Gli aumenti periodici di anzianita' successivi al 1 giugno 1952, che vengono a, maturare (scatto biennale) dal 1 agosto 1951 in poi (data di inizio della nuova contingenza, dovranno essere calcolati anche sullo importo della nuova contingenza, in base a quanto disposto dal presente articolo.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ccfma48",
+ "proof_ids": []
+}

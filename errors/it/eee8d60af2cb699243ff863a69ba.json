@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eee8d60af2cb699243ff863a69ba",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1998/355",
+ "act_title": "Regolamento recante modificazioni al decreto del Presidente della Repubblica 16 dicembre 1992, n. 495, concernente il regolamento di esecuzione e di attuazione del nuovo codice della strada, in materia di targhe per autoveicoli e motoveicoli.",
+ "provision": "normativa/dpr/1998/355#art:6",
+ "quoted_words": "Nel caso in cui la targa del veicolo traente contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM. I caratteri devono avere le medesime caratteristiche dimensionali di di quelli previsti dal presente regolamento per le targhe del veicolo trattore\".",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ceaeh25",
+ "proof_ids": []
+}

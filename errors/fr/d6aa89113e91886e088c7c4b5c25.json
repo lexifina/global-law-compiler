@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d6aa89113e91886e088c7c4b5c25",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/02/decision-2013-019-588541",
+ "act_title": "Décision n° 2013-019 du 1er octobre 2013 portant sur la demande formée par VFLI dans le cadre d'un différend l'opposant à Réseau ferré de France relatif aux conditions d'allocation et de suivi des sillons, de facturation et de remboursement de la redevance de réservation",
+ "provision": "2014/02/decision-2013-019-588541#pre",
+ "quoted_words": "Le mardi 28 novembre 2012, RFF a envoyé par courriel (PJ 12 de la saisine) un fichier présentant le détail de l'assiette de l'acompte de la redevance de réservation.",
+ "reason": "'mardi 28 novembre 2012': 2012-11-28 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kg7sz4e",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_089718d1f3676d9f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aca93de737abb38132bcdecb19ffbb54",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/1893",
+ "act_title": "DECRETO 1893/2020",
+ "provision": "acts/decreto/2020/1893#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f963e9f2-bcb2-404e-b45e-707dce4aadaa/resource/f5a8510f-9d66-4be1-81b0-75bf679db21e/download/cigadados_publicacoes_2021_01_11.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007hr5efc",
+ "proof_ids": []
+}

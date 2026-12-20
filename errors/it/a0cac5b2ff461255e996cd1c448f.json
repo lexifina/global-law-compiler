@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a0cac5b2ff461255e996cd1c448f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1961/1894",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e l'artigianato in Portici (Napoli).",
+ "provision": "normativa/dpr/1961/1894#art:7",
+ "quoted_words": "Tali scuole possono avere le sezioni sezioni o sezioni diverse da quelle della sede centrale.",
+ "reason": "'sezioni sezioni': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7qex7b",
+ "proof_ids": []
+}

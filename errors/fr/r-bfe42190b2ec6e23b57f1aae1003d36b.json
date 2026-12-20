@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bfe42190b2ec6e23b57f1aae1003d36b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/78096_PLU_20171219",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bourdonné",
+ "provision": "acts/reglement/2017/78096_PLU_20171219#art:l",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78096/ec642e23a5865f8704b3335a67a9007f/78096_reglement_20171219.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvjpd8e",
+ "proof_ids": []
+}

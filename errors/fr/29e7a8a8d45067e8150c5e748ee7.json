@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "29e7a8a8d45067e8150c5e748ee7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/03/arrete-2009-03-12-381083",
+ "act_title": "Arrêté du 12 mars 2009 autorisant au titre de l'année 2009 l'ouverture d'un concours pour le recrutement de directeurs de recherche de 2e classe",
+ "provision": "2009/03/arrete-2009-03-12-381083#text",
+ "quoted_words": "La date limite de dépôt des dossiers et de clôture des inscriptions est fixée au lundi 15 avril 2009, délai de rigueur.",
+ "reason": "'lundi 15 avril 2009': 2009-04-15 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m07dhe0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5d44ed3f8bb3e254",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

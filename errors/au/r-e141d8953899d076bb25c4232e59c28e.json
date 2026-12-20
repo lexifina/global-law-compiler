@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e141d8953899d076bb25c4232e59c28e",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2019/F2019L00106",
+ "act_title": "Instrument Making the National Recovery Plan for the Macquarie Perch (Macquaria australasica)",
+ "provision": "acts/instrument/2019/F2019L00106#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2019L00106',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035q8w01",
+ "proof_ids": []
+}

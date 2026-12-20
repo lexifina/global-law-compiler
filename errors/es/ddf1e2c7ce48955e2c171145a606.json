@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ddf1e2c7ce48955e2c171145a606",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2022/BOE-A-2022-22685",
+ "act_title": "Real Decreto-ley 20/2022, de 27 de diciembre, de medidas de respuesta a las consecuencias económicas y sociales de la Guerra de Ucrania y de apoyo a la reconstrucción de la isla de La Palma y a otras situaciones de vulnerabilidad.",
+ "provision": "estatal/real-decreto-ley/2022/BOE-A-2022-22685#art:9",
+ "quoted_words": "el Reto Demográfico», servicio 03 «Secretaría de Estado de Energía», programa 000X «Transferencias y libramientos internos», concepto 731 «A la CNMC para para actuaciones de almacenamiento subterráneo».\n\nEl suplemento de crédito anterior tendrá la siguiente repercusión en el presupuesto del organis",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvt2169",
+ "proof_ids": []
+}

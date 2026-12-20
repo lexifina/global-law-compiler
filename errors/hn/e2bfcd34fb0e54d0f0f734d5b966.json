@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2bfcd34fb0e54d0f0f734d5b966",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-de-familia",
+ "act_title": "Decreto 76-1984",
+ "provision": "codigos/codigo-de-familia#art:123",
+ "quoted_words": "Artículo 123 B22.- Cuando el (la) Juez (a) que conozca de la adopción tenga indicio racional de de haberse cometido un delito, denunciará los hechos punibles al ministerio Público, para que ejerza las acciones correspondientes.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.tsc.gob.hn/web/leyes/codigo_de_familia.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rd8vn76",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b084edc82576dbfc4c0f7e35690",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1955/arrete-1955-08-18-297813",
+ "act_title": "Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles",
+ "provision": "textes/arrete/1955/arrete-1955-08-18-297813#art:66",
+ "quoted_words": "plusieurs étapes et aménagés en autocaravanes, en ambulances ou en fourgons funéraires, ils peuvent ne répondre qu'aux prescriptions techniques de la directive 71/320/CEE modifiée applicables aux véhicules de la catégorie N de même poids total en charge ;\n\nb) Les grues mobiles comportant plus de 4 e",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7xqpa5",
+ "proof_ids": []
+}

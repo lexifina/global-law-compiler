@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6d6c75c01b87ee864745171ad5cee721",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/title-20",
+ "act_title": "General Statutes of Connecticut, Title 20: Professional and Occupational Licensing, Certification, Title Protection and Registration. Examining Boards",
+ "provision": "code/title-20#art:20-185aa",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://www.cga.ct.gov/current/pub/title_20.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:025064p25",
+ "proof_ids": []
+}

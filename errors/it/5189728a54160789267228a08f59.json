@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5189728a54160789267228a08f59",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/1686",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Avellino.",
+ "provision": "normativa/dpr/1964/1686#art:2",
+ "quoted_words": "segretario d'azienda (triennale;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8aa511",
+ "proof_ids": []
+}

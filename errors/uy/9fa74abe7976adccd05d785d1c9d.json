@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9fa74abe7976adccd05d785d1c9d",
+ "country": "uy",
+ "kind": "Repeated word",
+ "act": "leyes/1964/13302-seguridad-social-bolsa-de-trabajo-para-el-personal-de",
+ "act_title": "SEGURIDAD SOCIAL. BOLSA DE TRABAJO PARA EL PERSONAL DE ALUMINIO DEL URUGUAY S.A. (Ley Nº 13.302)",
+ "provision": "leyes/1964/13302-seguridad-social-bolsa-de-trabajo-para-el-personal-de#art:2",
+ "quoted_words": "establecido en el artículo 1º de de esta ley, una indemnización mensual",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.impo.com.uy/bases/leyes/13302-1964",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:0289rqx79",
+ "proof_ids": []
+}

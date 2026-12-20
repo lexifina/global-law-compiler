@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:fb24579cd348ea1048d3f0b9444f72b6",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/cmin/1903/1903-02-28-n1",
+ "act_title": "Circulaire du 28 février 1903 aux administrations communales concernant l'admission à l'hospice du Rham ou le traitement à domicile de membres de caisses de secours.",
+ "provision": "acts/cmin/1903/1903-02-28-n1#art:2~6",
+ "quoted_words": "31 septembre\n\n1902",
+ "reason": "invalid date",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/cmin/1903/02/28/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hqjpm11",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_4e7350babb96096d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

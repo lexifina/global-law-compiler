@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d18e1b84340658bd9ea7245d950",
+ "country": "itu",
+ "kind": "Repeated word",
+ "act": "T-REC-X.863-199407-I",
+ "act_title": "",
+ "provision": "T-REC-X.863-199407-I#text",
+ "quoted_words": "A.5.2.1.2 Types for the “recipient-tpsu-title” in the the “dialogue” field of TP-BEGIN-DIALOGUE-RI APDU",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-X.863-199407-I!!PDF-E&type=items",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:01cvjnfd2",
+ "proof_ids": []
+}

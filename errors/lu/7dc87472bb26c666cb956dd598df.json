@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7dc87472bb26c666cb956dd598df",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1980/1980-07-30-n1",
+ "act_title": "Règlement ministériel du 30 juillet 1980 portant reconnaissance au Grand-Duché de Luxembourg des races bovines à orientation viande, en application de l'article 5, paragraphe 4 du règlement (CEE) no 1357/80 du Conseil du 5 juin 1980, instaurant un régime de prime au maintien du troupeau de vaches allaitantes.",
+ "provision": "acts/rmin/1980/1980-07-30-n1#art:1",
+ "quoted_words": "Sont reconnues comme races à orientation viande, pour l'application du règlement (CEE) n° 1357/80 du Conseil du 5 juin 1980, les races Aberdeen Angus, Charolais, Limousin, Pie-rouge.",
+ "reason": "cites règlement (CEE) n° 1357/80, which is repealed since 1993-01-01 (replaced by CELEX 31992R2066)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1980/07/30/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hz9jv5b",
+ "proof_ids": []
+}

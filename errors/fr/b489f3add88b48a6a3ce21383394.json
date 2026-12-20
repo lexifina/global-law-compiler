@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b489f3add88b48a6a3ce21383394",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-09-11-679804",
+ "act_title": "Arrêté du 11 septembre 2003 fixant les mesures de lutte contre la peste porcine africaine",
+ "provision": "textes/arrete/2003/arrete-2003-09-11-679804#art:33",
+ "quoted_words": "nique des porcs, et si possible des sangliers, et d'un contrôle du registre et des marques d'identification des porcs visés aux articles 4 et 5 de la directive 92/102/CEE. Les enclos de chasse sont visités par un agent des services vétérinaires accompagné en tant que de besoin d'un officier de polic",
+ "reason": "cites directive 92/102/CEE, which is repealed since 2008-08-28 (replaced by CELEX 32008L0071)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc6erdd",
+ "proof_ids": []
+}

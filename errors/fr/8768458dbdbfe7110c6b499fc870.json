@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8768458dbdbfe7110c6b499fc870",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r521-59",
+ "quoted_words": "– à l'article 5 du règlement (UE) n° 2015/2066 en ce qui concerne les gaz à effet de serre fluorés contenus dans des appareils de commutation électrique fixes ;",
+ "reason": "cites règlement (UE) n° 2015/2066, which is repealed since 2025-04-19 (replaced by CELEX 32025R0627)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n635bb7",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2c6d3ead4a5346ba5e1adb5d1188",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2021/610/610-1189-calendrier-academique-2021-2022-de-l-universite",
+ "act_title": "",
+ "provision": "ordonnances/2021/610/610-1189-calendrier-academique-2021-2022-de-l-universite#pre",
+ "quoted_words": "sinat du Président Cyprien NTARYAMIRA Dimanche 17 avril 2022 Fête de Raques Dimanche 1er Mai 2022 Fête du Travail et des Travailleurs Lundi 02 mai au Vendredi 5 mai 2022 Semaine de l’Université Jeudi 26 mai 2022 Fête de l’Ascension Dimanche 05 juin 2022 Fête de Pentecôte Mercredi 08 juin 2022 Journé",
+ "reason": "'Vendredi 5 mai 2022': 2022-05-05 is not a Vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005p32y2e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_1c09dc9ae8410764",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

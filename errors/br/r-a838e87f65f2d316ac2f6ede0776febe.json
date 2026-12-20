@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a838e87f65f2d316ac2f6ede0776febe",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/393",
+ "act_title": "DECRETO 393/2020",
+ "provision": "acts/decreto/2020/393#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/cba969db-bcdb-499d-9c2b-1c2d97edb83a/resource/f61d69ec-a95c-47e2-b568-da65d4e66902/download/cigadados_publicacoes_2020_12_03.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009dsdfe4",
+ "proof_ids": []
+}

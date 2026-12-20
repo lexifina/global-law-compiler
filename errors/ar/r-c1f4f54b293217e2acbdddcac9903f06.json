@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c1f4f54b293217e2acbdddcac9903f06",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2000/1976-2000-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1976/2000 - ESTABLECESE INFORMACION QUE DEBERAN REMITIR LAS LICENCIATARIAS CONJUNTAMENTE CON LOS ESTADOS CONTABLES DENTRO DE LOS PLAZOS ESTABLECIDOS EN EL ART.8ø DE LA RESOL.ENARGAS Nø 1660. SE ADJ.DISKETTE Y CD.",
+ "provision": "acts/resolucion/2000/1976-2000-t0-r9#ann:i~3",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1976&Ano=2000&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bzn73b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a27ead6fa401a59fe65859d52b43",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-11284",
+ "act_title": "Real Decreto 987/2008, de 13 de junio, por el que se establecen bases reguladoras para la concesión de las subvenciones destinadas a determinados proyectos de mejora de la gestión medioambiental de las explotaciones porcinas.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-11284#ar:10",
+ "quoted_words": "2. Sin perjuicio de lo previsto en el artículo 19 del Reglamento (CE) n.º 1857/2006, de la Comisión, de 15 de diciembre de 2006, el importe de las subvenciones reguladas en este real decreto, en ningún caso podrá superar, aisladamente o en concurrencia con otras subvenciones o ayudas de otras Admini",
+ "reason": "cites Reglamento (CE) n.º 1857/2006, which is repealed since 2014-06-30 (replaced by CELEX 32014R0702)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-11284",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr7zhe7",
+ "proof_ids": []
+}

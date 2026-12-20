@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7cf25ff8cd7bdaaf198e1c08c6bd",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2009/03/47-222773",
+ "act_title": "شروط طلبات الموافقة المسبقة وتراخيص العمل للأجانب الذين سويت أوضاعهم في المديرية العامة للأمن العام (مذكرة الخدمة رقم 12/1ع/ص/م ن تاريخ 20/2/2009)",
+ "provision": "القرارات/2009/03/47-222773#art:3",
+ "quoted_words": "4 ـ صورة عن مستند رسمي يثبت شرعية المؤسسة مصدقة من المرجع المختص (سجل تجاري ـ رخصة استثمار ـ رخصة صالحة لبناء تزيد المساحة المبنية عن 200م2/ كشف فني أو ترخيص بلدية/ ـ سند ملكية زراعية مع بيان مساحة على أن لا تقل عن ثلاثة آلاف للعمال الزراعيين و300م2 مساحة منزل لاستقدام العمال الذكور في الخدمة المنزل",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=222773&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h33pyf2",
+ "proof_ids": []
+}

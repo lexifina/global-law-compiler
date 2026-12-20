@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "eada84efffc2a9149569b7ab1e23",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2008/sd-0493-temporary-imposition-of-30-mph-speed-lrmrr-order-2008",
+ "act_title": "(TEMPORARY IMPOSITION OF 30 MPH SPEED LrMrr) ORDER 2008",
+ "provision": "statutory-documents/2008/sd-0493-temporary-imposition-of-30-mph-speed-lrmrr-order-2008#text",
+ "quoted_words": "Limit) Order 2008 and shall come into operation on Saturday 27 June 2008.",
+ "reason": "'Saturday 27 June 2008': 2008-06-27 is not a Saturday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_46e36c7e950da975",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55ec0cc1d87ceba6ed55085aa980",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:51a",
+ "quoted_words": "stkraftwagen und Zugmaschinen gleichzusetzen sind, – müssen an den Längsseiten mit nach der Seite wirkenden gelben Seitenmarkierungsleuchten nach der Richtlinie 76/756/EWG ausgerüstet sein. Für andere Fahrzeuge ist die entsprechende Anbringung von Seitenmarkierungsleuchten zulässig. Ist die hintere",
+ "reason": "cites Richtlinie 76/756/EWG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9665",
+ "proof_ids": []
+}

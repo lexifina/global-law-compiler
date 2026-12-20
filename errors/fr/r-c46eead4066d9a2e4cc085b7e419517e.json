@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c46eead4066d9a2e4cc085b7e419517e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/01199_PLU_20170511",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Jujurieux",
+ "provision": "acts/reglement/2017/01199_PLU_20170511#chap:i~4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01199/d53c007e0dbacf509cdc1e8d8009ac74/01199_reglement_20130612.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a685s30",
+ "proof_ids": []
+}

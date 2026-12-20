@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "835ac71e3922f7fc332610e91bce",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "ley/2020/ley-de-ciudadania-digital",
+ "act_title": "LEY DE CIUDADANIA DIGITAL DE LA CIUDAD DE MEXICO",
+ "provision": "ley/2020/ley-de-ciudadania-digital#art:29",
+ "quoted_words": "Artículo 29. Los documentos y/o datos contenidos en los Expedientes Electrónicos y que se intercambien por medio del Riel de Interoperabilidad obraran en los los (sic) archivos de la Administración Pública y las Alcaldías que recaban e integran los documentos.",
+ "reason": "'los los': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=b/EcoMjefuFeB6DOaNOimJZFcA4SsPw6iwvuyniLBdwBhoq30pG+ZlavZ/HBud89",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m1th1ee",
+ "proof_ids": []
+}

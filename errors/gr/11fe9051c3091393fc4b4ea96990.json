@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11fe9051c3091393fc4b4ea96990",
+ "country": "gr",
+ "kind": "Repeated word",
+ "act": "raptarchis/laws/1929/4000/text",
+ "act_title": "ν. 4000/1929: consolidated text (Raptarchis)",
+ "provision": "raptarchis/laws/1929/4000/text#text",
+ "quoted_words": "Άρθρ.1.-1.Προς επιμέλειαν ανεγέρσεως δικαστικού δικαστικού μεγάρου εν Αθήναις, συνιστάται συμβούλιον αποτελούμενον: α)εκ του γενικού γραμματέως του υπουργείου Δικαιοσύνης ως προέδρου, β)εκ του διευθυντού της διοικήσεως Δικαιοσύνης, γ)εκ του προέδρου του δικηγορικού συλλόγου Αθηνών ή τούτου κωλυομένο",
+ "reason": "'δικαστικού δικαστικού': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "el",
+ "provision_key": "p:00r0ef52f",
+ "proof_ids": []
+}

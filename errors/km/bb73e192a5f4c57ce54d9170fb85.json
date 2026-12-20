@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb73e192a5f4c57ce54d9170fb85",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/1954/54-1110-portant-reforme-du-regime-des-substances-minerales",
+ "act_title": "Décret-loi n° 54-1110 du 13 novembre 1954 portant réforme du régime des substances minérales",
+ "provision": "lois/1954/54-1110-portant-reforme-du-regime-des-substances-minerales#art:29",
+ "quoted_words": "des substances visées à l’article 26 (2° et 3°, des ateliers et des usines de transformation de",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://web.archive.org/web/20230530214345id_/http://droit-afrique.com/upload/doc/comores/Comores-Decret-loi-1954-regime-des-substances-minerales.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ejpa194",
+ "proof_ids": []
+}

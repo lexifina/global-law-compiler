@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ba52318c68413d39559f8d9af586",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2003/06/arrete-2003-06-12-237843",
+ "act_title": "Arrêté du 12 juin 2003 portant autorisation du 90e tour de France cycliste du 5 juillet au 27 juillet 2003",
+ "provision": "2003/06/arrete-2003-06-12-237843#pre",
+ "quoted_words": "on d'organiser le 90e tour de France cycliste dont la circulation s'effectuera à partir du samedi 5 juillet 2003 de Paris pour une arrivée à Paris le dimanche 28 juillet 2003 ;\n\nVu les attestations d'assurance souscrites par la Société « Tour de France » n° 86.111.561 auprès de la société GAN Euroco",
+ "reason": "'dimanche 28 juillet 2003': 2003-07-28 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m962f57",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a035db6828c1cb26",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

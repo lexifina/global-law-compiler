@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "57f4a4232ecdd3e8cbf03789a040",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-15888",
+ "act_title": "Real Decreto 685/2002, de 12 de julio, por el que se establecen determinadas medidas para su aplicación en el sector de los productos transformados a base de frutas y hortalizas.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-15888#art:1",
+ "quoted_words": "Mediante el presente Real Decreto se concretan y desarrollan determinados aspectos de las ayudas comunitarias previstas en el Reglamento (CE) 2201/1996 del Consejo, de 28 de octubre, por el que se establece la Organización Común de Mercados en el sector de los productos transformados a base de fruta",
+ "reason": "cites Reglamento (CE) 2201/1996, which is repealed since 2008-06-30 (replaced by CELEX 32008R0361)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-15888",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1f9ba",
+ "proof_ids": []
+}

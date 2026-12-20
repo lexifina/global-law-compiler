@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5d937b87c460fc78124eefedc82d06f8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/60689_PLU_20251215",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Villers-sur-Coudun",
+ "provision": "acts/reglement/2025/60689_PLU_20251215#art:9",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60689/8250cc26e233ce57e5b74fbf7cc49c19/60689_reglement_20251215.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3yr0ab",
+ "proof_ids": []
+}

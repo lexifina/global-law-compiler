@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de9fb8bd7fabf26288052bca1d31",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2002/2002036108",
+ "act_title": "Besluit van de Vlaamse Regering van 19 juli 2002 houdende vaststelling van de kiesprocedure voor de Raad van het Gemeenschapsonderwijs",
+ "provision": "arrete/autorite-flamande/2002/2002036108#art:24",
+ "quoted_words": "het lid de verklaring van gehechtheid aan het gemeenschapsonderwijs, de neutraliteitsverklaring, het pedagogisch project van het gemeenschapsonderwijs) en een verklaring dat het zich niet in een toestand van onverenigbaarheid bevindt zoals bepaald in artikel 32 van het bijzonder decreet. (KRR 7).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1009549&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00448wwcf",
+ "proof_ids": []
+}

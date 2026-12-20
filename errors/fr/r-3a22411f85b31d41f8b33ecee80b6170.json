@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3a22411f85b31d41f8b33ecee80b6170",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/38481_PLU_20230717",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sérézin-de-la-Tour",
+ "provision": "acts/reglement/2023/38481_PLU_20230717#doc:5/chap:i~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38481/239cfc11263be05f6e03123d94ded291/38481_reglement_20230717.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6njs9d",
+ "proof_ids": []
+}

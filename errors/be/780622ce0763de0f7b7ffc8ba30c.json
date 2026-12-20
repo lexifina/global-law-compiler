@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "780622ce0763de0f7b7ffc8ba30c",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2023/2023043862",
+ "act_title": "Ministerieel besluit van 13 juli 2023 over de oproep 2023/2 voor de thema’s digitalisering, internationalisering, duurzaam en circulair ondernemen en innovatie",
+ "provision": "arrete/autorite-flamande/2023/2023043862#art:5",
+ "quoted_words": "Het budget voor innovatie bedraagt 1.125.000 euro een miljoen honderdvijfentwintigduizend euro).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1038623&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0049wwzc1",
+ "proof_ids": []
+}

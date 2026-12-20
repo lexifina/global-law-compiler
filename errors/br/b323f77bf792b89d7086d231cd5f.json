@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b323f77bf792b89d7086d231cd5f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/anatel/atos/2021/ato-anatel-10003-de-2021",
+ "act_title": "Ato nº 10003, de 16 de novembro de 2021",
+ "provision": "reguladores/anatel/atos/2021/ato-anatel-10003-de-2021#ann",
+ "quoted_words": "\"4.4. O Telefone Móvel Celular que possuir hardware com capacidade de recepção de sinais do serviço de radiodifusão sonora em frequência modulada (FM) deverá que ter comprovada a habilitação desta funcionalidade, por meio de de declaração apresentada no processo de avaliação da conformidade.\"",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009n2se2a",
+ "proof_ids": []
+}

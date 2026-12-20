@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c19cf0129a8ed72db5510494e551",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/gefahrgutg",
+ "act_title": "Gesetz über die Beförderung gefährlicher Güter",
+ "provision": "bund/gesetze/gefahrgutg#par:6",
+ "quoted_words": "2. Fahrzeugen, die nach Artikel 1 Abs. 2 Buchstabe a der Richtlinie 94/55/EG in den Geltungsbereich des Gesetzes einbezogen werden,",
+ "reason": "cites Richtlinie 94/55/EG, which is repealed since 2009-06-29 (replaced by CELEX 32008L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ew92yad",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de67580f2667bea07d096137df37",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2002/625-fisheries",
+ "act_title": "Fisheries Act, 2002 (Act 625)",
+ "provision": "acts/2002/625-fisheries#sec:102",
+ "quoted_words": "commits an offence and is liable on summary conviction to a fine of not less than 50 penalty units nor more than 500 penalty units in respect of an artisanal fishing vessel and not less than $1,000 nor more than ¢2 million in respect of any other fishing vessel.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2002-01-16",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1832",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtxy9e8",
+ "proof_ids": []
+}

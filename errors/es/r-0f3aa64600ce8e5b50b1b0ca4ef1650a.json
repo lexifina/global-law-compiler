@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0f3aa64600ce8e5b50b1b0ca4ef1650a",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-12705",
+ "act_title": "Real Decreto 931/2010, de 23 de julio, por el que se regula el procedimiento de certificación de proveedores civiles de servicios de navegación aérea y su control normativo.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-12705#anv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-12705",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrnfc56",
+ "proof_ids": []
+}

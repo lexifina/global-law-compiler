@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09f2b6ba585cad28751b5927b6ea",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wphg",
+ "act_title": "Gesetz über den Wertpapierhandel",
+ "provision": "bund/gesetze/wphg#par:36",
+ "quoted_words": "2. sie eine Zulassung nach der Richtlinie 2004/39/EG hat,",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez7t3fc",
+ "proof_ids": []
+}

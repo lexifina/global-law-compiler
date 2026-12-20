@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc5bd0a0e7da57a78d175c81243b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17174",
+ "act_title": "Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17174#art:5",
+ "quoted_words": "En aplicación del artículo 56.3.b) del Reglamento (CE) n.º 607/2009 de la Comisión, de 14 de julio de 2009, el término elaborador se considera equivalente al término productor establecido en el 56.1.c) del citado reglamento.",
+ "reason": "cites Reglamento (CE) n.º 607/2009, which is repealed since 2019-01-13 (replaced by CELEX 32019R0033)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs1tvc2",
+ "proof_ids": []
+}

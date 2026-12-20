@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "171b4be7aaa5789207cead0b98e2",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1994/94-059-portant-organisation-du-ministere-de-l-education",
+ "act_title": "Décret n° 94-059 du 3 mars 1994",
+ "provision": "decrets/1994/94-059-portant-organisation-du-ministere-de-l-education#art:32",
+ "quoted_words": "mation, de gestion et de contrôle de tous les services du Département de 1 ‘Ed u c a t i on dénommée Délégation Préfectorale de l’Education Nationale (DPEN et dirigée par un haut cadre de l’Education portant le titre de Délégué Préfectoral.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-94-059-1994-03-30-pr-men/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02287rga7",
+ "proof_ids": []
+}

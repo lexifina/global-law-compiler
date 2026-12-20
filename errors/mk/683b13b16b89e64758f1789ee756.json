@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "683b13b16b89e64758f1789ee756",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2016/sv030-40544",
+ "act_title": "Закон за изменување и дополнување на Законот за студентскиот стандард",
+ "provision": "zakon/2016/sv030-40544#art:10",
+ "quoted_words": "(8) Овластеното службено лице од надлежниот јавен орган од кој е побарана документацијата од од ставот (4) алинеи 26, 27, 28 и 29 на овој член е должно да ја достави бараната документација во рок од три дена од денот на приемот на барањето.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=40544",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k29anda",
+ "proof_ids": []
+}

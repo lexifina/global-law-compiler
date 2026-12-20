@@ -1,0 +1,30 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Release manifest",
+ "description": "What one release of the five identity stores is: the rules it was made under, the stores as bytes, and the release before it. Checked by compiler/ids/manifest.py and not here: each snapshot is the SHA-256 of that store's bytes; each count is the number of rows read from it; registry_head is the hash of the last registry row; manifest_id is the hash of the seventeen other fields; the registry of the release before is the beginning of this one.",
+ "type": "object", "additionalProperties": false,
+ "required": ["contract_version", "resolver_version", "hash_encoding", "unicode_version", "generation", "previous",
+  "registry_snapshot", "registry_rows", "registry_head", "alias_snapshot", "alias_rows",
+  "occurrence_snapshot", "occurrence_rows", "lineage_snapshot", "lineage_rows",
+  "tombstone_snapshot", "tombstone_rows", "manifest_id"],
+ "properties": {
+  "contract_version": {"const": "identity/1"},
+  "resolver_version": {"type": "string", "pattern": "^resolver/[1-9][0-9]{0,8}$"},
+  "hash_encoding": {"const": "glc-hash/1"},
+  "unicode_version": {"const": "15.0.0"},
+  "generation": {"$ref": "defs.schema.json#/$defs/generation"},
+  "previous": {"description": "The newest release published before this one; null for the first.", "oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/manifest_key"}]},
+  "registry_snapshot": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "registry_rows": {"type": "integer", "minimum": 0},
+  "registry_head": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "alias_snapshot": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "alias_rows": {"type": "integer", "minimum": 0},
+  "occurrence_snapshot": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "occurrence_rows": {"type": "integer", "minimum": 0},
+  "lineage_snapshot": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "lineage_rows": {"type": "integer", "minimum": 0},
+  "tombstone_snapshot": {"$ref": "defs.schema.json#/$defs/sha256"},
+  "tombstone_rows": {"type": "integer", "minimum": 0},
+  "manifest_id": {"$ref": "defs.schema.json#/$defs/manifest_key"}
+ }
+}

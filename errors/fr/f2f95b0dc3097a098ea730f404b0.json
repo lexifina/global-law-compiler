@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f2f95b0dc3097a098ea730f404b0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/02/arrete-2009-02-10-301528",
+ "act_title": "Arrêté du 10 février 2009 portant convocation de la commission permanente pour l'emploi et la formation professionnelle",
+ "provision": "2009/02/arrete-2009-02-10-301528#text",
+ "quoted_words": "Par arrêté du ministre des affaires étrangères et européennes en date du 10 février 2009, la commission permanente pour l'emploi et la formation professionnelle des Français à l'étranger est convoquée le lundi 10 mars 2009.",
+ "reason": "'lundi 10 mars 2009': 2009-03-10 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k5bmbff",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_0b3855f01994f945",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

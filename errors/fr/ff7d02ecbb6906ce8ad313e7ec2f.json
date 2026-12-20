@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ff7d02ecbb6906ce8ad313e7ec2f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1997/01/arrete-1996-12-20-197906",
+ "act_title": "Arrêté du 20 décembre 1996 portant ouverture d'un examen professionnel permettant l'intégration dans le cadre d'emplois des contrôleurs territoriaux de travaux",
+ "provision": "1997/01/arrete-1996-12-20-197906#text",
+ "quoted_words": "Le retrait des dossiers de candidature est fixé entre le lundi 17 février 1997 et le mercredi 21 mars 1997, dernier délai.",
+ "reason": "'mercredi 21 mars 1997': 1997-03-21 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtd2ebc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_3970d3d57494a7b6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

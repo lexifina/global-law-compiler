@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d162278d465e0d7ae6482c5c6d1",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2014/591",
+ "act_title": "Rozporządzenie Ministra Środowiska z dnia 8 maja 2014 r. w sprawie szczegółowych wymagań, jakim powinien odpowiadać plan zagospodarowania podziemnego składowiska dwutlenku węgla",
+ "provision": "acts/DU/2014/591#par:4",
+ "quoted_words": "gazów cieplarnianych określonymi w rozporządzeniu Komisji (UE) nr 601/2012 z dnia 21 czerwca 2012 r. w sprawie moni-",
+ "reason": "cites rozporządzeniu Komisji (UE) nr 601/2012, which is repealed since 2020-12-31 (replaced by CELEX 32018R2066)",
+ "official_url": "https://eli.gov.pl/eli/DU/2014/591/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xsdk825",
+ "proof_ids": []
+}

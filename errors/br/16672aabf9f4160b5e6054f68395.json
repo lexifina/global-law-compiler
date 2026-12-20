@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16672aabf9f4160b5e6054f68395",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto-lei/1945/03/decreto-lei-7404-de-1945",
+ "act_title": "Decreto-Lei nº 7.404, de 22/03/1945",
+ "provision": "decreto-lei/1945/03/decreto-lei-7404-de-1945#art:124",
+ "quoted_words": "As mercadorias , estampilhadas, rótulos, \"notas fiscais\" ou ou faturas e guias em contravenção às disposições desta lei, bem como embarcações veículos que não pertençam a emprêsas transportadoras, os aparelhos, máquinas, vidros, cápsulas, fôlhas e tudo quanto se tornar necessário a comprovar as infr",
+ "reason": "'ou ou': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009rrqw54",
+ "proof_ids": []
+}

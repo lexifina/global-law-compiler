@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "44909ef0542790f58f37ff59ccb5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/08/arrete-2022-07-28-160794",
+ "act_title": "Arrêté du 28 juillet 2022 portant ouverture d'un examen professionnel d'accès au grade d'éducateur territorial de jeunes enfants de classe exceptionnelle organisé par le centre interdépartemental de gestion de la grande couronne de la région Ile-de-France (session 2023)",
+ "provision": "2022/08/arrete-2022-07-28-160794#text",
+ "quoted_words": "VIII. - L'épreuve orale d'admission se déroulera à partir du lundi 17 avril 2022 dans les locaux de Centrex, le Descartes 2, 2, rue de la Butte-Verte, Noisy-le-Grand (93).",
+ "reason": "'lundi 17 avril 2022': 2022-04-17 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdcyp65",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_1881e2c321c59031",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40e269cc06f736cf74c3c7ab40a0",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2003/2221",
+ "act_title": "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw oraz rynku chmielu",
+ "provision": "ustawa/2003/2221#art:23",
+ "quoted_words": "- b) art. 9 ust. 2 i 4 rozporządzenia Komisji (WE) nr 1295/2008 z dnia 18 grudnia 2008 r. w sprawie przywozu chmielu z państw trzecich (Dz. Urz. UE L 340 z 19.12.2008, str. 45, z późn. zm.).",
+ "reason": "cites rozporządzenia Komisji (WE) nr 1295/2008, which is repealed since 2023-12-27 (replaced by CELEX 32023R2835)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2003/2221",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkas520",
+ "proof_ids": []
+}

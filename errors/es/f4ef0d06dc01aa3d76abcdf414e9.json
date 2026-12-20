@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f4ef0d06dc01aa3d76abcdf414e9",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2014/BOE-A-2014-4158",
+ "act_title": "Orden DEF/600/2014, de 9 de abril, por la que se establecen las normas para el registro, identificación y control sanitario de los perros pertenecientes al Ministerio de Defensa.",
+ "provision": "estatal/orden/2014/BOE-A-2014-4158#art:4",
+ "quoted_words": "1. El pasaporte de la Unión Europea para animales de compañía, en lo sucesivo pasaporte, cuyo modelo fue establecido mediante la Decisión 2003/803/CE de la Comisión, de 26 de noviembre de 2003, por la que se establece un modelo de pasaporte para los desplazamientos intracomunitarios de perros, gatos",
+ "reason": "cites Decisión 2003/803/CE, which is repealed since 2014-12-28 (replaced by CELEX 32013R0577)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-4158",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsrqd37",
+ "proof_ids": []
+}

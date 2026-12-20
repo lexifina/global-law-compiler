@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f0d5982176be59787d6215e3fa125492",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/ley/2022/scjn-161609",
+ "act_title": "LEY PARA LA ADMINISTRACION Y DESTINO DE BIENES ASEGURADOS, ABANDONADOS, DECOMISADOS Y EXTINCION DE DOMINIO DEL ESTADO DE HIDALGO",
+ "provision": "acts/ley/2022/scjn-161609#pre",
+ "quoted_words": "miércoles 21 de enero de 2022",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=161609&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kwn8zf8",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_9ef1affe1c53dc93",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

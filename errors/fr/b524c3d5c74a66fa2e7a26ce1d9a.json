@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b524c3d5c74a66fa2e7a26ce1d9a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-12-21-871094",
+ "act_title": "Arrêté du 21 décembre 2007 définissant les modalités de formation et de délivrance du certificat d'aptitude à manipuler les appareils de radiologie industrielle (CAMARI)",
+ "provision": "textes/arrete/2007/arrete-2007-12-21-871094#art:11",
+ "quoted_words": "La personne titulaire, dans le domaine de la radiologie industrielle, d'une « attestation de compétence », telle que définie par la directive 92/51/CEE du Conseil du 18 juin 1992 relative à un deuxième système général de reconnaissance des formations professionnelles, délivrée par l'autorité compéte",
+ "reason": "cites directive 92/51/CEE, which is repealed since 2007-10-19 (replaced by CELEX 32005L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mv27p69",
+ "proof_ids": []
+}

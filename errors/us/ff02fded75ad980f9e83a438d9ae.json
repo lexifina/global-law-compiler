@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff02fded75ad980f9e83a438d9ae",
+ "country": "us",
+ "kind": "Past expiry",
+ "act": "code/uncodified/act/1978/pennsylvania-crime-commission",
+ "act_title": "PENNSYLVANIA CRIME COMMISSION ACT (Act of Oct. 4, 1978, P.L. 876, No. 169)",
+ "provision": "code/uncodified/act/1978/pennsylvania-crime-commission#sec:4",
+ "quoted_words": "(b) This section shall expire June 30, 1994.",
+ "reason": "limited to 1994-06-30 by its own words; that date has passed and the text is still printed as in force",
+ "official_url": "https://www.palegis.us/statutes/unconsolidated/law-information?sessYr=1978&sessInd=0&actNum=0169.&plPageNum=0876",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026pfkwf2",
+ "proof_ids": []
+}

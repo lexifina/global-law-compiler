@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ad96f09dab2914df5e122263d8c3",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2007/mog-2021",
+ "act_title": "",
+ "provision": "bundesgesetze/2007/mog-2021#par:6b",
+ "quoted_words": "und in Abs. 1 angeführten Stellen tätig sind, haben im Rahmen ihrer Tätigkeit die Entstehung von Interessenkonflikten im Sinne des Art. 61 Abs. 2 der Verordnung (EU, Euratom) 2018/1046 über die Haushaltsordnung für den Gesamthaushaltsplan der Union, zur Änderung der Verordnungen (EU) Nr. 1296/2013,",
+ "reason": "cites Verordnung (EU, Euratom) 2018/1046, which is repealed since 2024-09-29 (replaced by CELEX 32024R2509)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gd3y05",
+ "proof_ids": []
+}

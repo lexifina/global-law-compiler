@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "befdfdf44a4b6038cfd09a6d1bd2",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1844/decreto-352-de-1844",
+ "act_title": "Decreto nº 352, de 20/04/1844",
+ "provision": "decreto/1844/decreto-352-de-1844#pre",
+ "quoted_words": "Art. 8º O pagamento dos prets terá lugar de dez em em dez dias, e o que corresponder ao ultimo prazo do mez se não effectuará, sem que preceda a competente revista de mostra, para se verificar a legalidade da despeza. Esta revista será feita pelo Official da Pagadoria; e naquellas, onde os não houve",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009sf3gbb",
+ "proof_ids": []
+}

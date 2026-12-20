@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0e1b5afd59735a24a0ce044ba98",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2026/sv146-74170",
+ "act_title": "Закон за користење на енергијата од обновливи извори",
+ "provision": "zakon/2026/sv146-74170#art:64",
+ "quoted_words": "1. во пресметката може да ја вклучи отпадна топлина од греење и ладење најмногу до 40% од од вкупната цел за годишно зголемување на годишниот просек;",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=74170",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k3xyx12",
+ "proof_ids": []
+}

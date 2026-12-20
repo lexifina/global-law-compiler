@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78ac9801775db99434761f3e836b",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/963",
+ "act_title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "provision": "ustawa/2004/963#art:39a",
+ "quoted_words": "- 1) nie poddaje ich czynnościom, o których mowa w art. 17a ust. 2 rozporządzenia Komisji (WE) nr 245/2001 z dnia 5 lutego 2001 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1673/2000 w sprawie wspólnej organizacji rynków lnu i konopi uprawianych na włókno (Dz. Urz. WE",
+ "reason": "cites rozporządzenia Komisji (WE) nr 245/2001, which is repealed since 2008-06-26 (replaced by CELEX 32008R0507)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbx9c6",
+ "proof_ids": []
+}

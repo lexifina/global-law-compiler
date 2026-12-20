@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ceb5fac164abaae08017849e6c2b",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2012/arrete-2012-10-09-504822",
+ "act_title": "Arrêté du 9 octobre 2012 relatif aux conditions de mise sur le marché et d'emploi des réacteurs équipés de lampes à rayonnements ultraviolets utilisés pour le traitement d'eau destinée à la consommation humaine pris en application de l'article R. 1321-50 (I et II) du code de la santé publique",
+ "provision": "textes/arrete/2012/arrete-2012-10-09-504822#art:12",
+ "quoted_words": "― la ou les références du ou des radiomètres) mis en œuvre ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4haa88",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "88217443dca0974843113a3cbad2",
+ "country": "jo",
+ "kind": "Punctuation",
+ "act": "القوانين/2023/3-قانون-الموازنة-العامة-للسنة-المالية-2023",
+ "act_title": "قانون الموازنة العامة للسنة المالية 2023",
+ "provision": "القوانين/2023/3-قانون-الموازنة-العامة-للسنة-المالية-2023#art:7",
+ "quoted_words": "ج- رئيسي مجلسي الأعيان والنواب إذا تعلق الأمــر بالبرنامج (0201 - الإدارة والخدمات المشتة",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.lob.gov.jo/?v=2&lang=ar#!/LegislationDetails?LegislationID=3383&LegislationType=2&isMod=false",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01cyenq71",
+ "proof_ids": []
+}

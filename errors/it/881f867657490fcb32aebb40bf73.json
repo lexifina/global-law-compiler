@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "881f867657490fcb32aebb40bf73",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/decreto-del-presidente-della-provincia/2003/29",
+ "act_title": "Regolamento di attuazione dell'Art. 11 della legge provinciale 27 agosto 1999, n. 3, concernente la realizzazione di investimenti pubblici mediante il sistema della finanza di progetto.",
+ "provision": "acts/decreto-del-presidente-della-provincia/2003/29#art:1",
+ "quoted_words": "trumenti di programmazione della provincia, ovvero degli enti rientranti nell'ambito di applicazione della legge provinciale 10 settembre 1993, n. 26 (norme in materia di lavori pubblici di interesse provinciale e per la trasparenza negli appalti, purche' assistiti da concorsi finanziari della provi",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/05/29/004R0171/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0j3sa7",
+ "proof_ids": []
+}

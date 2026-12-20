@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:29c04ccd32fcb3495983291167a9a21f",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2018/F2018L00267",
+ "act_title": "Proceeds of Crime Repeal Regulations 2018",
+ "provision": "acts/regulation/2018/F2018L00267#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2018L00267',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035ngm23",
+ "proof_ids": []
+}

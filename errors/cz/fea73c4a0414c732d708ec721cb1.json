@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fea73c4a0414c732d708ec721cb1",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2004/190",
+ "act_title": "Zákon o dluhopisech",
+ "provision": "sb/2004/190#par:28a",
+ "quoted_words": "výšené o naběhlý a nevyplacený výnos a deriváty v krytém bloku se vyjadřují v jejich reálné hodnotě podle mezinárodních účetních standardů upravených nařízením Komise (ES) č. 1126/2008 ze dne 3. listopadu 2008, kterým se přijímají některé mezinárodní účetní standardy v souladu s nařízením Evropského",
+ "reason": "cites nařízením Komise (ES) č. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2004/190",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dwwgec7",
+ "proof_ids": []
+}

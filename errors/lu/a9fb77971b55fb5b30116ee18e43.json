@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9fb77971b55fb5b30116ee18e43",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2011/04/08/n2",
+ "act_title": "",
+ "provision": "loi/2011/04/08/n2#art:l-212-12",
+ "quoted_words": "- e) les services financiers au sens de l’article 2, lettre b), de la directive 2002/65/CE du Parlement européen et du Conseil du 23 septembre 2002 concernant la commercialisation à distance de services financiers auprès des consommateurs, et modifiant les directives 90/619/CEE du Conseil, 97/7/CE e",
+ "reason": "cites directive 2002/65/CE, which is repealed since 2026-06-18 (replaced by CELEX 32023L2673)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j10qq88",
+ "proof_ids": []
+}

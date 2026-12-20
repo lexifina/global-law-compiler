@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "46db469dbf986d8cad1677972bf1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1400",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese conciarie.",
+ "provision": "normativa/dpr/1960/1400#ccnl:12/marzo:1959/part:i/art:18",
+ "quoted_words": "ccezioni della legge sul riposo domenicale e settimanale, lo spostamento del giorno destinato al riposo settimanale dovra' essere preavvertito non piu) tardi del 4° giorno antecedente a quello predeterminato per il riposo stesso; nel caso contrario il lavoro prestato in tale giorno dara' luogo al tr",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6t7na7",
+ "proof_ids": []
+}

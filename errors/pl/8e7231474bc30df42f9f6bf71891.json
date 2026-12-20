@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e7231474bc30df42f9f6bf71891",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/MP/1991/160",
+ "act_title": "Uchwała Państwowej Komisji Wyborczej z dnia 11 lipca 1991 r. w sprawie ustalenia regulaminów okręgowych, wojewódzkich i obwodowych komisji wyborczych.",
+ "provision": "acts/MP/1991/160#par:19",
+ "quoted_words": "w składzie Komisji, powiadamia się o tym niezwłocznie             cego Komisji lub jego zastępcy przekazuje się się do publicz-",
+ "reason": "'się się': the word is printed twice",
+ "official_url": "https://eli.gov.pl/eli/MP/1991/160/ogl",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01xy24d04",
+ "proof_ids": []
+}

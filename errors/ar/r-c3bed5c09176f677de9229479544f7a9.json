@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c3bed5c09176f677de9229479544f7a9",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2025/decreto-2025-170",
+ "act_title": "Decreto 170/2025 (Boletín Oficial 1017)",
+ "provision": "acts/decretos/2025/decreto-2025-170#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_1017.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05fzt3k84",
+ "proof_ids": []
+}

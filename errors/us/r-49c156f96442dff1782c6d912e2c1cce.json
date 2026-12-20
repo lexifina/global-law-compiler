@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:49c156f96442dff1782c6d912e2c1cce",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/orc-chapter-2729",
+ "act_title": "Ohio Revised Code, Title 27: Courts-General Provisions-Special Remedies, Chapter 2729: Lost And Destroyed Records",
+ "provision": "code/orc-chapter-2729#sec:2729-9",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://codes.ohio.gov/ohio-revised-code/chapter-2729",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026fhxz73",
+ "proof_ids": []
+}

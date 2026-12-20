@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4489c466b61297abc3111df49bf4",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley/2016/5169",
+ "act_title": "Ley 5.169: Modifica la ley G nº 3112 del Ejercicio de la Profesión de Musicoterapia.",
+ "provision": "ley/2016/5169#art:1~2",
+ "quoted_words": "Artículo 1º.- El ejercicio de la profesión de musicoterapia se rige por la ley G nº 3338 ejercicio de de las profesiones de salud y actividades de apoyo, los contenidos de la presente y las disposiciones reglamentarias que al efecto se dicten.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://web.legisrn.gov.ar/legislativa/legislacion/ver?id=9612",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:001pcf905",
+ "proof_ids": []
+}

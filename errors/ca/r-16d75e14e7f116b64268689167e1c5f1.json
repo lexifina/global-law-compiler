@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:16d75e14e7f116b64268689167e1c5f1",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2014/nwt-reg-013-2014-ff7ed129",
+ "act_title": "Coal Regulations",
+ "provision": "acts/regulation/2014/nwt-reg-013-2014-ff7ed129#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aep8fe3",
+ "proof_ids": []
+}

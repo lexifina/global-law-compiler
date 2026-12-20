@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a881919334156260d59e02f1a947",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1993/37",
+ "act_title": "Legge 11 agosto 1991, n. 266. Legge quadro sul volontariato.",
+ "provision": "acts/legge-regionale/1993/37#art:6",
+ "quoted_words": "uno rimane presso presso l'Organizzazione;",
+ "reason": "'presso presso': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1994/02/12/093R0736/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpqfq4f",
+ "proof_ids": []
+}

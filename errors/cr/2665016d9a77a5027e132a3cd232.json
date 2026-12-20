@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2665016d9a77a5027e132a3cd232",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1890/43",
+ "act_title": "Aprueba decreto de la Comisión Permanente en el que se establecen procedimientos especiales para la medición de terrenos baldíos que al señor don Minor C. Keith le concede el contrato Soto-Keith",
+ "provision": "leyes/1890/43#art:1",
+ "quoted_words": "El Ejecutivo dará esta autorización en vista del buen resultado del examen práctico que se rinda á presencia de de dos agrimensores ó ingenieros nombrados al efecto por el Ejecutivo",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=2756&param2=2923&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d7xkk26",
+ "proof_ids": []
+}

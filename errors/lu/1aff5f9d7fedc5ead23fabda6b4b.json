@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1aff5f9d7fedc5ead23fabda6b4b",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rmin/2006/2006-11-08-n1",
+ "act_title": "Règlement ministériel du 8 novembre 2006 concernant la réglementation temporaire de la circulation sur la route N8 entre Saeul et Brouch et au CR112 entre Tuntange et Brouch.",
+ "provision": "acts/rmin/2006/2006-11-08-n1#art:1",
+ "quoted_words": "l'accès à la route N8 entre Saeul et Brouch P.K. 10,295 ― 12,929 est interdit aux conducteurs de véhicules et d'animaux du lundi 20 novembre 2006 au mercredi 23 novembre 2006 entre 8.00 et 17.00 heures, à l'exception des riverains et de leurs fournisseurs et des autobus scolaires.\n\nCette prescripti",
+ "reason": "'mercredi 23 novembre 2006': 2006-11-23 is not a mercredi",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/2006/11/08/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzjyq9d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d48753635175c69f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

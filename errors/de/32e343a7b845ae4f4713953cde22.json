@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "32e343a7b845ae4f4713953cde22",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/081160019019/ortsrecht/satzung-ueber-die-beschraenkte-verwendung-luftverunreinigender-brennstoffe-gemaess-9-absatz-1-nr-23-baugesetzb",
+ "act_title": "Satzung über die beschränkte Verwendung luftverunreinigender Brennstoffe gemäß § 9 Absatz 1 Nr. 23 Baugesetzbuch Bekanntgemacht in der Esslinger Zeitung",
+ "provision": "kommunen/081160019019/ortsrecht/satzung-ueber-die-beschraenkte-verwendung-luftverunreinigender-brennstoffe-gemaess-9-absatz-1-nr-23-baugesetzb#par:3",
+ "quoted_words": "Es gilt ein CO-Grenzwert von 0,2 Vol % (bezogen auf 13 % O2-Gehalt.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00ewjxpeb",
+ "proof_ids": []
+}

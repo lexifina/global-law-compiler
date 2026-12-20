@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2556db81d814e572b795ea05652f2d21",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2015/60649_PLU_20150319",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Troussures",
+ "provision": "acts/reglement/2015/60649_PLU_20150319#title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60649/1e36c577ac90515b861ab3623180a843/60649_reglement_20150319.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6qns97",
+ "proof_ids": []
+}

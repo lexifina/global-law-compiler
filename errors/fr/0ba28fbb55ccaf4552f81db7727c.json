@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ba28fbb55ccaf4552f81db7727c",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2019/07/arrete-2019-07-05-757892",
+ "act_title": "Arrêté du 5 juillet 2019 portant agrément d'un organisme pour effectuer les vérifications techniques règlementaires dans les établissements recevant du public",
+ "provision": "2019/07/arrete-2019-07-05-757892#art:1",
+ "quoted_words": "- 15.1.3 : vérifications techniques en phase conception/construction de la conformité des ouvrages, installations et équipements (à l'exclusion des installations électriques et d'éclairage de sécurité visées au 1.1.3.a.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7fz6aa",
+ "proof_ids": []
+}

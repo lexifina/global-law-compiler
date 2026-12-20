@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5158f4449c9b61e48a86837b7f90",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/zlinsky/obec-vlcnov/2025/1",
+ "act_title": "o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/zlinsky/obec-vlcnov/2025/1#art:8",
+ "quoted_words": "Stavebním odpadem odpadem se rozumí odpad vznikající při stavebních činnostech nepodnikajících fyzických osob. Stavební odpad není odpadem komunálním.",
+ "reason": "'odpadem odpadem': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP3XEHLSMDGOMCW",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e2w6za9",
+ "proof_ids": []
+}

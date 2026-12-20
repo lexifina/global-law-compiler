@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8bf275991260ead0f801e55d081c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-7655",
+ "act_title": "Real Decreto 836/2012, de 25 de mayo, por el que se establecen las características técnicas, el equipamiento sanitario y la dotación de personal de los vehículos de transporte sanitario por carretera.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-7655#art:3",
+ "quoted_words": "teriores, los vehículos de transporte sanitario deberán cumplir con las exigencias en materia de homologación de vehículos establecidas conforme a la Directiva 2007/46/CE del Parlamento Europeo y del Consejo, de 5 de septiembre de 2007, por la que se crea un marco para la homologación de los vehícul",
+ "reason": "cites Directiva 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-7655",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsbb935",
+ "proof_ids": []
+}

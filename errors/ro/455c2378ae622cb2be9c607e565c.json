@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "455c2378ae622cb2be9c607e565c",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "local/bucuresti/sector-6/2022/96",
+ "act_title": "Hotărârea Consiliului Local al Sectorului 6 nr. 96/2022 pentru aprobarea Regulamentului privind normele de gospodărire locală din Sectorul 6 al Municipiului București",
+ "provision": "local/bucuresti/sector-6/2022/96#ann:1/text",
+ "quoted_words": "ART. 22. Prevederile referitoare la contravenții se completează cu dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, cu modificările și completările completările ulterioare.",
+ "reason": "'completările completările': the word is printed twice",
+ "official_url": "https://www.primarie6.ro/primarie_sector6/hotarare-pentru-aprobarea-regulamentului-privind-normele-de-gospodarire-locala-din-sectorul-6-al-municipiului-bucuresti",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ro",
+ "provision_key": "p:020hv7fe7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3bc240f58edd6d11034010bd7068",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:8",
+ "quoted_words": "(a) investment business firms for the purpose of Council Directive 93/22/EEC of 10 May 1993(1), and",
+ "reason": "cites Directive 93/22/EEC, which is repealed since 2007-10-31 (replaced by CELEX 31997L0009, 32004L0039)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcn12a",
+ "proof_ids": []
+}

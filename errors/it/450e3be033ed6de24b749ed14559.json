@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "450e3be033ed6de24b749ed14559",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "acts/legge-regionale/2000/1",
+ "act_title": "Norme per la tutela e la valorizzazione del bergamotto.",
+ "provision": "acts/legge-regionale/2000/1#art:4",
+ "quoted_words": "3. L'omissione dell'obbligo enunciato al precedente comma, oltre che soggetto alle sanzioni previste dall'art. 18 della legge 29 febbraio 1973, n. 835, costituira', di per se', motivo di esclusione dalle incentivazioni previste dalla vigente normativa regionale, nazionale e comunitaria.",
+ "reason": "'29 febbraio 1973': no such date",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/07/01/000R0246/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqzjja7",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_3e5c91fb50c77b34",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

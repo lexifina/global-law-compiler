@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7875ea7693680d677ee2c7f241d8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-10-632490",
+ "act_title": "Arrêté du 10 décembre 2015 autorisant au titre de l'année 2016 l'ouverture et fixant la date des épreuves écrites du concours pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2015/12/arrete-2015-12-10-632490#text",
+ "quoted_words": "La date de clôture des inscriptions est fixée au lundi 22 janvier 2016, terme de rigueur.",
+ "reason": "'lundi 22 janvier 2016': 2016-01-22 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpgdcb6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4904874279b3c07f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

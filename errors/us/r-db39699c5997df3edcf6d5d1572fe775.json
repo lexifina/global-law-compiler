@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:db39699c5997df3edcf6d5d1572fe775",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "local/new-york-city/admin-code-title-t22",
+ "act_title": "New York City Administrative Code, t22 (historical 2017 snapshot)",
+ "provision": "local/new-york-city/admin-code-title-t22#sec:22-258",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://github.com/devinbalkind/nycadmincode/commit/f8d836de12690fa60b1789c0d0a0ea30df25992b",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026b9pa64",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cf30281b1da2622b4df4887fcc7d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/10/arrete-2017-10-14-285762",
+ "act_title": "Arrêté du 14 octobre 2017 autorisant au titre de l'année 2017 l'ouverture du concours externe, du concours interne et du troisième concours pour le recrutement des directeurs des services de la protection judiciaire de la jeunesse",
+ "provision": "2016/10/arrete-2017-10-14-285762#text",
+ "quoted_words": "aux représentants de l'administration au moment de l'épreuve écrite ou envoyé par voie postale en recommandé avec accusé de réception au plus tard le mercredi 23 mars 2017, à minuit (le cachet de la poste faisant foi) à la direction interrégionale d'inscription ou, le cas échéant, à la direction ter",
+ "reason": "'mercredi 23 mars 2017': 2017-03-23 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m3vjh6c",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_a972c9185a21898d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

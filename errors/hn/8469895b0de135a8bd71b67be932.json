@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8469895b0de135a8bd71b67be932",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2008/07",
+ "act_title": "Reglamento para el Manejo de los Desechos Peligrosos Generados en los Establecimientos de Salud",
+ "provision": "acts/acuerdo/2008/07#art:100",
+ "quoted_words": "dispuesto en un plazo no mayor de de 365 días calendario.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://amhon.hn/documentos/leyes/Compendio_Leyes_Ambientales.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00rc7ctf8",
+ "proof_ids": []
+}

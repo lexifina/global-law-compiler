@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "070e107484091d491155fe62493c",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "uredba/2026/391525",
+ "act_title": "Uredba o uspostavljanju smjernica za rad sistema u havarijskom i stanju oporavka sistema",
+ "provision": "uredba/2026/391525#art:6",
+ "quoted_words": "(2) OPS-ovi, u svakoj regiji za proračun kapaciteta, dogovaraju prag iznad kojeg se uticaj djelovanja jednog ili više OPS-ova u havrijskim stanjima, stanju raspada sistema i oporavka sistema smatra značajnim za ostale OPS-ove unutar regije za proračun kapaciteta.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.sluzbenilist.me/propisi/391525",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01jrqjy03",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_fcc68a0d87dc68e8",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

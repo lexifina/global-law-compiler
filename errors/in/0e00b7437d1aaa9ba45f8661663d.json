@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0e00b7437d1aaa9ba45f8661663d",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "union-territories/lakshadweep/gazette/2021/03/03/lakshadweep-2021030317",
+ "act_title": "kind: \"gazette-notification\"",
+ "provision": "union-territories/lakshadweep/gazette/2021/03/03/lakshadweep-2021030317#pre",
+ "quoted_words": "VOL. LVI. No. 27 TUESDAY, 1st OCTOBER, 2020 / 9th ASVINA, 1942 (SAKA)",
+ "reason": "'TUESDAY, 1st OCTOBER, 2020': 2020-10-01 is not a TUESDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:011t19550",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_a7b38db856161ff0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

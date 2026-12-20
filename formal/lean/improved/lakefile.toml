@@ -1,0 +1,8 @@
+name = "proofimproved"
+version = "0.1.0"
+defaultTargets = ["ProofImproved"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofImproved"
+roots = ["Bounds", "Calendar", "Cells", "CertificateTheorems", "Certificates", "Civil", "ClaimTheorems", "Delivery", "DispatchTheorems", "Facts", "FactsTheorems", "GeneralTheorems", "Library", "Main", "Numbering", "Packets", "Page", "PrintTests", "Reply", "Sequence", "Week"]

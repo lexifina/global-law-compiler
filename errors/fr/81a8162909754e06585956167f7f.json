@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "81a8162909754e06585956167f7f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/02/arrete-2015-12-08-000205",
+ "act_title": "Arrêté du 8 décembre 2015 portant ouverture pour les collectivités territoriales et établissements publics territoriaux des Côtes-d'Armor, Finistère, d'Ille-et-Vilaine et du Morbihan de l'examen professionnel de rédacteur principal de 1re classe (avancement de grade), catégorie B, du centre de gestion des Côtes-d'Armor",
+ "provision": "2016/02/arrete-2015-12-08-000205#text",
+ "quoted_words": "- épreuve écrite d'admissibilité : le mercredi 29 septembre 2016 à Saint-Brieuc ;",
+ "reason": "'mercredi 29 septembre 2016': 2016-09-29 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9rzs4d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_933c40b9f9f845b4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

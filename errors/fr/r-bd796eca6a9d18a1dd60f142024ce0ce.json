@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bd796eca6a9d18a1dd60f142024ce0ce",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/54549_PLU_20260423",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Varangéville",
+ "provision": "acts/reglement/2026/54549_PLU_20260423#part:1~8",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_54549/9095e18fa3d43454f5725e1f40394115/54549_reglement_20260423.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6rjvca",
+ "proof_ids": []
+}

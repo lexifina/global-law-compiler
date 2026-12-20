@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb60db7f2f5e944f06324b88fba9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1993/decret-93-1177",
+ "act_title": "Décret n°93-1177 du 18 octobre 1993 pris pour l'application, s'agissant de plantes, semences et plants, du titre III de la loi n° 92-654 du 13 juillet 1992 relative au contrôle de l'utilisation et de la dissémination volontaire d'organismes génétiquement modifiés et modifiant la loi n° 76-663 du 19 juillet 1976 relative aux installations classées pour la protection de l'environnement",
+ "provision": "textes/decret/1993/decret-93-1177#art:1",
+ "quoted_words": "'agissant de plantes, semences et plants génétiquement modifiés, l'autorité administrative compétente mentionnée par le décret n° 2007-358 du 19 mars 2007 relatif à la dissémination volontaire à toute autre fin que la mise sur le marché de",
+ "reason": "cites textes/decret/2007/decret-2007-358, which is repealed since 2019-03-01",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nn08246",
+ "proof_ids": []
+}

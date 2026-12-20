@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5aebf2835d20111972018767efd4",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/2012/2012-01",
+ "act_title": "ZONING ORDINANCE OF LYON COUNTY, IOWA",
+ "provision": "acts/ordinance/2012/2012-01#sec:10.6",
+ "quoted_words": "right-of-way. In no case shall the sign be larger than two (3) square feet in surface area,",
+ "reason": "'two (3)': the words say 2, the figures 3",
+ "official_url": "https://lyoncounty.iowa.gov/files/zoning/zoning_ord_2012_43366.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025672cd0",
+ "proof_ids": []
+}

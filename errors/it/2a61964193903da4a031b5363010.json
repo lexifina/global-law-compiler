@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a61964193903da4a031b5363010",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1495",
+ "act_title": "Norme sul trattamento economico e normativo degli operai dipendenti dalle imprese delle province di Novara, Cuneo, Cremona e del comune di Voghera, che eseguono la lavorazione delle pietre naturali e sintetiche per orologeria, per tutte le altre applicazioni industriali e per bigiotteria.",
+ "provision": "normativa/dpr/1960/1495#contratto-interprovinciale:di/lavoro:4/marzo:1953/art:20",
+ "quoted_words": "Le festivita' infrasettimanali o nazionali cadenti nel corso (delle ferie danno luogo al relativo trattamento economico in quanto dovuto, senza prolungamento de periodo feriale.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cesy510",
+ "proof_ids": []
+}

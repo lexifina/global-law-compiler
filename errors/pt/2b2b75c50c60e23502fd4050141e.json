@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b2b75c50c60e23502fd4050141e",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/resolucao-assembleia-republica/2009/42",
+ "act_title": "Resolução da Assembleia da República n.º 42/2009",
+ "provision": "legislacao/resolucao-assembleia-republica/2009/42#ann:iii~6",
+ "quoted_words": "Na data de entrada em vigor do Acordo, os direitos de importação serão serão abolidos nos limites do contingente pautal. As importações que ultrapassem o contigente ficam sujeitas ao direito NMF.",
+ "reason": "'serão serão': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/42-2009-494574",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "218ebe1116804fa8bc6dafbf74e1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1974",
+ "act_title": "Istituzione di un Istituto professionale, di Stato per l'industria e l'artigianato in Biella (Vercelli).",
+ "provision": "normativa/dpr/1960/1974#art:16",
+ "quoted_words": "Quando ne sia riconosciuta la necessita' il Ministro per la pubblica istruzione scioglie, con suo decreti), il Consiglio di amministrazione e nomina un commissario governativo per l'amministrazione straordinaria, fissando il termine entro il quale il Consiglio di amministrazione dovra' essere ricost",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c575b63",
+ "proof_ids": []
+}

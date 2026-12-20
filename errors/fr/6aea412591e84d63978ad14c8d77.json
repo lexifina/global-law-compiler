@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6aea412591e84d63978ad14c8d77",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-09-28-612906",
+ "act_title": "Arrêté du 28 septembre 2011 relatif aux conditions d'habilitation des sociétés fournissant un service de télépéage au bénéfice des redevables de la taxe alsacienne et de la taxe nationale sur les véhicules de transport de marchandises",
+ "provision": "textes/arrete/2011/arrete-2011-09-28-612906#art:1",
+ "quoted_words": "certificat attestant la conformité des constituants d'interopérabilité nécessaires à la fourniture du service européen de télépéage conformément à la décision de la Commission européenne n° 2009/750/CE du 6 octobre 2009 susvisée, notamment à son annexe IV. Toutefois et par dérogation au point 2.1.2",
+ "reason": "cites décision de la Commission européenne n° 2009/750/CE, which is repealed since 2021-10-18 (replaced by CELEX 32020R0204)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpsvy32",
+ "proof_ids": []
+}

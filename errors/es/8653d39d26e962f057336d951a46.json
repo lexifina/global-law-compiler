@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8653d39d26e962f057336d951a46",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2012/000169462",
+ "act_title": "ORDEN de 8 de junio de 2012, de la Consejera de Educación, Universidad, Cultura y Deporte, por la que se modifican la Orden de 20 de agosto de 2002, del Departamento de Educación y Ciencia, por la que se aprueban las instrucciones que regulan la organización y el funcionamiento de las Escuelas de Arte de la Comunidad Autónoma de Aragón y la Orden de 26 de agosto de 2002, del Departamento de Educación y Ciencia, por la que se aprueban las instrucciones que regulan la organización y el funcionamiento de los Conservatorios elementales y profesionales de la Comunidad Autónoma que se incorporan como anexo",
+ "provision": "acts/order/2012/000169462#text",
+ "quoted_words": "## Artículo primero.- Modificación de la Orden de 20 de agosto de 2002, del Departamento de Educación y Ciencia, por la que se aprueban las instrucciones que regulan la organización y el funcionamiento de las Escuelas de Arte de de la Comunidad Autónoma que se incorporan como anexo a dicha orden.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/o/2012/06/08/(4)/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h15tt3b",
+ "proof_ids": []
+}

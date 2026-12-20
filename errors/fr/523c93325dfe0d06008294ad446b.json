@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "523c93325dfe0d06008294ad446b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/02/arrete-2006-01-31-818746",
+ "act_title": "Arrêté du 31 janvier 2006 fixant les modalités de sélection des candidats à une allocation de séjour à l'Académie de France à Rome pour l'année 2006",
+ "provision": "2006/02/arrete-2006-01-31-818746#art:3",
+ "quoted_words": "nce à Rome en vue de leur examen par les rapporteurs et le jury, ou une lettre de décharge couvrant la même période, c'est-à-dire du lundi 20 mars au vendredi 3 juin 2006 inclus ; passé ce délai, l'administration est dégagée également de toute responsabilité.\n\n- une déclaration sur l'honneur par laq",
+ "reason": "'vendredi 3 juin 2006': 2006-06-03 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mb761e9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2e566bfe7e03a362",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

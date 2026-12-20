@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "755836ddf38a5b2001dcdc58e260",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2002/29",
+ "act_title": "Misure di sostegno per gli interventi di recupero e di riqualificazione dei centri storici e norme per lo snellimento delle procedure di rilascio dei titoli edilizi.",
+ "provision": "acts/legge-regionale/2002/29#art:22",
+ "quoted_words": "2. In caso di ritardo o di mancata assunzione da parte dei comuni dei provvedimenti previsti dalla presente legge si procede mediante nomina di un commissario ad acta ai sensi dell'art. 136, del decreto legislativo 18 agosto 2000, n. 267 testo unico delle leggi sull'ordinamento degli enti locali).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/02/08/002R0785/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkvg6f4",
+ "proof_ids": []
+}

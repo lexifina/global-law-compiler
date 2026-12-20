@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "42ba3181ce4db4d153cb1fa23aa3",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "sb/2005/127",
+ "act_title": "Zákon o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích)",
+ "provision": "sb/2005/127#par:129",
+ "quoted_words": "(5) K řešení sporu podle odstavce 2, s výjimkou sporů ze smluv se spotřebitelem, lze sjednat rozhodčí smlouvu podle zákona o rozhodčím řízení a o výkonu rozhodčích nálezů.",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2005/127",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dx2mb00",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_2b9852ecb7188872",
+  "pf-930d342b7ba2#par_repeat_6f08b532e17f",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

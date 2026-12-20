@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:892d6faa53602ccbedb6da0cbe36",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-16636",
+ "act_title": "Real Decreto 629/2019, de 31 de octubre, por el que se regula el registro general de establecimientos en el sector de la alimentación animal, las condiciones de autorización o registro de dichos establecimientos y de los puntos de entrada nacionales, la actividad de los operadores de piensos, y la Comisión nacional de coordinación en materia de alimentación animal.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-16636#ai:3",
+ "quoted_words": "(UE) 999/2001",
+ "reason": "999/2001: 169/169 European mentions use EC, consistent with 2001 numbering. Held title: REGULATION (EC) No 999/2001 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-16636",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htv4h94",
+ "proof_ids": []
+}

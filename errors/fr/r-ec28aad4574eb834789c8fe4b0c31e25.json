@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ec28aad4574eb834789c8fe4b0c31e25",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/97302_PLU_20220408",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cayenne",
+ "provision": "acts/reglement/2022/97302_PLU_20220408#doc:2/title:iii",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97302/7ebd1a2e6efc5aa37fc7206699803e6e/97302_reglement_20220408.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mtpx87",
+ "proof_ids": []
+}

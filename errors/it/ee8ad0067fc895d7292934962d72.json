@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee8ad0067fc895d7292934962d72",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2005/11",
+ "act_title": "Modifiche alla legge regionale 13 dicembre 2004, n. 45 recante: Norme per la tutela della salute e la salvaguardia dell'inquinamento elettromagnetico.",
+ "provision": "acts/legge-regionale/2005/11#art:2",
+ "quoted_words": "7. Al comma 3 dell'Art. 2 della della legge regionale n. 45/2004 e' aggiunto infine il seguente periodo: «Il risarcimento viene effettuato con onere a carico dei titolari degli impianti.»",
+ "reason": "'della della': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2005/07/16/005R0372/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpxde76",
+ "proof_ids": []
+}

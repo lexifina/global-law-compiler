@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d44c454e47ec35d9f00ec183489",
+ "country": "oecd",
+ "kind": "Punctuation",
+ "act": "OECD-LEGAL-0262",
+ "act_title": "",
+ "provision": "OECD-LEGAL-0262#text",
+ "quoted_words": "Avoidance and Evasion [C(77)40(Final), C(77)149(Final];",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legalinstruments.oecd.org/api/download/?uri=/public/doc/495/dd444ef4-d7ca-4727-b396-ff48f48bdac4.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

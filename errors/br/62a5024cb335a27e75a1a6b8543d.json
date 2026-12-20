@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62a5024cb335a27e75a1a6b8543d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2006/29000",
+ "act_title": "DECRETO Nº 29.000, DE 08 DE MARÇO DE 2006.",
+ "provision": "acts/decreto/2006/29000#art:2",
+ "quoted_words": "ta o artigo anterior são os provenientes de Superavit Financeiro do exercício de 2005, apurado na posição financeira do Tribunal de Justiça, no valor de de R$ 359.959,52 (trezentos e cinquenta e nove mil, novecentos e cinquenta e nove reais e cinquenta e dois centavos).",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=45704&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008ckd6f6",
+ "proof_ids": []
+}

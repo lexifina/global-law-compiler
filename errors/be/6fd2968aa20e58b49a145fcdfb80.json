@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6fd2968aa20e58b49a145fcdfb80",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:203",
+ "quoted_words": "Toute personne qui, le jour de l'élection, aura causé du désordre, soit en acceptant, portant ou arborant un signe de ralliement, soit de toute autre manière, sera punie d'une amende de 50 à 500 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnsf8",
+ "proof_ids": []
+}

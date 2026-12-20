@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4785b89f9e6c9a50abc507371b8c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-05-23-244637",
+ "act_title": "Arrêté du 23 mai 2011 relatif à la déclaration annuelle des organismes agréés, des entreprises titulaires du certificat mentionné à l'article 8 du règlement (CE) n° 304/2008, des personnels titulaires du certificat mentionné à l'article 4 du règlement (CE) n° 305/2008, des personnels titulaires du certificat mentionné à l'article 3 du règlement (CE) n° 306/2008, des distributeurs de gaz à effet de serre fluorés",
+ "provision": "textes/arrete/2011/arrete-2011-05-23-244637#art:5",
+ "quoted_words": "Les personnes titulaires du certificat mentionné à l'article 4 du règlement (CE) n° 305/2008, ou du certificat mentionné à l'article 3 du règlement (CE) n° 306/2008, procédant à la récupération de gaz à effet de serre fluorés contenus dans les appareillages de connexion à haute tension, ou de solvan",
+ "reason": "cites règlement (CE) n° 305/2008, which is repealed since 2015-12-07 (replaced by CELEX 32015R2066)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mncjjee",
+ "proof_ids": []
+}

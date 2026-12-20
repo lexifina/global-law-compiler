@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "481b1a5f35a17e9613bdf50bfb23",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/accidents-travail",
+ "act_title": "Loi sur les accidents du travail (10 avril 1971)",
+ "provision": "loi/accidents-travail#art:91bis",
+ "quoted_words": "uvent, si l'organisme ou l'établissement reste en défaut, infliger à celui-ci une amende administrative dont le montant ne peut être inférieur à 1 000 francs ni excéder 3 % des produits techniques et financiers, avec un maximum de 50 millions de francs, suivant un barème fixé par arrêté ministériel",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-31",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1971/04/10/1971041001/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040nxja9",
+ "proof_ids": []
+}

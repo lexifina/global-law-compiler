@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d808239651186df164b27448d69",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-07-01-634743",
+ "act_title": "Arrêté du 1 juillet 2003 relatif à la lutte contre Anoplophora chinensis",
+ "provision": "textes/arrete/2003/arrete-2003-07-01-634743#art:5",
+ "quoted_words": "Les mouvements des végétaux spécifiés listés à l'article 1er de la décision d'exécution n° 2012/138/UE de la Commission mis en circulation sur le territoire national respectent les exigences prévues à son article 4.",
+ "reason": "cites décision d'exécution n° 2012/138/UE, which is repealed since 2023-12-31 (replaced by CELEX 32022R2095)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nmrrkc3",
+ "proof_ids": []
+}

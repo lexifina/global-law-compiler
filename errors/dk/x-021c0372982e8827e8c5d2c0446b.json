@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:021c0372982e8827e8c5d2c0446b",
+ "country": "dk",
+ "kind": "Wrong references",
+ "act": "bulk/lta/2025/1544",
+ "act_title": "Bekendtgørelse af lov om forvaltere af alternative investeringsfonde m.v.",
+ "provision": "bulk/lta/2025/1544#par:3",
+ "quoted_words": "2014/65/EF",
+ "reason": "2014/65: 311/313 European mentions use EU, consistent with 2014 numbering. Held title: Directive 2014/65/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2025/1544/xml",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00g0mv179",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6df3acdb13e86b7263ea3cb0025",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/1206",
+ "act_title": "Istituzione di tre posti di assistente ordinario convenzionato presso la cattedra di \"Clinica ortopedica\" della Facolta' di medicina e chirurgia dell'Universita' di Firenze.",
+ "provision": "normativa/dpr/1964/1206#convenzione-per:l/istituzione:di/tre-posti:di/art:8",
+ "quoted_words": "Registrato a Firenze (Atti civili, addi' 2 gennaio 1964 al numero 190. Vol. 71 ME. Esatte L. gratis.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdgc5eb",
+ "proof_ids": []
+}

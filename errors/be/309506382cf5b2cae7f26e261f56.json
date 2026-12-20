@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "309506382cf5b2cae7f26e261f56",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2000/2001029079",
+ "act_title": "21 décembre 2000. - Arrêté du Gouvernement de la Communauté française fixant les vacances et congés dans l'enseignement fondamental et secondaire pour l'année scolaire 2001-2002.",
+ "provision": "arrete/french-community/2000/2001029079#art:5",
+ "quoted_words": "vier 2002;4° congé de détente (carnaval) : du lundi 11 février 2002 au vendredi 15 février 2002;5° vacances de printemps : du lundi 1er avril 2002 au lundi 12 avril 2002 - Pâques : le 31 mars 2002.6° le mercredi 1er mai 2002;7° le jeudi 9 mai 2002 (Ascension);8° le lundi 20 mai 2002 (Pentecôte).",
+ "reason": "'lundi 12 avril 2002': 2002-04-12 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2001029079.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004pg1d31",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b3ef50f19618874e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

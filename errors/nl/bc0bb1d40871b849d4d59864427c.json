@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc0bb1d40871b849d4d59864427c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1998/610-BWBR0009950",
+ "act_title": "Telecommunicatiewet",
+ "provision": "wet/1998/610-BWBR0009950#art:14a-1",
+ "quoted_words": "– internetknooppunt: internetknooppunt als bedoeld in richtlijn (EU) 2016/1148 van het Europees Parlement en de Raad van 6 juli 2016 houdende maatregelen voor een hoog gemeenschappelijk niveau van beveiliging van netwerk- en informatiesystemen in de Unie (PbEU 2016, L 194)",
+ "reason": "cites richtlijn (EU) 2016/1148, which is repealed since 2024-10-17 (replaced by CELEX 32022L2555)",
+ "official_url": "https://wetten.overheid.nl/BWBR0009950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrvjme5",
+ "proof_ids": []
+}

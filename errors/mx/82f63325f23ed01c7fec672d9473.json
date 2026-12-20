@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "82f63325f23ed01c7fec672d9473",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/1979/scjn-17105",
+ "act_title": "REGLAMENTO DEL DEPARTAMENTO DE TRABAJO Y PREVISION SOCIAL",
+ "provision": "acts/reglamento/1979/scjn-17105#art:112",
+ "quoted_words": "Vigilará el exacto cumplimiento del artículo 159 de de la Ley Federal del Trabajo.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=17105&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m2fr242",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a8a09fa92f1a99e37ac004ad6fa",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/vpts",
+ "act_title": "Väärtpaberituru seadus (VPTS)",
+ "provision": "seadused/vpts#para:187b-1",
+ "quoted_words": "- 5) krediidiasutuse või investeerimisühingu poolt Euroopa Komisjoni määruse (EÜ) nr 2273/2003 tähenduses stabiliseerimise eesmärgil omandatud aktsiatega esindatud hääleõiguste suhtes tingimusel, et nimetatud hääleõigusi ei teostata ega kasutata muul viisil emitendi juhtimisse sekkumiseks;",
+ "reason": "cites määruse (EÜ) nr 2273/2003, which is repealed since 2016-07-02 (replaced by CELEX 32014R0596)",
+ "official_url": "https://www.riigiteataja.ee/akt/111072026030",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpp4p12",
+ "proof_ids": []
+}

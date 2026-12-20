@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1079bd5f9e5e31ee89688b43ec8797f1",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-d-3-r-14-c3bd3020",
+ "act_title": "Regulation respecting specialties and the terms and conditions for the issue of specialist’s certificates by the Ordre des dentistes du Québec",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-d-3-r-14-c3bd3020#text",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahg1j2e",
+ "proof_ids": []
+}

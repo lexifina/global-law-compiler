@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3b5f3e31a538d3786a86921d773592dc",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:353",
+ "quoted_words": "der der",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6mwna1",
+ "proof_ids": []
+}

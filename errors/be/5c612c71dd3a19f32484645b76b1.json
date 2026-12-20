@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c612c71dd3a19f32484645b76b1",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/wallonia-service/2011/2011201303",
+ "act_title": "10 février 2011. - Arrêté du Gouvernement wallon relatif à la surveillance, à la déclaration et à la vérification des émissions et des données de tonnes-kilomètres relatives aux activités aériennes",
+ "provision": "arrete/wallonia-service/2011/2011201303#art:36",
+ "quoted_words": "assurance/le contrôle de la qualité des équipements et des systèmes informatiques, ainsi que l'analyse et la validation des données et les corrections), et l'ensemble des informations énumérées au chapitre 4.\n\nL'exploitant veille à ce que les documents concernés soient disponibles au moment et à l'e",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2011201303.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004zv1j58",
+ "proof_ids": []
+}

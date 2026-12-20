@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e03501d8eb0a092f5896df82154f",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2024/decreto-de-alcaldia-014-2024-msb-a",
+ "act_title": "Aprueban el documento denominado “Reglamento de la Ordenanza que regula el servicio de transporte de productos a través de vehículos menores motorizados y no motorizados, estableciendo la prohibición del servicio de transporte de pasajeros y carga en vehículos menores en el distrito de San Borja”",
+ "provision": "acts/decreto-de-alcaldia/2024/decreto-de-alcaldia-014-2024-msb-a#text",
+ "quoted_words": "licada en el diario oficial El Peruano con fecha 11 de setiembre de 2024, se modifica la Ordenanza N° 648-MSB que regula el servicio de transporte de productos productos a través de vehículos menores motorizados y no motorizados, estableciendo la prohibición del servicio de transporte de pasajeros y",
+ "reason": "'productos productos': the word is printed twice",
+ "official_url": "https://busquedas.elperuano.pe/dispositivo/NL/2350686-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqnpr7a",
+ "proof_ids": []
+}

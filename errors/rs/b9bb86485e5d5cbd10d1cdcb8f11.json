@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b9bb86485e5d5cbd10d1cdcb8f11",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/2026/54-85",
+ "act_title": "Правилник о везаним заступницима",
+ "provision": "pravilnik/2026/54-85#art:16",
+ "quoted_words": "10) датум брисања из регистра;",
+ "reason": "two subdivisions of one list are designated (10)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7324fc74-9521-4c29-99e1-11b82c1dbd52",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020mxfp48",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_9a41205b22bd225b",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

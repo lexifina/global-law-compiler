@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec49abf8306a1d29d534332dabe4",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/26383",
+ "act_title": "Regeling handhaving en overige zaken Wet dieren",
+ "provision": "ministeriele-regeling/2012/26383#art:1-1",
+ "quoted_words": "verordening nr. (EU) 576/2013: verordening (EU) nr. 576/2013 van het Europees parlement en de Raad van 12 juni 2013 betreffende het niet-commerciële verkeer van gezelschapsdieren en tot intrekking van Verordening (EG) nr. 998/2003;",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032523",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv98mb7",
+ "proof_ids": []
+}

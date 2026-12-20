@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ccc01d0abbeee28308d03256ff43",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1990/decret-90-1004",
+ "act_title": "Décret n°90-1004 du 8 novembre 1990 fixant le régime financier des graines oléagineuses et protéagineuses pour la campagne 1990-1991",
+ "provision": "textes/decret/1990/decret-90-1004#art:1",
+ "quoted_words": "Sur les graines oléagineuses et protéagineuses livrées aux intermédiaires agréés, il sera perçu pendant la campagne de commercialisation 1990-1991 les taxes ci-après à la charge des producteurs en francs par tonne) :",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8fah40",
+ "proof_ids": []
+}

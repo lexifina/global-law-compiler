@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "48a59dc13d59eb1ddfab34c43ae4",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "federal/decretos-leis/1967/decreto-lei-170-de-1967",
+ "act_title": "Altera a Lei Orçamentária sem aumento de despesa (Decreto-Lei nº 170, de 15/02/1967)",
+ "provision": "federal/decretos-leis/1967/decreto-lei-170-de-1967#art:1",
+ "quoted_words": "Art. 1º Fica transferida no Orçamento do Ministério da Educação e Cultura a verba no valor de Cr$ 300.000,00 (trezentos milhões de cruzeiros) consignada na Lei nº 5.189, de 8 de dezembro de 1966, que estima a receita e fixa a despesa da União para o exercício financeiro de 1967, destinada a Atividad",
+ "reason": "'300.000,00 (trezentos milhões de cruzeiros)': the words say 300000000, the figures 300000",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1967-02-15;170",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xh16f0",
+ "proof_ids": []
+}

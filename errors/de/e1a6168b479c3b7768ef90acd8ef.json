@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1a6168b479c3b7768ef90acd8ef",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/tiergesbu_g",
+ "act_title": "Gesetz zur Durchsetzung tiergesundheitsrechtlicher und bestimmter kontrollrechtlicher Vorschriften der Europäischen Union",
+ "provision": "bund/gesetze/tiergesbu_g#par:2",
+ "quoted_words": "r 1 Buchstabe b durch Rechtsverordnung ohne Zustimmung des Bundesrates die ihm von den Ländern mitgeteilten Einreiseorte nach Artikel 34 Absatz 3 der Verordnung (EU) Nr. 576/2013 festzulegen. Das Bundesministerium für Ernährung und Landwirtschaft wird ferner ermächtigt, durch Rechtsverordnung ohne Z",
+ "reason": "cites Verordnung (EU) Nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f342x22",
+ "proof_ids": []
+}

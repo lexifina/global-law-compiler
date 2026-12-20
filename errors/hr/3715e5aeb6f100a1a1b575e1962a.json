@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3715e5aeb6f100a1a1b575e1962a",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/1996/856",
+ "act_title": "Pravilnik o uvjetima i načinu zamjene dionica ili udjela",
+ "provision": "pravilnik/1996/856#art:6",
+ "quoted_words": "Kad se dionice ili udjeli zamjenjuju prema prema odredbi čl. 5. st. 3. ovog Pravilnika, procjenu vrijednosti dionica ili udjela, i onih koje se daju i primaju u zamjeni, utvrđuje Kolegij Fonda.",
+ "reason": "'prema prema': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/1996/44/856",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rk3e47d",
+ "proof_ids": []
+}

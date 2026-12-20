@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "499c6ba079379e45c54ca084f7c0",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:1",
+ "quoted_words": "- 1) rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 517/2014 z dnia 16 kwietnia 2014 r. w sprawie fluorowanych gazów cieplarnianych i uchylenia rozporządzenia (WE) nr 842/2006 (Dz. Urz. UE L 150 z 20.05.2014, str. 195, z późn. zm.), zwanego dalej „rozporządzeniem (UE) nr 517/2014”;",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrh316",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76710d23ed8360bb64e817324137",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/140",
+ "act_title": "DECRETO N° 140, DE 01 DE MARÇO DE 2023.",
+ "provision": "acts/decreto/2023/140#art:3",
+ "quoted_words": "2.934 - Entrada simbólica de mercadoria recebida para para depósito em depósito fechado ou armazém geral.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/a5617929f577dcf50425896500662f80?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081pbp9b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22853cfbf483915b3d4669df9693",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2021/3452",
+ "act_title": "DECRETO Nº 3452/2021",
+ "provision": "acts/decreto/2021/3452#art:3",
+ "quoted_words": "De 01 a 31 de abril de 2021",
+ "reason": "'31 de abril de 2021': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/17e0eee5-2cb0-4beb-bd58-c3b9c616d13d/resource/80a09db3-82ad-4b9d-8a45-419a24536a33/download/cigadados_publicacoes_2021_04_09.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007gcmxe1",
+ "proof_ids": []
+}

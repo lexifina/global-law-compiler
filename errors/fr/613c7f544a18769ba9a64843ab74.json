@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "613c7f544a18769ba9a64843ab74",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-07-01-634743",
+ "act_title": "Arrêté du 1 juillet 2003 relatif à la lutte contre Anoplophora chinensis",
+ "provision": "textes/arrete/2003/arrete-2003-07-01-634743#art:3",
+ "quoted_words": "e la protection des végétaux, établit par arrêté une zone délimitée selon les critères établis aux premier et second paragraphes de l'article 6 de la décision d'exécution n° 2012/138/UE de la Commission du 1er mars 2012 relative à des mesures d'urgences destinées à éviter l'introduction et la propag",
+ "reason": "cites décision d'exécution n° 2012/138/UE, which is repealed since 2023-12-31 (replaced by CELEX 32022R2095)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nmrrh88",
+ "proof_ids": []
+}

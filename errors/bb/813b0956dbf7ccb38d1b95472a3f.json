@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "813b0956dbf7ccb38d1b95472a3f",
+ "country": "bb",
+ "kind": "Numbers and dates",
+ "act": "subsidiary/2014/053-statutory-instrument-2014-53/text",
+ "act_title": "Statutory Instruments Supplement No. 34",
+ "provision": "subsidiary/2014/053-statutory-instrument-2014-53/text#text",
+ "quoted_words": "\"relevant date\" means Saturday, 1st August, 2014;",
+ "reason": "'Saturday, 1st August, 2014': 2014-08-01 is not a Saturday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:05f2pw051",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d145c10081ace610",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

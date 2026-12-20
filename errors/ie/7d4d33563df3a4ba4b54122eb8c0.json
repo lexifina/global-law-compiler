@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d4d33563df3a4ba4b54122eb8c0",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2015/16-workplace-relations-act-2015",
+ "act_title": "Workplace Relations Act 2015",
+ "provision": "acts/2015/16-workplace-relations-act-2015#sec:33",
+ "quoted_words": "(b) a contracting entity to which Directive 2004/17/EC of the European Parliament and of the Council of 31 March 2004 coordinating the procurement procedures of entities operating in the water, energy, transport and postal services sectors applies, or",
+ "reason": "cites Directive 2004/17/EC, which is repealed since 2016-04-18 (replaced by CELEX 32014L0025)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2015/act/16/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vw1c3fd",
+ "proof_ids": []
+}

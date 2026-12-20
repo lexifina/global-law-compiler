@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:da3ef06923002904dd1463e6bf3ed14d",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-civil",
+ "act_title": "Código Civil (Decreto Ley N° 12760 de 6 de agosto de 1975)",
+ "provision": "codigos/codigo-civil#part:1/art:831",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "http://www.silep.gob.bo/norma/4451/ley_actualizada",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:0060wqqf9",
+ "proof_ids": []
+}

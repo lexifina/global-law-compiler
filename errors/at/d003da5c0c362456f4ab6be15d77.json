@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d003da5c0c362456f4ab6be15d77",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2018/zadig-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2018/zadig-2018#par:117",
+ "quoted_words": "- 10. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;",
+ "reason": "cites Verordnung (EU) 2015/847, which is repealed since 2024-12-29 (replaced by CELEX 32023R1113)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gj3ja6",
+ "proof_ids": []
+}

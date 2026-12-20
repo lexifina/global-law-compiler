@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db7ffe118e93ccb91d9cf538cca7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1107",
+ "act_title": "Norme sul trattamento economico e normativo del lavoratori dipendenti dalle imprese degli estratti alimentari, dadi per brodo e prodotti affini.",
+ "provision": "normativa/dpr/1960/1107#ccnl-del:18/aprile:1958/industria-degli-estratti-alimentari-parte:i/art:38",
+ "quoted_words": "o di puerperio; lo stesso trattamento sara' usato all'operaio che si dimetta dopo il compimento del 60° anno di eta' se uomo, del 55° anno di eta' se (donna.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8gtc37",
+ "proof_ids": []
+}

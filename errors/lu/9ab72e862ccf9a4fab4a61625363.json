@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ab72e862ccf9a4fab4a61625363",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2009/11/10/n1",
+ "act_title": "",
+ "provision": "loi/2009/11/10/n1#art:107",
+ "quoted_words": "- une entreprise d'investissement au sens de l'article 4, paragraphe (1), point 1) de la directive 2004/39/CE agréée dans un Etat membre, à l'exclusion des établissements énumérés à l'article 2, paragraphe (1) de la directive 2004/39/CE, ou",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j208bad",
+ "proof_ids": []
+}

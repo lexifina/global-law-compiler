@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:568038e2410dc1ae908285c690893f2a",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/statutory-instrument/2015/289",
+ "act_title": "S.I. No. 289/2015 - European Union (Bank Recovery and Resolution) Regulations 2015.",
+ "provision": "acts/statutory-instrument/2015/289#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/2015/si/289/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vw3w5e9",
+ "proof_ids": []
+}

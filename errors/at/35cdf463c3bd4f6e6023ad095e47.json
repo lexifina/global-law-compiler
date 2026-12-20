@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35cdf463c3bd4f6e6023ad095e47",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2008/eu-vstvg",
+ "act_title": "",
+ "provision": "bundesgesetze/2008/eu-vstvg#par:2",
+ "quoted_words": "Anordnungen zivilrechtlicher Natur, die sich aus Schadenersatzansprüchen und Klagen auf Wiederherstellung des früheren Zustands ergeben und gemäß der Verordnung (EG) Nr. 44/2001 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen,",
+ "reason": "cites Verordnung (EG) Nr. 44/2001, which is repealed since 2015-01-09 (replaced by CELEX 32012R1215)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002htg394",
+ "proof_ids": []
+}

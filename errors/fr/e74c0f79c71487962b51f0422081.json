@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e74c0f79c71487962b51f0422081",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1955/arrete-1955-08-18-297813",
+ "act_title": "Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles",
+ "provision": "textes/arrete/1955/arrete-1955-08-18-297813#art:59",
+ "quoted_words": "Les dispositions des paragraphes 1 à 5 du titre Ier du présent arrêté ne s'appliquent pas aux véhicules conformes aux prescriptions techniques de la directive 71/320/CEE modifiée.",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7xqe67",
+ "proof_ids": []
+}

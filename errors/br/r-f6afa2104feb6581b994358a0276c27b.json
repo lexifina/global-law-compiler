@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f6afa2104feb6581b994358a0276c27b",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/361",
+ "act_title": "DECRETO Nº 361 DE 12 DE JULHO DE 2024",
+ "provision": "acts/decreto/2024/361#art:1",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/577bdf40-acff-49c1-b897-473e0be5166c/resource/95488168-dec5-4134-9c3d-9ebbc660ad4c/download/cigadados_publicacoes_2024_07_16_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007881aff",
+ "proof_ids": []
+}

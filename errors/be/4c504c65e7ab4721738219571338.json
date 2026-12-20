@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "4c504c65e7ab4721738219571338",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/mobilite-transports/2003/2003014274",
+ "act_title": "13 novembre 2003. - Arrêté royal portant subsides de l'A.S.B.L. 'Gate 1'.",
+ "provision": "arrete/mobilite-transports/2003/2003014274#art:7",
+ "quoted_words": "Afin de permettre à l'A.S.B.L. 'Gate 1' de répondre à ses obligations, les moyens prévus dans le budget de l'année 2002 seront transférés avant le 31 novembre 2003.",
+ "reason": "'31 novembre 2003': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2003014274.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004rgkz25",
+ "proof_ids": [
+  "pf-1402003c310f#date_2003_11_31",
+  "pf-8b831bd403dd#cal_9981a6203d56387b",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

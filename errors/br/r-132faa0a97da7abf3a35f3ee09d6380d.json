@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:132faa0a97da7abf3a35f3ee09d6380d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/051",
+ "act_title": "DECRETO 051",
+ "provision": "acts/decreto/2020/051#par:2~2",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d21b1d7b-52ec-4b57-b846-0f2555dd7af4/resource/3c42ff3c-cc88-433c-af62-4ca4cd6bb708/download/cigadados_publicacoes_2020_06_05.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006yq56c4",
+ "proof_ids": []
+}

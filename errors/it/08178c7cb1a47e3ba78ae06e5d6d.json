@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08178c7cb1a47e3ba78ae06e5d6d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1996/43",
+ "act_title": "Riordino della normativa in materia di: finanziamento, programmazione, contabilita', patrimonio, contratti e controllo delle Aziende Sanitarie e delle Aziende Ospedaliere",
+ "provision": "acts/legge-regionale/1996/43#art:6",
+ "quoted_words": "1. Al finanziamento di progetti-obiettivo e di interventi particolari, previsti dal Piano Sanitario Nazionale (PSN) e Regionale (PSR o da programmi regionali, si provvede sulla base dei criteri indicati in tali piani e programmi, ovvero in carenza, sulla base di criteri specifici definiti dalla Giun",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1997/05/10/097R0072/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqyymc1",
+ "proof_ids": []
+}

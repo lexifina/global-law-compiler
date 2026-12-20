@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:42c843aa0b4eef136421f12dba1f045a",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/talamanca/2015/adhesion-de-la-municipalidad-de-talamanca-al-manual-de-valor",
+ "act_title": "Acuerdo municipal (2015-11-16)",
+ "provision": "municipal/talamanca/2015/adhesion-de-la-municipalidad-de-talamanca-al-manual-de-valor#art:1",
+ "quoted_words": "viernes 11 de febrero del 2015",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=81000&param2=103111&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dhvwg0d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_bd1efc4ca2adb94c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

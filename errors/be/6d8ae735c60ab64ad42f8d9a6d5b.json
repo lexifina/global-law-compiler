@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "6d8ae735c60ab64ad42f8d9a6d5b",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/justice/1991/1991010334",
+ "act_title": "9 OCTOBRE 1991. - Arrêté royal instituant la Commission nationale pour la réforme de la législation relative à la protection de la jeunesse.",
+ "provision": "arrete/justice/1991/1991010334#art:2",
+ "quoted_words": "La Commission est tenue de faire un rapport sur l'état d'avancement de ses travaux au plus tard le 31 juin 1992.",
+ "reason": "'31 juin 1992': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1991010334&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004djbc36",
+ "proof_ids": [
+  "pf-1402003c310f#date_1992_6_31",
+  "pf-8b831bd403dd#cal_fbb4cf1abff00d08",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

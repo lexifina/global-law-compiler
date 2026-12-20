@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d88682a01e6e58a487fd98fa7c39",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-03-17-627667",
+ "act_title": "Arrêté du 17 mars 1999 suspendant la mise sur le marché de certains produits d'origine bovine expédiés du Portugal",
+ "provision": "textes/arrete/1999/arrete-1999-03-17-627667#art:7",
+ "quoted_words": "- qu'ils soient accompagnés d'un certificat sanitaire délivré par un vétérinaire officiel indiquant qu'ils répondent aux conditions fixées par la décision 98/653/CE et attestant la fréquence des contrôles officiels appliqués.",
+ "reason": "cites décision 98/653/CE, which is repealed since 2001-05-14 (replaced by CELEX 32001D0376)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mt62k2f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f61af92ef9f44c217c85a4630009eccc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/38395_PLU_20260226",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Plateau-des-Petites-Roches",
+ "provision": "acts/reglement/2026/38395_PLU_20260226#ann:5~2",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38395/ce535674256b1fc0b2a70f7f4d6e17c3/38395_reglement_20260226.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0nhc0d",
+ "proof_ids": []
+}

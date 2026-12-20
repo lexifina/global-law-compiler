@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:67d42ac27e40ce6222809e668a91a74c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2012/62060_PLU_20121023",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Auxi-le-Château",
+ "provision": "acts/reglement/2012/62060_PLU_20121023#title:iv",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62060/e4254ccebe1c4701e1f11db3e57378cb/62060_reglement_20121023.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tv5s36",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a16f8eb04f13ddacf68c4f21e1990003",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/049",
+ "act_title": "DECRETO Nº 049/2023",
+ "provision": "acts/decreto/2023/049#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ec7bd059-02b3-4210-9a25-b361a505ffe4/resource/cf4f74b2-78e0-4a15-a286-0a597314957f/download/cigadados_publicacoes_2023_09_14_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006cf76df",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "403d47f52f74efcfdf598ab8a848",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-5712",
+ "act_title": "Decreto 5712/2026",
+ "provision": "acts/decretos/2026/decreto-2026-5712#art:1",
+ "quoted_words": "con motivo de las festividades de cierre de la misma, en el el marco de la distinción de Vicente López como “Ciudad",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/118223",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001zw4f9e",
+ "proof_ids": []
+}

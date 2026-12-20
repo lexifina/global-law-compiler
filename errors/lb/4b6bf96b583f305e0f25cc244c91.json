@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b6bf96b583f305e0f25cc244c91",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/1997/04/6568",
+ "act_title": "عمليات القطع لدى المصارف والمؤسسات المالية.",
+ "provision": "القرارات/1997/04/6568#art:2",
+ "quoted_words": "- مركز قطع عملاني صافي, دائن ,(Long Position ) لا يتعدى في اي وقت نسبة 100% من الاموال الخاصة الاساسية السائلة المحررة بالليرة اللبنانبة (أي بعد تنزيل المساهمات والمشاركات الاستراتيجية في الخارج الممولة من الأموال الخاصة بالليرة اللبنانية وعناصر المادة 153 من قانون النقد والتسليف بالليرة اللبنانية ب",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=244121&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h53h9f3",
+ "proof_ids": []
+}

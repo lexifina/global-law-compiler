@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eae431e898cdb632b71d5aee172b",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2002/03/arrete-2002-03-15-776692",
+ "act_title": "Arrêté du 15 mars 2002 portant extension d'un avenant à la convention collective nationale des maisons à succursales de vente au détail d'habillement",
+ "provision": "2002/03/arrete-2002-03-15-776692#art:1",
+ "quoted_words": "- des termes : « en cas de fermeture d'un établissement de plus de 2 heures... » jusqu'à : « ... ladite fermeture » figurant au deuxième point du 2 du paragraphe I (durée du travail du temps partiel) du point 2 (dispositions relatives au travail à temps partiel ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mmwfhce",
+ "proof_ids": []
+}

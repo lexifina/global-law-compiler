@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cadfa22ed44300fe55530d748de",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1949/938",
+ "act_title": "Norme per il conferimento mediante concorso per titoli, dei posti di ruolo del personale tecnico dei periti e nel grado 13° del ruolo del personale d'ordine dell'Amministrazione dei monopoli.",
+ "provision": "normativa/dpr/1949/938#art:8",
+ "quoted_words": "da, un magistrato dell'ordine amministrativo di grado 5°, designato dal Presidente del Consiglio di Stato) o della, Corte dei conti, che la presiede;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5gbbf8",
+ "proof_ids": []
+}

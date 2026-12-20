@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d4299a2522c6d171dbdd5dba5c5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-11-20-624710",
+ "act_title": "Arrêté du 20 novembre 1997 relatif à la réception communautaire (CE) de certaines catégories de véhicules à moteur et de leurs remorques en ce qui concerne leurs masses et dimensions",
+ "provision": "textes/arrete/1997/arrete-1997-11-20-624710#art:1",
+ "quoted_words": "Le présent arrêté s'applique aux masses et dimensions des véhicules à moteur ou véhicules des catégories internationales M2, M3 et N et leurs remorques de catégorie O, tels que définis à l'annexe II A de la directive 70/156/CEE susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtccw4c",
+ "proof_ids": []
+}

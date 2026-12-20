@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe9c610673a4ded5c10b9d5aa795",
+ "country": "si",
+ "kind": "Repeated word",
+ "act": "acts/uredba/1996/ured1158",
+ "act_title": "Uredba o izdaji obveznic Republike Slovenije za prevzete obveznosti do bank iz neizplačanih deviznih vlog",
+ "provision": "acts/uredba/1996/ured1158#art:5",
+ "quoted_words": "stno obdobje, ki se začne na zadnji prejšnji dan dospelosti plačila obresti (ali 31. maja 1996, če gre za prvo plačilo obresti od obveznice) in konča na na dan dospelosti plačila obresti (vendar pa dneva dospelosti plačila obresti ne vključuje).\n\nZnesek obresti iz prejšnjega odstavka se obračuna od",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED1158",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021jhvvf4",
+ "proof_ids": []
+}

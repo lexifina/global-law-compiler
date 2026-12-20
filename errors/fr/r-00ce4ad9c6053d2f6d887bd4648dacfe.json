@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:00ce4ad9c6053d2f6d887bd4648dacfe",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-defense",
+ "act_title": "Code de la défense",
+ "provision": "codes/code-de-la-defense#art:r3421-14",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n4k0xe0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5048b9a5c4a28780c7234eac7d42",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2012/1064",
+ "act_title": "Rozporządzenie Ministra Rozwoju Regionalnego z dnia 4 września 2012 r. w sprawie udzielania przez Polską Agencję Rozwoju Przedsiębiorczości pomocy finansowej w ramach Programu Operacyjnego Kapitał Ludzki",
+ "provision": "rozporzadzenie/2012/1064#par:2",
+ "quoted_words": "- 1) leasingu - należy przez to rozumieć leasing w rozumieniu Międzynarodowych Standardów Rachunkowości, o których mowa w rozporządzeniu Komisji (WE) nr 1126/2008 z dnia 3 listopada 2008 r. przyjmującym określone międzynarodowe standardy rachunkowości zgodnie z rozporządzeniem (WE) nr 1606/2002 Parl",
+ "reason": "cites rozporządzeniu Komisji (WE) nr 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1064",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkhymdd",
+ "proof_ids": []
+}

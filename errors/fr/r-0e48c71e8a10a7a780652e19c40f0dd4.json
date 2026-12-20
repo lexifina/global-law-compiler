@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0e48c71e8a10a7a780652e19c40f0dd4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/17325_PLU_20250414",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Dizant-du-Gua",
+ "provision": "acts/reglement/2025/17325_PLU_20250414#doc:2/title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17325/1c9abbb0ce5477e7c9de2a33f4a5a5c1/17325_reglement_20250414.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6g2984",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bcc14d7d50a8f8d23de7930e783a",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:9",
+ "quoted_words": "iiril asuvate riigipiiri seaduse alusel rahvusvaheliseks liikluseks, sealhulgas reisijatele, avatud piiripunktide kaudu Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 998/2003 artikli 12 punktis a nimetatud juhul ning sellisel juhul on järelevalvet teostav pädev asutus Maksu- ja Tolliamet.\n\n[RT I 200",
+ "reason": "cites määruse (EÜ) nr 998/2003, which is repealed since 2014-12-28 (replaced by CELEX 32013R0576)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsh468",
+ "proof_ids": []
+}

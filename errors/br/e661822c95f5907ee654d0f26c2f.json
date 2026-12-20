@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e661822c95f5907ee654d0f26c2f",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2021/4059",
+ "act_title": "DECRETO 4059",
+ "provision": "acts/decreto/2021/4059#art:58",
+ "quoted_words": "parãmetros mínimos: 600 (oitocentos) litros por bovino, 500",
+ "reason": "'600 (oitocentos)': the words say 800, the figures 600",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/62e7c161-9d99-494b-bca9-555d8e97b2a8/resource/8f6b612f-e15f-4625-a86f-0070eb7f0383/download/cigadados_publicacoes_2021_02_26.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008tzds16",
+ "proof_ids": []
+}

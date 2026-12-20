@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ec9e32b5d63c7bcceb3fb0e4784",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/394",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' di Del Drago Giovanni-Urbano fu Ferdinando, in comune di Trevignano Romano (Roma).",
+ "provision": "normativa/dpr/1952/394#art:1",
+ "quoted_words": "rreni ricadenti nel comune di Trevignano Romano (provincia di Roma), della superficie di Ha. 529.93.00, nei confronti di Del Drago Giovanni-Urbano fu (Ferdinando.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbytjcc",
+ "proof_ids": []
+}

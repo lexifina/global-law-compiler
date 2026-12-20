@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6001daa4c458f43967021377de897fc0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/deliberation/2018/deliberation-2018-18-0288",
+ "act_title": "Recueil des tarifs proposés par la Mairie de Toulouse - Actualisation des tarifs",
+ "provision": "acts/deliberation/2018/deliberation-2018-18-0288#art:2",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://deliberations.toulouse.fr/data/archive/20180622_DELIBERATION_18-0288.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3agjd8",
+ "proof_ids": []
+}

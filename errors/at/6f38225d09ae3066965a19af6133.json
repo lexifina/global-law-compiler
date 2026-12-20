@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f38225d09ae3066965a19af6133",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/eu-quadg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/eu-quadg#par:18",
+ "quoted_words": "- c) den sonstigen Bestimmungen der Verordnung (EU) Nr. 1151/2012 samt deren delegierten Rechtsakten oder Durchführungsrechtsakten in Verbindung mit der amtlichen Kontrolle von Titel II und III dieser Verordnung oder",
+ "reason": "cites Verordnung (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hyxkfb",
+ "proof_ids": []
+}

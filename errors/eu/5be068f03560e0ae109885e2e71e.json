@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5be068f03560e0ae109885e2e71e",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) No 181/2011 (bus and coach passengers)",
+ "act_title": "With no time stipulated, a disabled passenger presents himself \"au moins trente minutes avant\" (French; English \"no late",
+ "provision": "Art. 14(1)(b)(ii)",
+ "quoted_words": "FR: ii) si aucune heure n’a été fixée, au moins trente minutes avant l’heure de départ annoncée || RO: (ii) dacă nu este specificată o oră, cu cel mult 30 de minute înainte de ora de plecare anunțată",
+ "reason": "With no time stipulated, a disabled passenger presents himself \"au moins trente minutes avant\" (French; English \"no later than 30 minutes before\") but \"cu cel mult 30 de minute înainte\" (Romanian, at most 30 minutes before).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32011R0181 | https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32011R0181",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr, ro",
+ "provision_key": "",
+ "proof_ids": []
+}

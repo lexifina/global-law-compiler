@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "033c7fd9ab87ec98f25a6b8d45b3",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32020D2061.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32020D2061.md#text",
+ "quoted_words": "rim Partnership Agreement between the European Community, of the one part, and the Pacific States, of the other part, as regards the establishment of the the Rules of Procedure of the EU-Pacific Trade Committee and of the Special Committees shall be based on the draft Decision of the EU-Pacific Trad",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020D2061",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

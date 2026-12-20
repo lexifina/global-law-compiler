@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fcb3c1c192bb43f9682b48957a3b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/10/arrete-2006-10-13-610935",
+ "act_title": "Arrêté du 13 octobre 2006 autorisant au titre de l'année 2007 l'ouverture d'un concours commun pour le recrutement de techniciens supérieurs (femmes et hommes)",
+ "provision": "2006/10/arrete-2006-10-13-610935#text",
+ "quoted_words": "ervices postaux en temps utile pour que l'enveloppe d'expédition, adressée au service adéquat (cf. 1 a et 1 b), puisse être oblitérée au plus tard le vendredi 25 novembre 2006 (le cachet de la poste faisant foi).",
+ "reason": "'vendredi 25 novembre 2006': 2006-11-25 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kgfk0e9",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_649e922bfc2f2488",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

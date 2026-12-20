@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d147b1d4c50c88acc975ca18a64cfdb4",
+ "country": "ru",
+ "kind": "Repeated word",
+ "act": "acts/decree/2025/421",
+ "act_title": "О внесении изменений в постановление администрации муниципального образования «Новоспасский район» Ульяновской области № 1487 от 24 декабря 2024 г.",
+ "provision": "acts/decree/2025/421#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://admnov.gosuslugi.ru/netcat_files/545/2960/421_postanovlenie.doc",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ru",
+ "provision_key": "p:020sn4347",
+ "proof_ids": []
+}

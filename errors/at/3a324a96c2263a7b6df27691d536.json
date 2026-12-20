@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3a324a96c2263a7b6df27691d536",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/vbv-2011",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/vbv-2011#par:10",
+ "quoted_words": "- c. bei Silotransportbehältern, dass die Bestimmungen der Richtlinie 97/23/EG über Druckgeräte, ABl. Nr. L 181 vom 9.7.1997 S. 1, erfüllt sind;",
+ "reason": "cites Richtlinie 97/23/EG, which is repealed since 2016-07-18 (replaced by CELEX 32014L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5ad5f",
+ "proof_ids": []
+}

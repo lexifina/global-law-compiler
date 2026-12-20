@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2eb08bd983302145eb9c64fe756",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2022/arrete-2022-03-02-318550",
+ "act_title": "Arrêté du 2 mars 2022 fixant la convention type entre l'Assurance maladie et les professionnels s'engageant dans le cadre du dispositif de prise en charge de séances d'accompagnement par un psychologue",
+ "provision": "textes/arrete/2022/arrete-2022-03-02-318550#legiarti:54279677",
+ "quoted_words": "La présente convention engage tous les organismes chargés de la gestion d'un régime d'assurance maladie obligatoire CPAM (1), CGSS (2), CSS (3), MSA (4), MGEN (5) et autres régimes spéciaux).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n4fr5fd",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c33dff8f3e1d6bb844e3ca1fd8c",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/affaires-economiques/2002/2002011065",
+ "act_title": "27 février 2002. - Loi visant à promouvoir la production socialement responsable.",
+ "provision": "loi/affaires-economiques/2002/2002011065#art:11",
+ "quoted_words": "§ 1er. Sera puni d'un emprisonnement de huit jours à cinq ans et d'une amende de 500 francs belges à 500 000 francs belges, ou d'une de ces peines seulement, celui qui : 1° aura utilisé ou tenté d'utiliser le label en violation des dispositions de la présente loi;2° en employant des manoeuvres fraud",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2002-03-26",
+ "official_url": "https://etaamb.openjustice.be/fr/2002011065.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004pwjz4f",
+ "proof_ids": []
+}

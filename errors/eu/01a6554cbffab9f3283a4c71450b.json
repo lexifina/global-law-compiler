@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01a6554cbffab9f3283a4c71450b",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2005/117",
+ "act_title": "COMMISSION REGULATION (EC) No 117/2005",
+ "provision": "regulation/2005/117#art:5",
+ "quoted_words": "otal quantities imported (in pairs) and their value (value of the goods in euro at the Community frontier), indicating the combined nomenclature code and and using the units and, where appropriate, supplementary units used in that code. Imports shall be broken down in accordance with the statistical",
+ "reason": "'and and': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005R0117",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j27q92d",
+ "proof_ids": []
+}

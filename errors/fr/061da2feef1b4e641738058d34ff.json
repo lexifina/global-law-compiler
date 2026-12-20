@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "061da2feef1b4e641738058d34ff",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/09/arrete-2017-09-18-608461",
+ "act_title": "Arrêté du 18 septembre 2017 autorisant l'ouverture au titre de l'année 2018 de concours externe et interne pour le recrutement de directeurs pénitentiaires d'insertion et de probation",
+ "provision": "2017/09/arrete-2017-09-18-608461#text",
+ "quoted_words": "Les résultats de l'épreuve d'admissibilité de ce concours pourront être consultés sur le site internet du ministère de la justice à l'adresse suivante : www.justice.gouv.fr rubrique : métiers à partir du lundi 29 mai 2018.",
+ "reason": "'lundi 29 mai 2018': 2018-05-29 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k7rcae6",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f9dc4611b68d6600",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

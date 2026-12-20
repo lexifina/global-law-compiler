@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2117632ee81cf10222ecff48e060",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/2006/2006-0599-pr-menesup-rentree-scolaire-et-universitaire-et-les-periode",
+ "act_title": "Décision n° 2006-0599/PR/MENESUP fixant la rentrée scolaire et universitaire et les périodes des vacances interruptives des cours pour l’année 2006-2007 et la rentrée 2007-2008.",
+ "provision": "decisions/2006/2006-0599-pr-menesup-rentree-scolaire-et-universitaire-et-les-periode#art:3",
+ "quoted_words": "| du Samedi 02 Mai 2007 au Jeudi 31 Mai 2007",
+ "reason": "'Samedi 02 Mai 2007': 2007-05-02 is not a Samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n2006-0599-pr-menesup-fixant-la-rentree-scolaire-et-universitaire-et-les-periodes-des-vacances-interruptives-des-cours-pour-lannee-2006-2007-et-la-rentree-2007-2008/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9f9r8b",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_ac341042d41a8fdc",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

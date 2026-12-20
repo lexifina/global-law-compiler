@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38c6dd31321f08e39eb506b62059",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2010/000153859",
+ "act_title": "ORDEN de 21 de septiembre de 2010, del Departamento de Industria, Comercio y Turismo, por la que se regula el procedimiento de acreditación del cumplimiento de las condiciones de seguridad industrial de las instalaciones de equipos a presión, adaptándolo a la nueva legislación.",
+ "provision": "acts/order/2010/000153859#art:14",
+ "quoted_words": "5. La modificación de de los equipos a presión, existentes a 05/08/2009 y asimilados a las categorías I, II, III y IV se realizará de acuerdo con lo indicado en la disposición adicional cuarta y, en su caso, la correspondiente ITC.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=552373550404",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h1neea0",
+ "proof_ids": []
+}

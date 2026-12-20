@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e4fb86ff4bb1cdc5ca9d75d32f79",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2012/16-2012-korm-rendelet",
+ "act_title": "16/2012. (II. 16.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2012/16-2012-korm-rendelet#art:9",
+ "quoted_words": "b) orvostechnikai eszközök eszközök esetében az ISO kód, a GMDN kód vagyy EAN kód, valamint az OENO kód meghatározása is teljesíti.",
+ "reason": "'eszközök eszközök': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2012-16-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00spgtg3d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ae936e9088162471da9c702bc6740939",
+ "country": "au",
+ "kind": "Wording",
+ "act": "acts/instrument/2006/F2006B00729",
+ "act_title": "Lands Ordinance 1987 (CI)",
+ "provision": "acts/instrument/2006/F2006B00729#sec:17",
+ "quoted_words": "as",
+ "reason": "missing",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B00729',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0034yzt11",
+ "proof_ids": []
+}

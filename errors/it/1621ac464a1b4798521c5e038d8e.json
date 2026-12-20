@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1621ac464a1b4798521c5e038d8e",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/gu/1994/094A8001",
+ "act_title": "Approvazione del nuovo regolamento disciplinante l'esercizio delle attivita' di intermediazione mobiliare. (Deliberazione n. 8850).",
+ "provision": "acts/gu/1994/094A8001#art:37",
+ "quoted_words": "documenti e dei mezzi di pagamento di di cui al comma 1, lettere b) ,",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=1994-12-19&atto.codiceRedazionale=094A8001&elenco30giorni=false",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cr6xa53",
+ "proof_ids": []
+}

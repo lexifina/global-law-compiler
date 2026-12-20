@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3204664061f5d7f6c9e297726467",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2024/1447",
+ "act_title": "Lov om arbejdstid for mobile lønmodtagere på fartøjer på indre vandveje",
+ "provision": "lov/2024/1447#par:2",
+ "quoted_words": "3) Indre vandveje: Indre vandveje, som fremgår af bilag 1, afsnit 4, i Europa-Parlamentet og Rådets beslutning nr. 1692/96/EF af 23. juli 1996 om Fællesskabets retningslinjer for udvikling af det transeuropæiske transportnet.",
+ "reason": "cites beslutning nr. 1692/96/EF, which is repealed since 2010-08-24 (replaced by CELEX 32010D0661)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2024/1447",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fz7128f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ece8cde3a888d88bc21c2a0104f5",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/dpcm/2011/231",
+ "act_title": "Regolamento di attuazione dell'articolo 3, comma 2, del decreto legislativo 9 aprile 2008, n. 81, recante \"Attuazione dell'articolo 1 della legge 3 agosto 2007, n. 123, in materia di tutela della salute e della sicurezza nei luoghi di lavoro\", relativamente all'individuazione delle particolari esigenze connesse all'espletamento delle attivita' del Dipartimento della protezione civile, nel conseguimento delle finalita' proprie dei servizi di protezione civile. (12G0017)",
+ "provision": "normativa/dpcm/2011/231#art:1",
+ "quoted_words": "decreto-legge 31 giugno 2005, n. 90",
+ "reason": "2005-06-31; 21/22 act-date pairs for this number give 2005-05-31. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cj1sned",
+ "proof_ids": []
+}

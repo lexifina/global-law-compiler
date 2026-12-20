@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71e3fda88749c481dec8f92bbb5d",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/1976/4848071",
+ "act_title": "REGLAMENTO sobre estupefacientes y substancias psicotrópicas.",
+ "provision": "acts/regulation/1976/4848071#art:112",
+ "quoted_words": "Oficial\" de la Federación el 31 de junio de 1940.",
+ "reason": "'31 de junio de 1940': no such date",
+ "official_url": "https://sidof.segob.gob.mx/notas/docFuente/4848071",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mtfq39a",
+ "proof_ids": []
+}

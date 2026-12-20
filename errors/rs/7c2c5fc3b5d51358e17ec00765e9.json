@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c2c5fc3b5d51358e17ec00765e9",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2011/56-39",
+ "act_title": "Правилник о минималним техничким условима за изградњу, уређење и опремање наутичких објеката и стандардима за категоризацију марина",
+ "provision": "pravilnik/2011/56-39#zz:1",
+ "quoted_words": "Један тоалет одвојен за за жене и мушкарце на сваких:",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/af39bd97-95c3-4c6b-81e2-2c92fede6522",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020p03n1e",
+ "proof_ids": []
+}

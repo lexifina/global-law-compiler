@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53b786ad8921e9b89df32ffba3bb",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2013/14-health-pricing-and-supply-of-medical-goods-act-2013",
+ "act_title": "Health (Pricing and Supply of Medical Goods) Act 2013",
+ "provision": "acts/2013/14-health-pricing-and-supply-of-medical-goods-act-2013#sec:2",
+ "quoted_words": "(c) Article 1 of Directive 98/79/EC of the European Parliament and of the Council of 27 October 1998 on in vitro diagnostic medical devices ;",
+ "reason": "cites Directive 98/79/EC, which is repealed since 2022-05-25 (replaced by CELEX 32017R0746)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2013/act/14/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvtpeb7",
+ "proof_ids": []
+}

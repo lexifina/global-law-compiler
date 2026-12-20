@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e1411d4e0f5310d3cda23962c4ac",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/03/arrete-2011-03-01-679471",
+ "act_title": "Arrêté du 1er mars 2011 autorisant au titre de l'année 2011 l'ouverture d'un examen probatoire d'admission au cycle de formation permettant aux sportifs de haut niveau de se présenter au concours de sélection sur épreuves pour accéder au corps des professeurs de sport",
+ "provision": "2011/03/arrete-2011-03-01-679471#text",
+ "quoted_words": "L'épreuve écrite se déroulera le mercredi 26 avril 2011, à partir de 13 heures (heure de Paris), à l'INSEP, 11, avenue du Tremblay, 75012 Paris.",
+ "reason": "'mercredi 26 avril 2011': 2011-04-26 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf4p342",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8c65896795389eb0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

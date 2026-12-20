@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9ce35d4566a094d0124d4301e49",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/475",
+ "act_title": "Besluit etikettering energiegebruik personenauto's",
+ "provision": "amvb/2000/475#art:1",
+ "quoted_words": "a. richtlijn 2007/46/EG: richtlijn 2007/46/EG van het Europees Parlement en de Raad van de Europese Unie van 5 september 2007 tot vaststelling van een kader voor de goedkeuring van motorvoertuigen en aanhangwagens daarvan en van systemen, onderdelen en technische eenheden die voor dergelijke voertui",
+ "reason": "cites richtlijn 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns0qx34",
+ "proof_ids": []
+}

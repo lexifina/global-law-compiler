@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:2adec529537084f48eeb3f1ef821",
+ "country": "pl",
+ "kind": "Wrong references",
+ "act": "acts/DU/2020/1868",
+ "act_title": "Rozporządzenie Ministra Zdrowia z dnia 16 września 2020 r. zmieniające rozporządzenie w sprawie wymagań Dobrej Praktyki Wytwarzania",
+ "provision": "acts/DU/2020/1868#par:3",
+ "quoted_words": "(WE) nr 536/2014",
+ "reason": "536/2014: 35/35 European mentions use EU, consistent with 2014 numbering. Held title: Regulation (EU) No 536/2014 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eli.gov.pl/eli/DU/2020/1868/ogl",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xtd2d86",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c0f912502f9a8b006d5fc2d3431",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:l3312-5",
+ "quoted_words": "lieu à enregistrement comme temps de conduite ou autre tâche en application des dispositions de l'article 15, paragraphe 3, second tiret, point b, du règlement (CEE) 3821/85 du Conseil du 20 décembre 1985 concernant l'appareil de contrôle dans le domaine des transports par route.\n\nNe sont pas décomp",
+ "reason": "cites règlement (CEE) 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwdvf1a",
+ "proof_ids": []
+}

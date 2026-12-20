@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f7ab73436bf762ce28e8f771594c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/475",
+ "act_title": "Besluit etikettering energiegebruik personenauto's",
+ "provision": "amvb/2000/475#art:1",
+ "quoted_words": "b. verordening (EG) 692/2008: Verordening (EG) nr. 692/2008 van de Commissie van 18 juli 2008 tot uitvoering en wijziging van Verordening (EG) 715/2007 van het Europees Parlement en de Raad van 20 juni 2007, betreffende de typegoedkeuring van motorvoertuigen met betrekking tot emissies van lichte pe",
+ "reason": "cites Verordening (EG) nr. 692/2008, which is repealed since 2021-12-31 (replaced by CELEX 32017R1151)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns0qx34",
+ "proof_ids": []
+}

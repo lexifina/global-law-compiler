@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eb10e475d35d3f76b08b1b2557ef0557",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/04158_PLU_20250925",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Quinson",
+ "provision": "acts/reglement/2025/04158_PLU_20250925#doc:2/art:16~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_04158/60aee02f823628429cbb455301f89243/04158_reglement_20250925.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k12vr52",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "628a7b7c85b78cf487f7848d05d0",
+ "country": "tc",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2017/55",
+ "act_title": "EMERGENCY POWERS REGULATIONS (APPLICATION) REGULATIONS 2017",
+ "provision": "acts/regulation/2017/55#reg:2",
+ "quoted_words": "of the Emergency Powers (Overseas Territories Order 2017 (S.I",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://gov.tc/agc/component/edocman/55-of-2017-emergency-powers-regulations-application-regulations-2017/fdocument?Itemid=9999",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0226sv460",
+ "proof_ids": []
+}

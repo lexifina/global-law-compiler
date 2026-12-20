@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d2821d81143fa8b5d302dce74328",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/obec-bacetin/2023/1",
+ "act_title": "Obecně závazná vyhláška o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/kralovehradecky/obec-bacetin/2023/1#art:6",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPWITGO3MP2DPP2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00eb8qe44",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_2869f8f102a689d8",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

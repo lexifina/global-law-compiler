@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bfba078e8c7f3d79dffbb1767382c73e",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/1999/48",
+ "act_title": "Ratifica ed esecuzione dell'accordo tra il Governo della Repubblica italiana ed il Governo della Repubblica di Albania sulla cooperazione nel campo della difesa, fatto a Roma il 13 ottobre 1995.",
+ "provision": "normativa/legge/1999/48#art:4",
+ "quoted_words": "di di",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c581827",
+ "proof_ids": []
+}

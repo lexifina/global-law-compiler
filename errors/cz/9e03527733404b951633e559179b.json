@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e03527733404b951633e559179b",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2021/240",
+ "act_title": "Vyhláška o ochraně zemědělské půdy před erozí",
+ "provision": "sb/2021/240#par:1",
+ "quoted_words": "(2) Tato vyhláška se nepoužije pro hodnocení erozního ohrožení na pozemcích, na nichž je založena a pěstována trvalá kultura podle nařízení Evropského parlamentu a Rady (EU) č. 1307/2013<sup>1</sup>), evidovaná podle právního předpisu, kterým se stanoví podrobnosti evidence využití půdy podle uživat",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2021/240",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dz06td0",
+ "proof_ids": []
+}

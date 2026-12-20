@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:81ab8239c7b5a112dac88c948b6551de",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/3112",
+ "act_title": "DECRETO N. 3112, DE 18.08.2021 - APROVA DESMEMBRAMENTO DE IMÓVEL URBANO DE PROPRIEDADE DE EMELI TATIANI BOSSE, CONFORME CONSTA",
+ "provision": "acts/decreto/2021/3112#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/32152339-6082-46ca-825a-65ae176574f1/resource/cc02960b-cd59-4149-820c-4ab9d2e70a73/download/cigadados_publicacoes_2021_08_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00870dt32",
+ "proof_ids": []
+}

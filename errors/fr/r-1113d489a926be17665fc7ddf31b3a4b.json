@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1113d489a926be17665fc7ddf31b3a4b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/1999/loi-99-209",
+ "act_title": "Loi n° 99-209 organique du 19 mars 1999 relative à la Nouvelle-Calédonie (1)",
+ "provision": "textes/loi/1999/loi-99-209#art:208-7",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n6d5zb7",
+ "proof_ids": []
+}

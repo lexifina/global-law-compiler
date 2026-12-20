@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c1499365f4d28947425b7b0413084b21",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/47285_PLU_20260210",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Samazan",
+ "provision": "acts/reglement/2026/47285_PLU_20260210#art:12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_47285/67aba244b6bd48db33dc1f4d0e926270/47285_reglement_20260210.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2hdmba",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03d820dc67b741235715443af9a9",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/489",
+ "act_title": "DECRETO Nº 489/2017",
+ "provision": "acts/decreto/2017/489#art:1",
+ "quoted_words": "assiduidade, convertido em pecúnia, equivalente à remuneração do cargo efetivo, relativa ao quinquênio – período aquisitivo de 1º de março de 2012 a 29 de fevereiro de 2017.",
+ "reason": "'29 de fevereiro de 2017': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ab44c0db-8093-4022-9a8d-74e4ab884a9b/resource/7ac3f712-2bb5-4bd5-9223-d2179e265685/download/cigadados_publicacoes_2017_06_12.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006v0wd4e",
+ "proof_ids": []
+}

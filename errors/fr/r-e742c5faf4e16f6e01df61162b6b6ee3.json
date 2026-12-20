@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e742c5faf4e16f6e01df61162b6b6ee3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/73204_PLU_20250424",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Pont-de-Beauvoisin",
+ "provision": "acts/reglement/2025/73204_PLU_20250424#doc:8/sec:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_73204/48b85ea5c0f1d07dc102da94f5f2ac65/73024_reglement_20250424.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jytnda9",
+ "proof_ids": []
+}

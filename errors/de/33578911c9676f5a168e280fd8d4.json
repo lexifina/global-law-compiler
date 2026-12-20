@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33578911c9676f5a168e280fd8d4",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:49",
+ "quoted_words": "1. mit dem EWG-Betriebserlaubniszeichen nach Anhang II Nummer 3.1.3 der Richtlinie 78/1015/EWG des Rates vom 23. November 1978 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über den zulässigen Geräuschpegel und die Auspuffanlage von Krafträdern (ABl. L 349 vom 13.12.1978, S. 21), die zu",
+ "reason": "cites Richtlinie 78/1015/EWG, which is repealed since 1998-12-18 (replaced by CELEX 31997L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9243",
+ "proof_ids": []
+}

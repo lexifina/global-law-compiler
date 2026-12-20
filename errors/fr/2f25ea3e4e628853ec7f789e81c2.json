@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f25ea3e4e628853ec7f789e81c2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1988/arrete-1988-05-06-058360",
+ "act_title": "Arrêté du 6 mai 1988 relatif au contrôle, avant la mise en circulation des véhicules automobiles, des émissions de gaz polluants et de particules polluantes provenant des moteurs à allumage par compression et des moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié, destinés à la propulsion de ces véhicules.",
+ "provision": "textes/arrete/1988/arrete-1988-05-06-058360#art:4",
+ "quoted_words": "ts, les moteurs réceptionnés en tant qu'entités techniques doivent, conformément aux dispositions définies aux paragraphes 4 et 5 de l'annexe I de la directive 2005/55/CE, modifiée en dernier lieu par la directive 2006/51/CE susvisée, être marqués et porter, le cas échéant, les étiquettes appropriée",
+ "reason": "cites directive 2005/55/CE, which is repealed since 2013-12-30 (replaced by CELEX 32009R0595)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzejm53",
+ "proof_ids": []
+}

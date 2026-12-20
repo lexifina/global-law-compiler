@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9bac6ceddf2a2a0950792af0fc12",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:42",
+ "quoted_words": "2. Personenkraftwagen, die gemäß der Definition in Anhang II der Richtlinie 70/156/EWG Geländefahrzeuge sind, weder das 1,5fache des zulässigen Gesamtgewichts,",
+ "reason": "cites Richtlinie 70/156/EWG, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8n9e",
+ "proof_ids": []
+}

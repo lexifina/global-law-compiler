@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f784b2dd3d9d79b7a7a0c1272d27",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1973/385",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Catania.",
+ "provision": "normativa/dpr/1973/385#art:1",
+ "quoted_words": "Veduto il regio decreto 30 settembre 1938) n. 1652, e successive modificazioni;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cky0ea6",
+ "proof_ids": []
+}

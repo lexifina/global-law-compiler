@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39fdada0bb9ad3db5050b5e31232",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r543-174",
+ "quoted_words": "4° \" Dispositif médical \" : un dispositif médical ou accessoire d'un dispositif médical au sens de l'article 1er, paragraphe 2, point a ou b, respectivement, de la directive 93/42/CEE du Conseil du 14 juin 1993 relative aux dispositifs médicaux et qui est un équipement électrique et électronique ;",
+ "reason": "cites directive 93/42/CEE, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n63p2fb",
+ "proof_ids": []
+}

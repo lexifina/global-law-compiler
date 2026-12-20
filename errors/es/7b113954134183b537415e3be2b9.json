@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b113954134183b537415e3be2b9",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2018/BOE-A-2018-16036",
+ "act_title": "Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera.",
+ "provision": "estatal/real-decreto-ley/2018/BOE-A-2018-16036#disp-final:8",
+ "quoted_words": "de capital, de conversión de instrumentos de capital o de recapitalización interna, modificaciones estructurales o cualquier otra operación necesaria para para la aplicación de los instrumentos y medidas previstos en esta ley. Tampoco será necesaria la elaboración de los informes preceptivos que las",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16036",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00htpjre6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be27e90c8009a3dd9df238a771e7",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2019/1.440",
+ "act_title": "LEI N.º 1.440/2019",
+ "provision": "acts/lei/2019/1.440#art:23",
+ "quoted_words": "benefício, acompanhado de plano de aplicação, atender as normas estabelecidas para habilitação à obtenção do recurso e prestar contas no prazo de até 90 (sessenta) dias, contados do recebimento do recurso, na forma estabelecida pelas normas de controle interno. (Art. 70, Parágrafo único da CF)",
+ "reason": "'90 (sessenta)': the words say 60, the figures 90",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/45c5f32f-e772-4f06-a15e-02dbe6b6c842/resource/3c04fa80-17c5-4c2e-a297-3361deee38a7/download/cigadados_publicacoes_2019_11_28.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007t91me0",
+ "proof_ids": []
+}

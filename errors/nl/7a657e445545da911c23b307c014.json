@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a657e445545da911c23b307c014",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2007/93",
+ "act_title": "Geneesmiddelenwet",
+ "provision": "wet/2007/93#art:120",
+ "quoted_words": "b. richtlijn 87/22/EEG van de Raad van de Europese Gemeenschappen van 22 december 1986 tot onderlinge aanpassing van de nationale maatregelen inzake het in de handel brengen van met behulp van hoogwaardige technieken, met name biotechnieken, vervaardigde geneesmiddelen (PbEG L 15), of",
+ "reason": "cites richtlijn 87/22/EEG, which is repealed since 1995-01-01 (replaced by CELEX 31993L0041)",
+ "official_url": "https://wetten.overheid.nl/BWBR0021505",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nsvrj6e",
+ "proof_ids": []
+}

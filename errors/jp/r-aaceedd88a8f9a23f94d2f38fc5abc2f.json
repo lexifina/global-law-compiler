@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aaceedd88a8f9a23f94d2f38fc5abc2f",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2010/law-2010-c2607-082112-84829963",
+ "act_title": "常総市後期高齢者医療に関する条例施行規則",
+ "provision": "acts/regulation/2010/law-2010-c2607-082112-84829963#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-082112-84829963&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d22a439",
+ "proof_ids": []
+}

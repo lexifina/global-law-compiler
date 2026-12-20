@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "97f8fbb1c44b6928fc856b37a3cf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2005/decret-2005-473",
+ "act_title": "Décret n°2005-473 du 16 mai 2005 relatif aux règles d'attribution par l'Etat de compensations financières aux transporteurs aériens et aux exploitants d'aéroports pour leurs missions relatives au sauvetage et à la lutte contre les incendies d'aéronefs, à la sûreté, à la lutte contre le péril aviaire et aux mesures effectuées dans le cadre des contrôles environnementaux et modifiant le code de l'aviation civile.",
+ "provision": "textes/decret/2005/decret-2005-473#art:2",
+ "quoted_words": "Les compensations financières visées à l'article 1er du présent décret sont attribuées dans les conditions prévues par l'article 4 du règlement (CEE) n° 2408/92 susvisé et les dispositions du chapitre Ier du titre Ier du livre IV de la première partie du code général des collectivités territoriales",
+ "reason": "cites règlement (CEE) n° 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n84sy01",
+ "proof_ids": []
+}

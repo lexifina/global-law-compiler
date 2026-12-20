@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f7dc09f497f7788651a2c124ed24",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2016/39645",
+ "act_title": "Decreto Ejecutivo 39645",
+ "provision": "decretos-ejecutivos/2016/39645#art:23",
+ "quoted_words": "Artículo 23.- Sobre el uso de los Fondos del FOFIDE. De conformidad con la Ley N° 9274, se autoriza a los bancos del Sistema Bancario Nacional, para que otorguen líneas de crédito a las las MIPYMES del sector turismo, de acuerdo con los parámetros y las regulaciones aplicados a dichos recursos.",
+ "reason": "'las las': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=81407&param2=103805&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dhzjha3",
+ "proof_ids": []
+}

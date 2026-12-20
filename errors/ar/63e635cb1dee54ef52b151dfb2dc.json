@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63e635cb1dee54ef52b151dfb2dc",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/enacom-resolucion-2018-r85091",
+ "act_title": "Resolución 1359 ENACOM/18 (noviembre)",
+ "provision": "acts/resolucion/2018/enacom-resolucion-2018-r85091#text",
+ "quoted_words": "16.1 del Pliego de Bases y Condiciones, asciende a la suma de de PESOS TREINTA MIL",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2018/res1359%20%28noviembre%29.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027pc037",
+ "proof_ids": []
+}

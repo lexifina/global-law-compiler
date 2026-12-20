@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3a2cd16014bb3b7f08270e01c5868ed5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/37104_PLU_20251013",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Esvres",
+ "provision": "acts/reglement/2025/37104_PLU_20251013#title:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37104/636cc642d805c497652d1604aa31ff00/37104_reglement_20250918.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v7x48d",
+ "proof_ids": []
+}

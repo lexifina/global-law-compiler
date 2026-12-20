@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "87852f0911e22c72faf21c675946",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1968/23xxx/23808",
+ "act_title": "Portaria n.º 23808",
+ "provision": "legislacao/portaria/1968/23xxx/23808#text",
+ "quoted_words": "a) Relativamente às pensões em curso em 31 de de Janeiro de 1966, 90 por cento do salário médio dos últimos quinze anos de contribuição, multiplicado pelo factor B (a) correspondente ao ano de início da pensão;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/23808-1968-256465",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zd6fg45",
+ "proof_ids": []
+}

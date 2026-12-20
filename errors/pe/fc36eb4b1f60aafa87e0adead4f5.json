@@ -1,0 +1,22 @@
+{
+ "record": "error",
+ "key": "fc36eb4b1f60aafa87e0adead4f5",
+ "country": "pe",
+ "kind": "Contradictions",
+ "act": "pe/leyes/1966/16076-creando-la-corporacion-de-fomento-y-desarrollo-economico-social",
+ "act_title": "Art 14 says the Directorio is 'formado por seis miembros', then lists (a) the Presidente, (b) one representative of the Poder",
+ "provision": "leyes/1966/16076-creando-la-corporacion-de-fomento-y-desarrollo-economico-social#art:14",
+ "quoted_words": "*— El Directorio estará formado por seis miembros:\n\na) Por el Presidente del Consejo de Delegados, que también lo presidirá;\n\nb) Por un representante del Poder Ejecutivo designado\n\npor Resolución Suprema refrendada por el Ministro de Fomento y Obras Públicas:\n\nc) El delegado del Instituto Nacional de Planificación acreditado ante el Consejo de Delegados;\n\nd) Cuatro miembros designados por el Consejo de Delegados uno que represente a los profesionales, uno a los empleados y obreros, uno que represente a las Instituciones agropecuarias e industriales y uno que represente a la Minería y el Comercio.\n\nEl mandato del Directorio dura dos años, pudiendo ser reelegidos hasta por una vez.",
+ "reason": "Art 14 says the Directorio is 'formado por seis miembros', then lists (a) the Presidente, (b) one representative of the Poder Ejecutivo, (c) the INP delegate and (d) 'Cuatro miembros', which is seven. Nothing in the quoted text merges posts or treats the chair as a non-member: 'que también lo presidirá' only makes post (a) the chair.",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/16076.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01pxpg500",
+ "proof_ids": [
+  "pf-93da6a22e616#825487e7570bee46abed160bcb0c0469b0363f54fb84ded6e7dcc4fafb95c042",
+  "pf-c4015c5a787e",
+  "pf-fc1b576c21b2"
+ ]
+}

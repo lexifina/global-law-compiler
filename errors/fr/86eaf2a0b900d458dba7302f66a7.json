@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86eaf2a0b900d458dba7302f66a7",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "codes/code-general-des-collectivites-territoriales",
+ "act_title": "Code général des collectivités territoriales",
+ "provision": "codes/code-general-des-collectivites-territoriales#art:r4135-8-5",
+ "quoted_words": "FR ROW 1: dès lors que son montant mensuel est supérieur à 100 euros || FR ROW 2: Dans le cas où le montant de l'allocation est inférieur à 100 euros",
+ "reason": "Gap at 100: rows: 1 = paid every month; 2 = paid in four instalments",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

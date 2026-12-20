@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:59f8c26542a05b8078cfcefb829aac3c",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-q-2-r-46-5a5174c7",
+ "act_title": "Regulation respecting contaminated soil storage and contaminated soil transfer stations",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-q-2-r-46-5a5174c7#text",
+ "quoted_words": "be be",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahhnfdc",
+ "proof_ids": []
+}

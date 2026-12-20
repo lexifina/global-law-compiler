@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5cdb5b63379d8b60c3cd7afcf5ac",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley-24674",
+ "act_title": "Ley 24.674: SU MODIFICACION",
+ "provision": "ley-24674#art:11",
+ "quoted_words": "Artículo 11: En las condiciones establecidas en los artículos 566, 573 y 574 del Código Aduanero, cuando procediere procediere la exención tributaria que otorgan, las mercaderías objeto de dicho tratamiento quedarán exentas de impuestos internos al consumo a la salida de aduana o de los depósitos ad",
+ "reason": "'procediere procediere': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/38621/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:002as41a4",
+ "proof_ids": []
+}

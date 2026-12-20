@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "305cbda4e9a1d2dbb53ee12e4e97",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1976/21604-anularan-acciones-al-portador-no-nominativas-las-empresas-emisoras",
+ "act_title": "Decreto Ley N° 21604, Anularán acciones al portador no nominativas las Empresas Emisoras",
+ "provision": "decretos-leyes/1976/21604-anularan-acciones-al-portador-no-nominativas-las-empresas-emisoras#art:4",
+ "quoted_words": "GALINDO CHAPMAN Ministro de de Trabajo.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/21604.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01py42e82",
+ "proof_ids": []
+}

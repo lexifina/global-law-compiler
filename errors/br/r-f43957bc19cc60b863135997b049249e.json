@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f43957bc19cc60b863135997b049249e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/9.414",
+ "act_title": "DECRETO Nº 9.414/2020",
+ "provision": "acts/decreto/2020/9.414#art:3",
+ "quoted_words": "das das",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e72c93bb-8ade-4c7d-8dda-8b0e50e1b7ac/resource/23f6203f-ebf6-4d52-8870-07ecb6844863/download/cigadados_publicacoes_2020_11_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0093p6k10",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b2e71968a2e1e81c0e563de5aec9",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/05/arrete-2021-04-02-473763",
+ "act_title": "Arrêté du 2 avril 2021 autorisant au titre de l'année 2021 l'ouverture d'un concours professionnel pour l'accès au grade de chef technicien de l'environnement",
+ "provision": "2021/05/arrete-2021-04-02-473763#text",
+ "quoted_words": "Le certificat médical doit être transmis par le candidat au plus tard le vendredi 2 septembre 2021, conformément au décret du 4 mai 2020 relatif à la portabilité des équipements contribuant à l'adaptation du poste de travail et aux dérogations aux règles normales des concours, des procédures de recr",
+ "reason": "'vendredi 2 septembre 2021': 2021-09-02 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4scx81",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_bae3908dda0f7ce3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

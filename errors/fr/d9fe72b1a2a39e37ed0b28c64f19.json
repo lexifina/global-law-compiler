@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d9fe72b1a2a39e37ed0b28c64f19",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/08/arrete-2009-07-20-987467",
+ "act_title": "Arrêté du 20 juillet 2009 fixant le calendrier scolaire des années 2010-2011, 2011-2012, 2012-2013 (rectificatif)",
+ "provision": "2009/08/arrete-2009-07-20-987467#text",
+ "quoted_words": "Vendredi 4 juillet 2013",
+ "reason": "'Vendredi 4 juillet 2013': 2013-07-04 is not a Vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kdg3tb6",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_57fdb95e4e7c9828",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

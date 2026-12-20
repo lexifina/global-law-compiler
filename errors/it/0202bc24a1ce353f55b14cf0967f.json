@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0202bc24a1ce353f55b14cf0967f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/3718",
+ "act_title": "Trasferimento in proprieta' all'Ente per lo sviluppo dell'irrigazione e la trasformazione fondiaria in Puglia e Lucania - Sezione speciale per la riforma fondiaria - di terreni di proprieta' di Jatta Filippo fu Giovanni, in comune di Bitonto (Bari).",
+ "provision": "normativa/dpr/1952/3718#art:1",
+ "quoted_words": "enti nel comune di Bitonto (provincia di Bari), per una superficie di ettari 19.41.69, specificamente descritti nell'elenco n. 1 allegato al presente (decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8tht16",
+ "proof_ids": []
+}

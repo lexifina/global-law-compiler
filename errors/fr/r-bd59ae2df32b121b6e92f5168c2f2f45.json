@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bd59ae2df32b121b6e92f5168c2f2f45",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/69075_PLU_20180518",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Dième",
+ "provision": "acts/reglement/2018/69075_PLU_20180518#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69075/c82c06ce29eea09548d2f893e639146d/69075_reglement_20180518.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx8ex32",
+ "proof_ids": []
+}

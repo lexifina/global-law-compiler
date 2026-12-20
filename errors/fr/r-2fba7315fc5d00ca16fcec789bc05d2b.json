@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2fba7315fc5d00ca16fcec789bc05d2b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/21461_PLU_20250616",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Nolay",
+ "provision": "acts/reglement/2025/21461_PLU_20250616#art:12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_21461/2dc8a8fafb57ed944a93307234fb1fdd/21461_reglement_20250616.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzzwfab",
+ "proof_ids": []
+}

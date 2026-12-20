@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "66bfff5ac18b369aa5b095cf5958",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/01/arrete-2013-01-09-929012",
+ "act_title": "Arrêté du 9 janvier 2013 autorisant au titre de l'année 2013 l'ouverture d'un concours réservé pour le recrutement d'attachés d'administration de l'éducation nationale et de l'enseignement supérieur",
+ "provision": "2013/01/arrete-2013-01-09-929012#text",
+ "quoted_words": "L'épreuve écrite d'admissibilité aura lieu le mercredi 5 mars 2013.",
+ "reason": "'mercredi 5 mars 2013': 2013-03-05 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmhgsc3",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c822d7eddcd27c8e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

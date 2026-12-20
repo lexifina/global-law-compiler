@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0874c719c7b79d3e260447b5443e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/9",
+ "act_title": "Adeguamento della disciplina e attribuzione agli enti locali delle funzioni amministrative in materia di protezione civile ed antincendio.",
+ "provision": "acts/legge-regionale/2000/9#art:6",
+ "quoted_words": "no 1998, n. 2788, entro un anno dalla pubblicazione della presente legge, aree e siti rapidamente attrezzabili tendopoli/roulottopoli/moduli abitativi) per il superamento della prima emergenza. Tali aree e siti sono vincolati all'uso specifico dallo strumento urbanistico comunale.\n2. IL sindaco e' a",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/09/23/000R0366/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bktnw21",
+ "proof_ids": []
+}

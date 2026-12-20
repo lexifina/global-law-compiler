@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ea9b7ed9318995f7a1db011f002",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "acts/hotarare/2026/217",
+ "act_title": "privind constituirea Comisiei de avizare integrată a documentațiilor de amenajare a teritoriului şi de urbanism la nivelul Județului Buzău și aprobarea Regulamentului de funcționare al acesteia",
+ "provision": "acts/hotarare/2026/217#art:2~2",
+ "quoted_words": "a) Legea nr. 169/2026 privind privind Codul amenajării teritoriului,",
+ "reason": "'privind privind': the word is printed twice",
+ "official_url": "https://cjbuzau.ro/wp-content/uploads/2026/10/Hotararea-nr.217-din-2026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "ro",
+ "provision_key": "p:01zs7xz2d",
+ "proof_ids": []
+}

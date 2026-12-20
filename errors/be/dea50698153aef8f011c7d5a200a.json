@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "dea50698153aef8f011c7d5a200a",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "decret/french-community/1998/1999029351",
+ "act_title": "30 NOVEMBRE 1998. - Décret portant assentiment à l'accord de coopération entre la Communauté francaise et la Communauté germanophone",
+ "provision": "decret/french-community/1998/1999029351#art:2",
+ "quoted_words": "Bruxelles, le 31 novembre 1998.",
+ "reason": "'31 novembre 1998': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/decret/1998/11/30/1999029351/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:003xqf5c3",
+ "proof_ids": [
+  "pf-1402003c310f#date_1998_11_31",
+  "pf-7460665ea9f2#cal_3785e95c953d2a20",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "647eeaadad114402392c5a6eb8b5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1994/15",
+ "act_title": "Disciplina delle tipologie delle essenze arboree da porre a dimora per ogni neonato a seguito di registrazione anagrafica (attuazione della legge 29 gennaio 1992, n. 113).",
+ "provision": "acts/legge-regionale/1994/15#art:3",
+ "quoted_words": "Orniello Fraxinus ornus);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1994/07/23/094R0433/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpqs9ff",
+ "proof_ids": []
+}

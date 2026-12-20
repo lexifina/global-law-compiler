@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4bcbf4887240297c2fce5b5f8614",
+ "country": "ml",
+ "kind": "Dead references",
+ "act": "codes/code-minier",
+ "act_title": "Loi n°2023-040 du 29 août 2023 portant Code minier en République du Mali",
+ "provision": "codes/code-minier#art:1",
+ "quoted_words": "73. Substances chimiques dangereuses : une molécule capable de provoquer un effet toxique chez l’homme et faisant l’objet d’une classification internationale au titre de la directive européenne 67/548/CEE ;",
+ "reason": "cites directive européenne 67/548/CEE, which is repealed since 2015-05-31 (replaced by CELEX 32008R1272)",
+ "official_url": "https://sgg-mali.ml/JO/2023/mali-jo-2023-22.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01k4a1k2d",
+ "proof_ids": []
+}

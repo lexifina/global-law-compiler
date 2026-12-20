@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1876c22426f5fb5f24e3d7e298e2237b",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/edc/56040.6",
+ "act_title": "California Education Code § 56040.6",
+ "provision": "code/edc/56040.6#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:024wbxb4f",
+ "proof_ids": []
+}

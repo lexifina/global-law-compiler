@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f66f61e968135de0beed9af87766",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "decision/2005/89",
+ "act_title": "COUNCIL DECISION",
+ "provision": "decision/2005/89#art:5",
+ "quoted_words": "'The Association Committee shall be chaired in turn by a representative of the the Commission of the European Communities and by a representative of the Government of the Arab Republic of Egypt.'",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005D0089",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j24qb37",
+ "proof_ids": []
+}

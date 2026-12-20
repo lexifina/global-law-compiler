@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ac1067b38d9a4ee5aca9f57d7d4c",
+ "country": "jp",
+ "kind": "Wrong references",
+ "act": "ministerial-ordinance/health-welfare/1964/032",
+ "act_title": "",
+ "provision": "ministerial-ordinance/health-welfare/1964/032#art:6-17-5",
+ "quoted_words": "第六条の十七の五　第六条の二の規定は、法第三十一条の八において準用する法第二十八条第二項に規定する内閣府令で定める事業について準用する。",
+ "reason": "Act 31-8 applies 28 to father-child households without shifting paragraph numbers. Art 28(2) requires providers selecting children to give special consideration. Only (3) addresses municipalities operating projects specified by Cabinet Office Ordinance. Rule 6-2 expressly lists projects for (3). The common object and incorporation identify the intended paragraph, not a different numbering system. Printed paragraph 2 is wrong in caption and sentence, one reference error.",
+ "official_url": "https://laws.e-gov.go.jp/law/339M50000100032",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ja",
+ "provision_key": "p:01e5wqga1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9d9875056002448a2fff1787dfac0f98",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/53556",
+ "act_title": "DECRETO Nº 53.556, DE 22 DE JULHO DE 2026 - ALTERA O DECRETO Nº 48.637, DE 04 DE",
+ "provision": "acts/decreto/2026/53556#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/3106705/2026-08-13/dd7c462948bca17889ba455797aad36eef452348.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006ejj36c",
+ "proof_ids": []
+}

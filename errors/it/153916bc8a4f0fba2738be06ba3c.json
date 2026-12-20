@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "153916bc8a4f0fba2738be06ba3c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/decreto-legislativo/1948/48",
+ "act_title": "Norme per la estinzione dei giudizi di epurazione e per la revisione dei provvedimenti gia' adottati.",
+ "provision": "normativa/decreto-legislativo/1948/48#art:6",
+ "quoted_words": "Quando il provvedimento di collocamento a riposo, (disposto al sensi dell'art. 2 del decreto legislativo 11 ottobre 1944, n. 257, ovvero dell'art. 1 del decreto legislativo 9 novembre 1945, n. 716, sia annullato per incompetenza ovvero per inosservanza di termini, il provvedimento stesso puo' essere",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cbfz61f",
+ "proof_ids": []
+}

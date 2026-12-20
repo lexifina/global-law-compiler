@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "223dc28eee0920486324a822a95f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1996/BOE-A-1996-23616",
+ "act_title": "Real Decreto 2102/1996, de 20 de septiembre, sobre el control de emisiones de compuestos orgánicos volátiles (COV) resultantes de almacenamiento y distribución de gasolina desde las terminales a las estaciones de servicio.",
+ "provision": "estatal/real-decreto/1996/BOE-A-1996-23616#art:2",
+ "quoted_words": "k) «Buque»: los buques para la navegación por las vías interiores, enumeradas en el capítulo 1 de la Directiva 82/714/CEE, del Consejo, de 4 de octubre, por la que se establecen las prescripciones técnicas de los barcos de la navegación interior.",
+ "reason": "cites Directiva 82/714/CEE, which is repealed since 2008-12-29 (replaced by CELEX 32006L0087)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-23616",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hp8bm44",
+ "proof_ids": []
+}

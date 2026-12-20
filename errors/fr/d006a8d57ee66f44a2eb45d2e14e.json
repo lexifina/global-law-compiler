@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d006a8d57ee66f44a2eb45d2e14e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/08/arrete-2004-08-18-805193",
+ "act_title": "Arrêté du 18 août 2004 autorisant au titre de l'année 2004 l'ouverture d'un concours exceptionnel pour le recrutement d'agents des services techniques d'administration centrale du ministère de l'outre-mer",
+ "provision": "2004/08/arrete-2004-08-18-805193#text",
+ "quoted_words": "Les candidats devront adresser impérativement au plus tard le mardi 24 septembre 2004 inclus (le cachet de la poste faisant foi) un dossier comprenant une lettre de candidature et un curriculum vitae détaillé incluant les formations suivies et les emplois occupés, en précisant leur durée. Le candida",
+ "reason": "'mardi 24 septembre 2004': 2004-09-24 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m22bh43",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e82e4ee52205b719",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

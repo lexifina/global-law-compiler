@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "237aae333deed5f6bcfd23791d3d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/12/arrete-2016-12-07-623664",
+ "act_title": "Arrêté du 7 décembre 2016 portant ouverture du concours pour l'accès au cycle préparatoire du concours interne et du troisième concours d'admission aux cycles de formation des élèves directeurs des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 modifiée portant dispositions statutaires relatives à la fonction publique hospitalière",
+ "provision": "2016/12/arrete-2016-12-07-623664#text",
+ "quoted_words": "- le mercredi 8 mars 2016 de 9 heures à 13 heures.",
+ "reason": "'mercredi 8 mars 2016': 2016-03-08 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5mr3f7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dec7fc489e2e5551",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f4fc08f468ef70b44de876f750b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2005/BOE-A-2005-9964",
+ "act_title": "Orden EHA/1755/2005, de 6 de junio, por la que se establecen las reglas aplicables al tratamiento arancelario favorable de determinadas mercancías en razón de su naturaleza o de su destino especial.",
+ "provision": "estatal/orden/2005/BOE-A-2005-9964#pr:2",
+ "quoted_words": "documento adjunto a la misma, firmada por el vendedor de las mercancías de que se trate, siguiendo el modelo establecido en la parte A del anexo del Reglamento (CE) n.º 1147/2002, del Consejo, de 25 de junio de 2002.",
+ "reason": "cites Reglamento (CE) n.º 1147/2002, which is repealed since 2018-12-30 (replaced by CELEX 32018R0581)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-9964",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqqhk0a",
+ "proof_ids": []
+}

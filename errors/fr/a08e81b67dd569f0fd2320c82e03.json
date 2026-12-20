@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a08e81b67dd569f0fd2320c82e03",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-06-05-651158",
+ "act_title": "Arrêté du 5 juin 2023 relatif à la mise en œuvre des aides découplées hors « écorégime »",
+ "provision": "textes/arrete/2023/arrete-2023-06-05-651158#art:4",
+ "quoted_words": "06-2 du code rural et de la pêche maritime, une forme sociétaire bénéficiaire du paiement en faveur des jeunes agriculteurs prévu par l'article 50 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil, peut être considérée comme ayant droit au bénéfice de l'aide complémentaire au revenu",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m1w212c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d25eeaa184b8c218dd625f0d8c6e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2013/40",
+ "act_title": "Disposizioni collegate alla legge finanziaria 2014.",
+ "provision": "acts/legge-regionale/2013/40#art:10",
+ "quoted_words": "Modifica alla legge regionale 9 maggio 2003, n. 13 (Disposizioni per",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2014/03/15/14R00114/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm0kq14",
+ "proof_ids": []
+}

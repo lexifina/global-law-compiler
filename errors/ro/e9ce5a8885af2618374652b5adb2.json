@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9ce5a8885af2618374652b5adb2",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "local/hunedoara/hunedoara/2024/1",
+ "act_title": "Hotărârea Consiliului Local al Municipiului Hunedoara nr. 1/2024 privind aprobarea organizării rețelei școlare a unităților de învățământ preuniversitar de stat și particular de pe raza teritorială a Municipiului Hunedoara, pentru anul școlar 2024-2025",
+ "provision": "local/hunedoara/hunedoara/2024/1#pre",
+ "quoted_words": "Având în vedere Ordinul Ministrului Educației Naționale nr. 5039/2023 privind privind acordarea acreditării pentru unitatea de învățământ preuniversitar particular Grădinița „Happy Kids” din Municipiul Hunedoara, județul Hunedoara și Ordinul Ministrului Educației Naționale nr.4610/2017 privind acord",
+ "reason": "'privind privind': the word is printed twice",
+ "official_url": "https://emol.ro/hunedoara-hd/registru-hcl/138866",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ro",
+ "provision_key": "p:01ztveaea",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cbf42837c603643f6e02c0be9db4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-5438",
+ "act_title": "Real Decreto 340/2014, de 9 de mayo, por el que se establecen disposiciones en relación con la asistencia a los controles oficiales en establecimientos de producción de carne fresca de aves de corral y lagomorfos.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-5438#art:3",
+ "quoted_words": "como el personal identificado para desempeñar las funciones de asistente cumplan lo establecido en el capítulo III de la sección III del anexo I del Reglamento (CE) n.º 854/2004 del Parlamento Europeo y del Consejo, de 29 de abril de 2004.\n\n3. El personal que ejerza como asistente, deberá estar for",
+ "reason": "cites Reglamento (CE) n.º 854/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-5438",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsscw44",
+ "proof_ids": []
+}

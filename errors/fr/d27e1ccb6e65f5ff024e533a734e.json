@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d27e1ccb6e65f5ff024e533a734e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-07-22-823509",
+ "act_title": "Arrêté du 22 juillet 2004 portant modalités d'application du règlement (CE) n° 1535/03 de la Commission du 29 août 2003 relatif au régime d'aide aux produits transformés à base de fruits et légumes",
+ "provision": "textes/arrete/2004/arrete-2004-07-22-823509#art:3",
+ "quoted_words": "Les transformateurs exploitent à des fins économiques, sous leur propre responsabilité, une ou plusieurs usines disposant des installations pour la fabrication d'un ou plusieurs produits visés à l'article 2 du règlement (CE) n° 1535/03.",
+ "reason": "cites règlement (CE) n° 1535/03, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma6jcba",
+ "proof_ids": []
+}

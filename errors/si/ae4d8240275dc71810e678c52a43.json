@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae4d8240275dc71810e678c52a43",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2016/prav12479",
+ "act_title": "Pravilnik o finančnih spodbudah za energetsko učinkovitost, daljinsko ogrevanje in rabo obnovljivih virov energije",
+ "provision": "acts/pravilnik/2016/prav12479#art:15",
+ "quoted_words": "(2) Podjetje, ki prejme pomoč po pravilu »de minimis«, se presoja glede na definicijo enotnega podjetja, definiranega v 2. členu Uredbe (EU) št. 1407/2013.",
+ "reason": "cites Uredbe (EU) št. 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV12479",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021gw0ycb",
+ "proof_ids": []
+}

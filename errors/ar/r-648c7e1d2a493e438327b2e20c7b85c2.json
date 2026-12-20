@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:648c7e1d2a493e438327b2e20c7b85c2",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "acts/ordenanza/2007/8483",
+ "act_title": "ADHERIR LA MUNICIPALIDAD A LA LEY PROVINCIAL Nº 5801, PROMULGADA POR DECRETO PROVINCIAL Nº 2139/06 POR LA CUAL LA PROVINCIA DEL CHACO SE ADHIERE A LAS DISPOSICIONES DEL DECRETO NACIONAL Nº 1086/05, QUE APRUEBA EL DOCUMENTO TÍTULADO \\\"HACÍA UN PLAN NACIONAL CONTRA LA DISCRIMINACIÓN - LA DISCRIMINACIÓN EN LA ARGENTINA, DIAGNÓSTICO Y PROUESTA\\",
+ "provision": "acts/ordenanza/2007/8483#pre",
+ "quoted_words": "Lunes 01 de Diciembre de 2006",
+ "reason": "weekday",
+ "official_url": "https://digesto.resistencia.gob.ar/api/Norma/GetFile/Ordenanza%208483.pdf/8",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001pqsvfb",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_901b604c3049ef2e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

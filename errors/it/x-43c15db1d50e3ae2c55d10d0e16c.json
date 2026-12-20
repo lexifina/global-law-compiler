@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:43c15db1d50e3ae2c55d10d0e16c",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/dpr/1988/177",
+ "act_title": "Approvazione del regolamento di esecuzione della legge 26",
+ "provision": "normativa/dpr/1988/177#art:24",
+ "quoted_words": "legge 29 febbraio 1979, n. 38",
+ "reason": "1979-02-29; 66/67 act-date pairs for this number give 1979-02-09. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf74w35",
+ "proof_ids": []
+}

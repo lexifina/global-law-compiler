@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2ca3f66c3094ced213609c7a0a8",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "constitucion-politica",
+ "act_title": "CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE ZACATECAS",
+ "provision": "constitucion-politica#transitorios:2023-7-1",
+ "quoted_words": "SEGUNDO. Dentro de los 180 días siguientes a la publicación de este Decreto, la Legislatura del Estado deberá realizar las adecuaciones legales para para dar cumplimiento al presente Decreto.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=hTF27+Bm22HmIOkLTZzDmwpbK0qH8FqKQXdFnu1eApsi45DDGQXK0ttS/1463CxY",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01mm69nf7",
+ "proof_ids": []
+}

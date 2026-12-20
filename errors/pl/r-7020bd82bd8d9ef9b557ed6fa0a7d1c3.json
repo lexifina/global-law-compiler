@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7020bd82bd8d9ef9b557ed6fa0a7d1c3",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1938/170",
+ "act_title": "Ustawa z dnia 29 marca 1938 r. o konwersji obligacyj 7% pożyczki stabilizacyjnej, opiewających na funty szterlingów.",
+ "provision": "ustawa/1938/170#art:2",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1938/170",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0jjx0b",
+ "proof_ids": []
+}

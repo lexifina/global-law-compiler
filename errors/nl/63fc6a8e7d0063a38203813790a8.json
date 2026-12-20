@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63fc6a8e7d0063a38203813790a8",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2013/34150",
+ "act_title": "Regeling marktordening zuivel",
+ "provision": "ministeriele-regeling/2013/34150#art:1-1",
+ "quoted_words": "Verordening 657/2008: Verordening (EG) nr. 657/2008 van de Commissie van 10 juli 2008 houdende bepalingen voor de uitvoering van Verordening (EG) nr. 1234/2007 van de Raad ten aanzien van de toekenning van communautaire steun voor de verstrekking van melk en bepaalde zuivelproducten aan leerlingen i",
+ "reason": "cites Verordening (EG) nr. 657/2008, which is repealed since 2017-07-31 (replaced by CELEX 32017R0040)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034303",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvf294e",
+ "proof_ids": []
+}

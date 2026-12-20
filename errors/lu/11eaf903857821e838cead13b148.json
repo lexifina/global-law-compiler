@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11eaf903857821e838cead13b148",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "loi/1927/07/21/n1",
+ "act_title": "",
+ "provision": "loi/1927/07/21/n1#art:9",
+ "quoted_words": "ux crédirentiers nécessiteux de l'assurance-maladie et de l'assurance invalidité ainsi qu'aux bénéficiaires nécessiteux de rentes échues à l'étranger (crédit non limitatif et sans distinction d'exercice;. Le crédit inscrit sous le même article est réduit à fr. 595.000.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1qxga0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cf449be6bf4b7fc36a0a3ab1873",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2016/38296",
+ "act_title": "Beleidsregel ontheffing gerelateerde voertuigdocumenten 2016",
+ "provision": "zbo/2016/38296#art:13",
+ "quoted_words": "b. een oplegger voor vervoer ballastdelen voor een mobiele kraan waarbij de afstand tussen hart koppeling en achterzijde meer dan 12,00 m bedraagt, moet zijn voorzien van gedwongen besturing volgens ECE reglement R79 of richtlijn 70/311/EEG;",
+ "reason": "cites richtlijn 70/311/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0038343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw52x95",
+ "proof_ids": []
+}

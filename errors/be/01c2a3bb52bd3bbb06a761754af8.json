@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01c2a3bb52bd3bbb06a761754af8",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "autre/french-community/2012/2012A29256",
+ "act_title": "8 MARS 2012. - Décision de la Commission paritaire de l'enseignement fondamental libre non confessionnel - procédure électorale pour la mise en place ou le renouvellement des instances de concertation locales",
+ "provision": "autre/french-community/2012/2012A29256#art:1",
+ "quoted_words": "b) la liste des électeurs par bureau de vote et par ordre alphabétique. Elle doit mentionner le nom, prénom, date de naissance et sexe des électeurs ainsi que leur(s) lieux) de travail;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2012A29256&caller=list",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004fm3rb0",
+ "proof_ids": []
+}

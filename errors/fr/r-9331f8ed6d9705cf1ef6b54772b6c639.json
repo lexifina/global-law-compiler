@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9331f8ed6d9705cf1ef6b54772b6c639",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25212_PLU_20260327",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’École-Valentin",
+ "provision": "acts/reglement/2026/25212_PLU_20260327#title:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25212/7bb0bbdbc4b6195e8973973ab093b67c/25212_reglement_20260327.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v7e2e2",
+ "proof_ids": []
+}

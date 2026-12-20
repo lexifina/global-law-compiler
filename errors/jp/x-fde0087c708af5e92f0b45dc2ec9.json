@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fde0087c708af5e92f0b45dc2ec9",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/1968/law-1968-c2607-142085-12638414",
+ "act_title": "逗子市議会の議員その他非常勤の職員の公務災害補償等に関する条例施行規則",
+ "provision": "acts/regulation/1968/law-1968-c2607-142085-12638414#text",
+ "quoted_words": "改正後の逗子市議会の議員その他非常勤の職員の公務災害補償等に関する条例施行規則(以下「改正前の規則」という",
+ "reason": "Does the short title describe the opposite version? Two levels of amendment can justify different names.",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-142085-12638414&all=true&wt=json",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d3mzt84",
+ "proof_ids": []
+}

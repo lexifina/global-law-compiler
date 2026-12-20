@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce1051e7c4b33c0443c25efb2699",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "institutional-act/2025/01747",
+ "act_title": "DECISION OF THE MANAGEMENT BOARD OF THE EUROPEAN CENTRE FOR DISEASE PREVENTION AND CONTROL",
+ "provision": "institutional-act/2025/01747#art:5",
+ "quoted_words": "(d) formal and informal) procedures for cases of harassment;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025Q01747",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j6hbhcf",
+ "proof_ids": []
+}

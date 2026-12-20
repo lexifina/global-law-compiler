@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:247a56aed9964874179def93ca33a3f5",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto-de-alcaldia/2014/decreto-de-alcaldia-036-2014-mph-a",
+ "act_title": "Decreto de Alcaldía N.° 036-2014-MPH/A..",
+ "provision": "acts/decreto-de-alcaldia/2014/decreto-de-alcaldia-036-2014-mph-a#text",
+ "quoted_words": "jueves 06 de septiembre de 2014",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/10108659/8233359-decreto-de-alcaldia-n-036-2014-mph-a.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pnrt191",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_86732ed4b39ddbd4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a267f821786265a8b28082155ca",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2025/12",
+ "act_title": "Energiewet",
+ "provision": "wet/2025/12#art:1-1",
+ "quoted_words": "richtlijn 2009/73: Richtlijn 2009/73/EG van het Europees Parlement en de Raad van 13 juli 2009 betreffende gemeenschappelijke regels voor de interne markt voor gas en tot intrekking van Richtlijn 2003/55/EG (PbEU 2009, L 211);",
+ "reason": "cites Richtlijn 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "https://wetten.overheid.nl/BWBR0050714",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01ny4vm45",
+ "proof_ids": []
+}

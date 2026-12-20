@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2075cf559ac076e1a8f21be1963a",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/1993/4719412",
+ "act_title": "REGLAMENTO Interno del Comité Directivo del Distrito de Desarrollo Rural Xochimilco, D.F.",
+ "provision": "acts/reglamento/1993/4719412#art:28",
+ "quoted_words": "19. El Jefe del del Programa de Concentración Social y Servicios de Apoyo a la Producción;",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/4719412",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mqhm03a",
+ "proof_ids": []
+}

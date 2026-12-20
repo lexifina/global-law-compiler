@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "228926c5759ed331ea57d5c2fb1f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2021/43413",
+ "act_title": "Regeling bevordering schone wegvoertuigen",
+ "provision": "ministeriele-regeling/2021/43413#art:1",
+ "quoted_words": "Verordening nr. 661/2009: Verordening (EG) nr. 661/2009 van het Europees Parlement en de Raad van 13 juli 2009 betreffende typegoedkeuringsvoorschriften voor de algemene veiligheid van motorvoertuigen, aanhangwagens daarvan en daarvoor bestemde systemen, onderdelen en technische eenheden (PbEU 2009,",
+ "reason": "cites Verordening (EG) nr. 661/2009, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://wetten.overheid.nl/BWBR0045768",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nxcmsab",
+ "proof_ids": []
+}

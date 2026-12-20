@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65b173ccc09b0564e1247d58b0c1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/344",
+ "act_title": "Landbouwkwaliteitsbesluit 2007",
+ "provision": "amvb/2007/344#art:1",
+ "quoted_words": "– verordening (EU) 1333/2011: uitvoeringsverordening (EU) nr. 1333/2011 van de Commissie van 19 december 2011 tot vaststelling van handelsnormen voor bananen, voorschriften inzake de controle op de naleving van die handelsnormen en voorschriften betreffende de mededelingen in de sector bananen (PbEU",
+ "reason": "cites verordening (EU) 1333/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022535",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxnj3b",
+ "proof_ids": []
+}

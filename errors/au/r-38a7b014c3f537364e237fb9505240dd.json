@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:38a7b014c3f537364e237fb9505240dd",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2006/F2006B08381",
+ "act_title": "AD/CESSNA 400/97 Amdt 1 - Wing Front Spar Under Cap",
+ "provision": "acts/instrument/2006/F2006B08381#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B08381',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00353fae5",
+ "proof_ids": []
+}

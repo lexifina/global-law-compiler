@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "23c1fedb7f498106420c2a4d1c85",
+ "country": "cm",
+ "kind": "Numbers and dates",
+ "act": "lois/2013/2013-004",
+ "act_title": "LOI No 2013/004 DU 18 AVRIL 2013",
+ "provision": "lois/2013/2013-004#pre",
+ "quoted_words": "REPUBLIQUE DU CAMEROUN PAIX - TRAVAIL.:- PATRIE LOI No 2013/004 DU 18 AVRIL 2013 FIXANT LES INCITATIONS À L'INVESTISSEMENT PRIVÉ EN REPUBLIQUE DU CAMEROUN L'Assemblée Nationale a délibéré et adopté, en sa séance plénière du lundi 09 avril 2013 le projet de loi n° 9261PJUAN dont la teneur suit:",
+ "reason": "'lundi 09 avril 2013': 2013-04-09 is not a lundi",
+ "official_url": "https://www.assnat.cm/index.php/fr/lois/lois-adoptees/loi-no-2013-004-du-18-avril-2013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00bnctt6d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_78a3e472ed373f56",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "84dbc2962b5675a681fb5db9ef50",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto-ley/2018/BOE-A-2018-12257",
+ "act_title": "Real Decreto-ley 12/2018, de 7 de septiembre, de seguridad de las redes y sistemas de información.",
+ "provision": "estatal/real-decreto-ley/2018/BOE-A-2018-12257#art:8",
+ "quoted_words": "La Estrategia de Ciberseguridad Nacional abordará, entre otras cuestiones, las establecidas en el artículo 7 de la Directiva (UE) 2016/1148 del Parlamento Europeo y del Consejo, de 6 de julio de 2016.",
+ "reason": "cites Directiva (UE) 2016/1148, which is repealed since 2024-10-17 (replaced by CELEX 32022L2555)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12257",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00htn0p6e",
+ "proof_ids": []
+}

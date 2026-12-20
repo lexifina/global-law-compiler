@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e315acf4b4b8cdb83b555ff19423",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-04-22-904904",
+ "act_title": "Arrêté du 22 avril 2011 modifiant l'arrêté du 22 novembre 2005 relatif à la réception CE des tracteurs agricoles ou forestiers et de leurs systèmes, composants et entités techniques",
+ "provision": "textes/arrete/2011/arrete-2011-04-22-904904#art:3",
+ "quoted_words": "Pour ce qui concerne la compétence liée à l'application de la directive 76/763/CEE modifiée correspondant au domaine réglementé de la ligne 8.1 (siège de convoyeur) des annexes 1 et 2 de l'arrêté du 22 novembre 2005 susvisé :",
+ "reason": "cites directive 76/763/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0167)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7jxdfa",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "27285f26ec120f815e036212a44c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-08-20-635049",
+ "act_title": "Arrêté du 20 août 2003 relatif aux engagements agroenvironnementaux",
+ "provision": "textes/arrete/2003/arrete-2003-08-20-635049#art:4",
+ "quoted_words": "Le versement des aides est annuel en application du règlement (CE) n° 1257/1999 du 17 mai 1999.",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kcv1304",
+ "proof_ids": []
+}

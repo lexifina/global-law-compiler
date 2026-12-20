@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a1dd041b27ae0ce3b6b64d909e52",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rcsf/2016/2016-09-28-n1",
+ "act_title": "Commission de Surveillance du Secteur Financier - Conseil de Résolution - Règlement CSSF N° 16-06 relatif aux contributions ex ante à payer au Fonds de résolution Luxembourg.",
+ "provision": "acts/rcsf/2016/2016-09-28-n1#art:1",
+ "quoted_words": "4)«total du passif», le total du passif au sens de la ligne 310 du tableau F01.03 de l'annexe III et conformément aux instructions de l'annexe V du règlement d'exécution (UE) n° 680/2014 tel que modifié pour les succursales de l'Union, respectivement le total général figurant à la dernière ligne de",
+ "reason": "cites règlement d'exécution (UE) n° 680/2014, which is repealed since 2021-06-27 (replaced by CELEX 32021R0451)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rcsf/2016/09/28/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hwkgs29",
+ "proof_ids": []
+}

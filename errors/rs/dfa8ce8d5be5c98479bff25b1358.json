@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfa8ce8d5be5c98479bff25b1358",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2024/101-23",
+ "act_title": "Уредба о накнади трошкова полицијских службеника",
+ "provision": "uredba/2024/101-23#art:16",
+ "quoted_words": "Ако службени пут не започне у року од три дана од од датума који је у налогу за службени пут наведен као почетак путовањa, полицијски службеник дужан је да исплаћену аконтацију из става 1. овог члана врати наредног дана од истека наведеног рока.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/ad4db1b5-9540-4ece-ba11-d841a74d7227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020nz7kb8",
+ "proof_ids": []
+}

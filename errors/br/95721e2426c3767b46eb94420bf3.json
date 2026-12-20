@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "95721e2426c3767b46eb94420bf3",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/3326",
+ "act_title": "DECRETO 3326/2019",
+ "provision": "acts/decreto/2019/3326#art:2",
+ "quoted_words": "I – Aos servidores com carga horária semanal de 40 (trinta) horas ou mais será devido 100% (cem por cento) do valor mensal correspondente ao Programa de Suplementação Alimentar;",
+ "reason": "'40 (trinta)': the words say 30, the figures 40",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/86374011-5395-4f94-8d9d-569f0e08d7d3/resource/05dcb87f-afbd-472f-a0ba-6a0ccd2273e9/download/cigadados_publicacoes_2019_05_31.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006a8bg09",
+ "proof_ids": []
+}

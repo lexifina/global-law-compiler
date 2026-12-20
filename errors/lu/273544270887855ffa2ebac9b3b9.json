@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "273544270887855ffa2ebac9b3b9",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2022/12/23/a693",
+ "act_title": "",
+ "provision": "loi/2022/12/23/a693#art:5",
+ "quoted_words": "- 5° la copie du contrat de travail ou tout document équivalent au sens de la directive 91/533/CEE du Conseil du 14 octobre 1991 relative à l’obligation de l’employeur d’informer le travailleur des conditions applicables au contrat ou à la relation de travail, telle que transposée par la législation",
+ "reason": "cites directive 91/533/CEE, which is repealed since 2022-07-31 (replaced by CELEX 32019L1152)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j070942",
+ "proof_ids": []
+}

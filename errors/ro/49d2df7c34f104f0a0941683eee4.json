@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "49d2df7c34f104f0a0941683eee4",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/finante/1998/1290",
+ "act_title": "Ordinul nr. 1.290/1998 privind prospectul de emisiune al unor certificate de trezorerie cu discont",
+ "provision": "ordin/finante/1998/1290#art:3",
+ "quoted_words": "e) joi, 9 septembrie 1998 - seria C5 98.09.09, la 55 de zile;",
+ "reason": "'joi, 9 septembrie 1998': 1998-09-09 is not a joi",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/15065",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zyvt996",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ca00bbb58cbee28c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:ad740b7f2bd264abb3695f622e1e",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "title-36-part-0007",
+ "act_title": "Title 36 of the Code of Federal Regulations (Parks, Forests, and Public Property), Part 7",
+ "provision": "title-36-part-0007#sec:51",
+ "quoted_words": "107°8′9″ N",
+ "reason": "Does the printed location break the usual notation for latitude and longitude? Discount rounding, bearings and alternative conventions. Do not guess an intended point.",
+ "official_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title36-vol1/xml/CFR-2024-title36-vol1-sec7-51.xml",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0284yy66a",
+ "proof_ids": []
+}

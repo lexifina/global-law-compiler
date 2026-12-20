@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:77443e7a9478b5d1051204e9312dbedb",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2008/sheldon-2008-05-26",
+ "act_title": "Land Use and Development Regulations",
+ "provision": "acts/zoning-regulation/2008/sheldon-2008-05-26#sec:9.3~2",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Sheldon_Adopted_ZoningBylaws_May_2008.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274tec36",
+ "proof_ids": []
+}

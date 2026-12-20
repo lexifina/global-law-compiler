@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c587c747528c215b2506a04d969b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/01/arrete-2020-01-17-439499",
+ "act_title": "Arrêté du 17 janvier 2020 autorisant au titre de l'année 2020 l'ouverture de concours pour le recrutement de directeurs de recherche de 1re classe à l'Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (INRAE)",
+ "provision": "2020/01/arrete-2020-01-17-439499#text",
+ "quoted_words": "La date d'ouverture des inscriptions est fixée au lundi 30 janvier 2020.",
+ "reason": "'lundi 30 janvier 2020': 2020-01-30 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4pjn02",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d923a292b9db5d23",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

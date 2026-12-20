@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:8b4f9f76de6bd1cdca8f2651d63b9fb6",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "acts/ordenanza/2001/5528",
+ "act_title": "ADHIERASE LA MUNICIPALIDAD A LOS TERMINOS DE LA LEY PROVINCIAL N° 4812 PROMULGADA POR EL DECRETO N°2218.",
+ "provision": "acts/ordenanza/2001/5528#art:3",
+ "quoted_words": "VIERNES 16 DE DICIEMBRE DE 2000",
+ "reason": "weekday",
+ "official_url": "https://digesto.resistencia.gob.ar/api/Norma/GetFile/Ordenanza%205528.pdf/8",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001ppsve3",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_a8c96370158f69f7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

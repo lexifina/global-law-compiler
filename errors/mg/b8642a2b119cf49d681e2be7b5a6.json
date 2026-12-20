@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b8642a2b119cf49d681e2be7b5a6",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2008/21528-2008-fixant-les-dates-des-examens-et-concours-relevant",
+ "act_title": "Arrêté n° 21528/2008 du 3 décembre 2008 fixant les dates des examens et concours relevant de la Direction de l'Education Fondamentale et Préscolaire du Ministère de l'Education Nationale pour l'année scolaire 2008-2009",
+ "provision": "arretes/2008/21528-2008-fixant-les-dates-des-examens-et-concours-relevant#art:1",
+ "quoted_words": "Vendredi 25 juin 2009 à 18heures",
+ "reason": "'Vendredi 25 juin 2009': 2009-06-25 is not a Vendredi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=21528/2008#id=40066",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jxr3f69",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f6e1e7ba01c5ddfb",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

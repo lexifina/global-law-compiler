@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6b2cb047bf75aa09926e4716e7d8",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1969/69-1581-sg-esj-periodes-dinterruption-des-classes-pour-lannee",
+ "act_title": "Décision n° 69-1581/SG/ESJ fixant les périodes d’interruption des classes pour l’année",
+ "provision": "decisions/1969/69-1581-sg-esj-periodes-dinterruption-des-classes-pour-lannee#art:1",
+ "quoted_words": "Noël. —_ Du samedi 21 décembre 1969, après les classes de l’après-midi, au vendredi 2 janvier 1970, au matin.",
+ "reason": "'samedi 21 décembre 1969': 1969-12-21 is not a samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n-69-1581-sg-esj-fixant-les-periodes-dinterruption-des-classes-pour-lannee/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9et862",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d2f09fae295f4ebe",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

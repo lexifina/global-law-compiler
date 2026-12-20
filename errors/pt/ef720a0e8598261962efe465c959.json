@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef720a0e8598261962efe465c959",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1995/327",
+ "act_title": "Decreto-Lei n.º 327/95",
+ "provision": "legislacao/decreto-lei/1995/327#ann:vii",
+ "quoted_words": "1 - Todos os parques de campismo devem ter, disponível vinte e quatro horas horas por dia, equipamento de primeiros socorros ou um posto médico, para a prestação de uma primeira assistência.",
+ "reason": "'horas horas': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/327-1995-633726",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yys1b03",
+ "proof_ids": []
+}

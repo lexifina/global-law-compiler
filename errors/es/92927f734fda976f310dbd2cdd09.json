@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92927f734fda976f310dbd2cdd09",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-22499",
+ "act_title": "Real Decreto 787/2023, de 17 de octubre, por el que se dictan disposiciones para regular el sistema de trazabilidad, identificación y registro de determinadas especies de animales terrestres en cautividad.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-22499#disp-derogatoria",
+ "quoted_words": "j) El artículo 15 del del Real Decreto 360/2009, de 23 de marzo, por el que se establecen las bases del programa coordinado de lucha, control y erradicación de la enfermedad de Aujeszky.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22499",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw1mp8b",
+ "proof_ids": []
+}

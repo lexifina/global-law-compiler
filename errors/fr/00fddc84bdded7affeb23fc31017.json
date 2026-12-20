@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "00fddc84bdded7affeb23fc31017",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-03-25-623190",
+ "act_title": "Arrêté du 25 mars 1997 relatif à la délivrance des autorisations de transport routier international de voyageurs",
+ "provision": "textes/arrete/1997/arrete-1997-03-25-623190#art:1",
+ "quoted_words": "tional de voyageurs, en provenance et à destination de pays tiers à l'Union européenne et à l'Espace économique européen qui ne sont pas régis par le règlement (CEE) n° 684/92 du Conseil du 16 mars 1992 établissant des règles communes pour les transports internationaux de voyageurs effectués par aut",
+ "reason": "cites règlement (CEE) n° 684/92, which is repealed since 2011-12-03 (replaced by CELEX 32009R1073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k4hs145",
+ "proof_ids": []
+}

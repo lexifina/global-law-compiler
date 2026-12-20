@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed02aa1d151a78a5a21b31019f32",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1378",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione del cemento, amianto-cemento e la produzione promiscua di cemento, calce e gesso.",
+ "provision": "normativa/dpr/1960/1378#ccnl:11/dicembre:1958/art:21",
+ "quoted_words": "fettuato di notte nel qual caso il rimborso avverra' in base alla prima classe: per percorsi via mare in base alla prima classe per tutte le categorie) e di vitto ed eventuale alloggio in corso di trasferimento per se' e per le persone di famiglia che con lui convivono e lo seguono nel trasferimento",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c697f91",
+ "proof_ids": []
+}

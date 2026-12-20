@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee29b40640a60ba7b6a2410bb6a0",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-12-18-747214",
+ "act_title": "Arrêté du 18 décembre 2007 relatif aux déclarations faites par voie électronique",
+ "provision": "textes/arrete/2007/arrete-2007-12-18-747214#art:1",
+ "quoted_words": "remplir les conditions requises par la réglementation et relevant de l'article 62 du règlement (CEE) n° 2913/92/CE du Conseil du",
+ "reason": "cites règlement (CEE) n° 2913/92/CE, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nb5c66d",
+ "proof_ids": []
+}

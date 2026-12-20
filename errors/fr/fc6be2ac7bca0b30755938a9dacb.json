@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fc6be2ac7bca0b30755938a9dacb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/12/decision-2021-1352-548741",
+ "act_title": "Décision n° 2021-1352 du 15 décembre 2021 portant sanction à l'encontre de la SARL Chlorophylle FM",
+ "provision": "2021/12/decision-2021-1352-548741#pre",
+ "quoted_words": "4. Il ressort du compte rendu d'écoute des programmes diffusés sur le service « Plein Cœur Auvergne » le jeudi 16 avril 2019 de 6 heures à 22 heures à Moulins que, outre les journaux d'information sur l'actualité nationale qui, au surplus, sont fournis par un tiers et ne correspondent pas ainsi à de",
+ "reason": "'jeudi 16 avril 2019': 2019-04-16 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmd58ad",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_b1b44e812b6a3c4d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

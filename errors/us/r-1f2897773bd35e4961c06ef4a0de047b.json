@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1f2897773bd35e4961c06ef4a0de047b",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/title-32B/32B-8c-301",
+ "act_title": "Utah Code § 32B-8c-301. Specific operational requirements for arena license.",
+ "provision": "code/title-32B/32B-8c-301#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:027357b00",
+ "proof_ids": []
+}

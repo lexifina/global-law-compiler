@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "64b5c46bdeef3fe3eb75d42ca09c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1956/448",
+ "act_title": "Norme di attuazione dello Statuto speciale per il Trentino-Alto Adige per trasferimento dallo Stato alla Regione di beni patrimoniali disponibili.",
+ "provision": "normativa/dpr/1956/448#art:1",
+ "quoted_words": "I beni disponibili dello Stato descritti nell'elenco unito al presente (decreto sono trasferiti dal Patrimonio dello Stato a quello della Regione Trentino-Alto Adige nello stato di fatto e di diritto in cui si trovano con tutti gli oneri e pesi inerenti, le servitu' attive e passive sia apparenti si",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cep63f2",
+ "proof_ids": []
+}

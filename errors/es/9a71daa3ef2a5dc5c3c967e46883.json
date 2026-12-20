@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a71daa3ef2a5dc5c3c967e46883",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2013/BOE-A-2013-11461",
+ "act_title": "Orden IET/2013/2013, de 31 de octubre, por la que se regula el mecanismo competitivo de asignación del servicio de gestión de la demanda de interrumpibilidad.",
+ "provision": "estatal/orden/2013/BOE-A-2013-11461#art:10",
+ "quoted_words": "6. En caso de discrepancias se estará a lo dispuesto en el párrafo 2.º del artículo 12.1.b) de la Ley 3/2013, de de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11461",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsdn28f",
+ "proof_ids": []
+}

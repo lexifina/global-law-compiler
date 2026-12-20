@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9b3e7fa549fcae47280b4b2979bc797b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/200073112_PLUi_20250918",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC Sud Sarthe",
+ "provision": "acts/reglement/2025/200073112_PLUi_20250918#text",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200073112/b887c976d0557f5c1c3d9ed0050111c8/200073112_reglement_20250918.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwgth67",
+ "proof_ids": []
+}

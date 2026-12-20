@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eafa11b016ed4639cd2df43e34e4dc73",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/statutory-instrument/1985/279",
+ "act_title": "S.I. No. 279/1985 - Merchant Shipping (Fire Protection) Rules 1985.",
+ "provision": "acts/statutory-instrument/1985/279#text",
+ "quoted_words": "shall shall",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/1985/si/279/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vsydz36",
+ "proof_ids": []
+}

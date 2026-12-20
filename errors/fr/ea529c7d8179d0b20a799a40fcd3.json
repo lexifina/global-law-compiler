@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ea529c7d8179d0b20a799a40fcd3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2001/11/arrete-2001-11-19-763904",
+ "act_title": "Arrêté du 19 novembre 2001 autorisant au titre de l'année 2002 l'ouverture de concours pour le recrutement de secrétaires administratifs du ministère de la défense et de la Caisse nationale militaire de sécurité sociale (femmes et hommes)",
+ "provision": "2001/11/arrete-2001-11-19-763904#text",
+ "quoted_words": "La date des épreuves écrites d'admissibilité est fixée au jeudi 31 janvier 2001.",
+ "reason": "'jeudi 31 janvier 2001': 2001-01-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ky74d2d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2b1ecca3e0c6bbc9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

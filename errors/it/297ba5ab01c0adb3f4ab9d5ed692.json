@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "297ba5ab01c0adb3f4ab9d5ed692",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1960/1627",
+ "act_title": "Approvazione del nuovo statuto dell'Ente autonomo \"Mostra mercato nazionale dei vini tipici e pregiati\", con sede in Siena.",
+ "provision": "normativa/dpr/1960/1627#art:2",
+ "quoted_words": "Associazione provinciale degli agricoltori di di Siena; Unione provinciale senese artigiani - Siena; Banca popolare senese - Siena;",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c9ja2bc",
+ "proof_ids": []
+}

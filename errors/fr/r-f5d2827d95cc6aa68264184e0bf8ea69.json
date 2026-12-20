@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f5d2827d95cc6aa68264184e0bf8ea69",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2016/84021_PLU_20160316",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Brantes",
+ "provision": "acts/reglement/2016/84021_PLU_20160316#doc:2/chap:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_84021/ca40104718d8862da2ed7f832ecded7f/84021_reglement_20160316.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029txwpbe",
+ "proof_ids": []
+}

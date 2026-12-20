@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8a43c7f049c0426ec17aeb920cd0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/12/arrete-2020-11-23-580422",
+ "act_title": "Arrêté du 23 novembre 2020 portant ouverture d'un examen professionnel pour l'accès par voie d'avancement au grade d'assistant socio-éducatif de classe exceptionnelle (session 2021)",
+ "provision": "2020/12/arrete-2020-11-23-580422#text",
+ "quoted_words": "mpter du vendredi 26 mars 2021 dans les locaux du centre de gestion de Seine-et-Marne à Lieusaint (77). L'épreuve d'admission se tiendra à compter du lundi 1er juin 2021 dans les locaux du centre de gestion de Seine-et-Marne.\n\nLe centre de gestion de Seine-et-Marne se réserve la possibilité au regar",
+ "reason": "'lundi 1er juin 2021': 2021-06-01 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00maceqea",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_978e93240de4334f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

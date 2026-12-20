@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3863c7ea2942ff83cc80fab33ccb",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihocesky/obec-drhovle/2023/1",
+ "act_title": "Stanovení systému odpadového hospodářství",
+ "provision": "local/jihocesky/obec-drhovle/2023/1#art:5",
+ "quoted_words": "Objemný odpad lze také odevzdávat odevzdávat ve sběrném místě obce, které je umístěno na parcele č. 271/14 v k.ú. Drhovle, pod areálem bývalé bramborárny v Drhovli.",
+ "reason": "'odevzdávat odevzdávat': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPXYNYP4RKIDPB2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00ebgnbad",
+ "proof_ids": []
+}

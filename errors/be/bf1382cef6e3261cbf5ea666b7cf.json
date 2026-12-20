@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "bf1382cef6e3261cbf5ea666b7cf",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/sante-publique-securite-chaine-alimentaire-envir/2019/2020010285",
+ "act_title": "3 DECEMBRE 2019. - Arrêté royal déterminant l'attribution d'une contribution financière du gouvernement fédéral belge à Natuurpunt",
+ "provision": "arrete/sante-publique-securite-chaine-alimentaire-envir/2019/2020010285#art:2",
+ "quoted_words": "La période couverte par la subvention prend cours le 1er octobre 2019 et se termine le 31 septembre 2020.",
+ "reason": "'31 septembre 2020': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2020010285&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004gwnp3e",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_85ee0cd0dcf959dc",
+  "pf-1402003c310f#date_2020_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

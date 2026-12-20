@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2f8890abaf1936401349764d513",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2024/sv252-68555",
+ "act_title": "Правилник за организацијата и управувањето со врвните национални интернет домени",
+ "provision": "pravilnik/2024/sv252-68555#art:43",
+ "quoted_words": ".mk домен и врвниот македонски .мкд домен („Службен весник на РМ“ бр. 88 од 5.6.2014 година и Правилникот за изменување и дополнување на правилникот за за организацијата и управувањето со врвниот македонски .mk домен и врвниот македонски .мкд домен(„Службен весник на РМ“ број 22.1.2016 година).",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=68555",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k3j2n1f",
+ "proof_ids": []
+}

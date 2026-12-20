@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "975ec937db1704aa96b2d6cbf486",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/1965/blvg",
+ "act_title": "",
+ "provision": "bundesgesetze/1965/blvg#par:6",
+ "quoted_words": "§ 6. Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig nicht die Erteilung wöchentlicher Unterrichtsstunden Wochenstunden), sondern",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jpkd71",
+ "proof_ids": []
+}

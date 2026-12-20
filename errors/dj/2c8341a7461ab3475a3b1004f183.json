@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2c8341a7461ab3475a3b1004f183",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/1994/94-0039-pr-mec-date-des-elections-consulaires-et-la-repartition",
+ "act_title": "Décret n° 94-0039/PR/MEC fixant la date des élections consulaires et la répartition des sièges à pourvoir entre résidents nationaux et étrangers",
+ "provision": "decrets/1994/94-0039-pr-mec-date-des-elections-consulaires-et-la-repartition#art:1",
+ "quoted_words": "Art. 6. Les candidatures devront être adressées au plus tard le jeudi 13 mars 1994 à Monsieur le Ministre de l’Économie et du Commerce, service des Affaires Économique et des Prix.",
+ "reason": "'jeudi 13 mars 1994': 1994-03-13 is not a jeudi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n94-0039-pr-mec-fixant-la-date-des-elections-consulaires-et-la-repartition-des-sieges-a-pourvoir-entre-residents-nationaux-et-etrangers/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00fa9xma2",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_551337930ab5d041",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

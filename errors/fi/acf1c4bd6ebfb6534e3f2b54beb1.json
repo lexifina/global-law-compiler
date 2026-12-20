@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "acf1c4bd6ebfb6534e3f2b54beb1",
+ "country": "fi",
+ "kind": "Numbers and dates",
+ "act": "saadoskokoelma/1994/0xxx/818",
+ "act_title": "818/1994 Asetus työllisyysasetuksen muuttamisesta",
+ "provision": "saadoskokoelma/1994/0xxx/818#pre",
+ "quoted_words": "Työministerin esittelystä muutetaan 29 päivänä helmikuuta 1993 annetun työllisyysasetuksen (130/93) 20 §:n 4 momentti, 21 §:n 1 momentin 5 kohta, 22 §:n 1 momentin 2 kohta, 41 §:n 1 momentti, 46 §:n 1 momentti ja 47 §, sellaisena kuin näistä 47 § on muutettuna 17 päivänä joulukuuta 1993 annetussa as",
+ "reason": "'29 päivänä helmikuuta 1993': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fi",
+ "provision_key": "p:00jbp39dd",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-c8c3b6cae5a0#date_1993_2_29"
+ ]
+}

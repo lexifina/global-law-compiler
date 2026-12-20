@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1452229dffabd38eca0a2a33f0b4",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2018/decreto-de-alcaldia-008-2018-mdlo",
+ "act_title": "Aprueban Reglamento del artículo 59° de la Ordenanza N° 456-CDLO mediante la cual se aprobó la estructura orgánica y se modificó el ROF de la Municipalidad",
+ "provision": "acts/decreto-de-alcaldia/2018/decreto-de-alcaldia-008-2018-mdlo#text",
+ "quoted_words": "Que, mediante Informe Nº 380-2018-MDLO/GAJ, de fecha 24 de setiembre de 2018, la la Gerencia de Asesoría Jurídica, opina favorablemente para que mediante decreto de alcaldía se reglamente el artículo 59º de la Ordenanza 456-CDLO, publicada en el Diario Oficial El Peruano el 30 de abril de 2017, en e",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://busquedas.elperuano.pe/dispositivo/NL/1704901-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ppw6pa7",
+ "proof_ids": []
+}

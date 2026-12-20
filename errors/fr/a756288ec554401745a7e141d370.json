@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a756288ec554401745a7e141d370",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2022/arrete-2022-12-27-824451",
+ "act_title": "Arrêté du 27 décembre 2022 relatif au carnet d'information du logement",
+ "provision": "textes/arrete/2022/arrete-2022-12-27-824451#art:7",
+ "quoted_words": "bitation : la nature de l'équipement (marque, modèle, énergie, mode d'évacuation, numéro de série, puissance), l'étiquetage énergétique au sens de la directive 2010/30/UE du Parlement européen et du Conseil du 19 mai 2010 ;\n\n- en cas de raccordement à un réseau de chaleur ou de froid : le poste de l",
+ "reason": "cites directive 2010/30/UE, which is repealed since 2017-07-31 (replaced by CELEX 32017R1369)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwsa6b6",
+ "proof_ids": []
+}

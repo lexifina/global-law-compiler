@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2c449931f3e377b740ee6d4a13bf",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1980/80-1506-sg-en-periodes-dinterruption-des-classes-pour-lannee-s",
+ "act_title": "Décision n° 80-1506/SG/EN Fixant périodes d’interruption des classes pour l’année scolaire 1980/1981 et la rentrée 1981/1982.",
+ "provision": "decisions/1980/80-1506-sg-en-periodes-dinterruption-des-classes-pour-lannee-s#art:1",
+ "quoted_words": "– Au Mardi 9 Mars 1981 au matin.",
+ "reason": "'Mardi 9 Mars 1981': 1981-03-09 is not a Mardi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n80-1506-sg-en-fixant-periodes-dinterruption-des-classes-pour-lannee-scolaire-1980-1981-et-la-rentree-1981-1982/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9fb6a2",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_0fdeb52f03fe191e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:22eca345c07b9b2c0b288ce034e2168b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/38269_PLU_20260305",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Mure",
+ "provision": "acts/reglement/2026/38269_PLU_20260305#title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38269/833f2fa21b3acea64d53ce57beffb93d/38269_reglement_20260305.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vbyja5",
+ "proof_ids": []
+}

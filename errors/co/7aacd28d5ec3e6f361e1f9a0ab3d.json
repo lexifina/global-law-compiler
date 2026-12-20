@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7aacd28d5ec3e6f361e1f9a0ab3d",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2015/decreto--1076-2015",
+ "act_title": "Decreto 1076 de 2015",
+ "provision": "acts/decree/2015/decreto--1076-2015#art:2.2.2.3.10.2",
+ "quoted_words": "El Ministerio de Ambiente y Desarrollo Sostenible, deberá adoptar los protocolos para para los sectores de energía, hidrocarburos y minería, antes del 15 de octubre de 2015.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/decreto_1076_2015.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cy0sw16",
+ "proof_ids": []
+}

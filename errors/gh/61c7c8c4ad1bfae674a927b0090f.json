@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61c7c8c4ad1bfae674a927b0090f",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1993/459-courts",
+ "act_title": "Courts Act, 1993 (Act 459)",
+ "provision": "acts/1993/459-courts#sec:42",
+ "quoted_words": "(i) in personal actions arising under contract or tort or for the recovery of any liquidated sum, where the amount claimed is not more than ¢100 million;",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1993-07-06",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1792",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtx3jd9",
+ "proof_ids": []
+}

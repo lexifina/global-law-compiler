@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dcf9806e7e0e28ca973060ee9bc2",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2008/sd-0294-temporary-imposition-of-20-mph-speed-limit-order-2oo8",
+ "act_title": "(TEMPORARY IMPOSITION OF 20 MPH SPEED LIMIT) ORDER 2OO8",
+ "provision": "statutory-documents/2008/sd-0294-temporary-imposition-of-20-mph-speed-limit-order-2oo8#text",
+ "quoted_words": "Limit) Order 2008 and shall come into operation at 6.00am on Tuesday 28 April 2008.",
+ "reason": "'Tuesday 28 April 2008': 2008-04-28 is not a Tuesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b6dd149ad3c78319",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

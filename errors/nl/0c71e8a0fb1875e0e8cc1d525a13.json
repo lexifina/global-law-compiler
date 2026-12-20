@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c71e8a0fb1875e0e8cc1d525a13",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR610887",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Fryslân houdende regels omtrent de subsidiëring van activiteiten in het kader van het Regionaal Programma KRW Landbouw in de provincie Fryslân Subsidieregeling Regionaal Programma KRW Landbouw Fryslân",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR610887#art:5.2",
+ "quoted_words": "tor of inwinnen van advies. De subsidievoorwaarden en maximale hoogte van de subsidie in dit hoofdstuk is aan strikte Europese regels gebonden uit de Landbouwvrijstellingsverordening (EU) nr. 702/2014. Deze varieert tussen de €1500 voor een advies, tot 40% van de kosten bij investeringen op het land",
+ "reason": "cites Landbouwvrijstellingsverordening (EU) nr. 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR610887/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8dcjc6",
+ "proof_ids": []
+}

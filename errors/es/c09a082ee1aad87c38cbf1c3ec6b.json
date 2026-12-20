@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c09a082ee1aad87c38cbf1c3ec6b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-10573",
+ "act_title": "Real Decreto 461/2002, de 24 de mayo, por el que se concretan determinados aspectos de la normativa comunitaria en el sector del azúcar.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-10573#art:13",
+ "quoted_words": "b) Toda la producción de azúcar A y de azúcar B, o una parte de la misma, que se convierta en azúcar C, en aplicación del artículo 10 del Reglamento (CE) 1260/2001, del Consejo, de 19 de junio.",
+ "reason": "cites Reglamento (CE) 1260/2001, which is repealed since 2006-06-30 (replaced by CELEX 32006R0318)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10573",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq0h9c0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4f4657ab2a869e1300c7b96b9049",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-07-19-633224",
+ "act_title": "Arrêté du 19 juillet 2002 fixant les conditions sanitaires pour l'importation et le transit, sur le territoire métropolitain et dans les départements d'outre-mer, des animaux vivants et de certains de leurs produits visés à l'article L. 236-1 du code rural",
+ "provision": "textes/arrete/2002/arrete-2002-07-19-633224#art:2",
+ "quoted_words": "h) Déclarant : toute personne physique ou morale qui, conformément au point 18 de l'article 4 du règlement (CEE) n° 2913/92 du Conseil susvisé, fait la déclaration en douane en son nom propre ou celle au nom de laquelle une déclaration en douane est faite ;",
+ "reason": "cites règlement (CEE) n° 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjj7c36",
+ "proof_ids": []
+}

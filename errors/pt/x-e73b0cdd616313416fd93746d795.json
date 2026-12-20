@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:e73b0cdd616313416fd93746d795",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/portaria/2015/418",
+ "act_title": "Portaria n.º 418/2015",
+ "provision": "legislacao/portaria/2015/418#text",
+ "quoted_words": "(CE) n.º 1305/2013",
+ "reason": "1305/2013: 272/272 European mentions use EU, consistent with 2013 numbering. Held title: REGULATION (EU) No 1305/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/418-2015-72854782",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zeqdc74",
+ "proof_ids": []
+}

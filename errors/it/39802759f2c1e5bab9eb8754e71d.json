@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "39802759f2c1e5bab9eb8754e71d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/133",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Genova.",
+ "provision": "normativa/dpr/1964/133#art:1",
+ "quoted_words": "Anatomia del sistema nervoso centrale e periferico 1° anno);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckhxq5e",
+ "proof_ids": []
+}

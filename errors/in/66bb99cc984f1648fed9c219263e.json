@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "66bb99cc984f1648fed9c219263e",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2015/07/30",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2015/07/30#jharkhand:537",
+ "quoted_words": "Jharkhand Gazette (Extraordinary), Friday 24th June, 2015",
+ "reason": "'Friday 24th June, 2015': 2015-06-24 is not a Friday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:01110k2d5",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_85f4d9478b9a7e51",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:60d77ca059902cf1dc25c8bb75ce0b7e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/91390_PLU_20241219",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Mérévillois",
+ "provision": "acts/reglement/2024/91390_PLU_20241219#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91390/01d6c21c6b775f3799f9207f7ad44e88/91390_reglement_20241219.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyspab8",
+ "proof_ids": []
+}

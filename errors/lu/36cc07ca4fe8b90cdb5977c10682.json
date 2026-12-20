@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36cc07ca4fe8b90cdb5977c10682",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/1994/1994-02-04-n3",
+ "act_title": "Règlement grand-ducal du 4 février 1994 établissant les normes minimales relatives à la protection des veaux.",
+ "provision": "acts/rgd/1994/1994-02-04-n3#art:8",
+ "quoted_words": "En ce qui concerne les relations avec les pays tiers, les dispositions du chapitre III de la directive 91/496/CEE sont d'application.",
+ "reason": "cites directive 91/496/CEE, which is repealed since 2019-12-13 (replaced by CELEX 32009L0156, 32017R0625)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1994/02/04/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxg7v6c",
+ "proof_ids": []
+}

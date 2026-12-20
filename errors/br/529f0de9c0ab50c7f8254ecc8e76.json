@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "529f0de9c0ab50c7f8254ecc8e76",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/2.164",
+ "act_title": "DECRETO N. 2.164 DE 18 DE SETEMBRO DE 2.015",
+ "provision": "acts/decreto/2015/2.164#art:1",
+ "quoted_words": "Art. 1º Fica suspensa temporariamente a gratuidade dos seguintes serviços serviços previstos na lei 1.762 de 14 de setembro de 2.015.",
+ "reason": "'serviços serviços': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/97bbe4a9-c7f0-421d-afd3-67bc73665867/resource/5dfeb575-14c2-4cd3-aa71-a76856b21019/download/cigadados_publicacoes_2015_09_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007ja7v5b",
+ "proof_ids": []
+}

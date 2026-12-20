@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a16e1820caa7d66a430ee175a34b",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2014/basag",
+ "act_title": "",
+ "provision": "bundesgesetze/2014/basag#par:96",
+ "quoted_words": "(2) Die Abwicklungsbehörde hat die gemäß Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates des Europäisch",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gp7d2b",
+ "proof_ids": []
+}

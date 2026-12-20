@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07157b6ec7499fcb4f8696df8859",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r543-174",
+ "quoted_words": "tic in vitro ou accessoire d'un dispositif médical de diagnostic in vitro au sens de l'article 1er, paragraphe 2, point b ou c, respectivement, de la directive 98/79/CE du Parlement européen et du Conseil du 27 octobre 1998 relative aux dispositifs médicaux de diagnostic in vitro et qui est un équip",
+ "reason": "cites directive 98/79/CE, which is repealed since 2022-05-25 (replaced by CELEX 32017R0746)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n63p2fb",
+ "proof_ids": []
+}

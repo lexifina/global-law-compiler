@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6e51c9935e7556c9047898e7f9f5",
+ "country": "ca",
+ "kind": "Numbers and dates",
+ "act": "acts/bylaw/2010/2010-165",
+ "act_title": "2010-165 | City of North Bay",
+ "provision": "acts/bylaw/2010/2010-165#text",
+ "quoted_words": "Meeting held on Monday, June 16th 2010 Council authorized these amendments",
+ "reason": "'Monday, June 16th 2010': 2010-06-16 is not a Monday",
+ "official_url": "https://northbay.ca/media/hgun5k3a/2010_165.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00aem6209",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_63a34e14e9ba5454",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

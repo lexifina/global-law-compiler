@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f68dd01cc08c1ab9ac636280b1db",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2007/10/45-218406",
+ "act_title": "تعديل قرار مجلس الوزراء رقم 57 تاريخ 18/5/2006 (المتعلق بالموافقة على استئناف مدرس عمله)",
+ "provision": "القرارات/2007/10/45-218406#text",
+ "quoted_words": "ـ قرار مجلس الوزراء رقم 57 تاريخ 18/5/2006 الموافقة على استئناف المدرس علي عفيف وهبي عمله من مطلع العام الدراسي 2006 ـ 2007).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=218406&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2qzs4d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "559e4d33dbfc5e9411c3e15b6d12",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2002/1112",
+ "act_title": "Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze",
+ "provision": "acts/DU/2002/1112#art:128b",
+ "quoted_words": "2)    warunki       zatwierdzenia,     o którym    mowa     w art. 9 ust. 1 rozporządzenia",
+ "reason": "cites rozporządzenia\n      nr 1034/2011/UE, which is repealed since 2020-01-01 (replaced by CELEX 32016R1377, 32017R0373)",
+ "official_url": "https://eli.gov.pl/eli/DU/2002/1112/ogl",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:029ap70c0",
+ "proof_ids": []
+}

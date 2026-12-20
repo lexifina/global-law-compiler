@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a32c50c6789d1c2206becab22abb",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/123-BWBR0022160",
+ "act_title": "Regeling Geneesmiddelenwet",
+ "provision": "ministeriele-regeling/2007/123-BWBR0022160#art:1-1",
+ "quoted_words": "u. verordening 1084/2003: Verordening (EG) nr. 1084/2003 van de Commissie van 3 juni 2003 betreffende het onderzoek van wijzigingen van de voorwaarden van een door een bevoegde instantie van een lidstaat verleende vergunning voor het in de handel brengen van geneesmiddelen voor menselijk gebruik en",
+ "reason": "cites Verordening (EG) nr. 1084/2003, which is repealed since 2009-12-31 (replaced by CELEX 32008R1234)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022160",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nswx064",
+ "proof_ids": []
+}

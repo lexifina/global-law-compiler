@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "64450b897a4c9908da136c527e90",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:2",
+ "quoted_words": "- 1. der Durchführungsverordnung (EU) Nr. 1191/2014 zur Festlegung von Form und Art der Übermittlung der Berichte gemäß Artikel 19 der Verordnung (EU) Nr. 517/2014 über fluorierte Treibhausgase, ABl. Nr. L 318 vom 05.11.2014 S. 5,",
+ "reason": "cites Durchführungsverordnung (EU) Nr. 1191/2014, which is repealed since 2024-09-24 (replaced by CELEX 32024R2195)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmt932",
+ "proof_ids": []
+}

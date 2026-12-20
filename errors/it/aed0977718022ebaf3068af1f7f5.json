@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aed0977718022ebaf3068af1f7f5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1989/45",
+ "act_title": "Modificazioni ed integrazioni delle leggi regionali 18 novembre 1987, n. 51: \"Istituzione del Centro per la realizzazione della parita' e della pari opportunita' tra uomo e donna\" e 1 settembre 1988, n. 40 \"Ordinamento degli uffici regionali\".",
+ "provision": "acts/legge-regionale/1989/45#art:4",
+ "quoted_words": "b) qualifica funzionale di \"esecutore\" quarto livello retributivo): due unita'.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1990/08/04/090R0169/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bn6g5eb",
+ "proof_ids": []
+}

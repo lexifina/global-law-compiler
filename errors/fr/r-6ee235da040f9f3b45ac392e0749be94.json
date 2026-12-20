@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6ee235da040f9f3b45ac392e0749be94",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/25286_PLU_20250604",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Grand'Combe-des-Bois",
+ "provision": "acts/reglement/2025/25286_PLU_20250604#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25286/700e01cc55bc66479720bd02e80d25fe/25286_reglement_20250604.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a67w643",
+ "proof_ids": []
+}

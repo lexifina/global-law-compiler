@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c3da0dff3bc12c97d757e7bf62b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-12-02-726859",
+ "act_title": "Arrêté du 2 décembre 2003 portant habilitation d'un organisme pour l'application du décret n° 99-1046 du 13 décembre 1999 relatif aux équipements sous pression",
+ "provision": "textes/arrete/2003/arrete-2003-12-02-726859#art:2",
+ "quoted_words": "9. Informer tous les organismes notifiés au titre de la directive 97/23/CE relative aux équipements sous pression de toute décision de refus ou de retrait d'attestation d'examen CE de type ou CE de conception.",
+ "reason": "cites directive 97/23/CE, which is repealed since 2016-07-18 (replaced by CELEX 32014L0068)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nf3p9bd",
+ "proof_ids": []
+}

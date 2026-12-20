@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3d1870501ec38205138a90b9301",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/1993/1104",
+ "act_title": "Lov om tilbagelevering af kulturgoder, som ulovligt er fjernet fra et EU-medlemslands område m.v.",
+ "provision": "lov/1993/1104#par:3",
+ "quoted_words": "§ 3. Loven gælder for ansøgninger om tilbagelevering af genstande, der er omtalt i bilag til direktiv 93/7/EØF samt i direktivets artikel 1.",
+ "reason": "cites direktiv 93/7/EØF, which is repealed since 2015-12-18 (replaced by CELEX 32014L0060)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/1993/1104",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fc5xq24",
+ "proof_ids": []
+}

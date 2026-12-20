@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7f9b493a623a3ee0e2567ff5a73f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/08/arrete-2012-08-27-321479",
+ "act_title": "Arrêté du 27 août 2012 autorisant au titre de l'année 2012 l'ouverture d'un recrutement sans concours d'adjoints administratifs de 2e classe du ministère de la défense",
+ "provision": "2012/08/arrete-2012-08-27-321479#text",
+ "quoted_words": "Les candidats qui se sont préinscrits sur internet sont considérés inscrits seulement à la réception, par le CMG, des pièces composant le dossier d'inscription pour le lundi 20 septembre 2012, terme de rigueur, le cachet de la poste faisant foi.",
+ "reason": "'lundi 20 septembre 2012': 2012-09-20 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6d8c47",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c0cf01d8fb736cef",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

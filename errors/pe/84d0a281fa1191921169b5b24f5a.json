@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "84d0a281fa1191921169b5b24f5a",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1980/23118-ley-de-movilizacion",
+ "act_title": "Decreto Ley N° 23118, Ley de Movilización",
+ "provision": "decretos-leyes/1980/23118-ley-de-movilizacion#art:74",
+ "quoted_words": "Unidad básica en la que como consecuencia de la combina=< ción del Trabajo, el Capital y los Insumos (o Recursos Naturales) se generan bienes y servicios destinados al uso de de la sociedad.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23118.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01py833ba",
+ "proof_ids": []
+}

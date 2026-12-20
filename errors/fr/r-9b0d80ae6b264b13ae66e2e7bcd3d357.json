@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9b0d80ae6b264b13ae66e2e7bcd3d357",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/55427_PLU_20180503",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Revigny-sur-Ornain",
+ "provision": "acts/reglement/2018/55427_PLU_20180503#doc:6/art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_55427/a2c146f9a2df31c59f5eee30462ddeef/55427_reglement_20180503.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1bmj3c",
+ "proof_ids": []
+}

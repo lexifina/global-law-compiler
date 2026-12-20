@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e4c1d84640a5c342e4eb0551fa82",
+ "country": "ph",
+ "kind": "Language differences",
+ "act": "ph/constitution/constitution",
+ "act_title": "The English text requires a plebiscite 'as set forth in Section 10 hereof', but the Filipino text of the same section re",
+ "provision": "constitution/constitution#art:10/sec:11",
+ "quoted_words": "SECTION 11. The Congress may, by law, create special metropolitan political subdivisions, subject to a plebiscite as set forth in Section 10 hereof. The component cities and municipalities shall retain their basic autonomy and shall be entitled to their own local executives and legislative assemblies. The jurisdiction of the metropolitan authority that will thereby be created shall be limited to basic services requiring coordination.",
+ "reason": "The English text requires a plebiscite 'as set forth in Section 10 hereof', but the Filipino text of the same section reads 'ayon sa itinatakda sa Seksyon 4 nito'. Section 4 is not the plebiscite provision. Both language versions are promulgated and no rule of construction shown makes the Filipino cross-reference correct, and '4' for '10' is not a plausible OCR confusion.",
+ "official_url": "https://www.officialgazette.gov.ph/constitutions/1987-constitution/",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01q6r2k36",
+ "proof_ids": []
+}

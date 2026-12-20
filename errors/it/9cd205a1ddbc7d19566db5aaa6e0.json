@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cd205a1ddbc7d19566db5aaa6e0",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1961/1920",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Imperia-Oneglia.",
+ "provision": "normativa/dpr/1961/1920#art:6",
+ "quoted_words": "I periodi di lezioni, di esercitazioni e di vacanze vengono determinati, caso per caso, dal preside, d'articolo col Consiglio di di presidenza, in relazione alle particolari esigenze degli insegnamenti e degli allievi.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfxdr26",
+ "proof_ids": []
+}

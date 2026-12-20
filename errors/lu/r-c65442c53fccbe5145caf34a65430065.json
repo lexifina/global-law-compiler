@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:c65442c53fccbe5145caf34a65430065",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1993/1993-03-15-n2",
+ "act_title": "Fixation de participation aux cours de poterie et de peinture sur soie pour adultes.",
+ "provision": "acts/rc/1993/1993-03-15-n2#art:3~4",
+ "quoted_words": "jeudi 24 juin 1994",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1993/03/15/n2/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hvzbha7",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_cfb3d87e703736b7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

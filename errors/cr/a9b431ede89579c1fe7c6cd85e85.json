@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9b431ede89579c1fe7c6cd85e85",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1985/7015",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1985/7015#art:64",
+ "quoted_words": "subsidiario del Estado en en préstamo que acuerde la Asociación Bananera",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=8912&param2=9556&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dkygyab",
+ "proof_ids": []
+}

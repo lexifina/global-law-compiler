@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6db212db9cbeea632b85f75f9f00",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2012/73",
+ "act_title": "Zákon o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech",
+ "provision": "sb/2012/73#par:4",
+ "quoted_words": "(3) Provozovatel zařízení, který vede a uchovává záznamy podle čl. 6 nařízení Evropského parlamentu a Rady (EU) č. 517/2014, je povinen je vést a uchovávat v souladu s požadavky stanovenými prováděcím právním předpisem.",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2012/73",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dy1z200",
+ "proof_ids": []
+}

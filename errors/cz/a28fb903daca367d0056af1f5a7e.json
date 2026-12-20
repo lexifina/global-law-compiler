@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a28fb903daca367d0056af1f5a7e",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "ul/1950/305",
+ "act_title": "Vyhláška ministerstva výživy o výkupu vinných hroznů.",
+ "provision": "ul/1950/305#par:2",
+ "quoted_words": "(2) Prodej rmutu nebo moštu z hroznů evropské révy vinné je zakázán.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1950/305",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e1bs892",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_ed7fdb031fc782a5",
+  "pf-930d342b7ba2#par_repeat_654c974c9054",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

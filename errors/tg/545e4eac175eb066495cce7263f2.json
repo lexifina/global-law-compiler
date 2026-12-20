@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "545e4eac175eb066495cce7263f2",
+ "country": "tg",
+ "kind": "Numbers and dates",
+ "act": "decisions/1964/1-d-mer-ag-fixant-pour-l-exercice-1965-les-dates-de-concours-agricole-d",
+ "act_title": "Décision n° 1/D/MER-AG fixant pour l'exercice 1965 les dates de concours agricole dans la circonscription de Bassari",
+ "provision": "decisions/1964/1-d-mer-ag-fixant-pour-l-exercice-1965-les-dates-de-concours-agricole-d#art:4",
+ "quoted_words": "La rentrée est fixée au lundi 15 janvier 1964 à 8 heures à l'école togolaise d'administration.",
+ "reason": "'lundi 15 janvier 1964': 1964-01-15 is not a lundi",
+ "official_url": "https://new.jo.gouv.tg/texte/decision-n-1dmer-ag-fixant-pour-lexercice-1965-les-dates-de-concours-agricole-dans-la-circonscription-de-bassari",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022af2wfe",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b61f71b5da3e8de6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

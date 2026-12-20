@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "96028cbba7a8f4e84d481f6c334f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2000/12/arrete-2000-12-04-208011",
+ "act_title": "Arrêté du 4 décembre 2000 portant ouverture en 2001 d'un concours réservé d'accès au cadre d'emplois de conseillers territoriaux des activités physiques et sportives",
+ "provision": "2000/12/arrete-2000-12-04-208011#text",
+ "quoted_words": "l'une des délégations régionales du Centre national de la fonction publique territoriale, soit par demande adressée par voie postale, au plus tard le vendredi 16 mars 2000 (le cachet de la poste faisant foi).\n\nCes dossiers devront être soit déposés avant 17 heures, soit adressés à la délégation régi",
+ "reason": "'vendredi 16 mars 2000': 2000-03-16 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfv0s06",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c0eedef9529c0350",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

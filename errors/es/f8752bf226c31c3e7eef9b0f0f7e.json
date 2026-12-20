@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f8752bf226c31c3e7eef9b0f0f7e",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1990-005",
+ "act_title": "Ley 5/1990, de 7 de junio, de Estadística de la Comunidad Valenciana.",
+ "provision": "ley-1990-005#art:44",
+ "quoted_words": "a) Las infracciones leves se sancionaran con multa de hasta 50.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2021-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-18410",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hjap03c",
+ "proof_ids": []
+}

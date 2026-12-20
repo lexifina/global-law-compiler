@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c29aabf0b7bed841c3805d5854c7",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2004/BOE-A-2004-10517",
+ "act_title": "Orden APA/1657/2004, de 31 de mayo, por la que se establece la norma técnica específica de la identificación de garantía nacional de producción integrada de cítricos.",
+ "provision": "estatal/orden/2004/BOE-A-2004-10517#sv:3",
+ "quoted_words": "d) Las categorías de cítricos amparadas por la denominación de producción integrada serán las establecidas por el Reglamento (CE) n.º 1799/2001, de 12 de septiembre de 2001, en el que se especifican las normas de calidad interna y externa de los frutos.",
+ "reason": "cites Reglamento (CE) n.º 1799/2001, which is repealed since 2009-06-30 (replaced by CELEX 32008R1221)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-10517",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqd742c",
+ "proof_ids": []
+}

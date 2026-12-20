@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c4d6cb39a835cc3a74db1130408",
+ "country": "ba",
+ "kind": "Repeated word",
+ "act": "zakon/2025/sn010-539",
+ "act_title": "Закон о позоришној дјелатности",
+ "provision": "zakon/2025/sn010-539#art:6",
+ "quoted_words": "(1) Удружење грађана као носиоца позоришне дјелатности могу основати основати најмање три физичка односно правна лица у складу са Законом о удружењима и фондацијама („Службене новине Федерације Босне и Херцеговине“, бр. 45/02 и 85/07) за аматерско обављање позоришне дјелатности.",
+ "reason": "'основати основати': the word is printed twice",
+ "official_url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_10-2025.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "bs",
+ "provision_key": "p:003eap1c3",
+ "proof_ids": []
+}

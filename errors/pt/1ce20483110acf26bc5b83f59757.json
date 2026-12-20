@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ce20483110acf26bc5b83f59757",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1978/144-a",
+ "act_title": "Decreto n.º 144-A/78",
+ "provision": "legislacao/decreto/1978/144-a#ann:ii",
+ "quoted_words": "B) As condições de maioria fixadas por por votos no presente Acordo;",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/144-a-1978-223472",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z53v00e",
+ "proof_ids": []
+}

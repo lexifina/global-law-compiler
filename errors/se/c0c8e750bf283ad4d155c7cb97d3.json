@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c0c8e750bf283ad4d155c7cb97d3",
+ "country": "se",
+ "kind": "Dead references",
+ "act": "2021/975",
+ "act_title": "",
+ "provision": "2021/975#art:16",
+ "quoted_words": "16 § Post- och telestyrelsen ska bevara de uppgifter som avses i artikel 8 i kommissionens beslut 2012/21/EU.",
+ "reason": "cites beslut 2012/21/EU, which is repealed since 2026-01-07 (replaced by CELEX 32025D2630)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "sv",
+ "provision_key": "p:021552wed",
+ "proof_ids": []
+}

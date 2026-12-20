@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "28f2ac8cf18d5e25f5bc984f355d",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/vysocina/obec-ujcov/2025/1",
+ "act_title": "o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/vysocina/obec-ujcov/2025/1#art:6",
+ "quoted_words": "zahrnující byt, rodinný dům nebo stavbu pro rodinnou rekreaci, ve které není přihlášená žádná fyzická osoba a která se nachází na území této obce, a která která je již poplatníkem dle čl. 2 odst. 1 písm. a).\n\nV případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození ve lhůtách",
+ "reason": "'která která': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPER66LDF6SFXCI",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5x1qc1",
+ "proof_ids": []
+}

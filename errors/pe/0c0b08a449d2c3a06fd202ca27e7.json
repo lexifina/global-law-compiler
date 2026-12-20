@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c0b08a449d2c3a06fd202ca27e7",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1962/13958-normando-el-funcionamiento-del-banco-central-de-reserva-del",
+ "act_title": "Ley N° 13958, Normando el funcionamiento del Banco Central de Reserva del Perú, a partir del 1º de Febrero de 1962",
+ "provision": "leyes/1962/13958-normando-el-funcionamiento-del-banco-central-de-reserva-del#art:89",
+ "quoted_words": "%— El Banco pagará únicamente los siguientes tributos de de todos los creados o por crearse:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/13958.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxe5q02",
+ "proof_ids": []
+}

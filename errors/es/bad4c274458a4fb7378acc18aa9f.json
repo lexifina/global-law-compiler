@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bad4c274458a4fb7378acc18aa9f",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-10572",
+ "act_title": "Real Decreto 804/2014, de 19 de septiembre, por el que se establecen el régimen jurídico y las normas de seguridad y prevención de la contaminación de los buques de recreo que transporten hasta doce pasajeros.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-10572#c:1-3",
+ "quoted_words": "illas y pañoles de superficie de 4 m2 o más, pañoles para almacenar líquidos inflamables, talleres (excepto aquellos que forman parte de los espacios de de máquinas) y espacios con vehículos o embarcaciones con combustible en sus tanques, o espacios para depósitos para esos combustibles u otros gase",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10572",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsmgh07",
+ "proof_ids": []
+}

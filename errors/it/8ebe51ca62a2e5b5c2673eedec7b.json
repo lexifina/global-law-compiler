@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ebe51ca62a2e5b5c2673eedec7b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/3",
+ "act_title": "Riordino e semplificazione della normativa in materia di artigianato.",
+ "provision": "acts/legge-regionale/2003/3#art:3",
+ "quoted_words": "applicano le disposizioni di cui ai capi V - Sportello unico e VI - Procedure per le attivita' produttive, della legge regionale 24 marzo 1999, n. 9 (attribuzione agli enti locali e disciplina generale dei compiti e delle funzioni amministrative, conferiti alla Regione dal decreto legislativo 31 ma",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/07/05/003R0136/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkvkz19",
+ "proof_ids": []
+}

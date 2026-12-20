@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ea75d300b8e21d0bad4a8edee0a",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1979/6393",
+ "act_title": "Ley de presupuesto extraordinario",
+ "provision": "leyes/1979/6393#art:4",
+ "quoted_words": "250,000.00 que se consigna el el código 664-226-27-132-28 del Programa 776",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=33143&param2=34962&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8egt26",
+ "proof_ids": []
+}

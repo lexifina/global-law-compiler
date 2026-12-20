@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "837b8350f8b32246050d4aee900c",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1970/1-health-act-1970",
+ "act_title": "Health Act 1970",
+ "provision": "acts/1970/1-health-act-1970#sec:53b",
+ "quoted_words": "(iii) to both a charge under section 53C and a contribution under section 67C, as the context requires.",
+ "reason": "cites section 53C, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1970/act/1/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vress3a",
+ "proof_ids": []
+}

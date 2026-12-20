@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f58a99f1d9a8e20cdeef25519a57",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2005/zoonosengesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/2005/zoonosengesetz#par:9",
+ "quoted_words": "(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat für die in Artikel 32 der Verordnung (EG) Nr. 882/2004 des Parlamentes und des Rates über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tier",
+ "reason": "cites Verordnung (EG) Nr. 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h90z97",
+ "proof_ids": []
+}

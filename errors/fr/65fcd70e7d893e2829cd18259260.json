@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65fcd70e7d893e2829cd18259260",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-07-29-624079",
+ "act_title": "Arrêté du 29 juillet 1997 relatif à la protection des occupants des véhicules à moteur en cas de collision latérale",
+ "provision": "textes/arrete/1997/arrete-1997-07-29-624079#art:3",
+ "quoted_words": "La réception des véhicules visés à l'article 2 du présent arrêté doit être effectuée conformément aux dispositions administratives et techniques des directives 70/156/CEE et 96/27/CE susvisées.",
+ "reason": "cites directives 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcpjsc7",
+ "proof_ids": []
+}

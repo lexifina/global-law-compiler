@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9f409cc340027009086f2f87cfe",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1958/1281",
+ "act_title": "Approvazione del regolamento per l'amministrazione e l'erogazione del Fondo di previdenza per il personale dell'Amministrazione provinciale del catasto e dei servizi tecnici erariali.",
+ "provision": "normativa/dpr/1958/1281#regolamento-per:l/amministrazione:el/art:17",
+ "quoted_words": "potra', con particolari norme stabilite anno per anno, utilizzare una quota del Fondo disponibile allo scopo di conferire, per concorso, tra i figli (degli iscritti al Fondo che dimostrino particolare tendenza agli studi, borse di studio per corsi di scuole medie e di istruzione superiore, universi",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c52m083",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83fd84c1c98afd1cd09c14452a05",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1989/04/12/n1",
+ "act_title": "",
+ "provision": "loi/1989/04/12/n1#art:1/er",
+ "quoted_words": "(3) L´allocation des aides en faveur des opérations visées au paragraphe (1) sub a), b) et c) ci-avant doit se faire dans les limites et conditions prévues au règlement (CEE) n° 1094/88 précité et aux règlements communautaires pris en son exécution.",
+ "reason": "cites règlement (CEE) n° 1094/88, which is expired since 1991-08-09",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01hzsjh4f",
+ "proof_ids": []
+}

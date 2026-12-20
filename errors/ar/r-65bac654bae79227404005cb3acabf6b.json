@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:65bac654bae79227404005cb3acabf6b",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/1994/37-1994-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 37/1994 - DISTRIBUIDORA DE GAS CUYANA S.A. Y CIAPEA S.R.L. DECLARA POR APROBADO EL ACUERDO DE PARTES RESPECTO DE LAS OBRAS DE GAS DE VILLA ROJAS12 DE OCTUBRE MASCARELL NUEVA ESPERANZA VILLA SAN RICARDO BALLESTER SANTO DOMINGO Y TRAMO DE LA CALLE MENDOZA DEL DEPTO. RAWSON PROV.DE SAN JUAN DANDO POR CONCLUIDO E",
+ "provision": "acts/resolucion-mj/1994/37-1994-t1-r9#text",
+ "quoted_words": "por por",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=37&Ano=1994&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002brbcb4",
+ "proof_ids": []
+}

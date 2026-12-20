@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8bb9e5bf408299e7129edcb2487e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d665-8",
+ "quoted_words": "délai d'un mois à compter de la date d'octroi de l'autorisation, sans s'exposer à des sanctions, conformément au second alinéa du 3 de l'article 6 du règlement d'exécution (UE) 2015/561 de la Commission du 7 avril 2015, sauf s'il l'a déjà utilisée, même partiellement, pendant ce délai.\n\nII.-Le nombr",
+ "reason": "cites règlement d'exécution (UE) 2015/561, which is repealed since 2018-03-02 (replaced by CELEX 32018R0274)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b88bd",
+ "proof_ids": []
+}

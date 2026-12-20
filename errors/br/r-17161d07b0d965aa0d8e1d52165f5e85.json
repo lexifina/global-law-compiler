@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:17161d07b0d965aa0d8e1d52165f5e85",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/5.166",
+ "act_title": "DECRETO N° 5.166/2019",
+ "provision": "acts/decreto/2019/5.166#pre",
+ "quoted_words": "04 (vinte e sete)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6fba2be3-d161-49fd-b110-db910700b77c/resource/614bb4aa-35ac-42e0-bdc4-474030544a84/download/cigadados_publicacoes_2019_07_02.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006z79541",
+ "proof_ids": []
+}

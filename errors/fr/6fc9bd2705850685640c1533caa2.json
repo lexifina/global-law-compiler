@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6fc9bd2705850685640c1533caa2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:4",
+ "quoted_words": "age et de ceintures sous-abdominales. En outre, si ces véhicules sont construits en plusieurs étapes, ils peuvent ne répondre qu'aux dispositions des directives 74/408/CEE, 76/115/CEE et 77/541/CEE susvisées applicables aux véhicules de catégorie N de même poids total autorisé en charge.\n\nLes appuis",
+ "reason": "cites directives 74/408/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfee35b",
+ "proof_ids": []
+}

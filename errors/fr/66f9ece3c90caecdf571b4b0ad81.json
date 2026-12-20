@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "66f9ece3c90caecdf571b4b0ad81",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/08/arrete-2019-08-07-919093",
+ "act_title": "Arrêté du 7 août 2019 relatif à l'insaisissabilité de biens culturels",
+ "provision": "2019/08/arrete-2019-08-07-919093#text",
+ "quoted_words": "musée du quai Branly - Jacques Chirac, Paris, du 31 mars 2020 au 12 juillet 2020, sont insaisissables pendant la période de leur prêt à la France du 31 février 2019 au 12 août 2020, en application des dispositions de l'article 61 de la loi n° 94-679 du 8 août 1994.",
+ "reason": "'31 février 2019': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mz4h215",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_505e8e3a986912eb",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

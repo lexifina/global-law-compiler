@@ -1,0 +1,22 @@
+{
+ "record": "error",
+ "key": "6be014711ffd7a0261abe2ec51c6",
+ "country": "ch",
+ "kind": "Contradictions",
+ "act": "ch/101",
+ "act_title": "Under PublG Art. 14(1) the three versions are equally binding. DE and FR name disputes 'zwischen Kantonen und dem Bund' / 'en",
+ "provision": "101#art:44",
+ "quoted_words": "1 Bund und Kantone unterstützen einander in der Erfüllung ihrer Aufgaben und arbeiten zusammen.\n\n2 Sie schulden einander Rücksicht und Beistand. Sie leisten einander Amts- und Rechtshilfe.\n\n3 Streitigkeiten zwischen Kantonen oder zwischen Kantonen und dem Bund werden nach Möglichkeit durch Verhandlung und Vermittlung beigelegt.",
+ "reason": "Under PublG Art. 14(1) the three versions are equally binding. DE and FR name disputes 'zwischen Kantonen und dem Bund' / 'entre les cantons et la Confédération', but the IT text reads 'tra i Comuni e la Confederazione'. Comparing the versions and reading para. 1 ('La Confederazione e i Cantoni') shows 'Cantoni' was meant, but that only identifies the intended meaning; the Italian official wording itself remains a substitution error that no shown correction cures.",
+ "official_url": "https://fedlex.data.admin.ch/eli/cc/1999/404",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00becj5b8",
+ "proof_ids": [
+  "pf-0268809e3397",
+  "pf-3434753f559b",
+  "pf-ca1d3cd622c4#d317b02f5f8048467f803832cd5f12dd42044d351abd2d6cf783a175c6df2358"
+ ]
+}

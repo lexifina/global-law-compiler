@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d62e68db2e81259ed76178ddb6d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2015/arrete-2015-10-02-262746",
+ "act_title": "Arrêté du 2 octobre 2015 relatif aux prescriptions générales applicables aux installations relevant du régime de l'enregistrement au titre de la rubrique n° 2731-1 de la nomenclature des installations classées pour la protection de l'environnement",
+ "provision": "textes/arrete/2015/arrete-2015-10-02-262746#art:25",
+ "quoted_words": "Les équipements de production de froid sont régulièrement contrôlés selon les fréquences et dispositions prévues par les règlements (CE) n° 1005/2009 et n° 517/2014 et par les articles R. 543-79 et R. 543-81 du code de l'environnement.",
+ "reason": "cites règlements (CE) n° 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqdf7b7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de6eb5546351de65a70d33f9488d",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "zakon/1999/dv114-zpptsk",
+ "act_title": "Закон за публичното предлагане на ценни книжа",
+ "provision": "zakon/1999/dv114-zpptsk#text-text",
+ "quoted_words": "г.; влизането в сила изменено на 20.08.2020 г., бр. 64 от 2020 г., в сила от 18.07.2020 г.) условията и реда за извършването на дейностите и услугите по по Регламент (ЕС) № 909/2014 и актовете по прилагането му ;\n3. (изм. - ДВ, бр. 83 от 2019 г., в сила от 24.04.2020 г.; влизането в сила изменено на",
+ "reason": "'по по': the word is printed twice",
+ "official_url": "https://www.fsc.bg/wp-content/uploads/2026/09/zppck_dv_88_2026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "bg",
+ "provision_key": "p:005hd9d60",
+ "proof_ids": []
+}

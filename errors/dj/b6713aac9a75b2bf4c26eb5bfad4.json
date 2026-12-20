@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b6713aac9a75b2bf4c26eb5bfad4",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1986/86-1090-pr-fp-date-de-lelection-les-modalites-du-scrutin-la-co",
+ "act_title": "Arrêté n° 86-1090/PR/FP fixant la date de l’élection, les modalités du scrutin la composition de la commission électorale pour la désignation des représentants du personnel au sein de la commission administrative paritaire des différents cadres de la catégorie A.",
+ "provision": "arretes/1986/86-1090-pr-fp-date-de-lelection-les-modalites-du-scrutin-la-co#art:2",
+ "quoted_words": "La date de l’élection est fixée au lundi 22 novembre 1986 et au mardi 23 novembre 1986.",
+ "reason": "'lundi 22 novembre 1986': 1986-11-22 is not a lundi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n86-1090-pr-fp-fixant-la-date-de-lelection-les-modalites-du-scrutin-la-composition-de-la-commission-electorale-pour-la-designation-des-representants-du-personnel-au-sein-de-la-commiss/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9c41b4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8cdcfac788ef295b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

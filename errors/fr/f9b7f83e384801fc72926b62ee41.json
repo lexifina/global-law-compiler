@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f9b7f83e384801fc72926b62ee41",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/12/arrete-2016-12-19-664957",
+ "act_title": "Arrêté du 19 décembre 2016 autorisant au titre de l'année 2017 l'ouverture de concours pour le recrutement de techniciens de laboratoire de classe normale relevant des ministres chargés de l'économie et des finances dans la spécialité « chimie-physique »",
+ "provision": "2016/12/arrete-2016-12-19-664957#text",
+ "quoted_words": "La date limite de dépôt des demandes d'admission à concourir (DAC) est fixée au vendredi 2 février 2017 inclus, aux heures d'ouverture des services précisés ci-dessous.",
+ "reason": "'vendredi 2 février 2017': 2017-02-02 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m32ch4d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_491c7b12e40edb88",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

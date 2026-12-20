@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "e4b5e336d10ce0e5b415dd789617",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1949/688",
+ "act_title": "Approvazione del regolamento della Cassa integrativa di previdenza per il personale telefonico statale.",
+ "provision": "normativa/dpr/1949/688#regolamento-della-cassa-integrativa:di/art:17",
+ "quoted_words": "Gli assegni di integrazione previsti dal presente regolamento spettano anche alla vedova ed agli orfani, in favore dei quali e' ammesso il trattamento di reversibilita' ai sensi del testo unico delle leggi sulle pensioni 31 febbraio 1895, n. 70, e successive aggiunte e modificazioni.",
+ "reason": "'31 febbraio 1895': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5bex91",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1895_2_31",
+  "pf-7460665ea9f2#cal_cef31eeb75f5389d",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

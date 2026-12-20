@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7df147932ff40afa27ee0a4271cc637d",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "directive/2024/1788",
+ "act_title": "Directive (EU) 2024/1788 of the European Parliament and of the Council of 13 June 2024 on common rules for the internal markets for renewable gas, natural gas and hydrogen, amending Directive (EU) 2023/1791 and repealing Directive 2009/73/EC (recast) (Text with EEA relevance)",
+ "provision": "directive/2024/1788#art:9",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1788",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j67059c",
+ "proof_ids": []
+}

@@ -1,0 +1,19 @@
+## 1. Source registry (`source`): one row per file exactly as received
+> Truth. Never rewritten: a new retrieval of changed bytes is a new row. Licence and retrieval fields are required before any release leaves the server; today a unit's description file holds publisher, address, crawl host, request count and times, and the licence sits in one `LICENSE` file per unit, so the per-file fields below are filled from those at first and are new work for per-file addresses. After decision S1 (Decisions tab) the fields that say where and how a file was obtained (holding, path, commit, release, retrieval, media type, licence, terms, authority) are rows of table 31; this table keeps only what is true of the bytes.
+source_sha256|hash (SHA-256)|R|Key. Hash of the bytes as received.|`7676cbae7629d5ca…` (Estonian Income Tax Act, § 1, 2,157 bytes)
+bytes|integer|R|Size as received.|`579919` (the Podlaskie journal issue held as `acts/uchwala/2009/2917.md`)
+replaces|hash|O|The earlier bytes held for the same address, if any.|none yet: no file is held in three versions on the lint server
+replacement_kind|choice|C|Set when `replaces` is set: `anonymisation`, `correction`, `format`. Lets the lineage say "same decision, redacted" instead of "text changed" (review F18).|form only: no file is held in two versions yet
+withdrawn|record|O|Tombstone: date, reason as published, who withdrew. The row stays; see table 13.|`CETATEXT000054551374`, removed in release `JADE_20261113-215108`
+parts_not_held|list of address|O|Images, formulae and attachments the file points to and we do not hold (review F5). Together with the zero-length anchor of table 12 this makes a missing formula visible.|form only: the held UK files carry no pointer to the formula images of sections 209 and 213 of the Income Tax Act 2007, so there the gap is raised by the cue rule of table 12
+
+## 2. Extracted text (`text`): one row per text taken out of a source file
+> Truth, but reproducible: the same extractor version on the same bytes must give the same hash. Every span in every other table points into one of these texts, never into a PDF, scan or word-processor file. For a plain text or Markdown source the extractor is the identity and the text hash equals the source hash. Every span on this page is a pair of byte offsets into one extracted text of this table, counted from zero, the start included and the end excluded (decision S5). Offsets counted in characters, as an imported tree may have them, are turned into bytes only through a checked alignment.
+text_sha256|hash|R|Key. Hash of the extracted text (UTF-8, Unicode form NFC, line ends as one line feed).|`406a474743807f7a…` (North Atlantic Treaty, 7,408 bytes; identity)
+acquisition|acquisition id|R|The acquisition the text was extracted from (table 31): the one actually used, not merely one with equal bytes.|`q:0c9e…`
+source_sha256|hash|R|The file it was taken from.|as table 1
+extractor|text|R|Name and version of the extraction step.|`identity@1`; `text-layer@1`; `page-reading@1`
+offset_unit|fixed|R|Always bytes of the UTF-8 text. Stated once so no adapter counts characters.|`utf8-bytes`
+page_map|list of (page, start, end)|C|For paged originals: which byte range of the text came from which page. This is how a span leads back to the page of the original.|Podlaskie journal no. 237: text bytes of "Poz. 2901, 2902" map to printed page 20155
+method|choice|R|`as_received`, `text_layer`, `page_reading` (characters recognised from an image), `markup_stripped`.|`markup_stripped` (publisher XML)
+confidence|number 0 to 1|C|For page reading: the mean confidence the reading step reports.|not yet produced for any held unit

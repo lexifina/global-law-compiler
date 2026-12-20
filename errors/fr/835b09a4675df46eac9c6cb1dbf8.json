@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "835b09a4675df46eac9c6cb1dbf8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2007/07/arrete-2007-07-10-425939",
+ "act_title": "Arrêté du 10 juillet 2007 portant autorisation de la 19e édition de « La France en courant »",
+ "provision": "2007/07/arrete-2007-07-10-425939#pre",
+ "quoted_words": "par le comité d'organisation de « La France en courant », sis 7, résidence Epervier, 27300 Menneval, aux fins d'obtenir l'autorisation d'organiser du samedi 14 juillet 2006 au samedi 28 juillet 2007 la 19e édition de l'épreuve pédestre dénommée « La France en courant » de Saint-Nicolas-d'Aliermont (",
+ "reason": "'samedi 14 juillet 2006': 2006-07-14 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m8dt596",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7d0a3a3cd133c6f8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

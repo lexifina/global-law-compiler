@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05e1f53b0b51d48b580478c8830c",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "regulament/bnr/2004/4",
+ "act_title": "Regulamentul nr. 4/2004 privind organizarea și funcționarea la Banca Națională a României a Centralei Riscurilor Bancare",
+ "provision": "regulament/bnr/2004/4#ann:9/text",
+ "quoted_words": "fraudele cu carduri eronată transmisă anterior, indicată prin rubricile 2 și 3. Rubrica 5 - \"Informație corectă\" Se completează cu informația de risc bancar bancar sau cu informația despre fraudele cu carduri, care va înlocui informația eronată.",
+ "reason": "'bancar bancar': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/54481",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020dds10c",
+ "proof_ids": []
+}

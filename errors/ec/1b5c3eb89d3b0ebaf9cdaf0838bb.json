@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b5c3eb89d3b0ebaf9cdaf0838bb",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "acuerdos/2012/acuerdo-000134-sustituir-el-texto-del-numeral-6-del-acuerdo",
+ "act_title": "MINISTRA DE INCLUSIÓN",
+ "provision": "acuerdos/2012/acuerdo-000134-sustituir-el-texto-del-numeral-6-del-acuerdo#pre",
+ "quoted_words": "Que, Con Acuerdo Ministerial No. 0512 publicado en el el Manual de Operación del Programa Bono de Desarrollo Humano BDH, el mismo que en el numeral 6 establece la condicionalidad a las familias usuarias del bono, en educación y salud;",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gfagbfc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fc0333d121ccf1980df588f34d97",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/1983/3591",
+ "act_title": "LEI Nº 3.591",
+ "provision": "acts/lei/1983/3591#art:9",
+ "quoted_words": "Art. 9º - Fica o Poder Executivo autorizado a realizar operações de crédito, até o limite de Cr$ 29.432.712.000,00 (vinte e nove bilhões, quatrocentos e vinte e três milhões, setecentos e doze mil cruzeiros).",
+ "reason": "'29.432.712.000,00 (vinte e nove bilhões, quatrocentos e vinte e três milhões, setecentos e doze mil cruzeiros)': the words say 29423712000, the figures 29432712000",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7142809",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:00742zj54",
+ "proof_ids": []
+}

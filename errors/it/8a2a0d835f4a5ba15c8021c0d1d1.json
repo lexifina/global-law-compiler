@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8a2a0d835f4a5ba15c8021c0d1d1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2001/4",
+ "act_title": "L.R. 9 marzo 2001, n. 4: Modifiche allalegge regionale 13 ottobre 1972, n. 10(Determinazione delle indennità spettanti ai membri del Consiglio e della Giunta regionali), come da ultimo modificata dallalegge regionale 29 agosto 2000, n. 50.",
+ "provision": "lr/2001/4#art:1",
+ "quoted_words": "febbraio 1993, n. 7 (Sostituzione dell' articolo 9 della l.r. 8 settembre 1986, n. 42 ), 20 febbraio 1979, n. 6 e successive modifiche e integrazioni) le parole \" ed un rimborso chilometrico calcolato moltiplicando il doppio della distanza tra il domicilio e il capoluogo di Regione o la sede della",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2001;4",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bh9qv4d",
+ "proof_ids": []
+}

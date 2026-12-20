@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe87a0bc963bab65e0b392249293",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/2012/12-1094-portant-creation-d-un-comite-national-de-pilotage",
+ "act_title": "Arrêté n° 12-1094 du 29 février 2012",
+ "provision": "arretes/2012/12-1094-portant-creation-d-un-comite-national-de-pilotage#art:7",
+ "quoted_words": "EEMET (Entente des Eglises et Mission Evangéliques au Tchad ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-12-1094-2012-02-29-pr-pm/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02276608a",
+ "proof_ids": []
+}

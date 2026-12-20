@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23c562344338b5241a6ab0f5fcb1",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-4730",
+ "act_title": "Real Decreto 330/2008, de 29 de febrero, por el que se adoptan medidas de control a la importación de determinados productos respecto a las normas aplicables en materia de seguridad de los productos.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-4730#art:1",
+ "quoted_words": "1. El objeto del presente real decreto es adoptar medidas para reforzar las previsiones contenidas en el Reglamento (CEE) n.º 339/93 del Consejo, de 8 de febrero de 1993, relativo a los controles de conformidad de productos importados de terceros países respecto a las normas aplicables en materia de",
+ "reason": "cites Reglamento (CEE) n.º 339/93, which is repealed since 2009-12-31 (replaced by CELEX 32008R0765)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-4730",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrcj9b3",
+ "proof_ids": []
+}

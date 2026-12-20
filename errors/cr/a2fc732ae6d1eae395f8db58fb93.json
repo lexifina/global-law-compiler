@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2fc732ae6d1eae395f8db58fb93",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "resoluciones/2024/12",
+ "act_title": "Resolución 12",
+ "provision": "resoluciones/2024/12#art:1",
+ "quoted_words": "𝑻𝑮$,𝒆𝒎,𝒑𝒉 = Tarifa de generación puntual vigente, expresada en USD, para para las tarifas T-CB (Ventas a ICE distribución y CNFL, S.A.), T-SG (Sistema de Generación) o en su defecto la tarifa de generación correspondiente, por período horario y temporada, aplicable al mes i del período t+1 o la tari",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=101738&param2=140440&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:029dr25f8",
+ "proof_ids": []
+}

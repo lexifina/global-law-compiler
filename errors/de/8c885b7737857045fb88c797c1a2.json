@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c885b7737857045fb88c797c1a2",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-6",
+ "quoted_words": "Der Antrag auf Eintragung nach Artikel 22 der Verordnung (EG) Nr. 1346/2000 ist an das nach § 1 zuständige Gericht zu richten. Dieses ersucht die Register führende Stelle um Eintragung, wenn nach dem Recht des Staats, in dem das Hauptinsolvenzverfahren eröffnet wurde, die Verfahrenseröffnung ebenfal",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnr68",
+ "proof_ids": []
+}

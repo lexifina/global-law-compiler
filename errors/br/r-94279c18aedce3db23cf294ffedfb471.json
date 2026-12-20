@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:94279c18aedce3db23cf294ffedfb471",
+ "country": "br",
+ "kind": "Punctuation",
+ "act": "acts/decreto/1981/decreto-85838-1981-03-24",
+ "act_title": "Decreto nº 85.838, de 24 de Março de 1981",
+ "provision": "acts/decreto/1981/decreto-85838-1981-03-24#art:11",
+ "quoted_words": "(",
+ "reason": "unmatched",
+ "official_url": "https://bd-rest.camara.leg.br/server/api/core/bitstreams/1154dd29-55de-4617-81dd-d22b9068b575/content",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009t6zw12",
+ "proof_ids": []
+}

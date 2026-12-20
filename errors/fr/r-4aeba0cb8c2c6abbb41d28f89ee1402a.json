@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4aeba0cb8c2c6abbb41d28f89ee1402a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/17183_PLU_20230619",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Grézac",
+ "provision": "acts/reglement/2023/17183_PLU_20230619#title:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17183/c91bf9071b6e549d9ee56131902ec481/17183_reglement_20230619.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v9fr2f",
+ "proof_ids": []
+}

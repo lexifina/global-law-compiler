@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93f64c91fe50b9613b62a8f9aa11",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2015/12/07/n1",
+ "act_title": "",
+ "provision": "loi/2015/12/07/n1#art:90",
+ "quoted_words": "ou de réassurance, un établissement de crédit, une entreprise d’investissement ou une société de gestion au sens de l’article 1er bis, point 2 de la directive 85/611/CEE, (ci-après dénommée « société de gestion d’OPCVM ») agréés dans un autre Etat membre ou dans un secteur autre que celui dans lequ",
+ "reason": "cites directive 85/611/CEE, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j15gt00",
+ "proof_ids": []
+}

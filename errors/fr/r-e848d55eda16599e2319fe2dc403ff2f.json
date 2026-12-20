@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e848d55eda16599e2319fe2dc403ff2f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/97415_PLU_20251217",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Paul",
+ "provision": "acts/reglement/2025/97415_PLU_20251217#doc:32/art:13",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97415/0f717dab1a17e973d81fe6b5ea79fe22/97415_reglement_20251217.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k261716",
+ "proof_ids": []
+}

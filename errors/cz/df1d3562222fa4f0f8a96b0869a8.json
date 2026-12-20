@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "df1d3562222fa4f0f8a96b0869a8",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/obec-menik/2023/2",
+ "act_title": "o místním poplatku ze psů",
+ "provision": "local/kralovehradecky/obec-menik/2023/2#art:7",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození zaniká.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPBFQ6QYZWUXBYG",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e4rk8b9",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3ba0fbe6cce6d5c5",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

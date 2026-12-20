@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:39f6760e0e81679ba23f3137920ec1ff",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1985/84-a",
+ "act_title": "Decreto-Lei n.º 84-A/85",
+ "provision": "legislacao/decreto-lei/1985/84-a#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-1985-649312",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z39wfc4",
+ "proof_ids": []
+}

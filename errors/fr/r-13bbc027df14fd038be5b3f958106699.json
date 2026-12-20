@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:13bbc027df14fd038be5b3f958106699",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/80001_PLU_20240412",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Abbeville",
+ "provision": "acts/reglement/2024/80001_PLU_20240412#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_80001/0a6497e6b8f6724f306d52352d2359cf/80001_reglement_20240412.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jtkt047",
+ "proof_ids": []
+}

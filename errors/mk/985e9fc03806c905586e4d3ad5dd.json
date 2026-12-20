@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "985e9fc03806c905586e4d3ad5dd",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "acts/law/2004/law-on-ambient-air-quality_e0c6",
+ "act_title": "Law on Ambient Air Quality",
+ "provision": "acts/law/2004/law-on-ambient-air-quality_e0c6#art:73",
+ "quoted_words": "1. monitor the the work of municipal bodies or the bodies of the City of Skopje and",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://cdn.climatepolicyradar.org/navigator/MKD/2004/law-on-ambient-air-quality_0921002607d202fc60c2de0ac56b58f0.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01jzpa81e",
+ "proof_ids": []
+}

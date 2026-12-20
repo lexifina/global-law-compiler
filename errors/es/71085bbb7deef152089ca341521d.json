@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71085bbb7deef152089ca341521d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-9806",
+ "act_title": "Real Decreto 817/2015, de 11 de septiembre, por el que se establecen los criterios de seguimiento y evaluación del estado de las aguas superficiales y las normas de calidad ambiental.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-9806#art:28",
+ "quoted_words": "2. No obstante, las entradas correspondientes a las sustancias del anexo IV que estén reguladas por la Directiva 91/414/CEE del Consejo, de 15 de julio de 1991, podrán calcularse como la media de los tres años anteriores a la finalización de dicho análisis.",
+ "reason": "cites Directiva 91/414/CEE, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-9806",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htaz224",
+ "proof_ids": []
+}

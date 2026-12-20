@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "436eb01a06e30772243730444252",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "decision/2022/911",
+ "act_title": "DECISION (EU) 2022/911 OF THE EUROPEAN CENTRAL BANK",
+ "provision": "decision/2022/911#art:33",
+ "quoted_words": "1. The bilateral relationship between the ECB and participants in TARGET-ECB shall be governed by the law of the the Federal Republic of Germany.",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022D0911",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j5nd342",
+ "proof_ids": []
+}

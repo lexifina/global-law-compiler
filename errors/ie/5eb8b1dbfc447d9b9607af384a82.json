@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5eb8b1dbfc447d9b9607af384a82",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1966/21-housing-act-1966",
+ "act_title": "Housing Act 1966",
+ "provision": "acts/1966/21-housing-act-1966#sec:115",
+ "quoted_words": "(a) in case the person is a member of a housing authority or a member of a committee mentioned in section 110 of this Act—thereupon cease to be a member of the authority or the committee, as may be appropriate, and",
+ "reason": "cites section 110 of this Act, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1966/act/21/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vr5bnd3",
+ "proof_ids": []
+}

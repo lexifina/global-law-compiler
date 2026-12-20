@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "64442d61ee53536e035e84aa28da",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/plzensky/mesto-zbiroh/2023/2",
+ "act_title": "o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/plzensky/mesto-zbiroh/2023/2#art:5",
+ "quoted_words": "(2) Lhůta splatnosti neskončí poplatníkovi dříve než lhůta pro podání ohlášení podle čl. 3 odst. 1 této vyhlášky.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPD7PIYGIFGKX7K",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5ckj2d",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_1f8c57e7ab21eb65",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cf5c61028bdf0592fd40335b1f44",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/01/arrete-2008-12-23-020486",
+ "act_title": "Arrêté du 23 décembre 2008 portant ouverture d'un examen professionnel de majors de sapeurs-pompiers professionnels au titre de l'année 2009",
+ "provision": "2009/01/arrete-2008-12-23-020486#text",
+ "quoted_words": "― à partir du lundi 2 juin 2009 : épreuves orales d'admission.",
+ "reason": "'lundi 2 juin 2009': 2009-06-02 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mq5y327",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_30a2656411d6a61f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

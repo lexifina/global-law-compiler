@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5bd259d6e52a5c6ff034af0bc8efca82",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2003/law-2003-c2607-016934-38429453",
+ "act_title": "標津町身体障害者福祉法施行細則",
+ "provision": "acts/regulation/2003/law-2003-c2607-016934-38429453#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-016934-38429453&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dt2ff1e",
+ "proof_ids": []
+}

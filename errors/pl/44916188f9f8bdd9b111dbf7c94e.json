@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44916188f9f8bdd9b111dbf7c94e",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2012/649",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 czerwca 2012 r. w sprawie dodatkowych wymagań, jakie powinno spełniać krajowe laboratorium referencyjne przeprowadzające badania w kierunku pryszczycy",
+ "provision": "rozporzadzenie/2012/649#par:2",
+ "quoted_words": "2) posiadać wdrożony system zarządzania jakością oraz akredytowane procedury badawcze, stosowane do diagnostyki chorób pęcherzowych zgodnie z art. 12 rozporządzenia (WE) nr 882/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie kontroli urzędowych przeprowadzanych w celu spraw",
+ "reason": "cites rozporządzenia (WE) nr 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/649",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkk2t6c",
+ "proof_ids": []
+}

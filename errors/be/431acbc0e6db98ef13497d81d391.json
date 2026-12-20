@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "431acbc0e6db98ef13497d81d391",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2019/2019014557",
+ "act_title": "19 JUILLET 2019. - Arrêté du Gouvernement flamand concernant un régime de subventionnement quinquennal visant à promouvoir la connectivité entre l'hinterland et les ports maritimes flamands par le regroupement des volumes ferroviaires",
+ "provision": "arrete/autorite-flamande/2019/2019014557#art:11",
+ "quoted_words": "uwe en innovatieve impulsen voor het Vlaamse hinterland \" (6/11/2017 et \" Logistiek en havens : Nieuwe impulsen voor de logistieke regio Vlaanderen \" (4/06/2019.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2019014557&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004ga3d93",
+ "proof_ids": []
+}

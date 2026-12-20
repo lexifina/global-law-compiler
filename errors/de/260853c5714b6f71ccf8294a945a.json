@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "260853c5714b6f71ccf8294a945a",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "acts/satzung/2025/2025-10-22-41ca6c475336bb",
+ "act_title": "Satzung des Fahrgastbeirates des Landkreises Lüneburg Inhalt",
+ "provision": "acts/satzung/2025/2025-10-22-41ca6c475336bb#par:3",
+ "quoted_words": "bestehenden Linien, sowie zeitliche Abweichungen im im NNVG definierten Rahmen. Er soll in die Lage versetzt",
+ "reason": "'im im': the word is printed twice",
+ "official_url": "https://www.landkreis-lueneburg.de/_Resources/Persistent/9/1/0/c/910ccd831add7811cf5f7d024d0dc6a7ea97558c/12-2025_358-377_Online.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00enh5sf5",
+ "proof_ids": []
+}

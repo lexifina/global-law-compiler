@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d717bd43f28289232641a429ebe2",
+ "country": "mt",
+ "kind": "Wrong references",
+ "act": "Air Navigation Order, S.L. 499.09",
+ "act_title": "Malta dates an EU air safety directive ten years late",
+ "provision": "Article 81(2)(a), definition of occurrence",
+ "quoted_words": "as defined in Article 3(a) and (k) of Directive 94/56/EC of 21 November 2004 establishing the fundamental principles governing the investigation of civil aviation accidents and incidents;",
+ "reason": "Both definitions are in the named places in Directive 94/56/EC, adopted 21 November 1994. The EU record gives 1995 for entry into force and 2010 for repeal. Neither event accounts for 2004. Even if the old definitions were kept deliberately, their source is dated wrongly.",
+ "official_url": "https://legislation.mt/eli/sl/499.9/eng/pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": []
+}

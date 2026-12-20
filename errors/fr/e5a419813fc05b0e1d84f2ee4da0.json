@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5a419813fc05b0e1d84f2ee4da0",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:1",
+ "quoted_words": "Les véhicules des catégories internationales suivantes doivent être conformes aux dispositions de la directive 74/408/CEE susvisée telle que modifiée en dernier lieu par la directive 96/37/CE susvisée, de la directive 76/115/CEE telle que modifiée en dernier lieu par la directive 96/38/CE susvisée e",
+ "reason": "cites directive 74/408/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfedy84",
+ "proof_ids": []
+}

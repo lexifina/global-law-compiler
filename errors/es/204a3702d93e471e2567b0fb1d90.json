@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "204a3702d93e471e2567b0fb1d90",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2022/BOE-A-2022-4978",
+ "act_title": "Real Decreto 220/2022, de 29 de marzo, por el que se aprueba el Reglamento por el que se regula el sistema de acogida en materia de protección internacional.",
+ "provision": "estatal/real-decreto/2022/BOE-A-2022-4978#art:3",
+ "quoted_words": "da a trámite en España por haber aceptado otro Estado miembro de la Unión Europea la responsabilidad de examinar su solicitud de asilo, en virtud del reglamento (UE) 604/2013 del Parlamento Europeo y del Consejo, de 26 de junio de 2013, podrán ser destinatarias del sistema de acogida durante un peri",
+ "reason": "cites reglamento (UE) 604/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1351)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4978",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvwj3f0",
+ "proof_ids": []
+}

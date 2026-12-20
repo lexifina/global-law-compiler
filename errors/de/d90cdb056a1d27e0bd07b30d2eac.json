@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d90cdb056a1d27e0bd07b30d2eac",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:20",
+ "quoted_words": "Bei Vorliegen der Voraussetzungen des Artikels 51 Absatz 3 der Verordnung (EU) Nr. 1307/2013 wird die Zahlung für Junglandwirte in dem nach dieser Vorschrift berechneten Umfang linear gekürzt. Das Bundesministerium für Ernährung und Landwirtschaft macht eine anzuwendende Kürzung im Bundesanzeiger be",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sste4",
+ "proof_ids": []
+}

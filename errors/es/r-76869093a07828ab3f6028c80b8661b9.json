@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:76869093a07828ab3f6028c80b8661b9",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2010/BOE-A-2010-12616",
+ "act_title": "Ley 32/2010, de 5 de agosto, por la que se establece un sistema específico de protección por cese de actividad de los trabajadores autónomos.",
+ "provision": "estatal/ley/2010/BOE-A-2010-12616#art:8",
+ "quoted_words": "por por",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-12616",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrna05d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cfeb8db142d3e7dd3f5702727d2db113",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/40184_PLU_20260219",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mimizan",
+ "provision": "acts/reglement/2026/40184_PLU_20260219#chap:3~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_40184/cffc557c86dc5fa9729e08dea43cd7c8/40184_reglement_20260219.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vezq38",
+ "proof_ids": []
+}

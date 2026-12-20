@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0dd97833dab5a9e73f8132e354ee",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2019/enacom-resolucion-2019-r86274",
+ "act_title": "Resolución 489 ENACOM/19",
+ "provision": "acts/resolucion/2019/enacom-resolucion-2019-r86274#art:1",
+ "quoted_words": "10 unidades 255-5444-1 Aguarrás (de 4 Litros) de de conformidad con las",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2019/res489.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:002833ed9",
+ "proof_ids": []
+}

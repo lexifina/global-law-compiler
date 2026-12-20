@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0beb7e2beb4352285dcf4cf831a2",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-8563",
+ "act_title": "Real Decreto 547/2013, de 19 de julio, por el que se establecen normas básicas en cuanto al establecimiento de circunscripciones económicas y la extensión de normas en el sector de frutas y hortalizas.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-8563#art:11",
+ "quoted_words": "e) Los elementos contemplados en el apartado 1 del artículo 129 del Reglamento de Ejecución (UE) n.º 543/2011 de la Comisión, de 7 de junio de 2011.",
+ "reason": "cites Reglamento de Ejecución (UE) n.º 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8563",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsk2rd8",
+ "proof_ids": []
+}

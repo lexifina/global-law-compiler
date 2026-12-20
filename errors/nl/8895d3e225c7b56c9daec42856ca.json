@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8895d3e225c7b56c9daec42856ca",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR609119",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Groningen houdende regels omtrent SNL Subsidieregeling natuur- en landschapsbeheer Groningen",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR609119#sec:7.4",
+ "quoted_words": "el of gedeeltelijk intrekken en naar evenredigheid vaststellen, als voldaan is aan de voorwaarde, bedoeld in artikel 44, tweede lid, onderdeel c, van Verordening (EG) nr. 1974/2006.",
+ "reason": "cites Verordening (EG) nr. 1974/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0807)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR609119/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8p6173",
+ "proof_ids": []
+}

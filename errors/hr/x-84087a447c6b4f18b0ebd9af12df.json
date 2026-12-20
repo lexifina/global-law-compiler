@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:84087a447c6b4f18b0ebd9af12df",
+ "country": "hr",
+ "kind": "Wrong references",
+ "act": "zakon/2015/612",
+ "act_title": "Zakon o poljoprivredi",
+ "provision": "zakon/2015/612#art:7",
+ "quoted_words": "(EZ) br. 1306/2013",
+ "reason": "1306/2013: 175/175 European mentions use EU, consistent with 2013 numbering. Held title: REGULATION (EU) No 1306/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2015/30/612",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rtetq2b",
+ "proof_ids": []
+}

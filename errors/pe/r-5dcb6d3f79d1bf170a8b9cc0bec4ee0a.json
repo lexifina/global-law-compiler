@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5dcb6d3f79d1bf170a8b9cc0bec4ee0a",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2020/acuerdo-de-concejo-025-2020-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 025-2020-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2020/acuerdo-de-concejo-025-2020-c-cpp#text",
+ "quoted_words": "domingo 18 de diciembre de 2018",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/1818150/am025-2020.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqcvk9f",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_f95abdaad07f2c4e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

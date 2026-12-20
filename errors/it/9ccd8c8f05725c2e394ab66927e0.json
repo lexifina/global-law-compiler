@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ccd8c8f05725c2e394ab66927e0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1977/690",
+ "act_title": "Incorporazione da parte della Cassa centrale di risparmio V.E. per le province siciliane, in Palermo, del Monte di credito su pegno di Caltagirone, di 2ª categoria.",
+ "provision": "normativa/dpr/1977/690#art:1",
+ "quoted_words": "Visti il regio decreto 25 aprile 1929, n. 967 ed il regio (decreto 5 febbraio 1931, n. 225;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgdnq9d",
+ "proof_ids": []
+}

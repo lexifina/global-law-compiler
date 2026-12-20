@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8654ad954f7d9a98936f8b464ef4",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2008/09/434",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة الاعلام - الاعلام لعام 2008 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2008/09/434#art:1",
+ "quoted_words": "ية الفقرة 1 - احتياطي لنفقات طارئة النبذة 1 - احتياطي لتغذية مختلف بنود الموازنة /10,052,000/ل.ل. عشرة ملايين واثنا وخمسون الف ليرة لبنانية فقط لا غير). الى: الباب 17 - وزارة الاعلام الفصل 1 - الاعلام الوظيفة 254 - الاعلام والنشر البند 14 - التحويلات الفقرة 6 - الاشتراكات النبذة 1 - اشتراكات في مؤسس",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=220964&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2z3jd1",
+ "proof_ids": []
+}

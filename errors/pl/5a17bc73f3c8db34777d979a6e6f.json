@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5a17bc73f3c8db34777d979a6e6f",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2024/6413",
+ "act_title": "Uchwała nr IV/29/24 Rady Gminy Kozy z dnia 24 września 2024 r. w sprawie Statutu Gminy Kozy",
+ "provision": "acts/uchwala/2024/6413#par:81",
+ "quoted_words": "3) realizacji ustawowych zadań gminy,",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://dzienniki.slask.eu/GetActPdf.ashx?year=2024&book=0&position=6413",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01s9zvff2",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_28723cbf97b39866",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

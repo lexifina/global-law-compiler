@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b238f210b21770469bdde6b28bb",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2009/05/1946",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة رئاسة مجلس الوزراء (الهيئة العليا للاغاثة) لعام 2009 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2009/05/1946#art:1",
+ "quoted_words": "لنفقات الطارئة والاستثنائية الفقرة 1- احتياطي لنفقات طارئة النبذة 1- احتياطي لتغذية مختلف بنود الموازنة /80.000.000/ل.ل. فقط ثمانون مليون ليرة لبنانية). الى: الباب الثالث - رئاسة مجلس الوزراء الفصل الأول -رئاسة مجلس الوزراء لوظيفة 232 - التنمية الاجتماعية البند 14- التحويلات الفقرة 1- المساهمات داخل",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=222933&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h34ax45",
+ "proof_ids": []
+}

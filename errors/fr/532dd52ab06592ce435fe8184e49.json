@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "532dd52ab06592ce435fe8184e49",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:l3312-9",
+ "quoted_words": "Le conducteur indépendant établit et conserve les documents nécessaires au décompte de sa durée de travail, dans les conditions fixées par le règlement (CEE) n° 3821/85 du 20 décembre 1985.",
+ "reason": "cites règlement (CEE) n° 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwdvkb7",
+ "proof_ids": []
+}

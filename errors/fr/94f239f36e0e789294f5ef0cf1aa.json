@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94f239f36e0e789294f5ef0cf1aa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-34",
+ "quoted_words": "I.-Pour l'application du 1 de l'article 45 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013, un arrêté du ministre chargé de l'agriculture désigne les prairies permanentes qui présentent un caractère sensible d'un point de vue environnemental.",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7axd8c",
+ "proof_ids": []
+}

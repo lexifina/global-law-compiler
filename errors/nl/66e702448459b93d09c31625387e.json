@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66e702448459b93d09c31625387e",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2006/475",
+ "act_title": "Wet op het financieel toezicht",
+ "provision": "wet/2006/475#art:5-46",
+ "quoted_words": "c. personen die in het kader van de stabilisatie zoals omschreven in hoofdstuk III van verordening (EG) nr. 2273/2003 van de Commissie van de Europese Gemeenschappen van 22 december 2003 tot uitvoering van Richtlijn 2003/6/EG van het Europees Parlement en de Raad wat de uitzonderingsregeling voor te",
+ "reason": "cites verordening (EG) nr. 2273/2003, which is repealed since 2016-07-02 (replaced by CELEX 32014R0596)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020368",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nsr3w89",
+ "proof_ids": []
+}

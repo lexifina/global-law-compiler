@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:2039082747aa3e1b136e46edcb2d",
+ "country": "cr",
+ "kind": "Gaps in coverage",
+ "act": "acuerdos/1998/norma-tecnica-del-seguro-riesgos-del-trabajo-y-salud-ocupaci",
+ "act_title": "Acuerdo (1998-10-02)",
+ "provision": "acuerdos/1998/norma-tecnica-del-seguro-riesgos-del-trabajo-y-salud-ocupaci#art:1",
+ "quoted_words": "menos de 50 trabajadores:\nIDP(%) = (Fp1+ Fp2 + Fp3+ Fp4 + Fp5 +Fp6 + Fp7 + Fp8 + Fp9 ) x 100\n___________________________________________\n150\nc) Empresas de más de 50 trabajadores",
+ "reason": "Do neighboring bands leave any feasible case unallocated? Is there another rule that covers it?",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=44896&param2=47343&param3=1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d9f081a",
+ "proof_ids": []
+}

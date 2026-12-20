@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "daa9ef73bd57176b6e568eab17d4",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "(2) Wer der Verordnung (EU) Nr. 517/2014 oder einer der darauf beruhenden Durchführungsverordnungen oder diesen Verordnungen in Verbindung mit diesem Gesetz zuwiderhandelt, begeht, wenn die Tat nicht bereits nach Abs. 1 strafbar ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 9 000 €,",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

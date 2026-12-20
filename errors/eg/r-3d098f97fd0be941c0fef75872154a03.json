@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3d098f97fd0be941c0fef75872154a03",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1978/47-قانون-نظام-العاملين-المدنيين-بالدولة-ال",
+ "act_title": "قانون نظام العاملين المدنيين بالدولة – القانون رقم 47 لسنة 1978",
+ "provision": "قوانين/1978/47-قانون-نظام-العاملين-المدنيين-بالدولة-ال#art:35-2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt8hbb1",
+ "proof_ids": []
+}

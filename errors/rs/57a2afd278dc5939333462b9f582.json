@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "57a2afd278dc5939333462b9f582",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2011/36-3",
+ "act_title": "Закон о привредним друштвима",
+ "provision": "zakon/2011/36-3#art:462",
+ "quoted_words": "бну, односно ванредну ревизију, или мере које је он предложио, акционари који су гласали за усвајање извештаја и мера које је предложио ревизор имају право право да буду несагласни у смислу члана 474. овог закона, као и право на накнаду штете од друштва.\nАко се ревизор у извештају из става 1. овог ч",
+ "reason": "'право право': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/4e4707d8-058b-4512-9a53-a93c38c4c33f",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020m7whbc",
+ "proof_ids": []
+}

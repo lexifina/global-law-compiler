@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26e46e5d6996c5597606b407e7bf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2008/decret-2008-1261",
+ "act_title": "Décret n° 2008-1261 du 2 décembre 2008 relatif à l'intégration au régime de paiement unique des secteurs de la tomate destinée à la transformation et de la cerise bigarreau destinée à la transformation",
+ "provision": "textes/decret/2008/decret-2008-1261#art:3",
+ "quoted_words": "Les transferts, sans terre, d'un montant de référence déterminé en application du M de l'annexe VII au règlement (CE) n° 1782 / 2003 du 29 septembre 2003 susvisé ne sont autorisés que dans les cas suivants :",
+ "reason": "cites règlement (CE) n° 1782 / 2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00krfpp9b",
+ "proof_ids": []
+}

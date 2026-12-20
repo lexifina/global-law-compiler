@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d6264982e43d78bda44027da86f6",
+ "country": "lt",
+ "kind": "List numbering",
+ "act": "kodeksai/baudziamasis-kodeksas",
+ "act_title": "Baudžiamasis kodeksas",
+ "provision": "kodeksai/baudziamasis-kodeksas#art:266-1",
+ "quoted_words": "4. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://github.com/Yiin/lt-teises-aktai/blob/c6d8315f8c64f3b6394ffb11ec2d5c3fbc036a0f/istatymai/TAR.2B866DFF7D43.md",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hmatr39",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_48fc4b76e2a01da6",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e17230f52ee0db91a6f7c9dccdc",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/5511",
+ "act_title": "DECRETO Nº 5.511, DE 13 DE DEZEMBRO DE 2023",
+ "provision": "acts/decreto/2023/5511#text",
+ "quoted_words": "Art. 2º Nomear o servidor acima mencionado para exercer o cargo, em em comissão, de Diretor de Gestão Ambiental, símbolo CDS-4, da Agência Municipal do Meio Ambiente.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2023/dc_20231213_000005511.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007bb4x8c",
+ "proof_ids": []
+}

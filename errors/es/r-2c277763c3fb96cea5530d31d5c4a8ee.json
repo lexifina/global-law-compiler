@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2c277763c3fb96cea5530d31d5c4a8ee",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-11836",
+ "act_title": "Real Decreto 1415/2004, de 11 de junio, por el que se aprueba el Reglamento General de Recaudación de la Seguridad Social.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-11836#octava",
+ "quoted_words": "por por",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-11836",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqdf951",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "151610d3143f2f2024345f8b5773",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/agrstatg",
+ "act_title": "Gesetz über Agrarstatistiken",
+ "provision": "bund/gesetze/agrstatg#par:73",
+ "quoted_words": "en sowie der Hektarertrag jeweils nach der Art der Rebfläche. Die Gliederung nach der Art der Rebfläche entspricht der Gliederung gemäß Anhang II der Verordnung (EG) Nr. 436/2009 der Kommission vom 26. Mai 2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der",
+ "reason": "cites Verordnung (EG) Nr. 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f32jsaf",
+ "proof_ids": []
+}

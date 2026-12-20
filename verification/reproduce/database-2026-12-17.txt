@@ -1,0 +1,65 @@
+# Test of docs/reproduce/database.md, 2026-12-17T12:39Z
+# Guide commit 98ab3308ec276805c59767afa3ce4daaba74390b; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ python3 -m venv .venv
+$ . .venv/bin/activate
+$$ deactivate nondestructive
+$$ '[' -n '' ']'
+$$ '[' -n '' ']'
+$$ hash -r
+$$ '[' -n '' ']'
+$$ unset VIRTUAL_ENV
+$$ unset VIRTUAL_ENV_PROMPT
+$$ '[' '!' nondestructive = nondestructive ']'
+$$ '[' linux-gnu = cygwin ']'
+$$ '[' linux-gnu = msys ']'
+$$ export VIRTUAL_ENV=<work>/run/.venv
+$$ VIRTUAL_ENV=<work>/run/.venv
+$$ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ PATH=<work>/run/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ export PATH
+$$ '[' -n '' ']'
+$$ '[' -z '' ']'
+$$ _OLD_VIRTUAL_PS1=
+$$ PS1='(.venv) '
+$$ export PS1
+$$ VIRTUAL_ENV_PROMPT='(.venv) '
+$$ export VIRTUAL_ENV_PROMPT
+$$ hash -r
+$ pip -q --disable-pip-version-check install duckdb==2.0.1
+$ get belgium-law e8cd25c79c43ecba00a96c817c8ed19cb209c485 loi/defense-nationale/2018/2018040552/text.md
+$$ dirname belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ mkdir -p belgium-law/loi/defense-nationale/2018/2018040552
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/belgium-law/e8cd25c79c43ecba00a96c817c8ed19cb209c485/loi/defense-nationale/2018/2018040552/text.md -o belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ get canada-law f7de6251d01d89608881bdccf635c1a4ee41c9f8 SOR-2010-120/text.md
+$$ dirname canada-law/SOR-2010-120/text.md
+$ mkdir -p canada-law/SOR-2010-120
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/canada-law/f7de6251d01d89608881bdccf635c1a4ee41c9f8/SOR-2010-120/text.md -o canada-law/SOR-2010-120/text.md
+$ get andorra-law a4fbdda050f1109299dc8123311176a5d4afbc92 lleis/2018-031/article-108.md
+$$ dirname andorra-law/lleis/2018-031/article-108.md
+$ mkdir -p andorra-law/lleis/2018-031
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/andorra-law/a4fbdda050f1109299dc8123311176a5d4afbc92/lleis/2018-031/article-108.md -o andorra-law/lleis/2018-031/article-108.md
+$ for x in fr:belgium-law en:canada-law ca:andorra-law
+$ python3 -I <work>/glc/tools/scan_modules.py --lang fr belgium-law
+1 files, 1 flags
+$ for x in fr:belgium-law en:canada-law ca:andorra-law
+$ python3 -I <work>/glc/tools/scan_modules.py --lang en canada-law
+1 files, 1 flags
+$ for x in fr:belgium-law en:canada-law ca:andorra-law
+$ python3 -I <work>/glc/tools/scan_modules.py --lang ca andorra-law
+1 files, 1 flags
+$ python3 - flags.jsonl
+$ python3 -I <work>/glc/tools/errors_db.py --flags flags.jsonl --verdicts verdicts.csv --official official.csv --out errors.duckdb
+[(2, 0, 2, 0, 0)]
+$ python3 -c 'import duckdb; c = duckdb.connect("errors.duckdb", read_only=True); print(c.sql("select act, kind, status from findings order by act").fetchall()); print(c.sql("select * from v_errors_by_kind").fetchall())'
+[('andorra-law/lleis/2018-031/article-108.md', 'Gaps in coverage', 'official'), ('belgium-law/loi/defense-nationale/2018/2018040552/text.md', 'Contradictions', 'copy'), ('canada-law/SOR-2010-120/text.md', 'Gaps in coverage', 'rejected')]
+[('Contradictions', 1), ('Gaps in coverage', 1)]
+$ python3 -
+[(31048, 305, 31353, 9551238, 30059)]
+[('read twice', 31048), ('kind passed the random test: Unpaired round parenthesis in UK provision and clause', 305)]
+[('Repeated word', 15727), ('Dead references', 4407), ('Punctuation', 4303), ('Numbers and dates', 3562), ('Wording', 1465), ('List numbering', 1036), ('Outdated name', 569), ('Wrong references', 210), ('Past expiry', 48), ('Contradictions', 10), ('Language differences', 10), ('Gaps in coverage', 6)]
+[('flag', 9551238), ('copy', 30917), ('once', 30059), ('rejected', 5840), ('lead', 3198), ('unsettled', 2827), ('attested', 855), ('withdrawn', 163), ('official', 131), ('decided', 1), ('control', 1)]
+# exit 0
+# end 2026-12-17T12:39Z

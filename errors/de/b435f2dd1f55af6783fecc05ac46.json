@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b435f2dd1f55af6783fecc05ac46",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-2",
+ "quoted_words": "gsbeschluss die tatsächlichen Feststellungen und rechtlichen Erwägungen kurz dargestellt werden, aus denen sich eine Zuständigkeit nach Artikel 3 der Verordnung (EG) Nr. 1346/2000 für die deutschen Gerichte ergibt.",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnm45",
+ "proof_ids": []
+}

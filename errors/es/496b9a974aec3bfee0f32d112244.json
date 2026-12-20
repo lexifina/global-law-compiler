@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "496b9a974aec3bfee0f32d112244",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "Real Decreto 1085/2020, de 9 de diciembre (BOE-A-2020-17274), vocational course credits",
+ "act_title": "Two Spanish foreign-language exceptions point to filing instructions",
+ "provision": "Article 9(a) and (b), compared with Articles 4 and 3(7)",
+ "quoted_words": "a excepción del módulo profesional de Lengua Extranjera, según el artículo 4.7 de este real decreto.",
+ "reason": "Article 4 exists but cannot explain the exception on either reading. Both pointers already failed in the original. Article 3(7) is a plausible destination, not an official correction.",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-17274",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "es",
+ "provision_key": "",
+ "proof_ids": []
+}

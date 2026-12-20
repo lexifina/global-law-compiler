@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0968f9a231b87ef40f013447d08e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/02/arrete-2020-01-30-535475",
+ "act_title": "Arrêté du 30 janvier 2020 portant création d'une zone interdite temporaire dans la région de Menton (Alpes-Maritimes), identifiée ZIT Menton, dans la région d'information de vol de Marseille",
+ "provision": "2020/02/arrete-2020-01-30-535475#art:4",
+ "quoted_words": "- le dimanche 23 février 2019 de 11 heures à 17 heures ;",
+ "reason": "'dimanche 23 février 2019': 2019-02-23 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtprc8c",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_605430f0d572f1b6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

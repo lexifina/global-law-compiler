@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f08b46a0c126323c2f30f3e07e6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-15377",
+ "act_title": "Real Decreto 940/2001, de 3 de agosto, por el que se establecen normas reguladoras de la ayuda a la transformación en el sector del lino y el cáñamo destinados a la producción de fibras.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-15377#art:14",
+ "quoted_words": "mpaña de comercialización de que se trate. La solicitud de ayuda deberá contener, al menos, los datos que figuran en el apartado 3 del artículo 9 del Reglamento (CE) 245/2001.\n\n3. La ayuda a la transformación se concederá tras efectuarse todos los controles previstos y una vez determinadas las canti",
+ "reason": "cites Reglamento (CE) 245/2001, which is repealed since 2008-06-26 (replaced by CELEX 32008R0507)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-15377",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpx035e",
+ "proof_ids": []
+}

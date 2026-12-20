@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b887f757938457d9495467240b79",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1347",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese del linoleum, cuoio rigenerato, tele cerate, pegamoidi, elettrodi di carbone amorfo.",
+ "provision": "normativa/dpr/1960/1347#ccnl:22/gennaio:1959/part:ii/art:5",
+ "quoted_words": "l'operaio che abbia compiuto o consegua il passaggio in questione e nei cui confronti si sia interrotto o si interrompa, quindi, il decorso del primo (decennio o del terzo del quarto quinquennio di continuato servizio necessario per La concessione rispettivamente del primo o del secondo o del terzo",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c9cqa21",
+ "proof_ids": []
+}

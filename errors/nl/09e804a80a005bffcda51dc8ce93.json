@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09e804a80a005bffcda51dc8ce93",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:1",
+ "quoted_words": "verordening (EG) 1580/2007: Verordening (EG) nr. 1580/2007 van de Commissie van 21 december 2007 tot vaststelling van bepalingen voor de uitvoering van de Verordeningen (EG) nr. 2200/96, (EG) nr. 2201/96 en (EG) nr. 1182/2007 van de Raad in de sector groenten en fruit (PbEU 2007, L 350);",
+ "reason": "cites Verordening (EG) nr. 1580/2007, which is repealed since 2011-08-31 (replaced by CELEX 32011R0543)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxp5f6",
+ "proof_ids": []
+}

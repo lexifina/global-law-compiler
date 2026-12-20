@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "df2ca878ef0f5d9f34b7bcaef200",
+ "country": "ke",
+ "kind": "Contradictions",
+ "act": "ke/acts/mining",
+ "act_title": "s11(2) joins the qualifications with '; or (d) is not in liquidation'. As printed, a Kenyan-registered company 'subject to wi",
+ "provision": "acts/mining#sec:11",
+ "quoted_words": "(1) A mineral right may be granted to or be held by a person who—\n(a) is of sound mind;\n(b) has attained the age of eighteen years;\n(c) is an undischarged bankrupt;\n(d) has the required technical capacity, expertise, experience and financial resources, however this shall not be a requirement for artisanal and small scale mining operations wholly owned by Kenyans; and\n(e) is not otherwise disqualified under any written law.\n(2) A mineral right may be granted to or be held by a company which—\n(a) is registered and established in Kenya;\n(b) has not commenced voluntary winding up pursuant to the Companies Act (Cap. 486);\n(c) is not subject to winding up by a court pursuant to the Companies Act (Cap. 486); or\n(d) is not in liquidation.\n(3) Subject to subsection (2), the directors of the company shall be required to demonstrate the required technical capacity, expertise, experience and financial capacity.\n(4) The provisions of subsections (1)(d) and (3) shall not apply to artisanal miners.\n(5) In this section the word \"established\" means that the company is—\n(a) operating in the registered office subject to the provisions of the Companies Act (Cap. 486); and\n(b) in operation within Kenya.",
+ "reason": "s11(2) joins the qualifications with '; or (d) is not in liquidation'. As printed, a Kenyan-registered company 'subject to winding up by a court' qualifies merely by being 'registered and established in Kenya'. This contradicts the evident cumulative scheme of s11 and the Act's treatment of insolvency as a bar (s147(1)(e)); it is a drafting fault in the official text, which the as-made text repeats, not a copy artefact.",
+ "official_url": "https://new.kenyalaw.org/akn/ke/act/2016/12",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01eevxv54",
+ "proof_ids": [
+  "pf-3d92ae7d734c",
+  "pf-ff569c1c8b7e"
+ ]
+}

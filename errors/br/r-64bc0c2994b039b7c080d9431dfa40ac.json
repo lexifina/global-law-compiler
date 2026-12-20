@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:64bc0c2994b039b7c080d9431dfa40ac",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3650",
+ "act_title": "DECRETO Nº 3650, \\\"APROVA DESMEMBRAMENTO DO IMÓVEL URBANO DE PROPRIEDADE DE IRIS ADAM, CONFORME CONSTA",
+ "provision": "acts/decreto/2026/3650#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/5e3e3c51-48ba-4a4c-9bcc-8f51155e58a2/resource/5b1480f8-d65b-4678-8a37-64d53929ba87/download/cigadados_publicacoes_2026_03_11_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086ttq56",
+ "proof_ids": []
+}

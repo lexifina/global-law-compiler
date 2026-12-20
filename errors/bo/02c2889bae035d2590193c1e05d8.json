@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02c2889bae035d2590193c1e05d8",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "leyes/1843/sn-0601-1-de-junio-de-1843",
+ "act_title": "Ley de 1 de junio de 1843",
+ "provision": "leyes/1843/sn-0601-1-de-junio-de-1843#art:7",
+ "quoted_words": "onas que los pusieren en circulacion, sabiendo su falsedad, serán castigados con las penas impuestas por el código penal, contra iguales delincuentes en en billetes del crédito público.",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-L-18430601-1.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005ynbbaa",
+ "proof_ids": []
+}

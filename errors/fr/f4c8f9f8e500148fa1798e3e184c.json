@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f4c8f9f8e500148fa1798e3e184c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/10/arrete-2022-10-14-442084",
+ "act_title": "Arrêté du 14 octobre 2022 portant approbation du règlement de l'édition 2023 du concours général agricole",
+ "provision": "2022/10/arrete-2022-10-14-442084#art:2",
+ "quoted_words": "- le trophée international de l'enseignement agricole, du mercredi 1er au dimanche 5 mars 2022 ;",
+ "reason": "'dimanche 5 mars 2022': 2022-03-05 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwfp0d4",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_856a1089ad048ce6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

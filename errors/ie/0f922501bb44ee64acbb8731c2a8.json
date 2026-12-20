@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f922501bb44ee64acbb8731c2a8",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "Criminal Justice (Money Laundering and Terrorist Financing) Act 2010, No. 6",
+ "act_title": "An Irish offence still points to a repealed exception",
+ "provision": "Section 35(4), opening words, and section 36; 2018 Amendment Act No. 26, section 40(b)",
+ "quoted_words": "(4) Except as provided by section 36, a designated person who fails to comply with this section commits an offence and is liable—",
+ "reason": "The revised law still directs readers to a repealed exception. A search finds both numbers, even the old heading. The defect is in the direction, not a finding that the offence is invalid.",
+ "official_url": "https://revisedacts.lawreform.ie/eli/2010/act/6/revised/en/html",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": []
+}

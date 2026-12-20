@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c3c6e8440569f7f7ef0815d12bf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-07-10-844300",
+ "act_title": "Arrêté du 10 juillet 2023 relatif aux règles techniques et de sécurité applicables sur les infrastructures destinées à un usage local de transport de voyageurs",
+ "provision": "textes/arrete/2023/arrete-2023-07-10-844300#art:19",
+ "quoted_words": "L'application des spécifications visées dans le tableau A 3 de l'annexe A du règlement (UE) 2016/919 du 27 mai 2016 susvisé constitue un moyen approprié pour respecter pleinement le processus de gestion des risques établi à l'annexe I du règlement d'exécution (UE) n° 402/2013 du 30 avril 2013 susvis",
+ "reason": "cites règlement (UE) 2016/919, which is repealed since 2023-09-27 (replaced by CELEX 32023R1695)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxyhq45",
+ "proof_ids": []
+}

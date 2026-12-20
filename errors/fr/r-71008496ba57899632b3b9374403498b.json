@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:71008496ba57899632b3b9374403498b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/78311_PLU_20250610",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Houilles",
+ "provision": "acts/reglement/2025/78311_PLU_20250610#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78311/9dc5d40996fdffd6bbe973ddf504996e/78311_reglement_20250610.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy1234a",
+ "proof_ids": []
+}

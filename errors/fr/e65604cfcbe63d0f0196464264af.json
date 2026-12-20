@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e65604cfcbe63d0f0196464264af",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-08-06-877856",
+ "act_title": "Arrêté du 6 août 2013 relatif à l'identification des animaux de l'espèce bovine",
+ "provision": "textes/arrete/2013/arrete-2013-08-06-877856#art:12",
+ "quoted_words": "t par le détenteur des sommes pour lesquelles il est redevable pour les opérations d'identification le concernant et en application de l'article 3 du règlement (CE) n° 494/98 du 27 février 1998 susvisé, le maître d'œuvre de l'identification peut refuser de remettre des passeports pour des animaux de",
+ "reason": "cites règlement (CE) n° 494/98, which is repealed since 2022-05-14 (replaced by CELEX 32022R0671)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc033dc",
+ "proof_ids": []
+}

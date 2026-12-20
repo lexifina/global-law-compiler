@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "09bf7d37a235b6b8e6cfb663b55d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2018/04/arrete-2018-04-04-847854",
+ "act_title": "Arrêté du 4 avril 2018 fixant le nombre de places offertes au concours professionnel sur titres organisé en 2018, nécessaire à l'avancement au grade de cadre supérieur de santé paramédical du corps des cadres de santé paramédicaux relevant du statut des militaires infirmiers et techniciens des hôpitaux des armées",
+ "provision": "2018/04/arrete-2018-04-04-847854#text",
+ "quoted_words": "II. - Les dossiers de candidature devront parvenir à l'Ecole du Val-de-Grâce, bureau des concours, 1, place Alphonse-Laveran, 75230 Paris Cedex 05, pour le vendredi 29 juin 2017, terme de rigueur.",
+ "reason": "'vendredi 29 juin 2017': 2017-06-29 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00me6sr41",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4d78928d0e0d27ef",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

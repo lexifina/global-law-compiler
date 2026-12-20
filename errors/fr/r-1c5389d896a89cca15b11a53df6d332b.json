@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1c5389d896a89cca15b11a53df6d332b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/57370_PLU_20221018",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Kœnigsmacker",
+ "provision": "acts/reglement/2022/57370_PLU_20221018#doc:2/art:7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57370/50addd220b79c5d095d180588a5f54fe/57370_reglement_20221018.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy6em1e",
+ "proof_ids": []
+}

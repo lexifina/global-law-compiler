@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "966058936b15f3af85a093ee3c05",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "decrets/2023/2023-865-fixant-les-modalites-d-organisation-de-l-election",
+ "act_title": "Décret n° 2023-865 du 11 juillet 2023 fixant les modalités d’organisation de l’élection présidentielle",
+ "provision": "decrets/2023/2023-865-fixant-les-modalites-d-organisation-de-l-election#art:29",
+ "quoted_words": "mai 2018 susvisée, les badges doivent être remis aux entités et responsables concernés au plus tard sept (07) jours avant la date du scrutin, soit le mercredi 02 novembre 2023 à dix-sept heures pour le premier tour, et le mercredi 13 décembre 2023 à dix sept-heures pour le second tour, le cas échéan",
+ "reason": "'mercredi 02 novembre 2023': 2023-11-02 is not a mercredi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2023-865#id=52926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jxbxre5",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_464b2d7eaeea4cf9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

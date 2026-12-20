@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8eae3c9babdb7b29b5d864e90dd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-05-24-413485",
+ "act_title": "Arrêté du 24 mai 2006 relatif aux exigences sanitaires des végétaux, produits végétaux et autres objets",
+ "provision": "textes/arrete/2006/arrete-2006-05-24-413485#art:20",
+ "quoted_words": "produits concernés sont destinés à une personne qui bénéficie du statut de destinataire agréé et satisfont aux conditions établies à l'article 406 du règlement (CEE) n° 2454 / 93 de la Commission ou lorsque les lieux concernés sont soumis à une autorisation au sens de l'article 497 dudit règlement,",
+ "reason": "cites règlement (CEE) n° 2454 / 93, which is repealed since 2016-04-30 (replaced by CELEX 32008R1192, 32013R1099, 32016R0481)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqn8888",
+ "proof_ids": []
+}

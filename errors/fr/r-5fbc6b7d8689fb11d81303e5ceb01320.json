@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5fbc6b7d8689fb11d81303e5ceb01320",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/26114_PLU_20260219",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Dieulefit",
+ "provision": "acts/reglement/2026/26114_PLU_20260219#doc:2/chap:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26114/c7b92f1839a0caba571baf3880df5fba/26114_reglement_20260219.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v71z47",
+ "proof_ids": []
+}

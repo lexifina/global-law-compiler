@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "19eefccad0f981537f4b8a1d809d",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/decreto-lei/1982/39",
+ "act_title": "Decreto-Lei n.º 39/82",
+ "provision": "legislacao/decreto-lei/1982/39#text",
+ "quoted_words": "Verificando-se a necessidade de prorrogar até 31 de Junho de 1982 o regime excepcional previsto no artigo 3.º do Decreto-Lei n.º 90/81, de 28 de Abril:",
+ "reason": "'31 de Junho de 1982': no such date",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-1982-600515",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-f4759f7dd271#date_1982_6_31"
+ ]
+}

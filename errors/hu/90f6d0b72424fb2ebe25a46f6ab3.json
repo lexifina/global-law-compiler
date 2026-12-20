@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "90f6d0b72424fb2ebe25a46f6ab3",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/1999/145-1999-korm-rendelet",
+ "act_title": "145/1999. (X. 1.) Korm. rendelet",
+ "provision": "rendeletek/kormany/1999/145-1999-korm-rendelet#art:46",
+ "quoted_words": "46. § (1)[^90] Az elhunyt külföldre szállítását a haláleset helye helye szerint illetékes népegészségügyi feladatkörében eljáró járási hivatal engedélyezi. A kérelemnek tartalmaznia kell a szállítandó halott nevét, anyja nevét, utolsó lakóhelyét, a halál okának megnevezését, a halál napját, azoknak",
+ "reason": "'helye helye': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/1999-145-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00smqcz26",
+ "proof_ids": []
+}

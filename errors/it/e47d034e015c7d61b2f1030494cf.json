@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e47d034e015c7d61b2f1030494cf",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1328",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese olearie, dei grassi, saponi ed affini.",
+ "provision": "normativa/dpr/1960/1328#ccnl:7/ottobre:1958/art:18-2",
+ "quoted_words": "ita' quanti sono i mesi di servizio prestato presso l'azienda computando come mese intero la frazione di mese superiore a 15 giorni. Pero' il periodo (di prova seguito da conferma e' considerato utile per il calcolo dei dodicesimi di cui sopra.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cd32h67",
+ "proof_ids": []
+}

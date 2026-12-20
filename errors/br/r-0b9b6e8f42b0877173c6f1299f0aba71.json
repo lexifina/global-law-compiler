@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0b9b6e8f42b0877173c6f1299f0aba71",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/132",
+ "act_title": "DECRETO Nº 132/2021 DE 29 DE SETEMBRO DE 2021",
+ "provision": "acts/decreto/2021/132#par:6",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c86c0eda-226d-4a01-a98a-0ff07e3fc226/resource/fe650e03-b6d5-413b-a890-80ae559a453e/download/cigadados_publicacoes_2021_09_30.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080gzja5",
+ "proof_ids": []
+}

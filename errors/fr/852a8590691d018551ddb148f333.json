@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "852a8590691d018551ddb148f333",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1999/decret-99-1153",
+ "act_title": "Décret n°99-1153 du 29 décembre 1999 modifiant le décret n° 69-222 du 6 mars 1969 relatif au statut particulier des agents diplomatiques et consulaires.",
+ "provision": "textes/decret/1999/decret-99-1153#art:30",
+ "quoted_words": "Secrétaire des affaires étrangères cadre d'administration).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9m3w1c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a9a9ebab244d22a3f8f21d0efea",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-01-28-804354",
+ "act_title": "Arrêté du 28 janvier 2002 modifiant l'arrêté du 29 décembre 1995 relatif à l'utilisation et à la réservation de certains créneaux horaires sur l'aéroport de Paris-Orly",
+ "provision": "textes/arrete/2002/arrete-2002-01-28-804354#art:8",
+ "quoted_words": "le des obligations de service public ont été imposées ou sont en cours d'instruction pour la saison aéronautique en cours ou suivante conformément au règlement (CEE) n° 2408/92.",
+ "reason": "cites règlement (CEE) n° 2408/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k64sw14",
+ "proof_ids": []
+}

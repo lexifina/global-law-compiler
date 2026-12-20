@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a1be8fbb89ff30d00e4c2066098",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1977/22019-decretos-leyes-de-ascensos-en-la-fuerza-armada-y",
+ "act_title": "Decreto Ley N° 22019, Decretos Leyes de Ascensos en la Fuerza Armada y Fuerzas Policiales",
+ "provision": "decretos-leyes/1977/22019-decretos-leyes-de-ascensos-en-la-fuerza-armada-y#text",
+ "quoted_words": "Lo prescrito en la Ley de de Ascensos aprobada por Decreto Ley N% 18876 y su Reglamentación;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22019.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01py58x4b",
+ "proof_ids": []
+}

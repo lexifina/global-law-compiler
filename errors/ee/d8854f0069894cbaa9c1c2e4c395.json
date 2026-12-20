@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d8854f0069894cbaa9c1c2e4c395",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:31",
+ "quoted_words": "eterinaarkontrolli käigus tehtud kontrollide tulemusena väljastab piiripunkti veterinaarjärelevalve ametnik loomsete saaduste kohta Euroopa Komisjoni määrusega 136/2004/EÜ ning loomade kohta Euroopa Komisjoni määrusega 282/2004/EÜ kinnitatud vormi kohase piiripunktis veterinaarkontrolli tegemist tõe",
+ "reason": "cites määrusega 136/2004/EÜ, which is repealed since 2021-04-20 (replaced by CELEX 32019R2130)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfr2c",
+ "proof_ids": []
+}

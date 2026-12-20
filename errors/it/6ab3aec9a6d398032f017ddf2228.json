@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ab3aec9a6d398032f017ddf2228",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/530",
+ "act_title": "Trasferimento della sede municipale del comune di San Giovanni Teatino (Chieti) dall'attuale capoluogo alla frazione Sambuceto.",
+ "provision": "normativa/dpr/1960/530#art:1",
+ "quoted_words": "Vista la deliberazione del Consiglio provinciale (di Chieti in data 12 ottobre 1959, n. 13, con la quale e' stato espresso parere favorevole in ordine alla suddetta richiesta;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbn0g31",
+ "proof_ids": []
+}

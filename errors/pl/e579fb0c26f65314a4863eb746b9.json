@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e579fb0c26f65314a4863eb746b9",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2001/44",
+ "act_title": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+ "provision": "ustawa/2001/44#art:13",
+ "quoted_words": "b) systemu chronionych nazw pochodzenia, chronionych oznaczeń geograficznych lub gwarantowanych tradycyjnych specjalności, o którym mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1151/2012 z dnia 21 listopada 2012 r. w sprawie systemów jakości produktów rolnych i środków sp",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2001/44",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk8dgd3",
+ "proof_ids": []
+}

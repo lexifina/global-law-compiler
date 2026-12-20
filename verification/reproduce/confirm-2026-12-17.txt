@@ -1,0 +1,32 @@
+# Test of docs/reproduce/confirm.md, 2026-12-17T12:39Z
+# Guide commit 98ab3308ec276805c59767afa3ce4daaba74390b; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ get belgium-law e8cd25c79c43ecba00a96c817c8ed19cb209c485 loi/defense-nationale/2018/2018040552/text.md
+$$ dirname belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ mkdir -p belgium-law/loi/defense-nationale/2018/2018040552
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/belgium-law/e8cd25c79c43ecba00a96c817c8ed19cb209c485/loi/defense-nationale/2018/2018040552/text.md -o belgium-law/loi/defense-nationale/2018/2018040552/text.md
+$ get canada-law f7de6251d01d89608881bdccf635c1a4ee41c9f8 SOR-2010-120/text.md
+$$ dirname canada-law/SOR-2010-120/text.md
+$ mkdir -p canada-law/SOR-2010-120
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/canada-law/f7de6251d01d89608881bdccf635c1a4ee41c9f8/SOR-2010-120/text.md -o canada-law/SOR-2010-120/text.md
+$ get andorra-law a4fbdda050f1109299dc8123311176a5d4afbc92 lleis/2018-031/article-108.md
+$$ dirname andorra-law/lleis/2018-031/article-108.md
+$ mkdir -p andorra-law/lleis/2018-031
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/andorra-law/a4fbdda050f1109299dc8123311176a5d4afbc92/lleis/2018-031/article-108.md -o andorra-law/lleis/2018-031/article-108.md
+$ python3 -I <work>/glc/tools/scan_modules.py --lang fr belgium-law
+1 files, 1 flags
+$ python3 -I <work>/glc/tools/scan_modules.py --lang en canada-law
+1 files, 1 flags
+$ python3 -I <work>/glc/tools/scan_modules.py --lang ca andorra-law
+1 files, 1 flags
+$ python3 - flags.jsonl
+$ wc -l
+3
+$ python3 -c 'import json,sys; [print(r["id"], r["place"], sorted(r)) for r in map(json.loads, open(sys.argv[1]))]' packet.jsonl
+0362f65d45823a12 canada-law/SOR-2010-120/text.md ['id', 'passage', 'place', 'question']
+bde17722f2649fe3 belgium-law/loi/defense-nationale/2018/2018040552/text.md ['id', 'passage', 'place', 'question']
+e92c0f7b28e3a46c andorra-law/lleis/2018-031/article-108.md ['id', 'passage', 'place', 'question']
+# exit 0
+# end 2026-12-17T12:39Z

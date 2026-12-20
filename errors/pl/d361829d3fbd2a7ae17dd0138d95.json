@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d361829d3fbd2a7ae17dd0138d95",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:44",
+ "quoted_words": "Kopie licencji, o których mowa w art. 18 ust. 7 rozporządzenia (WE) nr 1005/2009, są przekazywane bezpośrednio do wyspecjalizowanej jednostki.",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrja1a",
+ "proof_ids": []
+}

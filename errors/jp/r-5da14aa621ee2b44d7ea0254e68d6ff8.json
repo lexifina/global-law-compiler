@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5da14aa621ee2b44d7ea0254e68d6ff8",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1997/law-1997-c2101-294471-85919964",
+ "act_title": "職員の勤務時間、休暇等に関する規則",
+ "provision": "acts/regulation/1997/law-1997-c2101-294471-85919964#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2101-294471-85919964&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dpw990c",
+ "proof_ids": []
+}

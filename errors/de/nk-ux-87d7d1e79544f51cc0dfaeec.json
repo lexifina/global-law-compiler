@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:87d7d1e79544f51cc0dfaeec",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/bkrfqg_2020",
+ "act_title": "Gesetz über die Grundqualifikation und die Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr",
+ "provision": "bund/gesetze/bkrfqg_2020#stand",
+ "quoted_words": "Mittelbare Änderung durch Art. 2 G v. 3.2.2026 I Nr. 30 ist nicht ausführbar, da der geänderte Art. 4 Abs. 3 G v. 26.11.2020 I 2575 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.1.2026 in Kraft getreten war",
+ "reason": "The official consolidated text of the BKrFQG 2020 notes that an amending instruction (Art. 2 G v. 3.2.2026 I Nr. 30) cannot be carried out (amended law already in force). Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/bkrfqg_2020/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

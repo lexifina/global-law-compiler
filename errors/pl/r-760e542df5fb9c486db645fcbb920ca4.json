@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:760e542df5fb9c486db645fcbb920ca4",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/uchwala/2008/75",
+ "act_title": "Uchwała nr XI/118/07 Rady Gminy Łańcut z dnia 28 grudnia 2007 r. w sprawie ustalenia zasad nabycia, zbycia i obciążania nieruchomości oraz ich wydzierżawiania lub najmu",
+ "provision": "acts/uchwala/2008/75#par:20",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://edziennik.rzeszow.uw.gov.pl/GetActPdf.ashx?year=2008&book=4&position=75",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01sk185b7",
+ "proof_ids": []
+}

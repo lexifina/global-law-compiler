@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc6b59f9007f3f85a26fe87b3a0c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2023/decret-2023-993",
+ "act_title": "Décret n° 2023-993 du 27 octobre 2023 relatif à l'instauration du fonds territorial d'accessibilité à destination des micro, petites et moyennes entreprises classées établissements recevant du public de 5e catégorie",
+ "provision": "textes/decret/2023/decret-2023-993#art:3",
+ "quoted_words": "Les subventions ne peuvent excéder 50 % des dépenses éligibles hors taxe énumérées à l'article 2, sous réserve du respect du plafond prévu par le règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 susvisé.",
+ "reason": "cites règlement (UE) n° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2k8e9d",
+ "proof_ids": []
+}

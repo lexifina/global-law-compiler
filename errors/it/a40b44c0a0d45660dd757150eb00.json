@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a40b44c0a0d45660dd757150eb00",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/21",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione autonoma Valle d'Aosta (legge finanziaria per gli anni 2004/2006). Modificazioni di leggi regionali ed altri interventi.",
+ "provision": "acts/legge-regionale/2003/21#art:1",
+ "quoted_words": "2. Fino alla stipula delle convenzioni di cui al comma 1, si applicano) le disposizioni previste dal decreto legislativo n. 446/1997.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/04/24/004R0118/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhwcq54",
+ "proof_ids": []
+}

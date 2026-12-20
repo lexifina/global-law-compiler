@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2efe4875d5d1448f935c937d1fbb",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2016/2.272",
+ "act_title": "LEI Nº 2.272/2016",
+ "provision": "acts/lei/2016/2.272#par:2",
+ "quoted_words": "§ 2o O repasse será efetivado em 12 (dez) parcelas mensais e sucessivas, a contar do mês de janeiro do ano de 2017, findando-se no mês de dezembro do mesmo ano.",
+ "reason": "'12 (dez)': the words say 10, the figures 12",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/29b7f59f-2d3e-4b03-bc16-229f675324bb/resource/387a1146-3d28-4605-8b7b-188c3364e4e0/download/cigadados_publicacoes_2016_12_21.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0098byye6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01ebff7d50c931116c2ba1532b22",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1025",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti",
+ "provision": "normativa/dpr/1960/1025#ccnl:11/novembre:1958/addetti-industria-olii-da-semi-e-grassi-alimentari-parte:i/art:1-3",
+ "quoted_words": "L'impiegato e' tenuto a (dichiarare all'azienda, la sua residenza e domicilio e a notificarne i successivi mutamenti ed a consegnare, dopo l'assunzione, lo stato di famiglia, se capo famiglia, nonche' gli altri documenti necessari per beneficiare degli assegni familiari.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm5k889",
+ "proof_ids": []
+}

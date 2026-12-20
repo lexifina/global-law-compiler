@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b62af53b29b17fb83a6e32c134f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2001/decret-2001-359",
+ "act_title": "Décret n°2001-359 du 19 avril 2001 relatif à l'attribution d'une prime annuelle destinée à compenser les pertes de revenu découlant du boisement de surfaces agricoles",
+ "provision": "textes/decret/2001/decret-2001-359#art:1",
+ "quoted_words": "compenser les pertes de revenu découlant du boisement de surfaces agricoles, prévue à l'article 31, paragraphe 1, deuxième alinéa, deuxième tiret du règlement (CE) n° 1257/1999 du Conseil du 17 mai 1999 susvisé, peut être attribuée dans les conditions fixées par le présent décret.",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n0b4ye1",
+ "proof_ids": []
+}

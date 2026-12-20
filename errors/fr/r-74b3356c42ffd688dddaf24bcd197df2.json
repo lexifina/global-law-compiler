@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:74b3356c42ffd688dddaf24bcd197df2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/38105_PLU_20260223",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chirens",
+ "provision": "acts/reglement/2026/38105_PLU_20260223#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38105/9c8eb9958031d7844b492774ec5cc688/38105_reglement_20260223.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwt3rc0",
+ "proof_ids": []
+}

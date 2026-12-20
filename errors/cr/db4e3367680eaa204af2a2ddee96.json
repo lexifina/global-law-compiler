@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "db4e3367680eaa204af2a2ddee96",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/esparza/2020/reglamento-teletrabajo-municipalidad-de-esparza",
+ "act_title": "Reglamento municipal (2020-08-11)",
+ "provision": "municipal/esparza/2020/reglamento-teletrabajo-municipalidad-de-esparza#art:59",
+ "quoted_words": "Decreto N° 34704 Promoción del teletrabajo en las instituciones públicas, de 31 de setiembre del 2008.",
+ "reason": "'31 de setiembre del 2008': no such date",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=92142&param2=121909&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dmmar79",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_6b4b5cb8ff8577e8",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

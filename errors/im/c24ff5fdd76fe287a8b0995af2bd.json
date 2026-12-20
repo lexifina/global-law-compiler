@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c24ff5fdd76fe287a8b0995af2bd",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2009",
+ "act_title": "",
+ "provision": "statutory-documents/2009#sd:189/temporary-suspension-of-parking-places-order:2oo-9",
+ "quoted_words": "This Order will be in force on Monday 12 March 2009 from 8.00am until",
+ "reason": "'Monday 12 March 2009': 2009-03-12 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:05h671854",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_c3d2433770f00e99",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "blobs": {
+    "count": 1631,
+    "index_sha256": "77872e6486608b480441313511bfd4952fd1435e83fa92bf60d05421f211a22a"
+  },
+  "bundle_sha256": "f955fbac51f90f331face9e7c469fa77a1dd3b1dc4ef9ce64077700ac1cb17a2",
+  "implementation": "c14ea279078b7dea3b80da0fb13c5f9f1c0c4aedd240597b6d652c4119763821",
+  "key_spec": "glc-s1-ref-v1",
+  "run": "jp-gen3-c995b72",
+  "source": "b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d",
+  "tables": {
+    "acquisition": {
+      "bytes": 1146120,
+      "rows": 1743,
+      "sha256": "d1d42c89cb2741474b3fc63595fd23df269ddd511d8e036b2806a28604610826"
+    },
+    "node": {
+      "bytes": 33117065,
+      "rows": 51809,
+      "sha256": "683d4ff77949a892edd0aa291d93d68d8f6efbddcb0544b8de6d5845f5190d9d"
+    },
+    "rendition": {
+      "bytes": 329427,
+      "rows": 1743,
+      "sha256": "deab8a29436192071a202b32aee1acdcfb680de2144e44426184c65809229887"
+    },
+    "source": {
+      "bytes": 158264,
+      "rows": 1631,
+      "sha256": "9a31b9eb6f23615e2b2d1b38c22453f69239a51db498caa8c0ac0eb66abe8492"
+    },
+    "text": {
+      "bytes": 450156,
+      "rows": 1631,
+      "sha256": "3ec9fe8eb53a90aeff162d78149d387cdaf9b7ed7ff240a2774a2bd12f8511a1"
+    },
+    "tree": {
+      "bytes": 980535,
+      "rows": 1743,
+      "sha256": "eef8a6e9d3d808004b8a310c010f51a80cf89102ec66c9fa34f11798e55ef446"
+    }
+  },
+  "tree_sha256": "1190da92ca6c9ffc864212113ee99486624f5253dec535bc24a8b68a23708fcb"
+}

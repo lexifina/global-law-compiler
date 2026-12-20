@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5a49e677fae25426a146d2824a0189bc",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1985/4774490",
+ "act_title": "REGLAMENTO del Seguro Social Obligatorio para los Trabajadores de la Construcción",
+ "provision": "acts/regulation/1985/4774490#art:16",
+ "quoted_words": "Los los",
+ "reason": "same token",
+ "official_url": "https://sidof.segob.gob.mx/notas/docFuente/4774490",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mta600d",
+ "proof_ids": []
+}

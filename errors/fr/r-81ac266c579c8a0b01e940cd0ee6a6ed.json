@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:81ac266c579c8a0b01e940cd0ee6a6ed",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/78571_PLU_20251203",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Nom-la-Bretèche",
+ "provision": "acts/reglement/2025/78571_PLU_20251203#doc:2/title:vi~12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78571/08b348ae6382c40a813b814d7ec79f84/78571_reglement_20251203.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6jn079",
+ "proof_ids": []
+}

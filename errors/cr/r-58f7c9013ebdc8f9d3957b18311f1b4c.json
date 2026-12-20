@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:58f7c9013ebdc8f9d3957b18311f1b4c",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/siquirres/2013/reglamento-para-regular-el-funcionamiento-y-operacion-del-ce",
+ "act_title": "Reglamento municipal (2013-10-16)",
+ "provision": "municipal/siquirres/2013/reglamento-para-regular-el-funcionamiento-y-operacion-del-ce#art:1",
+ "quoted_words": "lunes 16 de octubre del 2013",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=76086&param2=94874&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dgns343",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_54cfdde6395de063",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

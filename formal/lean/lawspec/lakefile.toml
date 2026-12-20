@@ -1,0 +1,8 @@
+name = "prooflawspec"
+version = "0.1.0"
+defaultTargets = ["ProofLawspec"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofLawspec"
+roots = ["AllPackets", "AllTheorems", "AppAudit", "Audit", "BoundTheorems", "Bounds", "Bridge", "BridgeTheorems", "Calendar", "Cells", "CertificateTheorems", "Certificates", "CheckIO", "Civil", "ClaimTheorems", "Compare", "DispatchTheorems", "DomainTheorems", "Extra", "ExtraTheorems", "Facts", "FactsTheorems", "GeneralTheorems", "Library", "LiveAudit", "Main", "MigrationReview", "Numbering", "Packets", "Page", "PathTheorems", "PrintTests", "ReadPage", "Review", "Sequence", "StreamReview", "StrictAudit", "Week", "WitnessTheorems"]

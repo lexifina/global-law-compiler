@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "82a82059071aa2037c4f2633b738",
+ "country": "tt",
+ "kind": "Numbers and dates",
+ "act": "acts/order/1994/17",
+ "act_title": "Traffic Restriction (Temporary Provisions) (Pre-Carnival) Order",
+ "provision": "acts/order/1994/17#text",
+ "quoted_words": "SATURDAY, 6TH FEBRUARY, 1994",
+ "reason": "'SATURDAY, 6TH FEBRUARY, 1994': 1994-02-06 is not a SATURDAY",
+ "official_url": "https://laws.gov.tt/ttdll-web/revision/download/100306?type=amendment",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:023ycve65",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dfb532f64ba6ad9d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

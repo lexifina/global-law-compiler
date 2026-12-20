@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33d0e453fe6b5af03106fbc0a0ab",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2018/293",
+ "act_title": "Besluit activiteiten leefomgeving",
+ "provision": "amvb/2018/293#art:19-1",
+ "quoted_words": "j. voor hexachloorcyclohexaan: Richtlijn 84/491/EEG van de Raad van de Europese Gemeenschappen van 9 oktober 1984 betreffende de grenswaarden en kwaliteitsdoelstellingen voor de lozing van hexachloorcyclohexaan (PbEG 1984, L 274);",
+ "reason": "cites Richtlijn 84/491/EEG, which is repealed since 2012-12-22 (replaced by CELEX 32008L0105)",
+ "official_url": "https://wetten.overheid.nl/BWBR0041330",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwm6193",
+ "proof_ids": []
+}

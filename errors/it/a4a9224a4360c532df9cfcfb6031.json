@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a4a9224a4360c532df9cfcfb6031",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/1999/465",
+ "act_title": "Regolamento recante norme per l'applicazione di disposizioni comunitarie concernenti l'uso di particolari diciture in materia di commercializzazione delle carni di pollame, ai sensi del regolamento (CEE) n. 1538/91 del 5 giugno 1991.",
+ "provision": "normativa/decreto/1999/465#ann-a",
+ "quoted_words": "b) 2 m(elevato a)2 per per anatra o per cappone;",
+ "reason": "'per per': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c61cm08",
+ "proof_ids": []
+}

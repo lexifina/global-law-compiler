@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "62638133c687ee4f65f793af2287",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/01/arrete-2013-12-20-429507",
+ "act_title": "Arrêté du 20 décembre 2013 autorisant au titre de l'année 2014 dans les services du Premier ministre l'ouverture d'un concours réservé aux agents non titulaires pour l'accès au corps interministériel des attachés d'administration de l'Etat remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012",
+ "provision": "2014/01/arrete-2013-12-20-429507#text",
+ "quoted_words": "Les dossiers d'inscription dûment complétés devront être renvoyés, obligatoirement par voie postale et en recommandé simple au service académique chargé des inscriptions, au plus tard le jeudi 20 février 2013, avant minuit, le cachet de la poste faisant foi.",
+ "reason": "'jeudi 20 février 2013': 2013-02-20 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdcqab7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_aef35c4203cee399",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

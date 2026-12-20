@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07a6b7327d2b793c3a806c0fec7e",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/129062014094",
+ "act_title": "Välisõhu kaitse seadus",
+ "provision": "acts/seadus/2004/129062014094#par:109",
+ "quoted_words": "piiratud või keelatud. Nende ainete, toodete ja seadmete Euroopa Liitu sisseveo ning Euroopa Liidust väljaveo loa annab Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1005/2009 kohaselt Euroopa Komisjon, küsides nimetatud määruses sätestatud juhtudel Keskkonnaministeeriumi nõusolekut.\n\n[RT I 2012-07-",
+ "reason": "cites määruse (EÜ) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://www.riigiteataja.ee/akt/129062014094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr7rx59",
+ "proof_ids": []
+}

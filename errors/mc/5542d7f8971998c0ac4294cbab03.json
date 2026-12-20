@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5542d7f8971998c0ac4294cbab03",
+ "country": "mc",
+ "kind": "Numbers and dates",
+ "act": "arretes-ministeriels/2026/2026-406-portant-reglementation-de-la-circulation-des",
+ "act_title": "Arrêté ministériel n° 2026-406 du 23 juillet 2026 portant réglementation de la circulation des piétons, le stationnement et la circulation des véhicules à l'occasion du tournage d'une superproduction",
+ "provision": "arretes-ministeriels/2026/2026-406-portant-reglementation-de-la-circulation-des#art:2",
+ "quoted_words": "Du dimanche 23 août 2026 à 18 heures au samedi 28 août 2026 à 23 heures 59, les espaces de la Darse Sud pour sa partie située à l'aval des voies de circulation sont libérés, en totalité, de toute occupation et emprise au sol à l'exception des surfaces nécessaires au déroulement du tournage.",
+ "reason": "'samedi 28 août 2026': 2026-08-28 is not a samedi",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2026/07-23-2026-406@2026.08.01/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jesvfed",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_55d197026cc2c3b5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

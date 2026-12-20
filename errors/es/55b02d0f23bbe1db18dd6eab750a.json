@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55b02d0f23bbe1db18dd6eab750a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2010/BOE-A-2010-15421",
+ "act_title": "Orden FOM/2607/2010, de 1 de octubre, por la que se establecen los requisitos que deben cumplir los formadores que impartan los cursos de cualificación inicial y formación continua de los conductores de determinados vehículos destinados al transporte por carretera.",
+ "provision": "estatal/orden/2010/BOE-A-2010-15421#ai:2",
+ "quoted_words": "1.4.4 Principios, aplicación y consecuencias de los Reglamentos (CEE) número 3821/85 y (CE) número 561/2006; sanciones en caso de no utilización del tacógrafo, mala utilización o manipulación fraudulenta del tacógrafo. Otras normas reguladoras del tacógrafo y los tiempos de conducción.",
+ "reason": "cites Reglamentos (CEE) número 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-15421",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrpyjcf",
+ "proof_ids": []
+}

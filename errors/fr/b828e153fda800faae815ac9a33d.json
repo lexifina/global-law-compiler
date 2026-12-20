@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b828e153fda800faae815ac9a33d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/06/arrete-2010-06-08-374345",
+ "act_title": "Arrêté du 8 juin 2010 autorisant au titre de l'année 2010 l'ouverture d'un concours professionnel d'accès au grade de délégué principal au permis de conduire et à la sécurité routière de 2e classe",
+ "provision": "2010/06/arrete-2010-06-08-374345#text",
+ "quoted_words": "La date limite de dépôt des dossiers d'inscription est fixée au mercredi 3 septembre 2010.",
+ "reason": "'mercredi 3 septembre 2010': 2010-09-03 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00khhmr47",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8c2e30f43c6ea22f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

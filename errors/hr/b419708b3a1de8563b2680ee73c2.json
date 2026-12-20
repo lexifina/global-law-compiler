@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b419708b3a1de8563b2680ee73c2",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2018/776",
+ "act_title": "Pravilnik o praćenju stanja radioaktivnosti u okolišu",
+ "provision": "pravilnik/2018/776#art:31",
+ "quoted_words": "(4) Ukoliko se temeljem izvješća iz stavka 3. ovoga članka utvrdi da je ozračenje radnika i pripadnika stanovnika veće od od vrijednosti propisanih pravilnikom kojim se utvrđuju granice ozračenja, preporučeno dozno ograničenje i procjenjivanje osobnog ozračenja, potrebno je Zavodu dostaviti obavijes",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/40/776",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rvfn232",
+ "proof_ids": []
+}

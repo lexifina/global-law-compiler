@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1e4be514531199e158b706dd3aece33a",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2024/law-2024-cqlr-c-a-3-9bbc4fc8",
+ "act_title": "Workers’ Compensation Act",
+ "provision": "acts/statute/2024/law-2024-cqlr-c-a-3-9bbc4fc8#text",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahf8e46",
+ "proof_ids": []
+}

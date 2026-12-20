@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff95a910729d72220774d2d99787",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/mzg",
+ "act_title": "Gesetz zur Durchführung einer Repräsentativstatistik über die Bevölkerung und die Arbeitsmarktbeteiligung sowie die Wohnsituation der Haushalte",
+ "provision": "bund/gesetze/mzg#par:2",
+ "quoted_words": "1. der Verordnung (EG) Nr. 577/98 des Rates vom 9. März 1998 zur Durchführung einer Stichprobenerhebung über Arbeitskräfte in der Gemeinschaft (ABl. L 77 vom 14.3.1998, S. 3), die zuletzt durch Artikel 1 der Verordnung (EU) Nr. 545/2014 (ABl. L 163 vom 29.5.2014, S. 10) geändert worden ist, in der j",
+ "reason": "cites Verordnung (EG) Nr. 577/98, which is repealed since 2020-12-31 (replaced by CELEX 32019R1700)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00eypegb6",
+ "proof_ids": []
+}

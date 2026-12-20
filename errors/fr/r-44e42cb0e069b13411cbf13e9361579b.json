@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:44e42cb0e069b13411cbf13e9361579b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/91461_PLU_20250401",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ollainville",
+ "provision": "acts/reglement/2025/91461_PLU_20250401#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91461/934b67b3f0f870ffdf54873e88716c8d/91461_reglement_20250401.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k022z6d",
+ "proof_ids": []
+}

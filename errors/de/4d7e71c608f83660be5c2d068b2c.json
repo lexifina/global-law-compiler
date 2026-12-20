@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d7e71c608f83660be5c2d068b2c",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "laender/baden-wuerttemberg/gvbl/2010/021",
+ "act_title": "Gesetzblatt für Baden-Württemberg 2010 Nr. 21",
+ "provision": "laender/baden-wuerttemberg/gvbl/2010/021#par:2~2",
+ "quoted_words": "Für die Leistungserhebung und die Leistungsbeurteilung gelten die Bestimmungen der Verordnung des Kultus­ ministeriums über die Notenbildung vom 5. Mai 1983 (K. u. U.) S. 449, GBl. S. 324) in der jeweils geltenden Fassung entsprechend.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00emfhk9e",
+ "proof_ids": []
+}

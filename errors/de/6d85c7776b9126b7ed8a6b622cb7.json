@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d85c7776b9126b7ed8a6b622cb7",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/fmstfg",
+ "act_title": "Gesetz zur Errichtung eines Finanzmarkt- und eines Wirtschaftsstabilisierungsfonds",
+ "provision": "bund/gesetze/fmstfg#par:8b",
+ "quoted_words": "1. Die landesrechtliche Abwicklungsanstalt darf keine Geschäfte betreiben, die einer Zulassung nach der Richtlinie 2006/48/EG des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. L 177 vom 30.6.2006, S. 1) oder der Richtli",
+ "reason": "cites Richtlinie 2006/48/EG, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3m8ta5",
+ "proof_ids": []
+}

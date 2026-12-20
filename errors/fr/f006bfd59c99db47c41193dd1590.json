@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f006bfd59c99db47c41193dd1590",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-09-17-973527",
+ "act_title": "Arrêté du 17 septembre 2013 fixant pour la campagne 2013 les conditions d'accès aux soutiens spécifiques en faveur des agriculteurs dans le cadre de la politique agricole commune",
+ "provision": "textes/arrete/2013/arrete-2013-09-17-973527#art:11",
+ "quoted_words": "Est dit « récent investisseur » un exploitant qui bénéficie d'une subvention conforme à l'article 20 (b, i) du règlement (CE) n° 1698/2005 du Conseil du 20 septembre 2005 susvisé concernant le soutien au développement rural, visant à moderniser les exploitations agricoles par des investissements dan",
+ "reason": "cites règlement (CE) n° 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5jea35",
+ "proof_ids": []
+}

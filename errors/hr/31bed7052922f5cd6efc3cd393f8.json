@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "31bed7052922f5cd6efc3cd393f8",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "zakon/2011/1254",
+ "act_title": "Zakon o socijalnoj skrbi",
+ "provision": "zakon/2011/1254#art:215",
+ "quoted_words": "(3) Predstojnik ima ovlasti skladno statutu obiteljskog centra i aktu o osnivanju podružnice obiteljskog centra.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2011/57/1254",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rrh2tf1",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8070a45d8242452e",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

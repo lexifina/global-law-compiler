@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:98d1c7b1a35d6ef2d9d8c97eb9ff2ff9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/81244_PLU_20240122",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Benoît-de-Carmaux",
+ "provision": "acts/reglement/2024/81244_PLU_20240122#doc:2/title:iii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81244/e6c1e3bb7764e04809381c16143a9829/81244_reglement_20240122.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02abc75a3",
+ "proof_ids": []
+}

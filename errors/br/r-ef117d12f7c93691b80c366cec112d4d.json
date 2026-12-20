@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ef117d12f7c93691b80c366cec112d4d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/2021-02-26-2502021",
+ "act_title": "Decreto nº 2502021/2021",
+ "provision": "acts/decreto/2021/2021-02-26-2502021#text",
+ "quoted_words": "DE DE",
+ "reason": "same token",
+ "official_url": "https://www.piranguinho.mg.gov.br/portal/leis_decretos/1916/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:05g9x8nc2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10301398df68761160febee9dd1a",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2021/2219",
+ "act_title": "DECRETO Nº 2219",
+ "provision": "acts/decreto/2021/2219#art:1",
+ "quoted_words": "Parágrafo único. Fica estabelecido o período de até 31 de junho de 2021, para em conjunto, apresentarem laudo médico conclusivo estabelecido no presente artigo.",
+ "reason": "'31 de junho de 2021': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6d439f5d-bf33-43b3-8e6b-e4ffff92ea0d/resource/5e491801-191c-46c2-9e17-c6159d1c8e56/download/cigadados_publicacoes_2021_05_27.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0098qs342",
+ "proof_ids": []
+}

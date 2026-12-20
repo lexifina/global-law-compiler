@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:12be31d308fc51c31010f4e35520a685",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/90104_PLU_20240417",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vézelois",
+ "provision": "acts/reglement/2024/90104_PLU_20240417#art:1~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90104/7250c1a668c139e45c5c96e061c92ba5/90104_reglement_20240417.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3tdgdb",
+ "proof_ids": []
+}

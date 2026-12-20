@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "931af32ff2d71875df11c9c01433",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2022/BOE-A-2022-19912",
+ "act_title": "Real Decreto 990/2022, de 29 de noviembre, sobre normas de sanidad y protección animal durante el transporte.",
+ "provision": "estatal/real-decreto/2022/BOE-A-2022-19912#art:2",
+ "quoted_words": "relativas a los Puntos de Entrada de viajeros que se establecen en el artículo 20 en los que se realizarán los controles previstos el artículo 34 del Reglamento (UE) n.º 576/2013 del Parlamento Europeo y del Consejo, de 12 de junio de 2013.\n\nA estos efectos, se considerarán movimientos relacionados",
+ "reason": "cites Reglamento (UE) n.º 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-19912",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvrh62d",
+ "proof_ids": []
+}

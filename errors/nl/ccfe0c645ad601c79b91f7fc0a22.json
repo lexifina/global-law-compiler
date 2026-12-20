@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ccfe0c645ad601c79b91f7fc0a22",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2021/236",
+ "act_title": "Besluit energie-audit",
+ "provision": "amvb/2021/236#art:1",
+ "quoted_words": "De energie-audit voldoet aan de minimumcriteria, bedoeld in bijlage VI bij richtlijn 2012/27/EU.",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0045194",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx8vqb0",
+ "proof_ids": []
+}

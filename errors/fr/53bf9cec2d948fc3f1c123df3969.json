@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53bf9cec2d948fc3f1c123df3969",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-04-583284",
+ "act_title": "Arrêté du 4 mai 2009 relatif à la réception des véhicules à moteur, de leurs remorques et des systèmes et équipements destinés à ces véhicules en application de la directive 2007/46/CE",
+ "provision": "textes/arrete/2009/arrete-2009-05-04-583284#art:28",
+ "quoted_words": "Pour l'application des prescriptions de l'article R. 321-14-1 du code de la route, les dispositions définies par l'article 32 de la directive 2007/46/CE susvisée sont applicables. La notification aux autorités compétentes est effectuée conformément au modèle de l'annexe 8.",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzfpv6b",
+ "proof_ids": []
+}

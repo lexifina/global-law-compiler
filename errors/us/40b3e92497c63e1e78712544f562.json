@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "40b3e92497c63e1e78712544f562",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/2025/2025-27",
+ "act_title": "Orange County Ordinance No. 2025-27",
+ "provision": "acts/ordinance/2025/2025-27#sec:8",
+ "quoted_words": "21.   On Wednesday, July 3, 2025, the Committee Co-Chairs met at a Sunshine-compliant",
+ "reason": "'Wednesday, July 3, 2025': 2025-07-03 is not a Wednesday",
+ "official_url": "https://www.orangecountyfl.net/Portals/0/Library/Board%20Of%20County%20Commissioners/docs/ORAN20251022_Ordinance_2025_27.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:02545463f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_20a8f8d8846334f5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

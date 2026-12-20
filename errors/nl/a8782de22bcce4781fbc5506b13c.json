@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a8782de22bcce4781fbc5506b13c",
+ "country": "nl",
+ "kind": "Numbers and dates",
+ "act": "acts/s-gravenhage/regeling/undated/regeling-2026-CVDR758905",
+ "act_title": "Subsidieregeling woningisolatie stadsrenovatiewijken Den Haag 2026",
+ "provision": "acts/s-gravenhage/regeling/undated/regeling-2026-CVDR758905#art:5",
+ "quoted_words": "Overeenkomstig artikel 17, derde lid, van de ASV dient de subsidieontvanger de aanvraag tot vaststelling in uiterlijk 16 weken nadat de activiteiten zijn verricht, maar uiterlijk 31 april 2030.",
+ "reason": "'31 april 2030': no such date",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR758905/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nkmgvdb",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_db440ef29f402907",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

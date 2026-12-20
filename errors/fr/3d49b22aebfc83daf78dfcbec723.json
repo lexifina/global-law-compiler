@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3d49b22aebfc83daf78dfcbec723",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/05/arrete-2019-05-07-456537",
+ "act_title": "Arrêté du 7 mai 2019 autorisant au titre de l'année 2020 l'ouverture de l'examen professionnel pour l'avancement au grade d'attaché principal d'administration de l'Etat",
+ "provision": "2019/05/arrete-2019-05-07-456537#text",
+ "quoted_words": "La date d'ouverture des inscriptions est fixée au lundi 14 mai 2019.",
+ "reason": "'lundi 14 mai 2019': 2019-05-14 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqqymaa",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_20bf9f9132126490",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9f4e05aa03198ba3b6f23104b1a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/agrstatg",
+ "act_title": "Gesetz über Agrarstatistiken",
+ "provision": "bund/gesetze/agrstatg#par:27",
+ "quoted_words": "aa) nach den Artikeln 50 und 51 der Verordnung (EU) Nr. 1307/2013 in der jeweils geltenden Fassung oder",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f32hd4a",
+ "proof_ids": []
+}

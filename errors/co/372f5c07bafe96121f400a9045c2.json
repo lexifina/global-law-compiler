@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "372f5c07bafe96121f400a9045c2",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "code/codigo-civil",
+ "act_title": "Código Civil",
+ "provision": "code/codigo-civil#art:216",
+ "quoted_words": "Podrán impugnar la paternidad del hijo nacido durante el matrimonio o en vigencia de la unión marital de hecho, el cónyuge o compañero permanente y la madre, dentro de los ciento (140) días siguientes a aquel en que tuvieron conocimiento de que no es el padre o madre biológico.",
+ "reason": "'ciento (140)': the words say 100, the figures 140",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_civil.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cxk73a6",
+ "proof_ids": []
+}

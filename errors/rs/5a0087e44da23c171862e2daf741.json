@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a0087e44da23c171862e2daf741",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "predlog/12/1044-21",
+ "act_title": "Предлог закона о потврђивању Споразума о зајму (Програмски зајам за развојне политике за ефикасност јавног сектора и зелени опоравак) између Републике Србије и Међународне банке за обнову и развој",
+ "provision": "predlog/12/1044-21#sch:2",
+ "quoted_words": "твртину једног процента (0,25%) годишње на на Неповучена средства зајма.\n2.04. Каматну стопу представља реф",
+ "reason": "doubled \"на на\" before \"Неповучена\"; official PDF has the double, single form absent",
+ "official_url": "https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/2021/1044-21.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "bill",
+ "language": "sr",
+ "provision_key": "p:020jnjw03",
+ "proof_ids": []
+}

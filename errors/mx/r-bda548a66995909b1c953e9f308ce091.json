@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:bda548a66995909b1c953e9f308ce091",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2020/8626",
+ "act_title": "Reglamento de la Instancia de las Mujeres.",
+ "provision": "acts/reglamento/2020/8626#pre",
+ "quoted_words": "JUEVES 07 ENERO DE 2020",
+ "reason": "weekday",
+ "official_url": "https://periodicooficial.slp.gob.mx/api/publicacion/descargar/guest/8626/documento",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m9vpn9a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_fca82fc47f6c5a0c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5223a1eb64a4d4111797b66eda4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-04-22-273410",
+ "act_title": "Arrêté du 22 avril 2008 fixant les règles techniques auxquelles doivent satisfaire les installations de compostage ou de stabilisation biologique aérobie soumises à autorisation en application du titre Ier du livre V du code de l'environnement",
+ "provision": "textes/arrete/2008/arrete-2008-04-22-273410#art:1",
+ "quoted_words": "En particulier, les installations compostant des sous-produits animaux tels que définis par le règlement (CE) n° 1774/2002 doivent respecter les dispositions définies par ledit règlement et obtenir, le cas échéant, un agrément conformément aux prescriptions définies par le ministre chargé de l'agric",
+ "reason": "cites règlement (CE) n° 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mwp71ed",
+ "proof_ids": []
+}

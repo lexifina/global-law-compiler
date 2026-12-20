@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d029698d590415c0af7b7692b360",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/moravskoslezsky/obec-oborna/2023/5",
+ "act_title": "OZV o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/moravskoslezsky/obec-oborna/2023/5#art:6",
+ "quoted_words": "(2) Úleva se poskytuje osobě, které poplatková povinnost vznikla z důvodu přihlášení v obci a která je",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPJ354F5BGA4QOI",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e7b3h76",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_8d595a3c84275d43",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d0c6382f2a977ad30b3e6b2d976",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "acts/municipio-pinhel/2008/regulamento-95-2008",
+ "act_title": "Regulamento n.º 95/2008: Projecto de Código de Posturas do Município de Pinhel",
+ "provision": "acts/municipio-pinhel/2008/regulamento-95-2008#art:17",
+ "quoted_words": "2 - A transgressão ao disposto neste artigo será punida com coima no valor de de 5 (euro) por cada cabeça de gado lanígero; de 10 (euro) por cada cabeça de gado caprino; e de 15 (euro) por cada cabeça de gado de outra espécie, que nos ditos terrenos sejam encontrados.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/regulamento/95-2008-1039053",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:01yc0599c",
+ "proof_ids": []
+}

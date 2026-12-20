@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e26ad3b0d3a921f6007cf7f973dd",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/1989/393",
+ "act_title": "Besluit luchtkussenvoertuigen Wet geluidhinder",
+ "provision": "amvb/1989/393#art:2",
+ "quoted_words": "3°. Zijn voorzien van een geldig communautair certificaat als bedoeld in de Richtlijn nr. 82/714/EEG van de Raad van de Europese Gemeenschappen tot vaststelling van de technische voorschriften voor binnenschepen van 4 oktober 1982 (PbEG L 301), of van een geldig communautair binnenvaartcertificaat a",
+ "reason": "cites Richtlijn nr. 82/714/EEG, which is repealed since 2008-12-29 (replaced by CELEX 32006L0087)",
+ "official_url": "https://wetten.overheid.nl/BWBR0004624",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nr3531c",
+ "proof_ids": []
+}

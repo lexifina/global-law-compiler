@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0eef44f98256cd9625c7fa6b26d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-6994",
+ "act_title": "Real Decreto 308/2019, de 26 de abril, por el que se aprueba la norma de calidad para el pan.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-6994#art:1-5",
+ "quoted_words": "ominación legal de los productos recogidos en esta norma se corresponderá con la indicada en los artículos 4 y 6, excepto cuando sea de aplicación el Reglamento (UE) n.º 1151/2012 del Parlamento Europeo y del Consejo, de 21 de noviembre de 2012, sobre los regímenes de calidad de los productos agríco",
+ "reason": "cites Reglamento (UE) n.º 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6994",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htyp628",
+ "proof_ids": []
+}

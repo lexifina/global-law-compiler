@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "80b24193afa72ca432b785897941",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2003/04/16/n2",
+ "act_title": "",
+ "provision": "loi/2003/04/16/n2#art:1/er",
+ "quoted_words": "- k) \"Pays tiers adhérant au système de la carte verte\": pays tiers dont le bureau d'assurance, au sens de l'article 1er, paragraphe 3 de la directive 72/166/CEE a adhéré au système de la carte verte;",
+ "reason": "cites directive 72/166/CEE, which is repealed since 2009-10-26 (replaced by CELEX 32009L0103)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j092pcc",
+ "proof_ids": []
+}

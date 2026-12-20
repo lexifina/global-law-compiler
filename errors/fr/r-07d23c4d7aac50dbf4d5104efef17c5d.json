@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:07d23c4d7aac50dbf4d5104efef17c5d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/72058_PLU_20260115",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Changé",
+ "provision": "acts/reglement/2026/72058_PLU_20260115#title:v~2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_72058/e18f0a8d7ff2e6726d720dbee0bbe3b8/72058_reglement_20260115.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aayembd",
+ "proof_ids": []
+}

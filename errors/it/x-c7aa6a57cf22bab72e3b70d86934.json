@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:c7aa6a57cf22bab72e3b70d86934",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2001/298",
+ "act_title": "Regolamento recante norme concernenti l'omologazione nazionale dei ciclomotori a due ruote, dei motocicli a due ruote e delle motocarrozzette per quanto attiene alla cellula di sicurezza, ai sistemi di ritenuta ed ai dispositivi atti a garantirne l'uso in condizioni di sicurezza.",
+ "provision": "normativa/decreto/2001/298#ann:1",
+ "quoted_words": "97/24/CEE",
+ "reason": "97/24: 30/30 European mentions use EC, consistent with 1997 numbering. Held title: Directive 97/24/EC of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ca64bea",
+ "proof_ids": []
+}

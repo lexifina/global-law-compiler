@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9b7b601ebbc5e5ad972b13a222b8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1997/09/arrete-1997-08-25-201737",
+ "act_title": "Arrêté du 25 août 1997 autorisant l'ouverture d'un concours pour le recrutement d'inspecteurs de l'éducation nationale au titre de l'année 1998",
+ "provision": "1997/09/arrete-1997-08-25-201737#text",
+ "quoted_words": "Le registre des inscriptions sera ouvert du mercredi 1er octobre 1997 au mercredi 12 novembre 1998 inclus à 17 heures.",
+ "reason": "'mercredi 12 novembre 1998': 1998-11-12 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00msmja18",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_20db8afe91207eca",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

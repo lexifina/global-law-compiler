@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:dd34e0c50f79f0cabd62edfae5c4e85e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/07233_PLU_20261120",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Étienne-de-Serre",
+ "provision": "acts/reglement/2026/07233_PLU_20261120#title:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07233/9b8893bb241a26a27d90da666961cd69/07233_reglement_20261120.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6g6ga5",
+ "proof_ids": []
+}

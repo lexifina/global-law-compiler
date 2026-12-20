@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44afe896fe42b62a104078c2b541",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eaeg",
+ "act_title": "Anlegerentschädigungsgesetz",
+ "provision": "bund/gesetze/eaeg#par:5",
+ "quoted_words": "ch des Gläubigers im Zusammenhang mit Geschäften, auf Grund derer gegen Personen in einem Strafverfahren wegen Geldwäsche im Sinne des Artikels 1 der Richtlinie 2005/60/EG ermittelt wird, so kann die Entschädigungseinrichtung die Leistung der Entschädigung aussetzen, bis das Strafverfahren beendet i",
+ "reason": "cites Richtlinie 2005/60/EG, which is repealed since 2017-06-25 (replaced by CELEX 32015L0849)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f2tp58d",
+ "proof_ids": []
+}

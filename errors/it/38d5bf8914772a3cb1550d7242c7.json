@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38d5bf8914772a3cb1550d7242c7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/23",
+ "act_title": "Iniziative comunitarie e regionali di sviluppo rurale.",
+ "provision": "acts/legge-regionale/2000/23#art:7",
+ "quoted_words": "dal capitolo n. 11870 ai capitoli di spesa relativi al cofinanziamento regionale, secondo quanto previsto dal piano di sviluppo rurale di cui al Reg. (CE n. 1257/1999, nonche' agli aiuti aggiuntivi e supplementari regionali di cui agli articoli 4 e 5.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/04/07/001R0121/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bjmjydc",
+ "proof_ids": []
+}

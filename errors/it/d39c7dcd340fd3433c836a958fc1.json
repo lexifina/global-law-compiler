@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d39c7dcd340fd3433c836a958fc1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1977/327",
+ "act_title": "Autorizzazione alla fondazione \"Pro juventute don Carlo Gnocchi\", in",
+ "provision": "normativa/dpr/1977/327#art:1",
+ "quoted_words": "enti porzioni di immobili poste in Bresso (Milano), via Don Gnocchi n. 4, e precisamente: appartamento di due locali oltre i servizi al piano rialzato) con annesso un vano ripostiglio al seminterrato, denunciato al nuovo catasto edilizio urbano di Busto Arsizio con scheda n. T.N. 912253 in data 26 a",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm6et98",
+ "proof_ids": []
+}

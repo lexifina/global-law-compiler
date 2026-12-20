@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9811acf7c17106b6bfc0b41b187",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2017/8",
+ "act_title": "Disposizioni urgenti per il sostegno al comparto agricolo. Modificazioni alla legge regionale 3 agosto 2016, n. 17 (Nuova disciplina degli aiuti regionali in materia di agricoltura e di sviluppo rurale).",
+ "provision": "acts/legge-regionale/2017/8#art:5",
+ "quoted_words": "7. Qualora il mutuatario interessato non possa beneficiare di agevolazioni in regime «de minimis», la sospensione del pagamento delle rate dei mutui agevolati ai sensi sensi del presente articolo e' disposta a condizione che il richiedente assuma a proprio carico i connessi oneri finanziari.",
+ "reason": "'sensi sensi': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2018/03/03/18R00074/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bj1ez67",
+ "proof_ids": []
+}

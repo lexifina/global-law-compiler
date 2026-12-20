@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:afe2f0ddeeec3967c8846ed3525a075b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/07324_PLU_20260311",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Tournon-sur-Rhône",
+ "provision": "acts/reglement/2026/07324_PLU_20260311#doc:2/chap:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07324/5c7a227af5284d626f02296015d9b5d9/07324_reglement_20260311.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6qc894",
+ "proof_ids": []
+}

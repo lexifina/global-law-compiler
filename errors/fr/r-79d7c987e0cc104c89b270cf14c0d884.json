@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:79d7c987e0cc104c89b270cf14c0d884",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/01099_PLU_20250506",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chazey-sur-Ain",
+ "provision": "acts/reglement/2025/01099_PLU_20250506#title:v",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01099/1f25b87713d0ed8b05908c631169681d/01099_reglement_20250506.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mwk201",
+ "proof_ids": []
+}

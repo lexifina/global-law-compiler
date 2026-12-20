@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "754a1137e4d218afeb040ef02e55",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1963/45xxx/45504",
+ "act_title": "Decreto n.º 45504",
+ "provision": "legislacao/decreto/1963/45xxx/45504#text",
+ "quoted_words": "Paços do Governo da República, 31 de Dezembro de 1963. - AMÉRICO DEUS RODRIGUES THOMAZ - António de de Oliveira Salazar - Manuel Gomes de Araújo - António Manuel Pinto Barbosa - Francisco António das Chagas.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/45504-1963-681053",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

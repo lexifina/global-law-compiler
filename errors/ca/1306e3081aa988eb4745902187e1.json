@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1306e3081aa988eb4745902187e1",
+ "country": "ca",
+ "kind": "Numbers and dates",
+ "act": "acts/bylaw/2020/2020-41",
+ "act_title": "2020-41 | City of North Bay",
+ "provision": "acts/bylaw/2020/2020-41#text",
+ "quoted_words": "Nugget on Monday, November 16th, 2019;",
+ "reason": "'Monday, November 16th, 2019': 2019-11-16 is not a Monday",
+ "official_url": "https://northbay.ca/media/gq3doel1/by-law-no.2020-41-tax-rates.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00aem4ecc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_8c90e7de1220717a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

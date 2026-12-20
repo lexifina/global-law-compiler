@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1367e9db096cd8d34b883b5ef397",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-10573",
+ "act_title": "Real Decreto 461/2002, de 24 de mayo, por el que se concretan determinados aspectos de la normativa comunitaria en el sector del azúcar.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-10573#art:5",
+ "quoted_words": "ón del certificado de restitución. Las condiciones, el importe y la devolución de la garantía se regirá por lo que se establece en el artículo 11 del Reglamento (CE) 1265/2001.",
+ "reason": "cites Reglamento (CE) 1265/2001, which is repealed since 2006-06-30 (replaced by CELEX 32006R0967)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10573",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq0hsea",
+ "proof_ids": []
+}

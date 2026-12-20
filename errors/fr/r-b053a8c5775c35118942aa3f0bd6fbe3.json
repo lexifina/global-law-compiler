@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b053a8c5775c35118942aa3f0bd6fbe3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/05104_PLU_20260311",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Poligny",
+ "provision": "acts/reglement/2026/05104_PLU_20260311#title:v~10",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_05104/846a773b28242be2a1ec565fac7e5aa8/05104_reglement_20260311.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6cbp8d",
+ "proof_ids": []
+}

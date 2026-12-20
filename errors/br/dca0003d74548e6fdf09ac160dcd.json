@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dca0003d74548e6fdf09ac160dcd",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2017/2.643",
+ "act_title": "LEI Nº 2.643/2017",
+ "provision": "acts/lei/2017/2.643#art:3",
+ "quoted_words": "02 (quatro)",
+ "reason": "'02 (quatro)': the words say 4, the figures 2",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/fdede24f-a2ad-4d03-808f-79053632920f/resource/8a5685c1-6c70-408b-8913-941df44f0142/download/cigadados_publicacoes_2017_05_02.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0083hrv94",
+ "proof_ids": []
+}

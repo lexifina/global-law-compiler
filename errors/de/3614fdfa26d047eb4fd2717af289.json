@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3614fdfa26d047eb4fd2717af289",
+ "country": "de",
+ "kind": "Contradictions",
+ "act": "de/bund/gesetze/bwahlg",
+ "act_title": "§5(2) requires that the divisor be set \"so ..., dass alle verfügbaren Sitze verteilt werden\", but §4(2) S.2 No.2 excludes eve",
+ "provision": "bund/gesetze/bwahlg#par:4",
+ "quoted_words": "(1)\nDie Gesamtzahl der Sitze (§ 1 Absatz 1) wird nach den Grundsätzen der Verhältniswahl zunächst auf die Parteien in Bezug auf das ganze Wahlgebiet und dann auf die Landeslisten jeder Partei verteilt. Von der Gesamtzahl der Sitze wird die Zahl der nach § 6 Absatz 2 erfolgreichen Wahlkreisbewerber abgezogen.\n(2)\nZwischen den Parteien werden die Sitze im Verhältnis der Zahl der Zweitstimmen, die im Wahlgebiet für die Landeslisten der Partei abgegeben wurden, nach § 5 verteilt (Oberverteilung). Nicht berücksichtigt werden dabei\n1. die Zweitstimmen derjenigen Wähler, die ihre Erststimme für einen Bewerber abgegeben haben, der gemäß § 6 Absatz 2 erfolgreich ist, und\n2. Parteien, die weniger als 5 Prozent der im Wahlgebiet abgegebenen gültigen Zweitstimmen erhalten haben.\nSatz 2 Nummer 2 findet keine Anwendung auf Listen, die von Parteien nationaler Minderheiten eingereicht wurden.\n(3)\nFür jede Partei werden die auf sie nach Absatz 2 entfallenden Sitze auf ihre Landeslisten im Verhältnis der Zahl der Zweitstimmen der Landeslisten nach § 5 verteilt (Unterverteilung).\n(4)\nErhält bei der Verteilung der Sitze eine Partei, auf die mehr als die Hälfte der Gesamtzahl der Zweitstimmen aller zu berücksichtigenden Parteien entfallen ist, nicht mehr als die Hälfte der Sitze, werden ihr weitere Sitze zugeteilt, bis auf sie ein Sitz mehr als die Hälfte der Sitze entfällt. In einem solchen Fall erhöht sich die Gesamtzahl der Sitze (§ 1 Absatz 1) um die Unterschiedszahl.",
+ "reason": "§5(2) requires that the divisor be set \"so ..., dass alle verfügbaren Sitze verteilt werden\", but §4(2) S.2 No.2 excludes every \"Partei[], die weniger als 5 Prozent ... erhalten haben\". Once every non-minority party falls below 5% (with fewer than three Wahlkreise under the interim rule), no party is left to receive a seat. None of the quoted provisions supplies a fallback: §6(4) covers only lists with too few names, and §4(4) presupposes a party among those \"zu berücksichtigenden\". The two commands cannot both be obeyed.",
+ "official_url": "https://www.gesetze-im-internet.de/bwahlg/",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00f7xdp80",
+ "proof_ids": [
+  "pf-79a8ab11b0f8",
+  "pf-f37372459df4"
+ ]
+}

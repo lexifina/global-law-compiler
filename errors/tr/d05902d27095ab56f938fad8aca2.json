@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d05902d27095ab56f938fad8aca2",
+ "country": "tr",
+ "kind": "Outdated name",
+ "act": "teblig/2007/11595",
+ "act_title": "MİLLİ EMLAK GENEL TEBLİĞİ (SIRA NO: 313)",
+ "provision": "teblig/2007/11595#baslangic",
+ "quoted_words": "Arazi Değeri = ---------------------- = -------------- = 14.760 YTL/Dönüm",
+ "reason": "states an amount in YTL, which ceased on 2008-12-31 (new lira; the old lira was exchanged 1 000 000:1), in text in force from 2022-04-28",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=9&MevzuatNo=11595&MevzuatTertip=5",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "tr",
+ "provision_key": "p:023mhbz0c",
+ "proof_ids": []
+}

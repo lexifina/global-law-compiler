@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f512c2b2d2f10ee9278260b303fa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624257",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des dispositifs d'éclairage et de signalisation lumineuse des véhicules à moteur à deux ou trois roues",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624257#art:2",
+ "quoted_words": "roues et des quadricycles à moteur est accordée par le ministre chargé des transports aux dispositifs conformes aux dispositions du chapitre 2 de la directive 97/24/CE susvisée.",
+ "reason": "cites directive 97/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqqgqc2",
+ "proof_ids": []
+}

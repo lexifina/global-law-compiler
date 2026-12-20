@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "868acd05d62029a68e7416d746c0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-01-02-349366",
+ "act_title": "Arrêté du 2 janvier 2026 portant ouverture de l'examen professionnel pour l'accès au grade de major pénitentiaire de la filière encadrement et fixant le nombre de postes ouverts au titre de l'année 2026",
+ "provision": "textes/arrete/2026/arrete-2026-01-02-349366#art:8",
+ "quoted_words": "Leur demande, accompagnée des justificatifs, doit être adressée au service recrutement, par voie dématérialisée à l'adresse [email address removed], au plus tard le vendredi 25 avril 2026.",
+ "reason": "'vendredi 25 avril 2026': 2026-04-25 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvf163b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f37493ff1f336d66",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

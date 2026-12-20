@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "73a6ea934a71bbd27839ba961194",
+ "country": "kh",
+ "kind": "Numbers and dates",
+ "act": "laws/2009/ns-rkm-1109-022-criminal-code/en",
+ "act_title": "Criminal Code",
+ "provision": "laws/2009/ns-rkm-1109-022-criminal-code/en#art:431",
+ "quoted_words": "2,000,000 (two million) Riels to 4 (four million) Riels.",
+ "reason": "'4 (four million)': the words say 4000000, the figures 4",
+ "official_url": "https://data.opendevelopmentcambodia.net/laws_record/criminal-code",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01eh89s5e",
+ "proof_ids": []
+}

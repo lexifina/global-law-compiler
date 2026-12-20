@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e1bd0c9c359151312aa42cefea0",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/amin/1913/1913-07-14-n1",
+ "act_title": "Ministérial Beschluss vom 14. Juli 1913, betreffend die Ausführungsvorschriften zum Viehseuchengesetz.",
+ "provision": "acts/amin/1913/1913-07-14-n1#art:172",
+ "quoted_words": "b)bei toten Tieren: Parenchym-Veränderungen (trübe Schwellung oder fettige Entartung an der Leber, dem Herzmuskel und den Nieren, unter Umständen auch Schwellung sämtlicher Lymphdrüsen und der Milz sowie Gelbfärbung sämtlicher Gewebe.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1913/07/14/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpfm3ba",
+ "proof_ids": []
+}

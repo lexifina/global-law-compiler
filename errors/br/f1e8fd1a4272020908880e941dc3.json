@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f1e8fd1a4272020908880e941dc3",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2025/58024",
+ "act_title": "DECRETO Nº 58.024, DE 21 DE JANEIRO DE 2025.",
+ "provision": "acts/decreto/2025/58024#art:2",
+ "quoted_words": "c) de 1º de fevereiro de 2025 a 31 de setembro de 2032, renovação do incentivo, nos termos do § 7º do art. 9º da Lei nº 11.675, de 11 de outubro de 1999, e do inciso II da cláusula décima do Convênio ICMS 190, de 15 de dezembro de 2017, observando, a partir de 1º de janeiro de 2029, o disposto no §",
+ "reason": "'31 de setembro de 2032': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=81834&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008g2tree",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_34aa3aaef7eef46d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

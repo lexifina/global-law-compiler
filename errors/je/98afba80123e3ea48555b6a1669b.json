@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98afba80123e3ea48555b6a1669b",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:14",
+ "quoted_words": "(a) is of a species specified, in Part II of Annex IV to Directive 2006/88/EC, as susceptible to a disease specified in that Part; or",
+ "reason": "cites Directive 2006/88/EC, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5t8de",
+ "proof_ids": []
+}

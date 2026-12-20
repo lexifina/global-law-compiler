@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:c0536cc062f85804bc4173b3576e38b4",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "besl/minister/2016/01-22-1026675/text",
+ "act_title": "Ministerieel besluit van 2016-01-22 tot wijziging van artikel 7, 9 en 10 van het ministerieel besluit van 15 juni 2015 houdende uitvoering van het besluit van de Vlaamse Regering van 24 oktober 2014 tot vaststelling van de voorschriften voor de rechtstreekse betalingen aan landbouwers in het kader van de steunregelingen van het gemeenschappelijk landbouwbeleid, wat betreft de regels voor de premie voor het behoud van de gespecialiseerde zoogkoeienhouderij",
+ "provision": "besl/minister/2016/01-22-1026675/text#art:1",
+ "quoted_words": "31 juni 2014",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:003tm8sc9",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_37dc3a89b7ccba5e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

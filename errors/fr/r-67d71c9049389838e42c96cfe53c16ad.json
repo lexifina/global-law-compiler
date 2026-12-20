@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:67d71c9049389838e42c96cfe53c16ad",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/0000/95280_PLU_20260204",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Goussainville",
+ "provision": "acts/reglement/0000/95280_PLU_20260204#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95280/ebda7f9a182776858bdc1a47b06c36cd/95280_reglement_20260204.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxtzw20",
+ "proof_ids": []
+}

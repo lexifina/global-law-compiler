@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db64f042d04f6b5618c743cd6805",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2022/BOE-A-2022-9850",
+ "act_title": "Real Decreto 453/2022, de 14 de junio, por el que se regula la determinación del hecho causante y los efectos económicos de la pensión de jubilación en su modalidad contributiva y de la prestación económica de ingreso mínimo vital, y se modifican diversos reglamentos del sistema de la Seguridad Social que regulan distintos ámbitos de la gestión.",
+ "provision": "estatal/real-decreto/2022/BOE-A-2022-9850#pr",
+ "quoted_words": "Se modifica el artículo 19.2 del del Reglamento General sobre Cotización y Liquidación de otros Derechos de la Seguridad Social, aprobado por el Real Decreto 2064/1995, de 22 de diciembre, dado que la obligación de remitir resoluciones que declaren indebidas las compensaciones de prestaciones abonad",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-9850",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvyjt78",
+ "proof_ids": []
+}

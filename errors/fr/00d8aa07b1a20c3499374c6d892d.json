@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "00d8aa07b1a20c3499374c6d892d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/06/arrete-2022-06-14-924924",
+ "act_title": "Arrêté du 14 juin 2022 portant création d'une zone interdite temporaire dans la région du Havre (Seine-Maritime), identifiée Le Havre, dans la région d'information de vol de Paris",
+ "provision": "2022/06/arrete-2022-06-14-924924#art:4",
+ "quoted_words": "Active le jeudi 17 juin 2022 de 6 heures à 9 heures.",
+ "reason": "'jeudi 17 juin 2022': 2022-06-17 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kat4b55",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ef46d68137d4803f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

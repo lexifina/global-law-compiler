@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "314f42be2bd9144facb7627dfe21",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2007/7996-2007-portant-ouverture-et-organisation-du-concours-d",
+ "act_title": "Arrêté n° 7996/2007 du 29 mai 2007 portant ouverture et organisation du concours d'entrée en première année à l'Institut Supérieur de Technologie d' Antananarivo (ISTT), pour l'année scolaire 2007-2008 (seizième promotion)",
+ "provision": "arretes/2007/7996-2007-portant-ouverture-et-organisation-du-concours-d#art:6",
+ "quoted_words": "Le registre d'inscription à ce concours est ouvert du lundi 17 mai 2007 au samedi 14 juillet 2007 à 12 heures.",
+ "reason": "'lundi 17 mai 2007': 2007-05-17 is not a lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=7996/2007#id=39000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jyt7f41",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e0b186afe10292d4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

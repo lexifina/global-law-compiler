@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee2cdad77aaf8ffb2b41d172c95d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1028",
+ "act_title": "Décret n° 2009-1028 du 25 août 2009 relatif à la mise en œuvre des aides à la restructuration de l'industrie sucrière",
+ "provision": "textes/decret/2009/decret-2009-1028#art:1",
+ "quoted_words": "4° Une aide à la diversification, en application de l'article 6 du règlement (CE) n° 320/2006 ;",
+ "reason": "cites règlement (CE) n° 320/2006, which is repealed since 2015-12-13 (replaced by CELEX 32015R2284)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mbjh275",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d485b5475464854030bed6d6351",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2025/arrete-2025-06-13-775710",
+ "act_title": "Arrêté du 13 juin 2025 relatif aux dossiers de sécurité des systèmes de transport public guidés à vocation touristique ou historique et aux systèmes de transport par cyclo-draisine",
+ "provision": "textes/arrete/2025/arrete-2025-06-13-775710#legiarti:51775761",
+ "quoted_words": "Tracé en plan de la ligne avec localisation des gares, points d'arrêt et dépôts, plan du profil en long lorsque ce document existe).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gw7czc0",
+ "proof_ids": []
+}

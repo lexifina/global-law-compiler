@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5034cbc0310766e76bf44ae0f855",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1996/decret-96-1123",
+ "act_title": "Décret n°96-1123 du 20 décembre 1996 relatif à l'agrément prévu par le règlement (CEE) n° 3665/87 du 27 novembre 1987 portant modalités d'application du régime des restitutions à l'exportation pour les produits agricoles, modifié en dernier lieu par le règlement (CE) n° 2955/94 du 5 décembre 1994",
+ "provision": "textes/decret/1996/decret-96-1123#art:1",
+ "quoted_words": "à destination des produits agricoles dans les pays tiers, ci-après dénommée société de surveillance, qui sollicite l'agrément prévu à l'article 18 du règlement (CE) n° 612/2009 du 7 juillet 2009 portant modalités communes d'application du régime des restitutions à l'exportation pour les produits agr",
+ "reason": "cites règlement (CE) n° 612/2009, which is repealed since 2023-12-27 (replaced by CELEX 32023R2835)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ng8jme6",
+ "proof_ids": []
+}

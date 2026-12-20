@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d83cecc64947e6ce0ef3e565b20",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1962/2166",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'agricoltura in Faenza (Ravenna).",
+ "provision": "normativa/dpr/1962/2166#art:18",
+ "quoted_words": "Gli altri posti di ruolo del personale insegnante e tecnico pratico sono conferiti mediante pubblico) concorso per titoli e per esame qualora se ne ravvisi l'opportunita', secondo le norme dell'art. 36 della legge 15 giugno 1931, n. 889, sul riordinamento dell'istruzione media tecnica.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c76pj20",
+ "proof_ids": []
+}

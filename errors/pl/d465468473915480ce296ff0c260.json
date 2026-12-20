@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d465468473915480ce296ff0c260",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2019/4185",
+ "act_title": "Uchwała nr XII/70/2019 Rady Miejskiej w Tykocinie z dnia 22 sierpnia 2019 r. w sprawie reg",
+ "provision": "acts/uchwala/2019/4185#par:4",
+ "quoted_words": "§ 4: \"2. 1. Zgłoszenia składa się w formie pisemnej ... 2. Wniosek o przyznanie stypendium ... 3. Wnioski ... 4.\"",
+ "reason": "§ 4: ust. 2 opens with an inner 1., then the count goes on 2., 3., 4. as if restarting: two levels merged",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2019&book=0&position=4185",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "",
+ "proof_ids": []
+}

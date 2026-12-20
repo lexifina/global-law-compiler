@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:43f1fd35c600feebf485249e66115dd8",
+ "country": "ua",
+ "kind": "Repeated word",
+ "act": "acts/order/2017/2017-01-11-36-z0141-17",
+ "act_title": "Про внесення змін до наказу \\nМіністерства освіти і науки України \\nвід 25 травня 2006 року № 404",
+ "provision": "acts/order/2017/2017-01-11-36-z0141-17#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://data.gov.ua/dataset/c98e830c-e39e-4da6-a13c-f9ba32a79bec",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "uk",
+ "provision_key": "p:024d53b51",
+ "proof_ids": []
+}

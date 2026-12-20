@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30d0281fd2bf79701ed51faa8642",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2013/07/12/n1",
+ "act_title": "",
+ "provision": "loi/2013/07/12/n1#art:54",
+ "quoted_words": "(1) Les dispositions de la directive 95/46/CE s’appliquent aux données à caractère personnel transmises entre la CSSF et les autorités compétentes concernées au titre de la directive 2011/61/UE.",
+ "reason": "cites directive 95/46/CE, which is repealed since 2018-05-24 (replaced by CELEX 32016R0679)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1cyg06",
+ "proof_ids": []
+}

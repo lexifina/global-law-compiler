@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ab4aeccb62b7d473a8a3663da8f507ec",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-alta-reg-14-97-9961778a",
+ "act_title": "Employment Standards Regulation",
+ "provision": "acts/regulation/2026/law-2026-alta-reg-14-97-9961778a#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00a90w4d2",
+ "proof_ids": []
+}

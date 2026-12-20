@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8edca3285d6d0a872d957658302c",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "acts/11994N-TXT",
+ "act_title": "Treaty concerning the accession of Norway, Austria, Finland and Sweden (1994)",
+ "provision": "acts/11994N-TXT#ann:xii",
+ "quoted_words": "December 1975 on the the approximation of the laws",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://publications.europa.eu/resource/cellar/4543e868-c347-11e4-bbe1-01aa75ed71a1.0008.02/DOC_1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hyerdc1",
+ "proof_ids": []
+}

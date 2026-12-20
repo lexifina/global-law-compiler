@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7af9958aef28cf342147891762e353ca",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/74164_PLU_20260225",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Marignier",
+ "provision": "acts/reglement/2026/74164_PLU_20260225#ann:d",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74164/e4b7a5f4283fa6e7beb382bb1a516794/74164_reglement_20260225.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz7ayde",
+ "proof_ids": []
+}

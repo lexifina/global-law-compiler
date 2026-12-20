@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c58536669b3737fced449a560e18",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2023/588",
+ "act_title": "Ustawa z dnia 9 marca 2023 r. o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych",
+ "provision": "ustawa/2023/588#art:17",
+ "quoted_words": "- 3) art. 5 ust. 1 rozporządzenia delegowanego Komisji (UE) 2021/1235 z dnia 12 maja 2021 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) 2019/787 o przepisy dotyczące wniosków o rejestrację oznaczeń geograficznych napojów spirytusowych, zmian w specyfikacji produktu, cofnięci",
+ "reason": "cites rozporządzenia delegowanego Komisji (UE) 2021/1235, which is repealed since 2025-01-17 (replaced by CELEX 32025R0029)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2023/588",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xmbg913",
+ "proof_ids": []
+}

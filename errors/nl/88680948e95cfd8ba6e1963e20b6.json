@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "88680948e95cfd8ba6e1963e20b6",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/111",
+ "act_title": "Regeling boorduitrusting",
+ "provision": "ministeriele-regeling/2001/111#art:3a",
+ "quoted_words": "1. Voor het uitvoeren van een VFR-vlucht in het vluchtinformatiegebied Amsterdam is een luchtvaartuig uitgerust met een VHF-zend/ontvanginstallatie waarmee wordt voldaan aan artikel 5, eerste, derde en vierde lid, van Verordening (EU) nr. 1079/2012.",
+ "reason": "cites Verordening (EU) nr. 1079/2012, which is repealed since 2023-10-04 (replaced by CELEX 32023R1770)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012538",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns3d6f1",
+ "proof_ids": []
+}

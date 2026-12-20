@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d3498ee637d4ab0eada74744d496",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1841/1841041051",
+ "act_title": "10 AVRIL 1841. - Loi sur les chemins vicinaux",
+ "provision": "loi/justel/1841/1841041051#art:14",
+ "quoted_words": "1° d'une prestation d'une journée de travail à fournir par chaque chef de famille ou chef d'établissement qui ne paye pas 3 francs de contributions directes, pour autant qu'ils ne soient pas indigents;",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2019-09-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1841041051&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004b8njdd",
+ "proof_ids": []
+}

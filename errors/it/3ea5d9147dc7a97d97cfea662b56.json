@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ea5d9147dc7a97d97cfea662b56",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2004/33",
+ "act_title": "Norme in favore dei calabresi nel mondo e sul coordinamento delle relazioni esterne.",
+ "provision": "acts/legge-regionale/2004/33#art:23",
+ "quoted_words": "'estero e' riconosciuto un rimborso delle spese sostenute per l'espletamento dell'incarico, ovvero per la finalizzazione dell'attivita' istituzionale (convegni, congressi, spese di gestione ed eventuali sedi di rappresentanza, purche' preventivamente autorizzate dal settore e debitamente documentate",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2005/04/09/005R0014/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01br183a8",
+ "proof_ids": []
+}

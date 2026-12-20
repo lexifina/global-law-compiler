@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76ece23588c40ec24ad135975ce3",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/strompbg",
+ "act_title": "Gesetz zur Einführung einer Strompreisbremse",
+ "provision": "bund/gesetze/strompbg#par:27",
+ "quoted_words": "einem anderen Mitgliedstaat der Europäischen Union verwendet werden, der von Stromimporten aus dem Bundesgebiet im Sinn des Artikels 11 Absatz 1 der Verordnung (EU) 2022/1854 abhängig ist. Die Bundesregierung wird ermächtigt, mit diesem Mitgliedstaat nach Artikel 11 der Verordnung (EU) 2022/1854 di",
+ "reason": "cites Verordnung (EU) 2022/1854, which is expired since 2024-10-15",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ey73d8a",
+ "proof_ids": []
+}

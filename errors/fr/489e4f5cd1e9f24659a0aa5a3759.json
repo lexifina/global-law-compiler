@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "489e4f5cd1e9f24659a0aa5a3759",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-07-28-054191",
+ "act_title": "Arrêté du 28 juillet 2006 relatif aux véhicules à moteur équipés de systèmes radar à courte portée dans la bande de fréquences des 24 GHz.",
+ "provision": "textes/arrete/2006/arrete-2006-07-28-054191#art:3",
+ "quoted_words": "Les dispositions de la directive 2005/49/CE susvisée modifiées par celles de la directive 2006/28/CE susvisée sont applicables à la réception CE par type, à la réception CE par type de petites séries et à la réception nationale par type de petites séries des véhicules en ce qui concerne leur compati",
+ "reason": "cites directive 2005/49/CE, which is repealed since 2014-10-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2p0710",
+ "proof_ids": []
+}

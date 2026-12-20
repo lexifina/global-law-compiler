@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12d071178ea880456a102ffc82f9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1949/بلا-رقم-181678",
+ "act_title": "قانون الغابات",
+ "provision": "القوانين/1949/بلا-رقم-181678#art:137",
+ "quoted_words": "- يعاقب بغرامة حدها الادنى 250.000 ل ل (مئتان وخمسون الف ليرة لبنانية كل من يدخل المواشي الى غابة محظر الرعي فيها او الى ارض مزروعة او مغروسة اشجار مثمرة وواقعة تحت الحماية الاجبارية بموجب قرار من وزير الزراعة وفقا لاحكام المادتين 83 و92 من هذا القانون.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=181678&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01gykhs4a",
+ "proof_ids": []
+}

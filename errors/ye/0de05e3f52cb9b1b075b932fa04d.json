@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0de05e3f52cb9b1b075b932fa04d",
+ "country": "ye",
+ "kind": "Punctuation",
+ "act": "قرارات/1990/القانون-المالي",
+ "act_title": "",
+ "provision": "قرارات/1990/القانون-المالي#art:69",
+ "quoted_words": "مادة(69) تلتزم جميع الوحدات التي تشملها الموازنة العامة للدولة وموازنة الوحدات الادارية والمجالس المحلية (المحافظات بموافاة وزارة المالية والجهاز المركزي للرقابة والمحاسبة بكشوف وجداول حساباتها الختامية سنويا ومتضمنة كافة البيانات والمرفقات وفقا للاسس الواردة في قرار وزير المالية في مدة لا تزيد عن ث",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:028sxf778",
+ "proof_ids": []
+}

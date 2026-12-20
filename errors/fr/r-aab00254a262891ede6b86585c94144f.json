@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aab00254a262891ede6b86585c94144f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:213-2-13",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njkhcee",
+ "proof_ids": []
+}

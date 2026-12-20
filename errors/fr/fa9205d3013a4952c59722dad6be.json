@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fa9205d3013a4952c59722dad6be",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/04/arrete-2021-04-08-343927",
+ "act_title": "Arrêté du 8 avril 2021 portant ouverture des concours d'admission au cycle de formation des élèves directeurs d'établissement sanitaire, social et médico-social",
+ "provision": "2021/04/arrete-2021-04-08-343927#text",
+ "quoted_words": "le mercredi 8 juillet 2021 de 13 heures à 17 heures (heure de Paris).",
+ "reason": "'mercredi 8 juillet 2021': 2021-07-08 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m8pevf3",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_4260cd0057f7d426",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

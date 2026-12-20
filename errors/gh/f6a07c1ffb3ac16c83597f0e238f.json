@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f6a07c1ffb3ac16c83597f0e238f",
+ "country": "gh",
+ "kind": "List numbering",
+ "act": "acts/2005/691-national-petroleum-authority",
+ "act_title": "National Petroleum Authority Act, 2005 (Act 691)",
+ "provision": "acts/2005/691-national-petroleum-authority#sec:56",
+ "quoted_words": "(4) The inspector shall at the request of the petroleum service provider responsible for the premises produce relevant authorisation.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv1vf66",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d70a56cfcf5ef4e3",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

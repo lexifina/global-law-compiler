@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed793978fbc3259c0472aab1ccd1",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1965/65-113-portant-reglementation-de-l-exportation-et-de-la",
+ "act_title": "Décret n° 65-113 du 14 juin 1965",
+ "provision": "decrets/1965/65-113-portant-reglementation-de-l-exportation-et-de-la#art:5",
+ "quoted_words": "autorisation est délivrée par le ministre chargé du commerce (direction des affaires économiques), après avoir été visée par le directeur des changes).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/decrets/decret-65-113-1965-06-14-et/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02281ste6",
+ "proof_ids": []
+}

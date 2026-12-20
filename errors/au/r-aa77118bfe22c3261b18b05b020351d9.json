@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aa77118bfe22c3261b18b05b020351d9",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2008/F2008B00478",
+ "act_title": "Criminal Procedure Ordinance 1993 (HIMI)",
+ "provision": "acts/instrument/2008/F2008B00478#sch:4",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2008B00478',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035b7048",
+ "proof_ids": []
+}

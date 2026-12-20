@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59a57eaa0bc80377b8c6ead34141",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-04-10-634345",
+ "act_title": "Arrêté du 10 avril 2003 relatif à l'information sur la consommation de carburant et les émissions de dioxyde de carbone des voitures particulières neuves.",
+ "provision": "textes/arrete/2003/arrete-2003-04-10-634345#art:2",
+ "quoted_words": "Ces dispositions ne sont pas applicables aux véhicules à usages spéciaux au sens de l'article 4, paragraphe 1, point a, deuxième alinéa de la directive 70/156/CEE, aux véhicules produits en petites séries définis à l'article 8, paragraphe 2, point a, de cette directive et aux véhicules réceptionnés",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nh4kf1a",
+ "proof_ids": []
+}

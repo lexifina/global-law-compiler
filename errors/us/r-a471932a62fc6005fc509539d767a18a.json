@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a471932a62fc6005fc509539d767a18a",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/pbs",
+ "act_title": "Public Service (PBS)",
+ "provision": "code/pbs#sec:3~3",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026cx3z62",
+ "proof_ids": []
+}

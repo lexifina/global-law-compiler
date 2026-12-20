@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:495e22283e614ba8dadd9d243032",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2024/154",
+ "act_title": "Regolamento recante la disciplina delle attivita' consentite nell'area marina protetta «Capo Spartivento». (24G00170)",
+ "provision": "normativa/decreto/2024/154#art:1",
+ "quoted_words": "(CE) n. 1380/2013",
+ "reason": "1380/2013: 1037/1039 European mentions use EU, consistent with 2013 numbering. Held title: REGULATION (EU) No 1380/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chxfhdc",
+ "proof_ids": []
+}

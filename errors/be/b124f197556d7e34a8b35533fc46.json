@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b124f197556d7e34a8b35533fc46",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "autre/region-wallonne/2005/2005203375",
+ "act_title": "29 décembre 2005. - Première enquête publique dans le cadre de la mise en oeuvre de la Directive-Cadre sur l'Eau (Directive européenne 2000/60/CE) en Région wallonne 1er janvier 2006 - 30 juin 2006.",
+ "provision": "autre/region-wallonne/2005/2005203375#text",
+ "quoted_words": "oi des observations écrites : Toute personne ou organisation souhaitant participer à l'enquête publique fera parvenir sa réponse au plus tard pour le jeudi 30 juin 2006 à l'ICEDD. Cette réponse se fera de préférence via le formulaire électronique qui sera proposé à partir du site internet http://eau",
+ "reason": "'jeudi 30 juin 2006': 2006-06-30 is not a jeudi",
+ "official_url": "https://etaamb.openjustice.be/fr/2005203375.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004v8tp0c",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_99cc9c8b8ff563aa",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

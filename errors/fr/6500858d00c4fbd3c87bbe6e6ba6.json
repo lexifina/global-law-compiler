@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6500858d00c4fbd3c87bbe6e6ba6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/03/arrete-2014-03-03-711334",
+ "act_title": "Arrêté du 3 mars 2014 autorisant au titre de l'année 2014 l'ouverture de la sélection professionnelle permettant aux aides-soignants du ministère de la défense de suivre une formation en vue de l'obtention du diplôme d'Etat d'infirmier ou d'un certificat équivalent",
+ "provision": "2014/03/arrete-2014-03-03-711334#text",
+ "quoted_words": "En vue de l'épreuve orale d'admission, seuls les candidats admissibles doivent transmettre leur dossier de RAEP au CMG de Lyon, au plus tard le vendredi 24 juillet 2014.",
+ "reason": "'vendredi 24 juillet 2014': 2014-07-24 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2zt60b",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_f211500bb484d9b5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

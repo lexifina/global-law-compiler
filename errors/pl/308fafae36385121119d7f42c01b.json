@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "308fafae36385121119d7f42c01b",
+ "country": "pl",
+ "kind": "Contradictions",
+ "act": "pl-tarczynie/acts/uchwala/2025/pl-mz-2025-0-235",
+ "act_title": "§8 fixes \"2 członków\" for pkt 5 and \"3 członków\" for pkt 6, and §14(1) repeats \"odpowiednio 2 osoby w pkt. 5 i 3 osoby w pkt.",
+ "provision": "acts/uchwala/2025/pl-mz-2025-0-235#par:17",
+ "quoted_words": "    1. Do Rady Seniorów wybranych zostaje 2 kandydatów, którzy w głosowaniu otrzymali kolejno\n    największą liczbę głosów.\n    2. W przypadku, kiedy dwóch lub więcej kandydatów, którzy otrzymali największą i równą\n    liczbę głosów, co powoduje, że nie można ustalić składu zgodnie z limitem określonym w §8\n    pkt. 5 i pkt. 6, przewodniczący zebrania wyborczego zarządza uzupełniające głosowanie\n    między tymi kandydatami.\n    3. Głosowanie uzupełniające jest głosowaniem jawnym.\n    4. W głosowaniu uzupełniającym każdy osoba uprawniona do głosowania może oddać\n    wyłącznie jeden głos na jednego z kandydatów.\n    5. W przypadku, kiedy w głosowaniu uzupełniającym, ze względu na równą liczbę głosów, nie\n    uda się wyłonić kandydatów do Rady Seniorów – przeprowadza się losowanie. Osoba\n    wylosowana wchodzi w skład Rady Seniorów",
+ "reason": "§8 fixes \"2 członków\" for pkt 5 and \"3 członków\" for pkt 6, and §14(1) repeats \"odpowiednio 2 osoby w pkt. 5 i 3 osoby w pkt. 6\". Yet §17(1) states without qualification that only \"2 kandydatów, którzy … otrzymali kolejno największą liczbę głosów\" are elected, so the poll can never fill the five seats. §17(2)'s tie-break presupposes equal votes, and §9(1) covers only a failure by pkt 6 groups to nominate (\"nie wskażą lub wskażą mniejszą ilość\"), not a shortfall in the election, so no quoted rule reconciles the numbers without rewriting the numeral.",
+ "official_url": "https://edziennik.mazowieckie.pl/GetActPdf.ashx?year=2025&book=0&position=235",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01wet9d6d",
+ "proof_ids": [
+  "pf-17b47e4fafa4"
+ ]
+}

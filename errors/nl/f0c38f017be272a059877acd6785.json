@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0c38f017be272a059877acd6785",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1971/371",
+ "act_title": "Landbouwkwaliteitswet",
+ "provision": "wet/1971/371#art:14",
+ "quoted_words": "1. De houder van een geografische aanduiding of geografische oorsprongsbenaming kan zijn recht handhaven jegens een ieder die, zonder daartoe gerechtigd te zijn, een van de handelingen genoemd in artikel 13, eerste lid, van verordening (EU) 1151/2012 verricht.",
+ "reason": "cites verordening (EU) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0002755",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nqv0y7d",
+ "proof_ids": []
+}

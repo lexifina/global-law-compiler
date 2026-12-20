@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9fdaf2d85586b78088fa5a1c606c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2009/BOE-A-2009-17242",
+ "act_title": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria.",
+ "provision": "estatal/ley/2009/BOE-A-2009-17242#art:20",
+ "quoted_words": "a) cuando no corresponda a España su examen con arreglo al Reglamento (CE) 343/2003, del Consejo, de 18 de febrero, por el que se establecen los criterios y mecanismos de determinación del Estado miembro responsable del examen de una solicitud de asilo presentada en uno de los Estados miembros por u",
+ "reason": "cites Reglamento (CE) 343/2003, which is repealed since 2013-07-18 (replaced by CELEX 32013R0604)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrfd3d4",
+ "proof_ids": []
+}

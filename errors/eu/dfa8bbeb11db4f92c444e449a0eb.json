@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfa8bbeb11db4f92c444e449a0eb",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2019/816",
+ "act_title": "Regulation (EU) 2019/816 of the European Parliament and of the Council of 17 April 2019 establishing a centralised system for the identification of Member States holding conviction information on third-country nationals and stateless persons (ECRIS-TCN) to supplement the European Criminal Records Information System and amending Regulation (EU) 2018/1726",
+ "provision": "regulation/2019/816#art:12",
+ "quoted_words": "covering, in particular, data security and data protection rules and applicable fundamental rights, before authorising them to process data stored in the the central system and the CIR.",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0816",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j530a5f",
+ "proof_ids": []
+}

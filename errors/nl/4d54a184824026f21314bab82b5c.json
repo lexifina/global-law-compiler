@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4d54a184824026f21314bab82b5c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2023/171",
+ "act_title": "Besluit verkeersveiligheid weginfrastructuur",
+ "provision": "amvb/2023/171#art:2",
+ "quoted_words": "a. wegen die deel uitmaken van het Nederlandse deel van het wegennet, genoemd in bijlage I bij verordening (EU) 1315/2013;",
+ "reason": "cites verordening (EU) 1315/2013, which is repealed since 2024-07-17 (replaced by CELEX 32024R1679)",
+ "official_url": "https://wetten.overheid.nl/BWBR0048193",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nxqs4c4",
+ "proof_ids": []
+}

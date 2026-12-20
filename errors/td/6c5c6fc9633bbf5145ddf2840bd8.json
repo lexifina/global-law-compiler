@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c5c6fc9633bbf5145ddf2840bd8",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1970/70-265-portant-statut-de-l-ecole-nationale-d",
+ "act_title": "Décret n° 70-265 du 19 décembre 1970",
+ "provision": "decrets/1970/70-265-portant-statut-de-l-ecole-nationale-d#art:20",
+ "quoted_words": "Une épreuve facultative portant sur une langue étrangère vivante figurant sur une liste arrêtée par le conseil d’administration (durée 15 minutes, coefficient 1). Les points supérieurs à la moyenne entrent seuls en ligne de compte pour cette épreuve).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/decrets/decret-70-265-1970-12-19-pr-sgg-70/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022838229",
+ "proof_ids": []
+}

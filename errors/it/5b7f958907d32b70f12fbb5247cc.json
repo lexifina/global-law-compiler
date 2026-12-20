@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b7f958907d32b70f12fbb5247cc",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/1988/573",
+ "act_title": "Concessione di contributi alle imprese commerciali a carico del",
+ "provision": "normativa/decreto/1988/573#art:1",
+ "quoted_words": "I soggetti beneficiari dei contributi in conto capitale previsti dal comma 2 dell'art. 3-octies del decreto-legge 26 gennaio 1987, n. 9, convertito con la legge 26 marzo marzo 1987, n. 121, sono:",
+ "reason": "'marzo marzo': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5p0ja6",
+ "proof_ids": []
+}

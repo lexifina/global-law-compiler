@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2ad2f29da7ca0abcd882345bd6d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-15888",
+ "act_title": "Real Decreto 685/2002, de 12 de julio, por el que se establecen determinadas medidas para su aplicación en el sector de los productos transformados a base de frutas y hortalizas.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-15888#art:7",
+ "quoted_words": "Las organizaciones de productores que hayan entregado tomates, melocotones o peras para su transformación, podrán presentar una solicitud de ayuda anticipada en las condiciones que figuran en el apartado 3 del artículo 12 y en el apartado 3 del artículo 13 del Reglamento (CE) 449/2001.",
+ "reason": "cites Reglamento (CE) 449/2001, which is repealed since 2003-09-02 (replaced by CELEX 32003R1535)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-15888",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1ff3f",
+ "proof_ids": []
+}

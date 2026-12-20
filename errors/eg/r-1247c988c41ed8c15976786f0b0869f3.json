@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1247c988c41ed8c15976786f0b0869f3",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1993/185-بتاريخ-15-12-1994",
+ "act_title": "قانون رقم 185 لسنة 1993 بتاريخ 15-12-1994",
+ "provision": "قوانين/1993/185-بتاريخ-15-12-1994#art:vii",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/185_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20185%20%D9%84%D8%B3%D9%86%D8%A9%201993%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2015-12-1994.txt",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gtmmc3f",
+ "proof_ids": []
+}

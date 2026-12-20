@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75b18e322851b6e4d42b9e593f7e",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/loi/1952/loi-52-401",
+ "act_title": "Loi n° 52-401 du 14 avril 1952 de finances pour l'exercice 1952.",
+ "provision": "textes/loi/1952/loi-52-401#art:70",
+ "quoted_words": "II - Provisoirement et jusqu'à modification du décret du 21 février 1946 modifié, portant règlement d'administration publique (pour l'application de l'ordonnance du 2 novembre 1945 relative à la perception d'amendes de composition à titre de sanctions des contraventions de police, le taux des amende",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n5nqxc7",
+ "proof_ids": []
+}

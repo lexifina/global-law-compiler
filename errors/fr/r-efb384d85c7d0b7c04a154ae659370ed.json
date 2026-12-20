@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:efb384d85c7d0b7c04a154ae659370ed",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/37154_PLU_20251016",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montbazon",
+ "provision": "acts/reglement/2025/37154_PLU_20251016#title:2",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37154/debc93308bf3bbc551f6b8d7b88e3342/37154_reglement_20251016.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6anaed",
+ "proof_ids": []
+}

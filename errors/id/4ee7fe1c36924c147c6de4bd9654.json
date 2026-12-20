@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4ee7fe1c36924c147c6de4bd9654",
+ "country": "id",
+ "kind": "Numbers and dates",
+ "act": "peraturan-pemerintah/1958/028-penetapan-waktu-untuk-pemilihan-anggota-anggota-dewan",
+ "act_title": "Peraturan Pemerintah Nomor 28 Tahun 1958 tentang Penetapan Waktu untuk Pemilihan Anggota-Anggota Dewan Perwakilan Rakyat ke-II",
+ "provision": "peraturan-pemerintah/1958/028-penetapan-waktu-untuk-pemilihan-anggota-anggota-dewan#art:i",
+ "quoted_words": "\" \" 35 sub 3 \" 31 Oktober \" \" 10 Mei 1959 \" \" 38 sub 1 \" 7 Nopember \" \" 21 Mei 1959 \" \" 39 \" 15 Nopember \" \" 15 Juni 1959 \" \" 40 \" 30 Nopember \" \" 31 Juni 1959 \" \" 41 \" 1 Pebruari \" \" 29 September 1959",
+ "reason": "'31 Juni 1959': no such date",
+ "official_url": "https://github.com/LawCodex/id",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "id",
+ "provision_key": "p:00v9t7kf7",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_75edaad1e2e32f44",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

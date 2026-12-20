@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9f77a989d985833e23978f5ea2ec",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1924/16-326-1924-convocation-du-college-electoral-de-la-chambre-d",
+ "act_title": "Arrêté n° 16-326-1924 portant convocation du collège électoral de la chambre de commerce.",
+ "provision": "arretes/1924/16-326-1924-convocation-du-college-electoral-de-la-chambre-d#art:1",
+ "quoted_words": "— Le collège électoral de la chambre de commerce est convoqué pour le dimanche 27 Janvier 1994 à l’effet de procéder au renouvellement total de ladite assemblée.",
+ "reason": "'dimanche 27 Janvier 1994': 1994-01-27 is not a dimanche",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-16-326-1924-portant-convocation-du-college-electoral-de-la-chambre-de-commerce/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8ekcdd",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e585ca27352d55f0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "039fabbd0a0a0d03edba902a4a00",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2024/arrete-2024-07-18-030536",
+ "act_title": "Arrêté du 18 juillet 2024 portant création à titre temporaire d'une zone interdite dans la région de Marseille (Bouches-du-Rhône), identifiée ZIT Marina 2, dans la région d'information de vol de Marseille",
+ "provision": "textes/arrete/2024/arrete-2024-07-18-030536#legiarti:50030549",
+ "quoted_words": "Active du lundi 22 juillet 2024 à 00 h 00 au mercredi 23 juillet 2024 à 23 h 59.",
+ "reason": "'mercredi 23 juillet 2024': 2024-07-23 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gwadybc",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_775c658a690058dd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

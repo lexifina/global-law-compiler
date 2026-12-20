@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6b52922f68f9dcea5820aa5ddd1",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/g_g_2008",
+ "act_title": "Gesetz zur Überwachung des Verkehrs mit Grundstoffen, die für die unerlaubte Herstellung von Betäubungsmitteln missbraucht werden können",
+ "provision": "bund/gesetze/g_g_2008#par:9",
+ "quoted_words": "nungswidrigkeiten erforderlich ist, darf das Bundesinstitut für Arzneimittel und Medizinprodukte die in den Meldungen nach den Artikeln 17 und 18 der Verordnung (EG) Nr. 1277/2005 enthaltenen personenbezogenen Daten übermitteln an\n1. das Bundeskriminalamt zur Erfüllung seiner Aufgaben nach den §§ 2",
+ "reason": "cites Verordnung (EG) Nr. 1277/2005, which is repealed since 2015-06-29 (replaced by CELEX 32015R1011)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f13m116",
+ "proof_ids": []
+}

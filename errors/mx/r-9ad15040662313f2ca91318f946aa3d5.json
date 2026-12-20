@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9ad15040662313f2ca91318f946aa3d5",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2005/2005-05-27-p1725",
+ "act_title": "Acuerdo por el que se aprueba el dictamen relativo a la Cuenta Pública del Municipio de Ezequiel Montes, Querétaro, correspondiente al periodo comprendido del 1 de octubre al 31 de diciembre de 2003.",
+ "provision": "acts/acuerdo/2005/2005-05-27-p1725#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2005/20050527-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:029a1e351",
+ "proof_ids": []
+}

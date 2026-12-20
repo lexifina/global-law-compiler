@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e621826b0757d364d90b78ef957",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/57558",
+ "act_title": "DECRETO Nº 57.558, DE 21 DE DEZEMBRO DE 2016",
+ "provision": "acts/decreto/2016/57558#art:44",
+ "quoted_words": "(Revogado pelo pelo Decreto nº 64.901",
+ "reason": "doubled 'pelo' in an editorial note",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=11503&TipArq=1",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009445sc3",
+ "proof_ids": []
+}

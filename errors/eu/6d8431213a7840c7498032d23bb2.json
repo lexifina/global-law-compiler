@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d8431213a7840c7498032d23bb2",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement-body-act/2007/0713",
+ "act_title": "DECISION No 2/2007 OF THE EU-ALGERIA ASSOCIATION COUNCIL",
+ "provision": "agreement-body-act/2007/0713#art:18",
+ "quoted_words": "'ISSUED RETROSPECTIVELY (Original EUR.1 No … [date and place of issue]'",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22007D0713",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hzk46b7",
+ "proof_ids": []
+}

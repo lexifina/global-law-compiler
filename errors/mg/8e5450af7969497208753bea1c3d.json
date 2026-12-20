@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8e5450af7969497208753bea1c3d",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2016/19397-2016-portant-rectification-de-l-arrete-n2647-2016-men",
+ "act_title": "Arrêté n° 19397/2016 du 16 septembre 2016 portant rectification de l’arrêté N°2647/2016-MEN du 01 février 2016 fixant les calendriers scolaires et les dates des examens relevant du Ministère de l’Education Nationale pour l’année scolaire 2016-2017",
+ "provision": "arretes/2016/19397-2016-portant-rectification-de-l-arrete-n2647-2016-men#art:1",
+ "quoted_words": "Mardi 19 avril 2017",
+ "reason": "'Mardi 19 avril 2017': 2017-04-19 is not a Mardi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=19397/2016#id=45487",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jvg8ha1",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_fec6509b31d8abd1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

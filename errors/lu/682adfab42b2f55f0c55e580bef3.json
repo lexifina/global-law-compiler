@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "682adfab42b2f55f0c55e580bef3",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2012/07/21/n2",
+ "act_title": "",
+ "provision": "loi/2012/07/21/n2#art:2",
+ "quoted_words": "- (iii) ont fait l’objet d’une offre au public, qui a donné lieu à l’obligation de publier un prospectus en conformité avec l’article 3 de la directive 2003/71/CE du Parlement européen et du Conseil du 4 novembre 2003 ou pour laquelle l’obligation de publier un tel prospectus ne s’est pas appliquée",
+ "reason": "cites directive 2003/71/CE, which is repealed since 2019-07-20 (replaced by CELEX 32017R1129)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j25nzf4",
+ "proof_ids": []
+}

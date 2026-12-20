@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "095dafb8b349bdd527b9974e0d19",
+ "country": "es",
+ "kind": "List numbering",
+ "act": "estatal/ley/1990/BOE-A-1990-31180",
+ "act_title": "Ley 31/1990, de 27 de diciembre, de Presupuestos Generales del Estado para 1991.",
+ "provision": "estatal/ley/1990/BOE-A-1990-31180#art:64",
+ "quoted_words": "b) En las Empresas que saneen pérdidas de ejercicios anteriores mediante la aportación efectiva de nuevos recursos, sin que se considere como tal la aplicación o capitalización de reservas.",
+ "reason": "two subdivisions of one list are designated (b)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-31180",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hnqzc6f",
+ "proof_ids": []
+}

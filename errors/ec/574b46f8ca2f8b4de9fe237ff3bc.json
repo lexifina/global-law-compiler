@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "574b46f8ca2f8b4de9fe237ff3bc",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "acuerdos/2009/acuerdo-mcpec-2010-018-reformase-el-acuerdo-ministerial-no",
+ "act_title": "MINISTRA COORDINADORA DE LA",
+ "provision": "acuerdos/2009/acuerdo-mcpec-2010-018-reformase-el-acuerdo-ministerial-no#pre",
+ "quoted_words": "Que, mediante Decreto Ejecutivo No. 437, emitido el 22 de de 5 de julio del mismo año, se establece la facultad expresa de los ministros de Estado para organizar sus ministerios, sin que sea necesaria la expedición de decreto ejecutivo alguno;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00gcrd036",
+ "proof_ids": []
+}

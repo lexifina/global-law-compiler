@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3745342fda74083aa0fed78751cc",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/decree/1978/4724809",
+ "act_title": "DECRETO por el que se reforman los artículos 17, 19 y 20 del Reglamento de",
+ "provision": "acts/decree/1978/4724809#art:20",
+ "quoted_words": "de de Comercio, Jorge de la Vega Domínguez.- Rúbrica.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/docFuente/4724809",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mt6y71c",
+ "proof_ids": []
+}

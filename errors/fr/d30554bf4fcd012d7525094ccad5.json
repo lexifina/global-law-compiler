@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d30554bf4fcd012d7525094ccad5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-03-22-250402",
+ "act_title": "Arrêté du 22 mars 2013 relatif à la mise en œuvre de l'arrêt temporaire d'activité pour les chalutiers de Méditerranée",
+ "provision": "textes/arrete/2013/arrete-2013-03-22-250402#art:15",
+ "quoted_words": "Dans le cadre de l'article 27 du règlement (CE) n° 1198/2006 susvisé, une bonification de l'indemnité journalière est accordée pendant la période d'arrêt temporaire aux marins choisissant de bénéficier d'une formation continue portant sur les thèmes suivants :",
+ "reason": "cites règlement (CE) n° 1198/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0508)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kprac41",
+ "proof_ids": []
+}

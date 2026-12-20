@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75d078b099084973a0a6c834c3d2",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2009/BOE-A-2009-18735",
+ "act_title": "Orden ARM/3145/2009, de 19 de noviembre, por la que se regula la implantación del registro y transmisión electrónicos de los datos de la actividad de los buques pesqueros españoles.",
+ "provision": "estatal/orden/2009/BOE-A-2009-18735#art:2",
+ "quoted_words": "ursos Pesqueros y, en caso de imposibilidad de acceso, conforme a lo previsto en el artículo 9, con la autoridad única prevista en el artículo 17 del Reglamento (CE) 1077/2008, de la Comisión, de otros Estados miembros, serán por cuenta del Armador del buque pesquero.",
+ "reason": "cites Reglamento (CE) 1077/2008, which is repealed since 2011-05-06 (replaced by CELEX 32011R0404)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-18735",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrgaadb",
+ "proof_ids": []
+}

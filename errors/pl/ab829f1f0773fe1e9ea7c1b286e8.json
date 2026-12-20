@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab829f1f0773fe1e9ea7c1b286e8",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2023/2189",
+ "act_title": "Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 września 2023 r. w sprawie udzielania pomocy publicznej na rozwój technologii wodorowych oraz infrastruktury współtowarzyszącej w ramach Krajowego Planu Odbudowy i Zwiększania Odporności",
+ "provision": "rozporzadzenie/2023/2189#par:6",
+ "quoted_words": "projekt inwestycyjny w porcie śródlądowym, jeżeli projekt jest uwzględniony w planie prac dotyczącym korytarza sieci bazowej, o którym mowa w art. 47 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1315/2013 z dnia 11 grudnia 2013 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuro",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1315/2013, which is repealed since 2024-07-17 (replaced by CELEX 32024R1679)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2023/2189",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xmadj23",
+ "proof_ids": []
+}

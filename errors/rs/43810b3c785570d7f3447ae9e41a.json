@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "43810b3c785570d7f3447ae9e41a",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd-surcin/2024/65-1",
+ "act_title": "Одлука о завршном рачуну буџета Градске општине Сурчин за 2023. годину",
+ "provision": "local/beograd-surcin/2024/65-1#art:11",
+ "quoted_words": "713422 Порез на пренос апсолутних права на на акцијама и другим хартијама од вредности 0,00 0,00 0,00 0,00 0,00 0,00",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2024/65-2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020j1xf4b",
+ "proof_ids": []
+}

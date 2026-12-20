@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ccfab2f8aa688fa698cd33aa5c94e4f0",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/a/1931/1931-01-07-n2",
+ "act_title": "Arrêté du 7 janvier 1931 concernant l'importation et le transit de bêtes bovines, porcines, ovines et caprines.",
+ "provision": "acts/a/1931/1931-01-07-n2#art:4",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1931/01/07/n2/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnffd19",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b546c8da0ce565690268727e9ac6",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2014/210",
+ "act_title": "Besluit houders van dieren",
+ "provision": "amvb/2014/210#art:3-24",
+ "quoted_words": "1. Onze Minister wijst een punt van binnenkomst voor reizigers aan als bedoeld in artikel 3, onderdeel k, van verordening (EU) nr. 576/2013.",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035217",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvkmc95",
+ "proof_ids": []
+}

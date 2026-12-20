@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "edf13ae7d7fe0ac980581802a86f",
+ "country": "ne",
+ "kind": "Numbers and dates",
+ "act": "lois/1998/98-01-portant-amnistie",
+ "act_title": "Loi n° 98-01 du 3 avril 1998, portant amnistie .................",
+ "provision": "lois/1998/98-01-portant-amnistie#sig",
+ "quoted_words": "égionaux de l’éducation. Elles sont transmises immédiatement à la direction des examens et de l’orientation (DEXO) accompagnées des dossiers, plus le vendredi 26 juin 1997.\nArt. 5 - Un deuxième contrôle de dossiers des candidats admis s’effectuera à la direction des examens et de l’orientation avant",
+ "reason": "'vendredi 26 juin 1997': 1997-06-26 is not a vendredi",
+ "official_url": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=58:loi-orientation-systeme-educatif-niger-jo-n-13-1998",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01n17s5cc",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_e462deca9bd6d49f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

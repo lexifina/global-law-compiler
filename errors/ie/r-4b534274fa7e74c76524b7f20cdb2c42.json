@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4b534274fa7e74c76524b7f20cdb2c42",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "statutory-instruments/1944/132-land-registration-fee-order-1944",
+ "act_title": "Land Registration Fee Order, 1944",
+ "provision": "statutory-instruments/1944/132-land-registration-fee-order-1944#art:2",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/1944/si/132/made/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vpw61df",
+ "proof_ids": []
+}

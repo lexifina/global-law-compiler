@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2709202896d1d3609d152eaea41f5358",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/44054_PLU_20260202",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Erbray",
+ "provision": "acts/reglement/2026/44054_PLU_20260202#doc:13/sec:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44054/7aeacc50fb69059270b8a5ec906b26d4/44054_reglement_20260202.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxdyzae",
+ "proof_ids": []
+}

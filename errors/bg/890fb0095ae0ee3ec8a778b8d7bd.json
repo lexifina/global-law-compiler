@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "890fb0095ae0ee3ec8a778b8d7bd",
+ "country": "bg",
+ "kind": "List numbering",
+ "act": "pravilnik/2008/dv010-4735",
+ "act_title": "Правилник за организацията и дейността на Експертния съвет по биоциди",
+ "provision": "pravilnik/2008/dv010-4735#art:14",
+ "quoted_words": "5. становищата по постъпили от заявителите искания за обявяване на данни от техническото досие на биоцидния препарат за конфиденциални с цел защита на промишлените или търговските му интереси;",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=4735",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005f9t7a2",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_2f6a0455dbb50efe",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

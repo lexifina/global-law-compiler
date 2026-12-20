@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23619abed73a65d678b126839d7d",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2013/26-3",
+ "act_title": "Уредба о стандардима и нормативима за планирање, пројектовање, грађење и условима за коришћење и одржавање станова за социјално становање",
+ "provision": "uredba/2013/26-3#art:18",
+ "quoted_words": "У програмима социјалног становања може се доделити и стан мање површине од минималне дате у табели, али не мањи од 10 m² по члану домаћинства, односно, не мањи од од 20 m² у случају једночланог домаћинства.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/696314b1-3841-4049-8540-d729fff07f9b",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020mq970f",
+ "proof_ids": []
+}

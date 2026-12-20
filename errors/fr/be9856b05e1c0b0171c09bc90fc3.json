@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be9856b05e1c0b0171c09bc90fc3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2020/decret-2020-74",
+ "act_title": "Décret n° 2020-74 du 31 janvier 2020 relatif au service à compétence nationale dénommé « service des biens à double usage »",
+ "provision": "textes/decret/2020/decret-2020-74#art:3",
+ "quoted_words": "-délivre les autorisations mentionnées à l'article 1er du règlement d'exécution (UE) 2021/442 de la Commission du 11 mars 2021 subordonnant l'exportation de certains produits à la présentation d'une autorisation d'exportation ;",
+ "reason": "cites règlement d'exécution (UE) 2021/442, which is expired since 2021-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mfay4b9",
+ "proof_ids": []
+}

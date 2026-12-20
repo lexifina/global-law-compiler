@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dbc2da6ff1d600dbd1242ef686b5",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/astg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/astg#par:1",
+ "quoted_words": "(3) Dieses Bundesgesetz regelt auch bestimmte Aspekte der Durchführung der Verordnung (EU) Nr. 524/2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Verordnung über Online-Streitbeilegung in Verbrauc",
+ "reason": "cites Verordnung (EU) Nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jc2p94",
+ "proof_ids": []
+}

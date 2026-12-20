@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "49adb49e95ce781fdfdfb985a572",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/agd/1921/1921-06-20-n1",
+ "act_title": "Arrêté grand-ducal du 20 juin 1921 portant modification des règlements actuels concernant l'examen de maturité aux Gymnases.",
+ "provision": "acts/agd/1921/1921-06-20-n1#art:4",
+ "quoted_words": "e, la langue française la langue latine (version), les auteurs grecs, pour autant que ce cours est obligatoire, la langue anglaise, les mathématiques (algèbre, géométrie, trigonométrie, les mathématiques spéciales, pour autant que ce cours est obligatoire, l'histoire, la physique, la physique pratiq",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/agd/1921/06/20/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnw658f",
+ "proof_ids": []
+}

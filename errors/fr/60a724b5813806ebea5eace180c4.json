@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "60a724b5813806ebea5eace180c4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2014/arrete-2014-12-09-896439",
+ "act_title": "Arrêté du 9 décembre 2014 relatif aux conditions de police sanitaire régissant les échanges commerciaux et non commerciaux au sein de l'Union européenne ainsi que les importations et mouvements non commerciaux en provenance d'un pays tiers de certains carnivores",
+ "provision": "textes/arrete/2014/arrete-2014-12-09-896439#art:14",
+ "quoted_words": "a) Provenir d'un pays tiers autorisé figurant sur les listes mentionnées à l'article premier de la décision d'exécution de la Commission 2013/519/UE du 21 octobre 2013 susvisée ;",
+ "reason": "cites décision d'exécution de la Commission 2013/519/UE, which is repealed since 2019-06-30 (replaced by CELEX 32019D0294)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kh3drf6",
+ "proof_ids": []
+}

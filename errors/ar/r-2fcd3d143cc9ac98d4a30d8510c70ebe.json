@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2fcd3d143cc9ac98d4a30d8510c70ebe",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2008/489-2008-t0-r9",
+ "act_title": "Resolución ENARGAS N° 489/2008 - APROBAR LA CONVOCATORIA A CONTRATACION DIRECTA N° 76/08 PARA LA ADQUISICION DE MOBILIARIO PARA OFICINAS DE ESTE ORG. TAL COMO FUERA DETALLADO EN LA SOLICITUD DE GASTO N° 92/08. SE PUBLICA EN B. O. S/ANEXO",
+ "provision": "acts/resolucion/2008/489-2008-t0-r9#pre",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=489&Ano=2008&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cbvbcc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "829ac89a645f61adc932e7e75a2a",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "zakon/2008/dv054-5325",
+ "act_title": "Закон за изменение и допълнение на Закона за фуражите",
+ "provision": "zakon/2008/dv054-5325#text-text",
+ "quoted_words": "Да се обнародва в \"Държавен вестник\" Законът за за изменение и допълнение на Закона за фуражите, приет от ХL Народно събрание на 29 май 2008 г.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=5325",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "bg",
+ "provision_key": "p:005fjrwa0",
+ "proof_ids": []
+}

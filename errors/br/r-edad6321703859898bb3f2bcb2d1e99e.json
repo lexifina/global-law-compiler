@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:edad6321703859898bb3f2bcb2d1e99e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/4.554",
+ "act_title": "DECRETO N. 4.554/2020",
+ "provision": "acts/decreto/2020/4.554#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e72c93bb-8ade-4c7d-8dda-8b0e50e1b7ac/resource/984d0cff-ba37-4707-af75-75e3cf951572/download/cigadados_publicacoes_2020_11_24.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009hyy894",
+ "proof_ids": []
+}

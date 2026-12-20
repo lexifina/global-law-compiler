@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e6e91d3f54c9337006a594ca92e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1359",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della gomma, dei cavi elettrici ed affini.",
+ "provision": "normativa/dpr/1960/1359#ccnl:10/febbraio:1959/part:iii/art:6",
+ "quoted_words": "prima categoria e di mesi tre nel disimpegno (delle mansioni delle altre categorie l'impiegato passera' senz'altro a tutti gli effetti alla categoria superiore.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdxmvde",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a0d317c07b8b3f358fd3ff4ca8a9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-12-08-627125",
+ "act_title": "Arrêté du 8 décembre 1998 relatif à la réception des véhicules à moteur et de leurs remorques en ce qui concerne le freinage",
+ "provision": "textes/arrete/1998/arrete-1998-12-08-627125#art:5",
+ "quoted_words": "A compter du 1er janvier 2003, les certificats de conformité accompagnant les véhicules neufs conformément aux dispositions de la directive 70/156/CEE ne sont plus valables aux fins de l'article 7, paragraphe 1, de ladite directive, pour des motifs liés aux systèmes de freinage si les exigences de l",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8b6kfe",
+ "proof_ids": []
+}

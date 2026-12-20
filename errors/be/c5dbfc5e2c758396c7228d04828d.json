@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5dbfc5e2c758396c7228d04828d",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "autre/securite-sociale/2022/2022A01631",
+ "act_title": "15 MARS 2022. - Avenant au contrat d'administration entre l'Etat belge et la plate-forme eHealth pour l'année 2021",
+ "provision": "autre/securite-sociale/2022/2022A01631#art:64",
+ "quoted_words": "de Investeringsuitgaven 3.3Dépenses d'investissement immobilier 5.1Niet-limitatieve uitgaven (belastingen en betwiste)40.0005.1Crédits non limitatifs (impôts et contentieux40.000 7.1Terugbetalingen van het begrotingsurplus van het jaar N-107.1Remboursement du surplus budgétaire de l'année N-10 Totaa",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2022A01631&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004hkm43c",
+ "proof_ids": []
+}

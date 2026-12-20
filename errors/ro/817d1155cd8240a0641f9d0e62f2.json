@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "817d1155cd8240a0641f9d0e62f2",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/finante/2026/311",
+ "act_title": "Ordinul nr. 311/2026 privind aprobarea Ghidului solicitantului elaborat în baza Hotărârii Guvernului nr. 807/2014 pentru instituirea unor scheme de ajutor de stat având ca obiectiv stimularea investițiilor cu impact major în economie - Revizia 10",
+ "provision": "ordin/finante/2026/311#ann:1/text",
+ "quoted_words": "Raportul auditat de o întreprindere autorizată trebuie să cuprindă următoarele: 1. date generale de identificare a întreprinderii - datele vor fi corelate cu cu informațiile din Certificatul constatator, Situațiile financiare;",
+ "reason": "'cu cu': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/308400",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020a4b90c",
+ "proof_ids": []
+}

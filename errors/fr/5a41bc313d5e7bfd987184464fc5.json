@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a41bc313d5e7bfd987184464fc5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624320",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des ancrages des ceintures de sécurité des véhicules à moteur à deux ou trois roues et des quadricycles à moteur, à la réception communautaire des ceintures de sécurité de ces véhicules et à la réception communautaire de ces véhicules en ce qui concerne l'installation des ceintures de sécurité",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624320#art:2",
+ "quoted_words": "Ile-de-France aux véhicules à moteur à deux ou trois roues et aux quadricycles à moteur conformes aux dispositions de l'annexe V du chapitre 11 de la directive 97/24/CE susvisée.",
+ "reason": "cites directive 97/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mjeg5af",
+ "proof_ids": []
+}

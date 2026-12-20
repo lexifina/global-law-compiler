@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56d38ac2e009b40cf1797349c9f4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2014/arrete-2014-07-02-214405",
+ "act_title": "Arrêté du 2 juillet 2014 relatif à la réception des semi-remorques agricoles",
+ "provision": "textes/arrete/2014/arrete-2014-07-02-214405#art:1",
+ "quoted_words": "- la charge totale sur l'attelage n'excède pas 3 tonnes ou 4 tonnes dans le cas d'un attelage à boule tel que défini dans l'annexe IV de la directive 2013/8/UE susvisée ;",
+ "reason": "cites directive 2013/8/UE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0167)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k959147",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "80ec3712d33a0b69af9f6565c5f4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1992/17",
+ "act_title": "Modificazioni ed integrazioni alla legge regionale 17 agosto 1987, n. 80, concernente: \"Interventi a favore della cooperazione. Modificazioni della legge regionale 1 giugno 1984, n. 16, e della pianta organica del personale dell'assessorato industria, commercio, artigianato e trasporti\".",
+ "provision": "acts/legge-regionale/1992/17#art:7",
+ "quoted_words": "tura degli oneri indicati al comma uno si provvede per l'anno 1992 mediante utilizzo per L. 300.000.000 dello stanziamento iscritto al capitolo 69020 (fondo globale per il finanziamento previsto all'allegato 8 al bilancio di previsione concenente \"sviluppo e ammodernamento del sistema economico prod",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1992/09/12/092R0539/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhn7e3a",
+ "proof_ids": []
+}

@@ -1,0 +1,8 @@
+name = "proofagrees"
+version = "0.1.0"
+defaultTargets = ["ProofAgrees"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofAgrees"
+roots = ["Coherent", "CoreSigns", "Originals", "Run"]

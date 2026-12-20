@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3f86a42f188eed07b640e55df5f3",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/04/arrete-2015-04-16-509138",
+ "act_title": "Arrêté du 16 avril 2015 autorisant au titre de l'année 2015 l'ouverture d'un concours de sélection sur épreuves pour le recrutement des professeurs de sport réservé aux sportifs de haut niveau",
+ "provision": "2015/04/arrete-2015-04-16-509138#text",
+ "quoted_words": "La date de clôture des inscriptions et la date limite de dépôt des dossiers de candidature sont fixées au mardi 27 mai 2015, terme de rigueur.",
+ "reason": "'mardi 27 mai 2015': 2015-05-27 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ks5pv07",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_7d89c425941f95c9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b1081b352b21539b353581ed2b6",
+ "country": "ch",
+ "kind": "Repeated word",
+ "act": "520-100-zsg",
+ "act_title": "Zivilschutzgesetz",
+ "provision": "520-100-zsg#art:16",
+ "quoted_words": "2 In leichten Fällen kann auf die Einleitung eines Strafverfahrens verzichtet werden und eine Verwarnung durch durch das Amt für Bevölkerungsschutz und Armee ausgesprochen werden.",
+ "reason": "'durch durch': the word is printed twice",
+ "official_url": "https://rechtsbuch.sh.ch/app/de/texts_of_law/520.100",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b7njh47",
+ "proof_ids": []
+}

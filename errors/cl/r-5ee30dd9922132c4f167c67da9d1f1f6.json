@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5ee30dd9922132c4f167c67da9d1f1f6",
+ "country": "cl",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/san-antonio-7379-2018-12-04",
+ "act_title": "Decreto alcaldicio número 7.379, de 2018.- Promulga Modificación del Plan Regulador",
+ "provision": "acts/decreto/2018/san-antonio-7379-2018-12-04#pre",
+ "quoted_words": "martes 2 de febrero del 2018",
+ "reason": "weekday",
+ "official_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2019/02/07/42274/01/1538103.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00bkg9a39",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_e44f6b19dd154d97",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

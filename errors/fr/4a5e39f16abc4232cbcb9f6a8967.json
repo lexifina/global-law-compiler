@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4a5e39f16abc4232cbcb9f6a8967",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d646-5",
+ "quoted_words": "Le contrôle mis en œuvre en application de l'article 25 du règlement (CE) n° 607/2009 de la Commission du 14 juillet 2009 fixant certaines modalités d'application du règlement (CE) 1234/2007 modifié du Conseil est effectué à tout stade de la production, y compris lors du conditionnement et concerne",
+ "reason": "cites règlement (CE) n° 607/2009, which is repealed since 2019-01-13 (replaced by CELEX 32019R0033)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b4268",
+ "proof_ids": []
+}

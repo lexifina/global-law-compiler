@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "973c89fd0045234ef384aa49fef6",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-31",
+ "quoted_words": "1. Onverminderd verordening (EG) nr. 543/2008 worden ter aanduiding van het houderijsysteem bij de etikettering als bedoeld in artikel 2, tweede lid, onderdeel j, van Verordening (EU) nr. 1169/2011 van geslachte kippen de vermeldingen:",
+ "reason": "cites verordening (EG) nr. 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8ws9d",
+ "proof_ids": []
+}

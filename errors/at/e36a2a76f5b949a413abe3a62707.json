@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e36a2a76f5b949a413abe3a62707",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1996/rebenverkehrsgesetz-1996",
+ "act_title": "",
+ "provision": "bundesgesetze/1996/rebenverkehrsgesetz-1996#par:4",
+ "quoted_words": "taat der Europäischen Gemeinschaft geführt werden, zugelassen. Einschränkungen bezüglich der Auspflanzung von Rebsorten im Sinne der nach Art. 19 der Verordnung (EG) Nr. 1493/1999 des Rates über die gemeinsame Marktorganisation für Wein (ABl. Nr. L 179 vom 14. Juli 1999, S 1) erstellten Klassifizier",
+ "reason": "cites Verordnung (EG) Nr. 1493/1999, which is repealed since 2008-07-31 (replaced by CELEX 32008R0479)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hrpy23",
+ "proof_ids": []
+}

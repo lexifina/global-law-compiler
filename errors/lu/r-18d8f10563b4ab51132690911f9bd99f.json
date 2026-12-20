@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:18d8f10563b4ab51132690911f9bd99f",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1921/1921-01-29-n1",
+ "act_title": "Reglement communal du 29 janvier 1921 sur le cimetière de la localité de Bettembourg.",
+ "provision": "acts/rc/1921/1921-01-29-n1#pre",
+ "quoted_words": "Vendredi, 26 mars 1921",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1921/01/29/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01ht0r863",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_aa3ef231917feb77",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

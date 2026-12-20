@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "940d50df5792cdb35cb04071b8de",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:18",
+ "quoted_words": "Im Umweltinteresse genutzte Flächen sind vorbehaltlich der Absätze 2 bis 4 und einer Rechtsverordnung auf Grund des Absatzes 5 Satz 1 Nummer 1 oder 2 die in Artikel 46 Absatz 2 der Verordnung (EU) Nr. 1307/2013 bezeichneten Flächenarten.",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0ssqa5",
+ "proof_ids": []
+}

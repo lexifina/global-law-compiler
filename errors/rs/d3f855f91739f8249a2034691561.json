@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d3f855f91739f8249a2034691561",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/2010/15-65",
+ "act_title": "Правилник о утврђивању мера за рано откривање, дијагностику, спречавање ширења, сузбијање и искорењивање; заразне болести слинавка и шап",
+ "provision": "pravilnik/2010/15-65#art:51",
+ "quoted_words": "3) посебне забране кретања вакцинисаних и невакцинисаних животиња пријемчивих врста и њихових производа;",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/53562863-8ef7-48ee-800f-3aeb3ab17725",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020mazga3",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_cafc96a5267ea2d4",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

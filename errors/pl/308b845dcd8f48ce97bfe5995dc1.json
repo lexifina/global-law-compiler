@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "308b845dcd8f48ce97bfe5995dc1",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:41",
+ "quoted_words": "4. Podmioty użytkujące systemy ochrony przeciwpożarowej i gaśnice zawierające halony i przeznaczone do zastosowań krytycznych, zgodnie z rozporządzeniem (WE) nr 1005/2009, przekazują do wyspecjalizowanej jednostki sprawozdania zawierające informacje o ilościach halonów zawartych w poszczególnych rod",
+ "reason": "cites rozporządzeniem (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrj769",
+ "proof_ids": []
+}

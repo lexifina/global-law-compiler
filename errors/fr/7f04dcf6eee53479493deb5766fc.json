@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f04dcf6eee53479493deb5766fc",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1979/arrete-1979-09-20-072566",
+ "act_title": "Arrêté du 20 septembre 1979 concernant les informations et résultats d'essais à fournir pour toute substance chimique mise pour la première fois sur le marché",
+ "provision": "textes/arrete/1979/arrete-1979-09-20-072566#art:17",
+ "quoted_words": "Lorsque la substance fait également l'objet d'une déclaration en application de l'article 3 (1er alinéa, de la loi n° 77-771 du 12 juillet 1977 sur le contrôle des produits chimiques, la copie des pièces fournies à l'appui de cette déclaration peut être admise pour la constitution du dossier contena",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nb11179",
+ "proof_ids": []
+}

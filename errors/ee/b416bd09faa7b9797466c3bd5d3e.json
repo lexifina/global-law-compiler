@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b416bd09faa7b9797466c3bd5d3e",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/enks",
+ "act_title": "Energiamajanduse korralduse seadus (EnKS)",
+ "provision": "seadused/enks#para:3",
+ "quoted_words": "(11) Käesoleva paragrahvi lõikes 9 nimetud eesmärgi seadmisel arvestatakse Euroopa Parlamendi ja nõukogu direktiivi 2012/27/EL artikli 3 lõikes 1 nimetatud eesmärki.",
+ "reason": "cites direktiivi 2012/27/EL, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.riigiteataja.ee/akt/103072026021",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gnyq138",
+ "proof_ids": []
+}

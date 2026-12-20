@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c8aeac4143fb43dae527882d8e77",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/1991/03/197-pr-matcl-portant-convocation-du-college-electoral-pour-l",
+ "act_title": "Décret N° 197/PR/MATCL du 04/03/1991 portant convocation du collège électoral pour l'élection de cinq députés à l'Assemblée natio­nale",
+ "provision": "decrets/1991/03/197-pr-matcl-portant-convocation-du-college-electoral-pour-l#art:4",
+ "quoted_words": "En cas de ballotage, la campagne électorale pour le second tour de scrutin sera ouverte sitôt la proclamation des résultats du premier tour par la commission nationale de centralisation des résultats électoraux et close le samedi 3 mars 1991 à vingt-quatre heures.",
+ "reason": "'samedi 3 mars 1991': 1991-03-03 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nq93788",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8547ef1c6be5dbc3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

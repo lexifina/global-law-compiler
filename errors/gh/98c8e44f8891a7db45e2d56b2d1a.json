@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98c8e44f8891a7db45e2d56b2d1a",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1960/32-legal-profession",
+ "act_title": "Legal Profession Act, 1960 (Act 32)",
+ "provision": "acts/1960/32-legal-profession#sec:44",
+ "quoted_words": "No other person than a lawyer shall either directly or indirectly for or in expectation of any fee, gain, or reward draw or prepare any legal document; and any person contravening this section shall be liable on summary conviction to a fine £G50.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1961-01-12",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1879",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv0bf96",
+ "proof_ids": []
+}

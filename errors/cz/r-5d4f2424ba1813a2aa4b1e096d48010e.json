@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5d4f2424ba1813a2aa4b1e096d48010e",
+ "country": "cz",
+ "kind": "Numbers and dates",
+ "act": "sb/1990/395",
+ "act_title": "Sdělení federálního ministerstva zahraničních věcí o sjednání Dohody mezi vládou České a Slovenské Federativní Republiky a Švýcarskou spolkovou radou o vzájemném zrušení vízové povinnosti",
+ "provision": "sb/1990/395#art:10~2",
+ "quoted_words": "31. června 1990",
+ "reason": "invalid date",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1990/395",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "cs",
+ "provision_key": "p:00dv0kcb5",
+ "proof_ids": [
+  "pf-930d342b7ba2#date_1990_6_31",
+  "pf-ba3abca734e9#calendar_spec"
+ ]
+}

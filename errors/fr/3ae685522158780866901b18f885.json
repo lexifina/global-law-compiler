@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ae685522158780866901b18f885",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-178",
+ "act_title": "Décret n° 2009-178 du 16 février 2009 définissant conformément au règlement n° 555/2008 de la Commission du 27 juin 2008 les modalités de mise en œuvre des mesures retenues au titre du plan national d'aide au secteur vitivinicole financé par les enveloppes nationales définies par le règlement (CE) n° 479/2008 du Conseil de l'Union européenne du 29 avril 2008",
+ "provision": "textes/decret/2009/decret-2009-178#art:3-1",
+ "quoted_words": "- qui, conformément à l'article 185 quinquies du règlement (CE) n° 1234/2007 du Conseil du 22 octobre 2007, sont accrédités selon la norme ISO/ ECI 17025 pour les analyses des produits du secteur vitivinicole ;",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gw5gq4b",
+ "proof_ids": []
+}

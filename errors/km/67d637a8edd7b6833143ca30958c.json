@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "67d637a8edd7b6833143ca30958c",
+ "country": "km",
+ "kind": "Gaps in coverage",
+ "act": "km/lois/2022/22-017-au-code-electoral-2023",
+ "act_title": "The bands are \"inférieur à 10% du plafond\" (×10) and \"entre 11 et 50 %\" (×20). An excess of exactly 10%, or anything fro",
+ "provision": "lois/2022/22-017-au-code-electoral-2023#art:209",
+ "quoted_words": "Du non-respect des conditions du dépôt du compte de campagne\n\nSi un compte de campagne n’est pas déposé dans le délai prévu, le candidat, la tête de liste, le responsable du parti ou du regroupement de partis politiques encourt une pénalité de retard ne pouvant pas dépasser la moitié de la subvention reçue par l’Etat.\n\nEn cas de dépassement du plafond des dépenses de campagne, la section des comptes de la Cour suprême inflige l’une des sanctions suivantes :\n\nUne amende d’un montant équivalent au montant du dépassement du plafond multiplié par dix si le dépassement est inférieur à 10% du plafond ;\n\nUne amende d’un montant équivalent au montant du dépassement multiplié par vingt si le dépassement se situe entre 11 et 50 % du plafond.\n\nSi le dépassement est supérieur à 50% du plafond, la Section des Comptes transmet le dossier à la Chambre Constitutionnelle électorale.\n\nLa Chambre électorale de la Cour suprême prononce soit la déchéance temporaire ou la déchéance définitive du candidat élu ou de la liste de candidats élue soit l’inéligibilité du candidat ou de la liste de candidat qui n’est pas élue pour une période ne pouvant pas dépasser cinq ans.\n\nTITRE VII – DES OPERATIONS DE VOTE\n\nChapitre I : Des horaires des scrutins",
+ "reason": "The bands are \"inférieur à 10% du plafond\" (×10) and \"entre 11 et 50 %\" (×20). An excess of exactly 10%, or anything from 10% up to under 11% (e.g. 10.0, the example in tenths), falls in no band, so no sanction is prescribed although the text says the section \"inflige l'une des sanctions suivantes\".",
+ "official_url": "https://justice.gouv.km/texte/code-electoral/",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01ej125e4",
+ "proof_ids": [
+  "pf-6376a46a280c"
+ ]
+}

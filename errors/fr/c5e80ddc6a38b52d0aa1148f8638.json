@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5e80ddc6a38b52d0aa1148f8638",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2021/arrete-2021-02-22-196445",
+ "act_title": "Arrêté du 22 février 2021 modifiant certaines annexes de l'arrêté du 7 octobre 2015 homologuant l'instruction comptable applicable aux organismes d'HLM à comptabilité privée",
+ "provision": "textes/arrete/2021/arrete-2021-02-22-196445#art:4",
+ "quoted_words": "t ainsi rédigé : ANNEXE V-Documents annuels et états financiers des sociétés de coordination transmis électroniquement au ministre chargé du logement (article R. 423-73 du code de la construction et de l'habitation.\n\nElle comprend les annexes I et II de l'annexe III à l'arrêté précité ainsi que les",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mddb2e7",
+ "proof_ids": []
+}

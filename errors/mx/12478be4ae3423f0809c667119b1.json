@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12478be4ae3423f0809c667119b1",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/decree/1975/4829868",
+ "act_title": "DECRETO por el que se reforma y adiciona la ley para la comprobación, ajuste",
+ "provision": "acts/decree/1975/4829868#art:39",
+ "quoted_words": "de de la Defensa Nacional, Hermenegildo Cuenda Díaz.- Rúbrica.- El Secretario",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sidof.segob.gob.mx/notas/docFuente/4829868",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01mtewp36",
+ "proof_ids": []
+}

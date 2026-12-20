@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "733d9e8eff890ccee080a4dee25a",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "ul/1945/154",
+ "act_title": "Vyhláška ministra výživy o dávkách potravin ve 4. (79.) přídělovém období.",
+ "provision": "ul/1945/154#par:10",
+ "quoted_words": "Při vystavování odběrních listů na cukr a odběrních listů na marmeládu, se započítají předložené jednotlivé ústřižky ústřižky v bloku množstvím, která na ně byla vydána.",
+ "reason": "'ústřižky ústřižky': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul0/1945/154",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e0mdb62",
+ "proof_ids": []
+}

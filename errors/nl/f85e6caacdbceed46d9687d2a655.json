@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f85e6caacdbceed46d9687d2a655",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2022/33438",
+ "act_title": "Regeling tarieven transportsectoren",
+ "provision": "ministeriele-regeling/2022/33438#art:1-1",
+ "quoted_words": "ERATV: Europees register van goedgekeurde voertuigen als bedoeld in artikel 34 van Richtlijn 2008/57/EG van het Europees parlement en de Raad van 17 juni 2008 betreffende de interoperabiliteit van het spoorwegsysteem in de Gemeenschap;",
+ "reason": "cites Richtlijn 2008/57/EG, which is repealed since 2020-10-30 (replaced by CELEX 32016L0797, 32016L0798)",
+ "official_url": "https://wetten.overheid.nl/BWBR0047719",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nxn0z25",
+ "proof_ids": []
+}

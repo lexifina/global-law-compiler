@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "16fd2ae80fff47ca492eafd40c0d",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/zlinsky/mesto-brumov-bylnice/2025/3",
+ "act_title": "o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/zlinsky/mesto-brumov-bylnice/2025/3#art:4",
+ "quoted_words": "(2) Soustřeďování nebezpečných složek komunálního odpadu podléhá požadavkům stanoveným v čl. 3 odst. 4 a 5.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPG6QDCXSMV5BAI",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e6cmg86",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_702f00ab1bb27f1b",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

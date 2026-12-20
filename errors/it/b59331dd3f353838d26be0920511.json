@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b59331dd3f353838d26be0920511",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1995/35",
+ "act_title": "Esercizio delle funzioni gia' svolte dai soppressi servizi provinciali del Genio Civile",
+ "provision": "acts/legge-regionale/1995/35#art:3",
+ "quoted_words": "1. Sono trasferite alle Province le funzioni relative all'espressione dei pareri di cui all'art. 13 della legge 2 febbraio 1974 n. 64 (provvedimenti per le costruzioni con particolari prescrizioni per le zone sismiche nonche' le funzioni di cui al Titolo III della medesima legge relativamente agli a",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1996/03/02/095R1026/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkr5pc6",
+ "proof_ids": []
+}

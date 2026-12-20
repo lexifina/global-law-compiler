@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e15b8c0037ec30c8189e3a01b78d",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/1998/014",
+ "act_title": "Ley 14/1998, de 30 de diciembre, de los Transportes Urbanos de la Comunidad Autónoma de Aragón.",
+ "provision": "ley/1998/014#art:45",
+ "quoted_words": "1. Las infracciones leves se sancionarán con apercibimiento y/o multa de hasta 46.000 pesetas; las graves, con multa de 46.001 a 230.000 pesetas, y las muy graves, con multa de 230.001 a 460.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2023-07-17",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-2943",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0m7sce",
+ "proof_ids": []
+}

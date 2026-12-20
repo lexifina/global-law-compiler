@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a203f00948eb0c8d6cf1fabaa4bc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2003/061",
+ "act_title": "Legge regionale 22 dicembre 2003, n. 61 - Norme in materia di autorizzazione integrata ambientale. Modifiche alla legge regionale 3 novembre 1998 n. 79 (Norme per l'applicazione della valutazione di impatto ambientale). Aree produttive ecologicamente attrezzate. Modifiche alla legge regionale 1 dicembre 1998, n. 87 (Attribuzione agli enti locali e disciplina generale delle funzioni e dei compiti amministrativi in materia di artigianato, industria, fiere e mercati, commercio, turismo, sport, internazionalizzazione delle imprese e camere di commercio, industria, artigianato e agricoltura, conferiti alla Regione dal decreto legislativo 31 marzo 1998, n. 112 ).",
+ "provision": "lr/2003/061#art:1",
+ "quoted_words": "Capo I - Disposizioni per l'attuazione del decreto legislativo 4 agosto 1999, n. 372 (attuazione della direttiva 96/61/CE relativa alla prevenzione e riduzione integrate dell'inquinamento",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://raccoltanormativa.consiglio.regione.toscana.it/articolo?urndoc=urn:nir:regione.toscana:legge:2003-12-22;61",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bmkvfd5",
+ "proof_ids": []
+}

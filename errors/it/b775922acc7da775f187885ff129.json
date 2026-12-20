@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b775922acc7da775f187885ff129",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/regio-decreto/1924/1938",
+ "act_title": "Disposizioni circa l'impiego delle materie coloranti nelle sostanze alimentari e negli oggetti d'uso personale e domestico. (024U1938)",
+ "provision": "normativa/regio-decreto/1924/1938#art:8",
+ "quoted_words": "Sono permesse le conserve che contengono sino ad un decigramma di rame metallico per ogni chilogramma di peso di alimento, separato per per sgocciolamento dal liquido non commestibile.",
+ "reason": "'per per': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01che8r68",
+ "proof_ids": []
+}

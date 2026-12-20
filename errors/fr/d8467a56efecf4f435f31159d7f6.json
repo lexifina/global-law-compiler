@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d8467a56efecf4f435f31159d7f6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1991/10/arrete-1991-09-19-345303",
+ "act_title": "Arrêté du 19 septembre 1991 autorisant au titre de l'année 1991 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire administratif en chef à l'administration centrale du secrétariat d'Etat à la mer",
+ "provision": "1991/10/arrete-1991-09-19-345303#text",
+ "quoted_words": "L'épreuve écrite aura lieu le lundi 19 novembre 1991.",
+ "reason": "'lundi 19 novembre 1991': 1991-11-19 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mh8rmf8",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2b06ef7bbf47b9f4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

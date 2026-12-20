@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cdf41bca72d3d6342cdfb7bd9bba",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1991/91-003-portant-organisation-du-commissariat-aux-travaux",
+ "act_title": "Décret n° 91-003 du 15 janvier 1991",
+ "provision": "decrets/1991/91-003-portant-organisation-du-commissariat-aux-travaux#art:18",
+ "quoted_words": "Les demandes de survol et d’atterrissage concernant les aéronefs d’Etat (appareils militaires, des services ou des missions diplomatiques sont traitées par le Commissariat aux Relations Extérieures sur avis technique de la Direction de l’Aviation Civile.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-91-003-1991-01-15-pce-ctpt/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022867s0e",
+ "proof_ids": []
+}

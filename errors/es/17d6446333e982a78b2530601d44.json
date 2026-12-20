@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17d6446333e982a78b2530601d44",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2010/BOE-A-2010-15421",
+ "act_title": "Orden FOM/2607/2010, de 1 de octubre, por la que se establecen los requisitos que deben cumplir los formadores que impartan los cursos de cualificación inicial y formación continua de los conductores de determinados vehículos destinados al transporte por carretera.",
+ "provision": "estatal/orden/2010/BOE-A-2010-15421#art:1",
+ "quoted_words": "2.1 El tacógrafo; duración máxima de la jornada laboral específica del sector de los transportes; principios, aplicación y consecuencias de los Reglamentos (CEE) número 3821/85 y (CE) número 561/2006; sanciones en caso de no utilización, mala utilización o manipulación fraudulenta del tacógrafo; con",
+ "reason": "cites Reglamentos (CEE) número 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-15421",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrpyn49",
+ "proof_ids": []
+}

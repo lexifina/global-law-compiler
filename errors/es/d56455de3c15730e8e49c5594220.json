@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d56455de3c15730e8e49c5594220",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-7540",
+ "act_title": "Real Decreto 506/2013, de 28 de junio, sobre productos fertilizantes.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-7540#art:4",
+ "quoted_words": "1. Sin perjuicio de lo establecido en el Reglamento (CE) n.º 2003/2003, del Parlamento Europeo y del Consejo, de 13 de octubre de 2003, y en las normas que lo desarrollen, para los «abonos CE» incluidos en su anexo I, el resto de productos fertilizantes deberán cumplir los requisitos relativos a su",
+ "reason": "cites Reglamento (CE) n.º 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-7540",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsjcj97",
+ "proof_ids": []
+}

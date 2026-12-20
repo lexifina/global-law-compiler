@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a69c38945ecde44463ca54321d03189c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/64102_PLU_20250927",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bayonne",
+ "provision": "acts/reglement/2025/64102_PLU_20250927#art:l~5",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_64102/e5bdd76ef742f32cf7e8df73f161b034/64102_reglement_20250927.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv7y776",
+ "proof_ids": []
+}

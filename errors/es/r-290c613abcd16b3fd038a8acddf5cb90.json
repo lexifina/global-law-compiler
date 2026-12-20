@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:290c613abcd16b3fd038a8acddf5cb90",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/decreto/1968/BOE-A-1968-1060",
+ "act_title": "Decreto 2114/1968, de 24 de julio, por el que se aprueba el Reglamento para la aplicación de la Ley sobre Viviendas de Protección Oficial, texto refundido aprobado por Decretos 2131/1963, de 24 de julio, y 3964/1964, de 3 de diciembre.",
+ "provision": "estatal/decreto/1968/BOE-A-1968-1060#ani",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-1060",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hmf7m1d",
+ "proof_ids": []
+}

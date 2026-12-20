@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d68d858ab5d4cce19a7b13f501c4",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2023/486",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 marca 2023 r. w sprawie warunków dokonywania zwrotu środków, o których mowa w art. 17 ust. 4 rozporządzenia 2021/2116",
+ "provision": "rozporzadzenie/2023/486#par:1",
+ "quoted_words": "- 1) w roku budżetowym, na który, zgodnie z art. 12 ust. 2 lit. d rozporządzenia Parlamentu Europejskiego i Rady (UE, Euratom) 2018/1046 z dnia 18 lipca 2018 r. w sprawie zasad finansowych mających zastosowanie do budżetu ogólnego Unii, zmieniającego rozporządzenia (UE) nr 1296/2013, (UE) nr 1301/20",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE, Euratom) 2018/1046, which is repealed since 2024-09-29 (replaced by CELEX 32024R2509)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2023/486",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xmbd687",
+ "proof_ids": []
+}

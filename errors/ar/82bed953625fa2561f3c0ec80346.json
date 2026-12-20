@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "82bed953625fa2561f3c0ec80346",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "ley-21526",
+ "act_title": "Ley 21.526: SISTEMA FINANCIERO - REFORMAS",
+ "provision": "ley-21526#art:58",
+ "quoted_words": "ARTICULO 58. — Las sociedades de crédito para consumo podrán transformarse en cajas de crédito o compañías financieras, cumpliendo los requisitos que correspondan a las mismas y en la forma que establezcan las normas que dicte el el Banco Central de la República Argentina al respecto.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16071/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:002924j1b",
+ "proof_ids": []
+}

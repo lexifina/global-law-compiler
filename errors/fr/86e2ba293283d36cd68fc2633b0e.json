@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "86e2ba293283d36cd68fc2633b0e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/02/arrete-2015-02-18-262219",
+ "act_title": "Arrêté du 18 février 2015 autorisant au titre de l'année 2016 l'ouverture de l'examen professionnel pour l'accès au troisième grade de secrétaire administratif du ministère de la justice",
+ "provision": "2015/02/arrete-2015-02-18-262219#text",
+ "quoted_words": "En complément de cette inscription télématique, chaque candidat devra retourner, avant le mardi 2 avril 2015, à minuit, heure de Paris, à l'adresse suivante : ministère de la justice, examen professionnel SA, troisième grade, bureau des ressources transversales, SDRH-S - SG, 13, place Vendôme, 75042",
+ "reason": "'mardi 2 avril 2015': 2015-04-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf0d154",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_bbe8bacca68df7b6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

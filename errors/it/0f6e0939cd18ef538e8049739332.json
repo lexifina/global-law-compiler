@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f6e0939cd18ef538e8049739332",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1995/15",
+ "act_title": "Interventi regionali per investimenti nel settore del trasporto pubblico collettivo di persone",
+ "provision": "acts/legge-regionale/1995/15#art:13",
+ "quoted_words": "2. Per l'accertamento e l'irrogazione delle sanzioni, si applicano le norme della legge 24 novembre 1981, n. 689 (Modifiche al sistema penale.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1996/01/27/095R1076/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhqgsdb",
+ "proof_ids": []
+}

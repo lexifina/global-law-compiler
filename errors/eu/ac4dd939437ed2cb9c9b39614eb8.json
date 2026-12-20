@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac4dd939437ed2cb9c9b39614eb8",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "decision/1991/46",
+ "act_title": "91/46/EEC: Commission Decision of 24 January 1991 on financial contributions from the Community for the eradication of contagious bovine pleuropneumonia in Italy (Only the Italian text is authentic)",
+ "provision": "decision/1991/46#text",
+ "quoted_words": "- 50 % of the costs incurred by Italy for the cleaning, disinsectization and disinfection of of holdings and equipment;",
+ "reason": "'of of': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31991D0046",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j16tje9",
+ "proof_ids": []
+}

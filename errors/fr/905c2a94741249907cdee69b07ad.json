@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "905c2a94741249907cdee69b07ad",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/08/arrete-2009-07-31-966813",
+ "act_title": "Arrêté du 31 juillet 2009 autorisant au titre de l'année 2009 l'ouverture d'un concours professionnel pour l'accès au grade de technicien supérieur de l'environnement",
+ "provision": "2009/08/arrete-2009-07-31-966813#text",
+ "quoted_words": "La date de clôture des inscriptions est fixée au lundi 25 septembre 2009, terme de rigueur.",
+ "reason": "'lundi 25 septembre 2009': 2009-09-25 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00md89r0a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_9367d9fab45f95b2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

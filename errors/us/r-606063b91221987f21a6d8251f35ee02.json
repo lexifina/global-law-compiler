@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:606063b91221987f21a6d8251f35ee02",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/ordinance/2008/subdivision",
+ "act_title": "Town of Laurel Subdivision and Land Development Project Regulations",
+ "provision": "acts/ordinance/2008/subdivision#sec:1.2",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.townoflaurel.net/pdfs/Subdivision_Ordinance_1554142795154_10.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:02530nn5b",
+ "proof_ids": []
+}

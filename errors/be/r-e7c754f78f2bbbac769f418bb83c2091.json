@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:e7c754f78f2bbbac769f418bb83c2091",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "besl/vlaamse-regering/2023/07-07-1038618/text",
+ "act_title": "Besluit van de Vlaamse Regering van 2023-07-07 tot het toekennen van de subsidies voor de Gerichte Oproep Circulaire Zorg",
+ "provision": "besl/vlaamse-regering/2023/07-07-1038618/text#art:6",
+ "quoted_words": "29 februari 2026",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:003p69ee0",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_1d8e3127e1264f10",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:da69309e7b5246cc979f3bf22b8810ca",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/62826_PLU_20200615",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Touquet-Paris-Plage",
+ "provision": "acts/reglement/2020/62826_PLU_20200615#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62826/22b07b2d5b4f710b94d59a7cbde18af7/62826_reglement_1_20200615.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyv127b",
+ "proof_ids": []
+}

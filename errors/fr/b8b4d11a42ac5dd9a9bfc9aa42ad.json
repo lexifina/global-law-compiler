@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b8b4d11a42ac5dd9a9bfc9aa42ad",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2010/arrete-2010-01-28-804743",
+ "act_title": "Arrêté du 28 janvier 2010 fixant la date et les modalités des élections à certaines commissions paritaires du ministère de l'intérieur, de l'outre-mer et des collectivités territoriales",
+ "provision": "textes/arrete/2010/arrete-2010-01-28-804743#art:5",
+ "quoted_words": "icales représentatives le mardi 9 mars 2010, la nouvelle date limite de dépôt des listes de candidats et des déclarations de candidature est fixée au mardi 22 mars 2010 à 17 heures (heure de Paris) auprès des autorités concernées. Le scrutin a lieu les lundi 3 et mardi 4 mai 2010, selon les modalité",
+ "reason": "'mardi 22 mars 2010': 2010-03-22 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kbg9v2d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_87193491d574166d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

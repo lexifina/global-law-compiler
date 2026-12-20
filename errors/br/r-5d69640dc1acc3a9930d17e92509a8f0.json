@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5d69640dc1acc3a9930d17e92509a8f0",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "federal/decretos-leis/1946/decreto-lei-8546-de-1946",
+ "act_title": "Esclarece o Decreto-Lei ;nº 8.121, de 22 de outubro de 1945 e dá outras providências (Decreto-Lei nº 8.546, de 03/01/1946)",
+ "provision": "federal/decretos-leis/1946/decreto-lei-8546-de-1946#pre",
+ "quoted_words": "32 de dezembro de 1937",
+ "reason": "invalid date",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-03;8546",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xa6064",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_0e196081e410fe25",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

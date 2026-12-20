@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5542e0245b218466ed263a0a271c",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2000/6",
+ "act_title": "Legge forestale della Regione Molise.",
+ "provision": "acts/legge-regionale/2000/6#art:9",
+ "quoted_words": "c) gli gli interventi colturali e di risanamento (succisione, tramarratura, ecc.) dei boschi danneggiati da incendi;",
+ "reason": "'gli gli': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/08/12/000R0180/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq8p4fa",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e1fad8598bf00982108a9de1e0a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2026/01/decret-2026-01-23-399029",
+ "act_title": "Décret du 23 janvier 2026 portant reconnaissance de la Fondation Angèle et Marc Markarian comme établissement d'utilité publique",
+ "provision": "2026/01/decret-2026-01-23-399029#art:2",
+ "quoted_words": "- situés au 67 bis, cours Vitton, 69006 Lyon (deuxième entrée au 29, boulevard Anatole-France, 69006 Lyon, un garage et un local commercial estimés à 600 000 euros ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kh2b097",
+ "proof_ids": []
+}

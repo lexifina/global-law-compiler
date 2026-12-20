@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0223deec60238f1354f2d613a8db",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1959/1429",
+ "act_title": "Istituzione di un Istituto superiore di educazione fisica in Torino.",
+ "provision": "normativa/dpr/1959/1429#art:19",
+ "quoted_words": "atletica leggera femminile) (1°-2°-3° anno);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ca3ga48",
+ "proof_ids": []
+}

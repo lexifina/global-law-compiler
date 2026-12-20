@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "16cbf4c0b9c607988901fc014627",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2021/11563-2021-fixant-l-organisation-de-l-election-des-membres",
+ "act_title": "Arrêté n° 11563/2021 du 19 mai 2021 fixant l’organisation de l’élection des membres magistrats du Conseil Supérieur de la Magistrature pour le mandat 2020-2023, en remplacement des membres représentants la Cour de Cassation et de la Cour d’Appel de Tuléar et ses ressorts",
+ "provision": "arretes/2021/11563-2021-fixant-l-organisation-de-l-election-des-membres#art:19",
+ "quoted_words": "La période de la campagne électorale débutera le mardi 07 juin 2021 pour s’achever le lundi 14 juin 2021 à minuit.",
+ "reason": "'mardi 07 juin 2021': 2021-06-07 is not a mardi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=11563/2021#id=48559",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jtz581a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_923553af3e19a1e1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

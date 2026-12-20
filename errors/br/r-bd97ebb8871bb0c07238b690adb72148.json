@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bd97ebb8871bb0c07238b690adb72148",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/resolucao/2024/005",
+ "act_title": "RESOLUÇÃO 005/2024 - CMDCA",
+ "provision": "acts/resolucao/2024/005#pre",
+ "quoted_words": "dos dos",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/75890cd8-d1cb-4d93-bce4-d4234688b488/resource/3a97429e-b121-42d1-9b04-50111ad15116/download/cigadados_publicacoes_2024_05_14_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009a23d12",
+ "proof_ids": []
+}

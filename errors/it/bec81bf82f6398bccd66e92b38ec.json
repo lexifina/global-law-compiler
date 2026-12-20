@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "bec81bf82f6398bccd66e92b38ec",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1951/1366",
+ "act_title": "Approvazione del nuovo statuto dell'Ente autonomo \"Fiera di Ancona - Mostra-mercato internazionale della pesca e attivita' affini\", con sede in Ancona.",
+ "provision": "normativa/dpr/1951/1366#statuto-dell-ente-autonomo-della-fiera:di/art:1",
+ "quoted_words": "L'Ente autonomo della \"Fiera di Ancona - Mostra mercato internazionale della pesca e attivita' affini\", gia' costituito con regio decreto 31 novembre 1936, n. 2497, modificato dal decreto del Presidente della Repubblica 7 maggio 1949 n. 342, ha per scopo:",
+ "reason": "'31 novembre 1936': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfnc710",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1936_11_31",
+  "pf-8b831bd403dd#cal_29afe8779efeaafd",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

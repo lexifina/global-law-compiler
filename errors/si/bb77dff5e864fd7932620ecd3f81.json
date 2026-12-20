@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb77dff5e864fd7932620ecd3f81",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2014/ured6849",
+ "act_title": "Uredba o sofinanciranju zavarovalnih premij za zavarovanje primarne kmetijske proizvodnje in ribištva",
+ "provision": "acts/uredba/2014/ured6849#art:3",
+ "quoted_words": "eba in združenje pravnih oziroma fizičnih oseb, ki se v Republiki Sloveniji ukvarja s primarno kmetijsko proizvodnjo, opredeljeno v 5. točki 2. člena Uredbe 702/2014/EU, če izpolnjuje naslednje pogoje:\n\n1.      je mikro, malo ali srednje podjetje, kot je opredeljeno v Prilogi I Uredbe 702/2014/EU;",
+ "reason": "cites Uredbe 702/2014/EU, which is expired since 2025-12-31",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED6849",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021k954e5",
+ "proof_ids": []
+}

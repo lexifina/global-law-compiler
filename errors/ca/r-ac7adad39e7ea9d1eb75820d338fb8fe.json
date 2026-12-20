@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ac7adad39e7ea9d1eb75820d338fb8fe",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-q-2-r-26-af0fb0da",
+ "act_title": "Agricultural Operations Regulation",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-q-2-r-26-af0fb0da#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahghxf2",
+ "proof_ids": []
+}

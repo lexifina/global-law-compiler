@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71e7ef21b1ffe0e365430af9c4fa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-02-09-243054",
+ "act_title": "Arrêté du 9 février 2009 fixant les caractéristiques et le mode de pose des plaques d'immatriculation des véhicules",
+ "provision": "textes/arrete/2009/arrete-2009-02-09-243054#art:3",
+ "quoted_words": "― du paragraphe 2 de l'annexe à la directive 70/222/CEE susvisée pour les véhicules des catégories internationales M, N et O ;",
+ "reason": "cites directive 70/222/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kd9t080",
+ "proof_ids": []
+}

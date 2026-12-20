@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:abfb5a270d4e2b7305b5c386ec9d92bb",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/a/1902/1902-07-22-n1",
+ "act_title": "Arrêté du 22 juillet 1902 concernant la publication du rapport général de la Chambre de commerce pour l'année 1901.",
+ "provision": "acts/a/1902/1902-07-22-n1#art:3~2",
+ "quoted_words": "mercredi, 20 août 1992",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1902/07/22/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hn2q7b0",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_df7bf0d09053313e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

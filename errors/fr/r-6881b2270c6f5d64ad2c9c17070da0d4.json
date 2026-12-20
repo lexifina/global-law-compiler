@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6881b2270c6f5d64ad2c9c17070da0d4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/42052_PLU_20170405",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Charlieu",
+ "provision": "acts/reglement/2017/42052_PLU_20170405#title:1",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42052/347a35b9a560ee416d283c358c754eed/42052_reglement_20170405.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aayfbb2",
+ "proof_ids": []
+}

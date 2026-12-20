@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "506c1cce9a7faaa93410a984a25d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/03/arrete-2019-03-27-277326",
+ "act_title": "Arrêté du 27 mars 2019 précisant les conditions d'exercice de la pêche de loisir réalisant des captures de thon rouge (Thunnus thynnus) dans le cadre du plan pluriannuel de reconstitution des stocks de thon rouge dans l'Atlantique Est et la Méditerranée pour l'année 2019",
+ "provision": "2019/03/arrete-2019-03-27-277326#art:4",
+ "quoted_words": "- sur une seconde période de pêche allant du lundi 16 septembre 2019 au vendredi 5 octobre 2019.",
+ "reason": "'vendredi 5 octobre 2019': 2019-10-05 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00myckze4",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_428f1633c983a261",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

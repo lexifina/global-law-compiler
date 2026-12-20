@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b38bca1b7782f55e785c9a27b5055aae",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2007/3765-2007-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3765/2007 - APROBAR LA CONVOCATORIA A CONCURSO PRIVADO N° 05/2007 PARA LA CONTRATACION DE PROGRAMAS DE COMPUTACION DE ACUERDO A LAS ESPECIFICACIONES TECNICAS Y CARACTERISTICAS QUE SE DETALLAN EN EL PLIEGO DE BASES Y CONDICIONES PARTICULARES. PUBLICADA SIN ANEXO",
+ "provision": "acts/resolucion/2007/3765-2007-t0-r9#pre",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3765&Ano=2007&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002ca8783",
+ "proof_ids": []
+}

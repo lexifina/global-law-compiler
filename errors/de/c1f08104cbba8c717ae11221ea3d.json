@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1f08104cbba8c717ae11221ea3d",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "bayjsog",
+ "act_title": "Gesetz über die sicherheits- und ordnungsrechtlichen Befugnisse der Justizbediensteten",
+ "provision": "bayjsog#art:2",
+ "quoted_words": "Auf Grund dieses Gesetzes können das Recht auf körperliche Unversehrtheit, die Freiheit der Person und die Unverletzlichkeit der Wohnung eingeschränkt werden (Art. 2 Abs. 2 Sätze 1 und 2 und Art. 13 des Grundgesetzes, Art. 102 Abs. 1 und Art. 106 Abs. 3 der Verfassung.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gesetze-bayern.de/Content/Document/BayJSOG",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ee3hg56",
+ "proof_ids": []
+}

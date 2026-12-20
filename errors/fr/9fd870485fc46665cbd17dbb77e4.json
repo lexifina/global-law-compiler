@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9fd870485fc46665cbd17dbb77e4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-05-28-634500",
+ "act_title": "Arrêté du 28 mai 2003 relatif à la lutte contre Anoplophora glabripennis",
+ "provision": "textes/arrete/2003/arrete-2003-05-28-634500#art:5",
+ "quoted_words": "Les mouvements des végétaux spécifiés listés à l'article 1er de la décision d'exécution (UE) n° 2015/893 de la Commission mis en circulation sur le territoire national respectent les exigences prévues à ses articles 4 et 5.",
+ "reason": "cites décision d'exécution (UE) n° 2015/893, which is repealed since 2025-12-22 (replaced by CELEX 32025R1952)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k75dv45",
+ "proof_ids": []
+}

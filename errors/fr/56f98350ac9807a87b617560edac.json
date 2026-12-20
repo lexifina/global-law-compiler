@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56f98350ac9807a87b617560edac",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:20",
+ "quoted_words": "Les cas de force majeure doivent être notifiés par l'exploitant ou son ayant droit dans le délai prévu au point 2 de l'article 33 du règlement (CE) n° 445/2002 modifié. Sans préjudice de circonstances particulièrement graves tenant notamment à la situation économique, sociale ou personnelle du titul",
+ "reason": "cites règlement (CE) n° 445/2002, which is repealed since 2004-05-06 (replaced by CELEX 32004R0817)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h2735",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aaa118d010a38779dae7eee216cc",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2023/332",
+ "act_title": "Commission Delegated Regulation (EU) 2023/332 of 11 July 2022 supplementing Regulation (EU) 2019/818 of the European Parliament and of the Council as regards determining cases where identity data are considered as same or similar for the purpose of the multiple identity detection",
+ "provision": "regulation/2023/332#art:1",
+ "quoted_words": "(g) until the the start of operations of the Visa Information System pursuant to Article 11 of Regulation (EU) 2021/1134: surname (family name), first name or names (given names), date of birth, sex, place and country of birth, and nationalities as referred to in Article 9(4), points (a) and (aa), o",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0332",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j5ytkbc",
+ "proof_ids": []
+}

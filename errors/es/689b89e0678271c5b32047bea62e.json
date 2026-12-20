@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "689b89e0678271c5b32047bea62e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2022/BOE-A-2022-10757",
+ "act_title": "Ley 11/2022, de 28 de junio, General de Telecomunicaciones.",
+ "provision": "estatal/ley/2022/BOE-A-2022-10757#art:9-11",
+ "quoted_words": "i) verificar el cumplimiento de los requisitos y las condiciones establecidas en el Reglamento (UE) 531/2012 del Parlamento Europeo y del Consejo, de 13 de junio de 2012, relativo a la itinerancia en las redes públicas de comunicaciones móviles en la Unión, en materia de acceso de los usuarios final",
+ "reason": "cites Reglamento (UE) 531/2012, which is repealed since 2022-06-30 (replaced by CELEX 32022R0612)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10757",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hvn1822",
+ "proof_ids": []
+}

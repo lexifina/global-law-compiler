@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b9ac0aa7ea87c16b622bf45556d05499",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/92",
+ "act_title": "DECRETO Nº 92 DE 21 DE JUNHO DE 2021",
+ "provision": "acts/decreto/2021/92#text",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://aldeiasaltas.ma.gov.br/uploads/pdf/4e46b0b86bc988e6b9e391ff4c6f67ce07072021100550.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00631xm39",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:ea65cf60a5baf9988d9b1bc9752d0492",
+ "country": "st",
+ "kind": "Numbers and dates",
+ "act": "decretos-lei/2009/64-decreto-lei-n-o-64-2009",
+ "act_title": "Decreto-Lei n.º 64/2009",
+ "provision": "decretos-lei/2009/64-decreto-lei-n-o-64-2009#art:9",
+ "quoted_words": "31 de Novembro de 1999",
+ "reason": "invalid date",
+ "official_url": "https://faolex.fao.org/docs/pdf/sao118608.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:02224cn9e",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_ed7d6502952a54dc",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

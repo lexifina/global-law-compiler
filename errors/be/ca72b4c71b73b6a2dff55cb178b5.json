@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca72b4c71b73b6a2dff55cb178b5",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/communaute-flamande/1994/1995035119",
+ "act_title": "21 DECEMBRE 1994. - Décret contenant le budget général des dépenses de la Communauté flamande pour l'année budgétaire 1995. (Traduction)",
+ "provision": "decret/communaute-flamande/1994/1995035119#art:108",
+ "quoted_words": "§ 1. Le budget pour l'année 1995 du \" Fonds Bijzondere Jeugdbijstand \" Fonds d'Assistance spéciale à la Jeunesse), figurant en annexe au présent décret, est approuvé.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1995035119&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004eyz456",
+ "proof_ids": []
+}

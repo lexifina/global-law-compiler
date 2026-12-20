@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66508bdc83b9c33690a500072966",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1988/11",
+ "act_title": "Recepimento del decreto del Presidente del Consiglio dei Ministri 18 settembre 1987, n. 392, in materia di assunzioni nel pubblico impiego, nella regione Trentino-Alto Adige ed ulteriori modifiche alla disciplina delle assunzioni nei comuni.",
+ "provision": "acts/legge-regionale/1988/11#art:1",
+ "quoted_words": "1. La copertura dei posti posti previsti nei ruoli organici del personale della regione Trentino-Alto Adige, dei comuni e degli enti pubblici per i quali la Regione stessa ha competenza legislativa di ordinamento, limitatamente al personale da adibire a mansioni per le quali non e' previsto titolo p",
+ "reason": "'posti posti': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1989/02/04/088R1008/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0f1jb1",
+ "proof_ids": []
+}

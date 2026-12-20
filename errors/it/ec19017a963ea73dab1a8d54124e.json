@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec19017a963ea73dab1a8d54124e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/570",
+ "act_title": "Testo unico delle leggi per la composizione e la elezione degli organi delle Amministrazioni comunali.",
+ "provision": "normativa/dpr/1960/570#testo:unic/art:46",
+ "quoted_words": "Il presidente della sezione e' incaricato della polizia dell'adunanza ed a tale effetto egli puo' (disporre degli agenti della Forza pubblica e della Forza armata per fare espellere od arrestare coloro che disturbino il regolare procedimento delle operazioni elettorali o commettano reato.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8e2x0a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0b4a00949f23d2626d197332d741",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/obec-brezany/2025/1",
+ "act_title": "Obecně závazná vyhláška obce Břežany, kterou se vydává požární řád obce",
+ "provision": "local/plzensky/obec-brezany/2025/1#art:11",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany z požárního poplachového plánu Plzeňského kraje kraje.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPDG2W3XMABZZH2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5em059",
+ "proof_ids": []
+}

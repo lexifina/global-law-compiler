@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fbb2f41afbc3addd6e270437ee8bca4a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/72180_PLU_20220331",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mamers",
+ "provision": "acts/reglement/2022/72180_PLU_20220331#art:1au~12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_72180/f382ab19ae169342a8ad1cb5ad0f7b39/72180_reglement_20220331.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz5fya6",
+ "proof_ids": []
+}

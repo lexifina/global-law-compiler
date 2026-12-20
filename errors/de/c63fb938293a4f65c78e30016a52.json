@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c63fb938293a4f65c78e30016a52",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:57a",
+ "quoted_words": "ten nicht, wenn das Fahrzeug an Stelle eines vorgeschriebenen Fahrtschreibers mit einem Kontrollgerät im Sinne des Anhangs I oder des Anhangs I B der Verordnung (EWG) Nr. 3821/85 ausgerüstet ist. In diesem Fall ist das Kontrollgerät nach Maßgabe des Absatzes 2 zu betreiben; bei Verwendung eines Kont",
+ "reason": "cites Verordnung (EWG) Nr. 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9qd8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce176ce296d37d06050307400561",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/regio-decreto/1939/1898",
+ "act_title": "Regolamento per i servizi degli Arsenali, delle Basi navali e degli altri Stabilimenti di lavoro della Regia marina e per l'amministrazione e la contabilita' dei lavori e dei materiali. (039U1898)",
+ "provision": "normativa/regio-decreto/1939/1898#art:78",
+ "quoted_words": "Libri matricolari delle delle navi.",
+ "reason": "'delle delle': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c89r428",
+ "proof_ids": []
+}

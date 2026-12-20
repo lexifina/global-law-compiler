@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3d6864693d41fbf8210dba74689",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2024/17-employment-permits-act-2024",
+ "act_title": "Employment Permits Act 2024",
+ "provision": "acts/2024/17-employment-permits-act-2024#sec:2",
+ "quoted_words": "(a) who, pursuant to Directive 2005/71/EC, has been granted permission by the Minister for Justice to be in the State to carry out research pursuant to the Directive, or",
+ "reason": "cites Directive 2005/71/EC, which is repealed since 2018-05-23 (replaced by CELEX 32016L0801)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2024/act/17/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vwrv3ff",
+ "proof_ids": []
+}

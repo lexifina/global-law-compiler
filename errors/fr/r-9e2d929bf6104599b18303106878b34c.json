@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9e2d929bf6104599b18303106878b34c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/60669_PLU_20180706",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Verderonne",
+ "provision": "acts/reglement/2018/60669_PLU_20180706#chap:2~2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60669/dfd54ad0b46e561c96b85c3822dcb8b2/60669_reglement_20180706.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6ryr89",
+ "proof_ids": []
+}

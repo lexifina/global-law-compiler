@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a70b2e5630134749bb1fc51f5d57",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-1",
+ "quoted_words": "Besteht eine Zuständigkeit der deutschen Gerichte nach Artikel 3 Abs. 2 der Verordnung (EG) Nr. 1346/2000, so ist ausschließlich das Insolvenzgericht zuständig, in dessen Bezirk die Niederlassung des Schuldners liegt. § 3 Abs. 2 der Insolvenzordnung gilt entsprechend.",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnh15",
+ "proof_ids": []
+}

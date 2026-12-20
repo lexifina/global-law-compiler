@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d275dcde8a21314d576f680fbef0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/08/arrete-1999-08-11-212099",
+ "act_title": "Arrêté du 11 août 1999 modifiant l'arrêté du 30 juillet 1999 portant autorisation de l'épreuve sportive dénommée « La Grande Boucle féminine internationale » du 8 août au 22 août 1999",
+ "provision": "1999/08/arrete-1999-08-11-212099#pre",
+ "quoted_words": "Vu la demande présentée le 24 février 1999 par Team France Organisation sise 13, impasse de la Flambère, 31300 Toulouse, aux fins d'obtenir l'autorisation d'organiser du samedi 8 août 1999 au dimanche 22 août 1999 l'épreuve sportive dénommée « La Grande Boucle féminine internationale » ;",
+ "reason": "'samedi 8 août 1999': 1999-08-08 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kng3z9d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f22ba522caf159c5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

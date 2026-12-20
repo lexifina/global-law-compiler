@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8fb8d2f7aa1a1477a381a2bec045",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/order/2021/20211116-AnuncioG0595-151121-0003-gl",
+ "act_title": "ORDE do 15 de novembro de 2021 pola que se ditan normas para garantir os servizos esenciais durante a folga convocada para o día 17 de novembro de 2021 na comarca da Mariña.",
+ "provision": "acts/order/2021/20211116-AnuncioG0595-151121-0003-gl#text",
+ "quoted_words": "to de acceso ao sistema educativo, deberán manterse como esenciais os servizos de entrada aos centros desde as 7.30 ata as 10.30 horas, e os de saída desde desde as 13.30 ás 19.00 horas, nos itinerarios de transporte escolar de estudantes de niveis de ensino obrigatorio cuxa lonxitude total sexa sup",
+ "reason": "'desde desde': the word is printed twice",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2021/20211116/AnuncioG0595-151121-0003_gl.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h9smza5",
+ "proof_ids": []
+}

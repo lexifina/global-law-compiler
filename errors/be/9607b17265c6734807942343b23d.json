@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9607b17265c6734807942343b23d",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/wallonia-service/2021/2021205192",
+ "act_title": "7 octobre 2021. - Arrêté du Gouvernement wallon relatif à l'approbation profils métiers et de formation produits par le Service francophone des Métiers et des Qualifications aux 2ème et 3ème trimestres 2021",
+ "provision": "arrete/wallonia-service/2021/2021205192#art:2",
+ "quoted_words": "Le Gouvernement wallon approuve la révision des profils métier et de formation du gouvernant/gouvernante d'étage (HOUSE-gouv.et-V02-2021, tels que validés par la ChaCA en séance du 17 septembre 2021.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2021205192.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0055k7k8d",
+ "proof_ids": []
+}

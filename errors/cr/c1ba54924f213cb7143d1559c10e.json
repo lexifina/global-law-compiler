@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1ba54924f213cb7143d1559c10e",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "leyes/1993/7331",
+ "act_title": "Ley de Tránsito por Vías Públicas Terrestres",
+ "provision": "leyes/1993/7331#art:36",
+ "quoted_words": "a (3,5 TM), el nivel máximo de emisión de partículas sólidas (PM) permitido es de un cuarto de gramo por kilómetro (0,25 gr/km.) según especificación 70/220/EEC y la medida de la densidad del humo con el motor a plena capacidad, conforme a la regulación ECE R24 y la Directiva EC 72/306/EEC.\n2.- Para",
+ "reason": "cites 70/220/EEC, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=20421&param2=99802&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d7as26f",
+ "proof_ids": []
+}

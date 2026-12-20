@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1c07c89289305d4f3490aa3868d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-12054",
+ "act_title": "Real Decreto 989/2015, de 30 de octubre, por el que se aprueba el Reglamento de artículos pirotécnicos y cartuchería.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-12054#itcnumero:4",
+ "quoted_words": "El número de catalogación atribuido a un artículo pirotécnico sujeto a la Directiva 2007/23/CE del Parlamento Europeo y del Consejo, de 23 de mayo de 2007, sobre la puesta en el mercado de artículos pirotécnicos, corresponderá con el número de registro del Catálogo Oficial Europeo.",
+ "reason": "cites Directiva 2007/23/CE, which is repealed since 2015-06-30 (replaced by CELEX 32013L0029)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12054",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht1k01d",
+ "proof_ids": []
+}

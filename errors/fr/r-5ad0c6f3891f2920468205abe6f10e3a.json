@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5ad0c6f3891f2920468205abe6f10e3a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/81038_PLU_20241107",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Brens",
+ "provision": "acts/reglement/2024/81038_PLU_20241107#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81038/837adf13942b763a7a65b2b2b5eb7cc0/81038_reglement_20241107.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvn7g59",
+ "proof_ids": []
+}

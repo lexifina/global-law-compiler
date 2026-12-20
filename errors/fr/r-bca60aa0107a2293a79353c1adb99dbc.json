@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bca60aa0107a2293a79353c1adb99dbc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/01202_PLU_20260403",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lagnieu",
+ "provision": "acts/reglement/2026/01202_PLU_20260403#chap:11",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01202/53aadb157084f2dbd463c2cf539bc9a2/01202_reglement_20260403.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vc78a9",
+ "proof_ids": []
+}

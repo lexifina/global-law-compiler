@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3dc6d98c238cf69d9cef1d1d1ef4",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftnasig",
+ "act_title": "Gesetz zur Sicherung des Nachweises der Eigentümerstellung und der Kontrolle von Luftfahrtunternehmen für die Aufrechterhaltung der Luftverkehrsbetriebsgenehmigung und der Luftverkehrsrechte",
+ "provision": "bund/gesetze/luftnasig#par:1",
+ "quoted_words": "fugnisse) und findet Anwendung auf börsennotierte Aktiengesellschaften mit Sitz im Inland (Gesellschaften), die ein Luftfahrtunternehmen im Sinne der Verordnung (EWG) Nr. 2407/92 des Rates über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen vom 23. Juli 1992 (ABl. EG Nr. L 240 S. 1)",
+ "reason": "cites Verordnung (EWG) Nr. 2407/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00eyqbna3",
+ "proof_ids": []
+}

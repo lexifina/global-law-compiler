@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4985681856d586cce026f3fac8b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-06-23-635007",
+ "act_title": "Arrêté du 23 juin 2003 fixant les mesures de lutte contre la peste porcine classique",
+ "provision": "textes/arrete/2003/arrete-2003-06-23-635007#art:33",
+ "quoted_words": "b) Les contrôles et examens susmentionnés n'aient pas mis en évidence la présence de la peste porcine classique et aient attesté le respect des dispositions de la directive 92/102/CEE ;",
+ "reason": "cites directive 92/102/CEE, which is repealed since 2008-08-28 (replaced by CELEX 32008L0071)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m80mfc0",
+ "proof_ids": []
+}

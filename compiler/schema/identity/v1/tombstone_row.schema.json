@@ -1,0 +1,39 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Tombstone row",
+ "description": "The permanent, minimal record that a source was withdrawn or a key retired. A row holds no free text and is only ever added. Checked by compiler/ids/tombstone.py and not here: the day and the time are real; `by` is one line without control characters, written in its normal form (a key or an official identifier, never prose); tombstone_id is the hash of the eight other fields.",
+ "type": "object", "additionalProperties": false,
+ "required": ["subject", "subject_kind", "on", "observed_at", "date_basis", "reason", "by", "text_retained", "tombstone_id"],
+ "properties": {
+  "subject": {"type": "string"},
+  "subject_kind": {"enum": ["source", "work", "expression", "provision"]},
+  "on": {"description": "The day it took effect.", "oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/date"}]},
+  "observed_at": {"$ref": "defs.schema.json#/$defs/utc_time"},
+  "date_basis": {"enum": ["publisher", "first_seen_absent", "amending_act"]},
+  "reason": {"type": "string"},
+  "by": {"oneOf": [{"type": "null"}, {"type": "string", "minLength": 1, "maxLength": 256}]},
+  "text_retained": {"type": "boolean"},
+  "tombstone_id": {"$ref": "defs.schema.json#/$defs/tombstone_key"}
+ },
+ "allOf": [
+  {
+   "description": "A source is named by the hash of its bytes and withdrawn for a reason from the source list.",
+   "if": {"properties": {"subject_kind": {"const": "source"}}},
+   "then": {"properties": {"subject": {"$ref": "defs.schema.json#/$defs/sha256"}, "reason": {"enum": ["anonymisation", "publisher_removed", "court_order", "duplicate", "licence", "unknown"]}}},
+   "else": {"properties": {"reason": {"enum": ["repealed", "split", "merged", "removed", "source_withdrawn", "unknown"]}}}
+  },
+  {"if": {"properties": {"subject_kind": {"const": "work"}}}, "then": {"properties": {"subject": {"$ref": "defs.schema.json#/$defs/work_key"}}}},
+  {"if": {"properties": {"subject_kind": {"const": "expression"}}}, "then": {"properties": {"subject": {"$ref": "defs.schema.json#/$defs/expression_key"}}}},
+  {"if": {"properties": {"subject_kind": {"const": "provision"}}}, "then": {"properties": {"subject": {"$ref": "defs.schema.json#/$defs/provision_key"}}}},
+  {
+   "description": "The day may be unknown only when the subject was first seen absent.",
+   "if": {"properties": {"date_basis": {"const": "first_seen_absent"}}},
+   "else": {"properties": {"on": {"type": "string"}}}
+  },
+  {
+   "description": "A repeal says when and by what.",
+   "if": {"properties": {"reason": {"const": "repealed"}}},
+   "then": {"properties": {"on": {"type": "string"}, "by": {"type": "string"}}}
+  }
+ ]
+}

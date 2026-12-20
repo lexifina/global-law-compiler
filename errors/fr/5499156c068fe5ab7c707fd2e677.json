@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5499156c068fe5ab7c707fd2e677",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d669-1",
+ "quoted_words": "L'autorité de certification compétente mentionnée à l'article 21 du règlement (CE) n° 1850/2006 de la Commission du 14 décembre 2006 relatif aux modalités de certification du houblon et des produits du houblon est le directeur général de l'établissement national des produits de l'agriculture et de l",
+ "reason": "cites règlement (CE) n° 1850/2006, which is repealed since 2024-03-06 (replaced by CELEX 32024R0602)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b9y49",
+ "proof_ids": []
+}

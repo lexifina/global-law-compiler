@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7f37fafdeb883d2fbdf7f020fe4f",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "671-1",
+ "act_title": "Gebührenreglement",
+ "provision": "671-1#art:2-3-4",
+ "quoted_words": "Vorbehalten bleiben die Kosten Dritter (Planer, Architekten, Kanton, etc.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://nidau.tlex.ch/app/de/texts_of_law/671.1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b5bzjfd",
+ "proof_ids": []
+}

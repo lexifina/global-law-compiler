@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9e2007faca14bfe51cc5eda7263",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/2004/04-071-portant-repartition-des-credits-et-fixant-le",
+ "act_title": "Décret n° 04-071 du 20 février 2004",
+ "provision": "decrets/2004/04-071-portant-repartition-des-credits-et-fixant-le#art:2",
+ "quoted_words": "Les chapitres et Rubriques (Personnel, subvention, transferts et autres dépenses publiques) qui ne sont pas visés à l’article 1er du présent Décret sont administrés par le Ministère de l’Économie et des Finances (Direction Générale du Budget.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-04-071-2004-02-20-pr-pm-mesrsfp/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0227ecn11",
+ "proof_ids": []
+}

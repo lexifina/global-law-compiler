@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:34da6c872236fa6d3cbdd04c593f7314",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/29135_PLU_20220331",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Loctudy",
+ "provision": "acts/reglement/2022/29135_PLU_20220331#sec:iv~2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_29135/456bd09c5cdd092849f72cbde9bb6a0a/29135_reglement_20220331.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz12va4",
+ "proof_ids": []
+}

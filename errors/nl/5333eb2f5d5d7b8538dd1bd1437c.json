@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5333eb2f5d5d7b8538dd1bd1437c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2021/17798",
+ "act_title": "Regeling erkenning veterinaire laboratoria",
+ "provision": "ministeriele-regeling/2021/17798#art:1",
+ "quoted_words": "verordening (EU) nr. 576/2013: verordening (EU) nr. 576/2013 van het Europees Parlement en de Raad van 12 juni 2013 betreffende het niet-commerciële verkeer van gezelschapsdieren en tot intrekking van Verordening (EG) nr. 998/2003;",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0045052",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx84g46",
+ "proof_ids": []
+}

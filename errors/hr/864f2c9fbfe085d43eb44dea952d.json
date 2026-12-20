@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "864f2c9fbfe085d43eb44dea952d",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "pravilnik/2013/3315",
+ "act_title": "Pravilnik o načinu i postupku privlačenja, oglašavanja i odabira za prijam u djelatnu vojnu službu i kadetsku službu",
+ "provision": "pravilnik/2013/3315#art:10",
+ "quoted_words": "(2) Evidencija iz stavka 1. ovoga članka sadrži ime i prezime, ime oca ili majke, datum rođenja, OIB, adresu prebivališta, zvanje i stupanj obrazovanja i druge podatke o kandidatima prikupljene za potrebe daljnjeg postupka odabira kandidata.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/158/3315",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rs9tw2d",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_bf23cc339899f102",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3e9ee1a065c5248859e80a13b55245d8",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-ordinance/2026/zoning-ordinance",
+ "act_title": "Town of Exeter Zoning Ordinance",
+ "provision": "acts/zoning-ordinance/2026/zoning-ordinance#par:1.5",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://riordinanceworkspace.com/public/exeter-ri/ordinance/zoning_ordinance",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026qyam55",
+ "proof_ids": []
+}

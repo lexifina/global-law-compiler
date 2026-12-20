@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fb89884dddd389998470e9c55ac21143",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/91661_PLU_20250410",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Villebon-sur-Yvette",
+ "provision": "acts/reglement/2025/91661_PLU_20250410#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91661/af923aa8bce68292466078b81256bd4a/91661_reglement_20250410.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3x1bf8",
+ "proof_ids": []
+}

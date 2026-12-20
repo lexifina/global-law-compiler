@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1e8ada19de4d806357f7f2c4cf4cbec3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/04004_PLU_20220303",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Allemagne-en-Provence",
+ "provision": "acts/reglement/2022/04004_PLU_20220303#art:12~4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_04004/a889c99b697f6f381d1d35338bca586d/04004_reglement_20220303.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jtndne0",
+ "proof_ids": []
+}

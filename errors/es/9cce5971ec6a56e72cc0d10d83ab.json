@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cce5971ec6a56e72cc0d10d83ab",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16386",
+ "act_title": "Real Decreto 1643/2008, de 10 de octubre, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas al sector equino.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16386#ar:7",
+ "quoted_words": "00 euros si la empresa está situada en una zona desfavorecida o en una de las zonas indicadas en el artículo 36, letra a), incisos i), ii) o iii) del Reglamento (CE) n.º 1698/2005, de 20 de septiembre de 2005.",
+ "reason": "cites Reglamento (CE) n.º 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16386",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr940f5",
+ "proof_ids": []
+}

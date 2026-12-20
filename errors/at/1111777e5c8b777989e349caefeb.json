@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1111777e5c8b777989e349caefeb",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2024/tgg-2024",
+ "act_title": "",
+ "provision": "bundesgesetze/2024/tgg-2024#par:26",
+ "quoted_words": "§ 26. (1) Zur Ausstellung eines Heimtierausweises gemäß Art. 22 der Verordnung (EU) Nr. 576/2013 bzw. Art. 254 Buchstabe d AHL sind grundsätzlich alle freiberuflich selbständig tätigen Tierärztinnen und Tierärzte, die diesen Beruf rechtmäßig von einem österreichischen Berufssitz aus ausüben, alle an",
+ "reason": "cites Verordnung (EU) Nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gpx339",
+ "proof_ids": []
+}

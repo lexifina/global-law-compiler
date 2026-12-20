@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6505dd0ed12d49927b82cad9e34b1a31",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/62718_PLU_20230309",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rœux",
+ "provision": "acts/reglement/2023/62718_PLU_20230309#art:l",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62718/207ec6dd52d92687ea7b43051e6ee794/62718_reglement_20230309.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1gzg2b",
+ "proof_ids": []
+}

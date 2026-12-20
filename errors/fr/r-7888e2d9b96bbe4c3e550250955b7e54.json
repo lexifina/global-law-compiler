@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7888e2d9b96bbe4c3e550250955b7e54",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/91471_PLU_20260408",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Orsay",
+ "provision": "acts/reglement/2026/91471_PLU_20260408#sec:2~7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91471/2f095821e62749b35a33792e0131f09d/91471_reglement_20260408.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k038q5f",
+ "proof_ids": []
+}

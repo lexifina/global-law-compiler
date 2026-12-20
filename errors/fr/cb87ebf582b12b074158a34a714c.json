@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb87ebf582b12b074158a34a714c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618587",
+ "act_title": "Arrêté du 20 avril 1995 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles en ce qui concerne la vitesse maximale par construction, le couple maximal et la puissance nette du moteur.",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618587#art:3",
+ "quoted_words": "cle et du cycle (U.T.A.C.), autodrome de Linas-Montlhéry, 91310 Linas-Montlhéry, est chargé des essais permettant le contrôle des prescriptions de la directive 95/1/CE modifiée en dernier lieu par la directive 2002/41/CE du 17 mai 2002 susvisée.\n\nLes essais sont à la charge du demandeur.",
+ "reason": "cites directive 95/1/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzhwt9b",
+ "proof_ids": []
+}

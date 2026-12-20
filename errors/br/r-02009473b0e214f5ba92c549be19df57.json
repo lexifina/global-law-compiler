@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:02009473b0e214f5ba92c549be19df57",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/100",
+ "act_title": "DECRETO Nº 100, DE 25 DE SETEMBRO DE 2025",
+ "provision": "acts/decreto/2025/100#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a05386f9-18be-4f52-ab03-4986368a5687/resource/1732d90d-fece-4541-84b3-5578f61af89a/download/cigadados_publicacoes_2025_09_25_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006yps73c",
+ "proof_ids": []
+}

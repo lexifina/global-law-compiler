@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9add6aef8486faca7f61e91b90f9e159",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/2015/140",
+ "act_title": "Regolamento recante criteri e modalita' di concessione alle agevolazioni di cui al capo 0I del titolo I del decreto legislativo 21 aprile 2000, n. 185. (15G00154)",
+ "provision": "normativa/decreto/2015/140#art:6",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cb4xrbe",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2e598a55f5865c12cae16c1fe018",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2017/02/arrete-2017-02-07-036182",
+ "act_title": "Arrêté du 7 février 2017 portant extension d'un avenant à l'accord départemental instaurant un régime d'assurance complémentaire frais de santé au bénéfice des salariés agricoles non cadres de l'Hérault",
+ "provision": "2017/02/arrete-2017-02-07-036182#art:1",
+ "quoted_words": "1° Le sixième alinéa de l'article 1 (ou le premier alinéa de l'article 3 est étendu sous réserve du respect des dispositions des articles L. 911-7 et L. 911-7-1 du code de la sécurité sociale ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqzp373",
+ "proof_ids": []
+}

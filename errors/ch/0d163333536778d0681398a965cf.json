@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d163333536778d0681398a965cf",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "210-1-eg-zgb",
+ "act_title": "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch",
+ "provision": "210-1-eg-zgb#art:11",
+ "quoted_words": "3.4. Erteilung von Bewilligungen und Ausübung der Aufsicht im Bereich der ausserfamiliären Kinderbetreuung (Art. 316 Abs. 1 ZGB;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/210.1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b97ce7d",
+ "proof_ids": []
+}

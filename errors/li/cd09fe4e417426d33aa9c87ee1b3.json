@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd09fe4e417426d33aa9c87ee1b3",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-215-211-7-2003133000",
+ "act_title": "Gesetz vom 16. April 2003 über den elektronischen Geschäftsverkehr (E-Commerce-Gesetz; ECG)",
+ "provision": "lr-215-211-7-2003133000#art:21",
+ "quoted_words": "- b) die Ausgabe elektronischen Geldes durch Institute, auf die die Vertragsstaaten eine der in Art. 8 Abs. 1 der Richtlinie 2000/46/EG (EWR-Rechtssammlung: Anh. IX - 15.01) vorgesehenen Ausnahmen angewendet haben;",
+ "reason": "cites Richtlinie 2000/46/EG, which is repealed since 2009-10-30 (replaced by CELEX 32009L0110)",
+ "official_url": "https://www.gesetze.li/konso/2003133000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hban4ec",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f2e5403d6a2a10b7e2bded4e4bae",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2016/12/08",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2016/12/08#jharkhand:830",
+ "quoted_words": "Jharkhand Gazette (Extraordinary), Tuesday 21th November, 2016",
+ "reason": "'Tuesday 21th November, 2016': 2016-11-21 is not a Tuesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0117q149c",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_0bf0d1f4368e9f3c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

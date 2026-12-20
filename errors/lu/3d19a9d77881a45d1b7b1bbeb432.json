@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d19a9d77881a45d1b7b1bbeb432",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/1993/1993-11-10-n1",
+ "act_title": "Règlement grand-ducal du 10 novembre 1993 relatif à des problèmes sanitaires en matière de production et de mise sur le marché de produits à base de viandes et de certains autres produits d’origine animale.",
+ "provision": "acts/rgd/1993/1993-11-10-n1#art:3",
+ "quoted_words": "ii)les viandes importées conformément à l’article 15 de la directive 71/118/CEE et à l’article 17 deuxième alinéa de la directive 91 /495/CEE ne peuvent être utilisées que si :",
+ "reason": "cites directive 71/118/CEE, which is repealed since 2005-12-31 (replaced by CELEX 31988L0657, 31996L0023, 32004L0041)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/1993/11/10/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxfzc15",
+ "proof_ids": []
+}

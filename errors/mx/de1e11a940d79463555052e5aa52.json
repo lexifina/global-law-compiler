@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de1e11a940d79463555052e5aa52",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/ley/2023/scjn-167244",
+ "act_title": "LEY QUE ESTABLECE EL REGISTRO Y ACREDITACION DE LOS PRESTADORES DE SERVICIOS EN MATERIA INMOBILIARIA DEL ESTADO DE JALISCO",
+ "provision": "acts/ley/2023/scjn-167244#art:19",
+ "quoted_words": "1. Las agencias inmobiliarias inmobiliarias (sic) acreditadas, deberán cumplir los requisitos siguientes:",
+ "reason": "'inmobiliarias inmobiliarias': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=167244&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kzd8g8f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:84592a136b7cd4436f123c964568",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2018/1631",
+ "act_title": "Commission Implementing Regulation (EU) 2018/1631 of 30 October 2018 authorising the placing on the market of cranberry extract powder as a novel food under Regulation (EU) 2015/2283 of the European Parliament and of the Council and amending Commission Implementing Regulation (EU) 2017/2470 (Text with EEA relevance.)",
+ "provision": "regulation/2018/1631#art:2",
+ "quoted_words": "(EC) No 2015/2283",
+ "reason": "2015/2283: 127/127 European mentions use EU, consistent with 2015 numbering. Held title: REGULATION (EU) 2015/2283 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1631",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4w6f3d",
+ "proof_ids": []
+}

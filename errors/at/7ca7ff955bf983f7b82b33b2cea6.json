@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7ca7ff955bf983f7b82b33b2cea6",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/lsg-2011",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/lsg-2011#par:3",
+ "quoted_words": "(3) Werden bei einer Durchsuchung gemäß Abs. 1 in der Anlage 4C der Verordnung (EU) Nr. 185/2010 oder in einer Verordnung des Bundesministers für Inneres als verboten aufgelistete Gegenstände (verbotene Gegenstände) aufgefunden, ist der Betroffene vom Zutritt zum Sicherheitsbereich mit dem verbotene",
+ "reason": "cites Verordnung (EU) Nr. 185/2010, which is repealed since 2015-11-14 (replaced by CELEX 32015R1998)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h0g207",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26078ff6113804ba9fd40f01a01e",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1969/4327",
+ "act_title": "Reforma Códigos Civil, Comercio, Penal, Procedimientos Civiles y Ley Orgánica del Poder Judicial",
+ "provision": "leyes/1969/4327#art:2",
+ "quoted_words": "\"Artículo 847.- Los efectos de la nulidad comprenden comprenden también a los terceros poseedores de la cosa, objeto del acto o contrato nulo, salvo lo dispuesto en los Títulos de Prescripción y de Registro de la Propiedad.",
+ "reason": "'comprenden comprenden': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=32843&param2=34658&param3=1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8e0190",
+ "proof_ids": []
+}

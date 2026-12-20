@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1955ac9e1054ed1f7fc9077a7da6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/01/arrete-2023-01-16-008082",
+ "act_title": "Arrêté du 16 janvier 2023 autorisant au titre de l'année 2023 l'ouverture des concours externe, interne et du troisième concours pour le recrutement d'inspecteurs de l'action sanitaire et sociale",
+ "provision": "2023/01/arrete-2023-01-16-008082#text",
+ "quoted_words": "La clôture des inscriptions est fixée au mardi 8 mars 2023, terme de rigueur.",
+ "reason": "'mardi 8 mars 2023': 2023-03-08 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9jsk46",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_a7aae7c9ce4f2ca3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

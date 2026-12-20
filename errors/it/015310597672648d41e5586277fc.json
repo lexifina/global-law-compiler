@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "015310597672648d41e5586277fc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/decreto-legislativo/1948/381",
+ "act_title": "Riordinamento dei ruoli centrali e periferici del Ministero del lavoro e della previdenza sociale.",
+ "provision": "normativa/decreto-legislativo/1948/381#art:27",
+ "quoted_words": "Il personale degli Uffici del lavoro non ritenuto idoneo alla immissione nelle categorie a contratto degli Uffici del lavoro e della massima, occupazione, e' licenziato entro due mesi dalla data) di comunicazione all'interessato della dichiarazione di inidoneita'.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c5sk04f",
+ "proof_ids": []
+}

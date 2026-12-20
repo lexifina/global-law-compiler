@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3000df11e2873cee847a0589c800",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2008/BOE-A-2008-5935",
+ "act_title": "Orden EHA/888/2008, de 27 de marzo, sobre operaciones de las instituciones de inversión colectiva de carácter financiero con instrumentos financieros derivados y por la que se aclaran determinados conceptos del Reglamento de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva, aprobado por Real Decreto 1309/2005, de 4 de noviembre.",
+ "provision": "estatal/orden/2008/BOE-A-2008-5935#art:14",
+ "quoted_words": "Las IIC españolas que pretendan comercializarse en otros Estados miembros de la Unión Europea al amparo de la Directiva 85/611/CEE del Consejo, de 20 de diciembre de 1985, por la que se coordinan las disposiciones legales, reglamentarias y administrativas sobre determinados organismos de inversión c",
+ "reason": "cites Directiva 85/611/CEE, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-5935",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrcva4c",
+ "proof_ids": []
+}

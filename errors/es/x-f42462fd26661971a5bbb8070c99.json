@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:f42462fd26661971a5bbb8070c99",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "estatal/orden/2017/BOE-A-2017-11114",
+ "act_title": "Orden APM/920/2017, de 22 de septiembre, por la que se establece un Plan de gestión para los buques de los censos de las flotas de altura, gran altura y buques palangreros mayores y menores de 100 toneladas de registro bruto, que operan dentro de los límites geográficos de la Comisión de Pesca del Atlántico Nordeste.",
+ "provision": "estatal/orden/2017/BOE-A-2017-11114#pr",
+ "quoted_words": "(CE) n.º 1380/2013",
+ "reason": "1380/2013: 1037/1039 European mentions use EU, consistent with 2013 numbering. Held title: REGULATION (EU) No 1380/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-11114",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hter672",
+ "proof_ids": []
+}

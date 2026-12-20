@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7929c1a81a97bc42b68e7283cd35f049",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-resolution/2026/1972-rev-2026-04-14",
+ "act_title": "Umatilla County Zoning Ordinance of 1972",
+ "provision": "acts/zoning-resolution/2026/1972-rev-2026-04-14#sec:10.050",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://umatillacounty.gov/fileadmin/user_upload/Community_Development/Planning/Planning_Documents/1972_Umatilla_Zoning_Code_April_14_2026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026mdjf49",
+ "proof_ids": []
+}

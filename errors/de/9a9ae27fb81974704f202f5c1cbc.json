@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a9ae27fb81974704f202f5c1cbc",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:1",
+ "quoted_words": "a) den besonderen Anforderungen auf Grund der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28c55c",
+ "proof_ids": []
+}

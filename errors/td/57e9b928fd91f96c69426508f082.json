@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "57e9b928fd91f96c69426508f082",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "lois/2009/09-001-portant-budget-general-de-l-etat-pour-2009",
+ "act_title": "Loi n° 09-001 du 5 janvier 2009",
+ "provision": "lois/2009/09-001-portant-budget-general-de-l-etat-pour-2009#art:10",
+ "quoted_words": "produire une attestation de la CNPS récapitulant la liste des employés cotisant pas moins de 10 employés);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/lois/loi-09-001-2009-01-05-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228erw0b",
+ "proof_ids": []
+}

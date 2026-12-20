@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e196d3b96a10ed264dac7240e5b8",
+ "country": "mc",
+ "kind": "Numbers and dates",
+ "act": "arretes-ministeriels/2025/2025-193-reglementant-la-circulation-des-pietons-le",
+ "act_title": "Arrêté ministériel n° 2025-193 du 16 avril 2025 réglementant la circulation des piétons, le stationnement et la circulation des véhicules, les soirées des 8ème et 9ème Monaco E-Prix et du 82ème Formula One TAG Heuer Grand Prix de Monaco",
+ "provision": "arretes-ministeriels/2025/2025-193-reglementant-la-circulation-des-pietons-le#art:1",
+ "quoted_words": "Du dimanche 25 mai à 20 heures 30 au lundi 25 mai 2025 à 5 heures ;",
+ "reason": "'lundi 25 mai 2025': 2025-05-25 is not a lundi",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2025/04-16-2025-193@2025.04.19/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jerhy12",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_14b33ecea7a1683d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c8fc4895b4809d5c682108a26db",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:45d",
+ "quoted_words": "§ 45 Absatz 4 und die §§ 45a bis 45c finden keine Anwendung auf Flugplätze, denen ein Zeugnis nach Artikel 8a der Verordnung (EG) Nr. 216/2008 erteilt worden ist.",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28dgfb",
+ "proof_ids": []
+}

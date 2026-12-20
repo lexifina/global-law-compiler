@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a681b8f4e5bf23196e479cfe8299",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2004/pag",
+ "act_title": "",
+ "provision": "bundesgesetze/2004/pag#par:2",
+ "quoted_words": "- 11. geographische Angaben und Ursprungsbezeichnungen: Geographische Angaben und Ursprungsbezeichnungen gemäß der Verordnung (EG) Nr. 510/2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 93 vom 31. März 2006 S. 12.",
+ "reason": "cites Verordnung (EG) Nr. 510/2006, which is repealed since 2013-01-02 (replaced by CELEX 32012R1151)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j8y2e2",
+ "proof_ids": []
+}

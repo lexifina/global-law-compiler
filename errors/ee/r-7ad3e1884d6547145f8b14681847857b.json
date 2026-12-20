@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7ad3e1884d6547145f8b14681847857b",
+ "country": "ee",
+ "kind": "Repeated word",
+ "act": "seadused/tks",
+ "act_title": "Tarbijakaitseseadus (TKS)",
+ "provision": "seadused/tks#para:37",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.riigiteataja.ee/akt/103072026030",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gnysq82",
+ "proof_ids": []
+}

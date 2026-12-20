@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dca0e3cfa8cb807f5c57ea7f98e7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:239-2-3",
+ "quoted_words": "janvier 2006 respectant les exigences en matière d'émissions gazeuses de monoxyde de carbone, d'hydrocarbure, d'oxyde d'azote et de particules de la directive 2003/44/CE puis 2013/53/UE, les dispositions de l'article 213-6.13 ne s'appliquent pas ;\n\n4) En application du 1.2.3 du 1 de l'article 213-6",
+ "reason": "cites directive 2003/44/CE, which is repealed since 2016-01-17 (replaced by CELEX 32013L0053)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njn04e9",
+ "proof_ids": []
+}

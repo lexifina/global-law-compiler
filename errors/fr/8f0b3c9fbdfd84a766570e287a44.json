@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8f0b3c9fbdfd84a766570e287a44",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/11/arrete-2011-10-21-810102",
+ "act_title": "Arrêté du 21 octobre 2011 portant ouverture d'un examen professionnel d'accès au grade d'attaché principal territorial",
+ "provision": "2011/11/arrete-2011-10-21-810102#text",
+ "quoted_words": "― soit en se présentant directement au centre de gestion de la fonction publique territoriale de l'Isère jusqu'au mardi 1er février 2012, à 17 heures.",
+ "reason": "'mardi 1er février 2012': 2012-02-01 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mbff20f",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_61438be9263e1877",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

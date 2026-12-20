@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "327d0e98f86d50ef13e568082f79",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2014/arrete-2014-09-24-553145",
+ "act_title": "Arrêté du 24 septembre 2014 fixant les modalités de certification des validateurs UE de sûreté aérienne",
+ "provision": "textes/arrete/2014/arrete-2014-09-24-553145#art:8",
+ "quoted_words": "En application des points 11.6.4.2 et 11.7 de l'annexe du règlement (UE) n° 185/2010 susvisé, un validateur dont les compétences ont été certifiées par l'autorité compétente d'un autre Etat membre de l'Union européenne souhaitant réaliser des validations de chargeurs connus agréés par le ministre ch",
+ "reason": "cites règlement (UE) n° 185/2010, which is repealed since 2015-11-14 (replaced by CELEX 32015R1998)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kvb5z4a",
+ "proof_ids": []
+}

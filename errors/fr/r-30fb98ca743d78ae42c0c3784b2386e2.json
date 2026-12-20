@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:30fb98ca743d78ae42c0c3784b2386e2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/1952/loi-52-1322",
+ "act_title": "Loi n° 52-1322 du 15 décembre 1952 instituant un code du travail dans les territoires et territoires associés relevant des ministères de la France d'Outre-mer.",
+ "provision": "textes/loi/1952/loi-52-1322#art:203",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n1mbh4a",
+ "proof_ids": []
+}

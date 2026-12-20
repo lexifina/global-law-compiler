@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6779c2bea70cb036f7b493671f663b31",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2016/acuerdo-de-concejo-125-2016-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 125-2016-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2016/acuerdo-de-concejo-125-2016-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2131860/am125-2016.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqd8387",
+ "proof_ids": []
+}

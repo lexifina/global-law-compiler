@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac9ff6c3cf3c6f9a4db126e57aa0",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l665-2",
+ "quoted_words": "Un système de cotations pour les vins, dont les modalités sont définies par décret, est mis en œuvre en application du règlement (CE) n° 436/2009 de la Commission du 26 mai 2009 portant modalités d'application du règlement (CE) n° 479/2008 du Conseil en ce qui concerne le casier viticole, les déclar",
+ "reason": "cites règlement (CE) n° 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7e6486",
+ "proof_ids": []
+}

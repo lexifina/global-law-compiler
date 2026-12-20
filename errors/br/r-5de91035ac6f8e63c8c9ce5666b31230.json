@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5de91035ac6f8e63c8c9ce5666b31230",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2017/5064",
+ "act_title": "DECRETO Nº 5064/2017 DE 03 DE JULHO DE 2017.",
+ "provision": "acts/decreto/2017/5064#art:2",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/4d196569-9980-4c3d-a2e5-6d21e7ce85c7/resource/034c0801-3fee-4534-b853-6a0ad2d3c830/download/cigadados_publicacoes_2017_07_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006gcn450",
+ "proof_ids": []
+}

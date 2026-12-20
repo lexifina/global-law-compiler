@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:c532cd9670df01084768d439ad97",
+ "country": "hr",
+ "kind": "Wrong references",
+ "act": "zakon/2018/2238",
+ "act_title": "Zakon o izmjenama i dopunama Zakona o dobrovoljnim mirovinskim fondovima",
+ "provision": "zakon/2018/2238#art:3",
+ "quoted_words": "(EZ) 1093/2010",
+ "reason": "1093/2010: 69/69 European mentions use EU, consistent with 2010 numbering. Held title: Regulation (EU) No 1093/2010 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2018/115/2238",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rvbvp43",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a381e2197da8258373cfe64370d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-22763",
+ "act_title": "Real Decreto 813/2023, de 8 de noviembre, sobre el régimen jurídico de las empresas de servicios de inversión y de las demás entidades que prestan servicios de inversión.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-22763#art:1-68",
+ "quoted_words": "cerán instalaciones de reserva a fin de ofrecer y mantener sus servicios en todo momento, en los términos desarrollados en los artículos 7, 8 y 9 del Reglamento Delegado (UE) 2017/571, de 2 de junio de 2016.\n\n2. Los proveedores de servicios de suministro de datos deberán establecer sistemas que perm",
+ "reason": "cites Reglamento Delegado (UE) 2017/571, which is repealed since 2025-11-22 (replaced by CELEX 32025R1143)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22763",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw1q60e",
+ "proof_ids": []
+}

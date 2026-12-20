@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98f6bcd3fac87f87073c977adc15",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2000/28807",
+ "act_title": "Decreto Ejecutivo 28807",
+ "provision": "decretos-ejecutivos/2000/28807#art:1",
+ "quoted_words": "Dado en la Presidencia de la República.—San José, a las diez horas horas del día diecisiete de julio del año dos mil.",
+ "reason": "'horas horas': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=54963&param2=60230&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dbmdj68",
+ "proof_ids": []
+}

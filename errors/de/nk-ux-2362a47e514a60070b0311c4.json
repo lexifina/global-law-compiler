@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:2362a47e514a60070b0311c4",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/arbschg",
+ "act_title": "Gesetz über die Durchführung von Maßnahmen des Arbeitsschutzes zur Verbesserung der Sicherheit und des Gesundheitsschutzes der Beschäftigten bei der Arbeit",
+ "provision": "bund/gesetze/arbschg#stand",
+ "quoted_words": "Änderung der Inhaltsübersicht durch Art. 1 Nr. 1 V v. 23.10.2013 I 3882 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat",
+ "reason": "The official consolidated text of the ArbSchG notes that an amending instruction (Art. 1 Nr. 1 V v. 23.10.2013 I 3882) cannot be carried out (no official table of contents). Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/arbschg/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

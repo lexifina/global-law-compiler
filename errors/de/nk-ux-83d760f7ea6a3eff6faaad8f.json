@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:83d760f7ea6a3eff6faaad8f",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/resg",
+ "act_title": "Gesetz über die Rechtsstellung der Reservisten",
+ "provision": "bund/gesetze/resg#stand",
+ "quoted_words": "Änderung der Inhaltsübersicht durch Art. 2 Nr. 1 G v. 20.8.2021 I 3930 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat",
+ "reason": "The official consolidated text of the ResG notes that an amending instruction (Art. 2 Nr. 1 G v. 20.8.2021 I 3930) cannot be carried out (no official table of contents). Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/resg/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

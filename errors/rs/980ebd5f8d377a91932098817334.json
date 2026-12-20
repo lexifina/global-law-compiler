@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "980ebd5f8d377a91932098817334",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd/2016/10-3",
+ "act_title": "Одлука о ученичким и студентским стипендијама",
+ "provision": "local/beograd/2016/10-3#text",
+ "quoted_words": "Кандидати за остваривање права на стипендију за студенте високошколских установа се рангирају на основу успеха оствареног током студирања, односно према према оствареној просечној оцени за време студирања.",
+ "reason": "'према према': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2016/10-2016.pdf#page=3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020j9r49d",
+ "proof_ids": []
+}

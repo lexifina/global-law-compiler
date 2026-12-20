@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6ab6abaf896f7483d74cd0474372",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "decrets/2021/100-240-nomination-de-l-administrateur-communal-elu-de",
+ "act_title": "",
+ "provision": "decrets/2021/100-240-nomination-de-l-administrateur-communal-elu-de#art:3-14",
+ "quoted_words": "sinat du Président Cyprien NTARYAMIRA Dimanche 17 avril 2022 Fête de Raques Dimanche 1er Mai 2022 Fête du Travail et des Travailleurs Lundi 02 mai au Vendredi 5 mai 2022 Semaine de l’Université Jeudi 26 mai 2022 Fête de l’Ascension Dimanche 05 juin 2022 Fête de Pentecôte Mercredi 08 juin 2022 Journé",
+ "reason": "'Vendredi 5 mai 2022': 2022-05-05 is not a Vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005pf9d6e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b7cd1aacce9f8cae",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

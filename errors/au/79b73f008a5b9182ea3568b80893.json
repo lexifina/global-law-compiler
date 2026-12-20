@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79b73f008a5b9182ea3568b80893",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2006/F2006B07090",
+ "act_title": "AD/S-PUMA/10 Amdt 2 - Tail Rotor Pitch Change Bearings",
+ "provision": "acts/instrument/2006/F2006B07090#text",
+ "quoted_words": "Amendment 1 of this Airworthiness Directive became effective on 31 June 1993.",
+ "reason": "'31 June 1993': no such date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2006B07090',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00352hm95",
+ "proof_ids": []
+}

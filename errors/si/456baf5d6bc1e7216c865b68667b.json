@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "456baf5d6bc1e7216c865b68667b",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2006/ured4174",
+ "act_title": "Uredba o izvajanju uredb Sveta (ES) in uredb Komisije (ES) o radioaktivnem onesnaženju živil in krme",
+ "provision": "acts/uredba/2006/ured4174#art:4",
+ "quoted_words": "-       ne pošlje pisnega dokazila, da je proizvod zapustil ozemlje Skupnosti, v skladu s četrtim odstavkom 1. člena Uredbe 1661/99/ES.",
+ "reason": "cites Uredbe 1661/99/ES, which is repealed since 2006-11-06 (replaced by CELEX 32006R1635, 32008R0733)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED4174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021jvhc69",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d0c43fa6a709b555581dd4add0d",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/ifsg",
+ "act_title": "Gesetz zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen",
+ "provision": "bund/gesetze/ifsg#par:22a",
+ "quoted_words": "Die Verpflichtung nach Absatz 7 besteht nur solange und soweit die Bundesrepublik Deutschland nach der Verordnung (EU) 2021/953 zur Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Tests verpflichtet ist.",
+ "reason": "cites Verordnung (EU) 2021/953, which is expired since 2023-06-30",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00eyk7y42",
+ "proof_ids": []
+}

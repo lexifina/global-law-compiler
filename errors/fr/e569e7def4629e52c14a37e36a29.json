@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e569e7def4629e52c14a37e36a29",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/03/arrete-2020-02-10-697212",
+ "act_title": "Arrêté du 10 février 2020 portant ouverture en 2020 des concours externe, interne et troisième concours des attachés territoriaux par spécialité administration générale, urbanisme et animation organisés par le centre de gestion de la fonction publique territoriale de la Guadeloupe",
+ "provision": "2020/03/arrete-2020-02-10-697212#text",
+ "quoted_words": "Les candidats pourront également se préinscrire sur le site internet du centre de gestion (www.cdg971.com) du mardi 1er avril 2020 au mercredi 6 mai 2020.",
+ "reason": "'mardi 1er avril 2020': 2020-04-01 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m0fs5d6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_87157a480036140b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

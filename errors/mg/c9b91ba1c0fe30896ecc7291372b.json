@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c9b91ba1c0fe30896ecc7291372b",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2002/002-2002-fixant-les-dates-des-examens-et-concours-relevant",
+ "act_title": "Arrêté n° 002/2002 du 12 mars 2002 fixant les dates des examens et concours relevant du ministère de l'Education nationale pour l'année scolaire 2001-2002",
+ "provision": "arretes/2002/002-2002-fixant-les-dates-des-examens-et-concours-relevant#art:1",
+ "quoted_words": "à partir du Lundi 27 septembre 2002",
+ "reason": "'Lundi 27 septembre 2002': 2002-09-27 is not a Lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=002/2002#id=36402",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jtt4027",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d49fce13ef811005",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

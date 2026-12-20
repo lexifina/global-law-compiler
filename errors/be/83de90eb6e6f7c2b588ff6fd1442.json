@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83de90eb6e6f7c2b588ff6fd1442",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/wallonia-service/2021/2022034344",
+ "act_title": "22 DECEMBRE 2021. - Décret contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2022. - Addendum",
+ "provision": "decret/wallonia-service/2021/2022034344#art:89",
+ "quoted_words": "ateries (oplossing \"WBFIN\") naar basisallocaties 12.03 en 74.02 van (vakdomeinen 001.009 ESER code 12 en 001.020 ESER code 74) van programma WBFIN 001) (functioneel) van organisatieafdeling 19.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/decret/2021/12/22/2022034344/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:003zpf971",
+ "proof_ids": []
+}

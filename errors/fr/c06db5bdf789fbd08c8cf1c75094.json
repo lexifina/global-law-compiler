@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c06db5bdf789fbd08c8cf1c75094",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1982/arrete-1982-07-02-742453",
+ "act_title": "Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes.",
+ "provision": "textes/arrete/1982/arrete-1982-07-02-742453#art:94",
+ "quoted_words": "le dite \"des 3 pour 2\" prévue au point 2° de l'article 52 du présent arrêté ne s'applique pas aux véhicules réceptionnés selon les dispositions de la directive 2001/85/CE ou du règlement de Genève n° 107 précités.\n\n(3) Ou éventuellement debout, en application de l'article 75 ci-dessus.",
+ "reason": "cites directive 2001/85/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzd265c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c84c9a69a2fcb92c9b800868fcc7",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "32005D0343",
+ "act_title": "",
+ "provision": "32005D0343#sec:1",
+ "quoted_words": "R50/R53 (very toxic to aquatic organisms, may cause long-term adverse effects in the aquatic environment",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://publications.europa.eu/resource/cellar/4d4bd675-449e-4d0c-ada9-4958bc1cf787",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

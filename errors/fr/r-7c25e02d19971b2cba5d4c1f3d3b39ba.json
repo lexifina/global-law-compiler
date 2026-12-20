@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7c25e02d19971b2cba5d4c1f3d3b39ba",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/26295_PLU_20250217",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Barthélemy-de-Vals",
+ "provision": "acts/reglement/2025/26295_PLU_20250217#title:4~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26295/22d3d355e5c632807238be442c87deab/26295_reglement_20250217.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fe2dd",
+ "proof_ids": []
+}

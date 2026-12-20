@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cf2e595eb154d188e312227db51291b8",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "undang-undang/1952/020-pensiun-pegawai-negeri-sipil",
+ "act_title": "Undang-Undang Nomor 20 Tahun 1952 tentang Pensiun Pegawai Negeri Sipil",
+ "provision": "undang-undang/1952/020-pensiun-pegawai-negeri-sipil#art:6",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://github.com/LawCodex/id",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "id",
+ "provision_key": "p:00v9tz71f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:43dc7e76aa9966d39fe0e001a75b472c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/91114_PLU_20260922",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Brunoy",
+ "provision": "acts/reglement/2026/91114_PLU_20260922#doc:2/art:l",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91114/0e726f31c360219b178060561498de5e/91114_reglement_20260922.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvpywae",
+ "proof_ids": []
+}

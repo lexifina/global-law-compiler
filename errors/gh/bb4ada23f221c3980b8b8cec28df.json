@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb4ada23f221c3980b8b8cec28df",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1993/451-electoral-commission",
+ "act_title": "Electoral Commission Act, 1993 (Act 451)",
+ "provision": "acts/1993/451-electoral-commission#sec:13",
+ "quoted_words": "Any person who wilfully obstructs the Commission or otherwise interferes with the Commission in the discharge of its functions under this Act commits an offence and is liable on conviction to a fine not exceeding ¢500,000.00 or to a term of imprisonment not exceeding six months or both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1993-07-06",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1810",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtxf121",
+ "proof_ids": []
+}

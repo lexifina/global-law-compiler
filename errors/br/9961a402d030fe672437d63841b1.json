@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9961a402d030fe672437d63841b1",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-ordinaria/2022/7099",
+ "act_title": "Lei Ordinária nº 7.099, de 22 de março de 2022",
+ "provision": "acts/lei-ordinaria/2022/7099#text",
+ "quoted_words": "Prefeitura Municipal de Birigui, aos vinte de dois de março de de dois mil e vinte e dois.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sapl.birigui.sp.leg.br/norma/7717",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006f7pbff",
+ "proof_ids": []
+}

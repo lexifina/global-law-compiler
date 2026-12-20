@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "01cadbb0dfc02d1a3a593813d840",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/06/decision-2006-0475-460172",
+ "act_title": "Décision n° 2006-0475 du 2 mai 2006 prise au terme de la procédure de sanction mise en mouvement par l'Autorité à l'encontre de la société Western Telecom",
+ "provision": "2006/06/decision-2006-0475-460172#pre",
+ "quoted_words": "Vu le courrier du chef du service juridique de l'Autorité en date du 4 avril 2006 informant la société Western Telecom du report de l'audience devant le collège de l'Autorité au jeudi 25 avril 2006 ;",
+ "reason": "'jeudi 25 avril 2006': 2006-04-25 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k64jz2f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_421b546a0e6b5158",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

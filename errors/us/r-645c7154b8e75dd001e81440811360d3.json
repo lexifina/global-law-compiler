@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:645c7154b8e75dd001e81440811360d3",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2008/16-521",
+ "act_title": "Special Appropriation #11-E05-CMCPS-2 to the FY08FY05 Capital Budget - Montgomery",
+ "provision": "acts/resolution/2008/16-521#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://apps.montgomerycountymd.gov/CCLLIMS/downloadFilePage.aspx?5481_1_8082_Resolution_16-521_Adopted_20080422.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025r5tn1c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66a3e4f3a86a743f305663a90148",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2023/04/arrete-2023-03-30-445379",
+ "act_title": "Arrêté du 30 mars 2023 modifiant l'arrêté du 21 juillet 2020 fixant les règles de mise en œuvre de la comptabilité analytique au sein des organismes de formation qui dispensent des formations par apprentissage en application de l'article L. 6231-4 du code du travail",
+ "provision": "2023/04/arrete-2023-03-30-445379#art:4",
+ "quoted_words": "• Autres charges incorporables : charges exceptionnelles, provisions en liens avec les formations)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mamjead",
+ "proof_ids": []
+}

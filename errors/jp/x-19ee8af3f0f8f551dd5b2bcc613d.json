@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:19ee8af3f0f8f551dd5b2bcc613d",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/1974/1974-06-22-q404RG00000328",
+ "act_title": "人吉市災害弔慰金の支給等に関する条例施行規則",
+ "provision": "acts/regulation/1974/1974-06-22-q404RG00000328#text",
+ "quoted_words": "日の属する日の翌月",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://www.city.hitoyoshi.lg.jp/reiki/reiki_honbun/q404RG00000328.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dc13a7c",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "51777e1c9aa6b0cda4fd8034e976",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/munca/2005/73",
+ "act_title": "Ordinul nr. 73/2005 privind aprobarea modelului Contractului pentru acordarea de servicii sociale, încheiat de furnizorii de servicii sociale, acreditați conform legii, cu beneficiarii de servicii sociale",
+ "provision": "ordin/munca/2005/73#art:3",
+ "quoted_words": "Părțile contractante vor modifica și vor completa, după caz, contractele pentru acordarea de servicii sociale, aflate în desfășurare la data intrării în vigoare a prezentului ordin, în conformitate cu modelul de contract, până la data de 31 iunie 2005.",
+ "reason": "'31 iunie 2005': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/59555",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020e1n1c9",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_1dc3370b0fee8640",
+  "pf-a05ca6f52d0b#date_2005_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

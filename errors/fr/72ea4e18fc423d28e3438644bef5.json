@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "72ea4e18fc423d28e3438644bef5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-04-17-926858",
+ "act_title": "Arrêté du 17 avril 2026 autorisant au titre de l'année 2026 l'ouverture de l'examen professionnel pour l'accès au grade de brigadier-chef de police (SUEP) défini au 2° de l'article 15-1 du décret n° 2004-1439 du 23 décembre 2004 modifié portant statut particulier du corps d'encadrement et d'application de la police nationale",
+ "provision": "textes/arrete/2026/arrete-2026-04-17-926858#art:4",
+ "quoted_words": "L'épreuve se déroulera le jeudi 30 novembre 2026 pour l'ensemble des candidats inscrits.",
+ "reason": "'jeudi 30 novembre 2026': 2026-11-30 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k62hp79",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_06c3351627d9d1f9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

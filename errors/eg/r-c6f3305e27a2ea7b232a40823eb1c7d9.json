@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c6f3305e27a2ea7b232a40823eb1c7d9",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1955/44-قانون-اجراءات-الحجر-الصحي-ال",
+ "act_title": "قانون اجراءات الحجر الصحي – القانون رقم 44 لسنة 1955",
+ "provision": "قوانين/1955/44-قانون-اجراءات-الحجر-الصحي-ال#art:116",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt7bsf1",
+ "proof_ids": []
+}

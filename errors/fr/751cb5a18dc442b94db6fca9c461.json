@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "751cb5a18dc442b94db6fca9c461",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-05-02-634452",
+ "act_title": "Arrêté du 2 mai 2003 relatif à la réception et à la réglementation technique des véhicules à moteur à deux ou trois roues et des quadricycles à moteur et de leurs systèmes et équipements.",
+ "provision": "textes/arrete/2003/arrete-2003-05-02-634452#art:1",
+ "quoted_words": "mais pouvant comporter un ou plusieurs des équipements, composants ou systèmes énumérés dans la fiche de renseignements figurant à l'annexe II de la directive 2002/24/CE modifiée par la directive 2013/60/UE modifiée par la directive 2005/30/ CE, à condition qu'il n'y ait que :\n\na) Une seule valeur",
+ "reason": "cites directive 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n84ha31",
+ "proof_ids": []
+}

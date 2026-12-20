@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9063099b50a22ee4423855624a46",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1957/3",
+ "act_title": "Testo unico delle disposizioni concernenti lo statuto degli impiegati civili dello Stato.",
+ "provision": "normativa/dpr/1957/3#art:293",
+ "quoted_words": "Resta fermo il (disposto dell'art. 2 salvo per il limite di eta' che e' elevato ad anni 35.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbzy88a",
+ "proof_ids": []
+}

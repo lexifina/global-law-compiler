@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "aefd269044266efbe4375c459b30",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "decret/wallonia-service/2021/2021031757",
+ "act_title": "10 juin 2021. - Décret relatif à la pérennisation des emplois créés dans le cadre du dispositif des aides à la promotion de l'emploi (APE) et à la création d'emplois répondant à des besoins sociétaux prioritaires",
+ "provision": "decret/wallonia-service/2021/2021031757#art:65",
+ "quoted_words": "ce qui suit : « 1° soit, pour le fonds de formation sectoriel qui dispose d'une décision d'octroi de l'aide à la promotion de l'emploi, en vigueur au 31 septembre 2021, en vertu du décret du 25 avril 2002 relatif aux aides visant à favoriser l'engagement de demandeurs d'emploi inoccupés par les pouv",
+ "reason": "'31 septembre 2021': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2021031757.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005594g56",
+ "proof_ids": [
+  "pf-1402003c310f#date_2021_9_31",
+  "pf-8b831bd403dd#cal_9ef2818e63eea950",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

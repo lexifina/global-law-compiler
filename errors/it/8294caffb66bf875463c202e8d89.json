@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8294caffb66bf875463c202e8d89",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2008/22",
+ "act_title": "Mutamento delle circoscrizioni comunali dei comuni di Campospinoso e Barbianello, in provincia di Pavia.",
+ "provision": "acts/legge-regionale/2008/22#art:4",
+ "quoted_words": "con decreto del dirigente competente per materia, ai sensi dell'art. 13 della legge regionale n. 29/2006 e della legge regionale 7 luglio 2008, n. 20 (testo unico delle leggi regionali in materia di organizzazione e personale.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2009/03/14/008R0467/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bjcr304",
+ "proof_ids": []
+}

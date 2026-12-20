@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5baed93be4b9a57aeb6744c7b11e",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2022/arrete-2022-04-29-067672",
+ "act_title": "Arrêté du 29 avril 2022 relatif à l'organisation des concours externe, interne et d'un troisième concours complémentaires pour l'accès au corps des administrateurs de l'Etat dénommés « concours d'Orient »",
+ "provision": "textes/arrete/2022/arrete-2022-04-29-067672#art:6",
+ "quoted_words": "d'admissibilité, consistant en une interrogation orale à partir de la lecture, de la traduction et du commentaire d'un texte rédigé dans cette langue (préparation : trente minutes ; durée : trente minutes ; coefficient 2 ; toute note inférieure à 10 sur 20 est éliminatoire.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka6fy39",
+ "proof_ids": []
+}

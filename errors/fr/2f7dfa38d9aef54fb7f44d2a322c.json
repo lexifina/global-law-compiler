@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f7dfa38d9aef54fb7f44d2a322c",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1978/arrete-1978-10-20-069378",
+ "act_title": "Arrêté du 20 octobre 1978 portant application du décret n° 78-166 du 31 janvier 1978 relatif au contrôle métrologique de certains préemballages",
+ "provision": "textes/arrete/1978/arrete-1978-10-20-069378#art:10",
+ "quoted_words": "Les critères d'acceptation des lots pour le contrôle de la moyenne sont donnés dans le tableau ci-après, en fonction de la taille des lots et de la nature du contrôle destructif ou non destructif).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nf0mbb6",
+ "proof_ids": []
+}

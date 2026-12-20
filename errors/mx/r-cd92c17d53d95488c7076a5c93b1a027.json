@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:cd92c17d53d95488c7076a5c93b1a027",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2009",
+ "act_title": "",
+ "provision": "acts/reglamento/2009#scjn:71236",
+ "quoted_words": "miércoles 17 de noviembre de 2009",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m78k5c8",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_0326b232b6fe8ed2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cc95be1bcd02c92f6e40d56fc562f336",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/01344_PLU_20260311",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Denis-lès-Bourg",
+ "provision": "acts/reglement/2026/01344_PLU_20260311#doc:4/title:iv",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01344/948825d5bdd647c442b02ab60ff1aaca/01344_reglement_20260311.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fz6b9",
+ "proof_ids": []
+}

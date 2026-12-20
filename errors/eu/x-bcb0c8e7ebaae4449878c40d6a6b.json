@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:bcb0c8e7ebaae4449878c40d6a6b",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "agreement-body-act/2018/0403",
+ "act_title": "DECISION No 2/2017 OF THE COMMITTEE ESTABLISHED UNDER THE AGREEMENT BETWEEN THE EUROPEAN COMMUNITY AND THE SWISS CONFEDERATION ON MUTUAL RECOGNITION IN RELATION TO CONFORMITY ASSESSMENT",
+ "provision": "agreement-body-act/2018/0403#sec:v~2",
+ "quoted_words": "(EC) No 2017/745",
+ "reason": "2017/745: 30/30 European mentions use EU, consistent with 2017 numbering. Held title: Regulation (EU) 2017/745 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22018D0403",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j076vcf",
+ "proof_ids": []
+}

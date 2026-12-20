@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83eff841ea1becf79b34c525ac70",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:10bis",
+ "quoted_words": "Les véhicules de transports en commun de la classe II au sens du point 2.1.1.2 de l'annexe I de la directive 2001/85/CE restent soumis à l'obligation d'être équipés de ceintures de sécurité tel que prévu par l'arrêté ministériel du 5 décembre 1996 modifié en dernier lieu par l'arrêté ministériel du",
+ "reason": "cites directive 2001/85/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv6pd96",
+ "proof_ids": []
+}

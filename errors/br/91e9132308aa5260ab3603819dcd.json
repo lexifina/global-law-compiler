@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "91e9132308aa5260ab3603819dcd",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/47946",
+ "act_title": "DECRETO Nº 47.946, DE 10 DE SETEMBRO DE 2019.",
+ "provision": "acts/decreto/2019/47946#art:2",
+ "quoted_words": "a) de 1º de outubro de 2004 a 31 de setembro de 2016; (AC)",
+ "reason": "'31 de setembro de 2016': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=47185&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008cw0ye7",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_07ce2d543654fb6a",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

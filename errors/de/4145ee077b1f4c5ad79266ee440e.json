@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4145ee077b1f4c5ad79266ee440e",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "acts/gesetz/SRKG",
+ "act_title": "Gesetz Nr. 827 - Saarländisches Reisekostengesetz (SRKG) vom 31. März 1966 in der Fassung der Bekanntmachung vom 13. August 1976",
+ "provision": "acts/gesetz/SRKG#par:6",
+ "quoted_words": "Das Ministerium für Inneres und Europaangelegenheiten und das Ministerium der Finanzen treffen treffen durch Rechtsverordnung[¹] gemeinsam nähere Vorschriften über die Voraussetzungen für die Anerkennung und Benutzung des Kraftfahrzeugs und die Höhe der Zuschläge zur Wegstreckenentschädigung.",
+ "reason": "'treffen treffen': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00erbqx54",
+ "proof_ids": []
+}

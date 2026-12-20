@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5f1dcc5b13553bf139f68f1df0b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/1996/250-BWBR0008470",
+ "act_title": "Aanwijzing coördinerende instantie",
+ "provision": "ministeriele-regeling/1996/250-BWBR0008470#art:1",
+ "quoted_words": "Als coördinerende instantie als bedoeld in artikel 4, eerste lid, onderdeel b, van verordening (EEG) nr. 729/70 wordt aangewezen: het Coördinerend Bureau, ressorterend onder de Directie Internationale Zaken van het Ministerie van Landbouw, Natuurbeheer en Visserij.",
+ "reason": "cites verordening (EEG) nr. 729/70, which is repealed since 1999-07-02 (replaced by CELEX 31999R1258)",
+ "official_url": "https://wetten.overheid.nl/BWBR0008470",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrpjffc",
+ "proof_ids": []
+}

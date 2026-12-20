@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53f4a82b5181d166e5dd6353614c",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2009/sv134-18046",
+ "act_title": "Правилник за одобрување на земјоделски и шумски трактори",
+ "provision": "pravilnik/2009/sv134-18046#art:7",
+ "quoted_words": "(6) При издавањето на национално одобрение за тип на возило, систем, самостојна техничка единица или составен дел, согласно одредбите од од член 7 став (1), алинеја 1 од Законот за возила, во одобрението од Прилог II поглавие C, како и во одобренијата дадени во прилозите или дополнувањата од соодвет",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=18046",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0cbce3",
+ "proof_ids": []
+}

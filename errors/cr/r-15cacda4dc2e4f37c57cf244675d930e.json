@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:15cacda4dc2e4f37c57cf244675d930e",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2011/36515",
+ "act_title": "Decreto Ejecutivo 36515",
+ "provision": "decretos-ejecutivos/2011/36515#art:2",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=70311&param2=84791&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00df5bqe2",
+ "proof_ids": []
+}

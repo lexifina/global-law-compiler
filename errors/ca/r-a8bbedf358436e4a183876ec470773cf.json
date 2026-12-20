@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a8bbedf358436e4a183876ec470773cf",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2003/sy-2003-c-14-66d68e2f",
+ "act_title": "Quartz Mining Act",
+ "provision": "acts/statute/2003/sy-2003-c-14-66d68e2f#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akr1sf3",
+ "proof_ids": []
+}

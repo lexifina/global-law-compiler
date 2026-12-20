@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8a20cd208cc3f90daa48b3d25449",
+ "country": "lr",
+ "kind": "Numbers and dates",
+ "act": "regulations/2016/regulation-concernig-reinsurance-arrangements-of-insurance-c",
+ "act_title": "Regulation Concernig Reinsurance Arrangements of Insurance Companies",
+ "provision": "regulations/2016/regulation-concernig-reinsurance-arrangements-of-insurance-c#text",
+ "quoted_words": "VOL. XL  MONDAY, MARCH 23, 2016",
+ "reason": "'MONDAY, MARCH 23, 2016': 2016-03-23 is not a MONDAY",
+ "official_url": "https://www.cbl.org.lr/sites/default/files/documents/reinsurance_arrangements_insurance_companies_.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01hj6dyad",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_1a384ac1a8cb8021",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

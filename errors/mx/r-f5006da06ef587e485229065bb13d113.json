@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:f5006da06ef587e485229065bb13d113",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "ley-de-hacienda",
+ "act_title": "LEY DE HACIENDA DEL ESTADO DE SONORA",
+ "provision": "ley-de-hacienda#art:310",
+ "quoted_words": "miércoles 01 de noviembre del 2020",
+ "reason": "weekday",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=xHhDornr9Y7jiHCMYbEywUcsPEGfh31kGDptnDyQ8JtzTbNlhuvM6mJF68ztbCJd",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01mcyevc0",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_2dd557b2a8798f23",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b29064c97b75e2bc1b558c72806f",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2008/32669",
+ "act_title": "DECRETO Nº 32.669, DE 18 DE NOVEMBRO DE 2008.",
+ "provision": "acts/decreto/2008/32669#art:1",
+ "quoted_words": "c) de 1º de setembro de 2021 a 31 de junho de 2032, renovação do incentivo, nos termos do inciso III do caput e do inciso II do § 15 do art. 5º da Lei nº 11.675, de 1999; (Acrescido pelo art. 2º do Decreto nº 51.216, de 23 de agosto de 2021)",
+ "reason": "'31 de junho de 2032': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=27769&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008akkt22",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_83de19376d50ba5f",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

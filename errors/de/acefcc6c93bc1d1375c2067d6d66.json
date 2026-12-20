@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "acefcc6c93bc1d1375c2067d6d66",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:3",
+ "quoted_words": "n der unbeschadet der Anwendung des Artikels 8 der Verordnung (EU) Nr. 1307/2013 zu gewährende Gesamtbetrag der Direktzahlungen die in Anhang III der Verordnung (EU) Nr. 1307/2013 für Deutschland jeweils aufgeführte Obergrenze (Nettoobergrenze) überschreitet, werden alle Direktzahlungen, die für das",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0st4a3",
+ "proof_ids": []
+}

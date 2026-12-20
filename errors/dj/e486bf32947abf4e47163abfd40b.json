@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e486bf32947abf4e47163abfd40b",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/2002/2002-0470-pr-menes-periodes-dinterruption-des-classes-pour-lannee-2",
+ "act_title": "Décision n° 2002-0470/PR/MENES fixant les périodes d’interruption des classes pour l’année 2002-2003 et la rentrée 2003-2004.",
+ "provision": "decisions/2002/2002-0470-pr-menes-periodes-dinterruption-des-classes-pour-lannee-2#art:1",
+ "quoted_words": "Le Lundi 05 Juillet 2003 après le déroulement des examens des Baccalauréats générals technologiques et professionnels.",
+ "reason": "'Lundi 05 Juillet 2003': 2003-07-05 is not a Lundi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n2002-0470-pr-menes-fixant-les-periodes-dinterruption-des-classes-pour-lannee-2002-2003-et-la-rentree-2003-2004/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9f8k1c",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f44471220bf8671b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

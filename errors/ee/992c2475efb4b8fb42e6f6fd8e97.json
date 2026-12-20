@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "992c2475efb4b8fb42e6f6fd8e97",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/129062014094",
+ "act_title": "Välisõhu kaitse seadus",
+ "provision": "acts/seadus/2004/129062014094#par:145",
+ "quoted_words": "3) kutseseaduse §-s 6 nimetatud kutseasutus – Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 842/2006 ning käesoleva seaduse § 12217 lõikes 2 nimetatud Euroopa Komisjoni määrustes sätestatud töötajatele kutse andmise nõuete täitmise üle kutseseaduse kohaselt.",
+ "reason": "cites määruses (EÜ) nr 842/2006, which is repealed since 2014-12-31 (replaced by CELEX 32014R0517)",
+ "official_url": "https://www.riigiteataja.ee/akt/129062014094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr7wf19",
+ "proof_ids": []
+}

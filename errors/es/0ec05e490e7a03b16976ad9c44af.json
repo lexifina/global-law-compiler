@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ec05e490e7a03b16976ad9c44af",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2022/BOE-A-2022-23054",
+ "act_title": "Real Decreto 1054/2022, de 27 de diciembre, por el que se establece y regula el Sistema de información de explotaciones agrícolas y ganaderas y de la producción agraria, así como el Registro autonómico de explotaciones agrícolas y el Cuaderno digital de explotación agrícola.",
+ "provision": "estatal/real-decreto/2022/BOE-A-2022-23054#art:3",
+ "quoted_words": "nexas. Contribuir al objetivo de reducir la carga administrativa y garantizar la simplificación en la ejecución de la PAC recogido en el artículo 6.3 del del Reglamento (UE) 2021/2115 del Parlamento Europeo y del Consejo, de 2 de diciembre de 2021, específicamente conforme a la habilitación a los Es",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23054",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvtyt58",
+ "proof_ids": []
+}

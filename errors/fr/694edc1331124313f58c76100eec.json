@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "694edc1331124313f58c76100eec",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/12/decision-2011-12-13-983127",
+ "act_title": "Décision du 13 décembre 2011 fixant la date des concours pour le recrutement de techniciens de laboratoire de classe normale de l'Agence française de sécurité sanitaire des produits de santé",
+ "provision": "2011/12/decision-2011-12-13-983127#text",
+ "quoted_words": "Concours interne : le mercredi 18 janvier 2011, après-midi.",
+ "reason": "'mercredi 18 janvier 2011': 2011-01-18 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m1eq3ee",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_b2090421519cf00e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

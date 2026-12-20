@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc5bdf4eff00bac769063ac7463b",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2015/16-workplace-relations-act-2015",
+ "act_title": "Workplace Relations Act 2015",
+ "provision": "acts/2015/16-workplace-relations-act-2015#sec:33",
+ "quoted_words": "(c) a contracting authority within the meaning of Directive 2004/18/EC of the European Parliament and of the Council of 31 March 2004 on the coordination of procedures for the award of public works contracts, public supply contracts and public service contracts;",
+ "reason": "cites Directive 2004/18/EC, which is repealed since 2016-04-18 (replaced by CELEX 32014L0024)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2015/act/16/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vw1c3fd",
+ "proof_ids": []
+}

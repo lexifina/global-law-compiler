@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c52218c51a87367efa2c2c133b77",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-aviation-civile",
+ "act_title": "Code de l'aviation civile",
+ "provision": "codes/code-de-l-aviation-civile#art:r611-3",
+ "quoted_words": "ue au V de l'article L. 611-5 est due par tout transporteur aérien postulant à l'approbation du programme de sûreté de l'aviation civile prévu par le règlement (CE) n° 2320/2002 du Parlement européen et du Conseil du 16 décembre 2002 mentionné au VI du présent article, ou ayant obtenu cette approbat",
+ "reason": "cites règlement (CE) n° 2320/2002, which is repealed since 2008-04-28 (replaced by CELEX 32008R0300)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mhcfgd4",
+ "proof_ids": []
+}

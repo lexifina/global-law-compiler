@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:4b86f2af9d9214da85315fcf9bda",
+ "country": "dk",
+ "kind": "Wrong references",
+ "act": "bulk/lta/2021/2497",
+ "act_title": "Bekendtgørelse af lov om finansiel virksomhed",
+ "provision": "bulk/lta/2021/2497#par:175~5",
+ "quoted_words": "2014/51/EF",
+ "reason": "2014/51: 10/10 European mentions use EU, consistent with 2014 numbering. Held title: Directive 2014/51/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2021/2497/xml",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fw2wn59",
+ "proof_ids": []
+}

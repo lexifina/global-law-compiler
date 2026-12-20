@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2a546f1bc086800d72c6e49932915701",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1903/80",
+ "act_title": "Concede Pensión Soldados Campaña Nacional de 1856",
+ "provision": "leyes/1903/80#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=35193&param2=37114&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8kn754",
+ "proof_ids": []
+}

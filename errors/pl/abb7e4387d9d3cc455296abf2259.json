@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abb7e4387d9d3cc455296abf2259",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2023/1021",
+ "act_title": "Rozporządzenie Ministra Edukacji i Nauki z dnia 9 maja 2023 r. w sprawie udzielania pomocy publicznej i pomocy de minimis w ramach inwestycji A2.4.1 Krajowego Planu Odbudowy i Zwiększania Odporności - Inwestycje w rozbudowę potencjału badawczego",
+ "provision": "acts/DU/2023/1021#par:3",
+ "quoted_words": "2)    pomoc de minimis zgodna z przepisami rozporządzenia Komisji (UE) nr 1407/2013 z dnia 18 grudnia 2013 r.",
+ "reason": "cites rozporządzenia Komisji (UE) nr 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://eli.gov.pl/eli/DU/2023/1021/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xv4rx6e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08538a5c4ef20c78ceb1358d5570",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "statut/2025/13-119",
+ "act_title": "Статут Коморе медицинских сестара и здравствених техничара Србије (пречишћен текст)",
+ "provision": "statut/2025/13-119#text",
+ "quoted_words": "Иницијaтиву зa опозив зaменикa председникa Упрaвног одборa, уз писaно обрaзложење, може покренути председник Упрaвног одборa, нaјмaње једнa трећинa члaновa Упрaвног одборa, једнa трећинa делегата Скупштине Коморе или или Одбор делегата Скупштине са огранка већином од укупног броја делегата.",
+ "reason": "'или или': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/13f4c6e8-6348-44cb-9ac9-e6adf1990089",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020k6wz73",
+ "proof_ids": []
+}

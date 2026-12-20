@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "14d3d156846ff0584635441ab4fc",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/05/arrete-2016-05-11-547666",
+ "act_title": "Arrêté du 11 mai 2016 portant création d'une zone interdite temporaire à Paris (Paris) identifiée ZIT ROUGE, dans la région d'information de vol de Paris",
+ "provision": "2016/05/arrete-2016-05-11-547666#art:6",
+ "quoted_words": "- le samedi 10 juillet 2016 de 16 heures à 23 h 59.",
+ "reason": "'samedi 10 juillet 2016': 2016-07-10 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k93jyc7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c35eb02bb54d1ec9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

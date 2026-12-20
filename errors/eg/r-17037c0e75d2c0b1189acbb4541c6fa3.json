@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:17037c0e75d2c0b1189acbb4541c6fa3",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1952/777-وصف-الحكم",
+ "act_title": "وصف الحكم",
+ "provision": "قوانين/1952/777-وصف-الحكم#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gth5zd3",
+ "proof_ids": []
+}

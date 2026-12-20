@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:30583c076b8152b8dee833d1488ee7bb",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resoluciones/2014/resolucion-147-2014-sspdrc",
+ "act_title": "Resolución N° 147-SSPDRC/2014 — Se aprueba gasto",
+ "provision": "acts/resoluciones/2014/resolucion-147-2014-sspdrc#pre",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20140912.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0018naf6d",
+ "proof_ids": []
+}

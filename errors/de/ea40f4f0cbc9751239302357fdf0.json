@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea40f4f0cbc9751239302357fdf0",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:49a",
+ "quoted_words": "Für die Bestimmung der „leuchtenden Fläche“, der „Lichtaustrittsfläche“ und der „Winkel der geometrischen Sichtbarkeit“ gelten die Begriffsbestimmungen in Anhang I der Richtlinie 76/756/EWG.",
+ "reason": "cites Richtlinie 76/756/EWG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c93b5",
+ "proof_ids": []
+}

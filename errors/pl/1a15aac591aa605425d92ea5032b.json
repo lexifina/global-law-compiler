@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a15aac591aa605425d92ea5032b",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2026/1407",
+ "act_title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo lotnicze",
+ "provision": "acts/DU/2026/1407#art:209l",
+ "quoted_words": "3)   służb żeglugi powietrznej za naruszenie obowiązków, o których mowa w pkt 9 załącznika nr 1 do rozporządzenia",
+ "reason": "cites rozporządzenia\n     nr 1035/2011/UE, which is repealed since 2020-01-01 (replaced by CELEX 32016R1377, 32017R0373)",
+ "official_url": "https://eli.gov.pl/eli/DU/2026/1407/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xx17131",
+ "proof_ids": []
+}

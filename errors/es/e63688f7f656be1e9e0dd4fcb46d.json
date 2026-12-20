@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e63688f7f656be1e9e0dd4fcb46d",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "decreto-legislativo-2001-001",
+ "act_title": "Decreto Legislativo 1/2001, de 26 de enero, por el que se aprueba el Texto Refundido de la Ley de la Función Pública de la Región de Murcia.",
+ "provision": "decreto-legislativo-2001-001#da-decimosexta",
+ "quoted_words": "Disposición adicional adicional decimosexta. Teletrabajo.",
+ "reason": "'adicional adicional': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BORM-s-2001-90004",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hdxazb7",
+ "proof_ids": []
+}

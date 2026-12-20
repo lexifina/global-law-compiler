@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4f28b8072965ea0c4ccde7a14ad",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2013/BOE-A-2013-7540",
+ "act_title": "Real Decreto 506/2013, de 28 de junio, sobre productos fertilizantes.",
+ "provision": "estatal/real-decreto/2013/BOE-A-2013-7540#art:15",
+ "quoted_words": "ilizantes pertenecientes a los grupos 1, 4, 5 y 7 del anexo I se utilizará el mismo procedimiento establecido para los «abonos CE», en aplicación del Reglamento (CE) n.º 2003/2003, del Parlamento Europeo y del Consejo, de 13 de octubre de 2003.\n\n2. En los productos fertilizantes pertenecientes a los",
+ "reason": "cites Reglamento (CE) n.º 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-7540",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsjbx00",
+ "proof_ids": []
+}

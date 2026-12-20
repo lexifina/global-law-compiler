@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cbd1d90dde7912945317ddd7d243b4d9",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/ordinance/2007/reading-2007-07-16",
+ "act_title": "Zoning Ordinance",
+ "provision": "acts/ordinance/2007/reading-2007-07-16#sec:6.0",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Reading_AmendmentAdopted_Bylaws_July_2007.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274t616f",
+ "proof_ids": []
+}

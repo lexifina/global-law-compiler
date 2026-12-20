@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2961139742511c1c20dab1c26925",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-07-29-624079",
+ "act_title": "Arrêté du 29 juillet 1997 relatif à la protection des occupants des véhicules à moteur en cas de collision latérale",
+ "provision": "textes/arrete/1997/arrete-1997-07-29-624079#art:6",
+ "quoted_words": "A partir du 1er octobre 2003, les dispositions des annexes de la directive 96/27/CE susvisée sont applicables à tous les véhicules neufs mis pour la première fois en circulation.",
+ "reason": "cites directive 96/27/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcpjw1a",
+ "proof_ids": []
+}

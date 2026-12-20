@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:df2425b1de693e91f664a5ff03e789e9",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/a/1939/1939-05-25-n3",
+ "act_title": "Arrêté du 25 mai 1939, concernant la composition de la commission pour l'examen de fin d'études à l'école d'artisans, pour l'année scolaire 1938/1939.",
+ "provision": "acts/a/1939/1939-05-25-n3#art:1",
+ "quoted_words": "vendredi, 30 juin 1930",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1939/05/25/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnjqz7c",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_8935d1aad8737f1d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

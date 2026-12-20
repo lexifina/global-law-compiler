@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3df82b9f13b33d3a10fbb569cf3d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-15123",
+ "act_title": "Real Decreto 1131/2010, de 10 de septiembre, por el que se establecen los criterios para el establecimiento de las zonas remotas a efectos de eliminación de ciertos subproductos animales no destinados a consumo humano generados en las explotaciones ganaderas.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-15123#art:5",
+ "quoted_words": "en las zonas remotas de los subproductos generados en las explotaciones ganaderas, y sin perjuicio de las condiciones establecidas en el anexo II del Reglamento (CE) n.º 811/2003, de la Comisión, de 12 de mayo de 2003, por el que se aplican las disposiciones del Reglamento (CE) n.º 1774/2002 relativ",
+ "reason": "cites Reglamento (CE) n.º 811/2003, which is repealed since 2011-03-03 (replaced by CELEX 32011R0142)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-15123",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrpvtb2",
+ "proof_ids": []
+}

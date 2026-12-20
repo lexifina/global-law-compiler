@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15dbc881cdaf9bd4b900845b0be4",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/d_ngg",
+ "act_title": "Düngegesetz",
+ "provision": "bund/gesetze/d_ngg#par:6",
+ "quoted_words": "mittel dürfen mit der Bezeichnung „EG-Düngemittel“ nur in den Verkehr gebracht werden, wenn sie einem Düngemitteltyp entsprechen, der im Anhang I der Verordnung (EG) Nr. 2003/2003 des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über Düngemittel (ABl. EU Nr. L 304 S. 1), die zuletzt du",
+ "reason": "cites Verordnung (EG) Nr. 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f765494",
+ "proof_ids": []
+}

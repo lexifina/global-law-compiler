@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "34e371adacc05216d347dc274b3a",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2014/117062021008",
+ "act_title": "Lennuohutuse järelevalve infosüsteemi pidamise põhimäärus",
+ "provision": "acts/maarus/2014/117062021008#par:8",
+ "quoted_words": "3) Komisjoni määruse (EÜ) nr 2042/2003 I lisa F alajao hooldusorganisatsiooni sertifikaat;",
+ "reason": "cites määruse (EÜ) nr 2042/2003, which is repealed since 2015-01-05 (replaced by CELEX 32014R1321)",
+ "official_url": "https://www.riigiteataja.ee/akt/117062021008",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00gq9fwd4",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2dbda9600c42c8b418b9a110b6bb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/04/arrete-2021-04-02-359794",
+ "act_title": "Arrêté du 2 avril 2021 autorisant au titre de l'année 2022 l'ouverture d'un examen professionnel d'accès au grade d'attaché principal d'administration de l'Etat relevant du ministère de la transition écologique",
+ "provision": "2021/04/arrete-2021-04-02-359794#text",
+ "quoted_words": "Le dossier de reconnaissance des acquis de l'expérience professionnelle (RAEP) est à remettre au plus tard le mardi 6 octobre 2021, terme de rigueur.",
+ "reason": "'mardi 6 octobre 2021': 2021-10-06 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k5swc3d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c0fd2e31f19c7ed6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

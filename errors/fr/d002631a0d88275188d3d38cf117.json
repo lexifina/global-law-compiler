@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d002631a0d88275188d3d38cf117",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-11-638405",
+ "act_title": "Arrêté du 11 décembre 2015 portant ouverture des concours d'admission au cycle de formation des élèves directeurs d'établissements sanitaires, sociaux et médico-sociaux",
+ "provision": "2015/12/arrete-2015-12-11-638405#text",
+ "quoted_words": "La troisième épreuve écrite d'admissibilité se déroulera le jeudi 10 juin 2016, de 13 heures à 17 heures (heure de Paris).",
+ "reason": "'jeudi 10 juin 2016': 2016-06-10 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m81tz81",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ba393ccf0fa74f32",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

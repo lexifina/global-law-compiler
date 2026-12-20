@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a15c3b793d53492a3773cc372031",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-11-644508",
+ "act_title": "Arrêté du 11 décembre 2015 portant ouverture du concours pour l'accès au cycle préparatoire du concours interne d'admission au cycle de formation des élèves directeurs des soins de la fonction publique hospitalière",
+ "provision": "2015/12/arrete-2015-12-11-644508#text",
+ "quoted_words": "La période des inscriptions est fixée du mardi 5 janvier 2016 au mercredi 5 février 2016.",
+ "reason": "'mercredi 5 février 2016': 2016-02-05 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka1jk63",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8d61bb7b31875d22",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f51842650a2d865047731b75989c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/223-BWBR0012978",
+ "act_title": "Regeling aanwijzing bromfietsen of motorfietsen ten behoeve van vrijstelling van de helmdraagplicht",
+ "provision": "ministeriele-regeling/2001/223-BWBR0012978#art:5",
+ "quoted_words": "5. Het waarschuwingssignaal, bedoeld in het derde lid, voldoet aan afbeelding 9 van bijlage III van richtlijn nr. 78/316/EEG van de Raad van 21 december 1977 inzake de onderlinge aanpassing van de wetgevingen der Lid-Staten betreffende de binneninrichting van motorvoertuigen (identificatie van bedie",
+ "reason": "cites richtlijn nr. 78/316/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012978",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns4py7e",
+ "proof_ids": []
+}

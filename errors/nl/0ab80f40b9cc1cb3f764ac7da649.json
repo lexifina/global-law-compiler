@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ab80f40b9cc1cb3f764ac7da649",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2021/9541",
+ "act_title": "Regeling fytosanitaire uitvoeringsbesluiten",
+ "provision": "ministeriele-regeling/2021/9541#art:5",
+ "quoted_words": "uitvoeringsbesluit 2018/1503: Uitvoeringsbesluit (EU) 2018/1503 van de Commissie van 8 oktober 2018 tot vaststelling van maatregelen om het binnenbrengen en de verspreiding in de Europese Unie van Aromia bungii (Faldermann) te voorkomen (PbEU 2018, L 254).",
+ "reason": "cites Uitvoeringsbesluit (EU) 2018/1503, which is repealed since 2026-01-04 (replaced by CELEX 32025R2520)",
+ "official_url": "https://wetten.overheid.nl/BWBR0044858",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx6tq5b",
+ "proof_ids": []
+}

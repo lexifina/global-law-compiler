@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "52a6a7e81ab12953b781807c58a4",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/olomoucky/mesto-zulova/2023/3",
+ "act_title": "Obecně závazná vyhláška města Žulová o místním poplatku za užívání veřejného prostranství",
+ "provision": "local/olomoucky/mesto-zulova/2023/3#art:3",
+ "quoted_words": "3) pozemek parc.č. 444/2 a 445/10 v k.ú. Žulová (sídliště Na Rybníčku v Žulové).",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPE34TCS7BP6X4Q",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5nc641",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_5b655f9f2c2452cd",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

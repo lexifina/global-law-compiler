@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b81d677bddf06c4e15a77a82861",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1982/vh-uebermg",
+ "act_title": "",
+ "provision": "bundesgesetze/1982/vh-uebermg#par:9",
+ "quoted_words": "(2) Der Wohnsitz einer Person bestimmt sich nach Artikel 59 der Verordnung 2001/44/EG, ABl. 2001, L 12, 1.",
+ "reason": "cites Verordnung 2001/44/EG, which is repealed since 2015-01-09 (replaced by CELEX 32012R1215)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hsbv34",
+ "proof_ids": []
+}

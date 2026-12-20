@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0a3e5661aaab305680f380aaf115",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/vysocina/obec-pysel/2025/2",
+ "act_title": "Obecně závazná vyhláška obce Pyšel, kterou se stanovují pravidla pro pohyb psů na veřejném prostrantví",
+ "provision": "local/vysocina/obec-pysel/2025/2#art:1",
+ "quoted_words": "3. V případě znečištění veřejného prostranství psími výkaly, odstraní neprodleně toto znečištění osoba, uvedená v odst. 3. Neodstranění tohoto znečištění je přestupkem.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPCWX3QQTVSI63E",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e597adb",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d90bd2229d053da0",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

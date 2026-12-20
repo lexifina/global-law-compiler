@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "674860eea54c725490cb196f4dc9",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1997/arrete-1997-06-27-623986",
+ "act_title": "Arrêté du 27 juin 1997 fixant les modalités et le contenu des épreuves de l'examen professionnel permettant à certains personnels des établissements de transfusion sanguine l'accès au corps des techniciens de laboratoire de la fonction publique hospitalière",
+ "provision": "textes/arrete/1997/arrete-1997-06-27-623986#art:7",
+ "quoted_words": "- description sommaire des principales méthodes de dosage utilisées pour : groupage ABO et RhD, phénotypage, RAI, compabilité érythrocytaire en laboratoire).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m15dh30",
+ "proof_ids": []
+}

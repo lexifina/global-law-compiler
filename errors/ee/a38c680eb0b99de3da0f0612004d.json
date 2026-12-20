@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a38c680eb0b99de3da0f0612004d",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/gtks",
+ "act_title": "Geograafilise tähise kaitse seadus (GTKS)",
+ "provision": "seadused/gtks#para:1",
+ "quoted_words": "(2) Euroopa Parlamendi ja nõukogu määruses (EL) nr 1151/2012 põllumajandustoodete ja toidu kvaliteedikavade kohta (ELT L 343, 14.12.2012, lk 1–29) sätestatud siseriiklikke toiminguid ning Euroopa Liidu tasandil kaitstavate alkohoolsete jookide geograafiliste tähiste ja päritolunimetuste osas ettenäh",
+ "reason": "cites määruses (EL) nr 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://www.riigiteataja.ee/akt/127092023011",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr2th91",
+ "proof_ids": []
+}

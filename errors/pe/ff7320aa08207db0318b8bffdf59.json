@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff7320aa08207db0318b8bffdf59",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1980/23233-ley-del-presupuesto-general-de-la-republica-para-1981",
+ "act_title": "Ley N° 23233, Ley del Presupuesto General de la República para 1981",
+ "provision": "leyes/1980/23233-ley-del-presupuesto-general-de-la-republica-para-1981#art:140",
+ "quoted_words": "El Ministerio de Econcrmía, Finanzas y Comercio, dictará en el plazo de treinta (20) días las medidas complementarias pasa la mejor aplicación de de ésta disposición y para la fiscalización de las declaraciones que queden pendientes, s fin de ponerla al díz hasta el año 1979,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23233.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01py8cb67",
+ "proof_ids": []
+}

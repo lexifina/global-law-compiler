@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58bbed344637a4e135058de0b181",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:195",
+ "quoted_words": "Quiconque, pour se faire inscrire sur une liste d'électeurs, aura sciemment fait de fausses déclarations ou produit des actes qu'il savait être simulés, sera puni d'une amende de 26 à 200 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnec4",
+ "proof_ids": []
+}

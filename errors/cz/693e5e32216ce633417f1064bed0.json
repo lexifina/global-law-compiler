@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "693e5e32216ce633417f1064bed0",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihocesky/obec-kalenice/2024/2",
+ "act_title": "Obecně závazná vyhláška obce o stanovení obecního systému odpadového hospodářství",
+ "provision": "local/jihocesky/obec-kalenice/2024/2#art:5",
+ "quoted_words": "1) Svoz objemného odpadu je zajišťován jedenkrát ročně jeho odebíráním na předem vyhlášených přechodných stanovištích přímo do zvláštních sběrných nádob k tomuto účelu určených. Informace o svozu jsou zveřejňovány zveřejňovány na úřední desce obecního úřadu.",
+ "reason": "'zveřejňovány zveřejňovány': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP4HXRCX53KV73W",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e321v86",
+ "proof_ids": []
+}

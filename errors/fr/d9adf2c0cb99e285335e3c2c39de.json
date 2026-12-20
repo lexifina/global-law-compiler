@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d9adf2c0cb99e285335e3c2c39de",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/04/arrete-2011-04-11-866003",
+ "act_title": "Arrêté du 11 avril 2011 fixant les modalités d'élection des représentants des départements au conseil d'administration du Centre national de la fonction publique territoriale",
+ "provision": "2011/04/arrete-2011-04-11-866003#art:7",
+ "quoted_words": "Ils doivent parvenir au ministère de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration (direction générale des collectivités locales), le lundi 6 septembre 2011 à 17 heures au plus tard.",
+ "reason": "'lundi 6 septembre 2011': 2011-09-06 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00msry0d8",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f7075a4b2697f113",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

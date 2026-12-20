@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4be5a445a178e1f69bc2530ebde4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-04-16-140197",
+ "act_title": "Arrêté du 16 avril 2010 relatif aux aides accordées au titre des investissements dans les industries agroalimentaires dans le cadre du programme de développement rural hexagonal",
+ "provision": "textes/arrete/2010/arrete-2010-04-16-140197#art:7",
+ "quoted_words": "― des articles 9 et 10 du règlement (CE) n° 1182/2007 établissant des règles spécifiques pour le secteur des fruits et légumes ;",
+ "reason": "cites règlement (CE) n° 1182/2007, which is repealed since 2008-06-30 (replaced by CELEX 32008R0361)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpe77d6",
+ "proof_ids": []
+}

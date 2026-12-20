@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab13a802a865c17cdceda2c935c0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1088",
+ "act_title": "Norme sul trattamento economico e normativo per i lavoratori addetti alle imprese degli alimenti zootecnici.",
+ "provision": "normativa/dpr/1960/1088#c:cnl/addetti-industria-alimenti-zootecnici-parte:iv/art:6",
+ "quoted_words": "all'atto della risoluzione del rapporto di lavoro, mettera' a disposizione del lavoratore il quale ne rilascera' ricevuta, il libretto di lavoro, il (certificato di cui al precedente art. 6, le tessere di assicurazione sociale e ogni altro documento di pertinenza dell'interessato.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbra40e",
+ "proof_ids": []
+}

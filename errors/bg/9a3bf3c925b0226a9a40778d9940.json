@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a3bf3c925b0226a9a40778d9940",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "zakon/2016/dv062-42215",
+ "act_title": "Закон за изменение и допълнение на Закона за съдебната власт",
+ "provision": "zakon/2016/dv062-42215#par:199",
+ "quoted_words": "В чл. 391 се правят следните следните изменения и допълнения:",
+ "reason": "'следните следните': the word is printed twice",
+ "official_url": "https://www.parliament.bg/bg/laws/ID/42215",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "bg",
+ "provision_key": "p:005j8jr87",
+ "proof_ids": []
+}

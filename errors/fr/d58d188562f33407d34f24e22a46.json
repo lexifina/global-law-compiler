@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d58d188562f33407d34f24e22a46",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-du-travail",
+ "act_title": "Code du travail",
+ "provision": "codes/code-du-travail#art:r4311-5",
+ "quoted_words": "b) Véhicules à moteur et leurs remorques visés par les dispositions de transposition de la directive 70/156/CEE du Conseil du 6 février 1970 concernant le rapprochement des législations des Etats membres relatives à la réception des véhicules à moteur et de leurs remorques, à l'exclusion des machine",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n0x8z2a",
+ "proof_ids": []
+}

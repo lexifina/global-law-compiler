@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e4b6accd124d52b74a31641e024",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-07-28-054192",
+ "act_title": "Arrêté du 28 juillet 2006 relatif à l'utilisation de systèmes de protection frontale sur les véhicules à moteur.",
+ "provision": "textes/arrete/2006/arrete-2006-07-28-054192#art:1",
+ "quoted_words": "-dessus et/ou au-dessous du pare-chocs monté d'origine, en cas de collision avec un objet, dont les caractéristiques sont définies à l'annexe I de la directive 2005/66/CE susvisée.\n\nCes systèmes de protection frontale peuvent être montés d'origine sur les véhicules neufs ou commercialisés en tant qu",
+ "reason": "cites directive 2005/66/CE, which is repealed since 2009-11-24 (replaced by CELEX 32009R0078)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7s060e",
+ "proof_ids": []
+}

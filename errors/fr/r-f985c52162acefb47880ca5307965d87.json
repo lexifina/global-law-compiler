@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f985c52162acefb47880ca5307965d87",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/10080_PLU_20260212",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chaource",
+ "provision": "acts/reglement/2026/10080_PLU_20260212#doc:2/title:ii~17",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_10080/49550b713275b622640b2ed15042dda6/10080_reglement_20260212.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v3vfbc",
+ "proof_ids": []
+}

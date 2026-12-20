@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a4f0034026a913cc525a5dee91c1",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/01/11/n1",
+ "act_title": "",
+ "provision": "loi/2008/01/11/n1#art:3",
+ "quoted_words": "(4) Les états financiers font l’objet d’un audit conformément aux articles 51 et 51 bis de la quatrième directive 78/660/CEE du Conseil du 25 juillet 1978 concernant les comptes annuels de certaines formes de sociétés telle que modifiée et, si l’émetteur doit établir des comptes consolidés, conformé",
+ "reason": "cites directive 78/660/CEE, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1ktkc0",
+ "proof_ids": []
+}

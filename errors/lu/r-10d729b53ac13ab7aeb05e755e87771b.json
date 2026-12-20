@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:10d729b53ac13ab7aeb05e755e87771b",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/ar/1895/1895-08-05-n1",
+ "act_title": "Arrêté royal belge du 5 août 1895, concernant la perception de l'accise sur la fabrication de la margarine.",
+ "provision": "acts/ar/1895/1895-08-05-n1#art:300",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/ar/1895/08/05/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpw0083",
+ "proof_ids": []
+}

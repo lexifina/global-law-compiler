@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9641ddaf35c3f61fe2cae54da8b4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l332-1",
+ "quoted_words": "u livre VII du présent code. Ces droits et obligations sont appréciés lorsque les terres sont entretenues dans les conditions visées à l'article 5 du règlement (CE) n° 1782 / 2003 du Conseil, du 29 septembre 2003, précité, comme si ces terres restaient affectées aux dernières productions agricoles p",
+ "reason": "cites règlement (CE) n° 1782 / 2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7dcx48",
+ "proof_ids": []
+}

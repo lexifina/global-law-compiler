@@ -1,0 +1,3 @@
+-- proof-id: pf-341745a80587
+import CzModel
+theorem chunk_true_5 : allIn true 500 100 = true := by decide +kernel

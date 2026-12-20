@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1cdedcb65bf674e62087a437ecf",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/aktg",
+ "act_title": "Aktiengesetz",
+ "provision": "bund/gesetze/aktg#par:111a",
+ "quoted_words": "1. Geschäfte mit Tochterunternehmen im Sinne der internationalen Rechnungslegungsstandards, die durch die Verordnung (EG) Nr. 1126/2008 übernommen wurden, die unmittelbar oder mittelbar in 100-prozentigem Anteilsbesitz der Gesellschaft stehen oder an denen keine andere der Gesellschaft nahestehende",
+ "reason": "cites Verordnung (EG) Nr. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f7kyc09",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0c712c08d22f6ee9573b3fb294d",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acuerdos/2019/263-reglamento-disciplinario-aplicable-al-personal-de",
+ "act_title": "Reglamento Disciplinario Aplicable al personal de la Secretaría de Estado en el Despacho de Seguridad y Miembros de la Policía Nacional de Honduras",
+ "provision": "acuerdos/2019/263-reglamento-disciplinario-aplicable-al-personal-de#art:48",
+ "quoted_words": "2. Suspensión del permiso de salida hasta por quince (15) días, o la suspensión del salario hasta por quince (15) días, para para faltas graves; y, 3. Cancelación por despido, sin responsabilidad para el Estado, en caso de faltas muy graves.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.tsc.gob.hn/web/leyes/Acuerdo-0263-2019.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00revkg51",
+ "proof_ids": []
+}

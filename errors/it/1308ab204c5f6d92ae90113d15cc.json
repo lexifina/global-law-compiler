@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1308ab204c5f6d92ae90113d15cc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2012/29",
+ "act_title": "Revisione dei confini Riserva naturale guidata 'Borsacchio': Modifica all'articolo 69 della L.R. 8 febbraio 2005, n. 6.",
+ "provision": "acts/legge-regionale/2012/29#art:1",
+ "quoted_words": "13. Il programma pluriennale di attuazione ed il regolamento dovranno essere inviati alla giunta regionale - Direzione (Territorio, che a sua volta lo invia al consiglio regionale per la successiva approvazione.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2012/10/13/012R0582/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq01gc0",
+ "proof_ids": []
+}

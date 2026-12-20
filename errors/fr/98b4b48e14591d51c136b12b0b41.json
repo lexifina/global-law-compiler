@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "98b4b48e14591d51c136b12b0b41",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-11-28-309219",
+ "act_title": "Arrêté du 28 novembre 2013 portant adoption du plan d'urgence gaz pris en application du règlement (UE) n° 994/2010 du Parlement européen et du Conseil du 20 octobre 2010 concernant des mesures visant à garantir la sécurité de l'approvisionnement en gaz naturel et abrogeant la directive 2004/67/CE du Conseil",
+ "provision": "textes/arrete/2013/arrete-2013-11-28-309219#art:1",
+ "quoted_words": "Les dispositions du présent arrêté et du plan d'urgence élaboré dans le cadre de la mise en œuvre du règlement (UE) n° 994/2010 sur la sécurité d'approvisionnement qui lui est annexé ont pour objet la prévention et la gestion d'une crise dans l'approvisionnement en gaz naturel du pays, ou d'un Etat",
+ "reason": "cites règlement (UE) n° 994/2010, which is repealed since 2017-10-31 (replaced by CELEX 32017R1938)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mer019f",
+ "proof_ids": []
+}

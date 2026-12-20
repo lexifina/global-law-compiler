@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7cb04a05fa09adb81e205e754288",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:2",
+ "quoted_words": "a) der in Artikel 2 Absatz 1 der Richtlinie 2003/41/EG aufgeführten zugelassenen Stellen, die für die Verwaltung solcher Einrichtungen verantwortlich und in ihrem Namen tätig sind, oder",
+ "reason": "cites Richtlinie 2003/41/EG, which is repealed since 2019-01-12 (replaced by CELEX 32016L2341)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6mp840",
+ "proof_ids": []
+}

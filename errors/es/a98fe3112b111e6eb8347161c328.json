@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a98fe3112b111e6eb8347161c328",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2020/BOE-A-2020-7438",
+ "act_title": "Real Decreto 646/2020, de 7 de julio, por el que se regula la eliminación de residuos mediante depósito en vertedero.",
+ "provision": "estatal/real-decreto/2020/BOE-A-2020-7438#disp-transitoria",
+ "quoted_words": "los vertederos que estén en funcionamiento a la entrada en vigor de este real decreto, incluidos los vertederos existentes autorizados de acuerdo con el el artículo 15 del Real Decreto 1481/2001, de 27 de diciembre, por el que se regula la eliminación de residuos mediante depósito en vertedero, y en",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-7438",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hv9j839",
+ "proof_ids": []
+}

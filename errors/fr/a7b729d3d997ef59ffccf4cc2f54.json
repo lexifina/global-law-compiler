@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a7b729d3d997ef59ffccf4cc2f54",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/11/arrete-2020-10-29-515889",
+ "act_title": "Arrêté du 29 octobre 2020 portant homologation des prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer",
+ "provision": "2020/11/arrete-2020-10-29-515889#art:1",
+ "quoted_words": "prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer, annexée au présent arrêté, entre en vigueur le dimanche 1er décembre 2020. La liste des prix est consultable sur le site internet de la direction générale des douanes et droits indirectes dans la r",
+ "reason": "'dimanche 1er décembre 2020': 2020-12-01 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8ar1b0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ac0b5c592ed82bd3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

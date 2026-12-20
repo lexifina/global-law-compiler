@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a63d05e6dcffd1c0c2192683a634",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "uredba/2026/391343",
+ "act_title": "Uredba o uspostavljanju smjernica za rad elektroprenosnog sistema",
+ "provision": "uredba/2026/391343#art:154",
+ "quoted_words": "(7) Radi obezbjeđivanja operativne sigurnosti, OPS priključenja pružaoca rezervi ima pravo da isključi grupe za pružanje FRR-a iz pružanja FRR-a na osnovu tehničkih argumenata poput geografskog razmještaja proizvodnih modula ili objekata potrošača koji čine grupu za pružanje FRR-a.",
+ "reason": "two subdivisions of one list are designated (7)",
+ "official_url": "https://www.sluzbenilist.me/propisi/391343",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01jrpj455",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_900af287d67435e7",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

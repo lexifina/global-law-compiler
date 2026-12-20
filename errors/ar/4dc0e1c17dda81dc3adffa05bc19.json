@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4dc0e1c17dda81dc3adffa05bc19",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r66237",
+ "act_title": "Resolución 1663 -E ENACOM/17",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r66237#text",
+ "quoted_words": "correspondiente Orden de Pago hasta la suma total de de PESOS TREINTA MIL ($ 30.000,00), a favor del",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res1663.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00276ma61",
+ "proof_ids": []
+}

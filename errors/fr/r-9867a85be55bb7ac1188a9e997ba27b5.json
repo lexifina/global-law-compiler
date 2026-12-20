@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9867a85be55bb7ac1188a9e997ba27b5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/62457_PLU_20260320",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Houdain",
+ "provision": "acts/reglement/2026/62457_PLU_20260320#art:1au~13",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62457/bd294a87aade3692c813fc240bdbc1d4/62457_reglement_20260320.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy0z33e",
+ "proof_ids": []
+}

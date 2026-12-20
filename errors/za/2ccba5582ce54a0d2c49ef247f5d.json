@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ccba5582ce54a0d2c49ef247f5d",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "Which clock runs after the election?",
+ "provision": "Section 108(3)",
+ "quoted_words": "English: within the period referred to in section 190 | siSwati: ngalesikhatsi lesibekwe esigabeni 109",
+ "reason": "Section 190(1)(c) requires national legislation to set the period. Section 109 deals with dissolution and belongs in the previous paragraph, where both texts use it.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-swa.pdf p.71; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.60",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/ss",
+ "provision_key": "",
+ "proof_ids": []
+}

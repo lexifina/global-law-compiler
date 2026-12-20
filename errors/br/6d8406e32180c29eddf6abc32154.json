@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d8406e32180c29eddf6abc32154",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2019/1841",
+ "act_title": "LEI 1841/2019",
+ "provision": "acts/lei/2019/1841#art:22",
+ "quoted_words": "benefício, acompanhado de plano de aplicação, atender as normas estabelecidas para habilitação à obtenção do recurso e prestar contas no prazo de até 30 (sessenta) dias, contados do recebimento do recurso, na forma estabelecida pelas normas de controle interno.",
+ "reason": "'30 (sessenta)': the words say 60, the figures 30",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/82f0b240-4de9-4fc5-abf5-24098cddd5b4/resource/cc7c98f8-aeef-478c-b2e9-33647ba48635/download/cigadados_publicacoes_2019_12_10.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0087tkbf0",
+ "proof_ids": []
+}

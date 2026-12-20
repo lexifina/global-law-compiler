@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9504387830fa53ecaf5e1fee792",
+ "country": "ua",
+ "kind": "Repeated word",
+ "act": "zakony/1989/8473-xi-zatverdzhennia-ukaziv-prezydii-verkhovnoi-rady",
+ "act_title": "Про затвердження указів Президії Верховної Ради Української РСР про внесення змін і доповнень до до деяких законодавчих актів Української РСР",
+ "provision": "zakony/1989/8473-xi-zatverdzhennia-ukaziv-prezydii-verkhovnoi-rady#text",
+ "quoted_words": "про внесення змін і доповнень до до деяких законодавчих актів Укр",
+ "reason": "The word “to” appears twice.",
+ "official_url": "https://zakon.rada.gov.ua/laws/show/8473-11",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "uk",
+ "provision_key": "p:024ekntec",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "34c56f66348c2c1ce10743328343",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2016/354",
+ "act_title": "Algemeen besluit erkenning EU-beroepskwalificaties",
+ "provision": "amvb/2016/354#art:13",
+ "quoted_words": "4°. richtlijn nr. 2009/50/EG van Raad van de Europese Unie van 25 mei 2009 betreffende de voorwaarden voor toegang en verblijf van onderdanen van derde landen met het oog op een hooggekwalificeerde baan (PbEU L 155);",
+ "reason": "cites richtlijn nr. 2009/50/EG, which is repealed since 2023-11-18 (replaced by CELEX 32021L1883)",
+ "official_url": "https://wetten.overheid.nl/BWBR0038602",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw5vd28",
+ "proof_ids": []
+}

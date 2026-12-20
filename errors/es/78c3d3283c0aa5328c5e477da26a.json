@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78c3d3283c0aa5328c5e477da26a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2020/BOE-A-2020-9272",
+ "act_title": "Real Decreto 736/2020, de 4 de agosto, por el que se regula la contabilización de consumos individuales en instalaciones térmicas de edificios.",
+ "provision": "estatal/real-decreto/2020/BOE-A-2020-9272#art:4",
+ "quoted_words": "es reales de la instalación de los sistemas de contabilización individual y obras anejas necesarios para cumplir con la obligación establecida por la Directiva 2012/27/UE, así como el coste correspondiente a la lectura, gestión y liquidación de los consumos.\n\nb) Deberá concluir, positiva o negativam",
+ "reason": "cites Directiva 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-9272",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvak087",
+ "proof_ids": []
+}

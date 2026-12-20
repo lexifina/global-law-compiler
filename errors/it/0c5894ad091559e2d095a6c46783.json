@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c5894ad091559e2d095a6c46783",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1995/3",
+ "act_title": "Procedure per l'attuazione del Programma Operativo 1994-1999",
+ "provision": "acts/legge-regionale/1995/3#art:6",
+ "quoted_words": "6. Per le attivita di valutazione ex-ante, in itinere ed ex-post, cosÿi' come previste dall'art. 26 del regolamento) comunitario n. 2082/1993, dal POP 1994/1999 \"Sottoprogramma AttuazioneÿV\" e dagli altri programmi comunitari, il responsabile di programma si avvale di una struttura tecnica, organism",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1995/09/09/095R0546/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqk7q42",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ca299833ec13a9a67e16f95e1f1",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/1962/1740",
+ "act_title": "LEI Nº 1.740",
+ "provision": "acts/lei/1962/1740#art:75",
+ "quoted_words": "Parágrafo único - Achando-se o acusado em lugar ignorado, incerto ou inacessível, a citação far-se-á por edital publicado no Diário Oficial, com prazo de trinta (3) dias.",
+ "reason": "'trinta (3)': the words say 30, the figures 3",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7140947",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0073kqk54",
+ "proof_ids": []
+}

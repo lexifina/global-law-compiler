@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "124c60a80bcf1ce7c8b4257a37e0",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1962/127-survey",
+ "act_title": "Survey Act, 1962 (Act 127)",
+ "provision": "acts/1962/127-survey#sec:10",
+ "quoted_words": "(5) A licensed surveyor who wilfully renders a false certificate on a plan prepared under this Act and regulations made thereunder shall be liable on conviction to a fine not exceeding one hundred pounds or to imprisonment for a term not exceeding six months.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1962-06-20",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2083",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv3mp1a",
+ "proof_ids": []
+}

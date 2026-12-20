@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ff5b090ee8b2056aea1c475a578",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2023/381",
+ "act_title": "DECRETO Nº 381/2023 - DE 26 DE OUTUBRO DE 2023",
+ "provision": "acts/decreto/2023/381#par:2",
+ "quoted_words": "e) Estabelecimento de beneficiamento ovos e granja avícola: com produção máxima de 5.000 dúzias/mês de ovos de galinhas e 20 (vinte mil) dúzias por mês de ovos de codornas;",
+ "reason": "'20 (vinte mil)': the words say 20000, the figures 20",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/62ed31a6-54e1-4170-9be3-3e3af25ee6f0/resource/09ff7732-a449-42ec-9f31-45beda5614ff/download/cigadados_publicacoes_2023_10_26_1200_1559.zip",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008pp8gb3",
+ "proof_ids": []
+}

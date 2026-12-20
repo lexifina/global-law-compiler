@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:07b395631aa88172257462bb8be5aafd",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2012/decreto-de-alcaldia-004-2012-mds",
+ "act_title": "Disponen el embanderameinto general del distrito por su aniversario y el aniversario patrio",
+ "provision": "acts/decreto-de-alcaldia/2012/decreto-de-alcaldia-004-2012-mds#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/D1sC96xJaMF9mWXRnOb2Rq/*/807350-1.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pr3b935",
+ "proof_ids": []
+}

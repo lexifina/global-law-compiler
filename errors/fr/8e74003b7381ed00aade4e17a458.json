@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e74003b7381ed00aade4e17a458",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2023/arrete-2023-07-10-844300",
+ "act_title": "Arrêté du 10 juillet 2023 relatif aux règles techniques et de sécurité applicables sur les infrastructures destinées à un usage local de transport de voyageurs",
+ "provision": "textes/arrete/2023/arrete-2023-07-10-844300#art:19",
+ "quoted_words": "écurité) des constituants d'interopérabilité et sous-systèmes. Lorsque d'autres spécifications que celles visées dans le tableau A 3 de l'annexe A du règlement (UE) 2016/919 du 27 mai 2016 susvisé s'appliquent, il y a lieu de démontrer au minimum l'équivalence avec lesdites spécifications.\n\nLorsque",
+ "reason": "cites règlement (UE) 2016/919, which is repealed since 2023-09-27 (replaced by CELEX 32023R1695)",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxyhq45",
+ "proof_ids": []
+}

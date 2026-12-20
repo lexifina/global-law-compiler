@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3f1c474348f4e83e93c8beb6e26",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2025/arrete-2025-10-27-578103",
+ "act_title": "Arrêté du 27 octobre 2025 relatif aux chronotachygraphes",
+ "provision": "textes/arrete/2025/arrete-2025-10-27-578103#art:2",
+ "quoted_words": "- « annexe I B » : annexe I B du règlement (CEE) n° 3821/85 du Conseil du 20 décembre 1985 concernant l'appareil de contrôle dans le domaine des transports par route ;",
+ "reason": "cites règlement (CEE) n° 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mfrazf7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a398e944ab9ba55df114cf9f2994",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "An extra zero in the size of the Assembly",
+ "provision": "Section 46(1)",
+ "quoted_words": "English: no fewer than 350 and no more than 400 | isiXhosa: ngaphantsi kwama-350 kodwa bengekho ngaphezulu kwama-4000",
+ "reason": "The lower end is the same. Every size from 401 to 4000 passes only the isiXhosa ceiling. These are people in both texts, not different units.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-xho.pdf p.34; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.30",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/xh",
+ "provision_key": "",
+ "proof_ids": []
+}

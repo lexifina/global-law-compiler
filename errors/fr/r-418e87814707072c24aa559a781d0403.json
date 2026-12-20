@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:418e87814707072c24aa559a781d0403",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/76008_PLU_20241205",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ancourt",
+ "provision": "acts/reglement/2024/76008_PLU_20241205#title:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_76008/adb49e1152b43fe460ceb09a20695547/76008_reglement_20241205.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a64885a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8ec244e6cdb19babf9f1314a023",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2024/BOE-A-2024-3793",
+ "act_title": "Real Decreto 207/2024, de 27 de febrero, por el que se desarrolla la estructura orgánica básica del Ministerio del Interior.",
+ "provision": "estatal/real-decreto/2024/BOE-A-2024-3793#art:1-7",
+ "quoted_words": "f) La valoración y resolución de las solicitudes que se planteen en aplicación del Reglamento (UE) 604/2013 del Parlamento Europeo y del Consejo, de 26 de junio de 2013, por el que se establecen los criterios y mecanismos de determinación del Estado miembro responsable del examen de una solicitud de",
+ "reason": "cites Reglamento (UE) 604/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1351)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3793",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hwcc197",
+ "proof_ids": []
+}

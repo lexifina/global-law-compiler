@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb81c7220757899894508cc5e971",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/1986/019",
+ "act_title": "Legge regionale 11 giugno 1986, n. 19 - Disposizioni finanziarie per la redazione del bilancio di previsione della Regione Lazio per l'esercizio finanziario 1986 (1)",
+ "provision": "lr/1986/019#art:12",
+ "quoted_words": "L' autorizzazione del nuovo limite di impegno per la realizzazione di opere igienico- sanitarie di cui alla legge regionale n. 88 del 1980 (capitolo n. 10102 della tabella << B >> sara' utilizzata, in via prioritaria ed in deroga alle procedure previste dalla medesima legge n. 88 del 1980, per il co",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.consiglio.regione.lazio.it/?vw=leggiregionalidettaglio&id=8944&sv=vigente",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpc1x5c",
+ "proof_ids": []
+}

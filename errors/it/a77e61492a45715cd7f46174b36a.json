@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a77e61492a45715cd7f46174b36a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1988/24",
+ "act_title": "Stato giuridico e trattamento economico del personale regionale e degli enti pubblici dipendenti dalla regione Molise - Triennio 1985-1987.",
+ "provision": "acts/legge-regionale/1988/24#art:8",
+ "quoted_words": "dai fondi straordinari previsti dall'art. 14 del decreto del Presidente della Repubblica 1 febbraio 1986, n. 13 (0,80% del monte salari.;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1989/10/07/089R0236/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq62f47",
+ "proof_ids": []
+}

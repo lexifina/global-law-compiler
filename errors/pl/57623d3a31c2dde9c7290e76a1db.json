@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "57623d3a31c2dde9c7290e76a1db",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2017/4090",
+ "act_title": "Uchwała nr XXXIV/276/17 Rady Gminy Gródek z dnia 31 października 2017 r. w sprawie nadania statutu Sołectwu Zubry",
+ "provision": "acts/uchwala/2017/4090#par:19",
+ "quoted_words": "3) karta została podarta lub uszkodzona.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://edziennik.bialystok.uw.gov.pl/GetActPdf.ashx?year=2017&book=0&position=4090",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01rjxrrf0",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_00047441f6245477",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09c163f52cccefb7af7db7a1d9f1",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/ley/2025/scjn-180145",
+ "act_title": "LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE NAYARIT",
+ "provision": "acts/ley/2025/scjn-180145#art:2",
+ "quoted_words": "respectivas competencias expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, suficientes y eficaces para para (sic) dar cumplimiento a la Alerta de Violencia de Género contra las Mujeres y garantizar el derecho de las mujeres a una vida libre de viol",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=180145&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m4a5575",
+ "proof_ids": []
+}

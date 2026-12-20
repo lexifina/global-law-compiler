@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "49695a385f57527d8e78efbb3f5e",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/infogesstatg",
+ "act_title": "Gesetz über die Statistik zur Informationsgesellschaft",
+ "provision": "bund/gesetze/infogesstatg#par:2",
+ "quoted_words": "Die Erhebungen werden bei höchstens 20 000 Unternehmen und Einrichtungen zur Ausübung freiberuflicher Tätigkeit im Sinne des Artikels 4 der Verordnung (EG) Nr. 808/2004 durchgeführt. Die Erhebungseinheiten werden in einem mathematisch-statistischen Verfahren ausgewählt.",
+ "reason": "cites Verordnung (EG) Nr. 808/2004, which is repealed since 2020-12-31 (replaced by CELEX 32019R2152)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3tmg91",
+ "proof_ids": []
+}

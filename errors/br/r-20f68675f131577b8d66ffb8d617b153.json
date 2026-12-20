@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:20f68675f131577b8d66ffb8d617b153",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2008/31480",
+ "act_title": "DECRETO Nº 31.480, DE 11 DE MARÇO DE 2008.",
+ "provision": "acts/decreto/2008/31480#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=33671&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008b7nsd8",
+ "proof_ids": []
+}

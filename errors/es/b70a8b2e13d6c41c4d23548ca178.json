@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b70a8b2e13d6c41c4d23548ca178",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-11284",
+ "act_title": "Real Decreto 987/2008, de 13 de junio, por el que se establecen bases reguladoras para la concesión de las subvenciones destinadas a determinados proyectos de mejora de la gestión medioambiental de las explotaciones porcinas.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-11284#ar:6",
+ "quoted_words": "ciento de las inversiones subvencionables en las zonas desfavorecidas o en las zonas indicadas en el artículo 36, letra a) incisos i) ii) y iii) del Reglamento (CE) n.º 1698/2005, del Consejo de 20 de septiembre de 2005, relativo a la ayuda al desarrollo rural a través del Fondo Europeo Agrícola de",
+ "reason": "cites Reglamento (CE) n.º 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-11284",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr7zt3e",
+ "proof_ids": []
+}

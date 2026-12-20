@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c1d1aeee5b4dc36307f640578bc8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1997/02/arrete-1996-12-13-564460",
+ "act_title": "Arrêté du 13 décembre 1996 portant homologation de produits et appareils à usage préventif, diagnostique ou thérapeutique",
+ "provision": "1997/02/arrete-1996-12-13-564460#art:2",
+ "quoted_words": "- Tramscope 12 C, moniteur de pression artérielle, dossier 91/4681, no 2767-92-5, fin de validité : 29 février 1997 ;",
+ "reason": "'29 février 1997': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6rdq2b",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_0b42cb6e440a0f39",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

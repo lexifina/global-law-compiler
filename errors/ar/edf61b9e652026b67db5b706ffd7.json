@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "edf61b9e652026b67db5b706ffd7",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "acts/ordenanzas/2018/ordenanza-2018-36283",
+ "act_title": "Ordenanza 36283/2018",
+ "provision": "acts/ordenanzas/2018/ordenanza-2018-36283#art:3",
+ "quoted_words": "ser inferior a 30 (treinta) días ni superior a 120 (ciento) días.",
+ "reason": "'120 (ciento)': the words say 100, the figures 120",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/46824",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0020rs324",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cd60f3320a86bc968183933af3a4",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2019/4904-2019-fixant-les-dates-des-examens-nationaux-de-la",
+ "act_title": "Arrêté n° 4904/2019 du 19 mars 2019 fixant les dates des examens nationaux de la Formation Professionnelle Qualifiante, de courte durée de l’Enseignement Technique et Professionnel pour l’année 2019",
+ "provision": "arretes/2019/4904-2019-fixant-les-dates-des-examens-nationaux-de-la#art:2",
+ "quoted_words": "Lundi 17 Septembre 2019 à partir de 08 heures.",
+ "reason": "'Lundi 17 Septembre 2019': 2019-09-17 is not a Lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=4904/2019#id=46736",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jygy24a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_fe0b6f6b2fa1d0e2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a1cd33194be1f5f2df7412f2e858152d",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2009/786-2009-t0-r9",
+ "act_title": "Resolución ENARGAS N° 786/2009 - SE RESUELVE: APROBAR CONVOCATORIA A CONTRATACION DIRECTA N° 24/09 CUYO OBJETO ES LA COMPRA DE EQUIPOS DE AIRE ACONDICIONADO DE ACUERDO CON LAS ESPECIFICACIONES TECNICAS INCLUIDAS EN LOS TERMINOS DE REFERENCIA QUE INTEGRAN EL PLIEGO DE BASES Y CONDICIONES PARTICULARES QUE REGIRA EN ESTA CONTRATACION.",
+ "provision": "acts/resolucion/2009/786-2009-t0-r9#art:4",
+ "quoted_words": "de De",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=786&Ano=2009&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002ce1re6",
+ "proof_ids": []
+}

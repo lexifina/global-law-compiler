@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70dd2ae6b593ec459d5e9beff5ca",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1963/63-014-reglementant-la-chasse-et-la-protection-de-la",
+ "act_title": "Ordonnance n° 63-014 du 28 mars 1963",
+ "provision": "ordonnances/1963/63-014-reglementant-la-chasse-et-la-protection-de-la#art:34",
+ "quoted_words": "Une limite Sud de la transhumance sera fixée par décret pris en conseil des ministres) sur proposition du ministre de l’élevage et du ministre chargé des eaux, forêts et chasses.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-63-014-1963-03-28/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228v6817",
+ "proof_ids": []
+}

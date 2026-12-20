@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6401fe2f5b1fe00c0234c688f31c",
+ "country": "ml",
+ "kind": "Numbers and dates",
+ "act": "decrets/2007/2007-039-portant-convocation-du-college-electoral-et",
+ "act_title": "Décret n°07-039/P-RM du 31 janvier 2007 portant convocation du college electoral et ouverture et cloture de la campagne electorale a l’occasion de l’election des deputes a l’assemblee nationale",
+ "provision": "decrets/2007/2007-039-portant-convocation-du-college-electoral-et#art:2",
+ "quoted_words": "Elle est close le vendredi 29 juillet 2007 à minuit.",
+ "reason": "'vendredi 29 juillet 2007': 2007-07-29 is not a vendredi",
+ "official_url": "https://sgg-mali.ml/JO/2007/mali-jo-2007-02-sp.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01k588x4f",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5a98bea7cb9c3e37",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d1a6d2b0bfe70819954fa21468b8",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2026/45773",
+ "act_title": "Decreto Ejecutivo 45773",
+ "provision": "decretos-ejecutivos/2026/45773#art:16",
+ "quoted_words": "1.Departamento Diagnóstico Veterinario: Las funciones del Departamento de DiagnósticoVeterinario serán las las siguientes:",
+ "reason": "'las las': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=107080&param2=151133&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d5vwp2d",
+ "proof_ids": []
+}

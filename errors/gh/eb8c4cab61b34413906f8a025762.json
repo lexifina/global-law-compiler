@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "eb8c4cab61b34413906f8a025762",
+ "country": "gh",
+ "kind": "List numbering",
+ "act": "acts/2003/645-ghana-shipping",
+ "act_title": "Ghana Shipping Act, 2003 (Act 645)",
+ "provision": "acts/2003/645-ghana-shipping#sec:5",
+ "quoted_words": "(2) For the purposes of this section, \"beneficial interest\" has the meaning assigned to it by section 79 of this Act.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1855",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtz6gce",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_ab56dd6bf5cce183",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

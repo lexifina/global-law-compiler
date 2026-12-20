@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "308a48ef8df1cb1f6757615e76ce",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2014/sv042-31228",
+ "act_title": "Закон за изменување и дополнување на Законот за домување",
+ "provision": "zakon/2014/sv042-31228#art:9",
+ "quoted_words": "Во членот 15 од од Законот за изменување и дополнување на Законот за домување („Службен весник на Република Македонија“ број 55/13) зборовите: „членот 145 алинеја 3“ се заменуваат со зборовите: „членот 42 алинеја 3 од Законот за изменување и дополнување на Законот за домување („Службен весник на Реп",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=31228",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1swqe1",
+ "proof_ids": []
+}

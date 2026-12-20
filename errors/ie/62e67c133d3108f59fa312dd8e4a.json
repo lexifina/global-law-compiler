@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62e67c133d3108f59fa312dd8e4a",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2023/35-public-health-tobacco-products-and-nicotine-inhaling-products-act-2023",
+ "act_title": "Public Health (Tobacco Products and Nicotine Inhaling Products) Act 2023",
+ "provision": "acts/2023/35-public-health-tobacco-products-and-nicotine-inhaling-products-act-2023#sec:3",
+ "quoted_words": "(b) Article 1 of Directive 98/79/EC of the European Parliament and of the Council of 27 October 1998 on in vitro diagnostic medical devices, or",
+ "reason": "cites Directive 98/79/EC, which is repealed since 2022-05-25 (replaced by CELEX 32017R0746)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2023/act/35/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vwpp129",
+ "proof_ids": []
+}

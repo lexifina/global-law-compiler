@@ -1,0 +1,114 @@
+--- a/compiler/tests/glcv/baseline.py
++++ b/compiler/tests/glcv/baseline.py
+@@ -50,18 +50,108 @@
+     spec.loader.exec_module(mod)
+     return importlib.import_module(name + ".keys")
+
+
++def _taxast_view(base, m):
++    """Decode nested B1 lists only. No derived roots or replacement text."""
++    from pathlib import Path
++    d = Path(base)
++
++    def require_open(p):
++        if 'coe-ecthr' in p.parts or '..' in p.parts or not p.is_absolute():
++            raise ValueError('source outside scope')
++        for q in (*reversed(p.parents), p):
++            if q.is_symlink() or (q/'SEALED.md').exists():
++                raise ValueError('source folder not permitted')
++
++    require_open(d)
++
++    def checked(name, digest):
++        p = d / name
++        if p.is_symlink():
++            raise ValueError('linked list: ' + name)
++        data = p.read_bytes()
++        if sha(data) != digest:
++            raise ValueError('list digest: ' + name)
++        return data.decode('utf-8')
++
++    e, s = m['eligible'], m['sample']
++    eligible = checked('eligible.txt', e['sha256']).splitlines()
++    sample = checked('sample.txt', s['sha256']).splitlines()
++    if (len(eligible) != e['count'] or len(sample) != s['size'] or eligible != sorted(set(eligible))
++            or not sample or len(sample) != len(set(sample))):
++        raise ValueError('eligible or sample list')
++    files = m['files_sha256']
++    index = json.loads(checked('index.json', files['index.json']))['index']
++    stores = []
++    for item in index:
++        suffix = item['shard']
++        if not re.fullmatch('s[0-9]{2,}', suffix):
++            raise ValueError('shard name')
++        name = 'sample/' + suffix
++        if name in stores:
++            raise ValueError('duplicate or linked shard')
++        for part in ('tables', 'blobs'):
++            require_open(d/name/part)
++        if (d/name/'manifest.json').is_symlink():
++            raise ValueError('linked shard manifest')
++        for part in ('tables', 'blobs'):
++            folder = d/name/part
++            if folder.exists() and any(x.is_symlink() or not x.is_file() for x in folder.iterdir()):
++                raise ValueError('shard entry not a regular file')
++        stores.append(name)
++    if not stores or len(stores) != s['shards']:
++        raise ValueError('shard count')
++    rows = [json.loads(x) for x in checked('sources.jsonl', files['sources.jsonl']).splitlines()]
++    if sorted(r['id'] for r in rows) != sorted(sample) or set(r['shard'] for r in rows) != set(stores):
++        raise ValueError('source list differs from draw or shards')
++    mapping = m['source_map']
++    root = Path(mapping['to'])
++    archive = Path('/data/lint/work/glc/p7/upstream')
++    if not (root.is_relative_to(archive) or root.is_relative_to(d)):
++        raise ValueError('source outside the snapshot area')
++    require_open(root)
++    if not root.is_absolute() or not mapping['from'].endswith('/'):
++        raise ValueError('source prefix')
++    for r in rows:
++        k = r['id']
++        if (not re.fullmatch(r'[a-z]{2}(?:-[a-z]{2})?/[^/]+\.json', k) or r['path'] != mapping['from'] + k
++                or '\x00' in k):
++            raise ValueError('source path mismatch')
++        require_open((root/k).parent)
++        if (root/k).is_symlink():
++            raise ValueError('linked source file')
++        r['path'] = str(root/k)
++    return dict(m, eligible=eligible, sample=sample, seed=s['seed'], store=stores), rows
++
++
+ def read_inputs(path):
+     base = os.path.dirname(os.path.abspath(path))
+     with open(path, encoding="utf-8") as f:
+         man = json.load(f)
++    nested = man.get('branch') == 'glc-p7-tax' and isinstance(man.get('sample'), dict)
++    if nested:
++        man, smap = _taxast_view(base, man)
+     miss = [k for k in FIELDS if k not in man]
+     if miss:
+         raise ValueError("bundle.json lacks: " + ", ".join(miss))
+-    with open(os.path.join(base, man["source_map"]), encoding="utf-8") as f:
+-        smap = [json.loads(l) for l in f if l.strip()]
+-    return base, man, smap, {s: Bundle.load(os.path.join(base, s)) for s in man["store"]}
++    if not nested:
++        with open(os.path.join(base, man["source_map"]), encoding="utf-8") as f:
++            smap = [json.loads(l) for l in f if l.strip()]
++    stores = {s: Bundle.load(os.path.join(base, s)) for s in man["store"]}
++    if nested:
++        by_tree = {}
++        for shard, b in stores.items():
++            for t in b.rows('tree'):
++                if t['tree_id'] in by_tree:
++                    raise ValueError('duplicate source tree')
++                by_tree[t['tree_id']] = (shard, t['file'], t['sha256'])
++        for r in smap:
++            if by_tree.pop(r['tree_id'], None) != (r['shard'], r['id'], r['source_sha256']):
++                raise ValueError('source and stored tree disagree')
++        if by_tree:
++            raise ValueError('extra source trees')
++    return base, man, smap, stores
+
+
+ def bundle_row(man, smap, stores, repo):
+     t = []

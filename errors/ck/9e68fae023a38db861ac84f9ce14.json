@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e68fae023a38db861ac84f9ce14",
+ "country": "ck",
+ "kind": "Punctuation",
+ "act": "acts/life-insurance-act-1970-71",
+ "act_title": "LIFE INSURANCE ACT 1970-71",
+ "provision": "acts/life-insurance-act-1970-71#sec:49",
+ "quoted_words": "(a) that he or she is entitled to the benefit of the rights conferred by the policy (whether under the will of the deceased policyholder or on the intestacy of the deceased policyholder; or",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00bjrm606",
+ "proof_ids": []
+}

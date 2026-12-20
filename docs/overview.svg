@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="458" viewBox="0 0 960 458" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Global law compiler: legislation and courts by level, how the law is compiled, and the size of the law held</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="457" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- 1. Legislation and courts -->
+  <g font-size="12.5" fill="#1f2328">
+    <text x="24" y="36" font-size="13" font-weight="600">Legislation</text>
+    <rect x="24" y="46" width="450" height="30" rx="6" fill="#eef4fb" stroke="#c8d9ee"/>
+    <text x="38" y="65.5"><tspan font-weight="600">International and supranational</tspan><tspan dx="10" fill="#57606a">treaties, EU law</tspan></text>
+    <rect x="24" y="82" width="450" height="30" rx="6" fill="#eef4fb" stroke="#c8d9ee"/>
+    <text x="38" y="101.5"><tspan font-weight="600">National</tspan><tspan dx="10" fill="#57606a">constitution · acts · secondary legislation</tspan></text>
+    <rect x="24" y="118" width="450" height="30" rx="6" fill="#eef4fb" stroke="#c8d9ee"/>
+    <text x="38" y="137.5"><tspan font-weight="600">Subnational</tspan><tspan dx="10" fill="#57606a">states, provinces, regions</tspan></text>
+    <rect x="24" y="154" width="450" height="30" rx="6" fill="#eef4fb" stroke="#c8d9ee"/>
+    <text x="38" y="173.5"><tspan font-weight="600">Local</tspan><tspan dx="10" fill="#57606a">municipal and county law</tspan></text>
+
+    <text x="486" y="36" font-size="13" font-weight="600">Courts</text>
+    <rect x="486" y="46" width="450" height="30" rx="6" fill="#f6f1fb" stroke="#ddd0ee"/>
+    <text x="500" y="65.5"><tspan font-weight="600">International and supranational</tspan><tspan dx="10" fill="#57606a">world, regional, EU courts</tspan></text>
+    <rect x="486" y="82" width="450" height="30" rx="6" fill="#f6f1fb" stroke="#ddd0ee"/>
+    <text x="500" y="101.5"><tspan font-weight="600">Constitutional and supreme</tspan><tspan dx="10" fill="#57606a">the highest courts</tspan></text>
+    <rect x="486" y="118" width="450" height="30" rx="6" fill="#f6f1fb" stroke="#ddd0ee"/>
+    <text x="500" y="137.5"><tspan font-weight="600">Appellate</tspan><tspan dx="10" fill="#57606a">courts of appeal</tspan></text>
+    <rect x="486" y="154" width="450" height="30" rx="6" fill="#f6f1fb" stroke="#ddd0ee"/>
+    <text x="500" y="173.5"><tspan font-weight="600">First instance</tspan><tspan dx="10" fill="#57606a">trial courts and tribunals</tspan></text>
+  </g>
+
+  <!-- 2. The compiler -->
+  <text x="24" y="222" font-size="11" font-weight="600" letter-spacing="1.2" fill="#57606a">THE COMPILER</text>
+  <g font-size="12" fill="#1f2328">
+    <rect x="24" y="234" width="164" height="124" rx="8" fill="#ffffff" stroke="#8c959f"/>
+    <text x="38" y="258" font-size="13" font-weight="600">Statute</text>
+    <text x="38" y="280" fill="#57606a">Source law in git,</text>
+    <text x="38" y="296" fill="#57606a">one repository per</text>
+    <text x="38" y="312" fill="#57606a">jurisdiction, each</text>
+    <text x="38" y="328" fill="#57606a">change dated</text>
+
+    <rect x="211" y="234" width="164" height="124" rx="8" fill="#eef4fb" stroke="#0969da" stroke-width="1.5"/>
+    <text x="225" y="258" font-size="13" font-weight="600">Syntax tree</text>
+    <text x="225" y="280" fill="#57606a">One canonical schema,</text>
+    <text x="225" y="296" fill="#57606a">a front end per</text>
+    <text x="225" y="312" fill="#57606a">jurisdiction</text>
+
+    <rect x="398" y="234" width="164" height="124" rx="8" fill="#ffffff" stroke="#8c959f"/>
+    <text x="412" y="258" font-size="13" font-weight="600">Checks</text>
+    <text x="412" y="280" fill="#57606a">Diagnostics on every</text>
+    <text x="412" y="296" fill="#57606a">provision, each with</text>
+    <text x="412" y="312" fill="#57606a">its exact location</text>
+
+    <rect x="585" y="234" width="164" height="58" rx="8" fill="#ffffff" stroke="#8c959f"/>
+    <text x="599" y="257" font-size="13" font-weight="600">Z3</text>
+    <text x="599" y="277" fill="#57606a">Solver: clashes, gaps</text>
+    <rect x="585" y="300" width="164" height="58" rx="8" fill="#ffffff" stroke="#8c959f"/>
+    <text x="599" y="323" font-size="13" font-weight="600">Lean</text>
+    <text x="599" y="343" fill="#57606a">Proofs about provisions</text>
+
+    <rect x="772" y="234" width="164" height="124" rx="8" fill="#ffffff" stroke="#8c959f"/>
+    <text x="786" y="258" font-size="13" font-weight="600">Findings</text>
+    <text x="786" y="280" fill="#57606a">Written back to the</text>
+    <text x="786" y="296" fill="#57606a">source repositories</text>
+    <text x="786" y="312" fill="#57606a">and an errors</text>
+    <text x="786" y="328" fill="#57606a">database</text>
+  </g>
+  <g stroke="#57606a" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+    <line x1="189" y1="296" x2="209" y2="296"/>
+    <line x1="376" y1="296" x2="396" y2="296"/>
+    <line x1="563" y1="263" x2="583" y2="263"/>
+    <line x1="563" y1="329" x2="583" y2="329"/>
+    <line x1="750" y1="263" x2="770" y2="286"/>
+    <line x1="750" y1="329" x2="770" y2="306"/>
+  </g>
+
+  <!-- 3. Key values -->
+  <line x1="24" y1="382" x2="936" y2="382" stroke="#d0d7de"/>
+  <g fill="#1f2328">
+    <text x="24" y="420" font-size="26" font-weight="600">200+</text>
+    <text x="24" y="442" font-size="12" fill="#57606a">countries and territories</text>
+    <text x="258" y="420" font-size="26" font-weight="600">68 million</text>
+    <text x="258" y="442" font-size="12" fill="#57606a">provisions indexed</text>
+    <text x="492" y="420" font-size="26" font-weight="600">5.7 million</text>
+    <text x="492" y="442" font-size="12" fill="#57606a">court decisions</text>
+    <text x="726" y="420" font-size="26" font-weight="600">14</text>
+    <text x="726" y="442" font-size="12" fill="#57606a">categories of error found</text>
+  </g>
+</svg>

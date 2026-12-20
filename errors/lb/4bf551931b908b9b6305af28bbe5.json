@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4bf551931b908b9b6305af28bbe5",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2010/09/5066",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة التربية والتعليم العالي - المديرية العامة للتربية لعام 2010 على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2010/09/5066#art:1",
+ "quoted_words": "نفقات مختلفة الفقرة 1 - احكام قضائية ومصالحات النبذة 1 - احكام قضائية ومصالحات عقد مصالحة مع دير سيدة بزمار للارمن الكاثوليك بوكالة الاب باتريك مراد (رأي هيئة التشريع والاستشارات رقم 811/2009 تاريخ 2/11/2009 . /185,759,000/ل.ل فقط مائة وخمسة وثمانون مليونا وسبعماية وتسعة وخمسون الف ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=226825&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h3fn232",
+ "proof_ids": []
+}

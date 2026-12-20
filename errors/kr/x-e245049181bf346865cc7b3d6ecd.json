@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:e245049181bf346865cc7b3d6ecd",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/2007/해외긴급구호에 관한 법률 시행령",
+ "act_title": "",
+ "provision": "대통령령/2007/해외긴급구호에 관한 법률 시행령#art:8",
+ "quoted_words": "법 제11조제1항제8호에서 “그 밖에 대통령령이 정하는 단체 또는 사람”",
+ "reason": "Act 11(1) item 8 concerns individual volunteers for overseas relief. Only Act 11(1) item 9 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=281463&efYd=20260102&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

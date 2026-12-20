@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9052a4ff807223841250e90b1ea5",
+ "country": "tz",
+ "kind": "Contradictions",
+ "act": "tz/revised-laws/cap-258-political-parties",
+ "act_title": "s6B(c) lists as a cumulative condition that 'that person is undischarged bankrupt having been declared by the court of compet",
+ "provision": "revised-laws/cap-258-political-parties#sec:6b",
+ "quoted_words": "A person shall qualify to apply for registration of a political party if-\n(a) that person is a citizen of the United Republic by birth and both parents of that person are citizens of the United Republic;\n(b) that person is a person of sound mind;\n(c) that person is undischarged bankrupt having been declared by the court of competent jurisdiction;\n(d) that person has attained or is above the age of eighteen years;\n(e) that person can read and write in Kiswahili or English; and\n(f) that person is a person who, within five years prior to the date of submission of application has not been convicted or sentenced for commission of an offence of dishonesty, economic crime, corruption, tax evasion or offences relating to gender based violence.",
+ "reason": "s6B(c) lists as a cumulative condition that 'that person is undischarged bankrupt having been declared by the court of competent jurisdiction'. A person never declared bankrupt therefore fails the printed list, while (f) in the same list is drafted as a bar ('has not been convicted'). The identical enacting text and the absence of any correcting amendment or ruling in the material show this is a drafting fault in the law itself, not a copy artefact.",
+ "official_url": "https://oagmis.oag.go.tz/portal/acts/revised/51/download",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0244szf91",
+ "proof_ids": [
+  "pf-280b348c51a6",
+  "pf-7068575aaa51"
+ ]
+}

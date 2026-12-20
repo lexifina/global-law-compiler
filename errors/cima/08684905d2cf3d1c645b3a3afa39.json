@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08684905d2cf3d1c645b3a3afa39",
+ "country": "cima",
+ "kind": "Punctuation",
+ "act": "acts/r-glement-n-0004-cima-pcma-pce-sg-08",
+ "act_title": "RÈGLEMENT N° 0004/CIMA/PCMA/PCE/SG/08",
+ "provision": "acts/r-glement-n-0004-cima-pcma-pce-sg-08#art:10",
+ "quoted_words": "opérations importantes (sommes dont le montant unitaire ou total est supérieur à 10 millions de",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://cima-afrique.org/wp-content/uploads/2023/06/CODE-CIMA-2019.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "fr",
+ "provision_key": "p:00bjay7a2",
+ "proof_ids": []
+}

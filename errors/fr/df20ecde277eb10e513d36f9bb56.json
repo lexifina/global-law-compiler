@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df20ecde277eb10e513d36f9bb56",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-11-20-624710",
+ "act_title": "Arrêté du 20 novembre 1997 relatif à la réception communautaire (CE) de certaines catégories de véhicules à moteur et de leurs remorques en ce qui concerne leurs masses et dimensions",
+ "provision": "textes/arrete/1997/arrete-1997-11-20-624710#art:3",
+ "quoted_words": "Le laboratoire de l'Union technique de l'automobile, du motocycle et du cycle (UTAC), autodrome de Linas-Montlhéry, 91310 Linas-Montlhéry, est chargé des essais et inspections permettant le contrôle des prescriptions de la 97/27/CE, modifiée par la directive 2003/19/CE susvisée.",
+ "reason": "cites 97/27/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtccyd8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b501b5ebae632e961912df5f80630bba",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/enacom-resolucion-2025-r95308",
+ "act_title": "Resolución 917 ENACOM/25",
+ "provision": "acts/resolucion/2025/enacom-resolucion-2025-r95308#text",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2025/res917.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0028c4w9a",
+ "proof_ids": []
+}

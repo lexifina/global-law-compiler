@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed90e2a8e42d0184e13c667760df",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-22765",
+ "act_title": "Real Decreto 815/2023, de 8 de noviembre, por el que se desarrolla la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión, en relación con los registros oficiales de la Comisión Nacional del Mercado de Valores, la cooperación con otras autoridades y la supervisión de empresas de servicios de inversión.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-22765#art:8",
+ "quoted_words": "éticos al por mayor, la CNMV remitirá también la notificación a la Agencia de Cooperación de los Reguladores de la Energía establecida con arreglo al Reglamento (CE) n. º 713/2009, del Parlamento Europeo y del Consejo, de 13 de julio de 2009, por el que se crea la Agencia de Cooperación de los Regul",
+ "reason": "cites Reglamento (CE) n. º 713/2009, which is repealed since 2019-07-03 (replaced by CELEX 32019R0942)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22765",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw23jba",
+ "proof_ids": []
+}

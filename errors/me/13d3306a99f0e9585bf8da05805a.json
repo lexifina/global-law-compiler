@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "13d3306a99f0e9585bf8da05805a",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/2026/393186",
+ "act_title": "Zakon o vazdušnom saobraćaju",
+ "provision": "zakon/2026/393186#art:240",
+ "quoted_words": "(1) Novčanom kaznom od od 500 eura do 2.000 eura kazniće se za prekršaj lice koje po ovom zakonu pripada vazduhoplovnom osoblju ili pomoćnom vazduhoplovnom osoblju, ako:",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/393186",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jrts79f",
+ "proof_ids": []
+}

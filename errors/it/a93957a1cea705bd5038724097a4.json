@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a93957a1cea705bd5038724097a4",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1963/447",
+ "act_title": "Riconoscimento, agli effetti civili, della erezione della Parrocchia di Sant'Atanasio, in localita' Borgo Salario del comune di Fara Sabina (Rieti).",
+ "provision": "normativa/dpr/1963/447#art:1",
+ "quoted_words": "proposta del Ministro per l'interno, viene riconosciuto, agli effetti civili, il decreto dell'Ordinario diocesano di Sabina e Poggio Mirteto in data 29 febbraio 1962, integrato con altro decreto del 23 giugno 1962 e con dichiarazione del 12 ottobre 1962, relativo alla erezione della Parrocchia di S",
+ "reason": "'29 febbraio 1962': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ch29t37",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1962_2_29",
+  "pf-7460665ea9f2#cal_62cfa06cf79feaac",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

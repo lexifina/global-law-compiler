@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4fce9b3b6302732259692054ed96",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/vs",
+ "act_title": "Veterinaarseadus (VS)",
+ "provision": "seadused/vs#para:46",
+ "quoted_words": "iikumine Eestisse väljaspool Euroopa Liidu tolliterritooriumi asuvast riigist ja territooriumilt, mida ei ole nimetatud Euroopa Parlamendi ja nõukogu määruse (EL) nr 576/2013 artikli 13 lõike 1 või artikli 15 kohaselt koostatud loetelus, toimub riigipiiri seaduse alusel Euroopa Liidu välispiiril asu",
+ "reason": "cites määruse (EL) nr 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026047",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00greyh40",
+ "proof_ids": []
+}

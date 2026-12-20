@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1bdd4dfd64494f5731a9273bdb46",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1992/317",
+ "act_title": "Regolamento recante esecuzione degli atti finali della Conferenza amministrativa mondiale delle radiocomunicazioni sull'utilizzazione dell'orbita di satelliti geostazionari e la pianificazione dei servizi spaziali utilizzanti tale orbita (ORB 88), adottati a Ginevra il 6 ottobre 1988.",
+ "provision": "normativa/dpr/1992/317#pre~2",
+ "quoted_words": "Visto il decreto del Presidente della Repubblica 27 luglio 1981, n. 740, con il quale e' stata data esecuzione degli atti finali della della Conferenza amministrativa mondiale delle radiocomunicazioni, nonche' il decreto del Presidente della Repubblica 17 dicembre 1987, n. 602, con il quale e' stata",
+ "reason": "'della della': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5r3y6c",
+ "proof_ids": []
+}

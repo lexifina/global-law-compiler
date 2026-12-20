@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a6842d0bf21dedd8d0e5c078fd8",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1979/6396",
+ "act_title": "Deroga Ley de Junta Administrativa de Servicios Eléctricos de Alajuela",
+ "provision": "leyes/1979/6396#art:3",
+ "quoted_words": "que el ICE opte por liquidar el Fondo de Retiro, Ahorro y Crédito del personal Permanente de JASEMA. Caso contrario, el Fondo acumulado por concepto de de contribuciones podrá destinarse al pago de las cuotas del Fondo existente en el ICE, para conservar sus derechos de antigüedad. Aquellos emplead",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=37464&param2=39501&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8skt0d",
+ "proof_ids": []
+}

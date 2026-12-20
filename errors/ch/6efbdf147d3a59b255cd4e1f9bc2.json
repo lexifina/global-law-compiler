@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "6efbdf147d3a59b255cd4e1f9bc2",
+ "country": "ch",
+ "kind": "Contradictions",
+ "act": "ch/101",
+ "act_title": "The three equally binding versions of Art. 53(2) set different triggers. FR covers 'Toute modification du nombre des cantons ",
+ "provision": "101#art:53",
+ "quoted_words": "1 Der Bund schützt Bestand und Gebiet der Kantone.\n\n2 Änderungen im Bestand der Kantone bedürfen der Zustimmung der betroffenen Bevölkerung, der betroffenen Kantone sowie von Volk und Ständen.\n\n3 Gebietsveränderungen zwischen den Kantonen bedürfen der Zustimmung der betroffenen Bevölkerung und der betroffenen Kantone sowie der Genehmigung durch die Bundesversammlung in der Form eines Bundesbeschlusses.\n\n4 Grenzbereinigungen können Kantone unter sich durch Vertrag vornehmen.",
+ "reason": "The three equally binding versions of Art. 53(2) set different triggers. FR covers 'Toute modification du nombre des cantons ou de leur statut', IT only 'Qualsiasi modifica del numero dei Cantoni', and DE 'Änderungen im Bestand der Kantone'. A status-only change (e.g. a half cantonal vote becoming a full one) needs the approval of the voters and cantons concerned under FR but not under IT, and no savings clause, later amendment or priority rule among the versions is shown that reconciles them.",
+ "official_url": "https://fedlex.data.admin.ch/eli/cc/1999/404",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00beckk42",
+ "proof_ids": [
+  "pf-b1b60e231b53"
+ ]
+}

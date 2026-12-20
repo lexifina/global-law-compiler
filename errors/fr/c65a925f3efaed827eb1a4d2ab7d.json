@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c65a925f3efaed827eb1a4d2ab7d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/02/arrete-2013-02-08-063741",
+ "act_title": "Arrêté du 8 février 2013 portant ouverture des concours d'admission au cycle de formation des élèves attachés d'administration hospitalière",
+ "provision": "2013/02/arrete-2013-02-08-063741#text",
+ "quoted_words": "Le mercredi 19 juin 2012, de 13 heures à 16 heures (heure de Paris), pour la troisième épreuve.",
+ "reason": "'mercredi 19 juin 2012': 2012-06-19 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mm0an0f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f74fece8c2a2ecf5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

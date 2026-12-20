@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8fe1e6f74e663e041c2a97b5280",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:2",
+ "quoted_words": "(3) Veterinaarjärelevalve käigus tehtav kontroll käesoleva seaduse tähenduses on kontroll, mis on sätestatud EÜ Nõukogu direktiivi 89/662/EMÜ siseturu lõpuleviimiseks vajaliku veterinaarkontrolli kohta ühendusesisesel kauplemisel (EÜT L 395, 30.12.1989, lk 13–22) artikli 2 punktis 1 ja EÜ Nõukogu di",
+ "reason": "cites direktiivi 89/662/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfb1e",
+ "proof_ids": []
+}

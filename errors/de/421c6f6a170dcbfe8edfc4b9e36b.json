@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "421c6f6a170dcbfe8edfc4b9e36b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvo_2015",
+ "act_title": "Luftverkehrs-Ordnung",
+ "provision": "bund/gesetze/luftvo_2015#par:26",
+ "quoted_words": "dürfen auf Flugplätzen nur dann starten und landen, wenn sie die in Artikel 6 Absatz 1 der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flug",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f7c1376",
+ "proof_ids": []
+}

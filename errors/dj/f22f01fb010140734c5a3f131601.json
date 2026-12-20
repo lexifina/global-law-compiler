@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f22f01fb010140734c5a3f131601",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1946/553-convocation-de-la-1re-session-du-conseil-represe",
+ "act_title": "Arrêté n° 553 portant convocation de la 1re session du Conseil représentatif et fixation de 1 ordre du jour",
+ "provision": "arretes/1946/553-convocation-de-la-1re-session-du-conseil-represe#art:2",
+ "quoted_words": "— La durée de la session est fixée à cinq jours du vendredi 26 avril au mardi 20 avril 1946 inclus.",
+ "reason": "'mardi 20 avril 1946': 1946-04-20 is not a mardi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-553-portant-convocation-de-la-1re-session-du-conseil-representatif-et-fixation-de-1-ordre-du-jour/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8rat0e",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_a262925fd26ca06d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

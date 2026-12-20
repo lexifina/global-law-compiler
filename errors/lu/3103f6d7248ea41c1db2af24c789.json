@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3103f6d7248ea41c1db2af24c789",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/amin/1950/1950-03-07-n1",
+ "act_title": "Arrêté du 7 mars 1950, relatif à la vérification des poids et mesures en 1950.",
+ "provision": "acts/amin/1950/1950-03-07-n1#art:11",
+ "quoted_words": "- Aussitôt que les bourgmestres ont reçu l'arrêté qui ordonne la vérification des poids et mesures) ils en donnent connaissance aux assujettis par voie d'affiche; ils les font en outre prévenir à domicile deux jours d'avance de l'arrivée du vérificateur afin qu'aucun des intéressés ne puisse prétext",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1950/03/07/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpkna6b",
+ "proof_ids": []
+}

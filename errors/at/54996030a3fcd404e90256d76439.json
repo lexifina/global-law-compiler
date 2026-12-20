@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54996030a3fcd404e90256d76439",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2013/aifmg",
+ "act_title": "",
+ "provision": "bundesgesetze/2013/aifmg#par:28",
+ "quoted_words": "- 3. die Einschränkung gemäß Abs. 2 Z 3 richtet sich nach Art. 22 Abs. 1 lit. b bis h der Richtlinie 2012/30/EU.",
+ "reason": "cites Richtlinie 2012/30/EU, which is repealed since 2017-07-19 (replaced by CELEX 32017L1132)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5y3f1",
+ "proof_ids": []
+}

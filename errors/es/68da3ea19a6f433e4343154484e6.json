@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68da3ea19a6f433e4343154484e6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-17174",
+ "act_title": "Real Decreto 1363/2011, de 7 de octubre, por el que se desarrolla la reglamentación comunitaria en materia de etiquetado, presentación e identificación de determinados productos vitivinícolas.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-17174#art:14",
+ "quoted_words": "2. Los procedimientos de certificación, aprobación y control deberán cumplir las normas específicas contempladas en el artículo 63 del Reglamento (CE) n.º 607/2009, de la Comisión, de 14 de julio de 2009, incluyendo:",
+ "reason": "cites Reglamento (CE) n.º 607/2009, which is repealed since 2019-01-13 (replaced by CELEX 32019R0033)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-17174",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs1tc68",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b55fa933aaffaf175b9f4f83b9b8",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1962/1560",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Napoli.",
+ "provision": "normativa/dpr/1962/1560#pre~2",
+ "quoted_words": "L'ammissione al Seminario e' subordinata ad un esame di ammissione, inteso inteso ad accertare negli aspiranti sufficiente preparazione generale.",
+ "reason": "'inteso inteso': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm67cfa",
+ "proof_ids": []
+}

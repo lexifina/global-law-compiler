@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:c28f31135db20af6aeb1dbf67325f803",
+ "country": "lu",
+ "kind": "Numbers and dates",
+ "act": "acts/rc/1918/1918-09-26-n1",
+ "act_title": "Règlement communal du 26 septembre 1918 concernant le ban de vendange pour 1918 - Flaxweiler.",
+ "provision": "acts/rc/1918/1918-09-26-n1#art:4~6",
+ "quoted_words": "jeudi, 11 octobre\n1918",
+ "reason": "weekday",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1918/09/26/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hst4m6d",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_cc0247c83e2fc0fe",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

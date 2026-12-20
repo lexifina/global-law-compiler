@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "449c9f7ae2b7315455d9123f822d",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2012/sv054-25227",
+ "act_title": "Правилник за содржината и начинот на остварувањето на правата и обврските од задолжителното здравствено осигурување",
+ "provision": "pravilnik/2012/sv054-25227#art:71",
+ "quoted_words": "Болничкото лекување, по правило се остварува врз основа на на упат од лекар специјалист од соодветна специјалност, на пропишан образец.",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=25227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k160gfd",
+ "proof_ids": []
+}

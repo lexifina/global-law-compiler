@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:fc27407d5164f7f7ed76f50a908fb31a",
+ "country": "tt",
+ "kind": "Numbers and dates",
+ "act": "acts/order/1997/27",
+ "act_title": "Traffic Restriction (Temporary Provisions) (Carnival) Order",
+ "provision": "acts/order/1997/27#text",
+ "quoted_words": "Sunday, 9th February, 1996",
+ "reason": "weekday",
+ "official_url": "https://laws.gov.tt/ttdll-web/revision/download/97281?type=amendment",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:023ymcv6b",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_59e9f8d7c8f2dd6c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

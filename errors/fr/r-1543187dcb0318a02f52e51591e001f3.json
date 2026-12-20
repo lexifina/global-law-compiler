@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1543187dcb0318a02f52e51591e001f3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-sante-publique",
+ "act_title": "Code de la santé publique",
+ "provision": "codes/code-de-la-sante-publique#art:r6123-193",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00kkq6670",
+ "proof_ids": []
+}

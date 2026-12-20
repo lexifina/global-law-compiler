@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1dd6ac5851fe1c67a742ded0c08c",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2026/860",
+ "act_title": "“Por el cual se actualiza la estructura, conformación y funcionamiento del Comité Territorial de Justicia Transicional del Distrito de Santiago de Cali, de conformidad con la ley 1448 de 2011 modificada por la ley 2421 de 2024, y se dictan otras disposiciones\\\".",
+ "provision": "acts/decreto/2026/860#art:7o",
+ "quoted_words": "PARÁGRAFO 1o. Cuando por alguna circunstancia calificada de extraordinaria la sesión convocada no se lleve a cabo, el alcalde, a través de la Secretaría Técnica, convocará una nueva sesión que deberá celebrarse dentro de los ocho (7) días calendario siguientes a la fecha en que debió realizarse.",
+ "reason": "'ocho (7)': the words say 8, the figures 7",
+ "official_url": "https://normagrama.cali.gov.co/compilacion/docs/d_alcacali_0860_2026.htm",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00cx3bced",
+ "proof_ids": []
+}

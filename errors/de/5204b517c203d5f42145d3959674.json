@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5204b517c203d5f42145d3959674",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/pflschg_2012",
+ "act_title": "Gesetz zum Schutz der Kulturpflanzen",
+ "provision": "bund/gesetze/pflschg_2012#par:2",
+ "quoted_words": "Verbringen von Nichtgemeinschaftswaren im Sinne des Artikels 4 Nummer 8 in Verbindung mit Nummer 7 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. L 302 vom 19.10.1992, S. 1), die zuletzt durch die Verordnung (EG) Nr. 1791/2006",
+ "reason": "cites Verordnung (EWG) Nr. 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ezzfxda",
+ "proof_ids": []
+}

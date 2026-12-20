@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:2b5c74bce4874d12c110fcc8132e",
+ "country": "gb",
+ "kind": "Wrong references",
+ "act": "ukpga/2006/46",
+ "act_title": "Companies Act 2006",
+ "provision": "ukpga/2006/46#sec:489b",
+ "quoted_words": "2003/71/EU",
+ "reason": "2003/71: 105/105 European mentions use EC, consistent with 2003 numbering. Held title: Directive 2003/71/EC of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.legislation.gov.uk/changes/affected/ukpga/2006/46",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00pkkvd61",
+ "proof_ids": []
+}

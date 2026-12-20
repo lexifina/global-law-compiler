@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "88343057a88e655e52e748d2b56e",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd-mladenovac/2026/64-2",
+ "act_title": "Одлука о завршном рачуну буџета Градске општине Младеновац за 2025. годину",
+ "provision": "local/beograd-mladenovac/2026/64-2#art:11",
+ "quoted_words": "Напомене с објашњењима из тачке 10. овог члана исказане су у складу са чланом 7. Правилника о начину припреме, састављања и подношења финансијских финансијских извештаја корисника буџетских средстава градске општине Младеновац за 2025. годину и саставни су део ове одлуке.",
+ "reason": "'финансијских финансијских': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2026/64-2026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020hzg0b9",
+ "proof_ids": []
+}

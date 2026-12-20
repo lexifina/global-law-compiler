@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3a1a7a32603412c6b08d5097343",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r642-57",
+ "quoted_words": "tâches de contrôle du respect du cahier des charges des produits bénéficiant d'une appellation d'origine ou d'une indication géographique au sens du règlement (CE) n° 110/2008 du Parlement européen et du Conseil du 15 janvier 2008, pour les boissons spiritueuses bénéficiant d'une indication géograp",
+ "reason": "cites règlement (CE) n° 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h9y84",
+ "proof_ids": []
+}

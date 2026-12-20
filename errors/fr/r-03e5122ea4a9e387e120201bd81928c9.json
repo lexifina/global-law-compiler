@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:03e5122ea4a9e387e120201bd81928c9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/30180_PLU_20260129",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montignargues",
+ "provision": "acts/reglement/2026/30180_PLU_20260129#doc:6/art:4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_30180/ed81dd242ef6f14b612d315223f52320/30180_reglement_20260129.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzn8w54",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c7927e25a6d0c8f0dd64d604075",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto-lei/1973/decreto-lei-1267-de-1973",
+ "act_title": "Decreto-Lei nº 1.267, de 12/04/1973",
+ "provision": "decreto-lei/1973/decreto-lei-1267-de-1973#text",
+ "quoted_words": "e) custeio e investimento em em programas relativos ao aproveitamento, conservação e defesa de recursos naturais no Nordeste, bem como em atividades de apoio técnico e administrativo às pesquisas e programas relacionados com as finalidades do FURENE”.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009tjq91b",
+ "proof_ids": []
+}

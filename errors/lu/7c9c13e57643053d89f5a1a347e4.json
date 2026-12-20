@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c9c13e57643053d89f5a1a347e4",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2016/10/28/n2",
+ "act_title": "",
+ "provision": "loi/2016/10/28/n2#art:9",
+ "quoted_words": "e) dans le cas où le prestataire exerce une activité soumise à la TVA, le numéro d’identification visé à l’article 22, paragraphe 1er, de la sixième directive 77/388/CEE du Conseil du 17 mai 1977 en matière d’harmonisation des législations des Etats membres relatives aux taxes sur le chiffre d’affa",
+ "reason": "cites directive 77/388/CEE, which is repealed since 2006-12-31 (replaced by CELEX 32006L0112)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1p16df",
+ "proof_ids": []
+}

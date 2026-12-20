@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:206d781e45a5e86e8dc4ebae9b1a",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2014/1244",
+ "act_title": "COMMISSION IMPLEMENTING REGULATION (EU) No 1244/2014",
+ "provision": "regulation/2014/1244#art:22",
+ "quoted_words": "89/391/EC",
+ "reason": "89/391: 42/42 European mentions use EEC, consistent with 1989 numbering. Held title: Council Directive 89/391/EEC of 12 June 1989 on the introduction of measu. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R1244",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j41hj30",
+ "proof_ids": []
+}

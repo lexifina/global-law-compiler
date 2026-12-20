@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c96c35ee2e24979d2f7a1ca2642",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2003/2003036177",
+ "act_title": "Besluit van de Vlaamse Regering van 24 oktober 2003 betreffende het in de handel brengen van vegetatief teeltmateriaal voor wijnstokken",
+ "provision": "arrete/autorite-flamande/2003/2003036177#art:24",
+ "quoted_words": "en gelijkwaardig zijn aan die van vegetatief teeltmateriaal voor wijnstokken dat overeenkomstig dit besluit in de Europese Gemeenschap is geproduceerd) In het bijzonder moet het ingevoerde materiaal vergezeld gaan van een document waarin de gegevens, opgenomen in artikel 17, zijn vermeld.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1011944&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0044d0490",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb9f5b655ed2541a944b5d02bd60",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/1990/459",
+ "act_title": "Reglement verkeersregels en verkeerstekens 1990 (RVV 1990)",
+ "provision": "amvb/1990/459#art:1",
+ "quoted_words": "richtlijn 97/24/EG: richtlijn nr. 97/24/EG van het Europees Parlement en de Raad van 17 juni 1997 betreffende bepaalde onderdelen of eigenschappen van motorvoertuigen op twee of drie wielen (PbEG L 226);",
+ "reason": "cites richtlijn 97/24/EG, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://wetten.overheid.nl/BWBR0004825",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nr4pcf6",
+ "proof_ids": []
+}

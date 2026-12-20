@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44d86f15ba594947030c9b6e5710",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r521-59",
+ "quoted_words": "– à l'article 5 du règlement (CE) n° 306/2008 en ce qui concerne certains solvants à base de gaz à effet de serre fluorés.",
+ "reason": "cites règlement (CE) n° 306/2008, which is repealed since 2025-04-19 (replaced by CELEX 32025R0623)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n635bb7",
+ "proof_ids": []
+}

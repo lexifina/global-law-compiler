@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:27cdd0196e805b39b5a5aed2e6ad7324",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2024/799-2024-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 799/2024 - RESUELVE: ARTÍCULO 1°: SANCIONAR A GAS NEA S.A. CON UNA MULTA DE PESOS CIENTO VEINTE MIL ($ 120.000.-) POR EL INCUMPLIMIENTO DE LO DISPUESTO EN EL REGLAMENTO DEL SERVICIO DE DISTRIBUCIÓN APROBADO POR DECRETO N° 2255/92 (T.O. POR RESOLUCIÓN ENARGAS N° I-4313/17) NUMERAL 11 INCISO C) ACÁPITE I) E INCI",
+ "provision": "acts/resolucion/2024/799-2024-t9-r9#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=799&Ano=2024&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002detn8d",
+ "proof_ids": []
+}

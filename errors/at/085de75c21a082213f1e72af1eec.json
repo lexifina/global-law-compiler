@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "085de75c21a082213f1e72af1eec",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2012/taekamg",
+ "act_title": "",
+ "provision": "bundesgesetze/2012/taekamg#par:13",
+ "quoted_words": "- 12. Gestaltung und Ausgabe von Ausweisformularen gemäß Artikel 6 lit. d der Verordnung (EU) Nr. 576/2013 (Heimtierausweise);",
+ "reason": "cites Verordnung (EU) Nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j3dw87",
+ "proof_ids": []
+}

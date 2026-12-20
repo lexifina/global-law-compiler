@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "595ea4144827266e89b5856cf331",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2011/225",
+ "act_title": "Besluit toegankelijkheid van het openbaar vervoer",
+ "provision": "amvb/2011/225#art:10a",
+ "quoted_words": "verordening (EG) nr. 1371/2007: Verordening (EG) nr. 1371/2007 van het Europees Parlement en de Raad van 23 oktober 2007 betreffende de rechten en verplichtingen van reizigers in het treinverkeer (PbEG 2007, L 315);",
+ "reason": "cites Verordening (EG) nr. 1371/2007, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029974",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ntzmycf",
+ "proof_ids": []
+}

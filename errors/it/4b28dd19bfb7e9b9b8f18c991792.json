@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b28dd19bfb7e9b9b8f18c991792",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/3269",
+ "act_title": "Trasferimento all'Opera per la valorizzazione della Sila - Sezione speciale per la riforma fondiaria - di terreni di proprieta' di Pellicano Leo fu Francesco Marla nel comune di Roccetta Jonica (Reggio Calabria).",
+ "provision": "normativa/dpr/1952/3269#art:1",
+ "quoted_words": "ione speciale per la riforma fondiaria nei confronti di Pellicano Leo fu Francesco Maria, relativo ai terreni ricadenti nel comune di Roccella Jonica (provincia di Reggio Calabria, specificamente descritti nell'elenco n. 1 allegato al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7shs47",
+ "proof_ids": []
+}

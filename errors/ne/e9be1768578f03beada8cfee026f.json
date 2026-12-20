@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e9be1768578f03beada8cfee026f",
+ "country": "ne",
+ "kind": "Punctuation",
+ "act": "lois/2014/2014-09-portant-code-des-investissements-en-republique-du",
+ "act_title": "Loi n° 2014-09 du 16 avril 2014 portant Code des investissements en République du Niger.",
+ "provision": "lois/2014/2014-09-portant-code-des-investissements-en-republique-du#art:35",
+ "quoted_words": "l'Impôt du Minimum Forfaitaire (IMF ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://faolex.fao.org/docs/pdf/ner158555.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01n1kc231",
+ "proof_ids": []
+}

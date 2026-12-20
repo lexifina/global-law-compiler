@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17cc6613f5f4e584cbec59648d21",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/2001/00-418-portant-organisation-et-fonctionnement-du-fonds-d",
+ "act_title": "Décret n° 00-418 du 18 septembre 2000",
+ "provision": "decrets/2001/00-418-portant-organisation-et-fonctionnement-du-fonds-d#art:18",
+ "quoted_words": "de délibérer et voter le budget annuel du Fonds d’Entretien Routier, tout en s’assurant que le budget de fonctionnement de celui-ci, amortissements inclus, n’excède pas deux pour cent (2% à de ses ressources annuelles ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-00-418-2000-09-18-pr-mtpthu/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0227ce3ce",
+ "proof_ids": []
+}

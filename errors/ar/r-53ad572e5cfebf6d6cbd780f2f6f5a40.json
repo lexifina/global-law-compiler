@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:53ad572e5cfebf6d6cbd780f2f6f5a40",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2024/588-2024-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 588/2024 - RESUELVE: ARTÍCULO 1°: SANCIONAR A GASNOR S.A. CON UN APERCIBIMIENTO DE ACUERDO A LO ESTABLECIDO EN EL PUNTO 10.5 CAPÍTULO X DE LAS REGLAS BÁSICAS DE LA LICENCIA DE DISTRIBUCIÓN APROBADAS POR DECRETO Nº 2255/92 POR EL INCUMPLIMIENTO DE LO ESTABLECIDO EN LA NOTA N° NO-2019-102624340-APN-DIRECTORIO#EN",
+ "provision": "acts/resolucion/2024/588-2024-t9-r9#text",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=588&Ano=2024&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dec3d0",
+ "proof_ids": []
+}

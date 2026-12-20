@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "a940d039a24b1215612185b23469",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "norma/guvern/1995/749",
+ "act_title": "Norma nr. 749/1995 *** Republicată privind procedura schimbului carnetelor cu certificate de proprietate și/sau cupoanelor nominative de privatizare contra acțiuni la societățile comerciale cu capital de stat care se privatizează în baza Legii nr. 55/1995 , precum și la Fondurile Proprietății Private, procedura de alocare a acțiunilor acestor societăți comerciale și de certificare a calității de acționar ca urmare a schimbului, aprobate prin Hotărârea Guvernului nr. 749/1995",
+ "provision": "norma/guvern/1995/749#art:11",
+ "quoted_words": "lit. b), care se vor transforma în societăți de investiții financiare conform art. 19 alin. (2) din Legea nr. 55/1995 , se poate face până la data de 31 aprilie 1996. Cetățenii îndreptățiți pot utiliza, în acest scop, cupoane nominative de privatizare, carnete cu certificate de proprietate întregi ș",
+ "reason": "'31 aprilie 1996': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/7263",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020f9x36a",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_fc286067b01adb4d",
+  "pf-a05ca6f52d0b#date_1996_4_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

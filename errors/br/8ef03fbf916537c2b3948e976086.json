@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ef03fbf916537c2b3948e976086",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "lei-1964-08101",
+ "act_title": "Lei nº 8.101, de 16/04/1964 (Reorganiza o serviço judiciário do Estado, especialmente na comarca da Capital, e dá outras providências)",
+ "provision": "lei-1964-08101#art:18",
+ "quoted_words": "III - Itaquera, abrangendo o distrito de igual nome, bem como o de de Guaianazes;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.al.sp.gov.br/norma/43732",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:009cxj56e",
+ "proof_ids": []
+}

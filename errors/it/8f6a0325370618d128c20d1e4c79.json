@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8f6a0325370618d128c20d1e4c79",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/regio-decreto/1924/1422",
+ "act_title": "Approvazione del regolamento per la esecuzione del R. decreto 30 dicembre 1923, n. 3184, concernente provvedimenti per l'assicurazione obbligatoria contro l'invalidita' e la vecchiaia. (024U1422)",
+ "provision": "normativa/regio-decreto/1924/1422#art:19",
+ "quoted_words": "La somma che la Cassa puo' destinare alle operazioni di di cui ai numeri 7, 8 e 9, ivi compresa la quota di partecipazione della Cassa al capitale costitutivo di Istituti ed Enti morali per l'incremento delle case popolari, della cooperazione e dell'igiene sociale, non puo' superare la decima parte",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ce4cw8c",
+ "proof_ids": []
+}

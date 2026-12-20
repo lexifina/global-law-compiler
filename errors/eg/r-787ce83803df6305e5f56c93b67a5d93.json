@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:787ce83803df6305e5f56c93b67a5d93",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1980/127-قانون-الخدمة-العسكرية-والوطنية-المصرى",
+ "act_title": "قانون الخدمة العسكرية والوطنية المصرى",
+ "provision": "قوانين/1980/127-قانون-الخدمة-العسكرية-والوطنية-المصرى#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gtgmebe",
+ "proof_ids": []
+}

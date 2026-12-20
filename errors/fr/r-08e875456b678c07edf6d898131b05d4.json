@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:08e875456b678c07edf6d898131b05d4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/90011_PLU_20260407",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bermont",
+ "provision": "acts/reglement/2026/90011_PLU_20260407#title:i~4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90011/1145e58dabda85a4fb1748f37de802f7/90011_reglement_20260407.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a64t8ff",
+ "proof_ids": []
+}

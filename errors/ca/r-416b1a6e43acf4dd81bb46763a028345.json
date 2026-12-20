@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:416b1a6e43acf4dd81bb46763a028345",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1989/rsns-1989-c-305-372f8d55",
+ "act_title": "Municipal Loan and Building Fund Act",
+ "provision": "acts/statute/1989/rsns-1989-c-305-372f8d55#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aeqzg15",
+ "proof_ids": []
+}

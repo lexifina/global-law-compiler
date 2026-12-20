@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "1b5ed7e4cedfaee1b59e393eb6d9",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1975/772",
+ "act_title": "Trasferimento di diciannove posti di assistente ordinario dalla prima alla seconda facolta' di medicina e chirurgia dell'Universita' di Napoli.",
+ "provision": "normativa/dpr/1975/772#art:1",
+ "quoted_words": "' attribuiti rispettivamente con decreti del Presidente della Repubblica 31 dicembre 1962, n. 1933, 19 giugno 1961, n. 891, 6 dicembre 1968, n. 1382, 31 novembre 1967, n. 1348, alla cattedra di tisiologia sono assegnati, unitamente ai titolari dottori Francesco Bariffi, Dario Olivieri, Luigi Carratu",
+ "reason": "'31 novembre 1967': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjz045f",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1967_11_31",
+  "pf-7460665ea9f2#cal_c823bed4838a40de",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70e1b40dea1c929260c7706d4f87",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2021/law-2021-regolamento-comunale-di-polizia-mortuaria-bec93c6b",
+ "act_title": "Regolamento comunale di Polizia mortuaria",
+ "provision": "acts/regolamento/2021/law-2021-regolamento-comunale-di-polizia-mortuaria-bec93c6b#art:40",
+ "quoted_words": "arrecare offesa alla sacralità del luogo).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.madruzzo.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-comunale-di-Polizia-mortuaria",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bxb834b",
+ "proof_ids": []
+}

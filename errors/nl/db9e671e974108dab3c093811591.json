@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db9e671e974108dab3c093811591",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2010/20535",
+ "act_title": "Regeling havenstaatcontrole 2011",
+ "provision": "ministeriele-regeling/2010/20535#art:1",
+ "quoted_words": "g. richtlijn 2008/106/EG: richtlijn nr. 2008/106/EG van het Europees Parlement en de Raad van de Europese Unie van 19 november 2008 inzake het minimumopleidingsniveau van zeevarenden (PbEU L 323);",
+ "reason": "cites richtlijn nr. 2008/106/EG, which is repealed since 2022-07-16 (replaced by CELEX 32022L0993)",
+ "official_url": "https://wetten.overheid.nl/BWBR0029373",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nty7f3c",
+ "proof_ids": []
+}

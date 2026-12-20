@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6e0255a64098edeea62dda9cb6c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/1416",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' di Ginanneschi Gino fu Emilio, in comune di Cinigiano (Grosseto).",
+ "provision": "normativa/dpr/1952/1416#art:1",
+ "quoted_words": "Maremma tosco-laziale e del territorio del Fucino, nei confronti di Ginanneschi Gino fu Emilio, relativo ai terreni ricadenti nel comune di Cinigiano (provincia di Grosseto, per una superficie di ettari 1084.54.55, specificamente descritti nell'elenco n. 1 allegato al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c74ejef",
+ "proof_ids": []
+}

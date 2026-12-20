@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:be243bb5f69c29f1e826566dba9a",
+ "country": "ie",
+ "kind": "Wrong references",
+ "act": "acts/statutory-instrument/2013/257",
+ "act_title": "S.I. No. 257/2013 - European Union (Alternative Investment Fund Managers) Regulations 2013.",
+ "provision": "acts/statutory-instrument/2013/257#text",
+ "quoted_words": "2011/61/EC",
+ "reason": "2011/61: 50/50 European mentions use EU, consistent with 2011 numbering. Held title: Directive 2011/61/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.irishstatutebook.ie/eli/2013/si/257/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vvwbj09",
+ "proof_ids": []
+}

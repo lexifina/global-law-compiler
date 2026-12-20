@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea9068e2449881764f648b83cc47",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1089",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle conserve animali.",
+ "provision": "normativa/dpr/1960/1089#c:cnl/del:24/settembre:1959/part:ii/art:13",
+ "quoted_words": "I periodi di assenza per malattia, infortunio, gravidanza e puerperio nei limiti della conservazione del posto previsti dalla presente regolamentazione saranno) utilmente computati ai tini della gratifica natalizia.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c4zk66f",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8efae622b1bd9e7a9561b27d7abd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/11/arrete-2017-11-06-062650",
+ "act_title": "Arrêté du 6 novembre 2017 portant ouverture en 2018 d'un examen professionnel des ingénieurs territoriaux par spécialité organisé par le centre de gestion de la fonction publique territoriale de la Guadeloupe",
+ "provision": "2017/11/arrete-2017-11-06-062650#text",
+ "quoted_words": "- épreuves écrites d'admissibilité : le jeudi 15 juillet 2018 ;",
+ "reason": "'jeudi 15 juillet 2018': 2018-07-15 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ndgtne7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_405f601649120493",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

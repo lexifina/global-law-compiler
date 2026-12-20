@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "37a4f995019922c1c646f86cf2c0",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1990-010",
+ "act_title": "Ley 10/1990, de 27 de agosto, de Protección y Defensa de los Animales de Compañía.",
+ "provision": "ley-1990-010#art:23",
+ "quoted_words": "1. Las infracciones de la presente Ley serán sancionadas con multas de 5.000 pesetas a 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2017-12-23",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-3333",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hdq03ff",
+ "proof_ids": []
+}

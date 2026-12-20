@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "400416d70929542cfb5c24c9d8f4",
+ "country": "sy",
+ "kind": "Punctuation",
+ "act": "التشريعات/1958/قانون-93",
+ "act_title": "القانون 93 لعام 1958 قانون الجمعيات والمؤسسات الخاصة وتعديلاته",
+ "provision": "التشريعات/1958/قانون-93#art:2~9",
+ "quoted_words": "وعلى قرار مجلس الوزراء رقم (52/ تاريخ 19- 1- 1970.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://parliament.gov.sy/arabic/index.php?node=201&nid=16264",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:0225q1dda",
+ "proof_ids": []
+}

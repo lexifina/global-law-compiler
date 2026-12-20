@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5ded20aa7c5b0057effcdb2d5ae",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2007/BOE-A-2007-3524",
+ "act_title": "Orden EHA/339/2007, de 16 de febrero, por la que se desarrollan determinados preceptos de la normativa reguladora de los seguros privados.",
+ "provision": "estatal/orden/2007/BOE-A-2007-3524#art:18",
+ "quoted_words": "e las participaciones en fondos de inversión mobiliaria establecidos en el Espacio Económico Europeo y sometidos a coordinación de conformidad con la Directiva 85/611/CEE, por la que se coordinan las disposiciones legales, reglamentarias y administrativas sobre determinados organismos de inversión c",
+ "reason": "cites Directiva 85/611/CEE, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-3524",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr5tc53",
+ "proof_ids": []
+}

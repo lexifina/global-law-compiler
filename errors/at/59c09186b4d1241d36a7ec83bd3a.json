@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59c09186b4d1241d36a7ec83bd3a",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1992/lwg",
+ "act_title": "",
+ "provision": "bundesgesetze/1992/lwg#par:2",
+ "quoted_words": "Die Prämie für Ackerflächen abzüglich jener Fläche, die gemäß Verordnung (EWG) Nr. 1765/92 des Rates zur Einführung einer Stützungsregelung für Erzeuger bestimmter landwirtschaftlicher Kulturpflanzen im laufenden Getreidewirtschaftsjahr stillgelegt ist, beträgt bis zu einem Flächenausmaß bis zu 100",
+ "reason": "cites Verordnung (EWG) Nr. 1765/92, which is repealed since 2000-06-30 (replaced by CELEX 31999R1251)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hg1c42",
+ "proof_ids": []
+}

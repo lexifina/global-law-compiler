@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "553beaa0ea7a6953fe9104c6ad83",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2015/44620",
+ "act_title": "Regeling beheer verpakkingen",
+ "provision": "ministeriele-regeling/2015/44620#art:1",
+ "quoted_words": "manipulatieaantonende tas: tas als bedoeld in paragraaf 4 van de bijlage bij Verordening (EU) nr. 185/2010 van de commissie van 4 maart 2010 houdende vaststelling van gedetailleerde maatregelen voor de toepassing van gemeenschappelijke basisnormen op het gebied van de beveiliging van de burgerluchtv",
+ "reason": "cites Verordening (EU) nr. 185/2010, which is repealed since 2015-11-14 (replaced by CELEX 32015R1998)",
+ "official_url": "https://wetten.overheid.nl/BWBR0037392",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvzdw6e",
+ "proof_ids": []
+}

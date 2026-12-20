@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cdf9bb078a1f63dc3d49d909e0db",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/475",
+ "act_title": "Besluit etikettering energiegebruik personenauto's",
+ "provision": "amvb/2000/475#art:1",
+ "quoted_words": "x. richtlijn 92/21/EEG: richtlijn nr. 92/21/EEG van de Raad van de Europese Gemeenschappen van 31 maart 1992 betreffende massa's en afmetingen van motorvoertuigen van categorie M1 (PbEEG 1992, L 129);",
+ "reason": "cites richtlijn 92/21/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011761",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns0qx34",
+ "proof_ids": []
+}

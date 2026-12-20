@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5fa6a740a38e8a5d2403545847c0",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2020/12/19/a1035",
+ "act_title": "",
+ "provision": "loi/2020/12/19/a1035#art:9",
+ "quoted_words": "- 1° des aides de minimis pour autant que les plafonds prévus au règlement (UE) n° 1407/2013 précité demeurent respectés ;",
+ "reason": "cites règlement (UE) n° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1bv3b0",
+ "proof_ids": []
+}

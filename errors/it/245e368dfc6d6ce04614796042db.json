@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "245e368dfc6d6ce04614796042db",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1951/1216",
+ "act_title": "Approvazione degli elenchi delle imperfezioni ed infermita' esimenti dal servizio nella Marina militare o determinanti la ridotta attitudine militare e relative istituzioni.",
+ "provision": "normativa/dpr/1951/1216#elenco-a-imperfezioni-ed-infermita-causa:di/art:68",
+ "quoted_words": "L'aumento di volume permanente della tiroide, (di grado tale da produrre ostacolo per la respirazione o la circolazione. In ogni caso dopo osservazione in ospedale militare e, se ritenuto suscettibile di utili modificazioni, dopo trascorso il periodo della rivedibilita'.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c70vr8f",
+ "proof_ids": []
+}

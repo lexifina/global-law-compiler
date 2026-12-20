@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9999d949628bbb952f8aac128ea2",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2009/arrete-2009-08-25-138087",
+ "act_title": "Arrêté du 25 août 2009 portant création d'un traitement automatisé de données à caractère personnel relatif à la gestion et l'organisation des manifestations professionnelles de l'armement en France à la délégation générale pour l'armement",
+ "provision": "textes/arrete/2009/arrete-2009-08-25-138087#art:2",
+ "quoted_words": "― aux téléphones (type [voiture, « officier accompagnateur », « bureau des salons et des relations publiques »), n° d'appel, code pin, n° des téléphones, affectation : nom et prénom) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kgcqpb5",
+ "proof_ids": []
+}

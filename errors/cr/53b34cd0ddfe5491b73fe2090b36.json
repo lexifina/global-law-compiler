@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53b34cd0ddfe5491b73fe2090b36",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1986/7023",
+ "act_title": "Creación del Teatro Popular Melico Salazar",
+ "provision": "leyes/1986/7023#art:15",
+ "quoted_words": "Nacional, no será afectado en ninguno de de sus derechos laborales.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=152&param2=159&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d6txwff",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dd55e9ee0af47a1fa077950818dd",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/tamil-nadu/gazette/2012/07/19",
+ "act_title": "",
+ "provision": "states/tamil-nadu/gazette/2012/07/19#tamilnadu-extraordinary:206/part:ii/sec:2",
+ "quoted_words": "No. 206] CHENNAI, WEDNESDAY, JULY 19, 2012",
+ "reason": "'WEDNESDAY, JULY 19, 2012': 2012-07-19 is not a WEDNESDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:019gxn8a6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4632e5bf491231e0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

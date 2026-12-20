@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df5c12a0e06ad259f9092925786f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/334-BWBR0022530",
+ "act_title": "Besluit gewasbeschermingsmiddelen en biociden",
+ "provision": "amvb/2007/334-BWBR0022530#art:8c",
+ "quoted_words": "t de kwantitatieve blootstelling aan het gewasbeschermingsmiddel voor de toepasser van een middel bestemd voor niet-professioneel gebruik, bedoeld in uitvoeringsverordening (EU) 545/2011, bijlage, deel A, punt 7.2.1.1, zonder rekening te houden met het effect van persoonlijke beschermingsmaatregelen",
+ "reason": "cites uitvoeringsverordening (EU) 545/2011, which is repealed since 2013-12-31 (replaced by CELEX 32013R0284)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022530",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxnd42",
+ "proof_ids": []
+}

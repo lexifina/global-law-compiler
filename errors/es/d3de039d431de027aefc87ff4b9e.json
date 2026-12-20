@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d3de039d431de027aefc87ff4b9e",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-899",
+ "act_title": "Real Decreto 1755/2007, de 28 de diciembre, de prevención de riesgos laborales del personal militar de las Fuerzas Armadas y de la organización de los servicios de prevención del Ministerio de Defensa.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-899#dfprimera",
+ "quoted_words": "Este real decreto se dicta al amparo de de las competencias del artículo 149.1.4.ª de la Constitución Española.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-899",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrddq38",
+ "proof_ids": []
+}

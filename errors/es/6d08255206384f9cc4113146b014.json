@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d08255206384f9cc4113146b014",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-3511",
+ "act_title": "Real Decreto 35/2023, de 24 de enero, por el que se aprueba la revisión de los planes hidrológicos de las demarcaciones hidrográficas del Cantábrico Occidental, Guadalquivir, Ceuta, Melilla, Segura y Júcar, y de la parte española de las demarcaciones hidrográficas del Cantábrico Oriental, Miño-Sil, Duero, Tajo, Guadiana y Ebro.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-3511#art:7-13",
+ "quoted_words": "e) Podrán emplearse dotaciones superiores a los 120 l/cabeza de ganado/día para para instalaciones de ganado bovino de leche, con un máximo de 200 litros/cabeza de ganado y día, para lo que deberá aportarse informe justificativo suscrito por técnico competente.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-3511",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw3v3ca",
+ "proof_ids": []
+}

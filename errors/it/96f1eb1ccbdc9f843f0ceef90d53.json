@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96f1eb1ccbdc9f843f0ceef90d53",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1963/2363",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Modena.",
+ "provision": "normativa/dpr/1963/2363#pre~2",
+ "quoted_words": "Art. 181. - Alla Scuola sono ammessi i laureati in in Medicina e chirurgia; in Scienze biologiche, in Farmacia, in Medicina veterinaria ed in Chimica purche' abbiano superato durante il corso di studi gli esami di Fisiologia generale e di Farmacologia.",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckde044",
+ "proof_ids": []
+}

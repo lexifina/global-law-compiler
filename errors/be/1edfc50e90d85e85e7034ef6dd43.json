@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1edfc50e90d85e85e7034ef6dd43",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/affaires-economiques/1985/1985011261",
+ "act_title": "22 JUILLET 1985. - Loi sur la responsabilité civile dans le domaine de l'énergie nucléaire.",
+ "provision": "loi/affaires-economiques/1985/1985011261#art:35",
+ "quoted_words": "Les infractions aux articles 8, 9, 13, alinéa 2, et 15 et aux arrêtés pris en exécution des articles 31 et 32, sont punies d'un emprisonnement de trois mois à cinq ans et d'une amende de 1 000 francs à 50 000 francs ou d'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2022-01-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1985011261&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004d0fzf8",
+ "proof_ids": []
+}

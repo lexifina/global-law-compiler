@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe17a555a0386230ea7442f36cfa",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-1436",
+ "act_title": "Real Decreto 3482/2000, de 29 de diciembre, por el que se regula la indemnización compensatoria en determinadas zonas desfavorecidas.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-1436#art:1",
+ "quoted_words": "ación de la concesión de indemnizaciones compensatorias a los agricultores de las zonas desfavorecidas, previstas en el capítulo V, del Título II del Reglamento (CE) 1257/1999, del Consejo, de 17 de mayo, sobre ayudas al desarrollo rural a cargo del Fondo Europeo de Orientación y Garantía Agrarias (",
+ "reason": "cites Reglamento (CE) 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-1436",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpwsjfc",
+ "proof_ids": []
+}

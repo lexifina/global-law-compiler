@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d040bbd344fa6a6478f9198a9de",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/leis/1910/lei-2356-de-1910",
+ "act_title": "Fixa a despeza geral da Republica dos Estados Unidos do Brazil para o exercicio de 1911 e dá outras providencias (Lei nº 2.356, de 31/12/1910)",
+ "provision": "federal/leis/1910/lei-2356-de-1910#art:50",
+ "quoted_words": "mico,..........6:000$; 1 secretario, 8:400$; 1 bibliothecario 8:400$; 3 amanuenses, 10:800$; 1 conservador mecanico,.............3:600$; 2 auxiliares de de gabinete (mestres de officinas), 6:000$; 1 porteiro, 3:600$; 5 hedeis, 10:800$; 7 serventes, 8:400$; gratificação addicional a lentes que contam",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1910-12-31;2356",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xt6b06",
+ "proof_ids": []
+}

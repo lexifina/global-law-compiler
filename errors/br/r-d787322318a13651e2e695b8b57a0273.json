@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d787322318a13651e2e695b8b57a0273",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/555",
+ "act_title": "DECRETO Nº 555, DE 04 DE AGOSTO DE 2025",
+ "provision": "acts/decreto/2025/555#art:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/288d969f-1301-4d5f-b3d7-83e6e497320a/resource/30f0247c-989b-4228-9684-3520da6b7a62/download/cigadados_publicacoes_2025_08_08_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00785s1ca",
+ "proof_ids": []
+}

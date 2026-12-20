@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bae4ae740c503bc8c2b29f432c01",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2017/enacom-resolucion-2017-r66904",
+ "act_title": "Resolución 2931 -E ENACOM/17",
+ "provision": "acts/resolucion/2017/enacom-resolucion-2017-r66904#text",
+ "quoted_words": "30-70832816-9, Renglones N° 4 y 5 de la Órden de Compra N° 15/16, por un monto total de de PESOS",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2017/res2931.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00279wf2c",
+ "proof_ids": []
+}

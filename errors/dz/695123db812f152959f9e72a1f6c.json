@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "695123db812f152959f9e72a1f6c",
+ "country": "dz",
+ "kind": "Punctuation",
+ "act": "arrete/2012/12/31-portant-approbation-du-cahier-des-charges",
+ "act_title": "Arrêté du 17 Safar 1434 correspondant au 31 décembre 2012 portant approbation du cahier des charges fixant les normes de surface et de confort applicables aux logements destinés à la location-vente",
+ "provision": "arrete/2012/12/31-portant-approbation-du-cahier-des-charges#art:60",
+ "quoted_words": "Dans tous les cas, le type du matériau utilisé doit répondre à l’ensemble des exigences techniques en matière de résistance, de comportement, de durabilité, d’étanchéité, et de performances thermiques et acoustiques).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2013/F2013006.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00g7r5ef6",
+ "proof_ids": []
+}

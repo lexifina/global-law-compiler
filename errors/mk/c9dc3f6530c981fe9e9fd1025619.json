@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c9dc3f6530c981fe9e9fd1025619",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2020/sv225-53773",
+ "act_title": "Правилник за урбанистичко планирање",
+ "provision": "pravilnik/2020/sv225-53773#art:47",
+ "quoted_words": "15. градби од државно значење на издвоени подрачја вон населени места,",
+ "reason": "two subdivisions of one list are designated (15)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=53773",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k2yd0b2",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d768f6ec77a26588",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

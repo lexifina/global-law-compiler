@@ -1,0 +1,132 @@
+act	revision	from_path	to_path	relation	candidate	tax	why
+rvs	7e50e2bb00e	para-113.md	para-131.md	renumbered_from		0	same heading and body (commencement clause) under a new number; text comparison
+reks	34376e6909e	para-050.md	para-050.md	unknown	renumbered_from	0	omitted or repealed body under a new number; no content to confirm; candidate only
+tums	4f8a06bc18b	para-064.md	para-067.md	unknown	renumbered_from	1	omitted or repealed body under a new number; no content to confirm; candidate only
+tums	5f41d30055f	para-067.md	para-064.md	unknown	renumbered_from	1	omitted or repealed body under a new number; no content to confirm; candidate only
+taimks	b22c22dc797	para-85-86.md	para-086.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+ers	6188937c3ff	para-33-35.md	para-033.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+hms	154caf1d66b	para-110-111.md	para-111.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+tus	5038a532806	para-98-101.md	para-101.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+rsvs	c6c071eb297	para-82-93.md	para-082.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+vmts	9bc7c44c234	para-29-32.md	para-032.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+meras	a2199005b41	para-118-127.md	para-118.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+ers	6c397ea8034	para-012.md	para-12-13.md	text_changed		0	"heading ""# § 12 – 13¹."" on both sides; body ""[Kehtetud]"" became ""[Kehtetu]"" (FLAG-10130: content compared on rename)"
+tsmsrs	4e39b2d3a6b	para-066.md	para-12-99.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+aes	01de6a95a41	para-540.md	para-526-540.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+aes	01de6a95a41	para-074.md	para-73-74.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+loks	95b201ff0ca	preambul.md	para-77-81.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+rps	578a216ff68	preambul.md	para-46-58.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+rps	578a216ff68	preambul.md	para-39-40.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+vosrs	8c83ddf029c	preambul.md	para-123.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+kops	7783c1b1e6e	preambul.md	para-73-76.md	unknown	unknown	1	preamble beside a silent range; bodies state no status; candidate only
+hms	4117a816208	preambul.md	para-110-111.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+paks	706911370f9	preambul.md	para-34-35.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+relvs	ffb87f0e11a	preambul.md	para-92-97.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+elks	3c52cd5ff03	para-60-85.md	para-060.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+els	ecab25e8685	para-20-24.md	para-020.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+avts	5af51118342	para-048.md	para-048.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+veres	bac89c10ba3	para-029.md	para-029.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+hlus	0947ccb10c6	para-008.md	para-008.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+avts	2f9808ad0a8	para-059.md	para-059.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+rkls	e353d83e6f3	para-035.md	para-035.md	unknown		0	heading number unreadable (no key); no candidate given
+tdks	d3540112b07	para-054.md	para-054.md	unknown		0	heading number unreadable (no key); no candidate given
+kmsk	83fc2394b93	para-042.md	para-042.md	unknown		0	heading number unreadable (no key); no candidate given
+vos	7b224cf6dc7	para-734.md	para-734.md	unknown		0	unreadable heading in the layout commit; no number to compare
+ths	7b224cf6dc7	para-169b1.md	para-169b1.md	unknown		0	unreadable heading in the layout commit; no number to compare
+vass	88bd5734f7f	para-034.md	para-035.md	same		0	printed label in the heading unchanged; only the file name changed
+reks	89a31f8c9b3	para-050.md	para-051.md	same		0	printed label in the heading unchanged; only the file name changed
+ravs	446f79de62c	para-001b1.md	para-052b1.md	same		0	printed label in the heading unchanged; only the file name changed
+avrs	7f9c44a7f2d	para-038b1.md	para-039.md	same		0	printed label in the heading unchanged; only the file name changed
+ers	74636a37a4c	para-12-13.md	para-012.md	same		0	printed label in the heading unchanged; only the file name changed
+phs	f2d493b79ab	para-053b2.md	para-063b2.md	same		1	printed label in the heading unchanged; only the file name changed
+tsms	7b224cf6dc7	para-566.md	para-566.md	same		0	layout commit; heading and body unchanged at the same path
+kindlts	7b224cf6dc7	para-170.md	para-170.md	same		0	layout commit; heading and body unchanged at the same path
+tms	7b224cf6dc7	para-164.md	para-164.md	same		0	layout commit; heading and body unchanged at the same path
+igus	27f2436e23b	para-031.md	para-031.md	same		0	body unchanged at the same path; the 2026-11-17 record between is a byte-identical layout move and keeps the predecessor date (FLAG-10134); original 4eb65e5 label restored
+pandiks	bc9bb2822e9	para-066.md	para-066.md	same		0	body unchanged at the same path; the 2026-11-17 record between is a byte-identical layout move and keeps the predecessor date (FLAG-10134); original 4eb65e5 label restored
+pgs	32ba7f65c81	para-027.md	para-027.md	text_changed		0	same label and path; body words changed
+terks	b0839668e59	para-029.md	para-029.md	text_changed		0	same label and path; body words changed
+kmsk	76b92bfccb8	para-223.md		gone		0	file removed and no born file carries its label or text; nothing re-attached
+toms	d7472d0d142	para-046.md		gone		0	file removed and no born file carries its label or text; nothing re-attached
+rpls	40f23b8ef7b		para-025.md	new		0	file added and no removed file carries its label or text
+ifs	33f550e9a62		para-019.md	new		0	file added and no removed file carries its label or text
+nets	653d3982959	para-51-53.md	para-051.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+nets	653d3982959	para-51-53.md	para-053.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+msos	4ed24396f1c	para-96-102.md	para-096.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+sovs	278238f76fa	para-16-21.md	para-016.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+relvs	2f07b983b6f	para-92-97.md	para-092.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+rvs	0ea7717a032	para-112-130.md	para-112.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+rvs	7e50e2bb00e	para-112.md	para-112-130.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+tums	e4ea5408a5f	para-63-67.md	para-063.md	unknown	split_from	1	silent range heading divided into parts; bodies give no status; candidate only
+avrs	e86490742e8	para-44-45.md	para-044.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+itds	1eddca5587b	para-043.md	para-41-43.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+itds	1eddca5587b	para-41-42.md	para-41-43.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+maakats	3f3247cad4c	para-23-26.md	para-026.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+maakats	3f3247cad4c	para-23-26.md	para-23-25.md	unknown	split_from	0	silent range heading divided into parts; bodies give no status; candidate only
+vptks	46a5322e0ea	para-030.md	para-25-30.md	unknown	merged_into	0	parts folded into one silent range heading; bodies give no status; candidate only
+relvs	bd57b31522b	para-93-97.md	preambul.md	unknown	unknown	0	preamble beside a silent range; bodies state no status; candidate only
+krms	2db28710cf9	para-111.md		gone		0	file removed and no born file carries its label or text; nothing re-attached
+pats	0c51cd7898a	para-011.md	para-020b1.md	split_from		0	split: 1 sentences of § 11. carried to § 20¹.; "Prioriteedinõuet tõendavaid dokumente ei ole vaja esitada, kui prioriteedinõude aluseks on Eesti Vabariigis esitatud esmane patenditaotlus või kasulik"
+ks	dfb4fefc92c	para-117.md	para-131b1.md	split_from		0	split: 2 sentences of § 117. carried to § 131¹.; "Kohtunikuabi eriharidust andva rakenduskõrgkooli lõpetamisel loetakse ettevalmistusteenistus sooritatuks."
+elts	3927ab30723	para-058.md	para-058b1.md	split_from		0	split: 4 sentences of § 58. carried to § 58¹.; "- 3) toodetud elektrienergia kogus megavatt-tundides, tootmise ajavahemik, tootmise aeg tundides ja päritolutunnistuse andmise aeg;"
+postis	5fb0c96645c	para-037.md	para-036b1.md	split_from		0	split: 1 sentences of § 37. carried to § 36¹.; "Perioodilise väljaande saajale kättetoimetamine tuleb tagada kuuel päeval nädalas üks kord päevas."
+notdvs	fe2ebd39dfa	para-006.md	para-006b2.md	split_from		0	split: 1 sentences of § 6. carried to § 6².; "Kui komisjoni liikmel on komisjoni seisukohaga võrreldes eriarvamus, lisatakse see kirjalikult komisjoni seisukohale."
+nots	fa7e9c055a8	para-052.md	para-052b1.md	split_from		0	split: 3 sentences of § 52. carried to § 52¹.; "Notarite Koda kehtestab lepitus- ja vahekohtu reglemendi, milles sätestatakse lepitus- ja vahekohtu pädevus ja menetlus, arvestades tsiviilkohtumenetl"
+pists	28803883b4e	para-004.md	para-005.md	split_from		0	split: 1 sentences of § 4. carried to § 5.; "Sotsiaaltoetuste määr ei või olla väiksem eelmiseks eelarveaastaks kinnitatud määrast."
+relvs	ab4858c542e	para-062b2.md	para-062b3.md	split_from		0	split: 4 sentences of § 62². carried to § 62³.; "Kultuuriväärtuste kategooriasse kuuluvate relvade edasitoimetamine Eestist teise Euroopa Liidu liikmesriiki toimub käesoleva seadusega kehtestatud kor"
+ess	a03f9c444bb	para-048.md	para-048b1.md	split_from		0	split: 1 sentences of § 48. carried to § 48¹.; "Kavandatava kohustuse võib Konkurentsiamet kehtestada üksnes pärast seda, kui Euroopa Komisjon on andnud selleks loa."
+oks	ce07e481a2c	para-014.md	para-043b7.md	split_from		0	split: 2 sentences of § 14. carried to § 43⁷.; "Käesolevas paragrahvis sätestatud ametipensionile õiguse kaotamise korral säilib isikul õigus taotleda pensioni üldistel alustel."
+konks	3b7e76fb2ec	para-018.md	para-018b1.md	split_from		0	split: 1 sentences of § 18. carried to § 18¹.; "Tulude ja kulude arvestus peab võimaldama hinnata, kas ettevõtja toote või teenuse hind on mõistlikus vahekorras toote või teenuse väärtusega."
+konks	3b7e76fb2ec	para-028.md	para-028b1.md	split_from		0	split: 1 sentences of § 28. carried to § 28¹.; "Istungile kutsutud isiku kirjaliku põhjendatud taotluse alusel võib Konkurentsiamet ettenähtud tähtaega või kohta muuta."
+mgs	b1be71b1072	para-009.md	para-010b1.md	split_from		0	split: 2 sentences of § 9. carried to § 10¹.; "Kodutarbija gaasi müügileping võib sisaldada ka võrguteenuse osutamise lepingu sätteid, mis käsitlevad müüdava gaasi jaotamiseks vajalikku võrguteenus"
+jaats	935e30289ea	para-119.md	para-119b2.md	split_from		0	split: 1 sentences of § 119. carried to § 119².; "Keskkonnainspektsioon on kohustatud kontrollima vähemalt üks kord aastas tootjate ühenduse tegevuse vastavust jäätmeseadusega kehtestatud nõuetele."
+ravs	935e30289ea	para-100.md	para-101b1.md	split_from		0	split: 5 sentences of § 100. carried to § 101¹.; "- 2) lõpetada ravimi turustamine või väljastamine ning vajaduse korral nõuda ravimi turult kõrvaldamist, kui ravim ei vasta müügiloa andmise aluseks o"
+ttos	face801b326	para-019.md	para-019b2.md	split_from		0	split: 5 sentences of § 19. carried to § 19².; "- 1) hoiab oma tegevuse tõttu teatavaks saanud tootmis- ja ärisaladust, välja arvatud juhul, kui selle põhimõtte järgimisest tuleb loobuda töötajate t"
+lkindls	1c150411128	para-071.md	para-071b1.md	split_from		0	split: 1 sentences of § 71. carried to § 71¹.; "Fondi omavahendite miinimum on kümme protsenti fondi liikmete kohustusliku liikluskindlustuse tehniliste eraldiste summast koos edasikindlustusandja o"
+ifs	54a32dbc6e0	para-137.md	para-137b1.md	split_from		0	split: 1 sentences of § 137. carried to § 137¹.; "Kui pensionifondi valitsemine on fondivalitsejalt läinud üle depositooriumile, on depositooriumil erinevalt käesoleva seaduse § 136 lõike 4 teises lau"
+rls	b9a576abf2c	para-222.md	para-195b1.md	split_from		0	split: 1 sentences of § 222. carried to § 195¹.; "Väikelaeva või jeti juhtimise õigust tõendava dokumendi väljastamise eest tasutakse riigilõivu 26 eurot."
+tnvs	0e00b66eec1	para-054.md	para-056b1.md	split_from		0	split: 7 sentences of § 54. carried to § 56¹.; "Kontrolltehingut tegev ametiisik ei pea ennast tehingu tegemisel esitlema ega kandma vormiriietust, samuti ei pea ametiisik esitama ametitunnistust en"
+ravs	d10a42f3b7d	para-075.md	para-015b2.md	split_from		0	split: 1 sentences of § 75. carried to § 15².; "Teave avalikustatakse Ravimiameti peadirektori otsusel, kui see on vajalik inimese või looma elu või tervise või keskkonna kaitseks."
+ess	e53baf345a8	para-096.md	para-095b1.md	split_from		0	split: 2 sentences of § 96. carried to § 95¹.; "- 2) sideteenuse kirjeldus ja sellega seotud teiste teenuste kasutamise võimalused;"
+rhs	1e05a36d0aa	para-111.md	para-046b1.md	split_from		0	split: 4 sentences of § 111. carried to § 46¹.; "- 3) asjade ja ehitustööde hankelepingute puhul lisaks käesoleva lõike punktis 1 nimetatule muid pakkumuste hindamise kriteeriumidele vastavaid pakkum"
+sans	55414a7690d	para-015.md	para-015b1.md	split_from		0	split: 4 sentences of § 15. carried to § 15¹.; "- 3) kes on viimase viie aasta jooksul avalikust teenistusest distsiplinaarsüüteo eest vabastatud;"
+kmss	ae515591bd0	para-062.md	para-065b1.md	split_from		0	split: 2 sentences of § 62. carried to § 65¹.; "Juhised ei tohi olla vastuolus lepingu tingimustega ega ohutu meresõidu praktikaga."
+vees	4de5e28768d	para-196.md	para-196b1.md	split_from		0	split: 1 sentences of § 196. carried to § 196¹.; "Dispergent käesoleva seaduse tähenduses on pindaktiivsete ainete segu, mida kasutatakse naftasaaduste keskkonda sattumise korral orgaanilise lahusti k"
+ifs	b7e64a8aeb4	para-453.md	para-453b1.md	split_from		0	split: 1 sentences of § 453. carried to § 453¹.; "Väikefondi valitseja esitab Finantsinspektsioonile regulaarselt teavet vastavalt käesoleva seaduse §-s 454 sätestatule."
+ls	f2d04350b86	para-077.md	para-264b4.md	split_from		0	split: 1 sentences of § 77. carried to § 264⁴.; "Mootorsõiduki või selle haagise registrikanne taastub, kui sõiduk vastab kehtivatele tehnonõuetele ning läbib tehnonõuetele vastavuse kontrolli."
+kas	2b2cee0fbc6	para-048.md	para-048b1.md	split_from		0	split: 1 sentences of § 48. carried to § 48¹.; "Eeltoodud tähtaega ei kohaldata, kui dokumentide eelnev esitamine ei ole mõjuval põhjusel võimalik."
+vms	38453d3eb9e	para-060.md	para-062b1.md	split_from		0	split: 1 sentences of § 60. carried to § 62¹.; "Kui välismaalane taotleb viisat lühiajaliseks Eestis töötamiseks, peab tema lühiajaline Eestis töötamine olema eelnevalt Politsei- ja Piirivalveametis"
+ets	569e39cbe3c	para-004.md	para-004b1.md	split_from		0	split: 1 sentences of § 4. carried to § 4¹.; "Toetuse saaja on kohustatud tagastama mittesihipäraselt kasutatud toetuse summa."
+tubs	57051e7afda	para-024.md	para-031b1.md	split_from		0	split: 5 sentences of § 24. carried to § 31¹.; "Käitlemiseks keelatud suitsuvaba tubakatoodet võib füüsiline isik mitteärilisel eesmärgil liiduvälisest riigist Eestisse tuua koos temaga liikuvas pag"
+toidus	935e30289ea	para-048.md	para-047.md	split_from		0	split: 2 sentences of § 48. carried to § 47.; "Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 882/2004 artiklis 13 nimetatud situatsioonplaani ning artiklis 41 nimetatud mitmeaastase kontrollikava k"
+toidus	935e30289ea	para-048.md	para-049.md	split_from		0	split: 4 sentences of § 48. carried to § 49.; "- 1) ettevõtte, selle territooriumi, ruumide, seadmete, sisseseade ning veovahendite seisundit ja kasutamist;"
+paks	face801b326	para-017.md	para-017b2.md	split_from		0	split: 2 sentences of § 17. carried to § 17².; "- 3) pakendi ja pakendijäätmete käitlemisega seotud teenuste ostmisel esitatavad tingimused;"
+paks	face801b326	para-017.md	para-017b4.md	split_from		0	split: 2 sentences of § 17. carried to § 17⁴.; "- 3) kõigile pakendiettevõtjatele juurdepääs taaskasutusorganisatsiooni teenustele;"
+fis	1c150411128	para-047b6.md	para-047b7.md	split_from		0	split: 1 sentences of § 47⁶. carried to § 47⁷.; "- 1) aktsionäride koosseisu, juhtimisstruktuuri ja töökorralduse muudatused, milleks on vaja Inspektsiooni nõusolekut või luba;"
+fis	1c150411128	para-047b6.md	para-047b8.md	split_from		0	split: 20 sentences of § 47⁶. carried to § 47⁸.; "Inspektsioon teeb krediidiasutuste seaduse § 110¹ lõikes 1 sätestatud finantskonglomeraadi määramisel koostööd finantsjärelevalve asutustega, kes on a"
+lkindls	2d3f8cc2d73	para-030.md	para-028b1.md	split_from		0	split: 2 sentences of § 30. carried to § 28¹.; "Kui kahjustatud isiku töövõime vähenes pärast töövõimetushüvitise vähendamist, on tal õigus nõuda enda arstlikule läbivaatusele saatmist."
+lkindls	2d3f8cc2d73	para-030.md	para-029.md	split_from		0	split: 2 sentences of § 30. carried to § 29.; "Hüvitise ümberarvutamisel võetakse kahjustatud isiku netotulust enne kindlustusjuhtumit arvesse 60 protsenti."
+paks	5611c20ddbc	para-020.md	para-021b1.md	split_from		0	split: 2 sentences of § 20. carried to § 21¹.; "Pakendatud kauba müüja, kelle müügikoha suurus on 200 ruutmeetrit või üle 200 ruutmeetri, peab sellise pakendi tagasivõtmise, millele on kehtestatud t"
+paks	5611c20ddbc	para-020.md	para-012b1.md	split_from		0	split: 1 sentences of § 20. carried to § 12¹.; "Tagatisrahaga pakendeid lõppkasutajale või tarbijale müüv pakendiettevõtja ei saa tagatisrahaga pakendi tagasivõtmise kohustust taaskasutusorganisatsi"
+vss	6470f951b9e	para-015b4.md	para-023b3.md	split_from		0	split: 5 sentences of § 15⁴. carried to § 23³.; "- 6) vajaduse korral varustamine esmavajalike riietus- ja muude tarbeesemete ning isikliku hügieeni vahenditega;"
+kas	2b2cee0fbc6	para-062.md	para-058.md	split_from		0	split: 1 sentences of § 62. carried to § 58.; "Nomineerimiskomiteel on oma ülesannete täitmisel õigus kasutada välist hindajat."
+kasms	600ac516866	para-020b1.md	para-020.md	merged_into		0	merge: repealed § 20¹. text carried into § 20.; "Patendiamet keeldub registreerimistaotlust menetlusse võtmast, tehes registreerimistaotluse menetlusse võtmisest keeldumise otsuse, kui esitatud dokum"
+relvs	af24ead82ab	para-047.md	para-046.md	merged_into		0	merge: repealed § 47. text carried into § 46.; "Kontrollimise tulemuse kohta koostatakse akt kahes eksemplaris, millest üks antakse kontrollitavale isikule ja teine pannakse relvatoimikusse."
+lks	faf1384e2a0	para-019.md	para-020.md	merged_into		0	merge: repealed § 19. text carried into § 20.; "- 2) kinnisasja hõlmab osaliselt I kaitsekategooria liigi püsielupaik või kaitstava looduse üksikobjekti piiranguvöönd."
+kets	9edc4b120e7	para-033.md	para-032.md	merged_into		0	merge: repealed § 33. text carried into § 32.; "- 3) jäätmete keskkonda viimisel jäätmete kõrvaldamiskohtade kaupa."
+rahs	5887de38c40	para-051.md	para-052.md	merged_into		0	merge: repealed § 51. text carried into § 52.; "Häälte lugemise juures viibiv isik ei või häälte lugemise ruumi kaasa võtta sidevahendeid ega lahkuda sealt enne kella 20.00."
+vpts	1d2b8960756	para-013b1.md	para-184b4.md	merged_into		0	merge: repealed § 13¹. text carried into § 184⁴.; "Käesoleva paragrahvi lõikes 2 nimetatud mitteomakapitaliväärtpaberite emitent võib päritolulepinguriigiks valida üksnes ühe lepinguriigi ja see valik "
+kmss	ae515591bd0	para-077b4.md	para-061.md	merged_into		0	merge: repealed § 77⁴. text carried into § 61.; "Sõjalise riski esinemisel reisijateveo kestel ei või vastutuse piirmäär juhtumi kohta ületada 250 000 SDRi reisija kohta või 340 miljonit SDRi laeva k"
+rhs	88ef0c523ff	para-217.md	para-110.md	merged_into		0	merge: repealed § 217. text carried into § 110.; "Pakkujal ei ole õigust nõuda hankijalt pakkumuse esitamisega seotud kulude, kaasa arvatud pakkumuse ettevalmistamise ja riigihankes osalemisega seotud"
+vks	935e30289ea	para-021.md	para-020.md	merged_into		0	merge: repealed § 21. text carried into § 20.; "- 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine."
+vks	935e30289ea	para-022.md	para-020.md	merged_into		0	merge: repealed § 22. text carried into § 20.; "- 2) kütuse nõuetele vastavuse ja nõuetele vastavust tõendavate dokumentide kontrollimine kütuse käitlemisel;"
+vks	935e30289ea	para-023.md	para-020.md	merged_into		0	merge: repealed § 23. text carried into § 20.; "- 3) nõuetele mittevastava kütusega tehtavate toimingute heakskiitmine."
+ppvs	1ba3c230f5a	para-013.md	para-020.md	merged_into		0	merge: repealed § 13. text carried into § 20.; "- 5) andmekogusse kantavate andmete vastuvõtmise ja neile juurdepääsu üle arvestuse pidamise kord;"
+ppvs	1ba3c230f5a	para-025.md	para-020.md	merged_into		0	merge: repealed § 25. text carried into § 20.; "- 5) andmekogusse kantavate andmete vastuvõtmise ja neile juurdepääsu üle arvestuse pidamise kord;"
+paastes	935e30289ea	para-022.md	para-013b2.md	merged_into		0	merge: repealed § 22. text carried into § 13².; "Päästeamet võib päästesündmuse vältimiseks keelata jääle mineku siseveekogudel, kui see kujutab ohtu inimese elule, tervisele või keskkonnale."
+paastes	935e30289ea	para-023.md	para-013b2.md	merged_into		0	merge: repealed § 23. text carried into § 13².; "Kui valdaja isik on tuvastatav, tuleb teda esimesel võimalusel teavitada valdusesse sisenemisest."
+raks	ea375b50256	para-019.md	para-013b1.md	merged_into		0	merge: repealed § 19. text carried into § 13¹.; "Haigekassa on kohustatud kindlustatud isikule kande tegemisest samal päeval kirjalikult teatama."
+raks	ea375b50256	para-021.md	para-013b1.md	merged_into		0	merge: repealed § 21. text carried into § 13¹.; "Euroopa ravikindlustuskaardi ja asendussertifikaadi väljastamise tingimused ja korra kehtestab valdkonna eest vastutav minister määrusega."
+rls	996d52d777c	para-145.md	para-261b3.md	merged_into		0	merge: repealed § 145. text carried into § 261³.; "Rahvusvahelise bussiveo liiniloa taotluse läbivaatamise eest tasutakse riigilõivu 64 eurot."
+rls	996d52d777c	para-146.md	para-261b3.md	merged_into		0	merge: repealed § 146. text carried into § 261³.; "Liiniloa alusel korraldatava rahvusvahelise bussiveo sõiduplaani muutmise taotluse läbivaatamise eest tasutakse riigilõivu 52 eurot."
+taimks	935e30289ea	para-093.md	para-088b2.md	merged_into		0	merge: repealed § 93. text carried into § 88².; "Ohtlike taimekahjustajate analüüse tegev laboratoorium peab kasutama rahvusvaheliselt tunnustatud analüüsimeetodeid."

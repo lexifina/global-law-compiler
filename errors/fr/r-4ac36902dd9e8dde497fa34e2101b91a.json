@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4ac36902dd9e8dde497fa34e2101b91a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2016/53258_PLU_20161215",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Selle-Craonnaise",
+ "provision": "acts/reglement/2016/53258_PLU_20161215#title:v~2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_53258/6355e472c76e31f2290e212b463617ad/53258_reglement_20161215.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab4ahf2",
+ "proof_ids": []
+}

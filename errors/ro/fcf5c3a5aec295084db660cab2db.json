@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fcf5c3a5aec295084db660cab2db",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/finante/1995/1261",
+ "act_title": "Ordinul nr. 1.261/1995 privind lansarea emisiunii de titluri de stat cu discont seria D2.95.10.19",
+ "provision": "ordin/finante/1995/1261#art:3",
+ "quoted_words": "Data emisiunii este joi, 20 iunie 1995, cu scadența joi, 19 octombrie 1995.",
+ "reason": "'joi, 20 iunie 1995': 1995-06-20 is not a joi",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/7604",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020fq3q8b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_092af93a0efb2289",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

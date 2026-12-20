@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:3ad3078cdc93478fa3e924cf051f",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "directive/2006/43",
+ "act_title": "Directive 2006/43/EC of the European Parliament and of the Council of 17 May 2006 on statutory audits of annual accounts and consolidated accounts, amending Council Directives 78/660/EEC and 83/349/EEC and repealing Council Directive 84/253/EEC (Text with EEA relevance)",
+ "provision": "directive/2006/43#art:26",
+ "quoted_words": "2013/34/EC",
+ "reason": "2013/34: 34/34 European mentions use EU, consistent with 2013 numbering. Held title: Directive 2013/34/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0043",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j2br2e0",
+ "proof_ids": []
+}

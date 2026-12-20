@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7426849c8b97808db3b575337f9a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eeg_2014",
+ "act_title": "Gesetz für den Ausbau erneuerbarer Energien",
+ "provision": "bund/gesetze/eeg_2014#par:44c",
+ "quoted_words": "2. die Anhänge I und II der Richtlinie 2012/27/EU sowie die dazu erlassenen Leitlinien in der jeweils geltenden Fassung beachtet.",
+ "reason": "cites Richtlinie 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f1dnxb5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8366df48f82692f63820b729deeb",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-07-13-209818",
+ "act_title": "Arrêté du 13 juillet 2012 relatif aux conditions de production et de mise sur le marché de lait cru de bovinés, de petits ruminants et de solipèdes domestiques remis en l'état au consommateur final",
+ "provision": "textes/arrete/2012/arrete-2012-07-13-209818#art:2",
+ "quoted_words": "5° « Eau potable » : l'eau satisfaisant aux exigences minimales fixées par la directive 98/83/CE du Conseil du 3 novembre 1998 relative à la qualité des eaux destinées à la consommation humaine, conformément au g du 1 de l'article 2 du règlement (CE) n° 852/2004 susvisé ;",
+ "reason": "cites directive 98/83/CE, which is repealed since 2023-01-12 (replaced by CELEX 32020L2184)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mw0y4ca",
+ "proof_ids": []
+}

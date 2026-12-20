@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e1fb1b0e4d37c0b0ce1c36a8d8a",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/622",
+ "act_title": "Ustawa z dnia 19 marca 2004 r. Prawo celne",
+ "provision": "ustawa/2004/622#art:67",
+ "quoted_words": "4. Od ceł antydumpingowych zwracanych na podstawie decyzji Komisji Europejskiej, o której mowa w art. 11 ust. 8 rozporządzenia Rady (WE) nr 1225/2009 z dnia 30 listopada 2009 r. w sprawie ochrony przed przywozem produktów po cenach dumpingowych z krajów niebędących członkami Wspólnoty Europejskiej (",
+ "reason": "cites rozporządzenia Rady (WE) nr 1225/2009, which is repealed since 2016-07-19 (replaced by CELEX 32016R1036)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/622",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbqf3c",
+ "proof_ids": []
+}

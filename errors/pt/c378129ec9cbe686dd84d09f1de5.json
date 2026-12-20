@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c378129ec9cbe686dd84d09f1de5",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/2004/258",
+ "act_title": "Portaria n.º 258/2004",
+ "provision": "legislacao/portaria/2004/258#text",
+ "quoted_words": "Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia, que seja aprovado o quadro de pessoal da Secretaria-Geral do Ministério da Economia, constante do mapa anexo à presente portaria, da qual faz parte parte integrante.",
+ "reason": "'parte parte': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/258-2004-554396",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zdemcd1",
+ "proof_ids": []
+}

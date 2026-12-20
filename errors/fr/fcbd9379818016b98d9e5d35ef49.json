@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fcbd9379818016b98d9e5d35ef49",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2019/arrete-2019-07-18-995298",
+ "act_title": "Arrêté du 18 juillet 2019 relatif aux pneumatiques",
+ "provision": "textes/arrete/2019/arrete-2019-07-18-995298#art:1",
+ "quoted_words": "Toutefois, en application du point 5.4 de l'annexe II du règlement (UE) n° 458/2011 susvisé, un véhicule pourra être équipé de pneumatiques non homologués en vertu des dispositions précédentes si des conditions spéciales d'utilisation conduisent à utiliser des pneumatiques autres que ceux prévus par",
+ "reason": "cites règlement (UE) n° 458/2011, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ktq4y29",
+ "proof_ids": []
+}

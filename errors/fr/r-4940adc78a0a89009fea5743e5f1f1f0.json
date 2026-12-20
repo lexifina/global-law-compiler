@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4940adc78a0a89009fea5743e5f1f1f0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/06130_PLU_20220502",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Vallier-de-Thiey",
+ "provision": "acts/reglement/2022/06130_PLU_20220502#art:15~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_06130/3cc0bbe21915c02232981a803b0a7c77/06130_reglement_20220502.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2d2ra3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b99f1654b887ba45ae4471797168",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-17911",
+ "act_title": "Real Decreto 948/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de ayudas estatales destinadas a la ejecución de proyectos de inversión dentro del Plan de impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (III) en el marco del Plan de Recuperación, Transformación y Resiliencia.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-17911#art:3-4",
+ "quoted_words": "os indicadores y de la documentación soporte del gasto, publicidad, ejecución y controles efectuados, conforme a lo estipulado en el artículo 132 del Reglamento (UE, Euratom) 2018/1046 del Parlamento Europeo y del Consejo, de 18 de julio de 2018.\n\nb) Presentarán, al final de la ejecución de las medi",
+ "reason": "cites Reglamento (UE, Euratom) 2018/1046, which is repealed since 2024-09-29 (replaced by CELEX 32024R2509)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17911",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hveg0c9",
+ "proof_ids": []
+}

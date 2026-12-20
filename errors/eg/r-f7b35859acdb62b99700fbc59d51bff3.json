@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f7b35859acdb62b99700fbc59d51bff3",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1971/77-دستور-واحد-وسبعين",
+ "act_title": "دستور واحد وسبعين",
+ "provision": "قوانين/1971/77-دستور-واحد-وسبعين#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "constitution",
+ "language": "ar",
+ "provision_key": "p:00gth5xa5",
+ "proof_ids": []
+}

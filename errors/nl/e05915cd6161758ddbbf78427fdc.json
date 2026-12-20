@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e05915cd6161758ddbbf78427fdc",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/7964",
+ "act_title": "Remigratieregeling",
+ "provision": "ministeriele-regeling/2014/7964#art:4",
+ "quoted_words": "j. wetenschappelijk onderzoek in de zin van richtlijn 2005/71/EG van de Raad van 12 oktober 2005 betreffende een specifieke procedure voor de toelating van onderdanen van derde landen met het oog op wetenschappelijk onderzoek (PbEU L 289);",
+ "reason": "cites richtlijn 2005/71/EG, which is repealed since 2018-05-23 (replaced by CELEX 32016L0801)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034951",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvhdd71",
+ "proof_ids": []
+}

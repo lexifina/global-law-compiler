@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a753743099527f23e61abfe77c76",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/328",
+ "act_title": "Approvazione del Regolamento per l'esecuzione del Codice della",
+ "provision": "normativa/dpr/1952/328#regolamento-per:l/art:366",
+ "quoted_words": "Queste redigono, in calce al libro provvisorio e (dopo la vidimazione, sulla dichiarazione del comandante e alla presenza di due testimoni, apposito processo verbale, di cui trasmettono copia all'ufficio d'iscrizione della nave.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7yjt3a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83215a15b7aeb10385536dc81c8b",
+ "country": "itu",
+ "kind": "Repeated word",
+ "act": "T-REC-H.830.6-201704-I",
+ "act_title": "",
+ "provision": "T-REC-H.830.6-201704-I#text",
+ "quoted_words": "sending a MSH-12 = '2.5' inside a SOAP body to make the the HFS receiver respond",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-H.830.6-201704-I!!PDF-E&type=items",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:01cvczw87",
+ "proof_ids": []
+}

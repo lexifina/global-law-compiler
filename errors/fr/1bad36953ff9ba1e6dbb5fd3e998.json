@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1bad36953ff9ba1e6dbb5fd3e998",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-11-12-636724",
+ "act_title": "Arrêté du 12 novembre 2012 relatif à la mise en œuvre d'un plan de sortie de flotte pour les navires pêchant l'anguille en Méditerranée continentale",
+ "provision": "textes/arrete/2012/arrete-2012-11-12-636724#art:1",
+ "quoted_words": "Le bénéfice d'une aide à la cessation définitive d'activité pour les propriétaires de navires pêchant l'anguille en Méditerranée continentale est ouvert, en application de l'article 23 du règlement (CE) n° 1198/2006 du 27 juillet 2006 relatif au Fonds européen pour la pêche.",
+ "reason": "cites règlement (CE) n° 1198/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0508)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdjdb76",
+ "proof_ids": []
+}

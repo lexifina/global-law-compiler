@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "22a1dc599d8840baf801416d63d3",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2012/211",
+ "act_title": "Besluit meldingsformaliteiten en gegevensverwerkingen scheepvaart",
+ "provision": "amvb/2012/211#art:1",
+ "quoted_words": "– Uniek Europees scheepsidentificatienummer: nummer als bedoeld in artikel 2.18 van bijlage II van Richtlijn 2006/87/EG van het Europees Parlement en de Raad van 12 december 2006 tot vaststelling van de technische voorschriften voor binnenschepen en tot intrekking van Richtlijn 82/714/EEG van de Raa",
+ "reason": "cites Richtlijn 2006/87/EG, which is repealed since 2018-10-06 (replaced by CELEX 32016L1629)",
+ "official_url": "https://wetten.overheid.nl/BWBR0031560",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv509be",
+ "proof_ids": []
+}

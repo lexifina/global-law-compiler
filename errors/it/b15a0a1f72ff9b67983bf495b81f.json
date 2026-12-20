@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b15a0a1f72ff9b67983bf495b81f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/18",
+ "act_title": "Modifiche ed integrazioni alla legge regionale 12 marzo 2003, n. 5 (razionalizzazzione ed ammodernamento della rete distributiva dei carburanti).",
+ "provision": "acts/legge-regionale/2003/18#art:1",
+ "quoted_words": "1. Nell'Art. 9 della legge regionale 12 marzo 2003, n. 5 (razionalizzazione ed ammodernamento della rete distributiva dei carburanti la parola «autorizzazione» e' sostituita con la parola «concessione».",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/09/20/003R0645/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkvr05d",
+ "proof_ids": []
+}

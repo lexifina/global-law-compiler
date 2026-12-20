@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f50c6b607f3a82778b7d684c47f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1328",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese olearie, dei grassi, saponi ed affini.",
+ "provision": "normativa/dpr/1960/1328#ccnl:7/ottobre:1958/art:1",
+ "quoted_words": "Nell'assunzione delle donne e dei minori l'azienda (deve osservare le disposizioni stabilite dalla rispettiva legge.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cd31c9e",
+ "proof_ids": []
+}

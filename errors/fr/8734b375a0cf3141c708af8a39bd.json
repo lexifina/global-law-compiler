@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8734b375a0cf3141c708af8a39bd",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2013/arrete-2013-12-14-386471",
+ "act_title": "Arrêté du 14 décembre 2013 relatif aux prescriptions générales applicables aux installations relevant du régime de l'enregistrement au titre de la rubrique n° 2220 (préparation ou conservation de produits alimentaires d'origine végétale) de la nomenclature des installations classées pour la protection de l'environnement",
+ "provision": "textes/arrete/2013/arrete-2013-12-14-386471#art:11",
+ "quoted_words": "- les murs extérieurs sont construits en matériaux A2 s1 d0 (B s3 d0 pour les locaux frigorifiques s'ils sont visés par le dernier alinéa de l'article 11.2 ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kb2ms1f",
+ "proof_ids": []
+}

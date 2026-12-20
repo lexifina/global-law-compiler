@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "747ff421d574168b711d2f1609b6",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:r6225-9",
+ "quoted_words": "2° Les données nominatives de la personne concernée (nom, prénom[s]), date de naissance, lieu de naissance, adresse postale, adresse électronique et téléphone) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwkf757",
+ "proof_ids": []
+}

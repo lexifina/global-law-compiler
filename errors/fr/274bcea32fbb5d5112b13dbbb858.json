@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "274bcea32fbb5d5112b13dbbb858",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:d420-5",
+ "quoted_words": "Le règlement délégué (UE) 2017/591 de la Commission du 1er décembre 2016 précise la définition des contrats de gré à gré économiquement équivalents.",
+ "reason": "cites règlement délégué (UE) 2017/591, which is repealed since 2022-08-14 (replaced by CELEX 32022R1302)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7h0s80",
+ "proof_ids": []
+}

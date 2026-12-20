@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c832806761f21ded4747c1e32857",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/2007/07-100-portant-organisation-et-fonctionnement-du",
+ "act_title": "Arrêté n° 07-100 du 30 avril 2007",
+ "provision": "arretes/2007/07-100-portant-organisation-et-fonctionnement-du#art:7",
+ "quoted_words": "Direction de la Centrale Pharmaceutique d’Achats CPA);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-07-100-2007-04-30-pr-pm-msp/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022755f32",
+ "proof_ids": []
+}

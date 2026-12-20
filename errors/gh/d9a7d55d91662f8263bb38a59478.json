@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d9a7d55d91662f8263bb38a59478",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1996/528-pesticides-control-management",
+ "act_title": "Pesticides Control and Management Act, 1996 (Act 528)",
+ "provision": "acts/1996/528-pesticides-control-management#sec:33",
+ "quoted_words": "commits an offence and is liable on conviction to a fine not exceeding ¢500,000 or to imprisonment for a term not exceeding 6 months or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1996-12-23",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1909",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv17k03",
+ "proof_ids": []
+}

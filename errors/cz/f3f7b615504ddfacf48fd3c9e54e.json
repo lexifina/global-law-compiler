@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3f7b615504ddfacf48fd3c9e54e",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/obec-horni-lukavice/2025/1",
+ "act_title": "Obecně závazná vyhláška obce Horní Lukavice kterou se vydává požární řád obce",
+ "provision": "local/plzensky/obec-horni-lukavice/2025/1#art:11",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany z požárního poplachového plánu Plzeňského kraje kraje.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPKNZ5MGHDNXJOM",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e7vnqcf",
+ "proof_ids": []
+}

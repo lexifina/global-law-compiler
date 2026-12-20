@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b1145d34bd1cac09f5b0fb9375c",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "1993/07/arrete-1993-06-11-529300",
+ "act_title": "Arrêté du 11 juin 1993 portant modification du Catalogue officiel des espèces et variétés de plantes cultivées en France (semences potagères)",
+ "provision": "1993/07/arrete-1993-06-11-529300#art:4",
+ "quoted_words": "semences peuvent être soit certifiées en tant que « semences de base » ou « semences certifiées », soit contrôlées en tant que « semences standards » (rubrique a, des variétés de plantes potagères désignées ci-après :\n\nAubergine : Bonica.\n\nCarotte : Amca, Banjo, Bingo, Tino.\n\nChicorée scarole : Sole",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mv11547",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:dccd00ec49251f92b6e5430ef53f6b9a",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/2001/390-2001-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 390/2001 - RECLAMO N§ 702/00 LAURIA CARLOS S.A. S /RECURSO JERARQUICO CONTRA RESOL. DEL FUNCIONARIO RESPONSABLE. \\\" RATIFICASE LO RESUELTO POR EL FUNCIONARIO RESPONSABLE.",
+ "provision": "acts/resolucion-mj/2001/390-2001-t1-r9#text",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=390&Ano=2001&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c1fyf5",
+ "proof_ids": []
+}

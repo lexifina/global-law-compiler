@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a2b7839db5d07cdc5a82b69dffb6",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2009/ured5022",
+ "act_title": "Uredba o ureditvi trga s hmeljem",
+ "provision": "acts/uredba/2009/ured5022#art:1",
+ "quoted_words": "-       Uredbe Komisije (ES) št. 1557/2006 z dne 18. oktobra 2006 o podrobnih pravilih za uporabo Uredbe Sveta (ES) št. 1952/2005 glede registracije pogodb in sporočanja podatkov v sektorju hmelja (UL L št. 288 z dne 19. 10. 2006, str. 18), zadnjič spremenjene z Uredbo Komisije (EU) št. 173/2011 z d",
+ "reason": "cites Uredbe Komisije (ES) št. 1557/2006, which is repealed since 2017-07-10 (replaced by CELEX 32017R1185)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED5022",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021k09xa8",
+ "proof_ids": []
+}

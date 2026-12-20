@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb51c8a4f9f6d682dc283e101a99",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/157",
+ "act_title": "DECRETO Nº 157/2019",
+ "provision": "acts/decreto/2019/157#art:32",
+ "quoted_words": "Art. 32 Encerrada a discussão, poderá ser concedida a palavra, a cada membro do Conselho, pelo prazo máximo e improrrogável de 5 (três) minutos, para encaminhamento da votação.",
+ "reason": "'5 (três)': the words say 3, the figures 5",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2eee333a-fb33-48ce-a9b5-229ba253b831/resource/db4eec6e-af65-4708-a8a6-a50bd15008fa/download/cigadados_publicacoes_2019_09_05.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0083ng96a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f8a0f02503356227e2ed676fbe73",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1328",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese olearie, dei grassi, saponi ed affini.",
+ "provision": "normativa/dpr/1960/1328#ccnl:7/ottobre:1958/art:13-3",
+ "quoted_words": "1) stipendio minimo contrattuale - aumenti periodici di anzianita' - eventuali aumenti di merito ed eventuali altre eccedenze sul minimo contrattuale);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cd31yd1",
+ "proof_ids": []
+}

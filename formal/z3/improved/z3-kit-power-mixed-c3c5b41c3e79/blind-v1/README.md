@@ -1,0 +1,15 @@
+# 17 Dec 2026 | power: software reviewers
+
+Run `nice -n12 bash check.sh` here. No solver questions, legal evidence, or changes to the 202 dispositions. Compare two pre-existing implementations on their ability to catch incorrect two-slot answer vectors, not on interpretation of provisions.
+
+* `coverage.json` lists the SHA256 input keys per receipt, in base, twin, erased clean, erased fault, supplement order. 1,010 uses, 79 unique arrays. The earlier 441-input selection pool contributed 440 more; it is not a holdout. Separately generate all 63 × 63 ordered pairs of nonempty masks on three actors × two ticks with fresh labels, using singleton windows and reverse grant order. This adds 3,969 previously unused arrays, with gold from missing mask bits, not either reviewer. Check supplied labels and masks against `power_contrast1.hits` (set subtraction), which also labels the old pool. Validate all 4,488 arrays with the pinned schema. Trial keys hash sorted compact ASCII JSON with LF; dictionaries are sorted, lists are not.
+* `predict.py` runs in separate processes receiving only opaque keys and arrays, before candidate labels are constructed. One evaluator uses `mixed_plain1` interval subtraction and merging; a second uses the isolated `verify.vector` nested loops. A third, a deliberately degraded control using the same nested loop with `no_window`, ignores grant timing. No evaluator takes expected values, options, IDs, roles or other predictions. `judge.py` receives only pseudonymous prediction streams and the keyed reference/challenge matrix. Names derive from pinned parent checksum file and mode, not accuracy. Commit the anonymous score digest in `reveal.json` before interpreting the winners. Rebuild and byte-compare all three output files. Blinding is at process interfaces, not a filesystem sandbox or a claim of independent human review. The two correct evaluators were known to agree on historical cases.
+* Each distinct array gets 16 challenges: correct answer, all three nonzero bit flips and twelve software mutants. The judge flags a candidate iff it differs from the evaluator's prediction. Only actual differences from gold count as faults. Identical outcomes of distinct challenges are counted per challenge, **not** independent examples. `anonymous.json` records the per-mutant breakdown (omitted buckets zero). Keep all streams not dominated on both missed faults and false alarms, requiring strict improvement on at least one metric to discard a stream.
+
+| evaluator | wrong vectors | detected faults | missed faults | false alarms | correct accepts |
+|---|---:|---:|---:|---:|---:|
+| interval | 0 | 38,680 | 0 | 0 | 33,128 |
+| nested | 0 | 38,680 | 0 | 0 | 33,128 |
+| inventory control | 1,912 | 28,468 | 10,212 | 11,680 | 21,448 |
+
+Keep both exact checks: tied on this battery, with different implementation risks. The control demonstrates discrimination: e.g. X active only at 0, grant X at 1 and Y at 0, should flag slot 0 only. The inventory accepts X too early. Nothing here measures whether an actor, instrument or time window was taken correctly from law. These controls cannot cure L014 or L018.

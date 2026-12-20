@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7cd1b55b179b4a003d41a7173053",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2012",
+ "act_title": "",
+ "provision": "acts/reglamento/2012#scjn:87791",
+ "quoted_words": "En todo lo no previsto en el presente Reglamento se aplicará lo dispuesto de manera supletoria la (sic) Ley de Procedimiento Administrativo del Distrito Federal y el Código de Procedimientos Civiles para para (sic) el Distrito Federal.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m14mvf1",
+ "proof_ids": []
+}

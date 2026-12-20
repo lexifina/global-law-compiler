@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb45ec8031aff65261247aa4c4d4",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d361-30",
+ "quoted_words": "n prévu à l'article D. 361-25 valorisée aux prix figurant au barème prévu à l'article D. 361-14 ; il est augmenté des aides perçues en application du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 au titre de l'année civile précédant l'année de survenance du sini",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7a9m4f",
+ "proof_ids": []
+}

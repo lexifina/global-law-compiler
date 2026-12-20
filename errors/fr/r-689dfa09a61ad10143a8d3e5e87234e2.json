@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:689dfa09a61ad10143a8d3e5e87234e2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/57628_PLU_20241126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sarralbe",
+ "provision": "acts/reglement/2024/57628_PLU_20241126#art:2~2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57628/aeb9f8717097883f864a8b67405d249e/57628_reglement_20241126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2j8442",
+ "proof_ids": []
+}

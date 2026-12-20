@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ab3d0be5a47f9c6f2896cdcbf146",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2008/sd-0493-a3-lezaye-to-ramsey-road-temporary-imposition-of-30-mph-speed-limit-order-2008",
+ "act_title": "A3 Lezaye to Ramsey Road (Temporary Imposition of 30 mph Speed Limit) Order 2008",
+ "provision": "statutory-documents/2008/sd-0493-a3-lezaye-to-ramsey-road-temporary-imposition-of-30-mph-speed-limit-order-2008#text",
+ "quoted_words": "Limit) Order 2008 and shall come into operation on Saturday 27 June 2008.",
+ "reason": "'Saturday 27 June 2008': 2008-06-27 is not a Saturday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8fb819d6df0b70e2",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

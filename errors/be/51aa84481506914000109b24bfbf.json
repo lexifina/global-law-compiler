@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51aa84481506914000109b24bfbf",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1956/1956071201",
+ "act_title": "12 JUILLET 1956. - Loi établissant le statut des autoroutes",
+ "provision": "loi/justel/1956/1956071201#art:13",
+ "quoted_words": "§ 1. Les infractions aux dispositions des articles 4, 6 et 10, alinéa 2, de la présente loi, ou aux règlements pris en exécution de l'article 10, alinéa 1er, sont punies d'un emprisonnement de huit jours à quatorze jours et d'une amende de 26 francs à 200 francs, ou de l'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-06",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1956071201&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bnma82",
+ "proof_ids": []
+}

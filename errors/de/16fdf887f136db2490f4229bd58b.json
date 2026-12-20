@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16fdf887f136db2490f4229bd58b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/sgb_5",
+ "act_title": "Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477)",
+ "provision": "bund/gesetze/sgb_5#par:33a",
+ "quoted_words": "asse nach Absatz 1 Satz 1 sind solche, die der Risikoklasse I oder IIa nach § 13 Absatz 1 des Medizinproduktegesetzes in Verbindung mit Anhang IX der Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte (ABl. L 169 vom 12.7.1993, S. 1), die zuletzt durch die Verordnung (EU) 2020/561",
+ "reason": "cites Richtlinie 93/42/EWG, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewnzf3b",
+ "proof_ids": []
+}

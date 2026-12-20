@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a63e08db0b398d995d7ba60d72de",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "acts/legge-regionale/1992/14",
+ "act_title": "Proroga della concessione di garanzia fidejussoria per anticipazione straordinaria di cassa in favore della Azienda autonoma di soggiorno e turismo di Pescara.",
+ "provision": "acts/legge-regionale/1992/14#art:1",
+ "quoted_words": "La legge regionale 28 dicembre 1989, n. 109, gia' oggetto di proroga con la legge regionale 9 dicembre 1990, n. 74, e' ulteriormente prorogata a tutto il 31 giugno 1992.",
+ "reason": "'31 giugno 1992': no such date",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1992/06/20/092R0421/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bppmp6d",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_3d328510b0cc77b3",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

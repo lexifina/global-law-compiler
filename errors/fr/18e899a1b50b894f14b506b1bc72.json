@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18e899a1b50b894f14b506b1bc72",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-12-07-054864",
+ "act_title": "Arrêté du 7 décembre 2006 relatif aux inspections au sol des aéronefs.",
+ "provision": "textes/arrete/2006/arrete-2006-12-07-054864#art:3",
+ "quoted_words": "Le rapport d'inspection des aéronefs des pays tiers, au sens de l'article 2 de la directive 2004/36/CE du Parlement européen et du Conseil du 21 avril 2004 concernant la sécurité des aéronefs des pays tiers empruntant des aéroports communautaires, est établi suivant le modèle figurant en annexe I (n",
+ "reason": "cites directive 2004/36/CE, which is repealed since 2012-07-04 (replaced by CELEX 32008R0216)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzs1g3b",
+ "proof_ids": []
+}

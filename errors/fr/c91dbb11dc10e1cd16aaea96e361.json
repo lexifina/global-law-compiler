@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c91dbb11dc10e1cd16aaea96e361",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2001/01/reglement-2001-01-28-404521",
+ "act_title": "Abrogation du règlement du jeu de loterie instantanée de La Française des jeux dénommé « Avec l'équipe de France olympique à Sydney 2000 » et avis de clôture de l'émission no 1",
+ "provision": "2001/01/reglement-2001-01-28-404521#text",
+ "quoted_words": "au Journal officiel le 28 mai 2000, puis modifié le 12 juillet 2000, avec publication au Journal officiel du 28 juillet 2000, est abrogé à compter du mercredi 3 mars 2001.\n\nL'émission no 1 code jeu 70001 des tickets du jeu « Avec l'équipe de France olympique à Sydney 2000 » sera clôturée le mercredi",
+ "reason": "'mercredi 3 mars 2001': 2001-03-03 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ka8vh5f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_6f78553b54b221cd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

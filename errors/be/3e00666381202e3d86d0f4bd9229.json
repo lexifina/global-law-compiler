@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "3e00666381202e3d86d0f4bd9229",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/sante-publique-securite-chaine-alimentaire-envir/2006/2006022499",
+ "act_title": "10 mai 2006. - Arrêté royal octroyant un subside au Centre interuniversitaire belge de Recherche et d'Action.",
+ "provision": "arrete/sante-publique-securite-chaine-alimentaire-envir/2006/2006022499#art:5",
+ "quoted_words": "atre tranches : 1° 30.000 EUR le 15 mars 2006 après présentation et approbation d'un plan de travail par le comité d'accompagnement; 2° 30.000 EUR le 31 juin 2006 sur présentation et approbation du comité d'accompagnement d'un rapport intermédiaire et de pièces justificatives pour un montant d'au mo",
+ "reason": "'31 juin 2006': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2006022499.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004vqe2a8",
+ "proof_ids": [
+  "pf-1402003c310f#date_2006_6_31",
+  "pf-7460665ea9f2#cal_a875642fba380d6a",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

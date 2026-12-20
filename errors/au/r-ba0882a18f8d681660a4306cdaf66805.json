@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ba0882a18f8d681660a4306cdaf66805",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/C2026A00087",
+ "act_title": "Regulatory Reform Omnibus Act 2026",
+ "provision": "acts/C2026A00087#sch:3~7",
+ "quoted_words": "this this",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2026A00087',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0034s39b3",
+ "proof_ids": []
+}

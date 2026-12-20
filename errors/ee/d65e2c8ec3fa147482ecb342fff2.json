@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d65e2c8ec3fa147482ecb342fff2",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/rahapts",
+ "act_title": "Rahapesu ja terrorismi rahastamise tõkestamise seadus (RahaPTS)",
+ "provision": "seadused/rahapts#para:3",
+ "quoted_words": "- 1) sularaha on Euroopa Parlamendi ja nõukogu määruse (EÜ) nr 1889/2005 ühendusse sisse toodava või ühendusest välja viidava sularaha kontrollimise kohta (ELT L 309, 25.11.2005, lk 9–12) artikli 2 lõikes 2 nimetatu;",
+ "reason": "cites määruse (EÜ) nr 1889/2005, which is repealed since 2021-06-02 (replaced by CELEX 32018R1672)",
+ "official_url": "https://www.riigiteataja.ee/akt/121112026010",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqpmz01",
+ "proof_ids": []
+}

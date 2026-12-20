@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1fc8e0d71d19657c5a5bd8c4262c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2019/08/arrete-2019-08-19-939959",
+ "act_title": "Arrêté du 19 août 2019 portant création d'une zone interdite temporaire dans la région de Lille (Nord), identifiée ZIT Course, dans la région d'information de vol de Paris",
+ "provision": "2019/08/arrete-2019-08-19-939959#art:4",
+ "quoted_words": "Active le samedi 31 août 2018 de 05h00 à 12h00.",
+ "reason": "'samedi 31 août 2018': 2018-08-31 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k67ckcd",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_55e463372de2db11",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

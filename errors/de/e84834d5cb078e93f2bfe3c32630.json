@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e84834d5cb078e93f2bfe3c32630",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/kagb",
+ "act_title": "Kapitalanlagegesetzbuch",
+ "provision": "bund/gesetze/kagb#par:24",
+ "quoted_words": "und Drittstaaten sind die Bestimmungen des Artikels 15 der Richtlinie 2004/39/EG entsprechend anzuwenden. Für diesen Zweck sind die in Artikel 15 der Richtlinie 2004/39/EG genannten Ausdrücke „Wertpapierfirma“ und „Wertpapierfirmen“ als „OGAW-Kapitalverwaltungsgesellschaft“ beziehungsweise „OGAW-Kap",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6mqnaa",
+ "proof_ids": []
+}

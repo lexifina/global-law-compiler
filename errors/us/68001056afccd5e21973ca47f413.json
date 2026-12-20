@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68001056afccd5e21973ca47f413",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/resolution/2022/zoning-resolution",
+ "act_title": "Violet Township Zoning Resolution",
+ "provision": "acts/resolution/2022/zoning-resolution#sec:iii",
+ "quoted_words": "facilities, the first- floor area may be reduced to not less than six hundred (650)",
+ "reason": "'six hundred (650)': the words say 600, the figures 650",
+ "official_url": "https://www.fairfieldcountyohio.gov/rpc/pdf/Violet-Twp-Zoning-Text.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026gga3b6",
+ "proof_ids": []
+}

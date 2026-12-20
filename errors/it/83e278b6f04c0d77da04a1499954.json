@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83e278b6f04c0d77da04a1499954",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1969/500",
+ "act_title": "Dichiarazione di ente ospedaliero dell'ospedale \"Viarana\", con sede in Besana-Brianza.",
+ "provision": "normativa/dpr/1969/500#art:1",
+ "quoted_words": "al ricovero ed alla cura degli infermi, in conformita' dell'art. 2 dello statuto approvato con decreto del Presidente della Repubblica 18 aprile 1963) Visti gli articoli 3, 4, 9 e 54 della legge stessa;\n\nSulla proposta del Ministro per la sanita', di concerto con il Ministro per l'interno;\n\nDecreta",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ce72c67",
+ "proof_ids": []
+}

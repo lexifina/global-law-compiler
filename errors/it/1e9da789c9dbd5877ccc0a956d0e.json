@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e9da789c9dbd5877ccc0a956d0e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/21",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione autonoma Valle d'Aosta (legge finanziaria per gli anni 2004/2006). Modificazioni di leggi regionali ed altri interventi.",
+ "provision": "acts/legge-regionale/2003/21#art:48",
+ "quoted_words": "1. La giunta regionale e' autorizzata ad affidare la gestione e lo sviluppo) dell'aeroporto «Corrado Gex» ad apposita societa' di capitali da costituire secondo le procedure di cui al decreto ministeriale 12 novembre 1997, n. 521 (Regolamermto recante norme di attuazione delle disposizioni di cui al",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/04/24/004R0118/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhwe188",
+ "proof_ids": []
+}

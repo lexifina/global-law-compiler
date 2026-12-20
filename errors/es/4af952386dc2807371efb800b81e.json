@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4af952386dc2807371efb800b81e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1995/BOE-A-1995-8639",
+ "act_title": "Real Decreto 560/1995, de 7 de abril, por el que se establece las tallas mínimas de determinadas especies pesqueras.",
+ "provision": "estatal/real-decreto/1995/BOE-A-1995-8639#art:2",
+ "quoted_words": "La talla de los peces, crustáceos y moluscos se medirá de conformidad con las disposiciones del apartado 2 del artículo 5 del Reglamento (CEE) 3094/86, de 7 de octubre.",
+ "reason": "cites Reglamento (CEE) 3094/86, which is repealed since 1997-04-29 (replaced by CELEX 31997R0894)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-8639",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hp6hf93",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3213e2a7e62b075c4e9cca13b70e",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2020/BOE-A-2020-13115",
+ "act_title": "Real Decreto 929/2020, de 27 de octubre, sobre seguridad operacional e interoperabilidad ferroviarias.",
+ "provision": "estatal/real-decreto/2020/BOE-A-2020-13115#disp-adicional:4",
+ "quoted_words": "ación de los Ferrocarriles Españoles» para efectuar la catalogación de los vehículos ferroviarios históricos, que cumplan los requisitos establecidos en en el apartado 1 del artículo 71, así como a mantener actualizado un Catálogo de vehículos ferroviarios históricos donde consten sus aspectos y car",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-13115",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hv0fa82",
+ "proof_ids": []
+}

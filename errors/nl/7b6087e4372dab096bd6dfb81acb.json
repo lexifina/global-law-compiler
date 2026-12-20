@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b6087e4372dab096bd6dfb81acb",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/26383",
+ "act_title": "Regeling handhaving en overige zaken Wet dieren",
+ "provision": "ministeriele-regeling/2012/26383#art:1-1",
+ "quoted_words": "verordening (EU) nr. 2021/934: uitvoeringsverordening (EU) 2019/934 van de Commissie van 9 juni 2021 tot vaststelling van bijzondere maatregelen ter bestrijding van klassieke varkenspest (PbEU 2021, L 204);",
+ "reason": "cites verordening (EU) nr. 2021/934, which is expired since 2026-06-13",
+ "official_url": "https://wetten.overheid.nl/BWBR0032523",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv98mb7",
+ "proof_ids": []
+}

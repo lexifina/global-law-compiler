@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e379a6037d188b8a2a118924794a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1993/43",
+ "act_title": "Rifinanziamento dell'art. 4, secondo comma, lettera b) e lettera c) della legge regionale 6 luglio 1984, n. 30, e successive modificazioni, recanti interventi regionali in materia di agricoltura.",
+ "provision": "acts/legge-regionale/1993/43#art:3",
+ "quoted_words": "cap. 69020 (fondo globale per il finanziamento di spese di investimento) a valere sull'accertamento previsto all'allegato n. 8 del bilancio in corso (D - Sviluppo Economico - 6. Interventi settoriali - 6.1. Agricoltura - 6.1.4. Interventi nel settore agricolo - su detto intervento risulta quindi di",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1993/10/16/093R0453/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhp1866",
+ "proof_ids": []
+}

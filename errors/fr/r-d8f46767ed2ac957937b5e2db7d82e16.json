@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d8f46767ed2ac957937b5e2db7d82e16",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/90010_PLU_20210210",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Belfort",
+ "provision": "acts/reglement/2021/90010_PLU_20210210#ann:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90010/a050921b640a37de2c0a7c3ca922fd56/90010_reglement_20210210.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv9yy38",
+ "proof_ids": []
+}

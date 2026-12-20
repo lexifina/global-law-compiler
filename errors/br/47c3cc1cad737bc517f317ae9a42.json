@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47c3cc1cad737bc517f317ae9a42",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/cvm/resolucoes/2023/resolucao-cvm-190-de-2023",
+ "act_title": "Resolução CVM nº 190, de 2023",
+ "provision": "reguladores/cvm/resolucoes/2023/resolucao-cvm-190-de-2023#ann",
+ "quoted_words": "Resposta - Considerando a aplicação do ajuste a valor presente de maneira consistente com os demais Pronunciamentos do CPC, é importante observar o que estabelece o CPC 47, que trata de de receita de contrato com cliente:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009nzst6e",
+ "proof_ids": []
+}

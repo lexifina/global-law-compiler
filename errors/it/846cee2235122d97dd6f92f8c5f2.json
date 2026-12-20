@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "846cee2235122d97dd6f92f8c5f2",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1960/1359",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese della gomma, dei cavi elettrici ed affini.",
+ "provision": "normativa/dpr/1960/1359#ccnl:10/febbraio:1959/part:i/art:4",
+ "quoted_words": "12) Conduttori di Macchine per isolamenti in in gomma e resine (dischi trafile e taping);",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdxj2f1",
+ "proof_ids": []
+}

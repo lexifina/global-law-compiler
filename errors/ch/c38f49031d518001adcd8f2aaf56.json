@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c38f49031d518001adcd8f2aaf56",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-7-1-10",
+ "act_title": "Arbeitszeitreglement der Stadt Solothurn",
+ "provision": "1-7-1-10#art:1",
+ "quoted_words": "1 Dieses Reglement regelt die Ausführungsbestimmungen zur Arbeitszeit, insbesondere zu Arbeitszeitmodellen, Arbeitszeitrahmen, Zeiterfassung, Teilzeitbeschäftigung, Jobsharing, Homeoffice usw. Es gilt für das Gemeindepersonal der Stadt Solothurn gemäss § 2 DGO (SRS 1.7-1.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://reglemente.stadt-solothurn.ch/app/de/texts_of_law/1.7-1.10",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b89yab5",
+ "proof_ids": []
+}

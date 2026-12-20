@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a030a96a8afe861fad65e397b83",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2016/prav12268",
+ "act_title": "Pravilnik o elektromagnetni združljivosti",
+ "provision": "acts/pravilnik/2016/prav12268#art:2",
+ "quoted_words": "1.      opremo, ki jo opredeljuje Direktiva 1999/5/ES Evropskega parlamenta in Sveta z dne 9. marca 1999 o radijski opremi in telekomunikacijski terminalski opremi ter medsebojnem priznavanju skladnosti te opreme (UL L št. 91 z dne 7. 4. 1999, str. 254);",
+ "reason": "cites Direktiva 1999/5/ES, which is repealed since 2016-06-12 (replaced by CELEX 32014L0053)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV12268",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021gtgxd1",
+ "proof_ids": []
+}

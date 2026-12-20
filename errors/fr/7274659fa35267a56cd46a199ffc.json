@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7274659fa35267a56cd46a199ffc",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/06/arrete-2004-06-15-255446",
+ "act_title": "Arrêté du 15 juin 2004 autorisant au titre de l'année 2005 l'ouverture et fixant la date des épreuves écrites des concours pour le recrutement d'inspectrices et d'inspecteurs du permis de conduire et de la sécurité routière du ministère de l'équipement, des transports, de l'aménagement du territoire, du tourisme et de la mer",
+ "provision": "2004/06/arrete-2004-06-15-255446#text",
+ "quoted_words": "Pour la téléinscription directe, suivre les indications fournies sur les sites internet et intranet ; la date limite pour la téléinscription est le jeudi 31 juillet 2004, à minuit, heure de Paris.",
+ "reason": "'jeudi 31 juillet 2004': 2004-07-31 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kr87v76",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_27cf549f4bcbd866",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

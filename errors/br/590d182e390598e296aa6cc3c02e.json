@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "590d182e390598e296aa6cc3c02e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/portaria/2026/206",
+ "act_title": "PORTARIA N° 206/2026/GSF-SEFAZ",
+ "provision": "acts/portaria/2026/206#text",
+ "quoted_words": "bito da Secretaria de Estado de Fazenda, conforme disposições dos artigos 8º e artigo 10 do Decreto Estadual nº 110/2003 e do artigo 3º, inciso II, e artigos artigos 6º e 7º do Decreto Estadual nº 1.303/2022.\n\n## Art. 4º\n\nArt. 4º Os servidores listados no Art. 1º ficarão desde logo autorizados a pra",
+ "reason": "'artigos artigos': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/db3c2717b91a582c03258e730062ad5d?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081v7r51",
+ "proof_ids": []
+}

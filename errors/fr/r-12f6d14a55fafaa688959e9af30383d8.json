@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:12f6d14a55fafaa688959e9af30383d8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/95572_PLU_20260625",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Ouen-l'Aumône",
+ "provision": "acts/reglement/2026/95572_PLU_20260625#text",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95572/99db437473b1e48eca8404188028f731/95572_reglement_20260625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k24tkbc",
+ "proof_ids": []
+}

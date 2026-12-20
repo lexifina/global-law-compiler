@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6a824bc412f33f4ebf210e8e3ae",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2026/74",
+ "act_title": "Disposizioni in materia di revisione della struttura organizzativa e ordinativa della Sanita' militare, ai sensi dell'articolo 2 della legge 28 novembre 2023, n. 201. (26G00088)",
+ "provision": "normativa/decreto-legislativo/2026/74#art:8",
+ "quoted_words": "h) ruolo speciale del Corpo del genio genio della Marina, suddiviso nelle specialita' genio navale, armi navali e infrastrutture;",
+ "reason": "'genio genio': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cac5ed0",
+ "proof_ids": []
+}

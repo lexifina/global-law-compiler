@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be2030d7b7e47dbff5c05cd069bc",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2018/decreto-de-alcaldia-009-2018-mdlo",
+ "act_title": "Aprueban implementación del \\\"Programa de Segregación y Recolección Selectiva de Residuos Sólidos Inorgánicos Municipales en el Distrito de Los Olivos\\",
+ "provision": "acts/decreto-de-alcaldia/2018/decreto-de-alcaldia-009-2018-mdlo#text",
+ "quoted_words": "Que, mediante Informe Nº 344-2018-MDLO/GAJ, de fecha 20 de agosto de 2018, la la Gerencia de Asesoría Jurídica, opina favorablemente emitir Decreto de Alcaldía que apruebe la “Implementación del Programa de Segregación y Recolección Selectiva de Residuos Sólidos Inorgánicos Municipales”;",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://busquedas.elperuano.pe/dispositivo/NL/1704900-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ppw6ne4",
+ "proof_ids": []
+}

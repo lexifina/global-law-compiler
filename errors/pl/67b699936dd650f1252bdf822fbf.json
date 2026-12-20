@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "67b699936dd650f1252bdf822fbf",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2016/1823",
+ "act_title": "Ustawa z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich",
+ "provision": "ustawa/2016/1823#art:8",
+ "quoted_words": "Podmiot uprawniony rozpatruje zarówno spory krajowe, jak i transgraniczne, w tym spory objęte rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 524/2013 z dnia 21 maja 2013 r. w sprawie internetowego systemu rozstrzygania sporów konsumenckich oraz zmiany rozporządzenia (WE) nr 2006/2004 i dyre",
+ "reason": "cites rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2016/1823",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xksmh7f",
+ "proof_ids": []
+}

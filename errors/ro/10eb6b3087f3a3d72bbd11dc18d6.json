@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10eb6b3087f3a3d72bbd11dc18d6",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/economie/2002/402",
+ "act_title": "Ordinul nr. 402/2002 privind actualizarea Listei de tarife pentru lucrările efectuate de Biroul Român de Metrologie Legală - LT-2001",
+ "provision": "ordin/economie/2002/402#ann:1/text",
+ "quoted_words": "1.03.36 Telemetru cu cu intervalul de măsurare mai mic sau egal cu 10 m E 1.673.000 3.635.000",
+ "reason": "'cu cu': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/38382",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020bfdd90",
+ "proof_ids": []
+}

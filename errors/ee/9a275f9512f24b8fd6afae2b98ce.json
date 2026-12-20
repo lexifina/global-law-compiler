@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a275f9512f24b8fd6afae2b98ce",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mgs",
+ "act_title": "Maagaasiseadus (MGS)",
+ "provision": "seadused/mgs#para:16",
+ "quoted_words": "(5) Gaasi ülekande teenuse osutamise ja gaasi ülekande teenuse eest võetava tasu määramisega seotud süsteemihalduri kohustused sätestab Euroopa Parlamendi ja nõukogu määrus (EÜ) nr 715/2009.",
+ "reason": "cites määrus (EÜ) nr 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026095",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grftp57",
+ "proof_ids": []
+}

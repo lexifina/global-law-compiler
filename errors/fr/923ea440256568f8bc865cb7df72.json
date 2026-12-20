@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "923ea440256568f8bc865cb7df72",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-11-06-106836",
+ "act_title": "Arrêté du 6 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours interne pour le recrutement d'élèves ingénieurs des travaux publics de l'Etat",
+ "provision": "textes/arrete/2026/arrete-2026-11-06-106836#legiarti:55106845",
+ "quoted_words": "ser leur dossier RAEP par internet, pourront les transmettre par voie postale, en recommandé simple, à l'adresse ci-dessus, jusqu'à la date limite du vendredi 26 avril 2027, cachet de la poste faisant foi. Les candidats devront tenir compte des délais d'acheminement du courrier afin de respecter cet",
+ "reason": "'vendredi 26 avril 2027': 2027-04-26 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mz7fx1f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_b6caca06e1aa7e16",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

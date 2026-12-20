@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:090360ebe96bd16d79ea183f368f8900",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2022/d1c9ea1d-4e91-451c-959d-0b0a7373552b",
+ "act_title": "Réglementation de la circulation - Rue de la Gare",
+ "provision": "acts/arrete/2022/d1c9ea1d-4e91-451c-959d-0b0a7373552b#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://publication-actes.fr/OpenData/200057255/Actes_reglementaires/2022/3522/f6e148fc68ae9dd45a02f7f2fca5ffeb26e33ce22129147f7e3e2c84dcd0961e.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:05fbcgrb5",
+ "proof_ids": []
+}

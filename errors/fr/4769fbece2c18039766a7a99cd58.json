@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4769fbece2c18039766a7a99cd58",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2008/arrete-2008-04-10-746824",
+ "act_title": "Arrêté du 10 avril 2008 relatif au montage a posteriori de rétroviseurs sur certains véhicules poids lourds",
+ "provision": "textes/arrete/2008/arrete-2008-04-10-746824#art:3",
+ "quoted_words": "Les véhicules soumis aux dispositions du présent arrêté doivent être équipés, côté passager, de rétroviseurs de classe IV et de classe V conformes aux exigences fixées par la directive 2003/97/CE susvisée.",
+ "reason": "cites directive 2003/97/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m7a7wf2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3a8138f1554e61f6da83e5cbcc45",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2009",
+ "act_title": "",
+ "provision": "acts/reglamento/2009#scjn:68026",
+ "quoted_words": "El Comité fungirá como órgano de consulta y apoyo de la SEMAREN en la formulación, ejecución, seguimiento y evaluación de la política en materia de de (sic) gestión y aprovechamiento integral de residuos, de su competencia.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kvwradd",
+ "proof_ids": []
+}

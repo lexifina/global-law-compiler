@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78702682ee065886e4e700800c2e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1998/umweltkontrollgesetz",
+ "act_title": "",
+ "provision": "bundesgesetze/1998/umweltkontrollgesetz#par:6",
+ "quoted_words": "- 9. Mitwirkung am Informationsaustausch über die besten verfügbaren Techniken gemäß Art. 16 der Richtlinie 96/61/EG;",
+ "reason": "cites Richtlinie 96/61/EG, which is repealed since 2008-02-17 (replaced by CELEX 32008L0001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gx2r0b",
+ "proof_ids": []
+}

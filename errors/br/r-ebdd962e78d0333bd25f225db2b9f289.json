@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ebdd962e78d0333bd25f225db2b9f289",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/1331",
+ "act_title": "DECRETO Nº 1331, DE 28 DE AGOSTO DE 2026",
+ "provision": "acts/decreto/2026/1331#par:2~40",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/201e1a88-3b01-4f2c-bac8-d50ee7a8646c/resource/fad6a597-f848-463b-bf7a-86f545083012/download/cigadados_publicacoes_2026_08_28_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008hrsx0a",
+ "proof_ids": []
+}

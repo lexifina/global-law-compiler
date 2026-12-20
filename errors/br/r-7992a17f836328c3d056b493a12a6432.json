@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7992a17f836328c3d056b493a12a6432",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/141",
+ "act_title": "DECRETO N° 141/2023 DE 21/12/2023",
+ "provision": "acts/decreto/2023/141#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a8bbeb6a-cba2-4eba-ac6b-a64fa92e7543/resource/71b74f7a-7e7e-418b-b8fb-fa1b841c0d89/download/cigadados_publicacoes_2024_01_05_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008n44gcd",
+ "proof_ids": []
+}

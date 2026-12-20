@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c47d9fe20ada65cb1692c954548",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2016/1983",
+ "act_title": "Obwieszczenie Ministra Rozwoju i Finansów z dnia 7 listopada 2016 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rozwoju Regionalnego w sprawie udzielania pomocy publicznej w ramach Programu Operacyjnego Kapitał Ludzki",
+ "provision": "acts/DU/2016/1983#par:2",
+ "quoted_words": "Komisji (WE) nr 1126/2008 z dnia 3 listopada 2008 r. przyjmującym określone międzynarodowe standardy rachun-",
+ "reason": "cites (WE) nr 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "https://eli.gov.pl/eli/DU/2016/1983/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xsn6y6c",
+ "proof_ids": []
+}

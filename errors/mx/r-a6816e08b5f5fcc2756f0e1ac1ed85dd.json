@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:a6816e08b5f5fcc2756f0e1ac1ed85dd",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2003",
+ "act_title": "",
+ "provision": "acts/reglamento/2003#scjn:33465",
+ "quoted_words": "viernes 29 de julio de 2003",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kqz2d56",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_d5ea0c32f7dafc34",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

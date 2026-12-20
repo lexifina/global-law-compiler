@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "94ad68c77549933628a061133955",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1983/471",
+ "act_title": "Modificazione allo statuto statuto dell'Universita' degli studi di Sassari.",
+ "provision": "normativa/dpr/1983/471#pre",
+ "quoted_words": "Modificazione allo statuto statuto dell'Universita' degli studi di Sassari.",
+ "reason": "'statuto statuto': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ch8bx39",
+ "proof_ids": []
+}

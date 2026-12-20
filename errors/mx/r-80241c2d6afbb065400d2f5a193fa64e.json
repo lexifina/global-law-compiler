@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:80241c2d6afbb065400d2f5a193fa64e",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "constitucion-politica/encabezado",
+ "act_title": "[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ORDENAMIENTO Y SUS DECRETOS DE MODIFICACIONES, SE SUGIERE CONSULTAR LOS ARTÍCULOS TRANSITORIOS CORRESPONDIENTES.]",
+ "provision": "constitucion-politica/encabezado#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01kj4z302",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e9fcee9a9b86862e8506119df9b2",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "union-territories/lakshadweep/gazette/2022/04/25/lakshadweep-2022042599",
+ "act_title": "kind: \"gazette-notification\"",
+ "provision": "union-territories/lakshadweep/gazette/2022/04/25/lakshadweep-2022042599#pre",
+ "quoted_words": "VOL. LVII. No. 06 SATURDAY, 5th MAY, 2021 / 11th VAISHKA, 1943 (SAKA)",
+ "reason": "'SATURDAY, 5th MAY, 2021': 2021-05-05 is not a SATURDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:01a28a350",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c6cfa574014fd35c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

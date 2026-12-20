@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f92b2bb2c0109faa84d2f09bb8c",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/enwg_2005",
+ "act_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+ "provision": "bund/gesetze/enwg_2005#par:28a",
+ "quoted_words": "gsbehörde hat eine Entscheidung über einen Antrag nach Satz 1 nach Maßgabe einer endgültigen Entscheidung der Kommission nach Artikel 36 Absatz 9 der Richtlinie 2009/73/EG zu ändern oder aufzuheben; die §§ 48 und 49 des Verwaltungsverfahrensgesetzes bleiben unberührt.\n(4)\nDie Entscheidungen werden v",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewqre32",
+ "proof_ids": []
+}

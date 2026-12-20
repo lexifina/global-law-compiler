@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eba5b8886cc841e2a3a76222ade3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:4",
+ "quoted_words": "Conformément aux dispositions de l'annexe XI de la directive 70/156/CEE susvisée, les dispositions de l'article 1er du présent arrêté ne s'appliquent, en ce qui concerne les véhicules à moteur aménagés en auto-caravanes, qu'aux sièges prévus pour un usage normal lorsque le véhicule circule sur route",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfee35b",
+ "proof_ids": []
+}

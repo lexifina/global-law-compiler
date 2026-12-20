@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec9fb551b55c2d05220c33b4f642",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2010/12/17/n9",
+ "act_title": "",
+ "provision": "loi/2010/12/17/n9#art:1/er",
+ "quoted_words": "- (19) «fonds propres»: les fonds propres visés au titre V, chapitre 2, section 1, de la directive 2006/48/CE. Aux fins de l’application de la présente définition, les articles 13 à 16 de la directive 2006/49/CE s’appliquent mutatis mutandis;",
+ "reason": "cites directive 2006/48/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1x6fdd",
+ "proof_ids": []
+}

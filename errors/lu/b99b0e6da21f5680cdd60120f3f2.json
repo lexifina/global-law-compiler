@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b99b0e6da21f5680cdd60120f3f2",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2010/12/17/n9",
+ "act_title": "",
+ "provision": "loi/2010/12/17/n9#art:1/er",
+ "quoted_words": "- (3) «capital initial»: les éléments visés à l’article 57, points a) et b), de la directive 2006/48/CE;",
+ "reason": "cites directive 2006/48/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1x6fdd",
+ "proof_ids": []
+}

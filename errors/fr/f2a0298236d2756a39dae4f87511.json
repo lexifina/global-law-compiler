@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2a0298236d2756a39dae4f87511",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-05-10-618913",
+ "act_title": "Arrêté du 10 mai 1995 constatant la liste des denrées ne pouvant pas entrer dans la composition de l'indice des fermages",
+ "provision": "textes/arrete/1995/arrete-1995-05-10-618913#art:1",
+ "quoted_words": "Viande bovine et produits de la viande bovine tels que figurant à l'article 1er du règlement (CEE) n° 805/68 du Conseil ;",
+ "reason": "cites règlement (CEE) n° 805/68, which is repealed since 1999-12-31 (replaced by CELEX 31974R1855, 31991R1628, 31999R1254)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf4s3f3",
+ "proof_ids": []
+}

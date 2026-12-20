@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fe4f06a54d87b5215934851cdc6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-05-18-775963",
+ "act_title": "Arrêté du 18 mai 2004 relatif à la protection des piétons et autres usagers vulnérables de la route en cas de collision avec un véhicule à moteur.",
+ "provision": "textes/arrete/2004/arrete-2004-05-18-775963#art:3",
+ "quoted_words": "2003/102/CE susvisées. Les prescriptions techniques nécessaires à la réalisation des essais spécifiés aux paragraphes 3.1 et 3.2 de l'annexe I de la directive 2003/102/CE sont définies dans l'annexe de la décision 2004/90/CE du 23 décembre 2003 susvisée.\n\nLes réceptions communautaires sont délivrée",
+ "reason": "cites directive 2003/102/CE, which is repealed since 2009-11-24 (replaced by CELEX 32009R0078)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n674xc3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9029b2cefad801980ad0d8f6b4e5",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/autorite-flamande/2014/2014035699",
+ "act_title": "Ministerieel besluit van 6 april 2014 betreffende de regels voor de erkenning en de subsidiëring van inloopteams",
+ "provision": "arrete/autorite-flamande/2014/2014035699#art:9~2",
+ "quoted_words": "1° de grootstad Antwerpen of Gent: 161.025,48 euro (honderdeenenzestigduizend vijfentwintig euro achtenveertig cent;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://codex.vlaanderen.be/Zoeken/Document.aspx?DID=1024561&param=inhoud",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0047d5xbb",
+ "proof_ids": []
+}

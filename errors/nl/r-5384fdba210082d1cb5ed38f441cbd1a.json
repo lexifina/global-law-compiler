@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5384fdba210082d1cb5ed38f441cbd1a",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "verdrag/1953/007999",
+ "act_title": "Overeenkomst nopens Duitse buitenlandse schulden",
+ "provision": "verdrag/1953/007999#art:6-9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://wetten.overheid.nl/BWBV0005325",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "nl",
+ "provision_key": "p:01p12mh2a",
+ "proof_ids": []
+}

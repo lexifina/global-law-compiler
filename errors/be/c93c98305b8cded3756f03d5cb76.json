@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c93c98305b8cded3756f03d5cb76",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1978/1978080401",
+ "act_title": "4 AOUT 1978. - Loi de réorientation économique.",
+ "provision": "loi/justel/1978/1978080401#art:11ter",
+ "quoted_words": "les personnes désireuses de s'installer dans une entreprise agricole ou horticole, une prime de premier établissement d'un montant maximum de 100 000 francs peut être accordée, conformément aux dispositions de l'article 1er, littera f, de la présente loi. Cette prime ne peut être cumulée, pendant l",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2009-01-23",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1978080401&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004cp7w4e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7cc7bb7691f8c13ea09a427fa5b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/25028",
+ "act_title": "Regeling kinderbeveiligingsmiddelen 2014",
+ "provision": "ministeriele-regeling/2014/25028#art:1",
+ "quoted_words": "– Verordening (EG) nr. 661/2009: verordening (EG) nr. 661/2009 van het Europees Parlement en de Raad van 13 juli 2009 betreffende typegoedkeuringsvoorschriften voor de algemene veiligheid van motorvoertuigen, aanhangwagens daarvan en daarvoor bestemde systemen, onderdelen en technische eenheden.",
+ "reason": "cites verordening (EG) nr. 661/2009, which is repealed since 2022-07-05 (replaced by CELEX 32019R2144)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035515",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvnz077",
+ "proof_ids": []
+}

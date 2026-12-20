@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "740779406a42b961ee606f7a42a8",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-1",
+ "quoted_words": "Unbeschadet der Zuständigkeit nach den Absätzen 1 und 2 ist für Entscheidungen oder sonstige Maßnahmen nach der Verordnung (EG) Nr. 1346/2000 jedes inländische Insolvenzgericht zuständig, in dessen Bezirk Vermögen des Schuldners belegen ist. Die Landesregierungen werden ermächtigt, zur sachdienliche",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnh15",
+ "proof_ids": []
+}

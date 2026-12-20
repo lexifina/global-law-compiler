@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e73e4ad6aa2790eb7e993aab30d",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/2-adoptive-leave-act-1995",
+ "act_title": "Adoptive Leave Act 1995",
+ "provision": "acts/1995/2-adoptive-leave-act-1995#sec:13",
+ "quoted_words": "(5) In subsection (4) “chief executive officer” includes a person acting as deputy chief executive officer in accordance with section 13 of the Health Act, 1970.",
+ "reason": "cites section 13 of the Health Act, 1970, which Health Act 1970 holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/2/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcsr6f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2190c5d158d53ab413cd7495649c",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2015/883",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 czerwca 2015 r. w sprawie wskazania instytutu realizującego programy zbierania danych niezbędnych do realizacji wspólnej polityki rybołówstwa Unii Europejskiej",
+ "provision": "rozporzadzenie/2015/883#par:1",
+ "quoted_words": "- 1) program krajowy, o którym mowa w art. 4 rozporządzenia Rady (WE) nr 199/2008 z dnia 25 lutego 2008 r. w sprawie ustanowienia wspólnotowych ram gromadzenia danych, zarządzania nimi i ich wykorzystywania w sektorze rybołówstwa oraz w sprawie wspierania doradztwa naukowego w zakresie wspólnej poli",
+ "reason": "cites rozporządzenia Rady (WE) nr 199/2008, which is repealed since 2017-07-09 (replaced by CELEX 32017R1004)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/883",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkrk78c",
+ "proof_ids": []
+}

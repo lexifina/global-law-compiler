@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "209f3653c84225278b86e8121954",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2002/2002029545",
+ "act_title": "26 septembre 2002. - Arrêté du Gouvernement de la Communauté française fixant les vacances et congés dans l'enseignement fondamental et secondaire pour l'année scolaire 2003-2004.",
+ "provision": "arrete/french-community/2002/2002029545#art:5",
+ "quoted_words": "obre 2003;2° le mardi 11 novembre 2003;3° vacances d'hiver : du lundi 22 décembre 2003 au vendredi 2 janvier 2004;4° congé de détente (carnaval) : du lundi 23 février 2003 au vendredi 27 février 2004;5° vacances de printemps : du lundi 5 avril 2004 au vendredi 16 avril 2004 - Pâques : le 11 avril 20",
+ "reason": "'lundi 23 février 2003': 2003-02-23 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2002029545.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004qrdz40",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_dd4e404898b8deb5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

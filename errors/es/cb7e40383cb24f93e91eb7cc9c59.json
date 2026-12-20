@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb7e40383cb24f93e91eb7cc9c59",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2016/000204815",
+ "act_title": "DECRETO 80/2016, de 14 de junio, del Gobierno de Aragón, por el que se aprueba el Reglamento Orgánico de los Centros Públicos Integrados de Formación Profesional dependientes del Departamento de Educación, Cultura y Deporte.",
+ "provision": "acts/decree/2016/000204815#pre",
+ "quoted_words": "esional y ha sido informado por el Consejo Escolar de Aragón y por el Consejo Aragonés de Formación Profesional, y además de haber sido informado por la la Dirección General de Servicios Jurídicos.\n\nEn su virtud, a propuesta de la Consejera de Educación, Cultura y Deporte, de acuerdo con el dictamen",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/d/2016/06/14/80/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h10fad7",
+ "proof_ids": []
+}

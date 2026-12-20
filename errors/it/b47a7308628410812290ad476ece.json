@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "b47a7308628410812290ad476ece",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/decreto-legge/2008/200",
+ "act_title": "Entrata in vigore del decreto: 22-12-2008.Decreto-Legge convertito con modificazioni dalla L. 18 febbraio 2009, n. 9 (in S.O. n. 25, relativo alla G.U. 20/02/2009, n. 42).",
+ "provision": "normativa/decreto-legge/2008/200#ann:1-5",
+ "quoted_words": "LEGGE 30 MARZO 1893, N. 164. - CHE PROROGA AL 31 GIUGNO 1893 LA FACOLTA' AD EMETTERE A FAVORE DEGLI ISTITUTI DI EMISSIONE BIGLIETTI DI BANCA PAGABILI A VISTA ED AL PORTATORE",
+ "reason": "'31 GIUGNO 1893': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cafrmd7",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_658bb1fb34e9b8b1",
+  "pf-6bae4d5da6de#date_1893_6_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18a634da589f34818d7d14454dbb",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/963",
+ "act_title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "provision": "ustawa/2004/963#art:9",
+ "quoted_words": "- a) zgodnie z art. 11 rozporządzenia Rady (EWG) nr 2603/69 z dnia 20 grudnia 1969 r. ustanawiającego wspólne reguły wywozu (Dz. Urz. WE L 324 z 27.12.1969), ostatnio zmienionego rozporządzeniem Rady (EWG) nr 3918/91 z dnia 19 grudnia 1991 r. zmieniającym rozporządzenie (EWG) nr 2603/69 ustanawiaj",
+ "reason": "cites rozporządzenia Rady (EWG) nr 2603/69, which is repealed since 2009-11-26 (replaced by CELEX 32009R1061)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbxxe1",
+ "proof_ids": []
+}

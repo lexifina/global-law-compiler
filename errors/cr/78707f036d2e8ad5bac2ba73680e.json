@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78707f036d2e8ad5bac2ba73680e",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1985/7015",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1985/7015#art:129",
+ "quoted_words": "del 3 de diciembre de 1984, interprétase el el sentido de que la Caja",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=8912&param2=9556&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dkyf3d2",
+ "proof_ids": []
+}

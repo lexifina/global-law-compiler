@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d4b3be4f43dfc2c14db0ae8e04c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1975/21282-dictan-medidas-para-ejecutar-proyecto-de-renovacion-urbana-de",
+ "act_title": "Decreto Ley N° 21282, Dictan medidas para ejecutar proyecto de renovación urbana de la Urbanización Tarapacá",
+ "provision": "decretos-leyes/1975/21282-dictan-medidas-para-ejecutar-proyecto-de-renovacion-urbana-de#sig",
+ "quoted_words": "Contralmirante AP. ISAIAS PAREDES ARANA, Ministro de de Vivienda y Construcción.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/21282.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01py32f82",
+ "proof_ids": []
+}

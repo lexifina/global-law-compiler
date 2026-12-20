@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b7fa3a6001f253e49ff3eb095cf",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2005/BOE-A-2005-19990",
+ "act_title": "Real Decreto 1417/2005, de 25 de noviembre, por el que se regula la utilización, instalación y comprobación del funcionamiento de dispositivos de limitación de velocidad en determinadas categorías de vehículos.",
+ "provision": "estatal/real-decreto/2005/BOE-A-2005-19990#art:15",
+ "quoted_words": "de sus vehículos, siempre que en dicho proceso se le haya instalado al vehículo una placa que indique la velocidad fijada, según lo establecido en la Directiva 92/24/CEE del Consejo, de 31 de marzo de 1992, sobre los dispositivos de limitación de velocidad o sistemas similares de limitación de veloc",
+ "reason": "cites Directiva 92/24/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-19990",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqn19b8",
+ "proof_ids": []
+}

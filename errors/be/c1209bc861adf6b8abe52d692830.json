@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1209bc861adf6b8abe52d692830",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/french-community/2002/2002029230",
+ "act_title": "27 mars 2002. - Décret relatif aux maîtres de religion et professeurs de religion.",
+ "provision": "decret/french-community/2002/2002029230#art:4",
+ "quoted_words": "Leur désignation à titre provisoire prend fin au plus tard à la nomination du/des premier(s) inspecteurs) conformément à l'article 31 de l'arrêté royal du 25 octobre 1971.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2002029230.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004qpy48b",
+ "proof_ids": []
+}

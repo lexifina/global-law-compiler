@@ -1,0 +1,70 @@
+{
+ "case": "same_day_correction",
+ "what": "An act and its correction published on the same day: two versions that no date tells apart. The resolver takes no date; the corrected article keeps its provision key and gets a new text hash.",
+ "generation": "g1",
+ "mint": [
+  [
+   "work",
+   "w"
+  ],
+  [
+   "expression",
+   "v1"
+  ],
+  [
+   "expression",
+   "v2"
+  ]
+ ],
+ "steps": [
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "tree-g1",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two",
+     "2"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ]
+  },
+  {
+   "op": "build",
+   "generation": "g2",
+   "tree": "tree-g2",
+   "work": "w",
+   "version": "v2",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two, corrected",
+     "2"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ],
+   "from_version": "v1"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a06e7a1e56625bfcf61bb3ead2f",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2019/4140",
+ "act_title": "LEI N° 4140/2019",
+ "provision": "acts/lei/2019/4140#art:5",
+ "quoted_words": "Este instrumento poderá ser rescindido por mútuo acordo ou unilateralmente por uma das partes, com aviso prévio de 60 (trinta) dias, se ocorrer comprovada inadimplência de qualquer de suas cláusulas e condições.",
+ "reason": "'60 (trinta)': the words say 30, the figures 60",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2eee333a-fb33-48ce-a9b5-229ba253b831/resource/469ea757-bc64-4e5a-ad77-36e0f3a95437/download/cigadados_publicacoes_2019_09_13.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008ymfbbe",
+ "proof_ids": []
+}

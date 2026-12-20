@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77f7e280792a978591822fe601cd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1989/27",
+ "act_title": "Assunzione nei ruoli regionali dei divulgatori agricoli formati ai sensi del Regolamento CEE n. 270/1979 e modifica ed integrazione della legge regionale 3 gennaio 1985, n. 7 concernente - Riorganizzazione dell'intervento regionale in materia di sperimentazione, informazione e consulenza in agricoltura.",
+ "provision": "acts/legge-regionale/1989/27#art:2",
+ "quoted_words": "i sensi della legge 3 gennaio 1985, n. 7 e in possesso dei requisiti per l'iscrizione all'Albo degli Informatori e Consulenti Agricoli della Campania (Divulgatori Agricoli istituito ai sensi e per gli effetti di cui all'art. 15 della stessa legge - e' riconosciuta ai fini della tutela della presente",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1990/08/04/090R0215/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqdh708",
+ "proof_ids": []
+}

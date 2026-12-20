@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18c4b7824a997e72e63717e6d8dd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l621-12-1",
+ "quoted_words": "II. - L'établissement mentionné à l'article L. 621-1 est chargé du recouvrement des droits divers prévus dans le règlement (CE) n° 320 / 2006 du Conseil, du 20 février 2006, instituant un régime temporaire de restructuration de l'industrie sucrière dans la Communauté européenne. Les sommes recouvrée",
+ "reason": "cites règlement (CE) n° 320 / 2006, which is repealed since 2015-12-13 (replaced by CELEX 32015R2284)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7dxd52",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca684e9b9146f3337255b220f128",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1959",
+ "act_title": "Istituzione di un Istituito professionale di Stato per l'industria e l'artigianato in Carpi (Modena).",
+ "provision": "normativa/dpr/1960/1959#art:1",
+ "quoted_words": "A decorrere dal 1 ottobre 1960 e' istituita in Carpi (Modena) una scuola avente finalita' ed ordinamento speciali che assume la denominazione di Istituto professionale di (Stato per l'industria e l'artigianato.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cg0rz0d",
+ "proof_ids": []
+}

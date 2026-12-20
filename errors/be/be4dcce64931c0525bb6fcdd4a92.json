@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be4dcce64931c0525bb6fcdd4a92",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1954/1954070103",
+ "act_title": "1 JUILLET 1954. - Loi sur la pêche fluviale.",
+ "provision": "loi/justel/1954/1954070103#art:24",
+ "quoted_words": "En cas de refus, ils sont condamnés à une amende de 100 à 500 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-04-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1954070103&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bmrce9",
+ "proof_ids": []
+}

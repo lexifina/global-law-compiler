@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a122df8fc992d9e48be67d44d7f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-14",
+ "quoted_words": "La liste des essences forestières convenant à l'usage de taillis à courte rotation mentionnées au c du 2 de l'article 4 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 et leur cycle maximal de récolte sont fixés par arrêté du ministre chargé de l'agriculture.",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7awsa6",
+ "proof_ids": []
+}

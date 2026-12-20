@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea08cc4a6e8dbc8c352c69941902",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/1980/122-1980",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/1980/122-1980#parecer",
+ "quoted_words": "17- Não esta, em regra, dependente de autorização ministerial ou de de superior hierarquico, a acumulação referida na conclusão anterior;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/6692",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmek0f5",
+ "proof_ids": []
+}

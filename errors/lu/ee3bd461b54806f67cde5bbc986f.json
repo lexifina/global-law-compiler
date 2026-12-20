@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ee3bd461b54806f67cde5bbc986f",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/12/19/n12",
+ "act_title": "",
+ "provision": "loi/2008/12/19/n12#art:15",
+ "quoted_words": "(1) Les annexes de la directive 2005/32/CE du Parlement européen et du Conseil établissant un cadre pour la fixation d'exigences en matière d'écoconception applicables aux produits consommateurs d'énergie et modifiant la directive 92/42/CEE du Conseil et les directives 96/57/CE et 2000/55/CE du Parl",
+ "reason": "cites directive 2005/32/CE, which is repealed since 2009-11-19 (replaced by CELEX 32009L0125)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g2e64",
+ "proof_ids": []
+}

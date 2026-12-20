@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5676afbb4a3957d241e3fa6f21a7bb3f",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1993/law-1993-c2607-054640-66662607",
+ "act_title": "東成瀬村老人福祉法による費用の徴収に関する規則",
+ "provision": "acts/regulation/1993/law-1993-c2607-054640-66662607#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-054640-66662607&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1f5c30",
+ "proof_ids": []
+}

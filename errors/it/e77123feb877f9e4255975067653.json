@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e77123feb877f9e4255975067653",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1970/973",
+ "act_title": "derivante dalla circolazione dei veicoli a motore e dei natanti.",
+ "provision": "normativa/dpr/1970/973#art:60",
+ "quoted_words": "a) dei pagamenti, anche parziali, effettuati in ciascun esercizio per indennizzi e spese in relazione a sinistri avvenuti in esercizi precedenti e gia' immessi nel conto ai sensi dell'articolo 52, secondo comma lettera);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjqzq02",
+ "proof_ids": []
+}

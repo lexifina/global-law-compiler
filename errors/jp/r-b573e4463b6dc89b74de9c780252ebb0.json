@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b573e4463b6dc89b74de9c780252ebb0",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1976/law-1976-c2607-093432-07164937",
+ "act_title": "茂木町重度心身障害者医療費助成に関する条例施行規則",
+ "provision": "acts/regulation/1976/law-1976-c2607-093432-07164937#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-093432-07164937&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d29qkea",
+ "proof_ids": []
+}

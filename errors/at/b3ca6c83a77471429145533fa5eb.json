@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3ca6c83a77471429145533fa5eb",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2023/kodig",
+ "act_title": "",
+ "provision": "bundesgesetze/2023/kodig#par:21",
+ "quoted_words": "- d) sofern zutreffend Produktion von Agrarerzeugnissen und Lebensmittel mit Bezeichnungen gemäß der Verordnung (EU) Nr. 1151/2012;",
+ "reason": "cites Verordnung (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hx4884",
+ "proof_ids": []
+}

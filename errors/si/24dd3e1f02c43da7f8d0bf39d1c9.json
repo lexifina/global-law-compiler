@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24dd3e1f02c43da7f8d0bf39d1c9",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2019/prav13605",
+ "act_title": "Pravilnik o odobritvi in nalogah delavnic za tahografe in naprave za omejevanje hitrosti",
+ "provision": "acts/pravilnik/2019/prav13605#art:4",
+ "quoted_words": "-        za digitalni tahograf iz Priloge IB Uredbe Sveta (EGS) 3821/85 z dne 20. decembra 1985 o tahografu (nadzorni napravi) v cestnem prometu (UL L št. 370 z dne 31. 12. 1985, str. 34), zadnjič spremenjene z Uredbo Komisije (EU) št. 1161/2014 z dne 30. oktobra 2014 o prilagoditvi Uredbe Sveta (EG",
+ "reason": "cites Uredbe Sveta (EGS) 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV13605",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021h37h19",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a211752bf6e03ef206f216dd3b5a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-05-22-053771",
+ "act_title": "Arrêté du 22 mai 2006 fixant des mesures techniques et administratives relatives à la lutte contre la fièvre aphteuse.",
+ "provision": "textes/arrete/2006/arrete-2006-05-22-053771#art:10",
+ "quoted_words": "dispositions du code de l'environnement susvisé, ou dans des organismes, instituts ou centres agréés conformément à l'article 13, paragraphe 2, de la directive 92/65/CEE susvisée, et lorsque des animaux sont détenus à des fins scientifiques ou pour des raisons de conservation des espèces et des race",
+ "reason": "cites directive 92/65/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njq5ra7",
+ "proof_ids": []
+}

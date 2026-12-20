@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9117d5bd6a6224305a1e34b6121c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2016/21517",
+ "act_title": "Meetcode gas LNB",
+ "provision": "zbo/2016/21517#art:2-1-1",
+ "quoted_words": "De hoeveelheid gas onder bedrijfscondities wordt uitsluitend gemeten met gasmeters die voldoen aan de eisen voor gasmeters van klasse 1,0 volgens instrument specifieke bijlage MI-002 van Richtlijn 2004/22/EG van 31 maart 2004 betreffende meetinstrumenten.",
+ "reason": "cites Richtlijn 2004/22/EG, which is repealed since 2016-04-20 (replaced by CELEX 32014L0032)",
+ "official_url": "https://wetten.overheid.nl/BWBR0037935",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nw3fz32",
+ "proof_ids": []
+}

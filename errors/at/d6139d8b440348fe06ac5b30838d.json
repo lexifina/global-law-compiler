@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6139d8b440348fe06ac5b30838d",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2017/boerseg-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/boerseg-2018#par:151",
+ "quoted_words": "- 1. Rückkaufprogramm: der Handel mit eigenen Aktien gemäß Art. 21 bis 27 der Richtlinie 2012/30/EU zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 54 Absatz 2 des Vertrages über die Arbeitsweise der Europäischen Union im Interesse der Ge",
+ "reason": "cites Richtlinie 2012/30/EU, which is repealed since 2017-07-19 (replaced by CELEX 32017L1132)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jtm16b",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ac6329ceda31a55fc5f5aa7a3df4",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/2010/06/0256-pr-portant-ouverture-et-cloture-d-une-session",
+ "act_title": "Décret N° 0256/PR du 24/06/2010 portant ouverture et clôture d'une session extraordinaire du Parlement",
+ "provision": "decrets/2010/06/0256-pr-portant-ouverture-et-cloture-d-une-session#art:3",
+ "quoted_words": "La session extraordinaire du Parlement sera close le mercredi 20 juillet 2010.",
+ "reason": "'mercredi 20 juillet 2010': 2010-07-20 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00npwhc1a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_0b814b56efebabce",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

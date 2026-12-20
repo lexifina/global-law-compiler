@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3951c1a97855797811ada0b7250ed55a",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2005/law-2005-c2607-062031-60856030",
+ "act_title": "鶴岡市立あおば学園設置及び管理条例",
+ "provision": "acts/ordinance/2005/law-2005-c2607-062031-60856030#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-062031-60856030&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1g13d1",
+ "proof_ids": []
+}

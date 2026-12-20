@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:35644a082bcaf7f3c1af68091eacc1da",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley-organica/2000/BOE-A-2000-641",
+ "act_title": "Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.",
+ "provision": "estatal/ley-organica/2000/BOE-A-2000-641#art:4",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-641",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hpvjd6f",
+ "proof_ids": []
+}

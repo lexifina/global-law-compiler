@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:213863e0b76aea808e639d132f4d9079",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto-de-alcaldia/2026/decreto-de-alcaldia-1-2026-mph-a",
+ "act_title": "Decreto de Alcaldía N.° 1-2026-MPH/A.",
+ "provision": "acts/decreto-de-alcaldia/2026/decreto-de-alcaldia-1-2026-mph-a#text",
+ "quoted_words": "jueves 19 de febrero de 2023",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/9557159/7821581-da26n001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp1c030",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_37b9854f9a473304",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

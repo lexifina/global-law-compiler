@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "927ef5721dbe12d9134c2377748d",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32021R0693.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32021R0693.md#text",
+ "quoted_words": "The Programme shall be open to the the participation of the following third countries:",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0693",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

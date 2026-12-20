@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b51dfd1a42633318684a160b2a4daaf0",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2019/law-2019-c2607-232360-14029467",
+ "act_title": "みよし市下水道事業の設置等に関する条例",
+ "provision": "acts/ordinance/2019/law-2019-c2607-232360-14029467#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-232360-14029467&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d78fvc8",
+ "proof_ids": []
+}

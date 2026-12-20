@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8822d53c6469eec9ac52a97ab188afb8",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/law-mcf",
+ "act_title": "",
+ "provision": "code/law-mcf#sec:9",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026df3e9d",
+ "proof_ids": []
+}

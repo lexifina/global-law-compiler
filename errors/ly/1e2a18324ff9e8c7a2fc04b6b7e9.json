@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e2a18324ff9e8c7a2fc04b6b7e9",
+ "country": "ly",
+ "kind": "Punctuation",
+ "act": "قرارات/2012/7-باعتماد-الهيكل-التنظيمي-وتنظيم-الجهاز-الإداري-لديوان-مجلس",
+ "act_title": "",
+ "provision": "قرارات/2012/7-باعتماد-الهيكل-التنظيمي-وتنظيم-الجهاز-الإداري-لديوان-مجلس#art:11",
+ "quoted_words": "– تصميم وتنفيذ الفعاليات الخاصة بديوان مجلس الوزراء (المؤتمرات، الندوات، الاحتفاليات، وغيرها.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01j8pffce",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e03acdd8b241c2ffa0fa7336b22a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR653848",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Fryslân houdende regels omtrent subsidie voor het verbeteren van de natuurlijke- en ruimtelijke infrastructuur van de provincie Fryslân (Subsidieregeling agrarische bedrijfsverplaatsing Fryslân 2021)",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR653848#art:2.3",
+ "quoted_words": "Subsidie kan verstrekt worden aan de eigenaar of gebruiksgerechtigde van een agrarisch bedrijf, zijnde kleine en middelgrote ondernemingen als omschreven in bijlage I bij Verordening (EU) 702/2014.",
+ "reason": "cites Verordening (EU) 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR653848/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8dxy1f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9601c734b38c7120e30d00b2847b",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/brussels-capital/1992/1992031223",
+ "act_title": "29 JUIN 1992. - Arrêté de l'Exécutif de la Région de Bruxelles-Capitale relatif au collège d'urbanisme.",
+ "provision": "arrete/brussels-capital/1992/1992031223#art:2",
+ "quoted_words": "2° bourgmestre , ministre, secrétaire d'Etat); <ARR 2003-01-16/65, art. 2, 004; En vigueur : 08-05-2003>",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1992031223&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004dwdb9c",
+ "proof_ids": []
+}

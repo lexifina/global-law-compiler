@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "28908f9b4cc8c1784135c1a4afd1",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2018/07/arrete-2018-07-05-234934",
+ "act_title": "Arrêté du 5 juillet 2018 portant ouverture de l'examen professionnel d'accès par la voie de l'avancement de grade au grade d'éducateur territorial des activités physiques et sportives principal de 2e classe - session 2019",
+ "provision": "2018/07/arrete-2018-07-05-234934#text",
+ "quoted_words": "- épreuve écrite d'admissibilité : jeudi 23 janvier 2019 ;",
+ "reason": "'jeudi 23 janvier 2019': 2019-01-23 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nfrycc0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_f24e12d7d46655ba",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d0e75df07d3874f08c07aaa7e6c",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/2002/115",
+ "act_title": "Testo unico delle disposizioni legislative e regolamentari in materia",
+ "provision": "normativa/dpr/2002/115#art:302",
+ "quoted_words": "Articolo 181, commi 1, 2 ,3, 4 disposizioni di attuazione del del codice di procedura penale",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckfv522",
+ "proof_ids": []
+}

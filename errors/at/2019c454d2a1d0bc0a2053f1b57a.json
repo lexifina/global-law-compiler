@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2019c454d2a1d0bc0a2053f1b57a",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2017/wag-2018",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/wag-2018#par:31",
+ "quoted_words": "rmationen sind Informationen, die klar und verlässlich sind und zur Erfüllung regulatorischer Anforderungen, etwa der Offenlegungspflichten gemäß der Richtlinie 2003/71/EG oder der Richtlinie 2004/109/EG, erstellt werden. Diese Verpflichtung gilt für Produkte, die auf den Primär- und Sekundärmärkten",
+ "reason": "cites Richtlinie 2003/71/EG, which is repealed since 2019-07-20 (replaced by CELEX 32017R1129)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gfw59c",
+ "proof_ids": []
+}

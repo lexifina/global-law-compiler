@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:a2e5cc61e91675cfa80c3b98607d88ec",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/2008/0061-dicta-ley-general-adopciones-republica-panama",
+ "act_title": "Ley 61 de 2008: QUE DICTA LA LEY GENERAL DE ADOPCIONES DE LA REPUBLICA DE PANAMA Y OTRAS DISPOSICIONES.",
+ "provision": "leyes/2008/0061-dicta-ley-general-adopciones-republica-panama#art:14",
+ "quoted_words": "martes 19 de Agosto de 2006",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/1cb79ad4-64f1-4304-b9f9-704f3e63914c",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pjwb340",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_acf8316b596d7b7f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

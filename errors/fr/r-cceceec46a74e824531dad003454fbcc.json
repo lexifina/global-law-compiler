@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cceceec46a74e824531dad003454fbcc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/95203_PLU_20170628",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Eaubonne",
+ "provision": "acts/reglement/2017/95203_PLU_20170628#doc:2/title:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95203/f2d10f565d0434bf73eb2dd9257d1792/95203_reglement_20170628.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v7b4d6",
+ "proof_ids": []
+}

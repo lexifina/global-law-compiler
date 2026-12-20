@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72a8f4755c15427a05c11a408b0e",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1962/2119",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e l'artigianato in Bibbiena (Arezzo).",
+ "provision": "normativa/dpr/1962/2119#art:9",
+ "quoted_words": "applicata, elettrotecnica, radiotecnica, disegno, tecnologia professionale e disegno relativo, apparecchiature radioelettriche, tecnologia relativa e disegno disegno professionale); laboratorio di misure; religione; educazione fisica.",
+ "reason": "'disegno disegno': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cb28vae",
+ "proof_ids": []
+}

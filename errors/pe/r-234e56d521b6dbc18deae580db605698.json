@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:234e56d521b6dbc18deae580db605698",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2025/acuerdo-de-concejo-45-2025-mph",
+ "act_title": "Acuerdo de Concejo N.° 45-2025-MPH",
+ "provision": "acts/acuerdo-de-concejo/2025/acuerdo-de-concejo-45-2025-mph#text",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/7899944/6652488-acuerdo-de-consejo-n-45-2025-mph.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp26nc5",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "b36cf7c9224f7c22c0c4c314cd8a",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/decreto-legislativo/2003/71",
+ "act_title": "Attuazione delle direttive 2000/37/CE e 2001/82/CE concernenti medicinali veterinari.",
+ "provision": "normativa/decreto-legislativo/2003/71#art:4",
+ "quoted_words": "2. Le autorizzazioni alla fabbricazione e alla immissione in commercio delle specialita' medicinali gia' registrate hanno validita' fino al 31 dicembre 1993, se la domanda di rinnovo secondo le procedure previste nel presente decreto e' presentata entro il 31 settembre 1992.",
+ "reason": "'31 settembre 1992': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cj6ed66",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1992_9_31",
+  "pf-8b831bd403dd#cal_a88df35bb8be461b",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "67d858fcc7586ed5c57b10924fa8",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:19",
+ "quoted_words": "sonstige Weise dazu geeignet sein, Verwechslungen oder Irreführungen hervorzurufen. Die Erzeugnisse haben beim Inverkehrbringen den Anforderungen der Richtlinie 2000/13/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Etikettierung und Aufmachung von Lebensmitteln sowie die Wer",
+ "reason": "cites Richtlinie 2000/13/EG, which is repealed since 2014-12-12 (replaced by CELEX 32011R1169)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9dk26",
+ "proof_ids": []
+}

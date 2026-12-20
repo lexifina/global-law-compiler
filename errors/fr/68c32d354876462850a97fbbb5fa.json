@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68c32d354876462850a97fbbb5fa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1955/arrete-1955-08-18-297813",
+ "act_title": "Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles",
+ "provision": "textes/arrete/1955/arrete-1955-08-18-297813#art:66",
+ "quoted_words": "nnés à titre isolé ou mis pour la première fois en circulation à partir du 1er janvier 2003 doivent être conformes aux prescriptions techniques de la directive 71/320/CEE, telle que modifiée par la directive 91/422/CEE ;\n\nc) Aux véhicules remorqués des catégories internationales O réceptionnés à tit",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7xqpa5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58332b97fb3f9736540e6cfeb7de",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2017/arrete-2017-08-23-481615",
+ "act_title": "Arrêté du 23 août 2017 fixant les modalités de stage, d'évaluation et de titularisation des psychologues de l'éducation nationale stagiaires",
+ "provision": "textes/arrete/2017/arrete-2017-08-23-481615#art:4",
+ "quoted_words": "- d'une formation en tronc commun avec les enseignants stagiaires dans l'école supérieure du professorat et de l'éducation (ESPE) de l'académie d'affectation afin de développer une culture commune entre stagiaires (PsyEN, enseignants, CPE et enseignants spécialisés ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mg2jj2c",
+ "proof_ids": []
+}

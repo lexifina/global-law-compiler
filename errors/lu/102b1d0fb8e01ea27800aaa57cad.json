@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "102b1d0fb8e01ea27800aaa57cad",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/01/11/n1",
+ "act_title": "",
+ "provision": "loi/2008/01/11/n1#art:1/er",
+ "quoted_words": "- 6) «établissement de crédit»: toute personne au sens de l’article 4, point 1) de la directive 2006/48/CE du Parlement européen et du Conseil du 14 juin 2006 concernant l’accès à l’activité des établissements de crédit et son exercice (refonte). Au Luxembourg, il s’agit des personnes dont l’activit",
+ "reason": "cites directive 2006/48/CE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1ksx4f",
+ "proof_ids": []
+}

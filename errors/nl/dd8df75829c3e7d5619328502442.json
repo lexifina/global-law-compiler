@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd8df75829c3e7d5619328502442",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2000/475",
+ "act_title": "Besluit etikettering energiegebruik personenauto's",
+ "provision": "amvb/2000/475#art:1",
+ "quoted_words": "l. type, variant en uitvoering: de door de constructeur opgegeven versies van een bepaald voertuigmerk, zoals omschreven in bijlage IIB bij richtlijn 2007/46/EG, die individueel worden onderscheiden door typegoedkeuringsnummers, variantcodes en uitvoeringscodes;",
+ "reason": "cites richtlijn 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://wetten.overheid.nl/BWBR0011761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns0qx34",
+ "proof_ids": []
+}

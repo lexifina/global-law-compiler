@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b99b2d5578924aa93eb7c905253553db",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/rule/2016/F2016L00544",
+ "act_title": "National Disability Insurance Scheme (Becoming a Participant) Rules 2016",
+ "provision": "acts/rule/2016/F2016L00544#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2016L00544',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035kk595",
+ "proof_ids": []
+}

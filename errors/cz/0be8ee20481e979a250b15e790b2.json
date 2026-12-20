@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0be8ee20481e979a250b15e790b2",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "ul/1946/1115",
+ "act_title": "Vyhláška ministra výživy o výdeji potravin na body ve 13. přídělovém období.",
+ "provision": "ul/1946/1115#par:1",
+ "quoted_words": "00 g „R“ chleba, každý jako deset bodů. Na tyto ústřižky s touto bodovou hodnotou se vydávají všechny druhy zboží jako na body „P 13“ případně „P Bod na na potraviny“.",
+ "reason": "'na na': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1946/1115",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e0t1kaa",
+ "proof_ids": []
+}

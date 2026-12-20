@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6f70b0e29077ff32f9d4209600dd",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/portaria/1983/915",
+ "act_title": "Portaria n.º 915/83",
+ "provision": "legislacao/portaria/1983/915#text",
+ "quoted_words": "Decreto-Lei n.º 316/83, de 2 de Junho",
+ "reason": "1983-06-02; 2340/2343 act-date pairs for this number give 1983-07-02. Held start field also gives 1983-07-02. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/915-1983-441166",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zgqn57c",
+ "proof_ids": []
+}

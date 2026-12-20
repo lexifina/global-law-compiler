@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:d422400f54d43b8f108f52422c4031bd",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "besl/minister/2009/11-30-1018760/text",
+ "act_title": "Ministerieel besluit van 2009-11-30 houdende aanvulling van het ministerieel besluit tot regeling van specifieke en aanvullende delegatie van beslissingsbevoegdheden aan het hoofd van het intern verzelfstandigd Agentschap voor Natuur en Bos van 13 november 2006",
+ "provision": "besl/minister/2009/11-30-1018760/text#pre",
+ "quoted_words": "31 november 2003",
+ "reason": "invalid date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:003rfrcde",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_0ec051da56d5a2f5",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

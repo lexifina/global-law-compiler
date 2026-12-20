@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b52473871a99d6a00bf1da738dba",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/gentg",
+ "act_title": "Gesetz zur Regelung der Gentechnik",
+ "provision": "bund/gesetze/gentg#par:2",
+ "quoted_words": "rbeiten mit Typen von gentechnisch veränderten Organismen, die keine Mikroorganismen sind und in entsprechender Anwendung der in Anhang II Teil B der Richtlinie 90/219/EWG genannten Kriterien für die menschliche Gesundheit und die Umwelt sicher sind, in Anlagen, in denen Einschließungsmaßnahmen ange",
+ "reason": "cites Richtlinie 90/219/EWG, which is repealed since 2009-06-09 (replaced by CELEX 32009L0041)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00evx7p99",
+ "proof_ids": []
+}

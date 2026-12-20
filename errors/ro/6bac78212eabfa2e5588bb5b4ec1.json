@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "6bac78212eabfa2e5588bb5b4ec1",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "hg/1999/394",
+ "act_title": "Hotărârea Guvernului nr. 394/1999 pentru modificarea anexei la Hotărârea Guvernului nr. 274/1999 privind trecerea unor instituţii publice de cultura din subordinea Ministerului Culturii sub autoritatea Consiliului General al Municipiului Bucureşti",
+ "provision": "hg/1999/394#art:1",
+ "quoted_words": "- Poziția nr. 15 din anexa nr. 1 la Hotărârea Guvernului nr. 115/1990 și Adresa nr. 208.804 din 30 februarie 1990 a Ministerului Economiei Naționale Suprafața construită = 296 m2.\"",
+ "reason": "'30 februarie 1990': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/18258",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:0201k4b3e",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_cd36af172b15486f",
+  "pf-a05ca6f52d0b#date_1990_2_30",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

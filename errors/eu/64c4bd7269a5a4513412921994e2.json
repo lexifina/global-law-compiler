@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "64c4bd7269a5a4513412921994e2",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement-body-act/2020/1456",
+ "act_title": "DECISION OF THE EEA JOINT COMMITTEE",
+ "provision": "agreement-body-act/2020/1456#art:2",
+ "quoted_words": "The text of Implementing Regulation (EU 2017/2160 in the Icelandic and Norwegian languages, to be published in the EEA Supplement to the Official Journal of the European Union, shall be authentic.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22020D1456",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j0bdca3",
+ "proof_ids": []
+}

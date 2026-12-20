@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "932d9d23ac13b52a6178136f4a52",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32011D0901.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32011D0901.md#text",
+ "quoted_words": "The Agreement on the promotion, provision and use of Galileo and GPS satellite-based navigation systems and related applications between the the European Community and its Member States, of the one part, and the United States of America, of the other part, is hereby approved on behalf of the Europea",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011D0901",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

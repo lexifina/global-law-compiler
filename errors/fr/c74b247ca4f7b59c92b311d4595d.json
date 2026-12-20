@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c74b247ca4f7b59c92b311d4595d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-23-628236",
+ "act_title": "Arrêté du 23 juin 1999 relatif à la réception communautaire (CE) des véhicules à moteur et de leurs remorques destinés au transport des marchandises dangereuses",
+ "provision": "textes/arrete/1999/arrete-1999-06-23-628236#art:2",
+ "quoted_words": "- \" véhicules à moteur et leurs remorques \" : les véhicules des catégories internationales N et O tels que définis à l'article 2 et à l'annexe II A de la directive 70/156/CEE susvisée ;",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kg7wcaf",
+ "proof_ids": []
+}

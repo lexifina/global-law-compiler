@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2a65a91941394ad9c31ae97b143a650b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25564_PLU_20260609",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Torpes",
+ "provision": "acts/reglement/2026/25564_PLU_20260609#chap:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25564/57275d04c503fd1141ead5d78d143ca8/25564_reglement_20260609.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6qaq53",
+ "proof_ids": []
+}

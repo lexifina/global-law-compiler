@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e70d64413fbf22ec5c8b140f20f6",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "Eight hours less in one line",
+ "provision": "Section 35(1)(d)(i)",
+ "quoted_words": "English: 48 hours after the arrest | isiNdebele: kwama-iri ama-40 ngemva kokubotjhwa",
+ "reason": "Forty-five exceeds 40 but not 48. The next line uses 48 twice in both texts. Its extension applies when the 48 hours end outside court hours, not here.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-nde.pdf p.21; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.18",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/nr",
+ "provision_key": "",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54eea15a52e83e9c01f9d9473c83",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1990-007",
+ "act_title": "Ley 7/1990, de 28 de junio, de Protección de Embalses y Zonas Húmedas de la Comunidad Autónoma de Madrid.",
+ "provision": "ley-1990-007#art:16",
+ "quoted_words": "Las infracciones definidas en los tres últimos apartados se considerarán muy graves cuando la cuantía del daño irrogado al medio natural supere los 5.000.000 de pesetas, grave entre 5.000.000 y 50.000 pesetas, y leve inferior a 50.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2016-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-23936",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hdz5efe",
+ "proof_ids": []
+}

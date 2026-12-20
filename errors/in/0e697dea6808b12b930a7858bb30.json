@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0e697dea6808b12b930a7858bb30",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/maharashtra/gazette/2024/12/26",
+ "act_title": "",
+ "provision": "states/maharashtra/gazette/2024/12/26#maharashtra-ordinary-central-section-part:4c",
+ "quoted_words": "3.  Thursday, 25th December 2025 to Wednesday, 2nd January 2026",
+ "reason": "'Wednesday, 2nd January 2026': 2026-01-02 is not a Wednesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00zz6nb14",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2e61d10c3dca0a20",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

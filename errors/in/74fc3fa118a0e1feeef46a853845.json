@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "74fc3fa118a0e1feeef46a853845",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/telangana/gazette/2017/09/26/telangana-1509702256422",
+ "act_title": "kind: \"gazette-notification\"",
+ "provision": "states/telangana/gazette/2017/09/26/telangana-1509702256422#text",
+ "quoted_words": "No. 269] HYDERABAD, THURSDAY, SEPTEMBER 26, 2017.",
+ "reason": "'THURSDAY, SEPTEMBER 26, 2017': 2017-09-26 is not a THURSDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:01a23gqc3",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_e0b4887d6981852f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

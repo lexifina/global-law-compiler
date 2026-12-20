@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab293ff0b45bf17748022b6f9595",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/zoning-regulation/2008/poultney-2008-07-14",
+ "act_title": "Zoning Regulations",
+ "provision": "acts/zoning-regulation/2008/poultney-2008-07-14#sec:903",
+ "quoted_words": "I.    No free‐standing sign may be more than twenty (24) feet high at the top of",
+ "reason": "'twenty (24)': the words say 20, the figures 24",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Poultney_ZoningBylaws_July_2008.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274szqea",
+ "proof_ids": []
+}

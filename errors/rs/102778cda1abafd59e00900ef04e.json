@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "102778cda1abafd59e00900ef04e",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2020/61-x340094",
+ "act_title": "Правилник о условима за обављање послова депозитара алтернативног инвестиционог фонда",
+ "provision": "pravilnik/2020/61-x340094#art:12",
+ "quoted_words": "Када Комисија повуче сагласност на одабир депозитара у складу са чланом 174. Закона, ДЗУАИФ је дужан да у року од 30 дана од од дана достављања решења Комисије закључи уговор с другим депозитаром и поднесе Комисији захтев за давање сагласности на одабир депозитара у складу са одредбама Закона и овог",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/3400948f-6866-4cd9-b67e-095a6691f187",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020kr8f8c",
+ "proof_ids": []
+}

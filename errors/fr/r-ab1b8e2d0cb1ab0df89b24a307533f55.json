@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ab1b8e2d0cb1ab0df89b24a307533f55",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/01138_PLU_20230627",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Culoz-Béon",
+ "provision": "acts/reglement/2023/01138_PLU_20230627#ann:4",
+ "quoted_words": "et\net",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01138/fdcbc4ba31ef154852490dfc71edc9d5/01138_reglement_20230627.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx6a410",
+ "proof_ids": []
+}

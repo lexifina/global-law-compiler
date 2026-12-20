@@ -1,0 +1,84 @@
+name: "A formal library entry"
+description: "A Lean lemma or theory, or a Z3 encoding, reusable across countries. For more than one file, open a pull request instead."
+title: "[formal] "
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: "Format: [docs/contributing](https://github.com/lexifina/global-law-compiler/blob/main/docs/contributing/README.md). What happens next: [pipeline](https://github.com/lexifina/global-law-compiler/blob/main/docs/contributing/pipeline.md). Do not include personal data about anyone."
+  - type: input
+    id: f_title
+    attributes:
+      label: "Name"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: "System"
+      multiple: false
+      options: ["lean", "z3"]
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: "Code (one file)"
+      description: "Lean: core only, no sorry, admit or new axioms. Z3: SMT-LIB."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: declarations
+    attributes:
+      label: "Main declarations"
+      description: "Lean: theorem names, one per line. Z3: the file name."
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: "What it proves"
+      description: "In plain words, with its assumptions."
+    validations:
+      required: true
+  - type: textarea
+    id: reuse
+    attributes:
+      label: "Where it can be reused"
+      description: "Which rules or countries it serves, with an example."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Z3: expected answers"
+      description: "One sat or unsat per check-sat, in order."
+  - type: dropdown
+    id: claims_defect
+    attributes:
+      label: "Does it claim a defect in a specific law?"
+      description: "If yes, it also goes to adjudication."
+      multiple: false
+      options: ["no", "yes"]
+  - type: dropdown
+    id: credit
+    attributes:
+      label: "How to credit you"
+      description: "Shown with the record of what you contributed."
+      multiple: false
+      options: ["My GitHub handle", "The name below", "Anonymous"]
+    validations:
+      required: true
+  - type: input
+    id: credit_name
+    attributes:
+      label: "Name to credit"
+      description: "Only if you chose a name above."
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: "Licence"
+      options:
+        - label: "I dedicate this contribution to the public domain (CC0 1.0), like the rest of this repository."
+          required: true

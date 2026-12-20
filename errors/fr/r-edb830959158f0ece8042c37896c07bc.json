@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:edb830959158f0ece8042c37896c07bc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/28249_PLU_20181018",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mévoisins",
+ "provision": "acts/reglement/2018/28249_PLU_20181018#chap:1~16",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_28249/fc19328476e9d60286a29dc78d6c7627/28249_reglement_20181018.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6a8a80",
+ "proof_ids": []
+}

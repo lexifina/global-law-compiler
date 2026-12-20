@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "62b46056689d640f56b0e843d677",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "zakon/2003/2490",
+ "act_title": "Zakon o pošti",
+ "provision": "zakon/2003/2490#art:35",
+ "quoted_words": "5. ako se davatelj poštanskih usluga ne pridržava obveza navedenih u dozvoli,",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/172/2490",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rmzq5df",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_eb3702efce11ceaf",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

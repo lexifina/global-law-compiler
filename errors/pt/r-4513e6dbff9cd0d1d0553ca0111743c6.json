@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4513e6dbff9cd0d1d0553ca0111743c6",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1984/105",
+ "act_title": "Decreto-Lei n.º 105/84",
+ "provision": "legislacao/decreto-lei/1984/105#art:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-1984-661703",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yszfd11",
+ "proof_ids": []
+}

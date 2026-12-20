@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:7e6f090f766f5667ce362366",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/arbgg",
+ "act_title": "Arbeitsgerichtsgesetz",
+ "provision": "bund/gesetze/arbgg#stand",
+ "quoted_words": "Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war",
+ "reason": "The official consolidated text of the ArbGG notes that an amending instruction (Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626) cannot be carried out (amended law already in force). The same note stands in 16 more laws: BZRG, De-Mail-G, FGO, FamFG, GwG 2017, SGB 1, SGG, StPO, StVG, VwGO, VwVfG, ZPO, FeV 2010, GewAnzV 2014, SchuFV, VIBBestV. Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/arbgg/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

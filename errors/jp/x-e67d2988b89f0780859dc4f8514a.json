@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:e67d2988b89f0780859dc4f8514a",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/regulation/2015/law-2015-c2607-016357-10795321",
+ "act_title": "保育の必要性の認定に関する条例施行規則",
+ "provision": "acts/regulation/2015/law-2015-c2607-016357-10795321#text",
+ "quoted_words": "日が属する日の末日",
+ "reason": "Check the unit of calendar time. A period of whole months can be deliberate.",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-016357-10795321&all=true&wt=json",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d0gyt1e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "56b8aad73f6207f42b259f6b6fc3",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/2.767",
+ "act_title": "DECRETO Nº 2.767, DE 23 DE DEZEMBRO DE 2022",
+ "provision": "acts/decreto/2022/2.767#art:163",
+ "quoted_words": "§2º. É proibida a permanência de de cães e gatos e de",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2c11a1b0-4c9e-45a9-bb4c-8adb98a800ee/resource/759a7690-5948-4224-9cab-2b0c4bf82f01/download/cigadados_publicacoes_2022_12_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006xypj0c",
+ "proof_ids": []
+}

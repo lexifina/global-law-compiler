@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d85e8a018c7dbd51cf9363761658",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/083",
+ "act_title": "DECRETO Nº 083/2019 - ESTABELECE HORÁRIO DE TRABALHO CONFORME MENCIONA E DÁ OUTRAS PROVIDÊNCIAS",
+ "provision": "acts/decreto/2019/083#art:2",
+ "quoted_words": "Art. 2º - Igualmente fica atribuída a carga horária de 40 (vinte) quarenta horas semanais da servidora mencionada no Art. 1º deste Decreto.",
+ "reason": "'40 (vinte)': the words say 20, the figures 40",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f822ccbe-ffd2-4d71-92ac-97674f2d2d07/resource/e320b0d1-ecca-4c74-9972-f6d08df7212b/download/cigadados_publicacoes_2019_08_29.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006ed4071",
+ "proof_ids": []
+}

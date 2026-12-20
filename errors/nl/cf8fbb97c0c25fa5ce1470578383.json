@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf8fbb97c0c25fa5ce1470578383",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1997/292",
+ "act_title": "Wet wapens en munitie",
+ "provision": "wet/1997/292#art:1",
+ "quoted_words": "12°. Europese vuurwapenpas: het document bedoeld in artikel 1, derde lid, van Richtlijn (EEG) 91/477van de Raad van 18 juni 1991 inzake de controle op de verwerving en het voorhanden hebben van wapens (PbEG L 256/51);",
+ "reason": "cites Richtlijn (EEG) 91/477, which is repealed since 2021-04-25 (replaced by CELEX 32021L0555)",
+ "official_url": "https://wetten.overheid.nl/BWBR0008804",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrrcp5f",
+ "proof_ids": []
+}

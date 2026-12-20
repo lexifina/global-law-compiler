@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9eb997e57396ee1e106d6c0f2ee1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625595",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des dispositifs d'éclairage de la plaque d'immatriculation arrière des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625595#art:4",
+ "quoted_words": "Les dispositions de l'article 3 du présent arrêté, et notamment celles de la directive 76/760/CEE, modifiée en dernier lieu par la directive 97/31/CE, sont applicables aux véhicules et aux dispositifs d'éclairage de la plaque d'immatriculation arrière réceptionnés par type à partir du 1er octobre 19",
+ "reason": "cites directive 76/760/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfga2d8",
+ "proof_ids": []
+}

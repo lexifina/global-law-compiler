@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77cf7df8d8ae24cab240fe40f97c",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/eu-quadg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/eu-quadg#par:8",
+ "quoted_words": "§ 8. (1) Unternehmer, die Erzeugnisse herstellen, die mit einem gemäß den Verordnungen (EU) Nr. 1151/2012 oder (EU) 2019/787 eingetragenen Namen in Verkehr gebracht werden sollen, und Unternehmer gemäß Art. 3 Z 13 in Verbindung mit Art. 34 Abs. 1 der Verordnung (EU) 2018/848, ausgenommen jene gemäß",
+ "reason": "cites Verordnungen (EU) Nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hyxy13",
+ "proof_ids": []
+}

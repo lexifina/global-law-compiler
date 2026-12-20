@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "beee09426c0ad264a813e68c741a",
+ "country": "tr",
+ "kind": "Contradictions",
+ "act": "tr/regulation/pamukkale-universitesi/2019/33723",
+ "act_title": "Art 12(1) fixes \"toplam dokuz üye\" made up of the director, \"mevcut müdür yardımcısı/yardımcıları\" and \"beş üye\" appointed fr",
+ "provision": "regulation/pamukkale-universitesi/2019/33723#art:8",
+ "quoted_words": "Müdür\nMADDE 8 – (1) Müdür; Merkezin faaliyet alanı ile ilgili olan anabilim dalları öğretim üyeleri arasından Rektör tarafından üç yıl süre ile görevlendirilir. Süresi biten Müdür yeniden görevlendirilebilir.\n(2) Müdürün önerisi ile Müdüre çalışmalarında yardımcı olmak üzere, Merkezin faaliyet alanı ile ilgili Üniversitede görevli öğretim elemanları arasından bir veya en çok iki kişi, üç yıl için Rektör tarafından müdür yardımcısı olarak görevlendirilir. Rektör gerektiğinde aynı usulle müdür yardımcılarını değiştirebilir.\n(3) Müdür görevi başında bulunmadığı zamanlarda yardımcılarından birini vekil olarak bırakır. Vekalet altı aydan fazla sürerse yeni Müdür görevlendirilir. Müdürün görevi sona erdiğinde yardımcılarının da görevi sona erer.",
+ "reason": "Art 12(1) fixes \"toplam dokuz üye\" made up of the director, \"mevcut müdür yardımcısı/yardımcıları\" and \"beş üye\" appointed from a single pool (\"... arasından\"). Art 8(2) allows only \"bir veya en çok iki\" deputies, so the board can have at most 8 members. The fixed total of nine therefore cannot be met.",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=8&MevzuatNo=33723&MevzuatTertip=5",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:023qfr733",
+ "proof_ids": [
+  "pf-f5fc7d89f605"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ed7cacb943285c8b3b6d1a4bddbcd938",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/56077_PLU_20220602",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Guerno",
+ "provision": "acts/reglement/2022/56077_PLU_20220602#doc:9/sec:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_56077/628f0f9898a4250ab5357379ea2f1a90/56077_reglement_20220602.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyrs0c5",
+ "proof_ids": []
+}

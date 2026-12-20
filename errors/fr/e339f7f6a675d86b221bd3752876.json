@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e339f7f6a675d86b221bd3752876",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624266",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des vitrages, essuie-glaces, lave-glaces et dispositifs de dégivrage et de désembuage des cyclomoteurs à trois roues, des tricycles et des quadricycles munis d'une carrosserie",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624266#art:1",
+ "quoted_words": "Le présent arrêté s'applique aux vitrages, essuie-glaces, lave-glaces et dispositifs de dégivrage et de désembuage des cyclomoteurs à trois roues, des tricycles et des quadricycles munis d'une carrosserie tels que définis à l'article 1er de la directive 92/61/CEE susvisée.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m3h9y34",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2435bc06890cf50b561f3cf7d9d4",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:13",
+ "quoted_words": "Aufsicht der Regulierungsbehörde Engpasserlöse und Zahlungen im Rahmen des Ausgleichsmechanismus zwischen Übertragungsnetzbetreibern nach Art. 13 der Verordnung (EG) Nr. 714/2009 einzunehmen, Dritten Zugang zu gewähren und deren Zugang zu regeln sowie bei Verweigerung des Zugangs begründete Erklärun",
+ "reason": "cites Verordnung (EG) Nr. 714/2009, which is repealed since 2019-12-31 (replaced by CELEX 32019R0943)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba4h51",
+ "proof_ids": []
+}

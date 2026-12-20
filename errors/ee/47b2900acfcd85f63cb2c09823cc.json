@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47b2900acfcd85f63cb2c09823cc",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/129062014094",
+ "act_title": "Välisõhu kaitse seadus",
+ "provision": "acts/seadus/2004/129062014094#par:120",
+ "quoted_words": "(12) Järelevalvet kasvuhoonegaaside heitkoguse ühikutega kauplemise üle kasvuhoonegaaside heitkoguse ühikutega kauplemise registris teostab Keskkonnaministeerium vastavalt Euroopa Komisjoni määrusele (EL) nr 389/2013.",
+ "reason": "cites määrusele (EL) nr 389/2013, which is repealed since 2025-12-31 (replaced by CELEX 32019R1122)",
+ "official_url": "https://www.riigiteataja.ee/akt/129062014094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr7sn59",
+ "proof_ids": []
+}

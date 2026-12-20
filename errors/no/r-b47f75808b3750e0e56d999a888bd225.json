@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b47f75808b3750e0e56d999a888bd225",
+ "country": "no",
+ "kind": "Repeated word",
+ "act": "acts/forskrift/1985/ncc-10842",
+ "act_title": "Forskrift om vern for Vassfaret og Vidalen landskapsvernområde, Sør-Aurdal kommune, Oppland og Flå, Nes og Ringerike kommuner, Buskerud",
+ "provision": "acts/forskrift/1985/ncc-10842#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05htwf073",
+ "proof_ids": []
+}

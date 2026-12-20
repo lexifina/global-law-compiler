@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41c33b5511ab6b3fa2c4baab7297",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r622-5",
+ "quoted_words": "Les agents chargés des contrôles établissent un rapport sur les manquements aux obligations prévues par les articles 4 et 5 du règlement (CE) n° 485/2008 du 26 mai 2008 relatif aux contrôles, par les Etats-membres, des opérations faisant partie du système de financement par le Fonds européen agricol",
+ "reason": "cites règlement (CE) n° 485/2008, which is repealed since 2013-12-31 (replaced by CELEX 32013R1306)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h4h07",
+ "proof_ids": []
+}

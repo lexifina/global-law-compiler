@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b2e7f9da0252bf0a1d5895362dc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2011/9",
+ "act_title": "Modifica alla legge regionale del 1° marzo 2011, n. 2 (Costituzione dell'IRCCS Azienda ospedaliera universitaria San Martino - IST - Istituto nazionale per la ricerca sul cancro).",
+ "provision": "acts/legge-regionale/2011/9#art:1",
+ "quoted_words": "Modifica alla legge regionale 1 marzo 2011, n. 2 (Costituzione",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2011/07/23/011R0294/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkz7n37",
+ "proof_ids": []
+}

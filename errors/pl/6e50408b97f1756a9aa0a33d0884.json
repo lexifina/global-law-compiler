@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e50408b97f1756a9aa0a33d0884",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2015/148",
+ "act_title": "Obwieszczenie Ministra Infrastruktury i Rozwoju z dnia 15 grudnia 2014 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Transportu, Budownictwa i Gospodarki Morskiej w sprawie dopuszczenia jednostkowego pojazdu",
+ "provision": "acts/DU/2015/148#par:5",
+ "quoted_words": "c)   dla kategorii L określa załącznik IV do dyrektywy 2002/24/WE Parlamentu Europejskiego i Rady z dnia 18 mar-",
+ "reason": "cites dyrektywy 2002/24/WE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://eli.gov.pl/eli/DU/2015/148/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xsfs49b",
+ "proof_ids": []
+}

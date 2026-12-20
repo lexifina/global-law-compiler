@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:db6372b3f7173153934bc3744bcdbecc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/86193_PLU_20260625",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pleumartin",
+ "provision": "acts/reglement/2026/86193_PLU_20260625#text",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_86193/3082ff34e0d59e97ed6acf1bf45fdcd0/86193_reglement_20260625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0p8c67",
+ "proof_ids": []
+}

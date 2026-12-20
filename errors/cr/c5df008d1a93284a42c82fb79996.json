@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5df008d1a93284a42c82fb79996",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decreto/2007/202/a001-decreto",
+ "act_title": "Decreto Ejecutivo N° 33874-H (La Gaceta N° 202, 2007-10-22): Reglamento para la caliﬁcación y autorización para los moteles, hoteles sin registro, casas de alojamiento ocasional, salas de masaje, “nigh",
+ "provision": "decreto/2007/202/a001-decreto#art:5",
+ "quoted_words": "Artículo 5º—De los agentes de retención creado en el artículo 61 de de la Ley Nº 8343. Los agentes de retención del impuesto señalado en el artículo 61 de la Ley Nº 8343 deberán:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.imprentanacional.go.cr/pub/2007/10/22/COMP_22_10_2007.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d2n5376",
+ "proof_ids": []
+}

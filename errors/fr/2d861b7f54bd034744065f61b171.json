@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2d861b7f54bd034744065f61b171",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/02/arrete-2006-02-16-269011",
+ "act_title": "Arrêté du 16 février 2006 relatif à la reconnaissance de l'état de catastrophe naturelle",
+ "provision": "2006/02/arrete-2006-02-16-269011#art:4",
+ "quoted_words": "Mouvement de terrain du 11 au 31 novembre 2004",
+ "reason": "'31 novembre 2004': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ke30ja4",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_ea1b2d26edb1b97d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

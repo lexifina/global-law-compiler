@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe23f2e7e84ec61870c1f8ddd993",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/hardinxveld-giessendam/zoning-plans/2024",
+ "act_title": "",
+ "provision": "acts/hardinxveld-giessendam/zoning-plans/2024#nl-imro:523/bp:2023/parallel:134/vg:1",
+ "quoted_words": "artikel artikel 4 lid 2.2 onder d en e indien:",
+ "reason": "'artikel artikel': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nmm5tdc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bf670792bf2df44656bf8c08eaa6",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/51143",
+ "act_title": "DECRETO Nº 51.143, DE 11 DE AGOSTO DE 2021.",
+ "provision": "acts/decreto/2021/51143#art:12",
+ "quoted_words": "I - declaração própria de que os recursos recebidos a título de Bolsa-Técnico foram utilizados para para cobrir gastos com alimentação, qualificação profissional, transporte urbano ou para participar de treinamento e competições, aquisição de material esportivo, vestimenta e pagamento de anuidade do",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=56270&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008dz7e5c",
+ "proof_ids": []
+}

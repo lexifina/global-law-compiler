@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2fb1f5814f72803f553a10a48683",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2007/vng",
+ "act_title": "",
+ "provision": "bundesgesetze/2007/vng#par:8",
+ "quoted_words": "für sie Vermarktungsnormen gelten und in diesen Vorschriften nichts anderes bestimmt ist. Ausgenommen sind Waren, für die gemäß den Bestimmungen der Verordnung (EWG) Nr. 918/83 über das gemeinschaftliche System der Zollbefreiungen (Zollbefreiungsverordnung), ABl. Nr. L 105 vom 23.04.1983 S. 1 und d",
+ "reason": "cites Verordnung (EWG) Nr. 918/83, which is repealed since 2009-12-31 (replaced by CELEX 31992R2913, 32009R1186)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gmse89",
+ "proof_ids": []
+}

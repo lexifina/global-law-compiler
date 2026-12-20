@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6e5da3e78f23c89b35b31377223",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2020/12/19/a1035",
+ "act_title": "",
+ "provision": "loi/2020/12/19/a1035#art:8",
+ "quoted_words": "(3) Les aides accordées conformément au règlement (UE) n° 1407/2013 précité sont soumises aux dispositions de l’article 6 de la loi du 20 décembre 2019 ayant pour objet la mise en place d’un régime d’aide de minimis.",
+ "reason": "cites règlement (UE) n° 1407/2013, which is expired since 2023-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1bv27a",
+ "proof_ids": []
+}

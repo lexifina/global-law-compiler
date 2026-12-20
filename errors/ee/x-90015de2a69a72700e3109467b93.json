@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:90015de2a69a72700e3109467b93",
+ "country": "ee",
+ "kind": "Wrong references",
+ "act": "seadused/paks",
+ "act_title": "Pakendiseadus (PakS)",
+ "provision": "seadused/paks#para:14",
+ "quoted_words": "69/493/EÜ",
+ "reason": "69/493: 9/9 European mentions use EEC, consistent with 1969 numbering. Held title: Council Directive 69/493/EEC of 15 December 1969 on the approximation of . Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.riigiteataja.ee/akt/107012026023",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpb74a1",
+ "proof_ids": []
+}

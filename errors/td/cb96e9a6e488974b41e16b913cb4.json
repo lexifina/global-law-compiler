@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb96e9a6e488974b41e16b913cb4",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1996/96-647-portant-modalites-dorganisation-de-la-campagne",
+ "act_title": "Décret n° 96-647 du 9 décembre 1996",
+ "provision": "decrets/1996/96-647-portant-modalites-dorganisation-de-la-campagne#art:4",
+ "quoted_words": "Toutefois, toute réunion électorale doit faire l’objet d’une déclaration soit à la Mairie, soit à la Préfecture, soit à la Sous-Préfecture au moins vingt quatre (24 heures avant la date prévue.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-96-647-1996-12-09-pr-96/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02289j137",
+ "proof_ids": []
+}

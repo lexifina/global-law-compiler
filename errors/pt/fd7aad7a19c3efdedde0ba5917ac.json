@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd7aad7a19c3efdedde0ba5917ac",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/despacho/1961/561227",
+ "act_title": "Despacho de 1961-03-13",
+ "provision": "legislacao/despacho/1961/561227#text",
+ "quoted_words": "5.º Os centros de classificação de ovos e os centros de de abate destinam-se à realização das seguintes operações:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/despacho/1961-561227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

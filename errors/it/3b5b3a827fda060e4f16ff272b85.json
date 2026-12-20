@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3b5b3a827fda060e4f16ff272b85",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1365",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese cartotecniche e della trasformazione della carta e del cartone.",
+ "provision": "normativa/dpr/1960/1365#ccnl-aziende-cartotecniche-parte:v/art:5~2",
+ "quoted_words": "i astucci pieghevoli, di scatole grezze o rivestite in foglio o in tubo (quindi anche litografate) cucite a macchina, di scatole ricoperte a macchina (tipo nelle lavorazioni essenzialmente manuali tradizionali e pertanto non costituiscono categoria propria in quanto totalmente o prevalentemente lavo",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chvhjae",
+ "proof_ids": []
+}

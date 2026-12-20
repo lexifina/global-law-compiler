@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e9aae304b136d22658c5dd01e50",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/2348",
+ "act_title": "Pravilnik o uvjetima za davanje dozvole specijaliziranim prodavaonicama za promet na malo lijekovima",
+ "provision": "pravilnik/2014/2348#art:13",
+ "quoted_words": "5) Rok za davanje dozvole za za obavljanje prometa na malo lijekovima u specijaliziranoj prodavaonici iz članka 138. stavka 1. Zakona ne teče za vrijeme odobreno podnositelju zahtjeva za dostavu dodatne dokumentacije ili dodatnog usmenog ili pisanog obrazloženja.",
+ "reason": "'za za': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/122/2348",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rsqzje6",
+ "proof_ids": []
+}

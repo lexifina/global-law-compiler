@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "473542a6f49626869c30ec70dcf5",
+ "country": "ml",
+ "kind": "Punctuation",
+ "act": "codes/code-du-travail",
+ "act_title": "Code du travail (Loi n°92-020 du 23 septembre 1992, modifiée), version consolidée",
+ "provision": "codes/code-du-travail#art:36",
+ "quoted_words": "Dans les cas visés à l’article L.34 (1° et 2° l’employeur est tenu de verser au travailleur, une indemnité assurant à celui-ci le montant de la rémunération qu’il aurait perçue s’il avait travaillé et ce, dans la limite du préavis.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://sgg-mali.ml/codes/mali-code-du-itravail-1992.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01k7cac22",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f7ef6a1c9e9756e628066059c2ce",
+ "country": "ni",
+ "kind": "Repeated word",
+ "act": "decretos/1962/concesion-de-privilegios-para-industria-nueva/texto",
+ "act_title": "CONCESIÓN DE PRIVILEGIOS PARA INDUSTRIA NUEVA",
+ "provision": "decretos/1962/concesion-de-privilegios-para-industria-nueva/texto#text",
+ "quoted_words": "brica de los señores Largaespada y Lovo Cía. Ltda., estén o no mencionados en el Arto. 2o., cuando el Gobierno de Nicaragua ponga en vigor para todos estos estos artículos los gravámenes que les corresponden según el convenio de Equiparación Centroamericano.\nArto. 5o. — Este Decreto comenzará a regi",
+ "reason": "'estos estos': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01n40yadb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7dcc37141ec0ef36d705e4ed52ad",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1954/708",
+ "act_title": "Autorizzazione all'Universita' di Padova ad accettare una donazione.",
+ "provision": "normativa/dpr/1954/708#art:1",
+ "quoted_words": "e nell'anno accademico precedente abbia superato con profitto gli esami indicati nel piano di studio consigliato dalla Facolta' di scienze matematiche) fisiche e naturali, o un numero corrispondente, versi in condizioni economiche disagiate e sia nato nella citta' di Padova o provincia.\n\nVisto, il G",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cmq5ned",
+ "proof_ids": []
+}

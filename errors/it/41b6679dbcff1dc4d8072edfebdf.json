@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41b6679dbcff1dc4d8072edfebdf",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2023/14",
+ "act_title": "L.R. 31 luglio 2023, n. 14: Assestamento al bilancio di previsione finanziario 2023-2025.",
+ "provision": "lr/2023/14#art:11",
+ "quoted_words": "Allegato E Riepilogo generale delle variazioni alle entrate per titoli) (art. 7)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2023;14",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhh1z22",
+ "proof_ids": []
+}

@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "a8411a169029cb90ec7466699237",
+ "country": "tr",
+ "kind": "Contradictions",
+ "act": "tr/regulation/plato-meslek-yuksekokulu/2013/18830",
+ "act_title": "The table lists \"85-80 | BA | 3,5\" right above \"80-84 | BB | 3\". Read as written, BA is an inverted range that overlaps BB an",
+ "provision": "regulation/plato-meslek-yuksekokulu/2013/18830#art:24",
+ "quoted_words": "Başarı notunun hesaplanması\nMADDE 24 – (1) Ön lisans eğitim ve öğretiminde, öğrencinin bir dersteki başarısı, öğrencinin ara sınavı ile yarıyıl içi çalışmalarında gösterdiği başarı ve yarıyıl sonu sınavı birlikte değerlendirilerek belirlenir. Başarı notlarının 100 puan üzerinden karşılıkları, ifade ettikleri başarı dereceleri ve katsayıları aşağıdaki tabloda gösterilmiştir.\na)\nPUAN | BAŞARI NOTU | KAT SAYISI\n90-100 | AA | 4\n85-80 | BA | 3,5\n80-84 | BB | 3\n70-79 | CB | 2,5\n60-69 | CC | 2\n55-59 | DC | 1,5\n50-54 | DD | 1\n35-49 | FD | 0,5\n0-34 | FF | 0",
+ "reason": "The table lists \"85-80 | BA | 3,5\" right above \"80-84 | BB | 3\". Read as written, BA is an inverted range that overlaps BB and gives two coefficients to the same marks, while marks 85–89 are covered by no row. Neither Art 23 nor Art 33 governs table priority, and the overlap is not a plausible extraction artefact.",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=8&MevzuatNo=18830&MevzuatTertip=5",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:023p5ep6d",
+ "proof_ids": [
+  "pf-6bc0ca9e5736"
+ ]
+}

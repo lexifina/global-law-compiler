@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c671fd5d30740ad79e09c7052e15",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "leyes/1994/7465",
+ "act_title": "Ley de Presupuesto para 1995 (Ordinario y Extraordinario)",
+ "provision": "leyes/1994/7465#art:2",
+ "quoted_words": "Autorízase al Poder Ejecutivo, por medio de la Tesorería Nacional para emitir ¢ 88,000,000 (ochenta y ocho mil millones de colones) en Bonos Deuda Interna 1995, parte de los cuales podrán emitirse en moneda extranjera, (*) (para ser colocados en el mercado internacional).",
+ "reason": "'88,000,000 (ochenta y ocho mil millones de colones)': the words say 88000000000, the figures 88000000",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=23342&param2=24725&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d7j3745",
+ "proof_ids": []
+}

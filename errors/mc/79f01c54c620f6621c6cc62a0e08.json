@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79f01c54c620f6621c6cc62a0e08",
+ "country": "mc",
+ "kind": "Dead references",
+ "act": "arretes-ministeriels/2003/2003-572-reglementant-l-utilisation-de-substances",
+ "act_title": "Arrêté ministériel n° 2003-572 du 10 novembre 2003 réglementant l'utilisation de substances cancérogènes, mutagènes ou toxiques dans les produits cosmétiques",
+ "provision": "arretes-ministeriels/2003/2003-572-reglementant-l-utilisation-de-substances#art:1",
+ "quoted_words": "oduits cosmétiques de substances classées comme cancérigènes, mutagènes ou toxiques pour la reproduction, de catégories 1, 2 et 3, à l'annexe I de la directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives",
+ "reason": "cites directive 67/548/CEE, which is repealed since 2015-05-31 (replaced by CELEX 32008R1272)",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2003/11-10-2003-572@2003.11.15/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jedq07a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9bd081a498aed1c7a33f1f5c7bab",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2000/146",
+ "act_title": "Adeguamento delle strutture e degli organici dell'Amministrazione penitenziaria e dell'Ufficio centrale per la giustizia minorile, nonche' istituzione dei ruoli direttivi ordinario e speciale del Corpo di polizia penitenziaria, a norma dell'articolo 12 della legge 28 luglio 1999, n. 266.",
+ "provision": "normativa/decreto-legislativo/2000/146#art:3",
+ "quoted_words": "previste dal comma 3, personale dotato di alta professionalita', anche al di fuori della dotazione organica risultante dalla rilevazione dei carichi di di lavoro prevista dall'art. 3, comma 5, della legge 24 dicembre 1993, n. 537, in ragione delle necessita' sopraggiunte alla predetta rilevazione,",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cfmz4ce",
+ "proof_ids": []
+}

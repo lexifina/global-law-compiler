@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "595ab067f8817bec0153a3633604",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1025",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti",
+ "provision": "normativa/dpr/1960/1025#ccnl:11/novembre:1958/addetti-industria-olii-da-semi-e-grassi-alimentari-parte:i/art:12-3",
+ "quoted_words": "Nel caso di lavoro straordinario o festivo all'impiegato competono per le ore di lavoro prestate, a parte della retribuzione mensile, le corrispondenti quote di retribuzione oraria) debitamente maggiorate secondo le percentuali di cui sopra.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cm5kma7",
+ "proof_ids": []
+}

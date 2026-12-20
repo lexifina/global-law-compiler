@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:274d4c2ce82cf3a3fad83acbfb700aa9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/57336_PLU_20241030",
+ "act_title": "Règlement écrit du plan local d’urbanisme de L'Hôpital",
+ "provision": "acts/reglement/2024/57336_PLU_20241030#chap:xiii",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57336/8b1390d8af6b91ed8e32fff002b1a6d5/57336_reglement_20241030.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029var261",
+ "proof_ids": []
+}

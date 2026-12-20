@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "73a57b0b89fb02a15b61c4d7b0ee",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2023/sv019-61893",
+ "act_title": "Закон за финансиската инспекција во јавниот сектор",
+ "provision": "zakon/2023/sv019-61893#art:15",
+ "quoted_words": "Во инспекциската постапка се применуваат одредбите од Законот за општата управна постапка, доколку со овој или со со друг закон поинаку не е уредено.",
+ "reason": "'со со': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=61893",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k39baa7",
+ "proof_ids": []
+}

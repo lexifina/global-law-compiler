@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:26bb7042aadd8420655299364974053d",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/business-corporation-law",
+ "act_title": "New York Business Corporation Law",
+ "provision": "code/business-corporation-law#sec:912",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.nysenate.gov/legislation/laws/BSC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026btqpfa",
+ "proof_ids": []
+}

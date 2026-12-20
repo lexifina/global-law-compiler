@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "552972b839fd5a02954fa82c557c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/10/arrete-2025-10-16-416018",
+ "act_title": "Arrêté du 16 octobre 2025 portant approbation du règlement de l'édition 2026 du concours général agricole",
+ "provision": "2025/10/arrete-2025-10-16-416018#art:2",
+ "quoted_words": "- trophée du meilleur pointeur européen (espèce bovine), le mercredi 24 février 2026 ;",
+ "reason": "'mercredi 24 février 2026': 2026-02-24 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kvs5r5f",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a74375e07a7d2574",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

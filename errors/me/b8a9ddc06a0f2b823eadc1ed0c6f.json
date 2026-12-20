@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8a9ddc06a0f2b823eadc1ed0c6f",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/1992/296008",
+ "act_title": "",
+ "provision": "zakon/1992/296008#art:39",
+ "quoted_words": "За радње из става 1. овог члана, казниће се за прекршај одговорно лице у правном лицу, новчаном казном казном од 10.000 до 100.000 динара.",
+ "reason": "'казном казном': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jgjcx5a",
+ "proof_ids": []
+}

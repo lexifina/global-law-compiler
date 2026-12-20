@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a084e20297eca2c6415395d822ab",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/2010/2010-05-14-n1",
+ "act_title": "Règlement ministériel du 14 mai 2010 portant publication de l'arrêté ministériel belge du 18 mars 2010 relatif au régime général d'accise.",
+ "provision": "acts/rmin/2010/2010-05-14-n1#art:6",
+ "quoted_words": "me concerné. Cette communication est accompagnée d’un document reprenant l’ensemble des valeurs obligatoires reprises au tableau 6 de l’annexe Ire du règlement (CE) n° 684/2009 de la Commission du 24 juillet 2009 mettant en oeuvre la directive 2008/118/CE du Conseil en ce qui concerne les procédures",
+ "reason": "cites règlement (CE) n° 684/2009, which is repealed since 2023-02-12 (replaced by CELEX 32022R1636)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/2010/05/14/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzkjb65",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5865617f9595a89c07d49fd4e3ed",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1089",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle conserve animali.",
+ "provision": "normativa/dpr/1960/1089#c:cnl/del:24/settembre:1959/part:ii/art:16",
+ "quoted_words": "terconfederali del 30 marzo 1946 e 23 maggio 1946 rispettivamente per l'Italia settentrionale e l'Italia centro-meridionale), una indennita' di 15.30 (quindici trentesimi della retribuzione mensile per ogni anno di anzianita' presso l'azienda.\n\nPer l'anzianita' successiva al 1 gennaio 1948 l'indenni",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c4zk915",
+ "proof_ids": []
+}

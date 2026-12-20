@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6044952ce52ec39861aea6c35bad",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2020/42406",
+ "act_title": "Decreto Ejecutivo 42406",
+ "provision": "decretos-ejecutivos/2020/42406#art:16",
+ "quoted_words": "El rubro establecido en el artículo 252, deberá deberá ser cancelado cuando proceda la renovación de la CETTSA, debido a que en ese momento se le entregará a la persona extranjera un documento de identificación migratoria, denominado DIMEX.",
+ "reason": "'deberá deberá': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=91673&param2=121118&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dmhe87b",
+ "proof_ids": []
+}

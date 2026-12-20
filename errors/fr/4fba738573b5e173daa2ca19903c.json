@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4fba738573b5e173daa2ca19903c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:d214-32-7-15",
+ "quoted_words": "3° La restriction mentionnée au 3° de l'article D. 214-32-7-14 est soumise aux b à h du paragraphe 1 de l'article 20 de la directive 77/91/CEE du Conseil du 13 décembre 1976 susmentionnée lorsque le siège statutaire de la société concernée est établi dans un Etat membre ayant exercé l'option prévue",
+ "reason": "cites directive 77/91/CEE, which is repealed since 2012-12-03 (replaced by CELEX 32012L0030)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7gx16c",
+ "proof_ids": []
+}

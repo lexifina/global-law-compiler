@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:966669dc7bb09e81c2dd2e032913556c",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1978/BOE-A-1978-20828",
+ "act_title": "Real Decreto 1882/1978, de 26 de julio, sobre canales de comercialización de productos agropecuarios y pesqueros para la alimentación.",
+ "provision": "estatal/real-decreto/1978/BOE-A-1978-20828#aq:2",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-20828",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hmrd6fc",
+ "proof_ids": []
+}

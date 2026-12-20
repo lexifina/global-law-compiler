@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d04ba048f1a876cf748f3be778b7",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wphg",
+ "act_title": "Gesetz über den Wertpapierhandel",
+ "provision": "bund/gesetze/wphg#par:36",
+ "quoted_words": "Unberücksichtigt bei der Berechnung des Stimmrechtsanteils bleiben Stimmrechte aus Aktien, die gemäß der Verordnung (EG) Nr. 2273/2003 zu Stabilisierungszwecken erworben wurden, wenn der Aktieninhaber sicherstellt, dass die Stimmrechte aus den betreffenden Aktien nicht ausgeübt und nicht anderweitig",
+ "reason": "cites Verordnung (EG) Nr. 2273/2003, which is repealed since 2016-07-02 (replaced by CELEX 32014R0596)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez7t3fc",
+ "proof_ids": []
+}

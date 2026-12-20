@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5b6b9161a1f17ef7ab4e0419d1fa",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2018/07/3369",
+ "act_title": "رفع الحد الأدنى للرواتب والأجور وتحويل سلاسل رواتب المستخدمين في مؤسسة مياه بيروت وجبل لبنان",
+ "provision": "المراسيم/2018/07/3369#art:2",
+ "quoted_words": "تحوّل سلاسل رواتب مستخدمي مؤسسة مياه بيروت وجبل لبنان من راتب كل مستخدم الى الراتب الاقرب في الخانة المدرجة تحت عنوان (اساس الراتب النافذ بتاريخ 2008/5/1 في الجدول العائد لوظيفته والملحق بهذا المرسوم، على ان يؤخر أو يقدم تدرجه بنسبة ما لحق راتبه من زيادة أو نقصان، وفقاً لما هو مبين في الجداول رقم 1",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=276178&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h6wv7cf",
+ "proof_ids": []
+}

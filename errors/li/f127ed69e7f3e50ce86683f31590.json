@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f127ed69e7f3e50ce86683f31590",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:2",
+ "quoted_words": "- d) Verordnung (EG) Nr. 713/2009 zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden.",
+ "reason": "cites Verordnung (EG) Nr. 713/2009, which is repealed since 2019-07-03 (replaced by CELEX 32019R0942)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba4sdb",
+ "proof_ids": []
+}

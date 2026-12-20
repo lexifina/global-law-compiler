@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72f2b1cf7bdef8a01056110039e1",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2003/04/16/n2",
+ "act_title": "",
+ "provision": "loi/2003/04/16/n2#art:1/er",
+ "quoted_words": "- d) \"entreprise d'assurances\": une entreprise ayant reçu l'agrément administratif conformément à l'article 6 ou à l'article 23 paragraphe 2 de la directive 73/239/CEE et autorisée à opérer dans la branche d'assurances de la responsabilité civile des véhicules terrestres automoteurs;",
+ "reason": "cites directive 73/239/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j092pcc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "333f80f891e1caa4c4c4e5ada40b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1972/95",
+ "act_title": "Decreto-Lei n.º 95/72",
+ "provision": "legislacao/decreto-lei/1972/95#art:1",
+ "quoted_words": "4. O disposto no número anterior também é aplicável aos auxiliares técnicos de especialidades para para as quais os estabelecimentos de ensino do Ministério da Marinha ministrem preparação adequada.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1972-396736",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z3kj9a8",
+ "proof_ids": []
+}

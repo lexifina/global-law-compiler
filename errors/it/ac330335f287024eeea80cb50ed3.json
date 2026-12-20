@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac330335f287024eeea80cb50ed3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1370",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese esercenti la produzione delle fibre tessili artificiali e sintetiche.",
+ "provision": "normativa/dpr/1960/1370#ccnl:10/novembre:1958/per-gli-addetti-all-industria-parte:i/art:46",
+ "quoted_words": "Il licenziamento del lavoratore non in prova, attuato non ai sensi dell'art. 45, o le dimissioni del lavoratore possono aver luogo in qualunque giorno della settimana, con un preavviso di 6 giorni (48 ore) per anzianita' ininterrotta fino ad un anno e di 15 giorni (120 ore per anzianita' superiori.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cczgwc3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a63d5f480b5071d35d26ec1f3a4",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/1997/724",
+ "act_title": "Ustawa z dnia 21 sierpnia 1997 r. o ochronie zwierząt.",
+ "provision": "ustawa/1997/724#art:12h",
+ "quoted_words": "1. Powiatowy lekarz weterynarii przeprowadza kontrole gospodarstw, w których są utrzymywane kurczęta brojlery, w sposób określony w rozporządzeniu (WE) nr 882/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie kontroli urzędowych przeprowadzanych w celu sprawdzenia zgodności z",
+ "reason": "cites rozporządzeniu (WE) nr 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1997/724",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk5ge78",
+ "proof_ids": []
+}

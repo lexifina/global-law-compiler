@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e334e90eee06a786403eb6abdad0",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/2001/2001-0763-pr-men-periodes-dinterruption-des-classes-pour-lannee-2",
+ "act_title": "Décision n° 2001-0763/PR/MEN fixant les périodes d’interruption des classes pour l’année 2001-2002 et la rentrée 2002-2003, au Pôle Universitaire.",
+ "provision": "decisions/2001/2001-0763-pr-men-periodes-dinterruption-des-classes-pour-lannee-2#art:1",
+ "quoted_words": "Les grandes vacances débuteront le Samedi 30 Juin 2002 après le déroulement des examens universitaires et du baccalauréat.",
+ "reason": "'Samedi 30 Juin 2002': 2002-06-30 is not a Samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n2001-0763-pr-men-fixant-les-periodes-dinterruption-des-classes-pour-lannee-2001-2002-et-la-rentree-2002-2003-au-pole-universitaire/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9f8fbd",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_6e523f7daa8b3d77",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

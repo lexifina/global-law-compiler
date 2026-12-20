@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c347a92f684d11c6f2002b5ec084",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2010/ured5093",
+ "act_title": "Uredba o izvajanju delov določenih uredb Skupnosti glede živil, higiene živil in uradnega nadzora nad živili",
+ "provision": "acts/uredba/2010/ured5093#art:1",
+ "quoted_words": "-        Uredbe (ES) št. 882/2004 Evropskega parlamenta in Sveta z dne 29. aprila 2004 o izvajanju uradnega nadzora, da se zagotovi preverjanje skladnosti z zakonodajo o krmi in živilih ter s pravili o zdravstvenem varstvu živali in zaščiti živali (UL L št. 191 z dne 30. 4. 2004, str. 1), zadnjič sp",
+ "reason": "cites Uredbe (ES) št. 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED5093",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021k0gv36",
+ "proof_ids": []
+}

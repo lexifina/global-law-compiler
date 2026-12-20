@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7225a70d42cf2dc030cc30bffa89",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wpig",
+ "act_title": "Gesetz zur Beaufsichtigung von Wertpapierinstituten",
+ "provision": "bund/gesetze/wpig#par:3",
+ "quoted_words": "binnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG (ABl. L 211 vom 14.8.2009, S. 55; L 72 vom 15.3.2018, S. 42) oder des Artikels 2 Nummer 4 der Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhe",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ey7n584",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a6cc5e617cd1343fd3a98557dd46",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1987/87-029-portant-budget-general-pour-1988",
+ "act_title": "Ordonnance n° 87-029 du 31 décembre 1987",
+ "provision": "ordonnances/1987/87-029-portant-budget-general-pour-1988#art:19",
+ "quoted_words": "Afin de combler les vacances des effectifs budgétaires accordés à certains services, il est autorisé pour 1988) des recrutements tels qu’ils figurent au tableau joint à l’annexe 2. Les autorisations faisant l’objet de ce tableau constituent des limites maxima qui ne peuvent en aucun cas être dépassé",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-87-029-1987-12-31-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228ypq76",
+ "proof_ids": []
+}

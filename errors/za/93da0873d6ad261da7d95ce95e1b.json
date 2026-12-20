@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93da0873d6ad261da7d95ce95e1b",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "A list of subjects goes missing",
+ "provision": "Section 76(3)",
+ "quoted_words": "English: if it falls within a functional area listed in Schedule 4 or provides for legislation envisaged in any of the following sections: | Setswana: fa go rulaganyetswa peomolao ka ponelopele mo go nngwe le nngwe ya dikarolo tse di latelang,",
+ "reason": "The English text gives two routes. The Setswana text goes from the two procedures straight to the listed sections, with no alternative for subjects in the Schedule.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-set.pdf p.51; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.46",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/tn",
+ "provision_key": "",
+ "proof_ids": []
+}

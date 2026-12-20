@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3c8cd1c851f1eccd2d3296a24813e324",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-18634",
+ "act_title": "Real Decreto 1890/2008, de 14 de noviembre, por el que se aprueba el Reglamento de eficiencia energética en instalaciones de alumbrado exterior y sus Instrucciones técnicas complementarias EA-01 a EA-07.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-18634#it:7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr9q254",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "150b47095f58ec2b9e1118b2db7d",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "riigikogu/seadused/2015/12-571-se",
+ "act_title": "Planeerimisseadus",
+ "provision": "riigikogu/seadused/2015/12-571-se#par:27",
+ "quoted_words": "(8) Euroopa Parlamendi ja nõukogu määruse (EL) nr 347/2013 üleeuroopalise energiataristu",
+ "reason": "cites määruse (EL) nr 347/2013, which is repealed since 2025-02-04 (replaced by CELEX 32022R0869, 32024R1789)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:05f9x7m78",
+ "proof_ids": []
+}

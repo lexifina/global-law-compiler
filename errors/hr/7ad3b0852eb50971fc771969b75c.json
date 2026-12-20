@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7ad3b0852eb50971fc771969b75c",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "zakon/2007/1372",
+ "act_title": "Zakon o veterinarstvu",
+ "provision": "zakon/2007/1372#art:143",
+ "quoted_words": "(3) Ovlaštenog veterinara na prijedlog ovlaštene veterinarske organizacije imenuje ravnatelj.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2007/41/1372",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rpd6q09",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_713600f093d8d837",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

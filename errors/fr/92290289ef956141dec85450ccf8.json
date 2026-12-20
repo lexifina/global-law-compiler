@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92290289ef956141dec85450ccf8",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-aviation-civile",
+ "act_title": "Code de l'aviation civile",
+ "provision": "codes/code-de-l-aviation-civile#art:r611-5",
+ "quoted_words": "s performances des équipements de détection et des autres moyens utilisés pour la sûreté du transport aérien, prévus par l'article R. 213-1 ou par le règlement (CE) n° 2320/2002 du Parlement européen et du Conseil du 16 décembre 2002 relatif à l'instauration de règles communes dans le domaine de la",
+ "reason": "cites règlement (CE) n° 2320/2002, which is repealed since 2008-04-28 (replaced by CELEX 32008R0300)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mhcfj4b",
+ "proof_ids": []
+}

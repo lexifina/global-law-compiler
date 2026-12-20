@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0701710fa9d51121a90457c04b8d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1963/703",
+ "act_title": "Autorizzazione alla Fondazione \"Duca d'Aosta presso la Scuola militare Nunziatella di Napoli\", ad accettare una donazione.",
+ "provision": "normativa/dpr/1963/703#art:1",
+ "quoted_words": "Decreto del Presidente della Repubblica 22 marzo 1963, col quale, sulla proposta del Ministro per la difesa), la Fondazione \"Duca d'Aosta preso la Scuola militare Nunziatella di Napoli\" viene autorizzata ad accettare la donazione di L. 4.800.000 nominali, in titoli di Stato, disposta dalla Banca d'I",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdyh4cc",
+ "proof_ids": []
+}

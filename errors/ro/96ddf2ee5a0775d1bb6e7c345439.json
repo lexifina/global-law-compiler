@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96ddf2ee5a0775d1bb6e7c345439",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "acts/hotarari/2026/192",
+ "act_title": "HOTĂRÂREA nr. 192/24.06.2026 privind modificarea și completarea Hotărârii Consiliului Județean nr. 177/25.05.2025 privind aprobarea Regulamentului de Organizare și Funcționare al Direcției Generale de Asistență Socială și Protecția Copilului Timiș, cu modificările și completările ulterioare",
+ "provision": "acts/hotarari/2026/192#art:v",
+ "quoted_words": "privind privind aprobarea modificării Regulamentului de Organizare și Funcționare al Direcției",
+ "reason": "'privind privind': the word is printed twice",
+ "official_url": "https://www.cjtimis.ro/infocjt/document.php?r=1&d=47125&c=v6ftnrbd",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "ro",
+ "provision_key": "p:01ztccddf",
+ "proof_ids": []
+}

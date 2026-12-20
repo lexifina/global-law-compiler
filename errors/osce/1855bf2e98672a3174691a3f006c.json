@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1855bf2e98672a3174691a3f006c",
+ "country": "osce",
+ "kind": "Numbers and dates",
+ "act": "PC-DEC-184",
+ "act_title": "",
+ "provision": "PC-DEC-184#text",
+ "quoted_words": "Friday, 5 September 1977",
+ "reason": "'Friday, 5 September 1977': 1977-09-05 is not a Friday",
+ "official_url": "https://resources.osce.org/pc/21283",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:01pjac653",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_78398b789d70c5a7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

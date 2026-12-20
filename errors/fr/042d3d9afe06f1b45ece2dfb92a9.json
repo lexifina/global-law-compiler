@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "042d3d9afe06f1b45ece2dfb92a9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d665-30",
+ "quoted_words": "Les cotations des marchés à suivre en application de l'article 19 du règlement (CE) n° 436/2009 de la Commission du 26 mai 2009 sont établies à partir d'au moins 70 % des volumes des vins figurant sur la liste fixée par l'arrêté prévu à l'article L. 665-2.",
+ "reason": "cites règlement (CE) n° 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b7kc3",
+ "proof_ids": []
+}

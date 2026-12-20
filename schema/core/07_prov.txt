@@ -1,0 +1,27 @@
+## 12. Run, overlay and not-read register: provenance and quality, stored once
+> Truth. The adapter, grammar and schema versions are stored once per run, never on each node, and the list of trees a run produced is not stored either (a tree names its first run, table 30): a node's run is found through the tree it belongs to. Quality on a node is one field (table 3); everything else about quality is here. Not stored: coverage figures per unit and per family (derived by counting), the list of nodes changed since the last run (derived by comparing keys).
+run.run_id|hash|R|Hash of the fields below: the same inputs and versions give the same run id.|`r:3c1f…`
+run.schema_version|text|R|Version of this schema.|`legal-ast/1`
+run.adapter|text|R|Family adapter and version.|`f1a-file-per-provision/1`; `publisher-xml/1`
+run.grammars|list of text|R|Label and citation grammars and versions used.|`[et-label/1, et-cite/1]`
+run.source_set|hash|R|Hash of the sorted list of source hashes read: names the exact input.|commit `cef0007f8c4a` of the Estonian holding gives one such set
+overlay.target|hash|R|The node or reference a reader's finding concerns (by key, so it binds to exact bytes).|a node marked `parse_partial`
+overlay.field|text|R|The field the finding proposes or confirms.|`kind`; `target_path`
+overlay.value|text|R|The proposed value.|`paragraph`
+overlay.reader|text|R|Which reader configuration, by neutral name and version; a second reader's row is separate.|`reader-a/2`
+overlay.status|choice|R|`proposed`, `confirmed_by_second`, `rejected`, `accepted_by_person`. Only confirmed or accepted values are merged into a later run, and the merged node then says `reader_confirmed`.|`confirmed_by_second`
+notread.document|document id|R|A document or part we could not turn into a tree.|a scanned gazette issue
+notread.span|span|O|The bytes not covered by any node other than `unparsed`.|75.5 % of the text of the 29 print-derived units today
+notread.at|(text hash, offset)|C|A place of zero length where something is missing from the held text; used when there are no bytes to point at.|after "The formula is—" in UK Income Tax Act 2007, section 209
+notread.expected|choice|O|What should stand there: `formula`, `image`, `table`. Raised by a cue rule on the words before the gap.|`formula`: 20 rows of that act say "formula" and none holds a × or ÷ sign (sections 209, 213 among them)
+notread.reason|choice|R|`no_text_layer`, `ocr_low_confidence`, `layout_unrecognised`, `language_unsupported`, `table_or_image`, `too_large`, `content_not_held` (the publisher shows the part as an image or a file we did not collect).|`no_text_layer`
+
+## 13. Tombstone: a withdrawn or replaced source
+> Truth. Sources are never deleted or overwritten, so a withdrawal is recorded, not performed by removal. The source row stays (table 1, `withdrawn`); the trees built on it stay in the store but leave every release; any address that led to them answers "withdrawn" with the reason and the date, so a pointer fails cleanly. If the publisher issues a replacement (for example a more anonymised text), the new file is a new source row whose `replaces` names the old hash.
+withdrawn.on|date|O|When the publisher withdrew or replaced it. Empty when the publisher gives no date.|`2026-11-13` (release `JADE_20261113-215108`)
+withdrawn.observed_at|time|R|When our own collection first saw that the source was withdrawn or replaced. Always known, unlike the publisher's date.|the collection that fetched release `JADE_20261113-215108`
+withdrawn.date_basis|choice|R|`publisher` (the publisher states the date) or `first_seen_absent` (the first collection in which it was gone).|`publisher` for the French release list
+withdrawn.document|document id|R|What was withdrawn.|`fr-ce/CETATEXT000054551374`
+withdrawn.reason_raw|text|O|The publisher's stated reason, as published.|the row `CETATEXT000054551374, True` in the court's list of suppressions
+withdrawn.reason|choice|R|`anonymisation`, `publisher_removed`, `court_order`, `duplicate`, `licence`, `unknown`.|`publisher_removed`
+withdrawn.text_retained|true or false|R|Whether we may keep the bytes at all. `false` means the bytes are removed from the store and only the hash and this record stay: the one case where held bytes are deleted.|`true`

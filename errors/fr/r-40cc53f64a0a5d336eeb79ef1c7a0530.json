@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:40cc53f64a0a5d336eeb79ef1c7a0530",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/78320_PLU_20180123",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Notre-Dame-de-la-Mer",
+ "provision": "acts/reglement/2018/78320_PLU_20180123#art:3.2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78320/e669f632bccb8977763a496926c28a6c/78320_reglement_20180123.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k00e522",
+ "proof_ids": []
+}

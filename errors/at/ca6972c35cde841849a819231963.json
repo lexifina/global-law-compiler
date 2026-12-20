@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ca6972c35cde841849a819231963",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/aweg-2010",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/aweg-2010#par:11",
+ "quoted_words": "- 18. die Einfuhr und das Verbringen von Fütterungsarzneimitteln im Sinne des Art. 10 der Richtlinie 90/167/EWG zur Festlegung der Bedingungen für die Herstellung, das In-Verkehr-Bringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft, ABl. Nr. L 92 vom 7. 04. 1990, sofern der Sen",
+ "reason": "cites Richtlinie 90/167/EWG, which is repealed since 2022-01-27 (replaced by CELEX 32019R0004)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gc3g6e",
+ "proof_ids": []
+}

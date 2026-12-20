@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d46947daebf29216c5170bf4a3e5",
+ "country": "ne",
+ "kind": "Punctuation",
+ "act": "arretes/2007/000192-pm-modifiant-et-completant-larrete-n-0073-pm-du-04",
+ "act_title": "Arrêté n° 000192/PM du 10 août 2007 modifiant et complétant l’arrêté n° 0073/PM du 04 juillet 2005 portant création, attributions, composition et fonctionnement du dispositif institutionnel de préparation et de suivi de la mise en œuvre de l'Initiative pour la Transparence des Industries Extractives au Niger (EITIN).",
+ "provision": "arretes/2007/000192-pm-modifiant-et-completant-larrete-n-0073-pm-du-04#art:9",
+ "quoted_words": "(nouveau) : Le secrétariat du Comité National de Concertation ITIEN est assuré par le Secrétariat Permanent de l’ITIEN créé à l’article 2 ‘nouveau) ci-dessus. Le secrétariat dresse le procès-verbal de toutes les réunions.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://faolex.fao.org/docs/pdf/ner167153.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01n1kfw16",
+ "proof_ids": []
+}

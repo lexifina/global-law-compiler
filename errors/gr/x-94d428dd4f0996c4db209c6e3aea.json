@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:94d428dd4f0996c4db209c6e3aea",
+ "country": "gr",
+ "kind": "Wrong references",
+ "act": "acts/decision/2018/37419-13479",
+ "act_title": "Έγκριση της 121/2018 απόφασης του Περιφερειακού Συμβουλίου Περιφέρειας Αττικής, περί τροποποίησης – επικαιροποίησης του Οργανισμού Εσωτερικής Υπηρεσίας της Περιφέρειας Αττικής.",
+ "provision": "acts/decision/2018/37419-13479#art:62",
+ "quoted_words": "91/676/ΕΚ",
+ "reason": "91/676: 10/10 European mentions use EEC, consistent with 1991 numbering. Held title: Council Directive 91/676/EEC of 12 December 1991 concerning the protectio. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://api.et.gr/apiFEK/2/2018/1661/pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "el",
+ "provision_key": "p:00qyzwj48",
+ "proof_ids": []
+}

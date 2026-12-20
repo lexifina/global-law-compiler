@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4b422407ad1182bf4dfc812faafe3005",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/90071_PLU_20260120",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montreux-Château",
+ "provision": "acts/reglement/2026/90071_PLU_20260120#title:3",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90071/8787462fdd52f0b2612a1f7309720958/90071_reglement_20260120.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vg6d7c",
+ "proof_ids": []
+}

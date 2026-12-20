@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "794aef5f92c7ffecf6b3308ce6b0",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2010/2010-201-chargeant-monsieur-gregoire-akofodji-ministre-de",
+ "act_title": "Décret n° 2010-201 du 31 mai 2010 Chargeant Monsieur Grégoire AKOFODJI, Ministre de I'Agriculture, de l'Elevage et de Ia Pêche de l'intérim de Monsieur Idriss L. DAOUDA, Ministre de I'Economie et des Finances pour compter du mercredi 19 au jeudi 20 mai 2010",
+ "provision": "decrets/2010/2010-201-chargeant-monsieur-gregoire-akofodji-ministre-de#art:1",
+ "quoted_words": "\". : Pendant I'absence de Monsieur Itlriss L. DAOUDA, Ministre de I'Economie et des Finances, son intérim sera assuré par Monsieur Grégoire AKOFODJI, Ministre de I'Agriculture, de I'Elevage et de la Pêche, pour compter du mercredi 19 au jeudi 20 mars 2010",
+ "reason": "'jeudi 20 mars 2010': 2010-03-20 is not a jeudi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2010-201/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005rxy514",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e820e8b9b6af666d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

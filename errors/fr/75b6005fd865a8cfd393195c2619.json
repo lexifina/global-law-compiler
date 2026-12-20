@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75b6005fd865a8cfd393195c2619",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1978/decret-78-166",
+ "act_title": "Décret n°78-166 du 31 janvier 1978 relatif au contrôle métrologique de certains préemballages",
+ "provision": "textes/decret/1978/decret-78-166#art:9",
+ "quoted_words": "Pour les produits figurant à l'annexe III de la directive n° 75/106/CEE du 19 décembre 1974, les préemballages doivent avoir un volume nominal compris entre 5 millilitres et 10 litres, et respecter les gammes de volumes nominaux figurant à ladite annexe III ;",
+ "reason": "cites directive n° 75/106/CEE, which is repealed since 2009-04-10 (replaced by CELEX 32007L0045)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nj77wa8",
+ "proof_ids": []
+}

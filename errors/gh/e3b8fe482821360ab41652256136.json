@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3b8fe482821360ab41652256136",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1994/488-locksmiths-licensing",
+ "act_title": "Locksmiths (Licensing) Act, 1994 (Act 488)",
+ "provision": "acts/1994/488-locksmiths-licensing#sec:3",
+ "quoted_words": "(2) A fee of ¢20,000 shall be paid for each licence.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1994-12-22",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2106",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv3s485",
+ "proof_ids": []
+}

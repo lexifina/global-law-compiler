@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "429aae90bd8404bb08a764860af3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1965/801",
+ "act_title": "Inclusione dell'abitato di Bassano in Teverina (Viterbo) tra quelli da consolidare e da trasferire a cura e spese dello Stato.",
+ "provision": "normativa/dpr/1965/801#art:1",
+ "quoted_words": "mero 568 e a tutti gli effetti della citata legge 9 luglio 1908, n. 445. titolo IV. agli abitati indicati nella tabella E, allegata alla legge stessa (trasferimento di abitati minacciati da frane, limitatamente alla zona indicata in tratteggio azzurro nell'annessa planimetria vistata dal Ministro pr",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c9b2c04",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0530ee419e783efda6540f83a504",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "leyes/1994/7472",
+ "act_title": "Ley de Promoción de la Competencia y Defensa Efectiva del Consumidor",
+ "provision": "leyes/1994/7472#art:45",
+ "quoted_words": "Estas labores pueden realizarlas las personas o los organismos acreditados en los términos establecidos en el artículo 8 de esta Ley.",
+ "reason": "cites artículo 8 de esta Ley, which this act holds only as repealed",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=26481&param2=153085&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d7v2pe3",
+ "proof_ids": []
+}

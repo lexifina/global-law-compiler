@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2cb618cfab02fbcf01659dc16f80",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1996/01/arrete-1996-01-09-190930",
+ "act_title": "Arrêtés du 9 janvier 1996 autorisant au titre de l'année 1996 l'ouverture et fixant les dates des épreuves écrites des concours pour le recrutement de secrétaires administratifs des services déconcentrés (femmes et hommes)",
+ "provision": "1996/01/arrete-1996-01-09-190930#text",
+ "quoted_words": "Par arrêté du ministre de l'équipement, du logement, des transports et du tourisme en date du 9 janvier 1996, les épreuves écrites des deux concours pour le recrutement de secrétaires administratifs des services déconcentrés (femmes et hommes) se dérouleront le mardi 22 mai 1996.",
+ "reason": "'mardi 22 mai 1996': 1996-05-22 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n43pjf5",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fee3a84cd25257f9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

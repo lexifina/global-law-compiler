@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a98dce0a5d1615d3941f90eeb28a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-10133",
+ "act_title": "Real Decreto 800/2011, de 10 de junio, por el que se regula la investigación de los accidentes e incidentes marítimos y la Comisión permanente de investigación de accidentes e incidentes marítimos.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-10133#art:3",
+ "quoted_words": "12. «Transbordador de carga rodada» y «nave de pasaje de gran velocidad»: se entenderán de conformidad con lo definido en el artículo 2 de la Directiva 1999/35/CE; del Consejo, de 29 de abril de 1999, sobre un régimen de reconocimientos obligatorio para garantizar la seguridad en la explotación de s",
+ "reason": "cites Directiva 1999/35/CE, which is repealed since 2017-12-19 (replaced by CELEX 32017L2110)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10133",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrwwwd1",
+ "proof_ids": []
+}

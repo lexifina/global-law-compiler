@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "13acf4e655767b17aa6aedb3c502",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2007/34060",
+ "act_title": "Decreto Ejecutivo 34060",
+ "provision": "decretos-ejecutivos/2007/34060#art:1",
+ "quoted_words": "Artículo primero.—Conceder asueto a los empleados públicos del cantón central de de la provincia de Cartago, el día 29 de octubre del 2007, con las salvedades que establecen las leyes especiales, con motivo de la celebración de los festejos cívicos de dicho cantón.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=61450&param2=69752&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dd2abbf",
+ "proof_ids": []
+}

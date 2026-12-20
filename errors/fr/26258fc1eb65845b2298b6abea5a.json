@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "26258fc1eb65845b2298b6abea5a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/01/arrete-2016-12-22-825724",
+ "act_title": "Arrêté du 22 décembre 2016 portant ouverture d'un concours externe sur titres avec épreuves pour l'accès au cadre d'emplois des éducateurs de jeunes enfants territoriaux par le centre de gestion de la Guyane",
+ "provision": "2017/01/arrete-2016-12-22-825724#text",
+ "quoted_words": "Educateurs de jeunes enfants : jeudi 19 avril 2017 à Cayenne (Guyane Française).",
+ "reason": "'jeudi 19 avril 2017': 2017-04-19 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00myc1s68",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e0d71b6daf0adb88",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

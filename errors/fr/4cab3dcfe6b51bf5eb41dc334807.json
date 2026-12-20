@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4cab3dcfe6b51bf5eb41dc334807",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2013/decret-2013-1276",
+ "act_title": "Décret n° 2013-1276 du 27 décembre 2013 fixant pour l'année 2013 les modalités d'application de l'article L. 361-4 du code rural et de la pêche maritime en vue de favoriser le développement de l'assurance contre certains risques agricoles",
+ "provision": "textes/decret/2013/decret-2013-1276#art:9",
+ "quoted_words": "it du taux de prise en charge par la différence mentionnée au second alinéa. Ce montant est recouvré conformément aux dispositions de l'article 58 du règlement (CE) n° 1122/2009 de la Commission du 30 novembre 2009 susvisé.\n\nToutefois, en cas de surdéclaration intentionnelle :\n\n― lorsque le taux d'é",
+ "reason": "cites règlement (CE) n° 1122/2009, which is repealed since 2014-12-31 (replaced by CELEX 32014R0640)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m1jd033",
+ "proof_ids": []
+}

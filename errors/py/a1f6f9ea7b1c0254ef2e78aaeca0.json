@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a1f6f9ea7b1c0254ef2e78aaeca0",
+ "country": "py",
+ "kind": "Repeated word",
+ "act": "leyes/1993/0213-establece-el-codigo-del-trabajo/texto",
+ "act_title": "LEY N° 213",
+ "provision": "leyes/1993/0213-establece-el-codigo-del-trabajo/texto#art:297",
+ "quoted_words": "b) Que asistan como mínimo la mayoría absoluta de los asociados, y que las las decisiones sean tomadas con la mitad más uno de los miembros presentes; y sin perjuicio de lo establecido en el artículo siguiente; y,",
+ "reason": "'las las': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:05jb56j3a",
+ "proof_ids": []
+}

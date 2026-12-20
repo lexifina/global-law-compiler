@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:593af9167096f5e209e1669f5e8dfca5",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2024/land-use-regulations-2024-04-02",
+ "act_title": "Concord, Vermont Land Use Regulations",
+ "provision": "acts/regulation/2024/land-use-regulations-2024-04-02#sec:205",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://nvda.net/files/ConcordZoning040224.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:024z6d1d6",
+ "proof_ids": []
+}

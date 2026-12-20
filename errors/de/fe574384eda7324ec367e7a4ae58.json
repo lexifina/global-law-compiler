@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe574384eda7324ec367e7a4ae58",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:47",
+ "quoted_words": "Die zuständige Luftfahrtbehörde führt die Aufsicht über das Fortbestehen der Voraussetzungen für die Erteilung des Zeugnisses nach Artikel 8a der Verordnung (EG) Nr. 216/2008 nach den Vorgaben von Anhang II ADR.AR.C.005 der Verordnung (EU) Nr. 139/2014. Hierzu richtet die zuständige Luftfahrtbehörde",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28dk84",
+ "proof_ids": []
+}

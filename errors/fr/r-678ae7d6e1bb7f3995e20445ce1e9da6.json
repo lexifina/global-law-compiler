@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:678ae7d6e1bb7f3995e20445ce1e9da6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/26083_PLU_20251017",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Châteauneuf-de-Galaure",
+ "provision": "acts/reglement/2025/26083_PLU_20251017#ann:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26083/722b2c66f197c0f9ff3bce727941941f/26083_reglement_20251017.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwqbb31",
+ "proof_ids": []
+}

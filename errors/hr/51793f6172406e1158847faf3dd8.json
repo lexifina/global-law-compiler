@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51793f6172406e1158847faf3dd8",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2008/4149",
+ "act_title": "ZAKON O KAZNENOM POSTUPKU",
+ "provision": "zakon/2008/4149#art:73",
+ "quoted_words": "(5) O razrješenju branitelja u slučaju iz stavka 1. do 4. ovog članka, odlučuje odlučuje sudac istrage predsjednik vijeća ili sudac pojedinac. Protiv tog rješenja žalba nije dopuštena.",
+ "reason": "'odlučuje odlučuje': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00ryn998c",
+ "proof_ids": []
+}

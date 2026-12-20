@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "274ed0c155d32420b6cf5010a7dd",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2004/256",
+ "act_title": "Zákon o podnikání na kapitálovém trhu",
+ "provision": "sb/2004/256#par:2",
+ "quoted_words": "d) spřízněnou stranou spřízněná strana podle bodu 9 Mezinárodního účetního standardu IAS 24 - Zveřejnění spřízněných stran, který tvoří přílohu nařízení Komise (ES) č. 1126/2008<sup>65</sup>),",
+ "reason": "cites nařízení Komise (ES) č. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2004/256",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dwxgwec",
+ "proof_ids": []
+}

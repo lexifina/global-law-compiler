@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d869cdca5e1f8c8fc7965a43d857",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/d647074df089f1787543",
+ "act_title": "Verifica di proposte di progetto e di programma di misura per progetti di efficienza energetica presentate ai sensi dell'allegato A, alla deliberazione 18 settembre 2003, n. 103",
+ "provision": "acts/d647074df089f1787543#art:2",
+ "quoted_words": "proposta presentata dalla societa Acegas-Aps S.p.a di Trieste (codice proposta 05T003,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/05/077-05",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cph8x33",
+ "proof_ids": []
+}

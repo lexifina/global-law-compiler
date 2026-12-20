@@ -1,0 +1,190 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/lexifina/global-law-compiler/contributions/schema/formal.schema.json",
+ "title": "A formal library entry",
+ "description": "A Lean lemma or theory, or a Z3 encoding, reusable across countries.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "type",
+  "title",
+  "contributor",
+  "licence",
+  "system",
+  "files",
+  "statement",
+  "declarations",
+  "reuse"
+ ],
+ "properties": {
+  "schema": {
+   "const": "glc-contribution/1"
+  },
+  "type": {
+   "const": "formal"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 5,
+   "maxLength": 140
+  },
+  "contributor": {
+   "$ref": "#/$defs/contributor"
+  },
+  "licence": {
+   "const": "CC0-1.0",
+   "description": "You dedicate the contribution to the public domain, as the rest of this repository."
+  },
+  "system": {
+   "enum": [
+    "lean",
+    "z3"
+   ]
+  },
+  "files": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "maxLength": 200,
+    "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+$"
+   },
+   "minItems": 1,
+   "maxItems": 50
+  },
+  "lean_toolchain": {
+   "type": "string",
+   "pattern": "^leanprover/lean4:v[0-9][0-9.]*(-rc[0-9]+)?$"
+  },
+  "depends": {
+   "enum": [
+    "core"
+   ],
+   "description": "Lean core only, for now."
+  },
+  "statement": {
+   "type": "string",
+   "minLength": 20,
+   "maxLength": 3000,
+   "description": "In plain words, what is proved or checked, and under which assumptions."
+  },
+  "declarations": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 200
+   },
+   "minItems": 1,
+   "maxItems": 100
+  },
+  "expected": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "file",
+     "answers"
+    ],
+    "properties": {
+     "file": {
+      "type": "string",
+      "maxLength": 200,
+      "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+$"
+     },
+     "answers": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "sat",
+        "unsat"
+       ]
+      },
+      "minItems": 1,
+      "maxItems": 500
+     }
+    }
+   },
+   "minItems": 0,
+   "maxItems": 50
+  },
+  "reuse": {
+   "type": "string",
+   "minLength": 20,
+   "maxLength": 2000,
+   "description": "Which rules or countries it serves, with one or two examples."
+  },
+  "claims_defect": {
+   "type": "boolean",
+   "description": "True if it claims a defect in a specific law."
+  },
+  "provisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "act",
+     "provision",
+     "quote",
+     "source_url"
+    ],
+    "properties": {
+     "act": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 300
+     },
+     "provision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+     },
+     "quote": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+     },
+     "source_url": {
+      "type": "string",
+      "maxLength": 2000,
+      "pattern": "^https?://[^\\s]+$"
+     }
+    }
+   },
+   "minItems": 0,
+   "maxItems": 20
+  }
+ },
+ "$defs": {
+  "contributor": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "credit_as"
+   ],
+   "properties": {
+    "credit_as": {
+     "enum": [
+      "name",
+      "github",
+      "anonymous"
+     ],
+     "description": "How the record credits you."
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 120,
+     "description": "The name to credit, if credit_as is name."
+    },
+    "github": {
+     "type": "string",
+     "pattern": "^[A-Za-z0-9-]{1,39}$",
+     "description": "Your GitHub handle, without @."
+    }
+   }
+  }
+ }
+}

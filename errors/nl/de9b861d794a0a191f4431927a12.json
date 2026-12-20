@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de9b861d794a0a191f4431927a12",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/peel-en-maas/zoning-plans/2013/NL.IMRO.1894.BPL0046-VG01",
+ "act_title": "Dubbelkern Helden-Panningen",
+ "provision": "acts/peel-en-maas/zoning-plans/2013/NL.IMRO.1894.BPL0046-VG01#art:5",
+ "quoted_words": "j. evenementen, behoudens toegestaan krachtens artikel artikel 5.3.2;",
+ "reason": "'artikel artikel': the word is printed twice",
+ "official_url": "https://www.gisnet.nl/ruimtelijkeplannen/peelenmaas/RO-Online/2008/NL.IMRO.1894.BPL0046-VG01/r_NL.IMRO.1894.BPL0046-VG01_index.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nmxr1d5",
+ "proof_ids": []
+}

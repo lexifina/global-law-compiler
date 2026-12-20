@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d27a75c49533e16af11b1227339",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2006/decret-2006-1074",
+ "act_title": "Décret n°2006-1074 du 28 août 2006 pris en application de l'article 25 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005.",
+ "provision": "textes/decret/2006/decret-2006-1074#art:1",
+ "quoted_words": "- \" quantité de lait de vache livrée par le producteur \" la quantité ajustée conformément aux paragraphes 1 et 2 de l'article 10 du règlement (CE) n° 1788/2003 susvisé ;",
+ "reason": "cites règlement (CE) n° 1788/2003, which is repealed since 2008-03-31 (replaced by CELEX 32007R1234)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nd15b2f",
+ "proof_ids": []
+}

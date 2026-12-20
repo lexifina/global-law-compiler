@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6714654fe9631d49f6efe5e47a52",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-9484",
+ "act_title": "Real Decreto 750/2014, de 5 de septiembre, por el que se regulan las actividades aéreas de lucha contra incendios y búsqueda y salvamento y se establecen los requisitos en materia de aeronavegabilidad y licencias para otras actividades aeronáuticas.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-9484#ai:2",
+ "quoted_words": "Los pilotos que operen las aeronaves a las que sea aplicable este Anexo, deberán cumplir los requisitos establecidos en el Reglamento (CE) 216/2008 y sus disposiciones de aplicación, para los mismos.",
+ "reason": "cites Reglamento (CE) 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-9484",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hswthce",
+ "proof_ids": []
+}

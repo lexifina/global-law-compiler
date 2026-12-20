@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3a3e9c7e19eaff477254d7416665",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2001/6858-2001-fixant-le-calendrier-de-l-annee-scolaire-2001",
+ "act_title": "Arrêté n° 6858/2001 du 28 juin 2001 fixant le calendrier de l'année scolaire 2001/2002 pour les établissements des enseignements primaire et secondaire relevant du ministère de l'Enseignement secondaire et de l'Education de base",
+ "provision": "arretes/2001/6858-2001-fixant-le-calendrier-de-l-annee-scolaire-2001#art:1",
+ "quoted_words": "Pour les établissements des enseignements primaire et secondaire relevant du Ministère de l'Enseignement Secondaire et de l'Education de Base, l'année scolaire 2001/2002 est fixée du lundi 10 septembre 2001 au Samedi 22 juin 2001.",
+ "reason": "'Samedi 22 juin 2001': 2001-06-22 is not a Samedi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=6858/2001#id=36094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jypk496",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8f989ffac006290e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

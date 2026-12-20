@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9fca8453d2f512127592645c93d1c499",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/17358_PLU_20191210",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Mandé-sur-Brédoire",
+ "provision": "acts/reglement/2019/17358_PLU_20191210#art:17",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17358/a699d5ea52f060794a296ddbc2752e27/17358_reglement_20191210.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k21cx66",
+ "proof_ids": []
+}

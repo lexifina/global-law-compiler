@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "006a7e5976fc24ea10e8cbc1f34f",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decree/2021/decreto--1026-2021",
+ "act_title": "Decreto 1026 de 2021",
+ "provision": "acts/decree/2021/decreto--1026-2021#pre",
+ "quoted_words": "objeto de prevenir y controlar la propagación del Covid-19 en el territorio nacional y mitigar sus efectos, prorrogó la emergencia sanitaria hasta el 31 de noviembre de 2021, en todo el territorio nacional declarada mediante la Resolución 385 del 12 de marzo de 2020, prorrogada por las Resoluciones",
+ "reason": "'31 de noviembre de 2021': no such date",
+ "official_url": "https://normograma.crcom.gov.co/crc/compilacion/docs/decreto_1026_2021.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cz9c58a",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_4bf50c6977bd117d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

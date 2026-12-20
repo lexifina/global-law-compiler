@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8f7f684c3d55c7811207df7eb1d57da8",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-presidente-republica/1995/68",
+ "act_title": "Decreto do Presidente da República n.º 68/95",
+ "provision": "legislacao/decreto-presidente-republica/1995/68#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/68-1995-663160",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z3vkeed",
+ "proof_ids": []
+}

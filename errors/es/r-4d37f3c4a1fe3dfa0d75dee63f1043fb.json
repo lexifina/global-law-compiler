@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4d37f3c4a1fe3dfa0d75dee63f1043fb",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1885/BOE-A-1885-6627",
+ "act_title": "Real Decreto de 22 de agosto de 1885 por el que se publica el Código de Comercio.",
+ "provision": "estatal/real-decreto/1885/BOE-A-1885-6627#art:43",
+ "quoted_words": "por por",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1885-6627",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hm2wha0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8d47b476cd6e2cfc4b2b3bd9062",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2021/sv094-55841",
+ "act_title": "Правилник за методите и процедурите за пресметка на нивото на задолжителни резерви",
+ "provision": "pravilnik/2021/sv094-55841#art:2",
+ "quoted_words": "(1) Нивото, односно количините на задолжителни нафтени резерви кои се чуваат во во Република Северна Македонија, се определува преку еквивалентот на сурова нафта кој се добива така што количините на резерви на сурова нафта, изразени во тони, се намалуваат за 4% што одговара на просечното производств",
+ "reason": "'во во': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=55841",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k31hm96",
+ "proof_ids": []
+}

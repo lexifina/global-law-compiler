@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b273148d9ed71ae5374bd81b98a7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2022/decret-2022-349",
+ "act_title": "Décret n° 2022-349 du 12 mars 2022 instituant au titre du mois de novembre 2021 une aide dite « nouvelle entreprise novembre » visant à compenser les charges fixes non couvertes des entreprises dont l'activité est particulièrement affectée par les mesures sanitaires de lutte contre l'épidémie de covid-19",
+ "provision": "textes/decret/2022/decret-2022-349#art:2",
+ "quoted_words": "B. - Par dérogation, pour les petites entreprises au sens du règlement (CE) n° 70/2001 de la Commission du 12 janvier 2001 susvisé, le montant de l'aide s'élève à 90 % de l'opposé mathématique de l'excédent brut d'exploitation coûts fixes consolidation de la période éligible.",
+ "reason": "cites règlement (CE) n° 70/2001, which is expired since 2008-06-30",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n5tty96",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3e7527b5e0d5b52c474ed412a21",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2011/000163304",
+ "act_title": "DECRETO 333/2011, de 6 de octubre, del Gobierno de Aragón, por el que se aprueba la estructura orgánica del Departamento de Agricultura, Ganadería y Medio Ambiente.",
+ "provision": "acts/decree/2011/000163304#art:38",
+ "quoted_words": "es privados contenidas en las disposiciones vigentes hechas respecto a los anteriores departamentos se considerarán realizadas al actual Departamento de de Agricultura, Ganadería y Medio Ambiente, al igual que cuando se haga en relación a las materias cuya competencia se le ha atribuido.\n\nDisposició",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boa.aragon.es/eli/es-ar/d/2011/10/06/333/dof/spa/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h0xk5ee",
+ "proof_ids": []
+}

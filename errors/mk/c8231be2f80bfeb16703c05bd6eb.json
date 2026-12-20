@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8231be2f80bfeb16703c05bd6eb",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2021/sv151-56622",
+ "act_title": "Закон за изменување на Законот за стоковните резерви",
+ "provision": "zakon/2021/sv151-56622#art:8",
+ "quoted_words": "„(1) Глоба во износ од од 250 до 500 евра во денарска противвредност ќе му се изрече на складиштарот ако не постапи согласно со одредбите од членот 9-а на овој закон.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=56622",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k334y56",
+ "proof_ids": []
+}

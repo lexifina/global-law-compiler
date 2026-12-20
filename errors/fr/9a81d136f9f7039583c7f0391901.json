@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a81d136f9f7039583c7f0391901",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-12-08-628801",
+ "act_title": "Arrêté du 8 décembre 1999 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles à moteur en ce qui concerne l'emplacement pour le montage de la plaque d'immatriculation arrière.",
+ "provision": "textes/arrete/1999/arrete-1999-12-08-628801#art:4",
+ "quoted_words": "ni à l'article 1er du présent arrêté, en ce qui concerne l'emplacement pour le montage de la plaque d'immatriculation arrière, si les exigences de la directive 93/94/CE, telle que modifiée par la directive 1999/26/CE susvisée, ne sont pas respectées.",
+ "reason": "cites directive 93/94/CE, which is repealed since 2009-12-31 (replaced by CELEX 32009L0062)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nmnzna0",
+ "proof_ids": []
+}

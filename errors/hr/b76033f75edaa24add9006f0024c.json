@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b76033f75edaa24add9006f0024c",
+ "country": "hr",
+ "kind": "Outdated name",
+ "act": "local/opcina-punat/2026/14-10",
+ "act_title": "Odluka o uređenju prometa na području Općine Punat",
+ "provision": "local/opcina-punat/2026/14-10#art:32",
+ "quoted_words": "Novčanom kaznom u iznosu od 3.000,00 do 7.000,00 kuna kaznit će se za prekršaj pravna osoba ako:",
+ "reason": "states an amount in Croatian kuna, which ceased on 2023-01-15, in text in force from 2026-04-09",
+ "official_url": "https://sn.pgz.hr/default.asp?Link=odluke&id=51838",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "hr",
+ "provision_key": "p:00rzyta58",
+ "proof_ids": []
+}

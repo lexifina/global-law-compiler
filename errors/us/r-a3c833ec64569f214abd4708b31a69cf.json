@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a3c833ec64569f214abd4708b31a69cf",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2023/2023-01-03",
+ "act_title": "Town of Milton Unified Development Regulations",
+ "provision": "acts/zoning-regulation/2023/2023-01-03#sec:3119",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Milton_Adopted_UnifiedDevelopmentRegulations_January_2023.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274s0f59",
+ "proof_ids": []
+}

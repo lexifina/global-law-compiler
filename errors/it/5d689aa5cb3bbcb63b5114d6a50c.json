@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5d689aa5cb3bbcb63b5114d6a50c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2010/2",
+ "act_title": "Disposizioni di adeguamento della normativa regionale.",
+ "provision": "acts/legge-regionale/2010/2#art:2",
+ "quoted_words": "Modifiche alla legge regionale 25 novembre 2009, n. 57 (Modifiche alla legge regionale 7 dicembre 2006, n. 41 (Riordino del",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2010/11/13/010R1127/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkz0p36",
+ "proof_ids": []
+}

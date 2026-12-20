@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7f7ded8016315dbb4627491ecbc445bc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/67529_PLU_20260302",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Weyersheim",
+ "provision": "acts/reglement/2026/67529_PLU_20260302#doc:2/art:14",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_67529/69e9499a5872dc5f501e806714dcbe0f/67529_reglement_20260302.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k42cha2",
+ "proof_ids": []
+}

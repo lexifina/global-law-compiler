@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4521fdaa43d36b59cb05da178bae",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "acts/resolucion/2019/178-2019-t8-r9",
+ "act_title": "Resolución FC ENARGAS N° 178/2019 - RESUELVE: 1°: HACER LUGAR PARCIALMENTE AL RECURSO DE RECONSIDERACIÓN INTERPUESTO POR GAS NATURAL BAN S.A. CONTRA LAS RESOLUCIONES RESFC-2018-280-APNDIRECTORIO#ENARGAS Y RESFC-2018- 292-APN--DIRECTORIO# ENARGAS EXCLUSIVAMENTE EN LO QUE SE REFIERE AL CÁLCULO DE LAS DIFERENCIAS DIARIAS ACUMULADAS (DDA)",
+ "provision": "acts/resolucion/2019/178-2019-t8-r9#pre",
+ "quoted_words": "Que en lo referente al cálculo de las diferencias diarias acumuladas del periodo estacional que finalizó el 31",
+ "reason": "'31\nde septiembre de 2018': no such date",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=8&Numero=178&Ano=2019&Reparticion=9",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002d8nn8c",
+ "proof_ids": []
+}

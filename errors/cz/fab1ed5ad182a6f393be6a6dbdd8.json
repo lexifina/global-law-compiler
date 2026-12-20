@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fab1ed5ad182a6f393be6a6dbdd8",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/karlovarsky/mesto-olovi/2021/1",
+ "act_title": "Obecně závazná vyhláška o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/karlovarsky/mesto-olovi/2021/1#art:6",
+ "quoted_words": "(1) Poplatek je splatný jednorázově, a to nejpozději do do 30. 6. příslušného kalendářního roku.",
+ "reason": "'do do': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPAW34BDYXMKSSG",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e4k8dfb",
+ "proof_ids": []
+}

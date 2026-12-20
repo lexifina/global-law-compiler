@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff192bb3e84ebd21fdfc6c4d8fbd",
+ "country": "bf",
+ "kind": "Punctuation",
+ "act": "decrets/1996/96-355-pres-pm-metss-portant-liste-des-maladies",
+ "act_title": "Décret n° 96- du 11 octobre 1996 355/ PRES/PM/METSS portant liste des maladies professionnelles",
+ "provision": "decrets/1996/96-355-pres-pm-metss-portant-liste-des-maladies#art:1",
+ "quoted_words": "10) Affections provoquées par les dérives nitrés du phénol dinitrophénols, dinitroorthocrésols, dinoseb), par les pentachlorophénols, les pentachlorophénates et les dérivés halogénés de l’hydroxybenzonitrile (bromoxynil, ioxynil) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://faolex.fao.org/docs/pdf/bkf198253.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0058g9k80",
+ "proof_ids": []
+}

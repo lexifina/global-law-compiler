@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "501cf97c31351f9ff2d0bfc7e341",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/geig",
+ "act_title": "Gesetz zum Aufbau einer gebäudeintegrierten Lade- und Leitungsinfrastruktur für die Elektromobilität",
+ "provision": "bund/gesetze/geig#par:14",
+ "quoted_words": "Öffentliche Gebäude, die gemäß der Umsetzung der Richtlinie 2014/94/EU des Europäischen Parlaments und des Rates vom 22. Oktober 2014 über den Aufbau der Infrastruktur für alternative Kraftstoffe (ABl. L 307 vom 28.10.2014, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2019/1745 (ABl. L 26",
+ "reason": "cites Richtlinie 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f45y7cf",
+ "proof_ids": []
+}

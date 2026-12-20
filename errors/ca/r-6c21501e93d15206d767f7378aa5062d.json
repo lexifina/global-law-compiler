@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6c21501e93d15206d767f7378aa5062d",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2026/law-2026-cqlr-c-i-8-3-a6288d9e",
+ "act_title": "Public Infrastructure Act",
+ "provision": "acts/statute/2026/law-2026-cqlr-c-i-8-3-a6288d9e#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahgg4ee",
+ "proof_ids": []
+}

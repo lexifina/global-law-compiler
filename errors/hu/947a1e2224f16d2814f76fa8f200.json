@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "947a1e2224f16d2814f76fa8f200",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/am/2024/15-2024-am-rendelet",
+ "act_title": "15/2024. (IV. 9.) AM rendelet",
+ "provision": "rendeletek/miniszteri/am/2024/15-2024-am-rendelet#art:19",
+ "quoted_words": "(4)[^56] Ha jogszabály vagy pályázati felhívás eltérően nem rendelkezik, az agrotechnikai műveletek megvalósulását követő harminc napon belül belül az egységes kérelem felületen be kell jelenteni az elvégzett tevékenységet, valamint annak időpontját.",
+ "reason": "'belül belül': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2024-15-20-7R",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00ssq094a",
+ "proof_ids": []
+}

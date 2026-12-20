@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7a90a2c2aeae9999dae9f30e513a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/12/arrete-2017-12-12-203296",
+ "act_title": "Arrêté du 12 décembre 2017 autorisant l'ouverture d'un examen professionnel réservé aux agents des services du Premier ministre pour l'accès au corps interministériel des attachés d'administration de l'Etat au titre de l'année 2017",
+ "provision": "2017/12/arrete-2017-12-12-203296#text",
+ "quoted_words": "Le dossier d'inscription dûment complété devra être renvoyé obligatoirement par voie postale et en recommandé simple au service académique chargé des inscriptions au plus tard le mardi 13 février 2017 avant minuit, le cachet de la poste faisant foi.",
+ "reason": "'mardi 13 février 2017': 2017-02-13 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mkvagae",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_3ac428d2df1a6711",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

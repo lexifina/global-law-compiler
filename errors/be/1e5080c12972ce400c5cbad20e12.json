@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e5080c12972ce400c5cbad20e12",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "loi/chancellerie-premier-ministre/2015/2015A24141",
+ "act_title": "10 MAI 2015. - Loi coordonnée relative à l'exercice des professions des soins de santé",
+ "provision": "loi/chancellerie-premier-ministre/2015/2015A24141#art:122",
+ "quoted_words": "Les praticiens de l'art infirmier et les praticiens des professions paramédicales) ne tombent pas sous l'application de cette disposition pour les actes qu'ils exécutent en vertu des articles 23 ou 24.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=2015A24141&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004fsk957",
+ "proof_ids": []
+}

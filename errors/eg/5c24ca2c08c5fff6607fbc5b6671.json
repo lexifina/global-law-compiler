@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c24ca2c08c5fff6607fbc5b6671",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قرارات/1981/373-قرار-بإعادة-تقييم-الوظائف-التالية-بجداول-وظائف-المجلس-الأعلى-للشباب-والرياضة",
+ "act_title": "قرار رقم 373 لسنة 1981 بإعادة تقييم الوظائف التالية بجداول وظائف المجلس الأعلى للشباب والرياضة",
+ "provision": "قرارات/1981/373-قرار-بإعادة-تقييم-الوظائف-التالية-بجداول-وظائف-المجلس-الأعلى-للشباب-والرياضة#art:1",
+ "quoted_words": "- وظائف رئيس قسم (التحقيقات/ القضايا/ البحوث والرأى التشريعى/ المتابعة) من الدرجة الثانية بالمجموعة النوعية لوظائف القانون لتكون مدير إدارة (التحقيقات/ القضايا/ البحوث والرأى/ المتابعة القانونية والشهر من الدرجة الأولى بذات المجموعة.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=66042&Type=6&NID=82675",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00gy55fca",
+ "proof_ids": []
+}

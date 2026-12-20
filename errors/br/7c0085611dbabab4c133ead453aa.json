@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c0085611dbabab4c133ead453aa",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2018/2.521",
+ "act_title": "LEI Nº 2.521",
+ "provision": "acts/lei/2018/2.521#art:2~2",
+ "quoted_words": "Art. 2º Os bens e direitos do CPIMMOC, que nesta data consistem no saldo financeiro da conta bancaria número 107.132-7 registrada na agencia 0137-6 do Banco do Brasil, será doado em partes iguais aos 3 (treze) municípios consorciados.",
+ "reason": "'3 (treze)': the words say 13, the figures 3",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3b0ec9c-c35c-4ca4-b058-d253f41c2fc6/resource/84ec14c9-093a-4c7f-946f-b1d835fdd6f4/download/cigadados_publicacoes_2018_12_06.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00853gqaf",
+ "proof_ids": []
+}

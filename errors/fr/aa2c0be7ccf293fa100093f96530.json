@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa2c0be7ccf293fa100093f96530",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-02-12-622925",
+ "act_title": "Arrêté du 12 février 1997 relatif aux parasites radioélectriques (compatibilité électromagnétique) produits par les véhicules à moteur",
+ "provision": "textes/arrete/1997/arrete-1997-02-12-622925#art:3",
+ "quoted_words": "tités techniques séparées visés à l'article 1er du présent arrêté doit être effectuée conformément aux dispositions administratives et techniques des directives 70/156/CEE et 72/245/CEE susvisées.\n\nLes réceptions communautaires sont délivrées en France aux véhicules, composants et entités techniques",
+ "reason": "cites directives 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mvxwz6c",
+ "proof_ids": []
+}

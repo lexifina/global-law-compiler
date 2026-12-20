@@ -1,0 +1,56 @@
+{
+ "cf_arrete_2026_0022": {
+  "slice": [
+   3942,
+   8987
+  ],
+  "source_sha256": "ee2233ca569dc6f3bebc6070c4c01ce4a20daadccc95fc4d69a83d74e2194194",
+  "source_url": "https://www.finances.gouv.cf/sites/default/files/2026-10/Arr%C3%AAt%C3%A9%200022%20portant%20d%C3%A9concentration%20de%20la%20fonction%20d%27ordonnancement%20du%20budget%20en%20mode%20programme%20.PDF",
+  "unit_act": "2:cf-national-budget-delegation-2026/acts/order/2026/arrete-0022-2026-fr"
+ },
+ "kp_doalos_1977": {
+  "slice": [
+   418,
+   1252
+  ],
+  "source_sha256": "0c059db7d4d0a4432bfc7d7a5c62f401924cf28f0537661a22144c4ff4764757",
+  "source_url": "https://static.un.org/depts/los/LEGISLATIONANDTREATIES/PDFFILES/PRK_1977_Decree.pdf",
+  "unit_act": "2:kp-doalos-economic-zone-decree-1977/acts/decree/1977/7a0409183caeff8c5af2"
+ },
+ "kp_unido_1999_19": {
+  "slice": [
+   3674,
+   7261
+  ],
+  "source_sha256": "828593f2574f8e96a7208f76ada3af331f25243a6e10415e862be8f0f30d1fee",
+  "source_url": "https://downloads.unido.org/ot/48/13/4813428/20001-_22323.PDF",
+  "unit_act": "2:kp-unido-cabinet-secondary-1999/acts/regulation/1999/19"
+ },
+ "ma_decree_2_23_245": {
+  "slice": [
+   450,
+   7159
+  ],
+  "source_sha256": "67dfe2e0047bde31ba213099b2e71ef63efcd72274dc7dd524c02ed4ba9369c3",
+  "source_url": "https://www.sgg.gov.ma/BO/FR/2873/2025/BO%207454_Fr.pdf",
+  "unit_act": "2:ma-sgg-decree-2-23-245/acts/decree/2023/2-23-245"
+ },
+ "sd_cbos_2010_6": {
+  "slice": [
+   1800,
+   6516
+  ],
+  "source_sha256": "13c8c510cf318d1db065eb5c0c95cd620ca4a70db2e2732a640f2dec336ca20c",
+  "source_url": "https://cbos.gov.sd/sites/default/files/cir6-2010.pdf",
+  "unit_act": "2:sd-central-bank-secondary-2010-02/acts/circular/2010/6-2010"
+ },
+ "ye_hocc_2025_68": {
+  "slice": [
+   2476,
+   7062
+  ],
+  "source_sha256": "42e0369a3c41d94da4d815f2f5d7a595d18ddd49c19d706d43747024dba4ad02",
+  "source_url": "https://en.hocc.gov.ye/MediaFile/638796558083993341",
+  "unit_act": "2:ye-hocc-secondary-translations/acts/regulation/2025/68"
+ }
+}

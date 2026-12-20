@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a199af86145a35cc0f6f3833a50",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:10",
+ "quoted_words": "(3) EÜ Nõukogu direktiivi 90/425/EMÜ lisas B nimetatud loom, toiduks mittekasutatav loomne saadus ning EÜ Nõukogu direktiivi 89/662/EMÜ lisas B nimetatud loomne toit peavad kauplemisel olema sihtkohaliikmesriigi esitatavate nõuete kohased. Amet teavitab Euroopa Komisjoni ja teiste liikmesriikide päd",
+ "reason": "cites direktiivi 90/425/EMÜ, which is repealed since 2019-12-13 (replaced by CELEX 32009L0156, 32017R0625)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsf12b",
+ "proof_ids": []
+}

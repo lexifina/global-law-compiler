@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "60bcf7626f657ef5dc3e0590fa8e",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:7",
+ "quoted_words": "- 1. die Einfuhr von Waren gemäß Artikel 185 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. EG Nr. L 302 vom 19.10.1992 S. 1, in der jeweils geltenden Fassung, und",
+ "reason": "cites Verordnung (EWG) Nr. 2913/92, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjpc0b",
+ "proof_ids": []
+}

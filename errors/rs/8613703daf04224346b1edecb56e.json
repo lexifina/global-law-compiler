@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8613703daf04224346b1edecb56e",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/1988/sfrj50-1337",
+ "act_title": "Закон о основама безбедности саобраћаја на путевима",
+ "provision": "zakon/1988/sfrj50-1337#art:223",
+ "quoted_words": "Новчаном казном од од 3.000 до 30.000 динара**** казниће се за прекршај из става 1. овог члана и одговорно лице у органу друштвено-политичке заједнице или другом државном органу.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/33b98193-f701-4d4b-864d-9f90502f15ac",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020kr38da",
+ "proof_ids": []
+}

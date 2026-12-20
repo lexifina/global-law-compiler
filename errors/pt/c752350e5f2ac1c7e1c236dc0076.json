@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c752350e5f2ac1c7e1c236dc0076",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1967/22xxx/22535",
+ "act_title": "Portaria n.º 22535",
+ "provision": "legislacao/portaria/1967/22xxx/22535#art:2",
+ "quoted_words": "º A bolsa tem por fim fazer face às despesas da estada de um ano na Suécia e às respectivas despesas de deslocação, compreendendo a importância mensal de 1000 coroas suecas durante aquele período de de tempo e as passagens de avião, de ida e volta, entre Lisboa e Estocolmo.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/22535-1967-504309",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zcyd972",
+ "proof_ids": []
+}

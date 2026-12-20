@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "01845ab88fb0e5446695584aebee",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/1965/7-du-registre-des-ordonnances-tenu-conformement-a",
+ "act_title": "Ordonnance N° 7 du 06/05/1965 du Registre des Ordonnances tenu conformément à la loi au Greffe de la Chambre Judiciaire de la Cour Suprême de Libreville (République Gabonaise) il est extrait littéralement ce qui suit :",
+ "provision": "ordonnances/1965/7-du-registre-des-ordonnances-tenu-conformement-a#text",
+ "quoted_words": "- Audience correctionnelle : jeudi 5 août 1963 ;",
+ "reason": "'jeudi 5 août 1963': 1963-08-05 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00nrv3f04",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5e042980cf352084",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a52e23bf93684bb96fce3f240a88",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2025/58024",
+ "act_title": "DECRETO Nº 58.024, DE 21 DE JANEIRO DE 2025.",
+ "provision": "acts/decreto/2025/58024#art:2",
+ "quoted_words": "a) de 1º de outubro de 2017 a 31 de setembro de 2024; (AC)",
+ "reason": "'31 de setembro de 2024': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=81834&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008g2tree",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_46fc65b1d251ca74",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

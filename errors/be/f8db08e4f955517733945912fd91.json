@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f8db08e4f955517733945912fd91",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/emploi-travail/1998/1997012898",
+ "act_title": "7 janvier 1998. - Arrêté royal rendant obligatoire la convention collective de travail du 19 janvier 1996, conclue au sein de la Sous-commission paritaire pour les industries techniques du film, relative aux conditions de rémunération et de travail.",
+ "provision": "arrete/emploi-travail/1998/1997012898#art:12",
+ "quoted_words": "es du film, fixant les conditions de rémunération et de travail, rendue obligatoire par arrêté royal du 29 janvier 1990 Moniteur belge du 15 mars 1990).\n\nLa présente convention collective de travail produit ses effets le 1er septembre 1994. Elle est conclue pour une durée indéterminée.\n\nElle peut êt",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/1997012898.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004jh79e1",
+ "proof_ids": []
+}

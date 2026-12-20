@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ddba8e8acdb9b8fba370973b2517",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley/2000/002",
+ "act_title": "Ley 2/2000, de 28 de junio, del Juego de la Comunidad Autónoma de Aragón.",
+ "provision": "ley/2000/002#art:48",
+ "quoted_words": "dencia y Relaciones Institucionales, las multas comprendidas entre 5.000.001 y 50.000.000 de pesetas, así como las que, siendo inferiores a 5.000.001 pesetas, lleven aparejadas las sanciones accesorias recogidas en el artículo 45.3, apartados a), b), c) y d), con la excepción de las reservadas al Go",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2023-04-11",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-14238",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h0mjyfc",
+ "proof_ids": []
+}

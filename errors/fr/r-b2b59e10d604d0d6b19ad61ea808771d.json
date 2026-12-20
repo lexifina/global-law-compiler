@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b2b59e10d604d0d6b19ad61ea808771d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/62338_PLU_20230306",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fleurbaix",
+ "provision": "acts/reglement/2023/62338_PLU_20230306#text",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62338/04a9ef71371ef6f646a78add3305a5ee/62338_reglement_20230306.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxkdx7b",
+ "proof_ids": []
+}

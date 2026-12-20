@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4aff010d6aa7fa59c29779af823",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2025/45200",
+ "act_title": "Decreto Ejecutivo 45200",
+ "provision": "decretos-ejecutivos/2025/45200#art:1",
+ "quoted_words": ", Decreto Ejecutivo Nº 15203-MOPT del 31 de enero de 1984 y sus reformas; e incorporación del transitorio III al Decreto Ejecutivo No. 36223-MOPT-TUR del del 06 de setiembre de 2010 y sus reformas que se leerá de la siguiente manera:\n\"Declárese una moratoria de seis meses a partir de la publicación",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=105322&param2=147704&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d579qf7",
+ "proof_ids": []
+}

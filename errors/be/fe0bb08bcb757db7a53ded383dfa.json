@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe0bb08bcb757db7a53ded383dfa",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "loi/strategie-appui/2021/2021042576",
+ "act_title": "27 JUIN 2021. - Loi contenant le troisième ajustement du Budget général des dépenses pour l'année budgétaire 2021",
+ "provision": "loi/strategie-appui/2021/2021042576#art:2.44.2",
+ "quoted_words": "- Fonds Européen d'Aide aux plus Démunis (programme 56/6, activités 1 et 2 : 19 913 000 EUR.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/2021/06/27/2021042576/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0042ggs60",
+ "proof_ids": []
+}

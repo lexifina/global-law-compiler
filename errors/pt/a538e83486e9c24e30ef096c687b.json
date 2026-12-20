@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a538e83486e9c24e30ef096c687b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1976/308",
+ "act_title": "Decreto n.º 308/76",
+ "provision": "legislacao/decreto/1976/308#art:99",
+ "quoted_words": "a) Se o pedido de cancelamento, desistência ou adiamento for apresentado com a antecedência de, pelo menos, duas horas em relação à hora marcada para início do serviço, é facturada a importância correspondente a 50% do tempo requisitado, com o mínimo de de duas horas;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/308-1976-502062",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z5kye3d",
+ "proof_ids": []
+}

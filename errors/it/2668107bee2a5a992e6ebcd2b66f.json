@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2668107bee2a5a992e6ebcd2b66f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1996/35",
+ "act_title": "Interventi regionali per favorire nei giovani la formazione di una coscienza europea.",
+ "provision": "acts/legge-regionale/1996/35#art:2",
+ "quoted_words": "3. Il concorso consiste nello svolgimento di una delle prove indicate nella nella circolare ministeriale che annualmente indice la Giornata europea della Scuola.",
+ "reason": "'nella nella': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1997/01/25/096R0804/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkrwn3d",
+ "proof_ids": []
+}

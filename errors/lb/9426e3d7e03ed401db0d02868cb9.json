@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9426e3d7e03ed401db0d02868cb9",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1997/665",
+ "act_title": "تعديلات على بعض النصوص في قانون انتخاب اعضاء مجلس النواب وقانون البلديات وقانون المختارين",
+ "provision": "القوانين/1997/665#art:48",
+ "quoted_words": "تجري الانتخابات البلدية والاختيارية لاول دورة تجرى بعد تاريخ نفاذ هذا القانون ابتداء من نهاية الشهر الرابع الذي يلي تاريخ صدوره على ان تحدد المراحل وتواريخها وفقا للمادة 14 من قانون البلديات (المرسوم الاشتراعي رقم 118/77) ووفقا للمادة الرابعة والثلاثين من هذا القانون).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=201894&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h12addb",
+ "proof_ids": []
+}

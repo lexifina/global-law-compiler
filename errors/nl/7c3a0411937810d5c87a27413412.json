@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7c3a0411937810d5c87a27413412",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/17980",
+ "act_title": "Regeling houders van dieren",
+ "provision": "ministeriele-regeling/2014/17980#art:5b-6",
+ "quoted_words": "5. De minister keurt een model voor honden, katten of fretten als bedoeld in het tweede lid goed indien het model voldoet aan bijlage II bij verordening (EU) nr. 576/2013.",
+ "reason": "cites verordening (EU) nr. 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035248",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvkzq81",
+ "proof_ids": []
+}

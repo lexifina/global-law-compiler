@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a04ca30abecd29095a38b71b7568",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2008/095-artificial-insemination-of-domestic-animals-bovine-semen-ord",
+ "act_title": "Artificial Insemination of Domestic Animals (Bovine Semen) (Jersey) Order 2008",
+ "provision": "regulations-and-orders/2008/095-artificial-insemination-of-domestic-animals-bovine-semen-ord#art:27",
+ "quoted_words": "(b) the premises of origin of the animal have been free from the bovine diseases listed in Annex E(I) to Directive 64/432/EEC.",
+ "reason": "cites Directive 64/432/EEC, which is repealed since 2021-04-20 (replaced by CELEX 31972L0462, 32016R0429)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_95_2008",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw9wvd2",
+ "proof_ids": []
+}

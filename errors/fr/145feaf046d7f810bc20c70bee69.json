@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "145feaf046d7f810bc20c70bee69",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1995/08/arrete-1995-07-24-736717",
+ "act_title": "Arrêté du 24 juillet 1995 portant autorisation du 4e tour cycliste féminin",
+ "provision": "1995/08/arrete-1995-07-24-736717#pre",
+ "quoted_words": "ste féminin, dont le siège est 76, avenue des Champs-Elysées, 75008 Paris, aux fins d'obtenir l'autorisation d'organiser du samedi 29 juillet 1995 au dimanche 12 août 1995 le 4e tour cycliste féminin;\n\nVules polices d'assurance no 95/03698, 95/03699, 95/03700, 95/03701,\n\n95/03702, 95/03703, 95/03704",
+ "reason": "'dimanche 12 août 1995': 1995-08-12 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kcy4d31",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_7cd29431c49f31ea",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

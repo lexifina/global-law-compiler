@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "43383b936e13700d5af3de102ea5",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-10573",
+ "act_title": "Real Decreto 461/2002, de 24 de mayo, por el que se concretan determinados aspectos de la normativa comunitaria en el sector del azúcar.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-10573#art:24",
+ "quoted_words": "das en azúcar blanco, y las de isoglucosa expresadas en materia seca, desglosadas por productos, partidas arancelarias, mencionadas en el anexo I del Reglamento (CE) 1265/2001, para las cuales:\n\na) Se haya expedido un certificado de restitución a la producción.\n\nb) Se haya pagado una restitución a l",
+ "reason": "cites Reglamento (CE) 1265/2001, which is repealed since 2006-06-30 (replaced by CELEX 32006R0967)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10573",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq0hn38",
+ "proof_ids": []
+}

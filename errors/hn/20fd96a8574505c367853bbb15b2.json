@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "20fd96a8574505c367853bbb15b2",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2017/pcm-018-roberto-pineda",
+ "act_title": "Decreto Ejecutivo PCM 18-2017",
+ "provision": "decretos-ejecutivos/2017/pcm-018-roberto-pineda#art:2",
+ "quoted_words": "Automóviles; camiones; vehículos eléctricos; circuitos hidráulicos para vehículos; chasis de automóviles; carrocerías de de automóviles, amortiguadores de suspensión para vehículos, ejes para vehículos.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital/20170605-34356/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00regfm3d",
+ "proof_ids": []
+}

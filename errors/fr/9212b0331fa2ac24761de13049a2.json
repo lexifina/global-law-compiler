@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9212b0331fa2ac24761de13049a2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1955/arrete-1955-08-18-297813",
+ "act_title": "Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles",
+ "provision": "textes/arrete/1955/arrete-1955-08-18-297813#art:66",
+ "quoted_words": "b) Les grues mobiles comportant plus de 4 essieux peuvent ne pas respecter les prescriptions techniques de la directive 71/320/CEE modifiée sous réserve que les performances de freinage pour les freins de stationnement, de service et secours, telles que fixées par la directive 71/320/CEE modifiée, s",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7xqpa5",
+ "proof_ids": []
+}

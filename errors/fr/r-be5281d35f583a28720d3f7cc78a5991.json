@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:be5281d35f583a28720d3f7cc78a5991",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/74154_PLU_20260921",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lugrin",
+ "provision": "acts/reglement/2026/74154_PLU_20260921#sec:1~5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74154/e184f7840ae25262e5e2efdbae62c7a9/74154_reglement_20260921.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz3ag40",
+ "proof_ids": []
+}

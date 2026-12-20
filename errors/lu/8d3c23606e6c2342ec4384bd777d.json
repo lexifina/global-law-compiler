@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d3c23606e6c2342ec4384bd777d",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2022/06/03/a330",
+ "act_title": "",
+ "provision": "loi/2022/06/03/a330#art:5",
+ "quoted_words": "Les systèmes de qualité établis à l’article 20 paragraphe (2) point a) du règlement (UE) n° 702/2014 sont à considérer comme systèmes de qualité au sens de la présente loi et peuvent bénéficier d’office d’un agrément.",
+ "reason": "cites règlement (UE) n° 702/2014, which is expired since 2025-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0gnpfb",
+ "proof_ids": []
+}

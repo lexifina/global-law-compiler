@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1cbcae2a8d313569563890de0598",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1981/1981-03-12-n1",
+ "act_title": "Règlement ministériel du 12 mars 1981 portant reconnaissance, au Grand-Duché de Luxembourg, des races bovines à orientation viande:\\\\n\\\\n- en application de l'article 3 paragraphe 3 du règlement (CEE) no 1078/77 du Conseil du 17 mai 1977 instituant un régime de primes de non-commercialisation du lait et des produits laitiers et de reconversion de troupeaux bovins à orientation laitière;\\\\n\\\\n- en application de l'article 5 paragraphe 4 du règlement (CEE) no 1357/80 du Conseil du 5 juin 1980, instaurant un régime de prime au maintien du troupeau de vaches allaitantes.",
+ "provision": "acts/rmin/1981/1981-03-12-n1#art:1",
+ "quoted_words": "Sont reconnues comme races à orientation viande, pour l'application des règlements (CEE) no 1078/77 du Conseil du 17 mai 1977 instituant un régime de primes de non-commercialisation du lait et des produits laitiers et de reconversion de troupeaux bovins à orientation laitière, et no 1357/80 du Conse",
+ "reason": "cites règlements (CEE) no 1078/77, which is repealed since 2011-12-10 (replaced by CELEX 32011R1229)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1981/03/12/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hz9qz0d",
+ "proof_ids": []
+}

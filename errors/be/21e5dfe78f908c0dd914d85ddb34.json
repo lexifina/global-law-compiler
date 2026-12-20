@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "21e5dfe78f908c0dd914d85ddb34",
+ "country": "be",
+ "kind": "Contradictions",
+ "act": "16 NOVEMBRE 1990. - Arrêté royal relatif à l'octroi d'allocations de chômage en cas de prépension conventionnelle. [arrete/emploi-travail/1990/1990012934]",
+ "act_title": "Gap at 100: rows: 1 = dismissal must concern at least 10 workers; 2 = dismissal must concern at least 10 p.c. of workers",
+ "provision": "arrete/emploi-travail/1990/1990012934#art:9",
+ "quoted_words": "FR ROW 1: Pour les entreprises occupant plus de 20 travailleurs et moins de 100 travailleurs, le licenciement doit concerner au moins 10 travailleurs. || FR ROW 2: Pour les entreprises occupant plus de 100 travailleurs, le licenciement doit concerner au moins 10 p.c. du nombre de travailleurs occupés.",
+ "reason": "Gap at 100: rows: 1 = dismissal must concern at least 10 workers; 2 = dismissal must concern at least 10 p.c. of workers",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1990012934&caller=list",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

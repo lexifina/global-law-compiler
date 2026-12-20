@@ -1,0 +1,21 @@
+# Test of docs/reproduce/coverage.md, 2026-12-17T12:39Z
+# Guide commit 98ab3308ec276805c59767afa3ce4daaba74390b; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ curl -q -fsSL --max-time 60 https://raw.githubusercontent.com/lexifina/estonia-law/cef0007f8c4a292578f9eb76c441e86bb2605f75/PLAN.md -o PLAN.md
+$ grep -E '^\| Laws in force(, end of 2024| held by either rule)' PLAN.md
+$ cut '-d|' -f2,3
+ Laws in force, end of 2024 (government review of good lawmaking, reported by ERR on 22 April 2025) | 392 
+ Laws in force held by either rule | about 229 (233 with unvalidated texts) 
+$ python3 -c 'print(f"Estonian national acts held: {229 / 392:.1%} (about 229 of 392 in force)")'
+Estonian national acts held: 58.4% (about 229 of 392 in force)
+$ python3 -
+estimate 73.7
+low 51.3
+high 85.8
+$ /data/lint/venv/bin/python -I -
+acts 1740 55142
+secondary 3748 27059
+constitution 72 676
+# exit 0
+# end 2026-12-17T12:39Z

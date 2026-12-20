@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8d7c48e557f645feb96b1cbe94c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-01-28-248709",
+ "act_title": "Arrêté du 28 janvier 2009 fixant les mesures techniques et administratives relatives à la prophylaxie collective et à la police sanitaire de la maladie d'Aujeszky dans les départements reconnus « indemnes de maladie d'Aujeszky »",
+ "provision": "textes/arrete/2009/arrete-2009-01-28-248709#art:7",
+ "quoted_words": "― les porcins introduits proviennent d'un site d'élevage indemne de maladie d'Aujeszky ou disposent des garanties requises par la décision 2008/185/CE susvisée ;",
+ "reason": "cites décision 2008/185/CE, which is repealed since 2021-04-20 (replaced by CELEX 32021R0620)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k9cc502",
+ "proof_ids": []
+}

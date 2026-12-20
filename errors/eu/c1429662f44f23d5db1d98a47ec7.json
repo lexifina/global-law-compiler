@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c1429662f44f23d5db1d98a47ec7",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement/2013/0802-01",
+ "act_title": "EURO-MEDITERRANEAN AVIATION AGREEMENT",
+ "provision": "agreement/2013/0802-01#art:5",
+ "quoted_words": "2. In relation to paragraph 1 of this Article, specific investments by Contracting Parties' interests shall be individually permitted by virtue of a prior decision of the Joint Committee in accordance with Article 22(2) (of this Agreement.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22013A0802(01",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hzvh609",
+ "proof_ids": []
+}

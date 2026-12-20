@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "afd3fbed48f3ea30c94ee3c8e243",
+ "country": "pl",
+ "kind": "Contradictions",
+ "act": "pl-swietochlowicach/acts/uchwala/2022/4093",
+ "act_title": "§3(1) fixes the council at a definite size: \"liczy 13 członków\". §3(3) says the membership is \"w liczbie wynikającej z podzia",
+ "provision": "acts/uchwala/2022/4093#par:3~2",
+ "quoted_words": "1. Młodzieżowa Rada Miejska liczy 13 członków, zwanych Radnymi Młodzieżowej Rady Miejskiej\nw Świętochłowicach.\n2. Rada składa się z Radnych wybieranych spośród młodzieży zamieszkałej w Świętochłowicach\nuczęszczającej do szkół ponadpodstawowych, z wyłączeniem szkół dla dorosłych.\n3. W skład Rady wchodzą radni w liczbie wynikającej z podziału mandatów:\n1) 2 mandaty dla każdej szkoły ponadpodstawowej działającej na terenie Miasta Świętochłowice.\n2) 2 mandaty dla uczniów, którzy są mieszkańcami Miasta Świętochłowice i uczą się w szkołach średnich\npoza Miastem Świętochłowice.\n4. Kadencja Rady trwa 2 lata i rozpoczyna się w dniu zatwierdzenia wyników wyborów.",
+ "reason": "§3(1) fixes the council at a definite size: \"liczy 13 członków\". §3(3) says the membership is \"w liczbie wynikającej z podziału mandatów\": \"2 mandaty dla każdej szkoły\" plus \"2 mandaty\" for pupils studying outside the city. That total is 2n+2, always even, so it can never equal 13, whatever the number of schools. No provision shown, and nothing in the supervisory ruling cited, reconciles the two.",
+ "official_url": "https://dzienniki.slask.eu/GetActPdf.ashx?year=2022&book=0&position=4093",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01w7e0226",
+ "proof_ids": [
+  "pf-4ca68ea49110"
+ ]
+}

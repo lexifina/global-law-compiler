@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4b49c2b9cb47d04bfef40f0d2c7",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1986/24583-determinan-el-monto-maximo-de-operaciones-de-credito-externo",
+ "act_title": "Ley N° 24583, DETERMINAN EL MONTO MAXIMO DE OPERACIONES DE CREDITO EXTERNO, A PLAZOS MAYORES DE UN AÑO, QUE PODRA CONCERTAR EN FORMA DIRECTA O CONTINGENTE EL GOBIERNO CENTRAL DURANTE EL AÑO 1987",
+ "provision": "leyes/1986/24583-determinan-el-monto-maximo-de-operaciones-de-credito-externo#art:2",
+ "quoted_words": "b) Informe del Ministerio de Industria, Comercio, Turismo e Integración, sobre la participación de bienes producidos en el país, en el caso de operaciones de endeudamiento que contemplen la la adquisición de bienes;",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/24583.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pydggf7",
+ "proof_ids": []
+}

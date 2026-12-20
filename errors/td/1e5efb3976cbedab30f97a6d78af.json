@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e5efb3976cbedab30f97a6d78af",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "ordonnances/1986/86-011-portant-dissolution-de-la-societe-nationale-de",
+ "act_title": "Ordonnance n° 86-011 du 9 septembre 1986",
+ "provision": "ordonnances/1986/86-011-portant-dissolution-de-la-societe-nationale-de#art:2",
+ "quoted_words": "ecrétariat d’Etat à la Présidence de la République chargé de l’Inspection Générale et du Contrôle d’Etat et de la Banque de Développement du Tchad BDT) sera constituée et aura pour mission :\n\nLa liquidation,\n\nLe règlement du problème des actifs et passifs ainsi que de la situation du personnel de la",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/ordonnances/ordonnance-86-011-1986-09-09-pr/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228y773b",
+ "proof_ids": []
+}

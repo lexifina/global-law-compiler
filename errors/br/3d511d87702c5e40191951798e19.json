@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d511d87702c5e40191951798e19",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/2.251",
+ "act_title": "DECRETO Nº 2.251, DE 31 DE MARÇO DE 2017",
+ "provision": "acts/decreto/2017/2.251#art:6",
+ "quoted_words": "Registrado e Publicado nesta Secretaria em, 31 de fevereiro de 2017.",
+ "reason": "'31 de fevereiro de 2017': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/59307f31-0a79-4fd1-abc6-4efb9a1417c9/resource/152a923a-58bb-4e78-ba3d-dfa74729bb8d/download/cigadados_publicacoes_2017_04_05.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006rj2k23",
+ "proof_ids": []
+}

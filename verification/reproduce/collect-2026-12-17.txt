@@ -1,0 +1,51 @@
+# Test of docs/reproduce/collect.md, 2026-12-17T12:39Z
+# Guide commit 98ab3308ec276805c59767afa3ce4daaba74390b; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ git clone -q --filter=blob:none --no-checkout https://github.com/lexifina/estonia-law.git estonia-law
+$ cd estonia-law
+$ pin=cef0007f8c4a292578f9eb76c441e86bb2605f75
+$ git cat-file -t cef0007f8c4a292578f9eb76c441e86bb2605f75
+commit
+$ git ls-tree -r --name-only cef0007f8c4a292578f9eb76c441e86bb2605f75
+$ wc -l
+263129
+$ git ls-tree -r --name-only cef0007f8c4a292578f9eb76c441e86bb2605f75
+$ cut -d/ -f1
+$ head -5
+$ sort
+$ uniq -c
+$ sort -rn
+ 217954 riigikogu
+  35332 seadused
+   5349 kov
+   4015 eu-nim
+    271 maarused
+$ git log '--format=%ad %s' --date=short cef0007f8c4a292578f9eb76c441e86bb2605f75 -- ps/para-156.md
+2026-03-01 PS § 156 (RT I, 11.04.2025, 1)
+2025-07-09 PS § 156 (RT I, 11.04.2025, 1)
+2015-08-13 PS § 156 (RT I, 15.05.2015, 1)
+2005-10-17 PS § 156 (RT I 2003, 29, 174)
+1992-07-03 PS: algtekst (RT 1992, 26, 349)
+$ v=($(git rev-list --reverse "$pin" -- ps/para-156.md))
+$$ git rev-list --reverse cef0007f8c4a292578f9eb76c441e86bb2605f75 -- ps/para-156.md
+$ git log -1 '--format=%(trailers:key=Issuer,key=Adopted,key=Published,key=In-force,key=Source)' 01016cde30d5310ad2fc2b2e93c2b03d211ab4da
+Issuer: Riigikogu
+Adopted: 2025-03-26
+Published: 2025-04-11 (RT I, 11.04.2025, 1)
+In-force: 2025-07-09
+Source: https://www.riigiteataja.ee/akt/111042025001
+
+$ grep -F '{+'
+$ git diff --word-diff=plain a26d5f808c9b1a921fd8ddb1c32d82c4750a884c 01016cde30d5310ad2fc2b2e93c2b03d211ab4da -- ps/para-156.md
+Kohaliku omavalitsuse volikogu valimistel on seaduses ettenähtud tingimustel hääleõiguslikud selle omavalitsuse maa-alal püsivalt elavad {+Eesti kodanikud ja kodakondsuseta+} isikud, kes on vähemalt kuusteist aastat vanad.
+$$ git rev-list -1 --before=2020-01-01 cef0007f8c4a292578f9eb76c441e86bb2605f75 -- ps/para-156.md
+$ on=a26d5f808c9b1a921fd8ddb1c32d82c4750a884c
+$ git log -1 '--format=law on 2020-01-01: version of %ad' --date=short a26d5f808c9b1a921fd8ddb1c32d82c4750a884c
+law on 2020-01-01: version of 2015-08-13
+$ python3 -c 'import json,sys; c=json.load(sys.stdin); print(c["dates"]["commit"], c["history_from"], c["record_to"])'
+$ git show cef0007f8c4a292578f9eb76c441e86bb2605f75:corpus.json
+in-force 1992-07-03 2026-10-01
+$ cd ..
+# exit 0
+# end 2026-12-17T12:40Z

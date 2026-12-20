@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "58c9d9a445690a0a288897d99b71",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/interieur/1999/1999000280",
+ "act_title": "13 avril 1999. - Arrêté royal réglant certaines opérations électorales en cas d'élections simultanées pour les Chambres législatives fédérales, le Parlement européen et les Conseils de Région et de Communauté.",
+ "provision": "arrete/interieur/1999/1999000280#art:8",
+ "quoted_words": "président de chacun des trois bureaux principaux de collège pour l'élection du Parlement européen fait connaître, par un avis publié au plus tard le mardi 13 avril 1994, le lieu où il recevra le vendredi 16 avril 1999, de 14 à 16 heures, et le samedi 17 avril 1999, de 9 à 12 heures, les présentatio",
+ "reason": "'mardi 13 avril 1994': 1994-04-13 is not a mardi",
+ "official_url": "https://etaamb.openjustice.be/fr/1999000280.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004krwdde",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a974763fe982319b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

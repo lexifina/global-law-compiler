@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:60b056b03564c7a6e41cb02d76fb",
+ "country": "ee",
+ "kind": "Wrong references",
+ "act": "seadused/kas",
+ "act_title": "Krediidiasutuste seadus (KAS)",
+ "provision": "seadused/kas#para:115b-4",
+ "quoted_words": "2013/36/EÜ",
+ "reason": "2013/36: 260/260 European mentions use EU, consistent with 2013 numbering. Held title: Directive 2013/36/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.riigiteataja.ee/akt/117112026026",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqaef14",
+ "proof_ids": []
+}

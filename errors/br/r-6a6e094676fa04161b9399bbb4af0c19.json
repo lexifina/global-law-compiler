@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6a6e094676fa04161b9399bbb4af0c19",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2019/167",
+ "act_title": "DECRETO Nº 167/2019",
+ "provision": "acts/decreto/2019/167#pre",
+ "quoted_words": "05 (três)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/35a77ce7-5272-4a57-98ab-ea3314c31512/resource/8ccb0f0c-af75-4111-98a6-959e241317a9/download/cigadados_publicacoes_2019_10_23.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006f10sc4",
+ "proof_ids": []
+}

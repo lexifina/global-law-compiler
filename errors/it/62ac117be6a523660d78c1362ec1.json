@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "62ac117be6a523660d78c1362ec1",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "acts/legge-regionale/1993/46",
+ "act_title": "Rinnovo parco autobus del servizio di trasporto pubblico locale di linee interurbane.",
+ "provision": "acts/legge-regionale/1993/46#art:5",
+ "quoted_words": "deve comunque essere finalizzata a consentire che almeno il 10% dei veicoli immessi in servizio deve rispettare quanto previsto dalla legge regionale 29 febbraio 1989, n. 6 per l'eliminazione delle barriere architettoniche.",
+ "reason": "'29 febbraio 1989': no such date",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1994/05/21/094R0214/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bj7f6ae",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_0a55b6c305b36b2e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5e549bee01e6c4c3d07838c600d",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1962/2109",
+ "act_title": "Approvazione del testo unico delle leggi sulla previdenza marinara.",
+ "provision": "normativa/dpr/1962/2109#testo:unic~2",
+ "quoted_words": "F) Pescherecci (Iscritti nelle matricole delle navi comunque munite di macchina o motore non superiore a 30 cavalli indicati o cavalli asse; navi o battelli da pesca in genere senza senza macchina a motore):",
+ "reason": "'senza senza': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7n7b20",
+ "proof_ids": []
+}

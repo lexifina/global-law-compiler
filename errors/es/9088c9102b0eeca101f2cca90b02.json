@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9088c9102b0eeca101f2cca90b02",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/estatuto/2022/253",
+ "act_title": "Estatutos del Patronato Municipal de las Artes Escénicas y de la Imagen",
+ "provision": "acts/estatuto/2022/253#art:1",
+ "quoted_words": "2. El Patronato se regirá por por la Ley 7/1985, de 2 de abril, Reguladora de las Bases del",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://www.zaragoza.es/sede/servicio/normativa/253",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hkx93ab",
+ "proof_ids": []
+}

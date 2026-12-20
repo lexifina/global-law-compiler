@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:225bacb000c1e67c2544b8d7d3ab91b7",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2025/17257",
+ "act_title": "Reglamento de comercio, plazas, mercados, anuncios y espectáculos.",
+ "provision": "acts/reglamento/2025/17257#art:10",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://periodicooficial.slp.gob.mx/api/publicacion/descargar/guest/17257/documento",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m9k5n42",
+ "proof_ids": []
+}

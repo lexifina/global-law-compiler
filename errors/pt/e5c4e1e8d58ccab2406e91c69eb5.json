@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5c4e1e8d58ccab2406e91c69eb5",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/resolucao-conselho-ministros/2003/107",
+ "act_title": "Resolução do Conselho de Ministros n.º 107/2003",
+ "provision": "legislacao/resolucao-conselho-ministros/2003/107#text",
+ "quoted_words": "Nos últimos anos, tem-se assistido, nos hospitais públicos portugueses, à progressiva introdução de métodos de gestão empresarial com a finalidade de procurar uma maior eficiência, nomeadamente do binómio custo custo/qualidade.",
+ "reason": "'custo custo': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/107-2003-660950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

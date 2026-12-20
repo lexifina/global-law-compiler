@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f03d607eda26192b3429fe1dbc0a",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:59",
+ "quoted_words": "Die Fahrzeug-Identifizierungsnummer nach der Norm DIN ISO 3779, Ausgabe Februar 1977, oder nach der Richtlinie 76/114/EWG des Rates vom 18. Dezember 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Schilder, vorgeschriebene Angaben, deren Lage und Anbringungsart an Kraftfahrzeuge",
+ "reason": "cites Richtlinie 76/114/EWG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c9wd0",
+ "proof_ids": []
+}

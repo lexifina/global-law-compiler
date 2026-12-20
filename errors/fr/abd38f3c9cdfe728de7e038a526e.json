@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abd38f3c9cdfe728de7e038a526e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2002/decret-2002-241",
+ "act_title": "Décret n°2002-241 du 21 février 2002 relatif à la société coopérative d'intérêt collectif",
+ "provision": "textes/decret/2002/decret-2002-241#art:8",
+ "quoted_words": "s d'intérêt collectif en vue de faciliter leur développement, en leur accordant des subventions dans le respect des conditions d'octroi fixées par le règlement (CE) n° 69/2001 du 12 janvier 2001 susvisé.",
+ "reason": "cites règlement (CE) n° 69/2001, which is expired since 2006-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n9r8gf0",
+ "proof_ids": []
+}

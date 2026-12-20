@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "897447d5e1050d0edb0c1413b2a1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1988/1",
+ "act_title": "Finanziamenti di spesa nei diversi settori regionali di intervento e modificazioni alle autorizzazioni di spesa di leggi regionali in vigore, assunti in coincidenza con l'approvazione del bilancio di previsione per l'esercizio 1988 e del pluriennale 1988-90 (legge finanziaria per gli esercizi 1988-90).",
+ "provision": "acts/legge-regionale/1988/1#art:4",
+ "quoted_words": "1. Per gli interventi atti a favorire l'accesso al credito della Cassa depositi e prestiti da parte degli enti locali di cui alla legge regionale 30 dicembre 1986, n. 77, e' autorizzata la spesa di lire 1.000 milioni per l'esercizio finanziario 1988 (cap. 22795.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1989/01/07/088R0947/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhjr4cf",
+ "proof_ids": []
+}

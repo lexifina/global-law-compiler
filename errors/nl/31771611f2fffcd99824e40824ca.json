@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "31771611f2fffcd99824e40824ca",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1998/610-BWBR0009950",
+ "act_title": "Telecommunicatiewet",
+ "provision": "wet/1998/610-BWBR0009950#art:5a-13",
+ "quoted_words": "1. Indien in dit hoofdstuk geregelde onderwerpen in het belang van een goede uitvoering van de richtlijn nr. 2014/61/EU nadere regeling behoeven, kan deze geschieden bij algemene maatregel van bestuur. Hierbij kunnen aan de Autoriteit Consument en Markt taken worden opgedragen en bevoegdheden worden",
+ "reason": "cites richtlijn nr. 2014/61/EU, which is repealed since 2026-05-12 (replaced by CELEX 32024R1309)",
+ "official_url": "https://wetten.overheid.nl/BWBR0009950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrvqp72",
+ "proof_ids": []
+}

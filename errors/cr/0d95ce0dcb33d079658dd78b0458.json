@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d95ce0dcb33d079658dd78b0458",
+ "country": "cr",
+ "kind": "Dead references",
+ "act": "decretos-ejecutivos/2004/31957",
+ "act_title": "Decreto Ejecutivo 31957",
+ "provision": "decretos-ejecutivos/2004/31957#art:2",
+ "quoted_words": "a) Para vehículos cuyo peso prueba sea inferior o igual a 3.5 toneladas métricas debe especificarse el nivel máximo de partículas sólidas según la Directiva Europea 98/69/EEC o el procedimiento US FTP-75. La medida de la densidad del humo con el motor a plena capacidad conforme a la regulación ECE R",
+ "reason": "cites Directiva Europea 98/69/EEC, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=53537&param2=58418&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dba9908",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24fdd80a5da4021996c11798600f",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2000/573-immigration",
+ "act_title": "Immigration Act, 2000 (Act 573)",
+ "provision": "acts/2000/573-immigration#sec:8",
+ "quoted_words": "(2) A person who enters Ghana while he is a prohibited immigrant commits an offence and is liable on summary conviction to a fine not exceeding ten million cedis or to imprisonment for a term of not less than six months and not exceeding two years or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2000-02-02",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1860",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzd46f",
+ "proof_ids": []
+}

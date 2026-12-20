@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9c610b03e8012b7e04c5bf880aa2eb05",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/05037_PLU_20260423",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Châteauvieux",
+ "provision": "acts/reglement/2026/05037_PLU_20260423#title:ii",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_05037/6ecfbb3daa0dc1fdd2c816668dc35d09/05037_reglement_20260423.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a664y0a",
+ "proof_ids": []
+}

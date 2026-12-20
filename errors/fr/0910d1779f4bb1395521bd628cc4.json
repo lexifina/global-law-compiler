@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "0910d1779f4bb1395521bd628cc4",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/1998/arrete-1998-04-14-947670",
+ "act_title": "Arrêté du 14 avril 1998 établissant la liste des substances actives dont l'incorporation est autorisée dans les produits phytopharmaceutiques",
+ "provision": "textes/arrete/1998/arrete-1998-04-14-947670#ann-suite",
+ "quoted_words": "c) Pour les produits contenant de l'isoxaflutole associé à une ou plusieurs substances actives toutes inscrites en annexe I au plus tard le 31 septembre 2004, la révision des autorisations existantes doit intervenir au plus tard au 31 mars 2005 ou à la date limite fixée pour une telle modification o",
+ "reason": "'31 septembre 2004': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvvsnb0",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_aad734ae6ba09e8e",
+  "pf-a8adc65b198a#date_2004_9_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6ca8e0540a9eac4d3da429eceaa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624256",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des pneumatiques des véhicules à moteur à deux ou trois roues et des quadricycles, et des véhicules à moteur à deux ou trois roues et des quadricycles en ce qui concerne le montage des pneumatiques",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624256#art:1",
+ "quoted_words": "Le présent arrêté s'applique aux pneumatiques des véhicules à moteur à deux ou trois roues et des quadricycles à moteur tels que définis à l'article 1er de la directive 92/61/CEE susvisée.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjbjv73",
+ "proof_ids": []
+}

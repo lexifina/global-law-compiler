@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "46f56b17547b268c671874148c67",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/12/arrete-2017-11-28-186271",
+ "act_title": "Arrêté du 28 novembre 2017 fixant les dates des mentions « deux-roues » et « groupe lourd » de l'examen du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière de la session 2018",
+ "provision": "2017/12/arrete-2017-11-28-186271#text",
+ "quoted_words": "018 de l'examen du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière (BEPECASER) est fixée au mercredi 8 août 2017 inclus.\n\nLes dates des épreuves en vue de l'obtention de la mention « deux-roues » et de la mention « groupe lourd » de l'examen",
+ "reason": "'mercredi 8 août 2017': 2017-08-08 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mnfg4a8",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f5ec524bac6ebc28",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

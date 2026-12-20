@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a8588a0dad3903efcc931a4e45b5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1360",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese saccarifere.",
+ "provision": "normativa/dpr/1960/1360#ccnl:16/settembre:1958/art:16",
+ "quoted_words": "continuativo maturata presso la stessa Azienda o Gruppo Aziendale intendendosi per tale il complesso delle fabbriche facenti capo alla stessa Societa) sara' corrisposta una maggiorazione sul minimo salariale contrattuale di categoria di spettanza dell'interessato nelle seguenti misure:\n\n5 % al comp",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf6cm34",
+ "proof_ids": []
+}

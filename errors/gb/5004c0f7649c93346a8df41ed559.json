@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5004c0f7649c93346a8df41ed559",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2012/2129",
+ "act_title": "The M6 Motorway (Junction 12), the M54 Motorway (Junctions 2 - 4), the A5 Trunk Road and the A449 Trunk Road (Temporary Prohibition of Traffic) Order 2012",
+ "provision": "acts/uksi/2012/2129#sec:3",
+ "quoted_words": "Subject as mentioned in article 4, no person shall, during the period starting at 00:01 hours on Friday 17th August 2011 and ending when the said likelihood of danger has been avoided by means other than this Order, cause or permit any vehicle –",
+ "reason": "'Friday 17th August 2011': 2011-08-17 is not a Friday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2012/2129",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qjbxn4e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8cce86eb026dd6b0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

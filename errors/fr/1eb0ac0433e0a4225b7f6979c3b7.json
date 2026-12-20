@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1eb0ac0433e0a4225b7f6979c3b7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/09/arrete-2013-09-11-988292",
+ "act_title": "Arrêté du 11 septembre 2013 portant ouverture des concours externe, interne et troisième concours de chef de service de police municipale",
+ "provision": "2013/09/arrete-2013-09-11-988292#text",
+ "quoted_words": "Les épreuves écrites d'admissibilité auront lieu à compter du mercredi 4 juin 2013 à Nice (Alpes-Maritimes).",
+ "reason": "'mercredi 4 juin 2013': 2013-06-04 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00msprf75",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_b414f8513a9a3ada",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

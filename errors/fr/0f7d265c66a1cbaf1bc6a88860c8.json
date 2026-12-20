@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0f7d265c66a1cbaf1bc6a88860c8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/08/arrete-2023-07-31-956111",
+ "act_title": "Arrêté du 31 juillet 2023 portant homologation des prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer",
+ "provision": "2023/08/arrete-2023-07-31-956111#art:1",
+ "quoted_words": "prix de vente au détail des tabacs manufacturés en France, à l'exclusion des départements d'outre-mer, annexée au présent arrêté, entre en vigueur le samedi 1er septembre 2023. La liste des prix est consultable sur le site internet de la direction générale des douanes et droits indirects dans la rub",
+ "reason": "'samedi 1er septembre 2023': 2023-09-01 is not a samedi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ke05640",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_391d7bd61132914d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

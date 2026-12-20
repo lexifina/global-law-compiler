@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:624df1833e2b80c0f6aebf20dc86eb9b",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/331",
+ "act_title": "DECRETO 331",
+ "provision": "acts/decreto/2026/331#art:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/7d82ba47-4318-4ee8-8e55-1d8d294f87f8/resource/9c5d07c3-c87a-4cb1-b0eb-a2f8fbeb5ac5/download/cigadados_publicacoes_2026_11_06_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008jgr5dc",
+ "proof_ids": []
+}

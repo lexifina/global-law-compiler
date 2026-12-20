@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e9cd4eebc5d629cc567c0970bd2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-20-618558",
+ "act_title": "Arrêté du 20 avril 1995 relatif à la réception communautaire (CE) des véhicules à moteur à deux ou trois roues et des quadricycles en ce qui concerne l'identification des commandes, témoins et indicateurs",
+ "provision": "textes/arrete/1995/arrete-1995-04-20-618558#art:1",
+ "quoted_words": "Les dispositions du présent arrêté s'appliquent aux véhicules à moteur à deux ou trois roues et aux quadricycles tels que définis à l'article 1er de la directive 92/61/CEE susvisée.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n57sm0f",
+ "proof_ids": []
+}

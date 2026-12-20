@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb2cf1088920001c7d76025f69a6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2002/BOE-A-2002-14185",
+ "act_title": "Orden APA/1818/2002, de 15 de julio, por la que se regula el procedimiento canalizado para el movimiento de animales vivos de especies sensibles a la lengua azul desde las zonas restringidas al resto del territorio nacional.",
+ "provision": "estatal/orden/2002/BOE-A-2002-14185#art:4",
+ "quoted_words": "1. A los efectos de la autorización prevista en el artículo anterior, el procedimiento canalizado al que se refiere el segundo párrafo del artículo 4 de la Decisión 2001/783/CE será el siguiente:",
+ "reason": "cites Decisión 2001/783/CE, which is repealed since 2003-04-17 (replaced by CELEX 32003D0218)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-14185",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1aac6",
+ "proof_ids": []
+}

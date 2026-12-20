@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e4641aa5bb8b44d58f9e03b2276",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2016/40018",
+ "act_title": "Decreto Ejecutivo 40018",
+ "provision": "decretos-ejecutivos/2016/40018#art:20",
+ "quoted_words": "Si se trata de una persona fallecida, tanto el el Consejo Presidencial de Seguridad Nacional o el beneficiario legal de dicha persona, podrán presentar directamente al Comité la solicitud a través del Punto Focal del CSNU para la Supresión de Nombres de las Listas, junto con un documento oficial que",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=82934&param2=106258&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00djaryd5",
+ "proof_ids": []
+}

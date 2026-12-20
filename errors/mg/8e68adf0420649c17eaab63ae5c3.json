@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8e68adf0420649c17eaab63ae5c3",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2014/25711-2014-portant-ouverture-et-organisation-du-concours-de",
+ "act_title": "Arrêté n° 25711/2014 du 12 août 2014 portant ouverture et organisation du concours de recrutement en formation de Technicien Supérieur Spécialisé à l'Institut Supérieur de Technologie d'Antsiranana (IST-D) pour l'année scolaire 2014-2015",
+ "provision": "arretes/2014/25711-2014-portant-ouverture-et-organisation-du-concours-de#art:3",
+ "quoted_words": "L’épreuve écrite et l’interview se dérouleront le vendredi 09 octobre après midi et le samedi 10 octobre 2014 dans la matinée aux IST d’Antsiranana, d’Antananarivo et d’Ambositra, dans les Universités de Fianarantsoa, Mahajanga, Toamasina, Toliara et aux Lycées de Sambava, d’Ambanja et de Farafangan",
+ "reason": "'samedi 10 octobre 2014': 2014-10-10 is not a samedi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=25711/2014#id=43126",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jxyq851",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_ac51fd0e292e22d6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

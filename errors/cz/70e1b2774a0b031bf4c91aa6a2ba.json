@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70e1b2774a0b031bf4c91aa6a2ba",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/ustecky/mesto-litvinov/2026/4",
+ "act_title": "o místním poplatku za užívání veřejného prostranství",
+ "provision": "local/ustecky/mesto-litvinov/2026/4#art:4",
+ "quoted_words": "ášení nejpozději 15 dnů před zahájením užívání veřejného prostranství. V případě užívání veřejného prostranství na dobu kratší než 7 dnů je poplatník povinen povinen podat správci poplatku ohlášení alespoň 5 dnů předem. V případě neplánovatelného užívání (např. za účelem odstranění havárií inženýrsk",
+ "reason": "'povinen povinen': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPYLSLDWQPKZQSG",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e1tmhd1",
+ "proof_ids": []
+}

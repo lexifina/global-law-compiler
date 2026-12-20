@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "91cfe798b3102a7240878b4e4738",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2006/72",
+ "act_title": "Beleidsregel ontheffingverlening LZV 2006",
+ "provision": "zbo/2006/72#art:3",
+ "quoted_words": "e. Het remsysteem van de voertuigen van een vrachtautocombinatie is voorzien van een antiblokkeersysteem en voldoet voor het overige tenminste aan richtlijn nr. 71/320/EEG, zoals gewijzigd bij richtlijn nr. 88/194/EEG.",
+ "reason": "cites richtlijn nr. 71/320/EEG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://wetten.overheid.nl/BWBR0019724",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsndr0e",
+ "proof_ids": []
+}

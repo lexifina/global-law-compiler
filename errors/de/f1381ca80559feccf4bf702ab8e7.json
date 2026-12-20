@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1381ca80559feccf4bf702ab8e7",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:32b",
+ "quoted_words": "Der hintere Unterfahrschutz muss der Richtlinie 70/221/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Behälter für flüssigen Kraftstoff und den Unterfahrschutz von Kraftfahrzeugen und Kraftfahrzeuganhängern (ABl. L 76 vom 6.4.1970, S. 23), die zul",
+ "reason": "cites Richtlinie 70/221/EWG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c7pcf",
+ "proof_ids": []
+}

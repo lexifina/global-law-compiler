@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1fee6ea03945b2d4a520e2d7f3a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1998/610-BWBR0009950",
+ "act_title": "Telecommunicatiewet",
+ "provision": "wet/1998/610-BWBR0009950#art:5a-1",
+ "quoted_words": "b. coördinatie: coördinatie als bedoeld in artikel 5 van richtlijn nr. 2014/61/EU;",
+ "reason": "cites richtlijn nr. 2014/61/EU, which is repealed since 2026-05-12 (replaced by CELEX 32024R1309)",
+ "official_url": "https://wetten.overheid.nl/BWBR0009950",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nrvqj16",
+ "proof_ids": []
+}

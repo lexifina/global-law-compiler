@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:147420d145cc4155505a8cc559b8824a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto-lei/1940/decreto-lei-2490-1940-08-16",
+ "act_title": "DECRETO-LEI N. 2.490 – DE 16 DE AGOSTO DE 1940",
+ "provision": "acts/decreto-lei/1940/decreto-lei-2490-1940-08-16#art:17",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://normas.leg.br/api/public/binario/fbcf1a28-74d3-4e03-bf90-cf5d8e01a9ab/texto",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009ws1te4",
+ "proof_ids": []
+}

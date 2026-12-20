@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76c00f0d4e617c0530dda8d59f64",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1992/BOE-A-1992-17186",
+ "act_title": "Real Decreto 646/1992, de 12 de junio, por el que se establecen los requisitos de sanidad animal aplicables a los productos cárnicos importados de países terceros.",
+ "provision": "estatal/real-decreto/1992/BOE-A-1992-17186#art:3",
+ "quoted_words": "2. Los productos cárnicos elaborados con las carnes frescas contempladas en el artículo 5 de la Directiva 64/433/CEE y en las disposiciones correspondientes del artículo 20 de la Directiva 72/462/CEE.",
+ "reason": "cites Directiva 64/433/CEE, which is repealed since 2005-12-31 (replaced by CELEX 31972L0462, 31988L0288, 32004L0041)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-17186",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hntqja9",
+ "proof_ids": []
+}

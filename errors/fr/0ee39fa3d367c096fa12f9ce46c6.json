@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ee39fa3d367c096fa12f9ce46c6",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2006/arrete-2006-06-06-054100",
+ "act_title": "Arrêté du 6 juin 2006 portant règlement général d'emploi de la police nationale.",
+ "provision": "textes/arrete/2006/arrete-2006-06-06-054100#art:113-26",
+ "quoted_words": "ourses et jeux de la direction centrale des renseignements généraux, de certaines unités spécialisés de la direction centrale de la police judiciaire (brigades de recherche et d'intervention [BRI] [arrêté ministériel du 27 août 2010 et, s'agissant de la DFPN, arrêté ministériel du 18 octobre 1994 mo",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n5gb32a",
+ "proof_ids": []
+}

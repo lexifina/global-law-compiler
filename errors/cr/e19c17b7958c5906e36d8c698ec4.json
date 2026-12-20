@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e19c17b7958c5906e36d8c698ec4",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2019/41711a",
+ "act_title": "Decreto Ejecutivo 41711A",
+ "provision": "decretos-ejecutivos/2019/41711a#art:1",
+ "quoted_words": "IX.-Que la convocatoria a la exposición pública de los resultados del levantamiento catastral del del Cantón 06 Alvarado, Distrito 03 Capellades, Provincia de Cartago fue publicada en el Diario Oficial La Gaceta #100 del 24 de mayo del 2012, página 4 y en el Diario de Circulación Nacional Al Día de",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=89379&param2=117315&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dm0caac",
+ "proof_ids": []
+}

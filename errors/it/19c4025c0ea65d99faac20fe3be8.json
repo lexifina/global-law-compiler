@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19c4025c0ea65d99faac20fe3be8",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/328",
+ "act_title": "Approvazione del Regolamento per l'esecuzione del Codice della",
+ "provision": "normativa/dpr/1952/328#regolamento-per:l/art:311",
+ "quoted_words": "ticolo 144 del codice deve inoltrare al ministro per la marina mercantile domanda corredata dall'atto costitutivo e dallo statuto sociale, nonche' da (documenti, rilasciati dall'autorita' competente, dai quali risulti che la sede dell'amministrazione o l'oggetto principale dell'impresa e' nello Stat",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7ygya3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4484f2e56301af216f3a49f79b6c",
+ "country": "ar",
+ "kind": "Numbers and dates",
+ "act": "acts/leyes/2018/ley-2018-6077",
+ "act_title": "Ley N° 6077 — Se otorga permiso de uso precario a título gratuito del predio ubicado debajo de la traza elevada de Ciudad de la Paz entre Dorrego y Concepción Arenal a la Asociación Civil Cuerpo de Evacuación y Primeros Auxilios - CEPA",
+ "provision": "acts/leyes/2018/ley-2018-6077#art:10",
+ "quoted_words": "mismo, deberá notificar a la beneficiaria quien dentro de los ciento (180) días, deberá",
+ "reason": "'ciento (180)': the words say 100, the figures 180",
+ "official_url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_PL-LEY-LCABA-LCBA-6077-18-5527.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001fnmda6",
+ "proof_ids": []
+}

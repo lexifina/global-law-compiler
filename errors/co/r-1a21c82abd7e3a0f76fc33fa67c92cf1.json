@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1a21c82abd7e3a0f76fc33fa67c92cf1",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2011/decreto-2591-2011",
+ "act_title": "DECRETO 2591 DE 2011",
+ "provision": "acts/decree/2011/decreto-2591-2011#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2591_2011.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d029vb7",
+ "proof_ids": []
+}

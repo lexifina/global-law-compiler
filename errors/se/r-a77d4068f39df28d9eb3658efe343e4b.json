@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a77d4068f39df28d9eb3658efe343e4b",
+ "country": "se",
+ "kind": "Repeated word",
+ "act": "acts/act/2000/se-afs-2000-5-eng-c18b90",
+ "act_title": "AFS 2000:5 (SWEA provisions on contained use of GMMs, based on Directive 1998/81/EC)",
+ "provision": "acts/act/2000/se-afs-2000-5-eng-c18b90#sec:18~2",
+ "quoted_words": "have have",
+ "reason": "same token",
+ "official_url": "https://www.vertic.org/media/National%20Legislation/Sweden/SE_AFS_2000_5_Eng.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sv",
+ "provision_key": "p:02189fw07",
+ "proof_ids": []
+}

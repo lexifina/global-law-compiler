@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "193c166049ac287c6d18ae9c1e65",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "0-1-1-1",
+ "act_title": "Geschäftsordnung der Kindes- und Erwachsenenschutzbehörde Linth",
+ "provision": "0-1-1-1#art:3",
+ "quoted_words": "1 Alle KESB-Mitglieder sind befugt, in Einzelzuständigkeit) zu verfügen.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://rapperswil-jona.tlex.ch/app/de/texts_of_law/0.1-1.1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b6bg269",
+ "proof_ids": []
+}

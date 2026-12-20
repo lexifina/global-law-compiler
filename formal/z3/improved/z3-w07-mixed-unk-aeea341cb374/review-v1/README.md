@@ -1,0 +1,20 @@
+# proofimp-z3-20261217-1140 | W07 premise review, 17 Dec 2026
+
+Diagnostic supplement to ../manifest.jsonl. `bash check.sh` checks frozen inputs, recalculates the evidence and rejects differences. `review.py record` creates the two output files only when absent. Run the parent and all-inputs-v1 checks as well for scorer and solver evidence. No new rating, solver invocation, law interpretation or approval here.
+
+## Reading the files
+
+`review.jsonl` joins the 78 source IDs in order. Each `tests` entry is an observation, **not necessarily a failure**. `names.json` projects the 19 audit names from proof-audit/proofs.json. `angles` links each of five verdicts to its reasons; `official_remaining` is separate. L010 is local: a diagnostic consumer, no global reachability claim. There are 1,482 observations and 390 verdicts. The script predicts from raw expression text before the comparisons (sorted strict increase for uniqueness, constant offset for a run). It cross-checks grammar via sequence_equiv1, hashes, literal slots, signs, twin outcomes, stored backend statuses and positive assignments. This is a different computation, not an independent text reading. Exact raw statement hashes form 44 classes; 60 IDs have a peer here, 34 excess occurrences. The count of routing duplicate flags must equal the excess within each class. None of this repairs supplied inputs or establishes which predicate governs.
+
+## Two different questions about necessity
+
+* Row: positions 0 through n-1 pin entries. Premise n is the whole goal. Removing it leaves just the pins.
+* Slot: the n pins are followed for next by origin n and step slots n+j (j=1,...,n-1). Freeing one numeric occurrence existentially permits an arbitrary integer at that occurrence, equivalent here to removing the corresponding equality. Distinct stays active in slot mode and has no other slots. No constraint bounds the remaining integer entries.
+
+`../../tools/sequence_cores1.py` builds a bit per subset (bit k selects the indices in k; one means impossible; SHA256 of the little-endian packed table). It checks the upward closure of the following minimal conflicts against a second computation for every subset. Distinct conflicts require two selected equal pins and an active rule. A whole anchored run conflicts with any pin not equal to start+index. With individual links a conflict needs inconsistent fixed ends connected by a full path of unit steps, possibly from the anchor. This suffices: remaining holes get fresh distinct integers, or each linked component is filled from any fixed end or a free start. The second computation sweeps from left to right over all subsets in parallel, tracking occupied values or propagating value-index offsets only along enabled links. A third check constructs completions or identifies clashes on all subsets of reported negative cores and tests each deletion from each minimal conflict. `relax_inside` shows completions after removing one index from the first minimal subset, **not** releasing that index from the entire original problem.
+
+## Results
+
+Across IDs: 19,872 row and 1,782,696 slot subsets. Memoized by predicate, vector, start and mode: 88 tables, 1,216,672 subsets, 179 minimal conflicts. The 52 negative IDs have 104 reported cores with 416 row and 312 slot subsets in total. All cores suffice and involve a locked position. Distinct: 26/26 minimal in each mode. Next: 0/26 row, 26/26 slot. The 26 SAT IDs have no negative cores. All 312 corruptions rejected: singleton pin claimed as a conflict, and first release sign inverted, in both modes for every ID.
+
+Example `w07:next:105:held`: 1,2,2 starting at 1. The last pin 2 conflicts with the whole rule by itself because it requires 3, so row [1,2,3] contains the smaller conflict [2,3]. Slots [1,2,5] pin the last pair to 2 and force a unit step between them. Dropping any of the three suffices when other slots are free: respectively 0,1,2 or 0,2,3 or 0,2,2. Minimality here does not make the original fixed-list check a legal search.

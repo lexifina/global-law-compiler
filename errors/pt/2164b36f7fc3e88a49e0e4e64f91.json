@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2164b36f7fc3e88a49e0e4e64f91",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-regulamentar/1980/80",
+ "act_title": "Decreto Regulamentar n.º 80/80",
+ "provision": "legislacao/decreto-regulamentar/1980/80#art:53",
+ "quoted_words": "d) Controladores de 2.ª classe, letra J - mediante concurso documental e avaliação curricular entre os controladores auxiliares de de 1.ª classe com, pelo menos, três anos de bom e efectivo serviço na categoria e aproveitamento na frequência de um curso de formação técnico-profissional;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/80-1980-459444",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z4rzyd3",
+ "proof_ids": []
+}

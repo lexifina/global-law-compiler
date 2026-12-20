@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b42c16263820bc06bcc35a7425f40823",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/statutory-instrument/2015/548",
+ "act_title": "S.I. No. 548/2015 - European Communities (Free Movement of Persons) Regulations 2015.",
+ "provision": "acts/statutory-instrument/2015/548#text",
+ "quoted_words": "shall shall",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/2015/si/548/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vw4b0ed",
+ "proof_ids": []
+}

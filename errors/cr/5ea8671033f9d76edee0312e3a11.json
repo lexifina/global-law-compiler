@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5ea8671033f9d76edee0312e3a11",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2024/44828",
+ "act_title": "Decreto Ejecutivo 44828",
+ "provision": "decretos-ejecutivos/2024/44828#art:59",
+ "quoted_words": "Copia del acta de la sesión de reorganización, firmada por el Presidente. Si la documentación se presenta impresa, las firmas deben ser manuscritas. Si los documentos se presentan en forma digital, se verificará el certificado de firma digital, en formato formato de documento portátil.",
+ "reason": "'formato formato': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103806&param2=144838&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00d4p4c22",
+ "proof_ids": []
+}

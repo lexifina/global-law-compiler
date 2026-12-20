@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5da88c150d0a6dd4cea19b8933f",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/economie/2001/3107",
+ "act_title": "Ordinul nr. 3.107/2001 privind aprobarea Listei de tarife pentru lucrările efectuate de Biroul Român de Metrologie Legală - LT-2001",
+ "provision": "ordin/economie/2001/3107#ann:1/text",
+ "quoted_words": "1.03.36 Telemetru cu cu intervalul de măsurare mai mic sau egal cu 10 m E 1.430.000 3.107.000",
+ "reason": "'cu cu': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/30672",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020a04na0",
+ "proof_ids": []
+}

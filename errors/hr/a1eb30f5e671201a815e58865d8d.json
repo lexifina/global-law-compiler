@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a1eb30f5e671201a815e58865d8d",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/2007",
+ "act_title": "Pravilnik o dozvoljenim ulaganjima i dodatnim ograničenjima ulaganja dobrovoljnog mirovinskog fonda",
+ "provision": "pravilnik/2014/2007#art:16",
+ "quoted_words": "(8) Kada su kolateral iz iz članka 159. stavka 2. Zakona novčana sredstva, ista se mogu samo:",
+ "reason": "'iz iz': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2014/103/2007",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rsp0j52",
+ "proof_ids": []
+}

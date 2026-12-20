@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "46d76fbfbce5d4255440e9f7b284",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2023/4195",
+ "act_title": "DECRETO Nº 4.195, DE 14 DE JULHO DE 2023",
+ "provision": "acts/decreto/2023/4195#art:81",
+ "quoted_words": "II – 70 (sessenta) dias corridos para a autoridade competente julgar o auto de infração, contados da data da apresentação da defesa administrativa, ou, no caso dessa não ser apresentada, do primeiro dia útil subsequente à expiração do prazo para sua apresentação;",
+ "reason": "'70 (sessenta)': the words say 60, the figures 70",
+ "official_url": "https://dom.santaluzia.mg.gov.br/?mec-events=procuradoria-decreto-no-4-195-de-14-de-julho-de-2023",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008xg8tb0",
+ "proof_ids": []
+}

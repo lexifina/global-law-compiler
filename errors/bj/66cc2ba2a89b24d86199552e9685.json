@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "66cc2ba2a89b24d86199552e9685",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2014/2014-624-chargeant-monsieur-raphael-edou-ministre-de-l",
+ "act_title": "Décret n° 2014-624 du 9 octobre 2014 Chargeant Monsieur Raphaël EDOU, Ministre de l'Environnement Chargé de la Gestion des Changements Climatiques, du Reboisement et de la Protection des Ressources Naturelles et Forestières (MECGCCRPRNF) de I'intérim de Madame Dorothée A. KINDE GAZARD, Ministre de la Santé pour compter du samedi 6 septembre 2014 jusqu'à son retour",
+ "provision": "decrets/2014/2014-624-chargeant-monsieur-raphael-edou-ministre-de-l#pre",
+ "quoted_words": "nement, Chargé de la gestion des Changements Climatiques, du Reboisement et de la Protection des Ressources Naturelles et Forestières polr compter du samedi 08 septembre 2014 jusqu'à son retour.",
+ "reason": "'samedi 08 septembre 2014': 2014-09-08 is not a samedi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2014-624/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005s8ewa8",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_98cf5b30245bcb83",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

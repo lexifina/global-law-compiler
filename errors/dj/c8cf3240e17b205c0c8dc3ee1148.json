@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c8cf3240e17b205c0c8dc3ee1148",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/1999/99-0108-pre-decision-de-mettre-en-berne-le-drapeau-national",
+ "act_title": "Décret n° 99-0108/PRE portant décision de mettre en berne le drapeau national en raison du décès de sa Majesté Hassan II, Roi du Maroc.",
+ "provision": "decrets/1999/99-0108-pre-decision-de-mettre-en-berne-le-drapeau-national#art:1",
+ "quoted_words": "En raison du décès de Sa Majesté Hassan II, Roi du Maroc, et par solidarité avec le peuple marocain, le pavillon national de la République de Djibouti sera mis en berne du samedi 24 juillet au mercredi 26 juillet 1999.",
+ "reason": "'mercredi 26 juillet 1999': 1999-07-26 is not a mercredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n99-0108-pre-portant-decision-de-mettre-en-berne-le-drapeau-national-en-raison-du-deces-de-sa-majeste-hassan-ii-roi-du-maroc/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00faawzc0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_d5ac9f819b77dd7d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

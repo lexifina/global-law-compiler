@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ce586313c36a1fb2aea49cc3c756",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1974/15-25-sg-iam-autorisation-de-loterie-au-profit-de-la-croix-ro",
+ "act_title": "Arrêté n° 15-25/SG/IAM portant autorisation de loterie au profit de la croix Rouge de Djibouti.",
+ "provision": "arretes/1974/15-25-sg-iam-autorisation-de-loterie-au-profit-de-la-croix-ro#art:2",
+ "quoted_words": "— La date du tirage est fixée au samedi 17 mai 1974, Djibouti, place Rimbaud.",
+ "reason": "'samedi 17 mai 1974': 1974-05-17 is not a samedi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-15-25-sg-iam-portant-autorisation-de-loterie-au-profit-de-la-croix-rouge-de-djibouti/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8e4pc9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3f81b6f58f2a9be7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

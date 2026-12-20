@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e148ec9c018670df75f940fafbe1",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive (EU) 2018/1673 (money laundering by criminal law)",
+ "act_title": "For minimum thresholds: \"a minimum of more than six months\" (English, Spanish, Italian) versus \"cel puțin șase luni\" (Ro",
+ "provision": "Art. 2(1), minimum threshold",
+ "quoted_words": "EN: any offence punishable by deprivation of liberty or a detention order for a minimum of more than six months || RO: a cărei limită inferioară este de cel puțin șase luni",
+ "reason": "For minimum thresholds: \"a minimum of more than six months\" (English, Spanish, Italian) versus \"cel puțin șase luni\" (Romanian): offences with a six-month minimum.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L1673 | https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32018L1673",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, ro",
+ "provision_key": "",
+ "proof_ids": []
+}

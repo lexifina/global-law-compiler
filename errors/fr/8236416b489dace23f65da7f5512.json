@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8236416b489dace23f65da7f5512",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-05-10-618913",
+ "act_title": "Arrêté du 10 mai 1995 constatant la liste des denrées ne pouvant pas entrer dans la composition de l'indice des fermages",
+ "provision": "textes/arrete/1995/arrete-1995-05-10-618913#art:1",
+ "quoted_words": "Céréales, oléagineux et protéagineux tels que figurant à l'annexe I du règlement (CEE) n° 1765/92 du Conseil ;",
+ "reason": "cites règlement (CEE) n° 1765/92, which is repealed since 2000-06-30 (replaced by CELEX 31999R1251)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf4s3f3",
+ "proof_ids": []
+}

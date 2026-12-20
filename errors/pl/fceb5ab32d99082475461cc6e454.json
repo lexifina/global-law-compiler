@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fceb5ab32d99082475461cc6e454",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2021/1518",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 sierpnia 2021 r. w sprawie obowiązku poddania drewnianego materiału opakowaniowego granicznej kontroli fitosanitarnej",
+ "provision": "rozporzadzenie/2021/1518#par:1",
+ "quoted_words": "1. Drewniany materiał opakowaniowy w rozumieniu art. 2 pkt 1 rozporządzenia wykonawczego Komisji (UE) 2021/127 z dnia 3 lutego 2021 r. ustanawiającego wymogi dotyczące wprowadzania na terytorium Unii drewnianych materiałów opakowaniowych do transportu niektórych towarów pochodzących z niektórych pań",
+ "reason": "cites rozporządzenia wykonawczego Komisji (UE) 2021/127, which is expired since 2023-12-31",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2021/1518",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xm56099",
+ "proof_ids": []
+}

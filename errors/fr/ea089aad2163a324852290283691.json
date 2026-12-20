@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea089aad2163a324852290283691",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624259",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des rétroviseurs des véhicules à moteur à deux ou trois roues et des quadricycles à moteur ainsi qu'à la réception communautaire (CE) de ces véhicules en ce qui concerne le montage des rétroviseurs",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624259#art:2",
+ "quoted_words": "ycles à moteur est accordée par le ministre chargé des transports aux rétroviseurs conformes aux dispositions des annexes I et II du chapitre 4 de la directive 97/24/CE susvisée.",
+ "reason": "cites directive 97/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knfkt02",
+ "proof_ids": []
+}

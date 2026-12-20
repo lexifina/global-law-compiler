@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a8136a2947bcb2514d74a56f58c35520",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2023/F2023L01530",
+ "act_title": "Vehicle Standard (Australian Design Rule 110/00 – Hydrogen-Fuelled Vehicles Safety Related Performance) 2023",
+ "provision": "acts/instrument/2023/F2023L01530#ann:2",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2023L01530',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=1,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035yd3c2",
+ "proof_ids": []
+}

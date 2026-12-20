@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e93a276fa10ab7a753c52e7352f50919",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/1.850",
+ "act_title": "DECRETO 1.850/2019",
+ "provision": "acts/decreto/2019/1.850#art:3",
+ "quoted_words": "as as",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/45c5f32f-e772-4f06-a15e-02dbe6b6c842/resource/269b5885-5d28-49ab-a583-edfcc3a3d17e/download/cigadados_publicacoes_2019_11_21.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008xdc932",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1a778de1cee1930e69137c9e58b53122",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/64249_PLU_20250621",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Guéthary",
+ "provision": "acts/reglement/2025/64249_PLU_20250621#chap:1~4",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_64249/41c359685f57abe3cd1d33846e3f0022/64249_reglement_20250621.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v9kpe4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e233153746febc9008c6402d7ec",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-6-3-entschadigungsreglement",
+ "act_title": "Reglement über die Entschädigungen der Behörden, Kommissionen und Funktionäre",
+ "provision": "1-6-3-entschadigungsreglement#art:8",
+ "quoted_words": "1 Die pauschale jährliche Besoldung des Gemeinderates wird durch die Gemeindeversammlung festgelegt (Gemeindegesetz Art. 20 lit. e.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://ehrendingen.tlex.ch/app/de/texts_of_law/1.6-3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00azzgw7a",
+ "proof_ids": []
+}

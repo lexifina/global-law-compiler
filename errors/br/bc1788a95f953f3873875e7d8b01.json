@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc1788a95f953f3873875e7d8b01",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1866/decreto-3745-de-1866",
+ "act_title": "Decreto nº 3.745, de 28/11/1866",
+ "provision": "decreto/1866/decreto-3745-de-1866#text",
+ "quoted_words": "A Companhia de navegação por vapor - Bahiana - obriga-se a estabelecer a navegação por vapor na parte do rio S. Francisco, inferior á cachoeira de de Paulo Affonso, comprehendida entre o porto da Cidade do Penedo e o de Piranhas com escala pelos portos seguintes: Villa de Propriá, Traipú, Curral de",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009skqa21",
+ "proof_ids": []
+}

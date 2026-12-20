@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5616abe376eb95b10114794a91c8",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "zakon/2009/1783",
+ "act_title": "Zakon o potrošačkom kreditiranju",
+ "provision": "zakon/2009/1783#art:16",
+ "quoted_words": "(3) Naknada iz stavka 2. ovoga članka ne plaća se:",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2009/75/1783",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rqjeaa2",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_741aa94fbbefa02a",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

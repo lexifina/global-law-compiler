@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fb06f07fa7b92e3102291a267243",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "zakon/2026/389700",
+ "act_title": "Zakon o prekograničnoj razmjeni električne energije i prirodnog gasa*",
+ "provision": "zakon/2026/389700#art:34",
+ "quoted_words": "(23) Na zahtjev operatora prenosnog sistema u regionu za proračun kapaciteta, Agencija, nakon konsultacija sa drugim relevantnim regulatornim organima, može odobriti derogaciju obaveze iz stava 22 ovog člana na osnovu predvidljivih razloga, ako je to potrebno radi održavanja operativne sigurnosti.",
+ "reason": "two subdivisions of one list are designated (23)",
+ "official_url": "https://www.sluzbenilist.me/propisi/389700",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jrj7843",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_20de1f3fdd4fb6b1",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

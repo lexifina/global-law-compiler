@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d4dcca3ee4611959eafbf1fe51b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eginso",
+ "act_title": "Einführungsgesetz zur Insolvenzordnung",
+ "provision": "bund/gesetze/eginso#art:102-10",
+ "quoted_words": "Wird auf Antrag des Verwalters des Hauptinsolvenzverfahrens nach Artikel 33 der Verordnung (EG) Nr. 1346/ 2000 in einem inländischen Sekundärinsolvenzverfahren die Verwertung eines Gegenstandes ausgesetzt, an dem ein Absonderungsrecht besteht, so sind dem Gläubiger laufend die geschuldeten Zinsen au",
+ "reason": "cites Verordnung (EG) Nr. 1346/ 2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0nnj80",
+ "proof_ids": []
+}

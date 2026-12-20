@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8419345a1eae64d8027b5c891529",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:l532-9",
+ "quoted_words": "trisation ad hoc, dont le seul objet est de réaliser une ou plusieurs opérations de titrisation répondant aux critères du point 2 de l'article 1er du règlement (CE) n° 24/2009 de la Banque centrale européenne du 19 décembre 2008 relatif aux statistiques sur les actifs et les passifs des sociétés-écr",
+ "reason": "cites règlement (CE) n° 24/2009, which is repealed since 2014-12-31 (replaced by CELEX 32013R1075)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7jzfdb",
+ "proof_ids": []
+}

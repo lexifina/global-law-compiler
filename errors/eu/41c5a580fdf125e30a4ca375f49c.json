@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41c5a580fdf125e30a4ca375f49c",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/31999D0478.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/31999D0478.md#text",
+ "quoted_words": "The positions of the concerned interests shall appear in a report forwarded forwarded to the Commission.",
+ "reason": "'forwarded forwarded': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31999D0478",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

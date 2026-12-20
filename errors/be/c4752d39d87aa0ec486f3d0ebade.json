@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4752d39d87aa0ec486f3d0ebade",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:192",
+ "quoted_words": "Si les provocations n'ont été suivies d'aucun effet, leurs auteurs seront punis d'un emprisonnement d'un mois à six mois et d'une amende de 50 à 500 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnba2",
+ "proof_ids": []
+}

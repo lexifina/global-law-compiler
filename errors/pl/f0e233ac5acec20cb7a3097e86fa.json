@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0e233ac5acec20cb7a3097e86fa",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:48",
+ "quoted_words": "- 31) sprzedaż, wbrew art. 11 ust. 4 rozporządzenia (UE) nr 517/2014, fluorowanego gazu cieplarnianego, bez upewnienia się zgodnie z wymogiem określonym w art. 13a ust. 1, że kupujący posiada certyfikat dla personelu odpowiedni do wykonywanych czynności związanych z fluorowanymi gazami cieplarnianym",
+ "reason": "cites rozporządzenia (UE) nr 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrje7b",
+ "proof_ids": []
+}

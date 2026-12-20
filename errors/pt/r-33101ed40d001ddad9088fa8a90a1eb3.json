@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:33101ed40d001ddad9088fa8a90a1eb3",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/2013/8",
+ "act_title": "Decreto n.º 8/2013",
+ "provision": "legislacao/decreto/2013/8#art:13",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/8-2013-260883",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z7re152",
+ "proof_ids": []
+}

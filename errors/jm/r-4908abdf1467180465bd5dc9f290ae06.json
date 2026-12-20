@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4908abdf1467180465bd5dc9f290ae06",
+ "country": "jm",
+ "kind": "Repeated word",
+ "act": "acts/pharmacy-act",
+ "act_title": "THE PHARMACYACT",
+ "provision": "acts/pharmacy-act#sec:6",
+ "quoted_words": "the\nthe",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:01cwrgd40",
+ "proof_ids": []
+}

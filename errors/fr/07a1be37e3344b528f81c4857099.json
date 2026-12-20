@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07a1be37e3344b528f81c4857099",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1998/decret-98-196",
+ "act_title": "Décret n°98-196 du 20 mars 1998 instituant une prime au maintien des systèmes d'élevage extensifs",
+ "provision": "textes/decret/1998/decret-98-196#art:3",
+ "quoted_words": "herbe, les prairies temporaires et artificielles ainsi que les autres cultures fourragères ne bénéficiant pas d'un paiement compensatoire au titre du règlement (CEE) n° 1765/92 du Conseil du 30 juin 1992 susvisé. Les superficies appartenant à des entités gestionnaires collectives mais mises à la dis",
+ "reason": "cites règlement (CEE) n° 1765/92, which is repealed since 2000-06-30 (replaced by CELEX 31999R1251)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nc9sx75",
+ "proof_ids": []
+}

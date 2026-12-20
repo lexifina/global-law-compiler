@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6bf2c832e5ba893c334a11cf51c0",
+ "country": "es",
+ "kind": "List numbering",
+ "act": "estatal/real-decreto/2003/BOE-A-2003-15968",
+ "act_title": "Real Decreto 1001/2003, de 25 de julio, por el que se aprueban los Estatutos Generales de los Colegios Oficiales de Ingenieros Técnicos de Minas y de Facultativos y Peritos de Minas, y de su Consejo General.",
+ "provision": "estatal/real-decreto/2003/BOE-A-2003-15968#art:1-11",
+ "quoted_words": "c) Ejercer las funciones disciplinarias con respecto a los miembros del Consejo General y de las Juntas de Gobierno de los colegios en el supuesto de que no esté constituido el correspondiente consejo autonómico.",
+ "reason": "two subdivisions of one list are designated (c)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-15968",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq79bba",
+ "proof_ids": []
+}

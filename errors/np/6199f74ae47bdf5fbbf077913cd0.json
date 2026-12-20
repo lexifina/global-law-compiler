@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6199f74ae47bdf5fbbf077913cd0",
+ "country": "np",
+ "kind": "Punctuation",
+ "act": "ship-registration-act/2027/1971",
+ "act_title": "Ship Registration Act, 2027 (1971)",
+ "provision": "ship-registration-act/2027/1971#sec:10",
+ "quoted_words": "(g) Principal dimensions (full length to be set by taking measurement of stain to eastern post in the main deck, breadth of Sattari , height from the shelf to the main deck,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.lawcommission.gov.np/en/wp-content/uploads/2018/10/ship-registration-act-2027-1971.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ne",
+ "provision_key": "p:01p61534b",
+ "proof_ids": []
+}

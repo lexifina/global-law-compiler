@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "caa4e0d953bb5dff5b4c9f7ddad8",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2005/2005-363-chargeant-monsieur-le-professeur-osseni-kemoko",
+ "act_title": "Décret n° 2005-363 du 17 juin 2005 Chargeant Monsieur le professeur Osséni Kémoko BAGNAN, Ministre de I'Enseignement Supérieur et de la Recherche Scientifique, de l'intérim de Madame Massiyarou LATOUNDJI épouse LAURIANO, Ministre de l'Industrie, du Commerce et de la promotion de l'Emploi pour compter du vendredi 18 juin 2005",
+ "provision": "decrets/2005/2005-363-chargeant-monsieur-le-professeur-osseni-kemoko#pre",
+ "quoted_words": "e, de l:intérim de Madame Massiyarou LATOLINDJI epouse tAUfiIANO, Ministre de l'Industrie, du Commerce et de la promotion de l,Emploi poui compter du vendredi 18 juin 2005.\na LE PRESIDENT DE LA REPUBLIQUE, CHEF DE L'ETAT, CHEFDU GOUVERNEMENT.\nDECRETE Le Président de la République, Chef de I'Etat, Ch",
+ "reason": "'vendredi 18 juin 2005': 2005-06-18 is not a vendredi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2005-363/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005rn9yb9",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_7d4ea65c81880326",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

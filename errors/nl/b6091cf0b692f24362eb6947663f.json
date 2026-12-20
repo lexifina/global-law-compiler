@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b6091cf0b692f24362eb6947663f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR609119",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Groningen houdende regels omtrent SNL Subsidieregeling natuur- en landschapsbeheer Groningen",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR609119#sec:7.8",
+ "quoted_words": "er als bedoeld in artikel 5.1.1.1, eerste lid, onderdeel b, intrekken met ingang van het moment waarop zich de situatie als bedoeld in artikel 46 van Verordening (EG) nr. 1974/2006 voordoet en de subsidie naar evenredigheid ambtshalve vaststellen als de subsidieontvanger een wijziging ingevolge het",
+ "reason": "cites Verordening (EG) nr. 1974/2006, which is repealed since 2013-12-31 (replaced by CELEX 32014R0807)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR609119/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8p6541",
+ "proof_ids": []
+}

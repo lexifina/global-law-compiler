@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:05ef5ad18bf0c1eee9836031dc2f0301",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2022/1.818",
+ "act_title": "LEI N.º 1.818 DE 12 DE DEZEMBRO DE 2022",
+ "provision": "acts/lei/2022/1.818#art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2c11a1b0-4c9e-45a9-bb4c-8adb98a800ee/resource/ef70856b-c818-42c0-b4bd-9d5002916f0b/download/cigadados_publicacoes_2022_12_13.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007cqwm12",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:462c3b33273406e25e4b945b20b861e8",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2022/342-2022-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 342/2022 - ARTÍCULO 1°.- SANCIONAR A INGECO S.A. EN LOS TÉRMINOS DEL ARTÍCULO 71 DE LA LEY N° 24.076 Y SU REGLAMENTACIÓN CON UNA MULTA DE PESOS CIEN MIL ($ 100.000) POR SU RESPONSABILIDAD INCIDENTE ACAECIDO EL 02 DE SEPTIEMBRE DE 2017 EN LA INTERSECCIÓN DE CALLES AV. JUAN B. JUSTO Y PJE. GRANADEROS DE LA LOCAL",
+ "provision": "acts/resolucion/2022/342-2022-t9-r9#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=342&Ano=2022&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dbyk73",
+ "proof_ids": []
+}

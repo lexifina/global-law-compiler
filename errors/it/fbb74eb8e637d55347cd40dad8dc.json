@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fbb74eb8e637d55347cd40dad8dc",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2000/12",
+ "act_title": "Interventi a favore dei trentini emigrati all'estero e dei loro discendenti.",
+ "provision": "acts/legge-provinciale/2000/12#art:14",
+ "quoted_words": "rio in applicazione dell'art. 55 della legge provinciale 6 giugno 1983, n. 16 Disciplina degli interventi provinciali in materia di edilizia abitativa).\n5. Le deliberazioni di cui al comma 2 sono pubblicate nel Bollettino ufficiale della Regione.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/05/26/000R0793/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0g5na9",
+ "proof_ids": []
+}

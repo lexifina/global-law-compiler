@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:889831bc6634d173862e62014adb7e89",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/07311_PLU_20251218",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sceautres",
+ "provision": "acts/reglement/2025/07311_PLU_20251218#doc:2/art:12",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07311/e94eed363851fc091737dec416d34e19/07311_reglement_20251218.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2n9y5a",
+ "proof_ids": []
+}

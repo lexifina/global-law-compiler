@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:690303cbaf92c257b82c2c6ab9e3b6ce",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/san-ramon/2014/reforma-reglamento-general-para-licencias-municipales-en-tel",
+ "act_title": "Reglamento municipal (2014-03-11)",
+ "provision": "municipal/san-ramon/2014/reforma-reglamento-general-para-licencias-municipales-en-tel#art:1",
+ "quoted_words": "lunes 14 de enero del 2014",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=77306&param2=96824&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dh0043a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_49f4a29473821c67",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

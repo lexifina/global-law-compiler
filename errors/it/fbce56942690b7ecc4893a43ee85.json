@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fbce56942690b7ecc4893a43ee85",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/legge/1994/59",
+ "act_title": "Ordinamento della professione di tecnologo alimentare.",
+ "provision": "normativa/legge/1994/59#art:48",
+ "quoted_words": "te nel domicilio eletto o, in mancanza, presso il domicilio risultante dall'albo, ed al procuratore della Repubblica presso il tribunale del capoluogo) di regione ove ha sede l'ordine di appartenenza dell'interessato.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cbt1w0b",
+ "proof_ids": []
+}

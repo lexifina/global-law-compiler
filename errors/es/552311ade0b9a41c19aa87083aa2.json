@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "552311ade0b9a41c19aa87083aa2",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1986/BOE-A-1986-31769",
+ "act_title": "Real Decreto 2466/1986, de 28 de noviembre, por el que se establece el procedimiento para determinar las cantidades de referencia previstas en el Reglamento 804/1968, por el que se establece la organización común de mercados en el sector de la leche y productos lácteos.",
+ "provision": "estatal/real-decreto/1986/BOE-A-1986-31769#art:1",
+ "quoted_words": "El Ministerio de Agricultura, Pesca y Alimentación asignará a cada ganadero productor la cantidad de referencia prevista en el artículo 5 quater del Reglamento (CEE) 804/1968, a partir de los datos contenidos en las declaraciones que se regulan en la presente disposición.",
+ "reason": "cites Reglamento (CEE) 804/1968, which is repealed since 1999-12-31 (replaced by CELEX 31971R1411, 31994R2807, 31999R1255)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-31769",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hncmc2a",
+ "proof_ids": []
+}

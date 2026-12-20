@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:05211c1138ba9af1e9a806532653eeb1",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "acts/perda/2012/2",
+ "act_title": "Peraturan Daerah Kabupaten Grobogan Nomor 2 Tahun 2012",
+ "provision": "acts/perda/2012/2#art:10",
+ "quoted_words": "di di",
+ "reason": "same token",
+ "official_url": "https://jdih.grobogan.go.id/ILDIS_31/common/dokumen/perdanomor2tahun2012tentangretribusijasaumum.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00tbhbbdb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b415305dfd594fd6a6a0642aefd",
+ "country": "bh",
+ "kind": "Punctuation",
+ "act": "القوانين/2006/22",
+ "act_title": "العنوان: \"قانون رقم (22) لسنة 2006 بشأن حماية حقوق المؤلف والحقوق المجاورة\"",
+ "provision": "القوانين/2006/22#art:46",
+ "quoted_words": "عمليات من الفئة الرابعة: أي ربط أو إحالة لمستخدمين من قبل مزود الخدمة لمكان على شبكة معلومات توجد به مادة متعدي عليها أو نشاط التعدي باستخدام أي من أدوات تحديد مكان المعلومات مثل وصلة (hyperlink) أو دليل ( Directory ) أو خدمة تحديد معلومات مثل محرك بحث search engine).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:005kgbr59",
+ "proof_ids": []
+}

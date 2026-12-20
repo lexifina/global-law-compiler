@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eb0c6667014aa3f0979bfc235d568c27",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2024/697-2024-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 697/2024 - RESUELVE: 1°: SANCIONAR A COOPERATIVA FEL LTDA. CON UNA MULTA DE PESOS SETENTA MIL ($ 70.000.-) POR EL INCUMPLIMIENTO LO DISPUESTO EN LA RESOLUCIÓN N° RESOL-2022-210-APNDIRECTORIO#ENARGAS; EN LA NOTA N° NO-2022-55431436-APN-DIRECTORIO#ENARGAS PUNTO A); EN LA NOTA N° NO-2022-108214211-APN-DIRECTORIO#",
+ "provision": "acts/resolucion/2024/697-2024-t9-r9#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=697&Ano=2024&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002deknd9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0bc24f5cb2985a62bae644744495",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2001/44",
+ "act_title": "Ustawa z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.",
+ "provision": "ustawa/2001/44#art:40",
+ "quoted_words": "- a) nie prowadzi lub nie przechowuje dokumentacji albo prowadzi lub przechowuje ją niezgodnie z przepisami art. 12 ust. 1 rozporządzenia Komisji (WE) nr 543/2008 z dnia 16 czerwca 2008 r. wprowadzającego szczegółowe przepisy wykonawcze do rozporządzenia Rady (WE) nr 1234/2007 w sprawie niektórych",
+ "reason": "cites rozporządzenia Komisji (WE) nr 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2001/44",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk8f9c3",
+ "proof_ids": []
+}

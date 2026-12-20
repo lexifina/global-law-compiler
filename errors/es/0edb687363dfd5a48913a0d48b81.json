@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0edb687363dfd5a48913a0d48b81",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1999-001",
+ "act_title": "Ley 1/1999, de 29 de enero, de residuos de Canarias.",
+ "provision": "ley-1999-001#art:41",
+ "quoted_words": "Por infracciones leves, hasta 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2016-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-4414",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4z49fd",
+ "proof_ids": []
+}

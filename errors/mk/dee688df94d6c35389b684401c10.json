@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dee688df94d6c35389b684401c10",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2013/sv164-30026",
+ "act_title": "Закон за изменување и дополнување на Законот за земјоделското земјиште",
+ "provision": "zakon/2013/sv164-30026#art:13",
+ "quoted_words": "авната управа, единиците на локалната самоуправа и јавните претпријатија основани од општините, јавните претрпијатија, агенциите и фондовите основани од од Република Македонија, како и на нивните правни следбеници, правните и физичките лица кои имаат со Министерството склучен договор за закуп, однос",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=30026",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1pq278",
+ "proof_ids": []
+}

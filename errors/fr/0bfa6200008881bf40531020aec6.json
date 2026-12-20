@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0bfa6200008881bf40531020aec6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r665-23",
+ "quoted_words": "des produits de l'agriculture et de la mer (FranceAgriMer) peut déléguer à des organismes de contrôle, dans les conditions prévues par l'article 5 du règlement (CE) n° 882/2004 et par le point 2 de l'article 63 du règlement (CE) n° 607/2009, des tâches spécifiques de la procédure de certification.",
+ "reason": "cites règlement (CE) n° 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7hg2f8",
+ "proof_ids": []
+}

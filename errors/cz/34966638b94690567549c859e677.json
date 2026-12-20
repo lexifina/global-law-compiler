@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "34966638b94690567549c859e677",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2021/269",
+ "act_title": "Zákon o občanských průkazech",
+ "provision": "sb/2021/269#par:73",
+ "quoted_words": "<sup>1</sup>) Nařízení Evropského parlamentu a Rady (EU) 2019/1157 ze dne 20. června 2019 o posílení zabezpečení průkazů totožnosti občanů Unie a povolení k pobytu vydávaných občanům Unie a jejich rodinným příslušníkům, kteří vykonávají své právo volného pohybu.",
+ "reason": "cites Nařízení Evropského parlamentu a Rady (EU) 2019/1157, which is expired since 2025-07-09",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2021/269",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dz0kzd0",
+ "proof_ids": []
+}

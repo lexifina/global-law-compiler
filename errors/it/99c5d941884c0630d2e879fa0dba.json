@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "99c5d941884c0630d2e879fa0dba",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1995/42",
+ "act_title": "Norme per l'eliminazione delle barriere architettoniche e per favorire la vita di relazione delle persone disabili",
+ "provision": "acts/legge-regionale/1995/42#art:3",
+ "quoted_words": "ociale territoriale, e coloro i quali li abbiano in carico ai sensi dell'art. 12 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 (Approvazione del testo unico delle imposte sui redditi, nonche' i condomini ove risiedono le suddette categorie di beneficiari.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1996/04/13/095R1322/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhqv1ce",
+ "proof_ids": []
+}

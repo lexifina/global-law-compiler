@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "aba70201108e53aa3aa64f086254",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/08/arrete-2013-08-12-904821",
+ "act_title": "Arrêté du 12 août 2013 autorisant au titre de l'année 2014 l'ouverture de concours externe et interne pour le recrutement d'ingénieurs du ministère de l'économie et des finances",
+ "provision": "2013/08/arrete-2013-08-12-904821#text",
+ "quoted_words": "L'épreuve écrite d'admissibilité des concours externe et interne aura lieu le mardi 22 janvier 2014.",
+ "reason": "'mardi 22 janvier 2014': 2014-01-22 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf0x4b7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_78aebb611d565bd6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

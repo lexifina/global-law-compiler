@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9380159ebf8b1c95efe1d6a97083",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr-1986-063",
+ "act_title": "Legge regionale 17 novembre 1986, n. 63 - Adeguamento degli interventi a sostegno delle istituzioni universitarie operanti nell'Isola e della Deputazione di storia patria per la Sardegna",
+ "provision": "lr-1986-063#art:2",
+ "quoted_words": "(1.1.1.5.8.2.06.04) (05.04) - Contributo annuo all'Università di Cagliari per il potenziamento delle attività e miglioramento delle attrezzature della Facoltà di scienze politiche (L.R. 4 febbraio 1965, n. 2 e articolo 1 della presente legge lire 120.000.000",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://leggiregionali.regione.sardegna.it/1986-11-17/63",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01br7tb07",
+ "proof_ids": []
+}

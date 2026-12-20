@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:7275c13aa3c724c8f98872053f296e6e",
+ "country": "nl",
+ "kind": "Numbers and dates",
+ "act": "zbo/2024/42684",
+ "act_title": "Deelreglement Filmactiviteiten van de Stichting Nederlands Fonds voor de film",
+ "provision": "zbo/2024/42684#art:13",
+ "quoted_words": "maandag 31 januari 2024",
+ "reason": "weekday",
+ "official_url": "https://wetten.overheid.nl/BWBR0050634",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ny49p64",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_944e36098318af91",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

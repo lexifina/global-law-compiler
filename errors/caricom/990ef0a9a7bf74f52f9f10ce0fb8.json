@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "990ef0a9a7bf74f52f9f10ce0fb8",
+ "country": "caricom",
+ "kind": "Numbers and dates",
+ "act": "ccj-2019-3-oj",
+ "act_title": "",
+ "provision": "ccj-2019-3-oj#text",
+ "quoted_words": "of the morning of Friday 15 December 2018, while a flight back to Grenada was",
+ "reason": "'Friday 15 December 2018': 2018-12-15 is not a Friday",
+ "official_url": "http://www.ccj.org/wp-content/uploads/2021/02/2019-CCJ-03-OJ.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:00aqceqf4",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_0842c70f0e91fd58",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

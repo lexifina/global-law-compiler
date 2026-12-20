@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33a6cb0314cf1eb2c41107c8ae3a",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2012/37286",
+ "act_title": "Decreto Ejecutivo 37286",
+ "provision": "decretos-ejecutivos/2012/37286#art:1",
+ "quoted_words": "eglamento a la Ley No. 2343 de 4 de mayo de 1959 “Ley Orgánica del Colegio de Enfermeras de Costa Rica”, al amparo de las disposiciones contenidas en el el artículo 140 inciso 3) de la Constitución Política.\nPOR TANTO,\nDECRETAN:\nEl siguiente:\nREGLAMENTO A LA LEY ORGÁNICA DEL COLEGIO\nDE ENFERMERAS DE",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=73297&param2=89904&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:029e09ha9",
+ "proof_ids": []
+}

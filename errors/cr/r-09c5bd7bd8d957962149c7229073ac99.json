@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:09c5bd7bd8d957962149c7229073ac99",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/palmares/2021/adhesion-de-la-municipalidad-de-palmares-al-manual-de-valore",
+ "act_title": "Acuerdo municipal (2021-04-16)",
+ "provision": "municipal/palmares/2021/adhesion-de-la-municipalidad-de-palmares-al-manual-de-valore#art:1",
+ "quoted_words": "jueves 30 de junio de 2020",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=94069&param2=125101&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dn4358f",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_f150ed3a66402782",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8777bd07d592920ef83b2de6453a",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1991/1991-01-07-n1",
+ "act_title": "Règlement ministériel du 7 janvier 1991 fixant les critères d'attribution des autorisations aux transporteurs luxembourgeois pour l'admission aux transports nationaux de marchandises par route dans un autre Etat membre des Communautés Européennes.",
+ "provision": "acts/rmin/1991/1991-01-07-n1#art:2",
+ "quoted_words": "3)articles 10 et 15 du règlement (CEE) no 3820/85 du Conseil des Communautés Européennes, du 20 décembre 1985, relatif à l'harmonisation de certaines dispositions en matière sociale dans le domaine des transports par route,",
+ "reason": "cites règlement (CEE) no 3820/85, which is repealed since 2007-04-10 (replaced by CELEX 32006R0561)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1991/01/07/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzd4z14",
+ "proof_ids": []
+}

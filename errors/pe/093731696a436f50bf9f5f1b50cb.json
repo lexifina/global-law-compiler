@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "093731696a436f50bf9f5f1b50cb",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1961/13713-modificandose-del-estatuto-electoral-vigente-los-articulos-que-se",
+ "act_title": "Ley N° 13713, Modificándose, del Estatuto Electoral vigente, los artículos que se indican",
+ "provision": "leyes/1961/13713-modificandose-del-estatuto-electoral-vigente-los-articulos-que-se#art:268",
+ "quoted_words": "Es requisito esencial para la admisión del resurso de haber depositado la suma de S'. 500.00 cuando se trae de la elección de Concejos Provinciales y de de S/. 500.00 cuando se trate de la Distritales. En caso de declararse infundado el recurso, el importe del depósito pasará a incrementar las rem t",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/13713.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxd410c",
+ "proof_ids": []
+}

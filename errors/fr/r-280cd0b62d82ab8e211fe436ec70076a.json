@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:280cd0b62d82ab8e211fe436ec70076a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/51429_PLU_20260625",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pévy",
+ "provision": "acts/reglement/2026/51429_PLU_20260625#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_51429/608c6fbc05cc952797a7d16b51f91abe/51429_reglement_20260625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0jg024",
+ "proof_ids": []
+}

@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "0ea11132656d11797b38962a4623",
+ "country": "tr",
+ "kind": "Contradictions",
+ "act": "tr/regulation/inonu-universitesi/2012/15766",
+ "act_title": "Art. 10(1) makes the board \"Müdür, müdür yardımcıları\" (two, per art. 8(2)) plus \"birer kişi\" from each of five named units, ",
+ "provision": "regulation/inonu-universitesi/2012/15766#art:10",
+ "quoted_words": "Yönetim kurulu\nMADDE 10 – (1) Yönetim Kurulu; Müdür, müdür yardımcıları, Üniversitenin İlahiyat Fakültesi İslam Mezhepleri Tarihi Anabilim Dalı, Tasavvuf Anabilim Dalı, Din Sosyolojisi Anabilim Dalı, Eğitim Fakültesi Türkçe Eğitimi Bölümü ve Fen-Edebiyat Fakültesi Eski Türk Edebiyatı Anabilim Dalı öğretim üyeleri/elemanları arasından Müdürün önerisiyle Rektör tarafından görevlendirilen birer kişi olmak üzere toplam yedi kişiden oluşur.\n(2) Yönetim Kurulu üyeleri üç yıllığına görevlendirilir. Yönetim Kurulu üyeliği sona eren kişi tekrar görevlendirilebilir.\n(3) Yönetim Kurulunun başkanı Müdürdür. Rektör kurulun doğal üyesidir ve gerektiğinde Yönetim Kuruluna başkanlık eder.",
+ "reason": "Art. 10(1) makes the board \"Müdür, müdür yardımcıları\" (two, per art. 8(2)) plus \"birer kişi\" from each of five named units, which is 8 people, yet it says \"toplam yedi kişiden oluşur\". Reading \"birer kişi\" per faculty gives 6, not 7. The rector is separately a natural member under para. (3), and nothing requires the director or deputies to fill a unit seat. The stated total therefore conflicts with the enumerated composition.",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=8&MevzuatNo=15766&MevzuatTertip=5",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:023nhxfcf",
+ "proof_ids": [
+  "pf-a69352bf8699"
+ ]
+}

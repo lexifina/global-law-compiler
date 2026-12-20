@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "bdd7aec1191f66d17498b4a2a562",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2007/sd-0426-tt-motorcycle-show-order-2oo7",
+ "act_title": "TT MOTORCYCLE SHOW ORDER 2OO7",
+ "provision": "statutory-documents/2007/sd-0426-tt-motorcycle-show-order-2oo7#text",
+ "quoted_words": "\"the TT Motorcycle period\" means Monday 7 June 2007 from the hour of 10,00 a,m.. until theTT Motorcycle Show is officially notified as completed in accordance with Article 7 or until notlater than the hour of 9.00 p.m., whichever may Èe the earlier;",
+ "reason": "'Monday 7 June 2007': 2007-06-07 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5e2cdd3cc347a189",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc280a447f82c5642b5ef161f312",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2010/12/17/n9",
+ "act_title": "",
+ "provision": "loi/2010/12/17/n9#art:41",
+ "quoted_words": "- a) valeurs mobilières et instruments du marché monétaire cotés ou négociés sur un marché réglementé au sens de la directive 2004/39/CE du Parlement européen et du Conseil du 21 avril 2004 concernant les marchés d’instruments financiers;",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1xahe2",
+ "proof_ids": []
+}

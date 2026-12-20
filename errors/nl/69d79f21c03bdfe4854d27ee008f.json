@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69d79f21c03bdfe4854d27ee008f",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/1993/698",
+ "act_title": "Warenwetbesluit Invoer levensmiddelen uit derde landen",
+ "provision": "amvb/1993/698#art:1",
+ "quoted_words": "b. Richtlijn 92/118/EEG: Richtlijn 92/118/EEG van de Raad van de Europese Gemeenschappen van 17 december 1992 tot vaststelling van de veterinairrechtelijke en de gezondheidsvoorschriften voor het handelsverkeer en de invoer in de Gemeenschap van produkten waarvoor ten aanzien van deze voorschriften",
+ "reason": "cites Richtlijn 92/118/EEG, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0006310",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nreagc7",
+ "proof_ids": []
+}

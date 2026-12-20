@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e1f95fef5d5206616b9304895109",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/02/decision-2025-01-30-106479",
+ "act_title": "Décision du 30 janvier 2025 autorisant au titre de l'année 2025 l'ouverture d'un examen professionnel pour le recrutement d'ingénieurs stagiaires des travaux de la météorologie",
+ "provision": "2025/02/decision-2025-01-30-106479#text",
+ "quoted_words": "Le certificat médical doit être transmis par ces candidats au plus tard le lundi 18 avril 2025, conformément aux dispositions du décret n° 2020-523 du 4 mai 2020 relatif à la portabilité des équipements contribuant à l'adaptation du poste de travail et aux dérogations aux règles normales des concour",
+ "reason": "'lundi 18 avril 2025': 2025-04-18 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kbpx773",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b4b1c560bda4381f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

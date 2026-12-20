@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09829cbebd596dabf7c3c4aa87f6",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement/2007/1219-02",
+ "act_title": "Agreement between the European Community and the Republic of Montenegro on the readmission of persons residing without authorisation - Joint Declarations",
+ "provision": "agreement/2007/1219-02#art:7",
+ "quoted_words": "(a) the particulars of the person concerned (e.g. given names, surnames, date of birth, and - where possible - place of birth and last place of residence and, where appropriate, the particulars of minor unmarried children and/or spouses;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22007A1219(02",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hzj8s88",
+ "proof_ids": []
+}

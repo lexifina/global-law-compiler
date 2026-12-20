@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bdea05ea3ffca8163be5b68dc70d45cc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/34221_PLU_20201007",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Puéchabon",
+ "provision": "acts/reglement/2020/34221_PLU_20201007#doc:3/sec:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34221/53610337a36439e94d990508749bb1b7/34221_reglement_20201007.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k113g03",
+ "proof_ids": []
+}

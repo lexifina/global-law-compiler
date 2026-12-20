@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66303aa3c7490c095d6cad3f59b2",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2003/17",
+ "act_title": "Modifiche ed integrazioni alla legge regionale 9 settembre 1998, n. 31 (norme in materia di trasporto pubblico locale).",
+ "provision": "acts/legge-regionale/2003/17#art:4",
+ "quoted_words": "Sostituzione dell'Art. 10 della della legge regionale n. 31/1998",
+ "reason": "'della della': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/09/20/003R0644/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkvqv0f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ddb0e66050ec2e0d5d2346acaffb",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-04-14-947670",
+ "act_title": "Arrêté du 14 avril 1998 établissant la liste des substances actives dont l'incorporation est autorisée dans les produits phytopharmaceutiques",
+ "provision": "textes/arrete/1998/arrete-1998-04-14-947670#suite:22403162",
+ "quoted_words": "Si le triflusulfuron est classé dans la catégorie 3 des substances cancérogènes de la directive 67/548/CEE conformément au point 4.2.1 de l'annexe VI de ladite directive, les Etats membres concernés exigent la présentation d'informations complémentaires sur l'importance des métabolites IN-M7222, IN-",
+ "reason": "cites directive 67/548/CEE, which is repealed since 2015-05-31 (replaced by CELEX 32008R1272)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvvt063",
+ "proof_ids": []
+}

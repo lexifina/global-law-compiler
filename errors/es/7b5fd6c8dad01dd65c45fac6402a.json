@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7b5fd6c8dad01dd65c45fac6402a",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "Orden APA/731/2026, de 7 de julio (BOE-A-2026-15552), scientific fishing allocations",
+ "act_title": "Spain tells fisheries officials to use a third paragraph that is not there",
+ "provision": "Article 4(1), referring to Article 3",
+ "quoted_words": "Una vez recibidas las solicitudes de acceso a la captura o esfuerzo científico presentadas de conformidad con lo dispuesto en el artículo 3.3 de la presente orden, se evaluarán por la Dirección General de Pesca Sostenible",
+ "reason": "The printed reference has no numbered destination. An unnumbered continuation is not a numbered 3. There is no need to guess which filing rule was meant.",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-15552",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "es",
+ "provision_key": "",
+ "proof_ids": []
+}

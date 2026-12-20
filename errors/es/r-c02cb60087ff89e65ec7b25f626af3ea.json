@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c02cb60087ff89e65ec7b25f626af3ea",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2014/BOE-A-2014-13612",
+ "act_title": "Ley 36/2014, de 26 de diciembre, de Presupuestos Generales del Estado para el año 2015.",
+ "provision": "estatal/ley/2014/BOE-A-2014-13612#art:103",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-13612",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hspwr2e",
+ "proof_ids": []
+}

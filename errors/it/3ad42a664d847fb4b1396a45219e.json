@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ad42a664d847fb4b1396a45219e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2015/21",
+ "act_title": "Legge di stabilita' provinciale 2016.",
+ "provision": "acts/legge-provinciale/2015/21#art:23",
+ "quoted_words": "Integrazioni della legge provinciale 23 luglio 2010, n. 16 (legge",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2016/07/16/16R00148/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0qmw9e",
+ "proof_ids": []
+}

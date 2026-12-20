@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "843c3f0059e7cbcae06b06b15833",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/tamil-nadu/gazette/2013/11/27",
+ "act_title": "",
+ "provision": "states/tamil-nadu/gazette/2013/11/27#tamilnadu-ordinary:46/part:iii/sec:1b",
+ "quoted_words": "No. 46] CHENNAI, WEDNESDAY, SEPTEMBER 27, 2013",
+ "reason": "'WEDNESDAY, SEPTEMBER 27, 2013': 2013-09-27 is not a WEDNESDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0151h9y29",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_8781e1d7d680cdd8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

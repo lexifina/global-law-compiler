@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:60b93a546b704ea131cece91443b3272",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/14690",
+ "act_title": "DECRETO Nº 14.690/23 DE 25 DE ABRIL DE 2023. - Altera o decreto 14.680/23 que declara",
+ "provision": "acts/decreto/2023/14690#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://doem.org.br/ba/portoseguro/arquivos/download/a4fecd072865b50aecb0eb56db832302/21fda9db8c287d2f9d4262907aa72ef3.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008mqbp07",
+ "proof_ids": []
+}

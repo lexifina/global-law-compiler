@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff7d1d80318f32925182437f0dda",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1997/decret-97-1329",
+ "act_title": "Décret n°97-1329 du 30 décembre 1997 portant création de la réserve naturelle de l'estuaire de la Seine",
+ "provision": "textes/decret/1997/decret-97-1329#art:1",
+ "quoted_words": "Elle assure la mise en oeuvre sur cet espace des directives susvisées 79/409/CEE et 92/43/CEE.",
+ "reason": "cites directives susvisées 79/409/CEE, which is repealed since 2010-02-14 (replaced by CELEX 32009L0147)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nh1adaa",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba32a89f1b287dd1f3152b8d6424",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-legislativos/1993/770-aprueban-el-nuevo-texto-de-la-ley-general-de",
+ "act_title": "Decreto Legislativo N° 770, Aprueban el nuevo texto de la Ley General de Instituciones Bancarias, Financieras y de Seguros (declarada no vigente por la Ley N° 29477)",
+ "provision": "decretos-legislativos/1993/770-aprueban-el-nuevo-texto-de-la-ley-general-de#art:50",
+ "quoted_words": ".- Recibida la solicitud y examinada la documentación que la respalda, la Superintendencia se cerciora de la solidez y seriedad de la institución peticionaria y, de de ser el caso, previa opinión del Banco Central, otorga un certificado de autorización de organización.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29477.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01prk6b04",
+ "proof_ids": []
+}

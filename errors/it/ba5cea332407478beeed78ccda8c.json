@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba5cea332407478beeed78ccda8c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1069",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese dell'alimentazione dolciaria.",
+ "provision": "normativa/dpr/1960/1069#ccnl-lavoratori-dell-alimentazione-dolciaria-parte:iii/art:32",
+ "quoted_words": "Se l'impiegato e' remunerato in tutto o in parte con provvigioni, premi di produzione, partecipazione agli utili, questi saranno commisurati sulla media dell'ultimo triennio o se l'impiegato non abbia compiuto tre anni di servizio, sulla media del periodo da lui passato in servizio).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgj04e3",
+ "proof_ids": []
+}

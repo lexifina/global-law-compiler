@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f1644724bcdbf3d989ddaa794475",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/2565",
+ "act_title": "DECRETO Nº 2565 2020",
+ "provision": "acts/decreto/2020/2565#art:3",
+ "quoted_words": "Art. 3º. Este Decreto entra em vigor na data de sua publicação, com prazo de vigência 14(sete) dias limitado ao período da situação de emergência de saúde pública cujo término será declarado por ato do Ministro de Estado da Saúde.",
+ "reason": "'14(sete)': the words say 7, the figures 14",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/8470d299-4fda-4b87-ad29-353462fee30f/resource/dbfe3992-c890-44f8-8651-ba2dac6270f6/download/cigadados_publicacoes_2020_09_11.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006gnw11f",
+ "proof_ids": []
+}

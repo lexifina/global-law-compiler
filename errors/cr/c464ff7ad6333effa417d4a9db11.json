@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c464ff7ad6333effa417d4a9db11",
+ "country": "cr",
+ "kind": "List numbering",
+ "act": "municipal/coto-brus/2026/reglamento-para-la-depuracion-de-la-base-de-datos-de-la-muni",
+ "act_title": "Reglamento municipal (2026-04-13)",
+ "provision": "municipal/coto-brus/2026/reglamento-para-la-depuracion-de-la-base-de-datos-de-la-muni#art:1",
+ "quoted_words": "2) Información obsoleta que no ha sido verificada, corregida o actualizada.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=108108&param2=152770&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00d6a5tf3",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_eb5715d283176d71",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

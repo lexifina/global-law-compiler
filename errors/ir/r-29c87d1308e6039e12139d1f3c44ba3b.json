@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:29c87d1308e6039e12139d1f3c44ba3b",
+ "country": "ir",
+ "kind": "Repeated word",
+ "act": "قوانین/1311/قانون-انحصار-تجارت-خارجی",
+ "act_title": "قانون انحصار تجارت (خارجي)",
+ "provision": "قوانین/1311/قانون-انحصار-تجارت-خارجی#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/endomorphosis/ipfs_iran_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fa",
+ "provision_key": "p:01ba993b9",
+ "proof_ids": []
+}

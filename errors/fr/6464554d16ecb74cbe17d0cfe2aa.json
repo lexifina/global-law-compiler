@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6464554d16ecb74cbe17d0cfe2aa",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-09-11-679804",
+ "act_title": "Arrêté du 11 septembre 2003 fixant les mesures de lutte contre la peste porcine africaine",
+ "provision": "textes/arrete/2003/arrete-2003-09-11-679804#art:35",
+ "quoted_words": "b) Les contrôles et examens susmentionnés n'aient pas mis en évidence la présence de la peste porcine africaine et aient attesté le respect des dispositions de la directive 92/102/CEE ;",
+ "reason": "cites directive 92/102/CEE, which is repealed since 2008-08-28 (replaced by CELEX 32008L0071)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc6et83",
+ "proof_ids": []
+}

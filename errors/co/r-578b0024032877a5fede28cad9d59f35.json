@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:578b0024032877a5fede28cad9d59f35",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/1992/10",
+ "act_title": "Por el cual se prorroga el plazo a que se refiere el artículo 53 del acuerdo 14 de mayo de 1.991.",
+ "provision": "acts/acuerdo/1992/10#art:2o",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://normagrama.cali.gov.co/compilacion/docs/a_concali_0010_1992.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00cwga272",
+ "proof_ids": []
+}

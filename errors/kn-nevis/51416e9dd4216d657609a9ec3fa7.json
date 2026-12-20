@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51416e9dd4216d657609a9ec3fa7",
+ "country": "kn-nevis",
+ "kind": "Wrong references",
+ "act": "Nevis International Banking Ordinance, 1 of 2014, Ch. 7.05 (N)",
+ "act_title": "The reserve fund has no meaning at the printed address",
+ "provision": "2 to 11; compare 12",
+ "quoted_words": "“Capital reserve fund” shall have the meaning given to that expression in section 11; | The Minister shall not issue an international banking licence to a company unless that company— … (b) has a fully paid up capital … (c) has deposited or invested … (d) an Eligible Company shall provide an undertaking in writing … | (1) Subject to subsection (2), a Licensee shall maintain a reserve fund",
+ "reason": "The promised meaning is missing from 11. Even 12 uses the shorter “reserve fund”. It is not safe to substitute 12 without checking intent. The longer label may never matter elsewhere.",
+ "official_url": "https://www.nevisfsrc.com/wp-content/uploads/2023/06/Ch-07.05N-Nevis-International-Banking-Ord.pdf (p.7 s 2; p.12-13 ss 11, 12)",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": []
+}

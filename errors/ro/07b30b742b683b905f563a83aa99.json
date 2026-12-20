@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07b30b742b683b905f563a83aa99",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/finante/2023/5389",
+ "act_title": "Ordinul nr. 5.389/2023 pentru aprobarea Normelor metodologice privind încheierea exercițiului bugetar al anului 2023",
+ "provision": "ordin/finante/2023/5389#ann:1/text",
+ "quoted_words": "\"Deficit al bugetului instituțiilor publice din administrația publică locală finanțate integral din din venituri proprii - secțiunea de dezvoltare\" = 24.F",
+ "reason": "'din din': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/277454",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020858j03",
+ "proof_ids": []
+}

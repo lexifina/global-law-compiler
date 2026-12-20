@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:68f5e165233da7d71ed39b87e2915ab5",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-1316",
+ "act_title": "Decreto 1316/2026 (Boletín Oficial 1076)",
+ "provision": "acts/decretos/2026/decreto-2026-1316#pre",
+ "quoted_words": "es es",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_1076.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g04ey2e",
+ "proof_ids": []
+}

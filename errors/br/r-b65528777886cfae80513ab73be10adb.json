@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:b65528777886cfae80513ab73be10adb",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2025/539",
+ "act_title": "DECRETO Nº 539 DE 01 DE FEVEREIRO DE 2025",
+ "provision": "acts/decreto/2025/539#text",
+ "quoted_words": "Sábado, 01 de Setembro de 2025",
+ "reason": "weekday",
+ "official_url": "https://aldeiasaltas.ma.gov.br/uploads/pdf/dbeca34209e0fe69d555cd0c3ead52c006062025145620.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00632cce2",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_9994a9940346d7fa",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

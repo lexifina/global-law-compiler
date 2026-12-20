@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93bc08f9da6a779d7fdf48eb4ee9",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1979/arrete-1979-10-04-071729",
+ "act_title": "Arrêté du 4 octobre 1979 relatif à la fixation de la date de début des vendanges des vignes produisant des vins délimités de qualité supérieure",
+ "provision": "textes/arrete/1979/arrete-1979-10-04-071729#art:2",
+ "quoted_words": "ne vins délimités de qualité supérieure relevant des comités régionaux Provence-Corse, Vallée du Rhône, Languedoc-Roussillon, Val-de-Loire, Sud-Ouest (à l'exception des appellations d'origine vins délimités de qualité supérieure \"Côtes de Saint-Mont\" et \"Tursan\", les cuves présentant un titre alcoom",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nheqe27",
+ "proof_ids": []
+}

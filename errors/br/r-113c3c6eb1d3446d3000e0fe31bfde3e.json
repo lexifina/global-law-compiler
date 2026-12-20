@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:113c3c6eb1d3446d3000e0fe31bfde3e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/decretos-leis/1946/decreto-lei-8883-de-1946",
+ "act_title": "Cria cargos no Quadro Permanente do Ministério da Aeronáutica e dá outras providências (Decreto-Lei nº 8.883, de 24/01/1946)",
+ "provision": "federal/decretos-leis/1946/decreto-lei-8883-de-1946#art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1946-01-24;8883",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xbym5b",
+ "proof_ids": []
+}

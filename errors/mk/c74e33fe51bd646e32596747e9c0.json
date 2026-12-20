@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c74e33fe51bd646e32596747e9c0",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2015/sv051-36689",
+ "act_title": "Правилник за начинот на бодување на стручниот испит за оспособеност за вршење на идентификација и идентификација и оцена на техничката состојба на возилата",
+ "provision": "pravilnik/2015/sv051-36689#art:3",
+ "quoted_words": "(5) Ако кандидатот исправно ги пополни обрасците согласно Правилникот за идентификација и за идентификација и оцена на техничката состојба на возилото и постапи согласно согласно одредбите од став (3) и став (4) од овој член, испитната комисија кандидатот го оценува со оцена „положил“.",
+ "reason": "'согласно согласно': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=36689",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k22mt29",
+ "proof_ids": []
+}

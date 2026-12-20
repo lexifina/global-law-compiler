@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fdb6ced02c3464e5418ffbd8faed",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:20",
+ "quoted_words": "Reicht bei Vorliegen der Voraussetzungen des Artikels 51 Absatz 2 der Verordnung (EU) Nr. 1307/2013 die Verwendung der nationalen Reserve nach Absatz 3 nicht aus, um den erforderlichen Finanzierungsbedarf zu decken, werden die Zahlungen für die Basisprämie in dem betreffenden Jahr in dem zur Deckung",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sste4",
+ "proof_ids": []
+}

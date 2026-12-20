@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "716a06d8977dfcc8146e602d2ad4",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley-organica/2020/BOE-A-2020-17264",
+ "act_title": "Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación.",
+ "provision": "estatal/ley-organica/2020/BOE-A-2020-17264#au",
+ "quoted_words": "cisiones de las instituciones educativas y de todos los sectores implicados en la educación. Dichos indicadores de evaluación, desagregados por sexo, incluirán incluirán información que permitirá valorar el grado de equidad alcanzado por el sistema educativo y de su evolución a lo largo de los curso",
+ "reason": "'incluirán incluirán': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-17264",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hv2da43",
+ "proof_ids": []
+}

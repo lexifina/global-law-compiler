@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "484985cb1cbb392c419516301886",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1998/37-investor-compensation-act-1998",
+ "act_title": "Investor Compensation Act, 1998",
+ "provision": "acts/1998/37-investor-compensation-act-1998#sec:47",
+ "quoted_words": "(II) a credit institution authorised in accordance with Directives 77/780/EEC of 12 December, 1977, and 89/646/EEC of 15 December, 1989, or",
+ "reason": "cites Directives 77/780/EEC, which is repealed since 2000-06-14 (replaced by CELEX 32000L0012)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1998/act/37/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtmw2e9",
+ "proof_ids": []
+}

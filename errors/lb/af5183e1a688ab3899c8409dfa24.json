@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af5183e1a688ab3899c8409dfa24",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1995/12/7667",
+ "act_title": "تنفيذ النظام الداخلي لبورصة بيروت",
+ "provision": "المراسيم/1995/12/7667#art:194-10",
+ "quoted_words": "يمكن للجنة البورصة، عند الضرورة، نشر سعر مرجع للعرض او الطلب على اي من الصكوك او الحقوق المالية المدرجة وذلك في حالات خاصة تتعلق بوضع الصك او الحق المالي (ادراج اول، اعادة تداول بعد التعليق.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=198474&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h0nek3a",
+ "proof_ids": []
+}

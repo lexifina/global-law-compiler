@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36be3b08bfdae9c56147b0ca210d",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/justel/1939/1939111450",
+ "act_title": "14 NOVEMBRE 1939. - Arrêté-Loi relatif à la répression de l'ivresse.",
+ "provision": "arrete/justel/1939/1939111450#art:11",
+ "quoted_words": "Il est défendu, sous peine d'un emprisonnement de huit jours à deux mois et d'une amende de 100 à 500 francs, de débiter, dans les maisons de débauche, des comestibles ou des boissons.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2023-06-16",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1939111450&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004bff0e1",
+ "proof_ids": []
+}

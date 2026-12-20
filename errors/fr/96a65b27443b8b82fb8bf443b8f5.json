@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96a65b27443b8b82fb8bf443b8f5",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-04-583284",
+ "act_title": "Arrêté du 4 mai 2009 relatif à la réception des véhicules à moteur, de leurs remorques et des systèmes et équipements destinés à ces véhicules en application de la directive 2007/46/CE",
+ "provision": "textes/arrete/2009/arrete-2009-05-04-583284#art:9",
+ "quoted_words": "Les constructeurs qui souhaitent bénéficier de l'une des dispositions prévues par l'article 20 de la directive 2007/46/CE susvisée présentent une demande conforme aux spécifications de cet article à l'autorité compétente en matière de réception.",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzfq723",
+ "proof_ids": []
+}

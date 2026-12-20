@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e04efdfa7b52c4150599318c3b07",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2013/231",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) No 231/2013",
+ "provision": "regulation/2013/231#art:97",
+ "quoted_words": "1. In order to comply with point (e) of Article 21(9)(of Directive 2011/61/EU the depositary shall:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0231",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3mjaad",
+ "proof_ids": []
+}

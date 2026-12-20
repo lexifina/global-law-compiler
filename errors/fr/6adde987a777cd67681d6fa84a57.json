@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6adde987a777cd67681d6fa84a57",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/05/deliberation-2020-04-01-939705",
+ "act_title": "Délibération du 1er avril 2020 relative à une autorisation temporaire pour l'exploitation d'un service de radio",
+ "provision": "2020/05/deliberation-2020-04-01-939705#text",
+ "quoted_words": "Par délibération en date du mardi 1er avril 2020, le Comité territorial de l'audiovisuel de Poitiers a décidé, en application de l'article 28-3 de la loi du 30 septembre 1986 modifiée relative à la liberté de communication, d'autoriser l'association Lasso à diffuser un service de radio par voie hert",
+ "reason": "'mardi 1er avril 2020': 2020-04-01 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mzc7f29",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4d8f8f1baae79448",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

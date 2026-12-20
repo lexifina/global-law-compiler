@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:64963a1f74d5b31db70ad27fdbcd",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "title-50-part-0697",
+ "act_title": "Title 50 of the Code of Federal Regulations (Wildlife and Fisheries), Part 697",
+ "provision": "title-50-part-0697#sec:18",
+ "quoted_words": "69°65′ W",
+ "reason": "Does the printed location break the usual notation for latitude and longitude? Discount rounding, bearings and alternative conventions. Do not guess an intended point.",
+ "official_url": "https://www.govinfo.gov/content/pkg/CFR-2024-title50-vol13/xml/CFR-2024-title50-vol13-sec697-18.xml",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0287x9v0d",
+ "proof_ids": []
+}

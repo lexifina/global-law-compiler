@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8c4e92b119ef02582229b6f624a",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "resoluciones/2005/203",
+ "act_title": "Resolución 203",
+ "provision": "resoluciones/2005/203#art:1",
+ "quoted_words": "5) Con excepción de la exportación por vía terrestre, para ninguna de de las exportaciones realizadas por RECOPE será obligatorio el conocimiento de embarque. En lo relacionado a la factura comercial el número y fecha podrá ser declarado en el TICA hasta el mensaje de confirmación del DUA.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=65083&param2=75898&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00de0tcf4",
+ "proof_ids": []
+}

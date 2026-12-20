@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f094aec615d93fbe297a26445d52",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2007/BOE-A-2007-22437",
+ "act_title": "Ley 53/2007, de 28 de diciembre, sobre el control del comercio exterior de material de defensa y de doble uso.",
+ "provision": "estatal/ley/2007/BOE-A-2007-22437#art:15",
+ "quoted_words": "ciones de productos y tecnologías de doble uso, dichos titulares quedarán además sujetos a las medidas de control establecidas en el Capítulo VII del Reglamento (CE) n.º 1334/2000, de 22 de junio de 2000, por el que se establece un régimen comunitario de control de las exportaciones de productos y t",
+ "reason": "cites Reglamento (CE) n.º 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-22437",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hr5aq77",
+ "proof_ids": []
+}

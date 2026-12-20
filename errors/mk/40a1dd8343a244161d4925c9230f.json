@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40a1dd8343a244161d4925c9230f",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2026/sv146-74170",
+ "act_title": "Закон за користење на енергијата од обновливи извори",
+ "provision": "zakon/2026/sv146-74170#art:64",
+ "quoted_words": "3. да утврди дека е исполнето 50% од годишниот пораст доколку учеството изнесува повеќе од 50%, а најмногу 60% од од индикативните вредности утврдени во Интегрираниот национален план за енергија и клима;",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=74170",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k3xyx12",
+ "proof_ids": []
+}

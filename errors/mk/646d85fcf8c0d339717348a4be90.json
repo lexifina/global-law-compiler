@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "646d85fcf8c0d339717348a4be90",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2018/sv011-42641",
+ "act_title": "Закон за урбано зеленило",
+ "provision": "zakon/2018/sv011-42641#art:29",
+ "quoted_words": "(3) Со решението од ставот (1) на овој член се определува извршителот и рокот во кој истото ќе се спроведе, согласно со Правилникот од од членот 12 став (3) од овој закон.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=42641",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k2daz31",
+ "proof_ids": []
+}

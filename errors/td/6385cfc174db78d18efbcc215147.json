@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6385cfc174db78d18efbcc215147",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "lois/2010/10-018-organique-portant-modification-de-la-loi",
+ "act_title": "Loi n° 10-018 du 23 septembre 2010",
+ "provision": "lois/2010/10-018-organique-portant-modification-de-la-loi#art:2",
+ "quoted_words": "Lire : Article 2 (nouveau: L’attribution des sièges s’effectue selon les modalités ci-après :",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/lois/loi-10-018-2010-09-23-pr-2010/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0228ft2f9",
+ "proof_ids": []
+}

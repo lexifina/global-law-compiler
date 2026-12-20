@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0552c3d09237894df523ce00418",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2015/1689",
+ "act_title": "Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 25 września 2015 r. w sprawie służby informacji lotniczej",
+ "provision": "acts/DU/2015/1689#par:2",
+ "quoted_words": "i załącznika IV do rozporządzenia (WE) nr 552/2004 Parlamentu Europejskiego i Rady z dnia 10 marca 2004 r.",
+ "reason": "cites rozporządzenia (WE) nr 552/2004, which is repealed since 2023-09-11 (replaced by CELEX 32018R1139)",
+ "official_url": "https://eli.gov.pl/eli/DU/2015/1689/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xsg6580",
+ "proof_ids": []
+}

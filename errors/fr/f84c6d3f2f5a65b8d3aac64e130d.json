@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f84c6d3f2f5a65b8d3aac64e130d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-07-22-823509",
+ "act_title": "Arrêté du 22 juillet 2004 portant modalités d'application du règlement (CE) n° 1535/03 de la Commission du 29 août 2003 relatif au régime d'aide aux produits transformés à base de fruits et légumes",
+ "provision": "textes/arrete/2004/arrete-2004-07-22-823509#art:14",
+ "quoted_words": "En application de l'article 8 du règlement (CE) n° 1535/03, les contrats comportent une indemnité en cas de non-respect du paiement de la totalité du prix de la matière première et/ou du délai de paiement. Cette indemnité est au moins égale à la pénalité financière calculée sur la base du taux d'int",
+ "reason": "cites règlement (CE) n° 1535/03, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma6j26b",
+ "proof_ids": []
+}

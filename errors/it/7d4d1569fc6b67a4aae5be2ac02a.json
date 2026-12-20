@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d4d1569fc6b67a4aae5be2ac02a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2004/003",
+ "act_title": "Legge regionale 27 febbraio 2004, n. 3 - Bilancio di previsione per l'esercizio finanziario 2004 (1)",
+ "provision": "lr/2004/003#art:32",
+ "quoted_words": "olo 147 del decreto del Presidente della Repubblica 21 dicembre 1999, n. 554 concernente l'attuazione della legge quadro in materia di lavori pubblici).\n2. Gli interventi riferiti al 2004 possono essere autorizzati con provvedimento del direttore della direzione regionale infrastrutture, nel limite",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.consiglio.regione.lazio.it/?vw=leggiregionalidettaglio&id=7886&sv=vigente",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bp41r1f",
+ "proof_ids": []
+}

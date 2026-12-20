@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e06e88e5beacfd76745d3ffc00a",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قرارات-رئيس-الجمهورية/1972/1023-قرار-رئيس-الجمهورية-بشأن-تشكيل-مجالس-إدارة-الشركات-التابعة-للمؤسسة-المصرية",
+ "act_title": "قرار رئيس جمهورية مصر العربية رقم 1023 لسنة 1972 بشأن تشكيل مجالس إدارة الشركات التابعة للمؤسسة المصرية العامة للمضارب",
+ "provision": "قرارات-رئيس-الجمهورية/1972/1023-قرار-رئيس-الجمهورية-بشأن-تشكيل-مجالس-إدارة-الشركات-التابعة-للمؤسسة-المصرية#art:4",
+ "quoted_words": "(3) شركة مضارب رشيد (شركة مضارب غرب كفر الشيخ سابقا:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=32703&Type=6&NID=39705",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00gw4853e",
+ "proof_ids": []
+}

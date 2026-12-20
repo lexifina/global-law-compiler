@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2c5d9164a17b99ffb25e400a8baa2ccf",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1965/law-1965-c2607-334235-46396932",
+ "act_title": "早島町文化財保護条例",
+ "provision": "acts/ordinance/1965/law-1965-c2607-334235-46396932#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-334235-46396932&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d4c4j4a",
+ "proof_ids": []
+}

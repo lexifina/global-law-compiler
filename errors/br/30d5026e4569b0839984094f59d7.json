@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30d5026e4569b0839984094f59d7",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-ordinaria/2018/2014",
+ "act_title": "LEI ORDINÁRIA Nº. 2014/2018",
+ "provision": "acts/lei-ordinaria/2018/2014#art:5",
+ "quoted_words": "I – Inferior à 1/2 salário mínimo nacional, para acesso ao auxílio natalidade, auxílio funeral e auxílio à situação de calamidade calamidade pública e emergência;",
+ "reason": "'calamidade calamidade': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/76acd62e-0eb1-4d73-901f-904986e7f2ac/resource/b6016b20-42dc-48e2-b1a6-9861266baca0/download/cigadados_publicacoes_2018_07_31.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007s4swd6",
+ "proof_ids": []
+}

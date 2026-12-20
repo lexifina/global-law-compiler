@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2b1506755889f2ac61654b6d7337",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/11/arrete-2015-11-20-528038",
+ "act_title": "Arrêté du 20 novembre 2015 autorisant au titre de l'année 2016 l'ouverture des concours externe et interne pour le recrutement des greffiers des services judiciaires",
+ "provision": "2015/11/arrete-2015-11-20-528038#text",
+ "quoted_words": "Les registres d'inscription seront ouverts du vendredi 30 novembre 2015 jusqu'au vendredi 22 janvier 2016 à 23 h 59, heure de Paris. La date limite de retrait et de clôture des dossiers est fixée au vendredi 22 janvier 2016, terme de rigueur.",
+ "reason": "'vendredi 30 novembre 2015': 2015-11-30 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mk2rdef",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b7324fd99461d60c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

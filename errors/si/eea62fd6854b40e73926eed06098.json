@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eea62fd6854b40e73926eed06098",
+ "country": "si",
+ "kind": "Repeated word",
+ "act": "zakon/2000/zako1615",
+ "act_title": "Zakon o meroslovju (ZMer-1)",
+ "provision": "zakon/2000/zako1615#koncne:2000-1-974",
+ "quoted_words": "- pravilnik o metroloških pogojih za uteži z nazivnimi masami od od 1 mg do 50 kg (Uradni list SFRJ, št. 54/88, 57/88 in 6/89),",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=ZAKO1615",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sl",
+ "provision_key": "p:021ky1q0d",
+ "proof_ids": []
+}

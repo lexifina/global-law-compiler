@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "042a9fa6ee96cde3aae31fd90779",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2013/2467",
+ "act_title": "The M53 Motorway (Junction 5-9 Southbound Carriageway and Slip Roads and the A41 Trunk Road Northbound and Southbound Carriageways from the junction with M53 Junction 5 to the A550) (Temporary Prohibition of Traffic) Order 2013",
+ "provision": "acts/uksi/2013/2467#sec:2",
+ "quoted_words": "2100 hours and 0500 hours and (Continuing to 0700 on Saturday and Sunday mornings) during a period starting on Friday 20 September 2013 and ending on Saturday 1 November 2013. However, works may start between or continue beyond these times until completed, for such period not exceeding 18 months as",
+ "reason": "'Saturday 1 November 2013': 2013-11-01 is not a Saturday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2013/2467",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qk9p7be",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e753dbfaf4af0fa1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

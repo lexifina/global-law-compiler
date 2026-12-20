@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "607f6315afae1b559def45ea2cb8",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2022/01/arrete-2022-01-05-889697",
+ "act_title": "Arrêté du 5 janvier 2022 publiant le modèle de convention mentionné à l'article 14 de l'arrêté du 17 décembre 2021 relatif à la prise en charge sanitaire des personnes retenues dans les centres de rétention administrative",
+ "provision": "2022/01/arrete-2022-01-05-889697#art:2~2",
+ "quoted_words": "L'UMCRA est placée sous la responsabilité du… (à renseigner : médecin responsable du service / du chef du pôle de X.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5dqmf9",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c6950cbcec92b852cf9e8275a399",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/06/arrete-2011-05-25-142185",
+ "act_title": "Arrêté du 25 mai 2011 autorisant au titre de l'année 2011 l'ouverture d'un concours sur épreuves professionnelles en vue de la promotion des inspecteurs du permis de conduire et de la sécurité routière de 3e classe en 2e classe",
+ "provision": "2011/06/arrete-2011-05-25-142185#text",
+ "quoted_words": "2. La période d'inscription débutera le mercredi 15 juin 2011 et se clôturera le vendredi 27 juillet 2011.",
+ "reason": "'vendredi 27 juillet 2011': 2011-07-27 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m9tj36d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_845fa131e75149f3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

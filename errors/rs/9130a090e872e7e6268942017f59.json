@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9130a090e872e7e6268942017f59",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2009/104-57",
+ "act_title": "",
+ "provision": "zakon/2009/104-57#art:25",
+ "quoted_words": "Новчаном казном од од 100.000 до 2.000.000 динара казниће се за прекршај правно лице које користи податке о личности у бирачком списку супротно члану 24а овог закона или повреди обавезе предвиђене изјавом о поверљивости.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020jdswa2",
+ "proof_ids": []
+}

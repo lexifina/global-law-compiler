@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2be81ab63b37903b3155b57e717e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l621-12-1",
+ "quoted_words": "I. - L'établissement mentionné à l'article L. 621-1 est chargé du recouvrement des droits divers prévus dans le règlement (CE) n° 318 / 2006 du Conseil, du 20 février 2006, portant organisation commune des marchés dans le secteur du sucre. Les sommes recouvrées sont reversées à l'Etat.",
+ "reason": "cites règlement (CE) n° 318 / 2006, which is repealed since 2008-09-30 (replaced by CELEX 32007R1234)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7dxd52",
+ "proof_ids": []
+}

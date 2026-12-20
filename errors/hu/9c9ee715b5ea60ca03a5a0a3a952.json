@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c9ee715b5ea60ca03a5a0a3a952",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/eum/2005/52-2005-eum-rendelet",
+ "act_title": "52/2005. (XI. 18.) EüM rendelet",
+ "provision": "rendeletek/miniszteri/eum/2005/52-2005-eum-rendelet#art:29",
+ "quoted_words": "29. § (1)[^87] Amennyiben az NNGYK tudomására tudomására jut, hogy egy, a Korm. rendelet szerint az NNGYK-hez benyújtott kérelem olyan gyógyszerre vonatkozik, amely forgalomba hozatali engedélyének kiadása egy másik tagállamban már folyamatban van, az NNGYK az eljárást megszünteti és tájékoztatja a",
+ "reason": "'tudomására tudomására': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2005-52-20-0B",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00snb0z39",
+ "proof_ids": []
+}

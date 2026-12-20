@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0bcc6dd589556e2e266c6bf4f8a",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/sanatate/2017/377",
+ "act_title": "Ordinul nr. 377/2017 privind aprobarea Normelor tehnice de realizare a programelor naționale de sănătate publică pentru anii 2017 și 2018",
+ "provision": "ordin/sanatate/2017/377#ann:1/text",
+ "quoted_words": "area retinopatiei: 90%; 6.3.3.3. ponderea prematurilor care beneficiază de laser terapie din totalul prematurilor monitorizați: 10%. Notă: *1) pentru monitorizarea monitorizarea evoluției retinopatiei de prematuritate se finanțează un număr de maximum 10 servicii medicale de oftalmoscopie indirectă",
+ "reason": "'monitorizarea monitorizarea': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/187865",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:0202001d5",
+ "proof_ids": []
+}

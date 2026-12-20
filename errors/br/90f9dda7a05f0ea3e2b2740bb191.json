@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "90f9dda7a05f0ea3e2b2740bb191",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "reguladores/anatel/atos/2021/ato-anatel-9435-de-2021",
+ "act_title": "Ato nº 9435, de 25 de outubro de 2021",
+ "provision": "reguladores/anatel/atos/2021/ato-anatel-9435-de-2021#ann",
+ "quoted_words": "ERB Tipo 1-O: Estação Rádio Base NR (New Radio) operando em FR 1 à qual aplicam-se os ensaios ensaios radiados definidos na norma 3GPP TS 38.141-2.",
+ "reason": "'ensaios ensaios': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009txcs1f",
+ "proof_ids": []
+}

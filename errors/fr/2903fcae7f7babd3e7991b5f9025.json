@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2903fcae7f7babd3e7991b5f9025",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d646-17",
+ "quoted_words": "nditionnement doivent tenir à disposition des organismes de contrôle agréés les informations figurant dans le registre des manipulations prévu par le règlement (CE) n° 436/2009 de la Commission du 26 mai 2009 portant modalités d'application du règlement (CE) n° 479/2008 du Conseil, en ce qui concern",
+ "reason": "cites règlement (CE) n° 436/2009, which is repealed since 2018-03-02 (replaced by CELEX 32018R0273)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b372b",
+ "proof_ids": []
+}

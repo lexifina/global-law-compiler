@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9614849187317a6586548b39ab2c",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "v-c-1-7",
+ "act_title": "Präventionsreglement",
+ "provision": "v-c-1-7#art:13",
+ "quoted_words": "a. Leitfaden für die Versorgung mit Löschwasser (Schweizerischer Feuerwehrverband;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.7",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00b1z7waa",
+ "proof_ids": []
+}

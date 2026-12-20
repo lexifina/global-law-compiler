@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ace93f76a9a7ac6fe4aaaf32cac66c43",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/34298_PLU_20240711",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sauvian",
+ "provision": "acts/reglement/2024/34298_PLU_20240711#text",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34298/370c68b68811a94d89296ecc58e7c57e/34298_reglement_20240711.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2mezbe",
+ "proof_ids": []
+}

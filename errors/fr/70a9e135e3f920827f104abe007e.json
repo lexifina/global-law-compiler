@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "70a9e135e3f920827f104abe007e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2003/04/arrete-2003-04-01-786810",
+ "act_title": "Arrêté du 1er avril 2003 fixant le calendrier des opérations électorales et les modalités d'élection des membres du Conseil national des universités pour les disciplines médicales et odontologiques",
+ "provision": "2003/04/arrete-2003-04-01-786810#art:4",
+ "quoted_words": "e la recherche (direction des personnels enseignants, cellule informatique, « élections au CNU »), 32-34, rue de Châteaudun, 75436 Paris Cedex 09, le mardi 30 avril 2003 au plus tard.",
+ "reason": "'mardi 30 avril 2003': 2003-04-30 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqa0a19",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_9d827dc3e0a6feca",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7620396655a65e4f8d880f8b61e6",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihocesky/mesto-bavorov/2024/2",
+ "act_title": "Obecně závazná vyhláška města Bavorov kterou se vydává požární řád obce",
+ "provision": "local/jihocesky/mesto-bavorov/2024/2#art:5",
+ "quoted_words": "(2) Členové jednotky potvrdí svůj úmysl dostavit či nedostavit se k výjezdu veliteli jednotky pomocí mobilní aplikace Fireport.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPDXXO47H4AWTXM",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5mdnaa",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_c71a19c6bdba6803",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

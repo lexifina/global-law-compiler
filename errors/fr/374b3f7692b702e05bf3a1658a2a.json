@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "374b3f7692b702e05bf3a1658a2a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/07/arrete-2015-06-23-824342",
+ "act_title": "Arrêté du 23 juin 2015 autorisant au titre de l'année 2016 l'ouverture de concours pour le recrutement de contrôleurs de l'Institut national de la statistique et des études économiques",
+ "provision": "2015/07/arrete-2015-06-23-824342#text",
+ "quoted_words": "L'accès au site sera ouvert le mardi 8 septembre 2016, matin. L'accès au site sera fermé le jeudi 8 octobre 2015, à minuit, pour les concours internes et le jeudi 15 octobre 2015, à minuit, pour le concours externe.",
+ "reason": "'mardi 8 septembre 2016': 2016-09-08 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mstwcfd",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_13c28a74123f74de",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

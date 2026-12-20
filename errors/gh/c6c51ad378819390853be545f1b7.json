@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6c51ad378819390853be545f1b7",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1989/pndcl-230-auction-sales",
+ "act_title": "Auction Sales Act, 1989 (P.N.D.C.L. 230)",
+ "provision": "acts/1989/pndcl-230-auction-sales#sec:29",
+ "quoted_words": "(2) Where property exposed for sale is bought by or on behalf of the vendor, the remuneration of the auctioneer shall not exceed three percent of the amount at which the property has been so bought if such amount is less than five hundred thousand cedis or two percent if it exceeds that amount.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 1989-07-25",
+ "official_url": "https://ghanalegal.com/laws_subdomain/acts/id/503/auction-sales-act/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtrf833",
+ "proof_ids": []
+}

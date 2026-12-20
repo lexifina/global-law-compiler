@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "903d4ae03e2fe57bca76bec552ec",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-energie",
+ "act_title": "Code de l'énergie",
+ "provision": "codes/code-de-l-energie#art:l431-6",
+ "quoted_words": "s et s'il est cohérent avec le plan européen non contraignant élaboré par le Réseau européen des gestionnaires de réseau de transport institué par le règlement (CE) n° 715/2009 du 13 juillet 2009. En cas de doute sur cette cohérence, elle consulte l'Agence de coopération des régulateurs instituée pa",
+ "reason": "cites règlement (CE) n° 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n3cp2b3",
+ "proof_ids": []
+}

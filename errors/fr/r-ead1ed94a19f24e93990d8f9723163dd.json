@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ead1ed94a19f24e93990d8f9723163dd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2014/57041_PLU_20140314",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Aumetz",
+ "provision": "acts/reglement/2014/57041_PLU_20140314#doc:5/art:12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57041/f7906bf7fddf81cc7a21fae5848617e2/57041_reglement_20140314.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv17fa6",
+ "proof_ids": []
+}

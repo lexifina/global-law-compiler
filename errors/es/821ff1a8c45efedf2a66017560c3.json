@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "821ff1a8c45efedf2a66017560c3",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1995/BOE-A-1995-27761",
+ "act_title": "Real Decreto 1997/1995, de 7 de diciembre, por el que se establecen medidas para contribuir a garantizar la biodiversidad mediante la conservación de los hábitats naturales y de la fauna y flora silvestres.",
+ "provision": "estatal/real-decreto/1995/BOE-A-1995-27761#art:3",
+ "quoted_words": "zonas especiales de protección para las aves declaradas, en su caso, por las Comunidades Autónomas correspondientes, en virtud de lo dispuesto en la Directiva 79/409/CEE, relativa a la conservación de las aves silvestres.\n\n3. Las Comunidades Autónomas correspondientes designarán los lugares y las z",
+ "reason": "cites Directiva 79/409/CEE, which is repealed since 2010-02-14 (replaced by CELEX 32009L0147)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-27761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hp5hd7a",
+ "proof_ids": []
+}

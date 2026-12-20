@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4a9ef2266ff2f2a2cdd1c3ad259c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2025/arrete-2025-11-19-660075",
+ "act_title": "Arrêté du 19 novembre 2025 autorisant l'ouverture au titre de l'année 2026 d'un examen professionnel pour l'accès au grade de brigadier-chef pénitentiaire de la filière « expertise »",
+ "provision": "textes/arrete/2025/arrete-2025-11-19-660075#art:5",
+ "quoted_words": "La date limite de l'envoi des dossiers RAEP est fixée au vendredi 9 janvier 2025, à 12 heures, délai de rigueur. Tout dossier incomplet ou envoyé hors délai sera refusé.",
+ "reason": "'vendredi 9 janvier 2025': 2025-01-09 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mhsxt72",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_5c7182f044a3087e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

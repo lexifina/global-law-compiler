@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:92928639e2e92cbe741114ff238542e4",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/060",
+ "act_title": "DECRETO Nº. 060, DE 15 DE MARÇO DE 2018.",
+ "provision": "acts/decreto/2018/060#art:2",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/83c2df6b-e878-4a3d-99ac-827227fcf007/resource/7b32f616-d41b-41de-8632-05ac49cefcc6/download/cigadados_publicacoes_2018_03_21.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00783k40b",
+ "proof_ids": []
+}

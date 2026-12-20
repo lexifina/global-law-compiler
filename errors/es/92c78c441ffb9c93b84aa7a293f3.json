@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "92c78c441ffb9c93b84aa7a293f3",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2006/BOE-A-2006-9832",
+ "act_title": "Real Decreto 679/2006, de 2 de junio, por el que se regula la gestión de los aceites industriales usados.",
+ "provision": "estatal/real-decreto/2006/BOE-A-2006-9832#art:2",
+ "quoted_words": "fabricación de otros productos como asfaltos, pinturas, tintas, barnices, cauchos, etc. Esta operación se corresponde con la R5 del anexo II B de la Decisión 96/350/CE de la Comisión, de 24 de mayo de 1996, por la que se adaptan los Anexos IIA y IIB de la Directiva 75/442/CEE, relativa a los residu",
+ "reason": "cites Decisión 96/350/CE, which is repealed since 2006-05-16",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-9832",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqxtb19",
+ "proof_ids": []
+}

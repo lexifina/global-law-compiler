@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1c9a309979e99e8155d28cd1bc06",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/obec-libnatov/2025/2",
+ "act_title": "Obecně závazná vyhláška o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/kralovehradecky/obec-libnatov/2025/2#art:6",
+ "quoted_words": "(3) V případě, že poplatník nesplní povinnost ohlásit údaj rozhodný pro osvobození nebo úlevu ve lhůtách stanovených touto vyhláškou nebo zákonem, nárok na osvobození nebo úlevu zaniká.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPI75BKEBTZBRDK",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e71x0e9",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3eea1c3d2cbd0ee5",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

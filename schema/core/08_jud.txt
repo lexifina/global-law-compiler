@@ -1,0 +1,25 @@
+## 14. Opinion (`opinion`): one row per separately authored part of a decision
+> Truth. An opinion is a node of kind `opinion` (table 3) plus this row. Courts of the French and German families publish none; separate opinions are marked in at least a fifth of the sampled decisions in 22 of 95 courts (South Africa's Constitutional Court 85 %, Hungary's 73 %, Mexico's Supreme Court 67 %, Canada's 50 %). Not stored: the paragraphs an opinion covers (its node's children), whether the decision is unanimous (no row other than one majority or `unspecified`).
+node|hash|R|The `opinion` node.|paragraphs [1] to [151] of South Africa's Constitutional Court, case CCT 245/21, [2021] ZACC 29
+opinion_type|choice|R|`majority`, `plurality`, `concurrence`, `dissent`, `partial_dissent`, `per_curiam`, `lead` (the first of several judgments that others agree with), `individual` (each judge writes, no opinion of the court), `unspecified`.|`dissent` for [1] to [151]; `majority` for [152] to [265]
+type_raw|span|O|The words that say so.|"Zondo ACJ (dissenting): [1] to [151]"
+author_raw|span|O|The author as printed. Not normalised to a person: a register of judges is outside the core.|"ZONDO ACJ"; "Lord Doherty:" (Privy Council, [2026] UKPC 46)
+joined_raw|span|O|Those who join, as printed.|"(Madondo AJ and Tshiqi J concurring)"
+joined_scope_raw|span|O|The words that limit what a judge joins.|"except as to Part IV"; "I agree with the order proposed but for different reasons"
+
+## 15. Party as published (`party`): one row per party line
+> Truth, and only what the publisher printed. Whether a name was replaced by initials or a placeholder is not stored: it is derived (the redaction table in section 6). A party is a node of kind `party` plus this row. Names are never completed, corrected, linked to a register or de-anonymised; where the publisher anonymised, the row says so and the span is the anonymised form. Not stored: a normalised name, a party identifier across decisions, the case title (the bytes of the header node).
+node|hash|R|The `party` node.|in the header of [2026] UKPC 46
+role_raw|span|O|The role as printed.|"(Appellant)"; "Applicant"
+role|choice|C|`applicant`, `respondent`, `appellant`, `claimant`, `defendant`, `state`, `intervener`, `other`; filled only where `role_raw` maps by a per-court list.|`appellant`
+name_span|span|R|The name as printed.|"Egallys Limited"; "ELECTORAL COMMISSION OF SOUTH AFRICA"; "Société X..." (French Council of State)
+docket|docket row|O|In joined cases: the case (table 21) this party belongs to.|the appellant in C-313/21 P as against C-314/21 P
+
+## 16. Decision citations: the extra columns of table 7 when a decision is cited
+> Truth. A citation of a decision is a row of table 7 with these columns added; a decision's citation of legislation is an ordinary row of table 7 (for example "section 180 of the Insolvency Act 2009" in [2026] UKPC 46, or "section 159(2) of the Constitution" in [2021] ZACC 29). An ECLI is cited inside the text in only 11 of 95 surveyed courts, so resolution cannot rest on it: courts cite by docket number, reporter or neutral citation, and the form must be kept. Not stored: how often a decision is cited, the treatment of a precedent (followed, distinguished, overruled): that is reading, left to a later layer.
+cited_as|choice|R|`ecli`, `neutral`, `docket`, `reporter`, `name_only`, `official_id`.|`neutral` for "[1999] ZACC 3"; `reporter` for "1999 (3) SA 1 (CC)"
+target_decision|decision id|C|The decision meant, when held and identified; several forms printed together resolve to one target.|empty, with `resolution` = `not_held`, for "August v Electoral Commission [1999] ZACC 3; 1999 (3) SA 1 (CC); 1999 (4) BCLR 363 (CC)" cited in [2021] ZACC 29: the 1999 decision is not among the 169 held for that court
+parallel_of|reference row|O|On the second and later forms of one citation: the row of the first form, so one cited decision is not counted three times.|the two reporter citations after "[1999] ZACC 3"
+pinpoint_raw|span|O|The paragraph or page pointed at, as printed.|"at para 17"
+pinpoint|address path|C|That pinpoint in our labels, where the cited decision is held and has numbered paragraphs (46 of 95 courts).|`#para:17`
+signal_raw|span|O|The word that says how the decision is cited, as printed.|"see"; "cf."; "vgl."; "contra"; "a contrario"

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "188e02dc949e7007f95e820ce0c2",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mpks",
+ "act_title": "Maaelu ja põllumajandusturu korraldamise seadus (MPKS)",
+ "provision": "seadused/mpks#para:17",
+ "quoted_words": "arendamiseks ning maapiirkonna tasakaalustatud arengu tagamiseks võib anda konkurentsiseaduses sätestatud alusel ja korras, kui see vastab komisjoni määruses (EL) nr 1407/2013, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist vähese tähtsusega abi suhtes (ELT L 3",
+ "reason": "cites määruses (EL) nr 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.riigiteataja.ee/akt/126092023001",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr0xz19",
+ "proof_ids": []
+}

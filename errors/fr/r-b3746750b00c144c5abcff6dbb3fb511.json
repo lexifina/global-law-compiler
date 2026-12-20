@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b3746750b00c144c5abcff6dbb3fb511",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/22198_PLU_20250801",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pleumeur-Bodou",
+ "provision": "acts/reglement/2025/22198_PLU_20250801#doc:2/chap:3",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22198/cd6c518e42661083593117c1be7b7cd3/22198_reglement_20250801.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vhzz4e",
+ "proof_ids": []
+}

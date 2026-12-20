@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f6e4f17e7e4b918a757c521a3a6",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2017/2.297",
+ "act_title": "DECRETO Nº 2.297, DE 07 DE DEZEMBRO DE 2017.",
+ "provision": "acts/decreto/2017/2.297#art:1",
+ "quoted_words": "Art. 1º Fica prorrogada, até o dia 15 (dez) de janeiro de 2018, excepcionalmente, a validade do Alvará de Funcionamento referente ao exercício de 2017.",
+ "reason": "'15 (dez)': the words say 10, the figures 15",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/3446ee1a-7dda-424a-8b87-856e048b3205/resource/ef09ede6-11c9-47fe-9470-5fa88e5124c0/download/cigadados_publicacoes_2017_12_08.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0085gc41d",
+ "proof_ids": []
+}

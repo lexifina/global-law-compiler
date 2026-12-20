@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e55ad2ccf569896f42e33277eebd3e88",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/31261_PLU_20260120",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lafitte-Vigordane",
+ "provision": "acts/reglement/2026/31261_PLU_20260120#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31261/acdde81bdbf565f7a45eac7adbbf8d3f/31261_reglement_20260120.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyjtze9",
+ "proof_ids": []
+}

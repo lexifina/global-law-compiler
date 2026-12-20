@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d45f552a1eab57c6dc35a070ad1",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2010/prav9926",
+ "act_title": "Pravilnik o zaščiti rejnih živali",
+ "provision": "acts/pravilnik/2010/prav9926#art:43",
+ "quoted_words": "d)     piščance ekstenzivne zaprte reje in proste reje, kakor je navedeno v točkah (b), (c), (d) in (e) Priloge V Uredbe Komisije (ES) št. 543/2008 z dne 16. junija 2008 o uvedbi podrobnih pravil za izvajanje Uredbe Sveta (ES) št. 1234/2007 glede tržnih standardov za perutninsko meso (UL L št. 157 z",
+ "reason": "cites Uredbe Komisije (ES) št. 543/2008, which is repealed since 2026-03-08 (replaced by CELEX 32026R0343)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV9926",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021j3tzdf",
+ "proof_ids": []
+}

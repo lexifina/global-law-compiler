@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0aa3e62fd563e96b4c7399856f39",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2021/07/arrete-2021-07-22-877018",
+ "act_title": "Arrêté du 22 juillet 2021 portant ouverture au titre de l'année 2022 des concours externe, interne et du troisième concours d'assistant territorial d'enseignement artistique principal de 2e classe (spécialité musique - discipline trombone) par le centre de gestion d'Indre-et-Loire",
+ "provision": "2021/07/arrete-2021-07-22-877018#text",
+ "quoted_words": "La période de préinscription est fixée du mardi 14 septembre 2021 au jeudi 20 octobre 2021, 23 h 59, dernier délai - heure métropolitaine.",
+ "reason": "'jeudi 20 octobre 2021': 2021-10-20 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00my0sa11",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_6257c002e1c91b95",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

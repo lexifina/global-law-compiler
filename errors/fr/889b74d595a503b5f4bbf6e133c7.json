@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "889b74d595a503b5f4bbf6e133c7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-03-26-625596",
+ "act_title": "Arrêté du 26 mars 1998 relatif à la réception des feux de marche arrière des véhicules à moteur et de leurs remorques",
+ "provision": "textes/arrete/1998/arrete-1998-03-26-625596#art:3",
+ "quoted_words": "La réception des véhicules et des feux visés à l'article 2 du présent arrêté doit être effectuée conformément aux dispositions administratives et techniques des directives 70/156/CEE et 77/539/CEE susvisées.",
+ "reason": "cites directives 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mv7v7ec",
+ "proof_ids": []
+}

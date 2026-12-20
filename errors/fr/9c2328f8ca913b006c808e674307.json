@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c2328f8ca913b006c808e674307",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-04-14-947670",
+ "act_title": "Arrêté du 14 avril 1998 établissant la liste des substances actives dont l'incorporation est autorisée dans les produits phytopharmaceutiques",
+ "provision": "textes/arrete/1998/arrete-1998-04-14-947670#suite:22120845",
+ "quoted_words": "2.3. Pour la mise en œuvre des principes uniformes prévus à l'annexe VI de la directive 91/414/CEE, il est tenu compte des conclusions du rapport d'examen du diméthomorphe, et notamment de ses annexes I et II, dans la version définitive élaborée par le comité permanent de la chaîne alimentaire et de",
+ "reason": "cites directive 91/414/CEE, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvvsw4e",
+ "proof_ids": []
+}

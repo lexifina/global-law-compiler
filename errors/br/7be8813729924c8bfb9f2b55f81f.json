@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7be8813729924c8bfb9f2b55f81f",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2020/1971",
+ "act_title": "LEI Nº 1971-2020",
+ "provision": "acts/lei/2020/1971#art:3",
+ "quoted_words": "Art. 3º - Para a execução do convênio de que se trata esta Lei, o Município de Ibicaré participará com uma quantia mensal de 30 (doze) URM’s do Município conveniado, por criança ou adolescente acolhido.",
+ "reason": "'30 (doze)': the words say 12, the figures 30",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d21b1d7b-52ec-4b57-b846-0f2555dd7af4/resource/585b302d-d8a7-4922-9903-7b34ce086efd/download/cigadados_publicacoes_2020_06_25.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007encj35",
+ "proof_ids": []
+}

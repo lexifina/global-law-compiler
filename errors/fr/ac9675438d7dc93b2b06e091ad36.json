@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ac9675438d7dc93b2b06e091ad36",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2001/05/arrete-2001-05-15-223256",
+ "act_title": "Arrêté du 15 mai 2001 autorisant pour l'année 2002 l'ouverture de concours pour le recrutement d'attachés d'administration scolaire et universitaire",
+ "provision": "2001/05/arrete-2001-05-15-223256#text",
+ "quoted_words": "Les épreuves écrites auront lieu pour chacun des deux concours les mardi 16 et mercredi 17 janvier 2002.",
+ "reason": "'mercredi 17 janvier 2002': 2002-01-17 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00maj75c9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_2d0139feaa69fa48",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

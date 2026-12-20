@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "2c727401d7bb9bf29b768750d9f4",
+ "country": "fi",
+ "kind": "List numbering",
+ "act": "saadoskokoelma/2011/0xxx/986",
+ "act_title": "986/2011 Laki porotalouden ja luontaiselinkeinojen rakennetuista",
+ "provision": "saadoskokoelma/2011/0xxx/986#par:3",
+ "quoted_words": "3) paliskunnan investointitukea;",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fi",
+ "provision_key": "p:00jgg1216",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_cc757943ffbf25c5",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec",
+  "pf-c8c3b6cae5a0#par_repeat_1a409a12ec9e"
+ ]
+}

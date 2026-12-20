@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "88c2cc591673e8aa9a194bd9fd47",
+ "country": "es",
+ "kind": "List numbering",
+ "act": "acts/reglamento/2021/925550",
+ "act_title": "Reglamento del Consejo Municipal de Servicios Sociales",
+ "provision": "acts/reglamento/2021/925550#art:33",
+ "quoted_words": "2. En el caso de que no se haga efectiva la propuesta señalada en el párrafo anterior,",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.valladolid.es/es/ayuntamiento/normativa/reglamento-consejo-municipal-servicios-sociales",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hj758ed",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3adcfbdec9dccfe0",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5932637684e38947f3a25f6a7175",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2009/BOE-A-2009-15439",
+ "act_title": "Real Decreto 1460/2009, de 28 de septiembre, sobre organización y funcionamiento del Fondo de Cooperación para Agua y Saneamiento.",
+ "provision": "estatal/real-decreto/2009/BOE-A-2009-15439#art:16",
+ "quoted_words": "otros aspectos, y para cada iniciativa, tanto el procedimiento de certificación y pago de trabajos, obras, suministros y servicios como los criterios de de seguimiento y control de la ejecución del proyecto, asegurando en todo momento la disponibilidad de fondos para la ejecución de cada iniciativa",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-15439",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hret672",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d370895572cae448ce75287dabb",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2017/1129 (prospectus)",
+ "act_title": "An offer may be exempted from a prospectus if its total \"8 000 000 EUR nicht überschreitet\" (German, includes 8 million)",
+ "provision": "Art. 3(2)(b)",
+ "quoted_words": "DE: der Gesamtgegenwert eines solchen Angebots in der Union über einen Zeitraum von 12 Monaten 8 000 000 EUR nicht überschreitet || ES: el importe total de cada una de esas ofertas en la Unión sea inferior a 8 000 000 EUR",
+ "reason": "An offer may be exempted from a prospectus if its total \"8 000 000 EUR nicht überschreitet\" (German, includes 8 million) but \"sea inferior a 8 000 000 EUR\" (Spanish; English and French alike): an offer of exactly EUR 8 million.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32017R1129 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R1129",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "de, es",
+ "provision_key": "",
+ "proof_ids": []
+}

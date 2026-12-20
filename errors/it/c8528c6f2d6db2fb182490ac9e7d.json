@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8528c6f2d6db2fb182490ac9e7d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/97de496c10aec2f72127",
+ "act_title": "Direttive alla società Gestore della rete di trasmissione nazionale S.p.A. per l'adozione del codice di trasmissione e di dispacciamento di cui al Decreto del Presidente del consiglio dei ministri 11 maggio 2004",
+ "provision": "acts/97de496c10aec2f72127#doc:4/art:32",
+ "quoted_words": "disalimentazioni x 60 / potenza nel periodo).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.arera.it/atti-e-provvedimenti/dettaglio/04/250-04",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cph2te0",
+ "proof_ids": []
+}

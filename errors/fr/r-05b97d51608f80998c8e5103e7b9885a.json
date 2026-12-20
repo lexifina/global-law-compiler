@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:05b97d51608f80998c8e5103e7b9885a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/88429_PLU_20260224",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Nabord",
+ "provision": "acts/reglement/2026/88429_PLU_20260224#doc:2/title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_88429/862bce6eba1799d238bf9b45f72abdc8/88429_reglement_20260224.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6jewfc",
+ "proof_ids": []
+}

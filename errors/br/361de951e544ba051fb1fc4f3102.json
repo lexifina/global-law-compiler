@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "361de951e544ba051fb1fc4f3102",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2025/58039",
+ "act_title": "DECRETO Nº 58.039, DE 28 DE JANEIRO DE 2025.",
+ "provision": "acts/decreto/2025/58039#art:3",
+ "quoted_words": "a) até 31 de novembro de 2026: (AC)",
+ "reason": "'31 de novembro de 2026': no such date",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=81880&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008g31d7c",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_b4e69dd272e6cedf",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

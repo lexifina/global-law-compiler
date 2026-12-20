@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "29c24c0e66b82ef81f35de4576f5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/12/arrete-2020-12-01-607861",
+ "act_title": "Arrêté du 1er décembre 2020 relatif à la mise en œuvre d'un second arrêt temporaire aidé des activités de pêche dans le cadre de l'épidémie du coronavirus covid-19",
+ "provision": "2020/12/arrete-2020-12-01-607861#art:6",
+ "quoted_words": "de région compétent au sens du code rural et de la pêche maritime ou de ses représentants, par voie dématérialisée ou par tout autre moyen, jusqu'au lundi 14 janvier 2021 à 17 heures. Les armements constitués de plusieurs navires déposent un dossier par navire.\n\nLe demandeur précise lors du dépôt d",
+ "reason": "'lundi 14 janvier 2021': 2021-01-14 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kqpey94",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_a177373b453d50d1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

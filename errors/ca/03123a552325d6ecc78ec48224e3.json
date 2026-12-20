@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "03123a552325d6ecc78ec48224e3",
+ "country": "ca",
+ "kind": "Dead references",
+ "act": "G-11.55",
+ "act_title": "Greenhouse Gas Pollution Pricing Act (G-11.55)",
+ "provision": "G-11.55#sec:40",
+ "quoted_words": "40 (1) The amount of a charge payable under this Division (other than section 38) in respect of fuel and a listed province is equal to the amount determined by the formula",
+ "reason": "cites section 38, which this act holds only as repealed",
+ "official_url": "https://laws-lois.justice.gc.ca/eng/acts/G-11.55/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "en",
+ "provision_key": "p:00anjzv65",
+ "proof_ids": []
+}

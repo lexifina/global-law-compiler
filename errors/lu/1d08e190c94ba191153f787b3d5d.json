@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d08e190c94ba191153f787b3d5d",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/rgd/2004/2004-02-06-n3",
+ "act_title": "Règlement grand-ducal du 6 février 2004 réglementant les licences et qualifications du personnel de conduite d'avion.",
+ "provision": "acts/rgd/2004/2004-02-06-n3#art:175",
+ "quoted_words": "ision des couleurs pourra être jugée suffisante si le candidat ayant échoué au test d’Ishihara réussit un test approfondi selon une méthode approuvée (anomaloscopie ou lanternes colorées, conformément à l’annexe 2 du règlement, paragraphe 2, appendice 14 de la Section B.\n\n(c)Tout candidat échouant a",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2004/02/06/n3/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxvr698",
+ "proof_ids": []
+}

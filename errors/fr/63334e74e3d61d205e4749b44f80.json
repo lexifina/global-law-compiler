@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63334e74e3d61d205e4749b44f80",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-energie",
+ "act_title": "Code de l'énergie",
+ "provision": "codes/code-de-l-energie#art:r433-16",
+ "quoted_words": "Le ministre chargé de l'énergie notifie le projet de prescriptions techniques à la Commission européenne, conformément aux dispositions de la directive 98/34/CE du Parlement européen et du Conseil du 22 juin 1998 prévoyant une procédure d'information dans le domaine des normes et réglementations tec",
+ "reason": "cites directive 98/34/CE, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n3dzp0d",
+ "proof_ids": []
+}

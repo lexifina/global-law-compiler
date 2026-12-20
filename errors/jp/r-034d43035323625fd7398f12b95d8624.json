@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:034d43035323625fd7398f12b95d8624",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2018/law-2018-c2607-293431-85012647",
+ "act_title": "平成29年改正条例の施行に伴う給与の支給等の特例規則",
+ "provision": "acts/regulation/2018/law-2018-c2607-293431-85012647#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-293431-85012647&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dsencdd",
+ "proof_ids": []
+}

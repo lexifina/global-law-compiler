@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "46a97c586dc7713f22ed0853e490",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "ul/1946/1140",
+ "act_title": "Vyhláška ministra průmyslu o znárodnění podniku průmyslu energetického.",
+ "provision": "ul/1946/1140#text",
+ "quoted_words": "Zároveň s podnikem se znárodňují v rozsahu plynoucím z ustanovení § 4, odstavce 2 dekretu dekretu i veškeré pomocné podniky a pomocné závody, náležící vlastníku podniku, jakož i veškeré podniky a závody, které tvoří s podnikem znárodněným nerozlučný hospodářský celek.",
+ "reason": "'dekretu dekretu': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1946/1140",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00e0t2j07",
+ "proof_ids": []
+}

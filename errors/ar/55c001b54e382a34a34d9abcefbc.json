@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55c001b54e382a34a34d9abcefbc",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/enacom-resolucion-2018-r79051",
+ "act_title": "Resolución 1277 -E ENACOM/18",
+ "provision": "acts/resolucion/2018/enacom-resolucion-2018-r79051#text",
+ "quoted_words": "AM 540 KHz, de de la ciudad de USHUAIA, Provincia de TIERRA DEL FUEGO;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2018/res1277.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027p5s89",
+ "proof_ids": []
+}

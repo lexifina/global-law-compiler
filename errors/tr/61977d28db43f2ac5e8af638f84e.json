@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61977d28db43f2ac5e8af638f84e",
+ "country": "tr",
+ "kind": "Outdated name",
+ "act": "regulation/icisleri-bakani/2007/11282",
+ "act_title": "KÖYLERE HİZMET GÖTÜRME BİRLİĞİ İHALE YÖNETMELİĞİ",
+ "provision": "regulation/icisleri-bakani/2007/11282#art:19",
+ "quoted_words": "a) Birliğin yapacağı ve yaklaşık maliyeti katma değer vergisi hariç olmak üzere 30.000,00 YTL’nı aşmayan mal ve hizmet alımları ile yapım işleri.",
+ "reason": "states an amount in YTL, which ceased on 2008-12-31 (new lira; the old lira was exchanged 1 000 000:1), in text in force from 2024-09-03",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11282&MevzuatTertip=5",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "tr",
+ "provision_key": "p:023mex959",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed2fcaa26a3f3421c8d53ba67a71",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:6",
+ "quoted_words": "(c) cooperate with any animal health surveillance scheme or inspection required or recommended by Article 10 of, or Part B of Annex III to, Directive 2006/88/EC, and comply with any other surveillance requirement imposed by the Minister.",
+ "reason": "cites Directive 2006/88/EC, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5v92c",
+ "proof_ids": []
+}

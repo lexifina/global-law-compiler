@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d7679ddc20e8bbc79503df628791",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-04-16-140197",
+ "act_title": "Arrêté du 16 avril 2010 relatif aux aides accordées au titre des investissements dans les industries agroalimentaires dans le cadre du programme de développement rural hexagonal",
+ "provision": "textes/arrete/2010/arrete-2010-04-16-140197#art:16",
+ "quoted_words": "Conformément aux dispositions de l'article 31-1 du règlement (CE) n° 1975/2006 modifié, si la différence entre le montant A et le montant B est supérieure à 3 %, le montant à payer est calculé sur la base suivante : Montant à payer = B ― [A-B].",
+ "reason": "cites règlement (CE) n° 1975/2006, which is repealed since 2010-12-31 (replaced by CELEX 32011R0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpe6z3b",
+ "proof_ids": []
+}

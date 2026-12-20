@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d8e2c6f5019cd6621674c3090b08",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2021/240",
+ "act_title": "Vyhláška o ochraně zemědělské půdy před erozí",
+ "provision": "sb/2021/240#par:2",
+ "quoted_words": "i) plochou jedné plodiny souvislá plocha osetá nebo osázená konkrétní plodinou podle nařízení Evropského parlamentu a Rady (EU) č. 1307/2013<sup>4</sup>).",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2021/240",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dz06vaa",
+ "proof_ids": []
+}

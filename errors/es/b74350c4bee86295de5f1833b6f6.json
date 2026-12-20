@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b74350c4bee86295de5f1833b6f6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1999/BOE-A-1999-24005",
+ "act_title": "Real Decreto 1797/1999, de 26 de noviembre, sobre el control de las operaciones de pesca de buques de terceros países en aguas bajo soberanía o jurisdicción española.",
+ "provision": "estatal/real-decreto/1999/BOE-A-1999-24005#art:3",
+ "quoted_words": "ola, los buques de pesca de países terceros deberán disponer de la licencia de pesca y de un permiso de pesca especial previstos en el artículo 9 del Reglamento (CE) 1627/94, por el que se establecen disposiciones generales para los permisos de pesca especiales.\n\nLos capitanes de los buques de pesca",
+ "reason": "cites Reglamento (CE) 1627/94, which is repealed since 2011-05-06 (replaced by CELEX 32009R1224)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-24005",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpnqt3e",
+ "proof_ids": []
+}

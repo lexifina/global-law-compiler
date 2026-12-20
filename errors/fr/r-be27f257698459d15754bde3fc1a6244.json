@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:be27f257698459d15754bde3fc1a6244",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/21227_PLU_20231107",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Darois",
+ "provision": "acts/reglement/2023/21227_PLU_20231107#doc:2/chap:1~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_21227/92dd8226d50f9e98bcbfb3893e253ec5/21227_reglement_20231107.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a66zjc1",
+ "proof_ids": []
+}

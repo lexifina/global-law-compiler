@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7242bcdf598f50112bcc20cf51c0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/09/arrete-2008-09-05-460914",
+ "act_title": "Arrêté du 5 septembre 2008 modifiant l'arrêté du 21 juillet 2008 autorisant au titre de l'année 2009 l'ouverture d'un examen professionnel pour l'accès au grade d'inspecteur principal de l'action sanitaire et sociale du ministère de la santé, de la jeunesse, des sports et de la vie associative",
+ "provision": "2008/09/arrete-2008-09-05-460914#text",
+ "quoted_words": "Le dossier de candidature transmis par voie postale (formulaire d'inscription accompagné de la fiche de trois pages) devra être obligatoirement posté à l'adresse ci-dessous au plus tard le mercredi 30 septembre 2008, à minuit (le cachet de la poste faisant foi) :",
+ "reason": "'mercredi 30 septembre 2008': 2008-09-30 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mq7xe36",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_0f233830770f49ab",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "11295365b61ead98e6cba4f386e9",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "hg/2005/448",
+ "act_title": "Hotărârea Guvernului nr. 448/2005",
+ "provision": "hg/2005/448#art:12",
+ "quoted_words": "(2) Producătorii au obligația de a se înscrie până la data de 31 aprilie 2006 în registrul menționat la alin. (1), primind un număr de înregistrare ce va fi comunicat de aceștia tuturor rețelelor comerciale prin care sunt vândute EEE.",
+ "reason": "'31 aprilie 2006': no such date",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/115246",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zw0r391",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_1746c8954426b225",
+  "pf-a05ca6f52d0b#date_2006_4_31",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "653d292d6b79c01589fa24950c20",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2000/573-immigration",
+ "act_title": "Immigration Act, 2000 (Act 573)",
+ "provision": "acts/2000/573-immigration#sec:49",
+ "quoted_words": "(4) A person who contravenes subsection (2) commits an offence and is on summary conviction liable to a term of imprisonment of not less than three months or to a fine of not less than five hundred thousand cedis or to both.",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2000-02-02",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1860",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzcra0",
+ "proof_ids": []
+}

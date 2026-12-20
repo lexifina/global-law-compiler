@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8d4673cf25fe46892767e7e86446",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-10-632490",
+ "act_title": "Arrêté du 10 décembre 2015 autorisant au titre de l'année 2016 l'ouverture et fixant la date des épreuves écrites du concours pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2015/12/arrete-2015-12-10-632490#text",
+ "quoted_words": "es éventuelles devra être confié directement aux services postaux en temps utile pour que l'enveloppe d'expédition puisse être oblitérée à la date du lundi 22 janvier 2016 au plus tard (le cachet de la poste faisant foi) à l'adresse indiquée dans la notice explicative.\n\nTout dossier papier parvenant",
+ "reason": "'lundi 22 janvier 2016': 2016-01-22 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpgdcb6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_03f3b3647067227e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

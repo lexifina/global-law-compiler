@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8076f916e1ac3a13cfed8b3f2dc1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2017/204",
+ "act_title": "Besluit infrastructuur alternatieve brandstoffen",
+ "provision": "amvb/2017/204#art:1",
+ "quoted_words": "– biobrandstoffen, zoals gedefinieerd in artikel 2, punt i), van Richtlijn 2009/28/EG van het Europees Parlement en de Raad van 23 april 2009 ter bevordering van het gebruik van energie uit hernieuwbare bronnen en houdende wijziging en intrekking van Richtlijn 2001/77/EG en Richtlijn 2003/30/EG;",
+ "reason": "cites Richtlijn 2009/28/EG, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "https://wetten.overheid.nl/BWBR0039567",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwa9v32",
+ "proof_ids": []
+}

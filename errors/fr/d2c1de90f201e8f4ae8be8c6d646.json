@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2c1de90f201e8f4ae8be8c6d646",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624261",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à l'homologation communautaire (CE) des réservoirs de carburant des véhicules à moteur à deux ou trois roues et des quadricycles à moteur et à la réception communautaire (CE) de ces véhicules en ce qui concerne l'installation des réservoirs de carburant",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624261#art:2",
+ "quoted_words": "à moteur est accordée par le ministre chargé des transports aux réservoirs de carburant conformes aux dispositions de l'annexe I du chapitre 6 de la directive 97/24/CE susvisée.",
+ "reason": "cites directive 97/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m9a7xcf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4f0e7e3be9dcd5afee2b5915a1bb6fac",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "directive/2002/57",
+ "act_title": "Council Directive 2002/57/EC of 13 June 2002 on the marketing of seed of oil and fibre plants",
+ "provision": "directive/2002/57#art:15",
+ "quoted_words": "on on",
+ "reason": "same token",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0057",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j1vs4c2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "308b331a8458c39a232d22c75781",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16387",
+ "act_title": "Real Decreto 1644/2008, de 10 de octubre, por el que se establecen las normas para la comercialización y puesta en servicio de las máquinas.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16387#art:1",
+ "quoted_words": "3.º Los vehículos cubiertos por la Directiva 2002/24/CE del Parlamento Europeo y del Consejo, de 18 de marzo de 2002, relativa a la homologación de los vehículos de motor de dos o tres ruedas, y sus modificaciones, transpuesta por Real Decreto 2028/1986, de 6 de junio y sus modificaciones, con exclu",
+ "reason": "cites Directiva 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16387",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr9527a",
+ "proof_ids": []
+}

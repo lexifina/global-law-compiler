@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:60efc853dbc773e32118511339478b0e",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/naranjo/2024/reglamento-de-modificaciones-presupuestarias",
+ "act_title": "Reglamento municipal (2024-12-18)",
+ "provision": "municipal/naranjo/2024/reglamento-de-modificaciones-presupuestarias#art:13",
+ "quoted_words": "lunes 6 de agosto del 2010",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=103785&param2=144767&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00d4ntz7f",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_7be236905f746319",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

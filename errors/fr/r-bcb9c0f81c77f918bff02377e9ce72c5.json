@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bcb9c0f81c77f918bff02377e9ce72c5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/22034_PLU_20250624",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cavan",
+ "provision": "acts/reglement/2025/22034_PLU_20250624#art:322-3-1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22034/622727f4bc27ba7388b243ec9ef4761b/22034_reglement_20250624.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jw0gqcd",
+ "proof_ids": []
+}

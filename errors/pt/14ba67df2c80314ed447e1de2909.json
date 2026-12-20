@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14ba67df2c80314ed447e1de2909",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1997/228",
+ "act_title": "Decreto-Lei n.º 228/97",
+ "provision": "legislacao/decreto-lei/1997/228#pre",
+ "quoted_words": "eram as de concretização das normas de liquidação e cobrança previstas no regime transitório para 1997, consagrado no Decreto-Lei n.º 257-A/96, de 31 de de Dezembro, e que, ao abrigo de uma autorização legislativa concedida pela alínea d) do artigo 56.º da Lei n.º 10-B/96, de 23 de Março, se estabel",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-1997-641997",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ywq4na4",
+ "proof_ids": []
+}

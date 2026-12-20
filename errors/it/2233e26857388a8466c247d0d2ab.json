@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2233e26857388a8466c247d0d2ab",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto/1999/460",
+ "act_title": "Regolamento recante disciplina dei casi e delle procedure di conferimento ai centri di raccolta dei veicoli a motore o rimorchi rinvenuti da organi pubblici o non reclamati dai proprietari e di quelli acquisiti ai sensi degli articoli 927-929 e 923 del codice civile.",
+ "provision": "normativa/decreto/1999/460#art:2",
+ "quoted_words": "7. E' fatto divieto a chiunque di aprire le porte di un veicolo, di di scendere dallo stesso, nonche' di lasciare aperte le porte, senza essersi assicurato che cio' non costituisca pericolo o intralcio per gli altri utenti della strada.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdtgfc6",
+ "proof_ids": []
+}

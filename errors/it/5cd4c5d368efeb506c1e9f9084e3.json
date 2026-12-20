@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5cd4c5d368efeb506c1e9f9084e3",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1955/1224",
+ "act_title": "Riconoscimento della personalita' giuridica della Chiesa parrocchiale di Cristo Re, in Paparella San Marco (Trapani).",
+ "provision": "normativa/dpr/1955/1224#art:1",
+ "quoted_words": "Decreto del Presidente della Repubblica 18 ottobre 1955, col quale, sulla proposta del Ministro per l'interno, viene riconosciuta) la personalita' giuridica della Chiesa parrocchiale di Cristo Re, in Paparella San Marco (Trapani).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjavj8d",
+ "proof_ids": []
+}

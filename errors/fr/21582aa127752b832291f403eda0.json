@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "21582aa127752b832291f403eda0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-11-06-083040",
+ "act_title": "Arrêté du 6 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours externe sur titres pour le recrutement d'éducateurs de la protection judiciaire de la jeunesse",
+ "provision": "textes/arrete/2026/arrete-2026-11-06-083040#art:2",
+ "quoted_words": "ssibilité de s'inscrire par voie électronique, les candidats conservent la possibilité de retirer le dossier imprimé établi à cette fin, à compter du vendredi 7 décembre 2026 et jusqu'au lundi 8 janvier 2027 (le cachet de la poste faisant foi), délai de rigueur en écrivant à l'adresse de la directio",
+ "reason": "'vendredi 7 décembre 2026': 2026-12-07 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m29wd6d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_30daf7113c0105f9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

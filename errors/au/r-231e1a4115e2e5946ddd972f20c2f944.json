@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:231e1a4115e2e5946ddd972f20c2f944",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/C2025A00015",
+ "act_title": "Scams Prevention Framework Act 2025",
+ "provision": "acts/C2025A00015#sch:1~37",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2025A00015',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0034q2qa2",
+ "proof_ids": []
+}

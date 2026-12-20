@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f06ca0a5ec87170894ea7fe73b1",
+ "country": "si",
+ "kind": "Outdated name",
+ "act": "zakon/1995/zako361",
+ "act_title": "Zakon o izumih iz delovnega razmerja (ZPILDR)",
+ "provision": "zakon/1995/zako361#art:36",
+ "quoted_words": "Z denarno kaznijo najmanj 50.000 tolarjev se za prekršek kaznuje delavec, če v postopku pri Uradu delodajalcu ne nudi pomoči s pojasnili o izumu ter ne da potrebne izjave (drugi odstavek 11. člena).",
+ "reason": "states an amount in Slovenian tolar, which ceased on 2007-01-15, in text in force from 2007-02-20",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=ZAKO361",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sl",
+ "provision_key": "p:021m0eh82",
+ "proof_ids": []
+}

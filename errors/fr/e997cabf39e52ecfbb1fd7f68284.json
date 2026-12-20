@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e997cabf39e52ecfbb1fd7f68284",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-12-08-480119",
+ "act_title": "Arrêté du 8 décembre 2009 relatif à la procédure simplifiée d'autorisation de mise sur le marché des préparations naturelles peu préoccupantes à usage phytopharmaceutique",
+ "provision": "textes/arrete/2009/arrete-2009-12-08-480119#art:5",
+ "quoted_words": "― la demande porte sur une préparation naturelle peu préoccupante ne contenant que des substances actives inscrites à l'annexe I de la directive 91/414/CE, et pour laquelle une préparation phytopharmaceutique de composition équivalente a été autorisée en France depuis plus de dix ans.",
+ "reason": "cites directive 91/414/CE, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mq9vdb6",
+ "proof_ids": []
+}

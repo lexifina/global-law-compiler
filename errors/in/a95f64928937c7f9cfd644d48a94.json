@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a95f64928937c7f9cfd644d48a94",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "union-territories/lakshadweep/gazette/2021/03/03/lakshadweep-2021030321",
+ "act_title": "kind: \"gazette-notification\"",
+ "provision": "union-territories/lakshadweep/gazette/2021/03/03/lakshadweep-2021030321#pre",
+ "quoted_words": "VOL. LVI. No. 36 WEDNESDAY, 19th JANUARY, 2021 / 30th POUSA, 1942 (SAKA)",
+ "reason": "'WEDNESDAY, 19th JANUARY, 2021': 2021-01-19 is not a WEDNESDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0130y0a50",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7e2d76eea4c53e85",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

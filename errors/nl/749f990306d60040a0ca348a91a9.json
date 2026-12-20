@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "749f990306d60040a0ca348a91a9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1979/442",
+ "act_title": "Wet milieubeheer",
+ "provision": "wet/1979/442#art:9-4-1",
+ "quoted_words": "CE-markering: markering als bedoeld in besluit nr. 93/465/EEG van de Raad van de Europese Unie van 22 juli 1993 betreffende de modules voor de verschillende fasen van de conformiteitbeoordelingsprocedures en de voorschriften inzake het aanbrengen en het gebruik van de CE-markering van overeenstemmin",
+ "reason": "cites besluit nr. 93/465/EEG, which is repealed since 2008-07-08 (replaced by CELEX 32008D0768)",
+ "official_url": "https://wetten.overheid.nl/BWBR0003245",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nqxg88d",
+ "proof_ids": []
+}

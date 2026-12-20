@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5307b41a5a980b88ec52ba8ce413d06e",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2013",
+ "act_title": "",
+ "provision": "acts/reglamento/2013#scjn:96075",
+ "quoted_words": "viernes 10 de septiembre de 2013",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kvwqk5a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_12d6c5fddc30e520",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

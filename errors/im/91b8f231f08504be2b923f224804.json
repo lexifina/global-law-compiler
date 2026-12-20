@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "91b8f231f08504be2b923f224804",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2007/sd-0010-temporary-suspenston-of-parktng-places-order-2oo7",
+ "act_title": "(TEMPORARY SUSPENSTON OF PARKTNG PLACES) ORDER 2OO7",
+ "provision": "statutory-documents/2007/sd-0010-temporary-suspenston-of-parktng-places-order-2oo7#text",
+ "quoted_words": "This Order shall continue in force from 6.00am on Thursday 18 January 2006 until 6,00pm on Friday 9",
+ "reason": "'Thursday 18 January 2006': 2006-01-18 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_9a1e39d95cc77a95",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

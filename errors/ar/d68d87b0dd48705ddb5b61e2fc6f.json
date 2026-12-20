@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d68d87b0dd48705ddb5b61e2fc6f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2023/194-a6350a28cb67",
+ "act_title": "Resolución N° 194/2023",
+ "provision": "acts/resolution/2023/194-a6350a28cb67#pre",
+ "quoted_words": "Que, a la fecha de emisión de la presente resolución se encuentran sin funcionario designado la DIRECCIÓN NACIONAL DE TRANSPORTE AUTOMOTOR DE CARGAS dependiente de la la SUBSECRETARÍA DE TRANSPORTE AUTOMOTOR y la SUBSECRETARÍA DE TRANSPORTE AUTOMOTOR de la SECRETARÍA DE GESTIÓN DE TRANSPORTE.",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://biblioteca.arca.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:194%7Co:456%7Ca:2023%7Cf:04/04/2023",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00268w4df",
+ "proof_ids": []
+}

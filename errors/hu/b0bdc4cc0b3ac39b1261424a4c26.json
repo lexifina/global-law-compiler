@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b0bdc4cc0b3ac39b1261424a4c26",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2009/19-2009-korm-rendelet",
+ "act_title": "19/2009. (I. 30.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2009/19-2009-korm-rendelet#ann:2",
+ "quoted_words": "## 9.13.[^686] Ha a fogyasztásmérő és a házi nyomásszabályozó berendezés berendezés cseréjére a felhasználó állagmegóvási kötelezettségének megszegése miatt kerül sor, az ezzel kapcsolatos költségeket a felhasználó viseli akkor is, ha a mérő cseréje más ok miatt is szükségessé vált.",
+ "reason": "'berendezés berendezés': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2009-19-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00snvap40",
+ "proof_ids": []
+}

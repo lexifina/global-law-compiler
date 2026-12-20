@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0e6eaa89084ddabb118edb51fde0",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/weingesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/weingesetz-2009#par:57",
+ "quoted_words": "- 7. als Erzeuger oder Händler Erzeugnisse, die nicht von gesunder Beschaffenheit sind, entgegen Art. 10 der Verordnung (EG) Nr. 606/2009 aufbewahrt oder transportiert,",
+ "reason": "cites Verordnung (EG) Nr. 606/2009, which is repealed since 2019-12-06 (replaced by CELEX 32019R0934)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h9evdd",
+ "proof_ids": []
+}

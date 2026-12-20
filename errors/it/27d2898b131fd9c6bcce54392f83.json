@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "27d2898b131fd9c6bcce54392f83",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/regio-decreto/1941/217",
+ "act_title": "Dichiarazione formale dei fini della Confraternita dell'Immacolata dei Nobili, in Martina Franca (Taranto). (041U0217)",
+ "provision": "normativa/regio-decreto/1941/217#art:1",
+ "quoted_words": "R. decreto 3 febbraio 1941, col quale, sulla proposta del DUCE del Fascismo, Capo del Governo, Ministro per l'interno, viene provveduto alla dichiarazione formale dei fini della Confraternita dell'Immacolata dei Nobili, in Martina Franca Taranto).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cem9786",
+ "proof_ids": []
+}

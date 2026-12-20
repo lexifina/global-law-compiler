@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fcbeedbf29cb3e306dc9a4a8f2e5",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/portaria/1989/30",
+ "act_title": "Portaria n.º 30/89",
+ "provision": "legislacao/portaria/1989/30#text",
+ "quoted_words": "Decreto-Lei n.º 191-F/79, de 26 de Julho",
+ "reason": "1979-07-26; 1392/1423 act-date pairs for this number give 1979-06-26. Held start field also gives 1979-06-26. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/30-1989-609354",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zdwh784",
+ "proof_ids": []
+}

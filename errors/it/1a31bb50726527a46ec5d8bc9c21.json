@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1a31bb50726527a46ec5d8bc9c21",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/1624",
+ "act_title": "Trasferimento in proprieta' all'Ente per la trasformazione fondiaria",
+ "provision": "normativa/dpr/1952/1624#art:1",
+ "quoted_words": "formazione fondiaria ed agraria in Sardegna, nei confronti di Satta Tealdi Aldo fu Rosolino, relativo ai terreni ricadenti nel comune di Sassari Agro (provincia di Sassari, per una superficie di ettari 99.17.49, specificamente descritti nell'elenco n. 1 allegato al presente decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjexs2b",
+ "proof_ids": []
+}

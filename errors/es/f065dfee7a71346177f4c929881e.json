@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f065dfee7a71346177f4c929881e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2011/BOE-A-2011-18532",
+ "act_title": "Orden ITC/3219/2011, de 18 de noviembre, por la que se dictan normas para el cumplimiento del Reglamento (CE) n.º 443/2009 del Parlamento Europeo y del Consejo, de 23 de abril de 2009, por el que se establecen normas de comportamiento en materia de emisiones de los turismos nuevos como parte del enfoque integrado de la comunidad para reducir las emisiones de CO2 de los vehículos ligeros.",
+ "provision": "estatal/orden/2011/BOE-A-2011-18532#art:1",
+ "quoted_words": "los datos que permitan la confección de la información estadística a transmitir a la Comisión Europea, a fin de dar cumplimiento a lo dispuesto en el Reglamento (CE) n.º 443/2009, del Parlamento Europeo y del Consejo, de 23 de abril de 2009, por el que se establecen normas de comportamiento en mater",
+ "reason": "cites Reglamento (CE) n.º 443/2009, which is repealed since 2019-12-31 (replaced by CELEX 32019R0631)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-18532",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs32c94",
+ "proof_ids": []
+}

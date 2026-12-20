@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8653b49a0e92304f043e93a496f4",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo-civil",
+ "act_title": "CODIGO CIVIL PARA EL ESTADO DE QUINTANA ROO",
+ "provision": "codigo-civil#art:1712",
+ "quoted_words": "Artículo 1712.- Cuando no haya acuerdo unánime de de (sic) los herederos sobre la partición y el autor de la herencia no la hubiere hecho en su testamento, dicha partición deberá ser judicial.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=hTF27+Bm22HmIOkLTZzDm6q5DgXIa29I6B6TrN/Gp0nU4Zsj7HAQAUfQV8EfBopd",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01m7ppmc4",
+ "proof_ids": []
+}

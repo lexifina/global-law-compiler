@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd475ba8409f94b66f62929abd27",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:17",
+ "quoted_words": "6. De Minister voorziet in de openbaarmaking, bedoeld in artikel 49, vierde lid, laatste alinea, van verordening (EU) 1151/2012.",
+ "reason": "cites verordening (EU) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxped7",
+ "proof_ids": []
+}

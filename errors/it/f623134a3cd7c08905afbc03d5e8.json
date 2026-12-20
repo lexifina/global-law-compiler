@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f623134a3cd7c08905afbc03d5e8",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/2006/43",
+ "act_title": "Disposizioni in materia di professioni sanitarie infermieristiche, ostetrica, riabilitative, tecnico-sanitarie e della prevenzione e delega al Governo per l'istituzione dei relativi ordini professionali.",
+ "provision": "normativa/legge/2006/43#art:6",
+ "quoted_words": "Fino alla data del compimento dei corsi universitari di di durata triennale rinnovabile, e' regolato da contratti a tempo determinato, da stipulare, nel limite numerico indicato dall'art. 15-septies, comma 2, del decreto legislativo 30 dicembre 1992, n. 502, introdotto dall'art. 13 del decreto legis",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ck2cp73",
+ "proof_ids": []
+}

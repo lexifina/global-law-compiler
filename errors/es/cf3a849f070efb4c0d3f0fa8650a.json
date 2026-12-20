@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf3a849f070efb4c0d3f0fa8650a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2001/BOE-A-2001-940",
+ "act_title": "Real Decreto 4/2001, de 12 de enero, por el que se establece un régimen de ayudas a la utilización de métodos de producción agraria compatibles con el medio ambiente.",
+ "provision": "estatal/real-decreto/2001/BOE-A-2001-940#art:1-7",
+ "quoted_words": "actividades de control de las ayudas comprenderán tanto controles administrativos como inspecciones sobre el terreno, en los términos previstos en el Reglamento (CEE) 3887/1992, de la Comisión, de 23 de diciembre, por el que se establecen las normas de aplicación del sistema integrado de gestión y c",
+ "reason": "cites Reglamento (CEE) 3887/1992, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq05gab",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a63bde193906a13783a487d17ea",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/rbcl/2014/2014-12-15-n1",
+ "act_title": "Règlement de la Banque centrale du Luxembourg 2014/N° 19 du 15 décembre 2014 modifiant le règlement de la Banque centrale du Luxembourg 2014/N° 18 du 21 août 2014 mettant en oeuvre l'orientation BCE/2014/31 relative à des mesures temporaires supplémentaires concernant les opérations de refinancement de l'Eurosystème et l'éligibilité des garanties et modifiant l'orientation BCE/2007/9",
+ "provision": "acts/rbcl/2014/2014-12-15-n1#art:3",
+ "quoted_words": "1Orientation BCE/2014/31 du 9 juillet 2014 relative à des mesures temporaires supplémentaires concernant les opérations de refinancement de l'Eurosystème et l'éligibilité des garanties et modifiant l'orientation BCE/2007/9 (JO L 240 du 13.8.2014, p. 28.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rbcl/2014/12/15/n1/jo",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hrj2b79",
+ "proof_ids": []
+}

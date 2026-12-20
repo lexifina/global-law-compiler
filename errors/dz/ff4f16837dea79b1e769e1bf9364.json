@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff4f16837dea79b1e769e1bf9364",
+ "country": "dz",
+ "kind": "Repeated word",
+ "act": "acts/statute/1996/ordonnance-96-01",
+ "act_title": "Ordonnance n° 96-01 fixant les règles régissant l’artisanat et les métiers",
+ "provision": "acts/statute/1996/ordonnance-96-01#pre",
+ "quoted_words": "Vu l'ordonnance n° 95-22 du du 29 Rabie El Aouel 1415",
+ "reason": "'du du': the word is printed twice",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/1996/F1996003.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00g7eh5f6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7439c4509dbba5c480f40dd59a8a",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-1-1",
+ "act_title": "Gemeindeordnung",
+ "provision": "1-1-1#art:11bis",
+ "quoted_words": "1 Die in § 10 lit. a. genannten Geldbeträge sind einer Teilindexierung unterstellt. Sie werden jeweils nach Erreichen einer Teuerung von 10% (Basis Landesindex der Konsumentenpreise Dezember 2020 = 100%, gerundet auf CHF 5'000.00, angepasst.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://muttenz.tlex.ch/app/de/texts_of_law/1.1-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b4rgea5",
+ "proof_ids": []
+}

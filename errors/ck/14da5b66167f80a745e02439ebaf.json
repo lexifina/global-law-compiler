@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14da5b66167f80a745e02439ebaf",
+ "country": "ck",
+ "kind": "Punctuation",
+ "act": "acts/international-companies-act-1981-82",
+ "act_title": "INTERNATIONAL COMPANIES ACT 1981-82",
+ "provision": "acts/international-companies-act-1981-82#sec:209",
+ "quoted_words": "(b) the company has complied with the provisions of this Act including the payment of all fees); and",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00bjqzp07",
+ "proof_ids": []
+}

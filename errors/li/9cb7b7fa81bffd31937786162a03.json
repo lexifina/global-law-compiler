@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9cb7b7fa81bffd31937786162a03",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:26",
+ "quoted_words": "ktes und zur Schaffung gleicher Wettbewerbsbedingungen zusammen; bei der Zusammenarbeit werden die Bestimmungen und Verfahren nach Art. 38 und 39 der Richtlinie 2009/72/EG befolgt.\n\n- 22. Sie setzt alle rechtsverbindlichen Entscheide der ESA um.\n\n- 23. Sie schlichtet in Streitfällen nach Art. 32.\n\n-",
+ "reason": "cites Richtlinie 2009/72/EG, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba530a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f526e62ebd0c2454645faad7f2c0a423",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/1993/law-1993-c2607-053619-68378139",
+ "act_title": "老人福祉法による費用の徴収に関する規則",
+ "provision": "acts/regulation/1993/law-1993-c2607-053619-68378139#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-053619-68378139&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1eft4d",
+ "proof_ids": []
+}

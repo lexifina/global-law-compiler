@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58235288efa3deaaeb3a6ef06c58",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/1896/100",
+ "act_title": "n. 100 Regolamento per le immissioni nelle fogne e negli acquedotti sotterranei",
+ "provision": "acts/regolamento/1896/100#art:1",
+ "quoted_words": "Per le fabbriche (di nuova, costruzione i progetti di fognatura dovranno",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.comune.torino.it/amministrazione/documenti-dati/documenti/n-100-regolamento-per-immissioni-nelle-fogne-negli-acquedotti-sotterranei",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01c0wer0a",
+ "proof_ids": []
+}

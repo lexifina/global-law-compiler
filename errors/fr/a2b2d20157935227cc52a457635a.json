@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a2b2d20157935227cc52a457635a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1992/11/arrete-1992-10-29-726283",
+ "act_title": "Arrêté du 29 octobre 1992 autorisant au titre de la session 1993 l'ouverture de concours d'accès au 2e grade du corps des professeurs des écoles de rééducation professionnelle de l'Office national des anciens combattants et victimes de guerre (femmes et hommes)",
+ "provision": "1992/11/arrete-1992-10-29-726283#text",
+ "quoted_words": "Les dossiers préimprimés seront soit déposés à l'Office national des anciens combattants et victimes de guerre le mardi 2 décembre 1992, à 17 heures au plus tard, soit confiés aux services postaux en temps utile pour que l'enveloppe soit oblitérée au plus tard le 2 décembre 1992, à minuit, le cachet",
+ "reason": "'mardi 2 décembre 1992': 1992-12-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m16yg90",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7405f0310480a0a3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

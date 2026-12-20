@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "177ec5fb36c83881e3b558fa62a4",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2016/enacom-resolucion-2016-r64017",
+ "act_title": "Resolución 9236 -E ENACOM/16",
+ "provision": "acts/resolucion/2016/enacom-resolucion-2016-r64017#text",
+ "quoted_words": "correspondiente Orden de Pago hasta la suma total de de PESOS CUARENTA MIL ($ 40.000,00), a favor",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2016/res9236.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00273vvb5",
+ "proof_ids": []
+}

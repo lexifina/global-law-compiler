@@ -1,0 +1,8 @@
+name = "proofsigntests"
+version = "0.1.0"
+defaultTargets = ["ProofSignTests"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofSignTests"
+roots = ["Approved", "Basis", "BasisProof", "Control", "Inputs", "Juris", "Juris.Certificate", "Juris.Checks", "Juris.Diff", "Juris.Finite", "Juris.Intervals", "Juris.Literal", "Juris.Parts", "Juris.Paths", "Juris.Reading", "Juris.Table", "Juris.Walk", "Results", "Run", "Use"]

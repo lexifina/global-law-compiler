@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cddd50fcc05e1c11f344a273e428",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:47",
+ "quoted_words": "von land- oder forstwirtschaftlichen Zug- und Arbeitsmaschinen sowie anderen Arbeitsmaschinen und Staplern –, soweit sie in den Anwendungsbereich der Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Maßnahmen gegen die Verunreinigung d",
+ "reason": "cites Richtlinie 70/220/EWG, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8ta8",
+ "proof_ids": []
+}

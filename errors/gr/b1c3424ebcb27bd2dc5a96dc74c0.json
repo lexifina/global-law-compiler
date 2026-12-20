@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b1c3424ebcb27bd2dc5a96dc74c0",
+ "country": "gr",
+ "kind": "Numbers and dates",
+ "act": "codes/road-traffic-code",
+ "act_title": "Κώδικας Οδικής Κυκλοφορίας (ΚΟΚ)",
+ "provision": "codes/road-traffic-code#art:33",
+ "quoted_words": "γ) Η μεταφορά ανηλίκων έως πέντε (8) ετών με μοτοσικλέτα ή μοτοποδήλατο, εφόσον δε συγκρατούνται με εγκεκριμένο σύστημα συγκράτησης κατάλληλο για την ηλικία, το ύψος και το βάρος τους.",
+ "reason": "'πέντε (8)': the words say 5, the figures 8",
+ "official_url": "https://api.et.gr/apiLAW/1/1999/2696/pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "el",
+ "provision_key": "p:00r5d8q0c",
+ "proof_ids": []
+}

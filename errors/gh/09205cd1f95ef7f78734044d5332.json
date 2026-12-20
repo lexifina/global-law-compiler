@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09205cd1f95ef7f78734044d5332",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/2006/708-insolvency",
+ "act_title": "Insolvency Act, 2006 (Act 708)",
+ "provision": "acts/2006/708-insolvency#sec:65",
+ "quoted_words": "(a) unless the debtor's indebtedness to the applicant, or to the applicants collectively, comprises new debts in liquidated sums of money payable immediately and amounting to at least two hundred and fifty thousand cedis; and",
+ "reason": "states an amount in cedi (before redenomination), which ceased on 2007-07-01 (redenomination of 1 July 2007, ten thousand cedis to one Ghana cedi), in text in force from 2006-04-18",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1870",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtzh3bf",
+ "proof_ids": []
+}

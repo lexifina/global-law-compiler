@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79d94f7f11dad40c1a45b2ab757b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2023/BOE-A-2023-7053",
+ "act_title": "Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión.",
+ "provision": "estatal/ley/2023/BOE-A-2023-7053#art:1-35",
+ "quoted_words": "sgos comerciales de sus clientes, siempre que estos últimos sean exclusivamente empresas eléctricas locales en la definición del artículo 2.35, de la Directiva 2009/72/CE del Parlamento Europeo y del Consejo, de 13 de julio de 2009, o compañías de gas natural en la definición del artículo 2.1 de la",
+ "reason": "cites Directiva 2009/72/CE, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7053",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hw5sm3e",
+ "proof_ids": []
+}

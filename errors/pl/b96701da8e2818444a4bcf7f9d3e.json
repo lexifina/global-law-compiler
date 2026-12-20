@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b96701da8e2818444a4bcf7f9d3e",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2016/63",
+ "act_title": "Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 4 stycznia 2016 r. w sprawie krajowego rejestru infrastruktury kolejowej",
+ "provision": "rozporzadzenie/2016/63#par:3",
+ "quoted_words": "estru RINF oraz szczegółowy zakres danych rejestrowych w nim ujętych, w tym opis formatu danych rejestrowych określa tabela w pkt 3.3.3 załącznika do decyzji wykonawczej Komisji 2014/880/UE z dnia 26 listopada 2014 r. w sprawie wspólnych specyfikacji rejestru infrastruktury kolejowej i uchylającej d",
+ "reason": "cites decyzji wykonawczej Komisji 2014/880/UE, which is repealed since 2019-06-15 (replaced by CELEX 32019R0777)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2016/63",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xktqm36",
+ "proof_ids": []
+}

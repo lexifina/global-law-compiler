@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:016ea6d3fd5a3a71368651280df2",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/regio-decreto/1930/1398-030u1398",
+ "act_title": "Il Codice Penale in allegato al presente decreto è stato pubblicato nel vol. VI della Raccolta Ufficiale delle leggi e dei decreti del Regno d'Italia del 1930.",
+ "provision": "normativa/regio-decreto/1930/1398-030u1398#art:500-999/art:727bis",
+ "quoted_words": "92/43/CE",
+ "reason": "92/43: 152/152 European mentions use EEC, consistent with 1992 numbering. Held title: Council Directive 92/43/EEC of 21 May 1992 on the conservation of natura. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ckh9p76",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c6b05db484f23f8e991d54f05a8",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2013/sv140-29607",
+ "act_title": "Правилник за лиценцирање на пензиски друштва",
+ "provision": "pravilnik/2013/sv140-29607#art:14",
+ "quoted_words": "Дозволата за основање на друштво за управување со задолжителни пензиски фондови и условното одобрение за управување со задолжителен пензиски пензиски фонд се издаваат по објавувањето на решението во „Службен весник на Република Македонија”.",
+ "reason": "'пензиски пензиски': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=29607",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1nmc0e",
+ "proof_ids": []
+}

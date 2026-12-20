@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1096a5d752a1fd4547c608415d0c",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/2010/westminster-2010-03-30",
+ "act_title": "Zoning Ordinance",
+ "provision": "acts/ordinance/2010/westminster-2010-03-30#sec:120",
+ "quoted_words": "maximum of ten (42) cu. yds. and/or maximum thirty (30”) inch grade change within a one year",
+ "reason": "'ten (42)': the words say 10, the figures 42",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Westminster_RevisionsAdopted_Bylaws_January_2010.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274vnz58",
+ "proof_ids": []
+}

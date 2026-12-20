@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4428c9935febd695657fb36ce8ec",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2018/122052020016",
+ "act_title": "Kasutusest välja langenud ehitise lammutamise toetuse tingimused ja kord",
+ "provision": "acts/maarus/2018/122052020016#par:13",
+ "quoted_words": "7) asjaolu, et toetus on vähese tähtsusega abi komisjoni määruse (EL) nr 1407/2013 artikli 3 tähenduses;",
+ "reason": "cites määruse (EL) nr 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.riigiteataja.ee/akt/122052020016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00gqr2p7c",
+ "proof_ids": []
+}

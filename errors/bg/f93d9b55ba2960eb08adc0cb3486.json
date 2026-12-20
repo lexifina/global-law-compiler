@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f93d9b55ba2960eb08adc0cb3486",
+ "country": "bg",
+ "kind": "List numbering",
+ "act": "naredba/2004/dv090-18588",
+ "act_title": "Наредба № 3 от 9 юни 2004 г. за устройството на електрическите уредби и електропроводните линии",
+ "provision": "naredba/2004/dv090-18588#art:1213",
+ "quoted_words": "(4) При промишлени уредби, разполагани в производствените помещения, пресният въздух се подава от самите помещения, като при необходимост се филтрира.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=18588",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005c5ws6b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_1041b9f951872142",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

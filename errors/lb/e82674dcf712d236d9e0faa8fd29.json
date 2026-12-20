@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e82674dcf712d236d9e0faa8fd29",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2007/10/146-218178",
+ "act_title": "عرض وزارة المالية لملف عقود المتعاقدين في مجال المعلوماتية في كل من مديرية المالية العامة والمديرية العامة للشؤون العقارية",
+ "provision": "القرارات/2007/10/146-218178#text",
+ "quoted_words": "ـ المرسوم رقم 14940 تاريخ 18/7/1970 احداث ملاك دائم في المركز الإلكتروني).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=218178&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h2qf24f",
+ "proof_ids": []
+}

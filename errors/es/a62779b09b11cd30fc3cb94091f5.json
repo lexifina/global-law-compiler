@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a62779b09b11cd30fc3cb94091f5",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-10459",
+ "act_title": "Real Decreto 775/2011, de 3 de junio, por el que se aprueba el Reglamento de la Ley 34/2006, de 30 de octubre, sobre el acceso a las profesiones de Abogado y Procurador de los Tribunales.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-10459#dfsegunda",
+ "quoted_words": "Se autoriza a los Ministros de Justicia y de Educación para que mediante Orden conjunta dicten cuantas disposiciones sean necesarias para la aplicación y desarrollo de de este real decreto.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-10459",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrwzd73",
+ "proof_ids": []
+}

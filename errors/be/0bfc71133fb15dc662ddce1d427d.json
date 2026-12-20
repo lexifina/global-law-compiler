@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0bfc71133fb15dc662ddce1d427d",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/wallonia-service/2022/2023030576",
+ "act_title": "21 DECEMBRE 2022. - Décret contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2023",
+ "provision": "decret/wallonia-service/2022/2023030576#art:63",
+ "quoted_words": "ers les articles de base 33.12 et 43.02 (les domaines fonctionnels 109.004 (code SEC 33) et 109.021 (code SEC 43)) du programme 21 programme WBFIN 109) de la division organique 18.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/decret/2022/12/21/2023030576/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:003ztvj48",
+ "proof_ids": []
+}

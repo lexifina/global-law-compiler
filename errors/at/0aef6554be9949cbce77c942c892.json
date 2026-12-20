@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0aef6554be9949cbce77c942c892",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/hg",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/hg#par:3",
+ "quoted_words": "- d) Annahme von Förderungen und Weiterleitung dieser Förderungen oder Teile dieser an Begünstigte oder andere teilnehmende Einrichtungen sowie eigenständige Verfügung über diese Förderungen im Rahmen der Vorgaben der Verordnung (EU) Nr. 1288/2013 und daran anschließende Folgeprogramme und",
+ "reason": "cites Verordnung (EU) Nr. 1288/2013, which is repealed since 2020-12-31 (replaced by CELEX 32021R0817)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hcsx15",
+ "proof_ids": []
+}

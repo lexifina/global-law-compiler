@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9b8d201b4f6fad9186619512f75",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo-electoral",
+ "act_title": "CODIGO ELECTORAL DEL ESTADO DE COLIMA",
+ "provision": "codigo-electoral#art:295",
+ "quoted_words": "III. El incumplimiento, en lo conducente, de de (sic) las disposiciones contenidas en la LEGIPE, la Ley General de Partidos Políticos, este CÓDIGO y demás normatividad aplicable.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=DoCOr7z6Du2Mrh7oxD/3ykXOGaG3SlvXPbAMc6Tqcsg1GaXsW3zaPAAuMVtA334U",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01krad9c6",
+ "proof_ids": []
+}

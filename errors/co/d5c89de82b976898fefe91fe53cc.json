@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d5c89de82b976898fefe91fe53cc",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2009/icbf-resolucion-4533-2009",
+ "act_title": "RESOLUCIÓN 4533 2009 Por la cual se expiden los Lineamientos Técnico Administrativos de las Unidades de Atención Integral y Recuperación Nutricional para la Primera Infancia.",
+ "provision": "acts/resolución/2009/icbf-resolucion-4533-2009#art:52",
+ "quoted_words": "Número de niños y niñas que reingresan durante seis meses/ Número de de egresos en el mismo periodo",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-4533-de-2009",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cywv8da",
+ "proof_ids": []
+}

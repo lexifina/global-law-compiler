@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b407e044f5b3b8da32a71136e678",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/21",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione autonoma Valle d'Aosta (legge finanziaria per gli anni 2004/2006). Modificazioni di leggi regionali ed altri interventi.",
+ "provision": "acts/legge-regionale/2003/21#art:9",
+ "quoted_words": "vizi per l'impiego, e' determinata per il triennio 2004/2006 in euro 12.657.789, di cui euro 4.219.263 rispettivamente per gli anni 2004, 2005 e 2006 (obiettivo programmatico 2.2.2.16, capitolo 26010.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/04/24/004R0118/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhwekfd",
+ "proof_ids": []
+}

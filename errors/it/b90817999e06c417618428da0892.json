@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b90817999e06c417618428da0892",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/decreto-del-presidente-della-provincia/2003/23",
+ "act_title": "Regolamento per la concessione dell'assegno di studio agli studenti frequentanti le scuole a carattere non statale del contributo in conto gestione, in attuazione capo III della legge provinciale 9 novembre 1990, n. 29 (Norme in materia di autonomia e scuole, organi collegiali e diritto allo studio).",
+ "provision": "acts/decreto-del-presidente-della-provincia/2003/23#art:8",
+ "quoted_words": "manda presentata per ottenere l'assegno di studio, secondo le modalita' previste dal decreto del Presidente della Repubblica 28 dicembre 2000, n. 445 (Testo unico delle disposizioni legislative e regolamentari in materia di documentazione amministrativa. A tal fine il servizio competente puo' acquis",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/12/20/003R0798/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0j0r54",
+ "proof_ids": []
+}

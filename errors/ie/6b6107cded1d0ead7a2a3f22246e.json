@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b6107cded1d0ead7a2a3f22246e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1982/3-transport-tour-operators-and-travel-agents-act-1982",
+ "act_title": "Transport (Tour Operators and Travel Agents) Act 1982",
+ "provision": "acts/1982/3-transport-tour-operators-and-travel-agents-act-1982#sec:2",
+ "quoted_words": "(b) if the retailer or organiser is established in another Member State, measures giving effect to Article 7 of Council Directive No. 90/314/EEC of 13 June 1990in the other Member State;",
+ "reason": "cites Directive No. 90/314/EEC, which is repealed since 2018-06-30 (replaced by CELEX 32015L2302)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1982/act/3/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vsn7hf6",
+ "proof_ids": []
+}

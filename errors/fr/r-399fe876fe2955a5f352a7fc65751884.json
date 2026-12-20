@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:399fe876fe2955a5f352a7fc65751884",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-penitentiaire",
+ "act_title": "Code pénitentiaire",
+ "provision": "codes/code-penitentiaire#art:r761-3",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00nkdf28d",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d6cefef186cccb00ca506f314dbe",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/01/arrete-2004-01-06-797926",
+ "act_title": "Arrêté du 6 janvier 2004 autorisant au titre de l'année 2004 l'ouverture d'un examen professionnel pour l'accès au grade de technicien de laboratoire de classe supérieure des écoles nationales des mines",
+ "provision": "2004/01/arrete-2004-01-06-797926#text",
+ "quoted_words": "date limite d'envoi des dossiers d'inscription (le cachet de la poste faisant foi) et la date de fin de confirmation des inscriptions sont fixées au lundi 5 mars 2004 jusqu'à 18 heures, délai de rigueur, au bureau des concours du ministère de l'économie, des finances et de l'industrie, sur internet",
+ "reason": "'lundi 5 mars 2004': 2004-03-05 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kgn4083",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_f6843e21476a5398",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

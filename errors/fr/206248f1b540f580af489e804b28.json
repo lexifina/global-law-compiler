@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "206248f1b540f580af489e804b28",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/08/arrete-2004-08-09-806417",
+ "act_title": "Arrêté du 9 août 2004 autorisant pour l'année 2005 l'ouverture du troisième concours de recrutement d'attachés d'administration scolaire et universitaire",
+ "provision": "2004/08/arrete-2004-08-09-806417#text",
+ "quoted_words": "- soit déposés avant le vendredi 15 octobre 2005, à 17 heures au plus tard ;",
+ "reason": "'vendredi 15 octobre 2005': 2005-10-15 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqj2ndd",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_eda71422d57f980a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

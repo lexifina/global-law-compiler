@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd0ff433f900510a926f462d2328",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvo_2013",
+ "act_title": "Straßenverkehrs-Ordnung",
+ "provision": "bund/gesetze/stvo_2013#par:18",
+ "quoted_words": "e) den Vorschriften der Richtlinie 2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 2001 über besondere Vorschriften für Fahrzeuge zur Personenbeförderung mit mehr als acht Sitzplätzen außer dem Fahrersitz und zur Änderung der Richtlinien 70/156/EWG und 97/27/EG (ABl. L 42 vom",
+ "reason": "cites Richtlinie 2001/85/EG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f64c058",
+ "proof_ids": []
+}

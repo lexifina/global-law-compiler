@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "367cccba364c3e99277a54436c2d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/regio-decreto/1935/497",
+ "act_title": "Modificazioni alle piante organiche dei personali: amministrativo, alienistico, di educazione e sorveglianza, tecnico industriale ed agricolo, e del personale aggregato, degli Istituti di prevenzione e di pena. (035U0497)",
+ "provision": "normativa/regio-decreto/1935/497#art:13",
+ "quoted_words": "3° legislazione sociale (legge sull'assicurazione obbligatoria sugli infortuni sul lavoro - leggi sull'assicurazione obbligatoria contro la invalidita' e vecchiaia degli operai - legge sull'assicurazione obbligatoria contro la tubercolosi, nonche' quella contro le malattie professionali.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cd4eq21",
+ "proof_ids": []
+}

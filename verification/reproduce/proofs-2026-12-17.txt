@@ -1,0 +1,146 @@
+# Test of docs/reproduce/proofs.md, 2026-12-17T12:24Z
+# Guide commit 982c1050571c2fff65fe57664c1fc88401acabd5; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# This run used a draft (982c1050571c2fff65fe57664c1fc88401acabd5) of the guide commit; the commands of this page are identical in 98ab3308.
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$$ deactivate nondestructive
+$$ '[' -n '' ']'
+$$ '[' -n '' ']'
+$$ hash -r
+$$ '[' -n '' ']'
+$$ unset VIRTUAL_ENV
+$$ unset VIRTUAL_ENV_PROMPT
+$$ '[' '!' nondestructive = nondestructive ']'
+$$ '[' linux-gnu = cygwin ']'
+$$ '[' linux-gnu = msys ']'
+$$ export VIRTUAL_ENV=<work>/run/.venv
+$$ VIRTUAL_ENV=<work>/run/.venv
+$$ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ PATH=<work>/run/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$$ export PATH
+$$ '[' -n '' ']'
+$$ '[' -z '' ']'
+$$ _OLD_VIRTUAL_PS1=
+$$ PS1='(.venv) '
+$$ export PS1
+$$ VIRTUAL_ENV_PROMPT='(.venv) '
+$$ export VIRTUAL_ENV_PROMPT
+$$ hash -r
+$ python -m pip --isolated --disable-pip-version-check install --no-cache-dir --only-binary=:all: --no-deps z3-solver==5.5.0.0
+Collecting z3-solver==5.5.0.0
+  Downloading z3_solver-5.5.0.0-py3-none-manylinux_2_27_x86_64.whl.metadata (777 bytes)
+Downloading z3_solver-5.5.0.0-py3-none-manylinux_2_27_x86_64.whl (40.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.3/40.3 MB 56.7 MB/s eta 0:00:00
+Installing collected packages: z3-solver
+Successfully installed z3-solver-5.5.0.0
+$ curl -qfsSL --max-time 70 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.35.0/lean-4.35.0-linux.tar.zst
+$ echo '7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d  lean.tar.zst'
+$ sha256sum -c -
+lean.tar.zst: OK
+$ tar --zstd -xf lean.tar.zst
+$ export PATH=<work>/run/lean-4.35.0-linux/bin:<work>/run/.venv/bin:<work>/run/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$ PATH=<work>/run/lean-4.35.0-linux/bin:<work>/run/.venv/bin:<work>/run/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$ export LEAN_NUM_THREADS=2
+$ LEAN_NUM_THREADS=2
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+$ lake --version
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+$ z3 -version
+Z3 version 5.5.0 - 64 bit
+$ PROOFS=1cc24ae4dd9d17ea91032307bf4eafc141d5289b
+$ git -C <work>/glc cat-file -t 1cc24ae4dd9d17ea91032307bf4eafc141d5289b
+commit
+$ git -C <work>/glc archive 1cc24ae4dd9d17ea91032307bf4eafc141d5289b lean z3 tools verification/proofs.md MANIFEST.md
+$$ git get-tar-commit-id
+$ test 1cc24ae4dd9d17ea91032307bf4eafc141d5289b = 1cc24ae4dd9d17ea91032307bf4eafc141d5289b
+$$ mktemp -d
+$ P=/tmp/tmp.si9ZJRN47p
+$ tar -xf proof.tar -C /tmp/tmp.si9ZJRN47p
+$ cd /tmp/tmp.si9ZJRN47p
+$ cd lean/prelude
+$ lake build
+info: proofprelude: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+ℹ [2/6] Built Birth (4.3s)
+ℹ [3/6] Built Compose (9.5s)
+info: Compose.lean:363:0: 'Compose.positive_seats' does not depend on any axioms
+info: Compose.lean:364:0: 'Compose.subtract_seats' does not depend on any axioms
+ℹ [4/6] Built Relay (2.6s)
+ℹ [5/6] Built Core (11s)
+info: Core.lean:188:0: 'outside' does not depend on any axioms
+Build completed successfully (6 jobs).
+$ cd z3/wave/wlform-intl
+$ z3 -smt2 -T:30 B1.smt2
+sat
+sat
+sat
+unsat
+unsat
+sat
+unsat
+unsat
+unsat
+unsat
+unsat
+sat
+unsat
+unsat
+unsat
+unsat
+unsat
+unsat
+sat
+unsat
+$$ mktemp -d
+$ P=/tmp/tmp.1wSYnvC9uw
+$ tar -xf proof.tar -C /tmp/tmp.1wSYnvC9uw
+$ cd /tmp/tmp.1wSYnvC9uw
+$ python3 -IB tools/recheck_lean.py
+agrees built 4
+agrees replayed 4
+bands built 30
+bands replayed 30
+bulk-replay built 2
+bulk-replay replayed 2
+front built 16
+front replayed 16
+improved built 21
+improved replayed 21
+juris built 116
+juris replayed 116
+juris audit 80
+lawspec built 39
+lawspec replayed 39
+order-bounds built 14
+order-bounds replayed 14
+prelude built 4
+prelude replayed 4
+rule-span built 12
+rule-span replayed 12
+sharing-helpers built 7
+sharing-helpers replayed 7
+sign-tests built 20
+sign-tests replayed 20
+span built 23
+span replayed 23
+standard built 115
+standard replayed 115
+trace built 23
+trace replayed 23
+weekday built 6
+weekday replayed 6
+$ git -C <work>/glc archive 1cc24ae4dd9d17ea91032307bf4eafc141d5289b lean z3 standard tools verification/proofs.md MANIFEST.md
+$$ git get-tar-commit-id
+$ test 1cc24ae4dd9d17ea91032307bf4eafc141d5289b = 1cc24ae4dd9d17ea91032307bf4eafc141d5289b
+$$ mktemp -d
+$ P=/tmp/tmp.sVNQFE8x2b
+$ tar -xf expanded.tar -C /tmp/tmp.sVNQFE8x2b
+$ cd /tmp/tmp.sVNQFE8x2b
+$ python3 -IB -
+157 3834 2632 1202
+# exit 0
+# end 2026-12-17T13:00Z

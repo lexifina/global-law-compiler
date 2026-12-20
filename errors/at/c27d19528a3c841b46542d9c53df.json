@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c27d19528a3c841b46542d9c53df",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2013/aifmg",
+ "act_title": "",
+ "provision": "bundesgesetze/2013/aifmg#par:2",
+ "quoted_words": "(2) Für die Zwecke von Abs. 1 Z 30 finden die Art. 13 bis 16 der Richtlinie 2006/49/EG entsprechend Anwendung.",
+ "reason": "cites Richtlinie 2006/49/EG, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h5xt3d",
+ "proof_ids": []
+}

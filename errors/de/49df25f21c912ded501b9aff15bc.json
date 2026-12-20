@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "49df25f21c912ded501b9aff15bc",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/vag_2016",
+ "act_title": "Gesetz über die Beaufsichtigung der Versicherungsunternehmen",
+ "provision": "bund/gesetze/vag_2016#par:350",
+ "quoted_words": "und 351 und 352 entsprechend anzuwenden. Wenn das oberste beteiligte Versicherungsunternehmen die für die bereinigte Solvabilität nach Artikel 9 der Richtlinie 98/78/EG des Europäischen Parlaments und des Rates vom 27. Oktober 1998 über die zusätzliche Beaufsichtigung von Versicherungs- und Rückver",
+ "reason": "cites Richtlinie 98/78/EG, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez5qa63",
+ "proof_ids": []
+}

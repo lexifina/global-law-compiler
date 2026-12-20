@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "581387daf378b44a3b71db9f1093",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1868/decreto-4136-de-1868",
+ "act_title": "Decreto nº 4.136, de 01/04/1868",
+ "provision": "decreto/1868/decreto-4136-de-1868#text",
+ "quoted_words": "Marca o primeiro e segundo uniformes para o batalhão de de Infantaria nº 15 da Guarda Nacional da Provincia de S. Paulo.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009qa97ec",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "eab7191fee4414ed090041dafc58",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/2017/112-106",
+ "act_title": "Правилник о регистру лиценци за превоз путника у друмском саобраћају",
+ "provision": "pravilnik/2017/112-106#art:2",
+ "quoted_words": "10) за врсту извода лиценце за превоз у облику слободног алфа-нумеричког поља са 2 карактера;",
+ "reason": "two subdivisions of one list are designated (10)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/14ee9a08-f6e7-4a67-a655-4efef1508fe5",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020k7j329",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_ebe3e2305bf87ccc",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

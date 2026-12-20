@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8f14fe0322b302211cb7df0ade8b",
+ "country": "fi",
+ "kind": "Numbers and dates",
+ "act": "saadoskokoelma/2017/0xxx/971",
+ "act_title": "971/2017 Laki henkilöautojen romutuspalkkiosta ja sähkökäyttöisten henkilöautojen hankintatuesta sekä henkilöautojen kaasu- tai etanolikäyttöisiksi muuntamisen tuesta",
+ "provision": "saadoskokoelma/2017/0xxx/971#par:14",
+ "quoted_words": "3) muuntotukeen, jota henkilöauton omistaja tai haltija hakee viimeistään 31 päivänä marraskuuta 2021.",
+ "reason": "'31 päivänä marraskuuta 2021': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fi",
+ "provision_key": "p:00jfpzreb",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-c8c3b6cae5a0#date_2021_11_31"
+ ]
+}

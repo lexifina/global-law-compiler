@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1073f35a8cb30b7b6992654b35e6",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-15228",
+ "act_title": "Real Decreto 552/2019, de 27 de septiembre, por el que se aprueban el Reglamento de seguridad para instalaciones frigoríficas y sus instrucciones técnicas complementarias.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-15228#ii:19",
+ "quoted_words": "siones de gases fluorados de efecto invernadero (orden de magnitud de su potencial de calentamiento atmosférico), y las disposiciones pertinentes del Reglamento (UE) 517/2014 y de sus actos de ejecución pertinentes, así como del Reglamento (CE) 1005/2009 del Parlamento europeo y del Consejo, de 16 d",
+ "reason": "cites Reglamento (UE) 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-15228",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htv01e2",
+ "proof_ids": []
+}

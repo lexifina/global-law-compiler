@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "339da30ff8f7980402028d93a73f",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/enwg_2005",
+ "act_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+ "provision": "bund/gesetze/enwg_2005#par:28b",
+ "quoted_words": "Das Verfahren richtet sich im Übrigen nach Artikel 49a Absatz 2 der Richtlinie 2009/73/EG.",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewqrf0d",
+ "proof_ids": []
+}

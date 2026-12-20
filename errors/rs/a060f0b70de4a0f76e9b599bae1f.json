@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a060f0b70de4a0f76e9b599bae1f",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2013/42-23",
+ "act_title": "Правилник о ближим условима и стандардима за пружање услуга социјалне заштите",
+ "provision": "pravilnik/2013/42-23#text",
+ "quoted_words": "Стамбена јединица састоји се од: дневног боравка, кухиње, одвојених соба за за кориснике различитог пола и купатила.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c9090b1-2129-40a6-b0c1-d59ff27695eb",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020n2agb3",
+ "proof_ids": []
+}

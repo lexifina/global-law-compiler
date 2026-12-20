@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6571f9190dc5b42d4d400d350ece",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/french-community/2004/2004029137",
+ "act_title": "3 mars 2004. - Décret organisant l'enseignement spécialisé.",
+ "provision": "decret/french-community/2004/2004029137#art:211",
+ "quoted_words": ". Les dispositions du § 1er, 6° et 7° et des §§ 2 et 3, s'appliquent séparément par école, au bâtiment principal et à son/ses implantations(s) situées) à une distance de 2 km et plus.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2004029137.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004sqsxc9",
+ "proof_ids": []
+}

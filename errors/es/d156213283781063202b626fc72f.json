@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d156213283781063202b626fc72f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2012/BOE-A-2012-11895",
+ "act_title": "Real Decreto 1334/2012, de 21 de septiembre, sobre las formalidades informativas exigibles a los buques mercantes que lleguen a los puertos españoles o que salgan de éstos.",
+ "provision": "estatal/real-decreto/2012/BOE-A-2012-11895#art:4",
+ "quoted_words": "5. En todo caso para la aplicación del Reglamento (CE) 562/2006, de 15 de marzo, la autoridad portuaria deberá cerciorarse siempre de la correcta transmisión de los formularios 5 y 6 FAL a las Fuerzas y Cuerpos de Seguridad competentes en materia de control de entrada y salida del territorio naciona",
+ "reason": "cites Reglamento (CE) 562/2006, which is repealed since 2016-04-11 (replaced by CELEX 32016R0399)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11895",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hs8eh33",
+ "proof_ids": []
+}

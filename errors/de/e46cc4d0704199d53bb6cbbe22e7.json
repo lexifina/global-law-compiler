@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e46cc4d0704199d53bb6cbbe22e7",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/mpg",
+ "act_title": "Gesetz über Medizinprodukte",
+ "provision": "bund/gesetze/mpg#par:33",
+ "quoted_words": "es Gesetzes erforderlichen Informationen zur Verfügung. Es stellt die erforderlichen Daten für die Europäische Datenbank im Sinne von Artikel 10b der Richtlinie 90/385/EWG, Artikel 14a der Richtlinie 93/42/EWG und Artikel 12 der Richtlinie 98/79/EG zur Verfügung. Eine Bereitstellung dieser Informati",
+ "reason": "cites Richtlinie 90/385/EWG, which is repealed since 2021-05-25 (replaced by CELEX 32017R0745)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0c8r5f",
+ "proof_ids": []
+}

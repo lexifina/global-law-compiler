@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:d06ee17ab3cab08e875f1c07b12eda52",
+ "country": "nl",
+ "kind": "Numbers and dates",
+ "act": "acts/s-hertogenbosch/regeling/undated/regeling-2026-CVDR321949",
+ "act_title": "Specifieke beleidsregels Nadeelcompensatie Bartenbrug",
+ "provision": "acts/s-hertogenbosch/regeling/undated/regeling-2026-CVDR321949#art:3~2",
+ "quoted_words": "29 februari 2011",
+ "reason": "invalid date",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR321949/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nbpf9f1",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_e2c5cd2b37726830",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

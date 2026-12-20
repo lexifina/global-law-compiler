@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15a848f2fd0f16b4e8d602139e74",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-20730",
+ "act_title": "Real Decreto 1054/2021, de 30 de noviembre, por el que se establecen y regulan el Registro de operadores profesionales de vegetales, las medidas a cumplir por los operadores profesionales autorizados a expedir pasaportes fitosanitarios y las obligaciones de los operadores profesionales de material vegetal de reproducción, y se modifican diversos reales decretos en materia de agricultura.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-20730#art:9",
+ "quoted_words": "a) Datos sobre sobre la inscripción de cada una de las instalaciones permanentes del operador profesional: Datos de contacto de la persona responsable de la instalación, teléfono y correo electrónico, tipo de instalación, especies o grupo de especies vegetales para las que está registrada la instala",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-20730",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvfa3a2",
+ "proof_ids": []
+}

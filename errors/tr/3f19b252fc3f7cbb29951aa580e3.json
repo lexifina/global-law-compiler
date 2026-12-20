@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f19b252fc3f7cbb29951aa580e3",
+ "country": "tr",
+ "kind": "Outdated name",
+ "act": "regulation/bankacilik-duzenleme-ve-denetleme-kurumu-baskani/2007/11180",
+ "act_title": "BANKA KARTLARI VE KREDİ KARTLARI HAKKINDA YÖNETMELİK",
+ "provision": "regulation/bankacilik-duzenleme-ve-denetleme-kurumu-baskani/2007/11180#art:17",
+ "quoted_words": "c) Kart hamilinin, yapacağı kayıp veya çalıntı bildiriminden önceki yirmidört saat içinde gerçekleşen hukuka aykırı kullanımdan doğan zararlardan yüzelli Yeni Türk Lirası ile sınırlı olmak üzere sorumlu olacağı, bildirimin yapılmaması halinde bu sınırın uygulanmayacağı,",
+ "reason": "states an amount in YTL, which ceased on 2008-12-31 (new lira; the old lira was exchanged 1 000 000:1), in text in force from 2020-09-25",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=11180&MevzuatTertip=5",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "tr",
+ "provision_key": "p:023me0rc1",
+ "proof_ids": []
+}

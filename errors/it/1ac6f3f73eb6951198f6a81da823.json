@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ac6f3f73eb6951198f6a81da823",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1981/114",
+ "act_title": "Misure antidumping, provvisorie e definitive, messe in atto per le importazioni di taluni prodotti siderurgici originari di alcuni Paesi terzi.",
+ "provision": "normativa/dpr/1981/114#art:7",
+ "quoted_words": "mero L. 115 del 27 aprile 1978) e sospeso con la raccomandazione n. 931/78/CECA del 28 aprile 1978 \"Gazzetta Ufficiale\" CE n. L. 120 del 4 maggio 1978), e' reso definitivo in conformita' delle disposizioni emanate dalla commissione stessa con l'art. 1 della raccomandazione n. 1758/78/CECA del 26 lug",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdnpec1",
+ "proof_ids": []
+}

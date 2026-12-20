@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a81bbd9380194d3aa489e6ee623b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1040",
+ "act_title": "Norme sul trattamento economico e normativo dei dipendenti degli Istituti di cura privati.",
+ "provision": "normativa/dpr/1960/1040#ccnl-dipendenti-istituti:di/art:110",
+ "quoted_words": "Il presente Contratto Nazionale, con le norme che vi sono annesse di attuazione e transitorie, sulle Commissioni di qualifica e per le vertenze individuali) entra in vigore il 1 giugno 1956 ed andra' ai scadere, fatta salve le ipotesi di cui agli articoli 104 e 105, il 31 dicembre 1958.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c9t55aa",
+ "proof_ids": []
+}

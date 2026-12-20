@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eb8eb222b16258559f3f7c5852dd7417",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/52121_PLU_20260929",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chaumont",
+ "provision": "acts/reglement/2026/52121_PLU_20260929#ann:2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_52121/cc6e30cb04eac5ba19dca624541b27cb/52121_reglement_20260929.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwr5q06",
+ "proof_ids": []
+}

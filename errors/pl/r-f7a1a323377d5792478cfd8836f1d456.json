@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f7a1a323377d5792478cfd8836f1d456",
+ "country": "pl",
+ "kind": "Numbers and dates",
+ "act": "acts/uchwala/2021/2625",
+ "act_title": "Uchwała nr XXI/161/2021 Rady Gminy Stężyca z dnia 15 czerwca 2021 r. w sprawie określenia wzoru wniosku o przyznanie dodatku mieszkaniowego oraz wzoru deklaracji o dochodach gospodarstwa domowego",
+ "provision": "acts/uchwala/2021/2625#pre",
+ "quoted_words": "31 czerwca 2001",
+ "reason": "invalid date",
+ "official_url": "https://edziennik.lublin.uw.gov.pl/GetActPdf.ashx?year=2021&book=0&position=2625",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01w1f2e7a",
+ "proof_ids": []
+}

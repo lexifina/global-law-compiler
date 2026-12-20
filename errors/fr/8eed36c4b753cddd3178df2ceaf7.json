@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8eed36c4b753cddd3178df2ceaf7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1999/12/arrete-1999-12-07-213488",
+ "act_title": "Arrêté du 7 décembre 1999 autorisant au titre de l'année 2000 l'ouverture de concours et d'un examen professionnel pour le recrutement de techniciens supérieurs de l'équipement",
+ "provision": "1999/12/arrete-1999-12-07-213488#text",
+ "quoted_words": "La date limite de retrait des dossiers est fixée au vendredi 23 décembre 1999.",
+ "reason": "'vendredi 23 décembre 1999': 1999-12-23 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxx3bf4",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_73f221cd284328ce",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

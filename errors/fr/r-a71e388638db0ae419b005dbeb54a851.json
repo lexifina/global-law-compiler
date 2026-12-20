@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a71e388638db0ae419b005dbeb54a851",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/95051_PLU_20251204",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Beauchamp",
+ "provision": "acts/reglement/2025/95051_PLU_20251204#sec:2~6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95051/497c1106d48401b3945326679b73d79b/95051_reglement_20251204.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv88d9d",
+ "proof_ids": []
+}

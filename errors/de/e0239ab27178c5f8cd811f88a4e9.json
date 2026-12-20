@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0239ab27178c5f8cd811f88a4e9",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wphg",
+ "act_title": "Gesetz über den Wertpapierhandel",
+ "provision": "bund/gesetze/wphg#par:56",
+ "quoted_words": "Die nach den §§ 54 und 55 festgelegten Positionslimits gelten auch für OTC-Kontrakte, die wirtschaftlich gleichwertig mit Warenderivaten im Sinne des Absatzes 1 sind. Nähere Bestimmungen zur wirtschaftlichen Gleichwertigkeit ergeben sich aus Artikel 6 der Delegierten Verordnung (EU) 2017/591.",
+ "reason": "cites Verordnung (EU) 2017/591, which is repealed since 2022-08-14 (replaced by CELEX 32022R1302)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez7tsc0",
+ "proof_ids": []
+}

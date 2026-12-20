@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ab1ce57df157127765a81adb039c201e",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2026/acuerdo-de-concejo-ac026-2026-mpsc",
+ "act_title": "Acuerdo de Concejo N.° AC026-2026-MPSC",
+ "provision": "acts/acuerdo-de-concejo/2026/acuerdo-de-concejo-ac026-2026-mpsc#text",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/9855374/8050741-ac026-2026.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a85vnb4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "df6f7c2d1663795b8118af0b79a4",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2013/9697",
+ "act_title": "Besluit organisatie, mandaat, volmacht en machtiging ACM 2013",
+ "provision": "zbo/2013/9697#art:1",
+ "quoted_words": "j. verordening 544/2009: Verordening (EG) nr. 544/2009 van het Europees Parlement en de Raad van 18 juni 2009 tot wijziging van Verordening (EG) nr. 717/2007 betreffende roaming op openbare mobiele telefoonnetwerken binnen de Gemeenschap en tot wijziging van Richtlijn 2002/21/EG inzake een gemeensch",
+ "reason": "cites Verordening (EG) nr. 544/2009, which is repealed since 2020-12-20 (replaced by CELEX 32018L1972)",
+ "official_url": "https://wetten.overheid.nl/BWBR0033508",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvchja5",
+ "proof_ids": []
+}

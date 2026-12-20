@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cb962800c66556d991e1186fb00",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:53",
+ "quoted_words": "Für Verkehrslandeplätze, für die ein Zeugnis nach Artikel 8a der Verordnung (EG) Nr. 216/2008 erforderlich ist, gelten § 44 Absatz 1 Nummer 2 und die §§ 45d und 47 Absatz 2a entsprechend.",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28dt83",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e899ae26513371ce4c8907fdef1d",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "arretes/1991/11/4352-pr-portant-ouverture-d-un-concours-pour-le",
+ "act_title": "Arrêté N° 4352/PR du 26/11/1991 portant ouverture d'un concours pour le recrutement d'élèves-magistrats au cycle B de l'Ecole nationale de la magistrature",
+ "provision": "arretes/1991/11/4352-pr-portant-ouverture-d-un-concours-pour-le#art:1",
+ "quoted_words": "Un concours pour le recrutement de 15 élèves-magistrats au cycle B de l'Ecole nationale de la magistrature est ouvert à Libreville, le vendredi 25 novembre 1991.",
+ "reason": "'vendredi 25 novembre 1991': 1991-11-25 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nr0792c",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_77b8bd2686a32f65",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

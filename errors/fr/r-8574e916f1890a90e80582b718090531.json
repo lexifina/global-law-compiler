@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8574e916f1890a90e80582b718090531",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/35282_PLU_20220224",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rives-du-Couesnon",
+ "provision": "acts/reglement/2022/35282_PLU_20220224#doc:4/chap:1",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_35282/cf9ef96dca61a48c08034c570ee11e63/35282_reglement_20220224.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6ecza2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de78a65c7568cc71b87aba9ede0b",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "1-6-1-2",
+ "act_title": "Pflichtenheft für die Energie- und Umweltkommission",
+ "provision": "1-6-1-2#art:5",
+ "quoted_words": "1 Die Kommission gibt gestützt auf die Richtlinie zur Förderung von Massnahmen in den Bereichen Energie und Klima (Energie- und Klimaförderrichtlinie und im Rahmen der in § 1 genannten Bereichen, Empfehlungen zuhanden des Gemeinderates bzw. der Abteilung Bau und Umwelt ab. Darunter fallen auch Empfe",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://steinhausen.tlex.ch/app/de/texts_of_law/1.6.1-2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b8k3t6d",
+ "proof_ids": []
+}

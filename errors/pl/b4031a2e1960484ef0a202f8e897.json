@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b4031a2e1960484ef0a202f8e897",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2019/368",
+ "act_title": "Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej oraz Ministra Rolnictwa i Rozwoju Wsi z dnia 15 lutego 2019 r. w sprawie sposobu i form współdziałania Głównego Inspektora Rybołówstwa Morskiego oraz Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych przy dokonywaniu kontroli produktów rybnych",
+ "provision": "rozporzadzenie/2019/368#par:3",
+ "quoted_words": "- 3) określonym w art. 9 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 640/2010 z dnia 7 lipca 2010 r. w sprawie programu dokumentacji połowów tuńczyka błękitnopłetwego Thunnus thynnus i zmiany rozporządzenia Rady (WE) nr 1984/2003",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 640/2010, which is repealed since 2024-01-08 (replaced by CELEX 32023R2833)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2019/368",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xm2j008",
+ "proof_ids": []
+}

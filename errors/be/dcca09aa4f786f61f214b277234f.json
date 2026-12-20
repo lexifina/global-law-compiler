@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dcca09aa4f786f61f214b277234f",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/agriculture/1994/1995016005",
+ "act_title": "23 DECEMBRE 1994. - Loi instituant un régime communautaire d'aides à la préretraite en agriculture.",
+ "provision": "loi/agriculture/1994/1995016005#art:5",
+ "quoted_words": "97 100 francs + (6 060 francs/hectare x le nombre d'hectares), \" le nombre d'hectares \" désignant la superficie de terres libérées transmise à un ou plusieurs repreneurs-agriculteurs et/ou repreneurs-non agriculteurs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2016-04-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1995016005&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004es0y4f",
+ "proof_ids": []
+}

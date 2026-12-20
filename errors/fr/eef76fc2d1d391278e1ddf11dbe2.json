@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "eef76fc2d1d391278e1ddf11dbe2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/12/arrete-2024-12-20-831001",
+ "act_title": "Arrêté du 20 décembre 2024 autorisant au titre de l'année 2025 l'ouverture et fixant la date des épreuves écrites des concours interne et externe pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2024/12/arrete-2024-12-20-831001#text",
+ "quoted_words": "Les épreuves orales auront lieu à partir du lundi 19 mai 2024.",
+ "reason": "'lundi 19 mai 2024': 2024-05-19 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ktrgm07",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_7b589c04efa2840e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

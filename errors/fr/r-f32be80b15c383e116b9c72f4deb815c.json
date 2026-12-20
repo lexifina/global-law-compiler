@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f32be80b15c383e116b9c72f4deb815c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/51338_PLU_20250701",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mailly-Champagne",
+ "provision": "acts/reglement/2025/51338_PLU_20250701#art:3.2~5",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_51338/9865fd54783b720078a7605e7880d0f0/51338_reglement_20250701.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz4rpff",
+ "proof_ids": []
+}

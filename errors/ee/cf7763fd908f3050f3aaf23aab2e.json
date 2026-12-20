@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf7763fd908f3050f3aaf23aab2e",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/vpts",
+ "act_title": "Väärtpaberituru seadus (VPTS)",
+ "provision": "seadused/vpts#para:163b-7",
+ "quoted_words": "(9) Inspektsioon võtab positsioonipiirangute kehtestamisel, arvutamisel ja kohaldamisel arvesse komisjoni delegeeritud määruses (EL) nr 2017/591 sätestatud metoodikat.",
+ "reason": "cites määruses (EL) nr 2017/591, which is repealed since 2022-08-14 (replaced by CELEX 32022R1302)",
+ "official_url": "https://www.riigiteataja.ee/akt/111072026030",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpp34a6",
+ "proof_ids": []
+}

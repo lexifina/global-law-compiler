@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07346b0063151e2c2c02b126439e",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2020/1871",
+ "act_title": "LEI 1871/2020",
+ "provision": "acts/lei/2020/1871#art:22",
+ "quoted_words": "benefício, acompanhado de plano de aplicação, atender as normas estabelecidas para habilitação à obtenção do recurso e prestar contas no prazo de até 30 (sessenta) dias, contados do recebimento do recurso, na forma estabelecida pelas normas de controle interno.",
+ "reason": "'30 (sessenta)': the words say 60, the figures 30",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e72c93bb-8ade-4c7d-8dda-8b0e50e1b7ac/resource/bd31d6aa-77fd-434d-bd7c-6d0f870c252a/download/cigadados_publicacoes_2020_11_25.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0087thq9f",
+ "proof_ids": []
+}

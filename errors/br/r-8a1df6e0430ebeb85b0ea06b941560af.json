@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8a1df6e0430ebeb85b0ea06b941560af",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2021/3491",
+ "act_title": "LEI Nº 3491 DE 29 DE JUNHO DE 2021",
+ "provision": "acts/lei/2021/3491#par:6~3",
+ "quoted_words": "15 (dez)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6a362260-0d17-439e-8d92-7c84b969d4d9/resource/57f4703d-e3f5-4e63-b5cc-8c1ba88d77a6/download/cigadados_publicacoes_2021_07_09.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008tem49c",
+ "proof_ids": []
+}

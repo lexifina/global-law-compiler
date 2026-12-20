@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3938f2f797370d746e4dcbf311d1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2019/law-2019-regolamento-di-contabilita-a6a41dc6",
+ "act_title": "Regolamento di contabilità",
+ "provision": "acts/regolamento/2019/law-2019-regolamento-di-contabilita-a6a41dc6#art:62",
+ "quoted_words": "utilità si esaurisce al momento dell’utilizzo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.vermiglio.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-di-contabilita",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01c4hf4a9",
+ "proof_ids": []
+}

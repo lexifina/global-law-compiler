@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2aaf7940f04c58e197bcd5c39e3d",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/2013/13-017-au-loi-n-13-017-au",
+ "act_title": "LOI N°13-017/AU",
+ "provision": "lois/2013/13-017-au-loi-n-13-017-au#art:115",
+ "quoted_words": "Non Gouvernementale ONG) à vocation agricole avec en regard des noms,",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-13-017au-du-1er-juillet-2013-relative-a-la-structuration-des-organisation-professionnelles-agricoles-opa.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ejjh5b1",
+ "proof_ids": []
+}

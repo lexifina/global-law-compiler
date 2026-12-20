@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c626975c702c1cf761312e75b37",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2007/11/21/n1",
+ "act_title": "",
+ "provision": "loi/2007/11/21/n1#art:2",
+ "quoted_words": "- a) «réseau routier transeuropéen», le réseau routier tel que défini à la section 2 de l’annexe I de la décision modifiée n° 1692/96/CE du Parlement européen et du Conseil du 23 juillet 1996 sur les orientations communautaires pour le développement du réseau routier transeuropéen de transport et il",
+ "reason": "cites décision modifiée n° 1692/96/CE, which is repealed since 2010-08-24 (replaced by CELEX 32010D0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0d0d11",
+ "proof_ids": []
+}

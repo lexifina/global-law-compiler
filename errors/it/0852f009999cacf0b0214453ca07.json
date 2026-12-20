@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0852f009999cacf0b0214453ca07",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/4262",
+ "act_title": "Trasferimento in proprieta' all'Ente per lo sviluppo dell'irigazione e la trasformazione fondiaria in Puglia e Lucania - Sezione speciale per la riforma fondiaria - di terreni di proprieta' degli eredi Marulli-Troiano Paolo fu Sebastiano, in comune di Ascoli-Satriano (Foggia).",
+ "provision": "normativa/dpr/1952/4262#art:1",
+ "quoted_words": "omune di Ascoli Satriano (provincia di Foggia), per una superficie di ettari 87.52.69, specificamente descritti nell'elenco n. 1 allegato al presente (decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7m1430",
+ "proof_ids": []
+}

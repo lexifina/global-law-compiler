@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f143c3bd2cfa0030cb7c820e0b5",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/venray/zoning-plans/2013",
+ "act_title": "",
+ "provision": "acts/venray/zoning-plans/2013#nl-imro:984/bp:13004/va:1",
+ "quoted_words": "Deze regels worden aangehaald als: Regels van het bestemmingsplan bestemmingsplan Loobeek-Deelgebied De Haag van de gemeente Venray.",
+ "reason": "'bestemmingsplan bestemmingsplan': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nmk8ca6",
+ "proof_ids": []
+}

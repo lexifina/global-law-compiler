@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c4aceedfb2874e6a9fef5a50954f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2016/arrete-2016-02-29-174634",
+ "act_title": "Arrêté du 29 février 2016 relatif à certains fluides frigorigènes et aux gaz à effet de serre fluorés",
+ "provision": "textes/arrete/2016/arrete-2016-02-29-174634#art:3",
+ "quoted_words": "des paragraphes I et II ne peut pas être mis en œuvre pour des raisons techniques, le système permanent de détection de fuite prévu à l'article 5 du règlement (CE) n° 517/2014 est un système permanent de détection de fuites qui analyse au moins un des paramètres suivants :\n\na) La pression ;\n\nb) La",
+ "reason": "cites règlement (CE) n° 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mwxny97",
+ "proof_ids": []
+}

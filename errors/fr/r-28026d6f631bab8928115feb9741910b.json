@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:28026d6f631bab8928115feb9741910b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/42323_PLU_20260708",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Veauche",
+ "provision": "acts/reglement/2026/42323_PLU_20260708#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42323/70675f14fc1fc2cd81211d2296e593d9/42323_reglement_20260708.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3qj8e7",
+ "proof_ids": []
+}

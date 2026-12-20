@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1bcdb6feb5e15aee45515fe76de5d1f3",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/a/1921/1921-06-27-n1",
+ "act_title": "Arrêté du 27 juin 1921, par lequel l'arrêté du 11 mars 1921, autorisant l'importation de bétail en provenance des Pays-Bas, du Danemark et de la Suède, est rapporté.",
+ "provision": "acts/a/1921/1921-06-27-n1#pre",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1921/06/27/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnc6882",
+ "proof_ids": []
+}

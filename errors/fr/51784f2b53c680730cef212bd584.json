@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51784f2b53c680730cef212bd584",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d645-22",
+ "quoted_words": "1 juillet de la campagne en cours, sans que l'opérateur ne puisse prétendre à les commercialiser sous forme d'un des produits de la vigne par dans le règlement (CE) n° 479 / 2008 du Conseil du 29 avril 2008 portant organisation commune de marché vitivinicole ni sous une des dénominations de boissons",
+ "reason": "cites règlement (CE) n° 479 / 2008, which is repealed since 2009-07-31 (replaced by CELEX 32009R0491, 32014R1144)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b2k46",
+ "proof_ids": []
+}

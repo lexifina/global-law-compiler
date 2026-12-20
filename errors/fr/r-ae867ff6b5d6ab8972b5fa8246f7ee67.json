@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ae867ff6b5d6ab8972b5fa8246f7ee67",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/68174_PLU_20260629",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Landser",
+ "provision": "acts/reglement/2026/68174_PLU_20260629#chap:ix",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68174/006819c95dce5cb6352cef3d6e084063/68174_reglement_20260629.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vcec50",
+ "proof_ids": []
+}

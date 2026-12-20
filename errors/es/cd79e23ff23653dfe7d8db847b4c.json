@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cd79e23ff23653dfe7d8db847b4c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-21266",
+ "act_title": "Real Decreto 2320/2004, de 17 de diciembre, por el que se regulan determinadas competencias en relación con la ayuda económica comunitaria a las organizaciones de productores que constituyan un fondo operativo.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-21266#art:3",
+ "quoted_words": "on los organismos competentes de las comunidades autónomas, coordinará la aplicación armonizada en todo el Estado de los controles establecidos en el Reglamento (CE) n.º 2200/96 y en el Reglamento (CE) n.º 1433/2003 de la Comisión, de 11 de agosto de 2003, por el que se establecen las disposiciones",
+ "reason": "cites Reglamento (CE) n.º 2200/96, which is repealed since 2008-06-30 (replaced by CELEX 32008R0361)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21266",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqfg114",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3899eba1f13cf8ddf8cea4f879bb",
+ "country": "dz",
+ "kind": "Repeated word",
+ "act": "decret-presidentiel/2009/09-298",
+ "act_title": "Décret présidentiel n° 09-298 du 19 Ramadhan 1430 correspondant au 9 septembre 2009 portant création d'un chapitre et transfert de crédits au budget de fonctionnement du ministère des affaires religieuses et des wakfs",
+ "provision": "decret-presidentiel/2009/09-298#pre",
+ "quoted_words": "Vu le décret exécutif n° 09-282 du du 9 Ramadhan 1430 correspondant au 30 août 2009 portant répartition des crédits ouverts, au titre du budget de fonctionnement, par la loi de finances complémentaire pour 2009, au ministre des affaires religieuses et des wakfs ;",
+ "reason": "'du du': the word is printed twice",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2009/F2009053.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00g96k546",
+ "proof_ids": []
+}

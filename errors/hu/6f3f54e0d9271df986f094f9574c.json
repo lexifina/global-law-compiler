@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6f3f54e0d9271df986f094f9574c",
+ "country": "hu",
+ "kind": "List numbering",
+ "act": "rendeletek/miniszteri/ngm/2013/48-2013-ngm-rendelet",
+ "act_title": "48/2013. (XI. 15.) NGM rendelet",
+ "provision": "rendeletek/miniszteri/ngm/2013/48-2013-ngm-rendelet#art:73",
+ "quoted_words": "(3) Az adómemória kiíratást a pénztárgépnaplóba be kell jegyezni.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2013-48-20-2X",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00spzb25f",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_606906b11167a2bd",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

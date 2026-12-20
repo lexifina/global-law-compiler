@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ce5a206a08776f7c77d7dcf9f6f",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "baygo",
+ "act_title": "Gemeindeordnung für den Freistaat Bayern",
+ "provision": "baygo#art:120",
+ "quoted_words": "Darstellung des Haushaltsplans und des mittelfristigen Finanzplans sind im Einvernehmen mit dem Staatsministerium der Finanzen, für Landesentwicklung und und für Heimat zu erlassen.",
+ "reason": "'und und': the word is printed twice",
+ "official_url": "https://www.gesetze-bayern.de/Content/Document/BayGO",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ee47t1f",
+ "proof_ids": []
+}

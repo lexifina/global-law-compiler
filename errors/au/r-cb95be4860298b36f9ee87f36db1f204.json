@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:cb95be4860298b36f9ee87f36db1f204",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/regulation/2008/F2008L02216",
+ "act_title": "National Transport Commission (Model Heavy Vehicle Charges Act) Regulations 2008",
+ "provision": "acts/regulation/2008/F2008L02216#text",
+ "quoted_words": "29 February 2007",
+ "reason": "invalid date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2008L02216',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035by981",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_28f1f8e47202679e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

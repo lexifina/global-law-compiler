@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e43602174ca40bb2d483e059bcb",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "zbo/2024/17963",
+ "act_title": "Tarievenbesluit Ctgb aanpassing per 1 juli 2024",
+ "provision": "zbo/2024/17963#art:1",
+ "quoted_words": "b. Gewasbeschermingsrichtlijn: Richtlijn 91/414/EEG van de Raad van 15 juli 1991 betreffende het op de markt brengen van gewasbeschermingsmiddelen;",
+ "reason": "cites Richtlijn 91/414/EEG, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "https://wetten.overheid.nl/BWBR0049780",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nxzt7a1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1ab23dd89958b6304fa40b59bd12",
+ "country": "efta",
+ "kind": "Repeated word",
+ "act": "efta:fta-palestinian-authority:norway",
+ "act_title": "",
+ "provision": "efta:fta-palestinian-authority:norway#text",
+ "quoted_words": "I have the honour to confirm the the Palestinian Authority agrees to the proposals",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://www.efta.int/sites/default/files/media/documents/legal-texts/free-trade-relations/palestinian-authority/Agricultural%20Agreements/Norway.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:00gszd58f",
+ "proof_ids": []
+}

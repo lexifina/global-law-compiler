@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2087322433d053dc67fa310f0068a774",
+ "country": "dk",
+ "kind": "Repeated word",
+ "act": "bulk/lta/2024/90",
+ "act_title": "Bekendtgørelse af lov om folkeskolen",
+ "provision": "bulk/lta/2024/90#par:61",
+ "quoted_words": "den den",
+ "reason": "same token",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2024/90/xml",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00g00kzff",
+ "proof_ids": []
+}

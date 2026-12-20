@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3a34e5a6c375529d66302bd0cab1",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/french-community/2001/2001029411",
+ "act_title": "12 juillet 2001. - Arrêté du Gouvernement de la Communauté française octroyant une subvention à l'association pour la promotion de la formation en cours de carrière dans l'enseignement non confessionnel et à l'association pour la promotion de la formation en cours de carrière dans l'enseignement confessionnel.",
+ "provision": "arrete/french-community/2001/2001029411#art:12",
+ "quoted_words": "Le comité est présidé par le Directeur général de l'enseignement obligatoire).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2001029411.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004pgwp4d",
+ "proof_ids": []
+}

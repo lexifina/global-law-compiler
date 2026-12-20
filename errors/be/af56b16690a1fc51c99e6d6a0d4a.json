@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af56b16690a1fc51c99e6d6a0d4a",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/judiciaire",
+ "act_title": "Code judiciaire (10 octobre 1967)",
+ "provision": "code/judiciaire#art:1000-1499/art:1270",
+ "quoted_words": "La reproduction des débats par la voie de la presse est interdite sous peine d'une amende de 100 à 2 000 francs et d'un emprisonnement de huit jours à six mois ou d'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-02-26",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101052/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040kz060",
+ "proof_ids": []
+}

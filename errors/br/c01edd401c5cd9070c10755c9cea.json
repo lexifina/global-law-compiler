@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c01edd401c5cd9070c10755c9cea",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "federal/leis/1920/lei-4230-de-1920",
+ "act_title": "Orça a Receita Geral da Republica dos Estados Unidos do Brasil, para o exercicio de 1921 (Lei nº 4.230, de 31/12/1920)",
+ "provision": "federal/leis/1920/lei-4230-de-1920#art:1",
+ "quoted_words": "Alagôas – Decreto numero 7.810, de 12 de janeiro de 1910; decreto n. 10.150, de 2 de abril de 1913; decreto n. 10.252, de 31 de junho de 1913 e lei n. 3.644, de 31 de dezembro de 1918 .................................................",
+ "reason": "'31 de junho de 1913': no such date",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1920-12-31;4230",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xttm64",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_5159cbbc5c50c875",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

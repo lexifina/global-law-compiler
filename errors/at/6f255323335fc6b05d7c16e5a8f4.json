@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6f255323335fc6b05d7c16e5a8f4",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1995/hstg-1995",
+ "act_title": "",
+ "provision": "bundesgesetze/1995/hstg-1995#par:16",
+ "quoted_words": "§ 16. Für die handelsstatistische Anmeldung sind für die zollrechtliche Bestimmung die Weisungen zu Feld 37 in Anhang 38 der Verordnung (EWG) Nr. 2454/93 der Kommission vom 2. Juli 1993, ABl. EG Nr. L 253, S 1, (Zollkodex-Durchführungsverordnung) anzuwenden.",
+ "reason": "cites Verordnung (EWG) Nr. 2454/93, which is repealed since 2016-04-30 (replaced by CELEX 32008R1192, 32013R1099, 32016R0481)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdwz08",
+ "proof_ids": []
+}

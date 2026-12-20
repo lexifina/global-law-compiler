@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5653ba7653a3dea3395708af85ea",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-21",
+ "quoted_words": "1. De minister geeft kennis van een aanvraag tot registratie als bedoeld in artikel 49 van verordening (EU) nr. 1151/2012 en een verzoek tot niet-minimale wijziging van een productdossier als bedoeld in artikel 53 van verordening (EU) nr. 1151/2012 in de Staatscourant.",
+ "reason": "cites verordening (EU) nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8we03",
+ "proof_ids": []
+}

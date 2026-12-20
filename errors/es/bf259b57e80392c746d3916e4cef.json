@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bf259b57e80392c746d3916e4cef",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2009/BOE-A-2009-12937",
+ "act_title": "Real Decreto 1221/2009, de 17 de julio, por el que se establecen normas básicas de ordenación de las explotaciones de ganado porcino extensivo y por el que se modifica el Real Decreto 1547/2004, de 25 de junio, por el que se establecen las normas de ordenación de las explotaciones cunícolas.",
+ "provision": "estatal/real-decreto/2009/BOE-A-2009-12937#art:4",
+ "quoted_words": "1.º En aplicación de lo establecido en el artículo 36.1 de la Ley 8/2003, de 24 de abril, y con el fin de de evitar o minimizar la propagación de enfermedades infecciosas y parasitarias y de preservar su estado sanitario, las explotaciones porcinas extensivas de nueva creación, mantendrán desde sus",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-12937",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrec01e",
+ "proof_ids": []
+}

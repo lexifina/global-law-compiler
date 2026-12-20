@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6997a524820a6eea73471d9e6535788d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-penal",
+ "act_title": "Code pénal",
+ "provision": "codes/code-penal#art:222-3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00nk8rz4c",
+ "proof_ids": []
+}

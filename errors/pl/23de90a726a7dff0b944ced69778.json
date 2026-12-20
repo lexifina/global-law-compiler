@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23de90a726a7dff0b944ced69778",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2011/432",
+ "act_title": "Ustawa z dnia 4 lutego 2011 r. Prawo prywatne międzynarodowe",
+ "provision": "ustawa/2011/432#art:30",
+ "quoted_words": "- 4) dyrektywę 2002/65/WE Parlamentu Europejskiego i Rady z dnia 23 września 2002 r. dotyczącą sprzedaży konsumentom usług finansowych na odległość oraz zmieniającą dyrektywę Rady 90/619/EWG oraz dyrektywy 97/7/WE i 98/27/WE (Dz. Urz. UE L 271 z 09.10.2002, str. 16; Dz. Urz. UE Polskie wydanie specj",
+ "reason": "cites dyrektywę 2002/65/WE, which is repealed since 2026-06-18 (replaced by CELEX 32023L2673)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2011/432",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkhfw55",
+ "proof_ids": []
+}

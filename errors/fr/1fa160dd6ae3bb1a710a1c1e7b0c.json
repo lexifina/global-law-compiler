@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1fa160dd6ae3bb1a710a1c1e7b0c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2014/01/arrete-2013-12-20-425011",
+ "act_title": "Arrêté du 20 décembre 2013 autorisant l'ouverture au titre de l'année 2015 de l'examen professionnel pour l'accès au troisième grade de secrétaire administratif du ministère de la justice",
+ "provision": "2014/01/arrete-2013-12-20-425011#text",
+ "quoted_words": "Les inscriptions seront enregistrées exclusivement sur le site intranet du secrétariat général du ministère de la justice ou le site internet du ministère de la justice, du mardi 14 janvier 2013 au vendredi 14 février 2014, à minuit, heure de Paris.",
+ "reason": "'mardi 14 janvier 2013': 2013-01-14 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kza1jc7",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d496c2cb025716df",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4fd0235f58763d1256ec4d2134a8",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1983/decret-83-251",
+ "act_title": "Décret n°83-251 du 29 mars 1983 relatif à la composition du cahier des clauses techniques générales applicables aux marchés publics de travaux et approuvant ou modifiant divers fascicules",
+ "provision": "textes/decret/1983/decret-83-251#art:1",
+ "quoted_words": "Fascicule 4 - Titre IV (Rivets en acier, boulonnerie à serrage contrôlé, destinés à l'exécution des constructions métalliques.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ndqszfa",
+ "proof_ids": []
+}

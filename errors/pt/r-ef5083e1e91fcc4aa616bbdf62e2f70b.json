@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ef5083e1e91fcc4aa616bbdf62e2f70b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/2007/4-a",
+ "act_title": "Decreto n.º 4-A/2007",
+ "provision": "legislacao/decreto/2007/4-a#ann:d",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/4-a-2007-426756",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01z5x11fd",
+ "proof_ids": []
+}

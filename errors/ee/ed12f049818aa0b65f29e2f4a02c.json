@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ed12f049818aa0b65f29e2f4a02c",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mgs",
+ "act_title": "Maagaasiseadus (MGS)",
+ "provision": "seadused/mgs#para:17b-2",
+ "quoted_words": "- 3) täidab Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 sätestatud hoidlahalduri kohustusi;",
+ "reason": "cites määruses (EÜ) nr 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026095",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grfts31",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "89684182b7d8dd0b5a25c15aaad1",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/1991/335",
+ "act_title": "Ustawa z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska",
+ "provision": "ustawa/1991/335#art:2",
+ "quoted_words": "- d) rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 689/2008 z dnia 17 czerwca 2008 r. dotyczącego wywozu i przywozu niebezpiecznych chemikaliów (Dz. Urz. UE L 204 z 31.07.2008, str. 1, z późn. zm.),",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 689/2008, which is repealed since 2014-02-28 (replaced by CELEX 32012R0649)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/1991/335",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xk3myea",
+ "proof_ids": []
+}

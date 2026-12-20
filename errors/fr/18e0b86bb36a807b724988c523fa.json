@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "18e0b86bb36a807b724988c523fa",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/12/arrete-2013-12-17-379347",
+ "act_title": "Arrêté du 17 décembre 2013 portant ouverture du cycle préparatoire pour l'accès au concours interne d'accès au cycle de formation des élèves directeurs d'hôpital",
+ "provision": "2013/12/arrete-2013-12-17-379347#text",
+ "quoted_words": "Ces épreuves se dérouleront les jeudi 27 mars 2013, de 13 heures à 17 heures, et vendredi 28 mars 2013, de 9 heures à 13 heures et auront lieu à l'espace Jean Monnet à Rungis (Val-de-Marne).",
+ "reason": "'jeudi 27 mars 2013': 2013-03-27 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kcfkmc9",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_6b79cb9db2674fb8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16dd995e55c100055c4feb622253",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2014/55192",
+ "act_title": "DECRETO Nº 55.192, DE 06 DE JUNHO DE 2014",
+ "provision": "acts/decreto/2014/55192#text",
+ "quoted_words": "-38-39-40-41-42-28. (Incluída pelo pelo Decreto nº 56.917, de 06 de a",
+ "reason": "The word “pelo” appears twice.",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=15710&TipArq=1",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "city",
+ "language": "pt",
+ "provision_key": "p:00947jnc3",
+ "proof_ids": []
+}

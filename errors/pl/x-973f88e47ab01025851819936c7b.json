@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:973f88e47ab01025851819936c7b",
+ "country": "pl",
+ "kind": "Wrong references",
+ "act": "acts/DU/2014/1330",
+ "act_title": "Rozporządzenie Rady Ministrów z dnia 27 sierpnia 2014 r. w sprawie programu badań statystycznych statystyki publicznej na rok 2015",
+ "provision": "acts/DU/2014/1330#par:7",
+ "quoted_words": "(WE) nr 1260/2013",
+ "reason": "1260/2013: 7/7 European mentions use EU, consistent with 2013 numbering. Held title: REGULATION (EU) No 1260/2013 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eli.gov.pl/eli/DU/2014/1330/ogl",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xsbns03",
+ "proof_ids": []
+}

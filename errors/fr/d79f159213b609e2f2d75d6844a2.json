@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d79f159213b609e2f2d75d6844a2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:1",
+ "quoted_words": "Pour les ceintures de sécurité et systèmes de retenue des véhicules de catégorie N, le niveau de la directive 90/628/CEE est également acceptable.",
+ "reason": "cites directive 90/628/CEE, which is repealed since 2014-10-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfedy84",
+ "proof_ids": []
+}

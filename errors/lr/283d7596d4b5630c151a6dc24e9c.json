@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "283d7596d4b5630c151a6dc24e9c",
+ "country": "lr",
+ "kind": "Numbers and dates",
+ "act": "regulations/2016/regulation-no-cbl-rsd-ins-007-2016-concerning-notifications",
+ "act_title": "Regulation No. CBL/RSD/INS/007/2016 Concerning Notifications and Reporting to the Authority",
+ "provision": "regulations/2016/regulation-no-cbl-rsd-ins-007-2016-concerning-notifications#text",
+ "quoted_words": "VOLUME.XV MONDAY, MARCH 23, 2016  NO. 24",
+ "reason": "'MONDAY, MARCH 23, 2016': 2016-03-23 is not a MONDAY",
+ "official_url": "https://www.cbl.org.lr/sites/default/files/documents/notificationsreporting.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_e1fde55288570759",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

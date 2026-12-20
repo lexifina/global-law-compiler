@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3a6a8b6677e8fa01fe1273c07d9c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2004/10/arrete-2004-10-20-804711",
+ "act_title": "Arrêté du 20 octobre 2004 autorisant au titre de l'année 2005 l'ouverture d'un concours pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2004/10/arrete-2004-10-20-804711#text",
+ "quoted_words": "rôle et de sécurité, bureau CS 1, concours « officiers de port adjoints »), tour Pascal B, 92055 La Défense Cedex, puisse être oblitérée à la date du lundi 28 janvier 2005 au plus tard (le cachet de la poste faisant foi).\n\nTout dossier déposé après cette date ou parvenant au bureau CS 1 dans une env",
+ "reason": "'lundi 28 janvier 2005': 2005-01-28 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma0gh17",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b7deeef5ebc0a8b9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

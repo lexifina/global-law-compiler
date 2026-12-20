@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0b769fd58eb75ae3a027c3755047a146",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/37232_PLU_20260427",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Coteaux-sur-Loire",
+ "provision": "acts/reglement/2026/37232_PLU_20260427#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37232/1de76cc9ba08bc3a0e3fae5758d32dcc/37232_reglement_20260126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx1q36d",
+ "proof_ids": []
+}

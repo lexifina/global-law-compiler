@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "afbeb6fbab5e9928761ce5d04dbf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-aviation-civile",
+ "act_title": "Code de l'aviation civile",
+ "provision": "codes/code-de-l-aviation-civile#art:r611-3",
+ "quoted_words": "611-5 est due par tout organisme postulant à la délivrance ou titulaire d'un agrément prévu par le 3° de l'article R. 133-1-1 ou par la partie 145 du règlement (CE) n° 2042/2003 de la Commission du 20 novembre 2003 mentionné au II du présent article à l'exception, pour la seule activité d'entretien",
+ "reason": "cites règlement (CE) n° 2042/2003, which is repealed since 2015-01-05 (replaced by CELEX 32014R1321)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mhcfgd4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fdcb614dfe9cb55d760d15b9e190",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/2015/185",
+ "act_title": "Portaria n.º 185/2015",
+ "provision": "legislacao/portaria/2015/185#art:27",
+ "quoted_words": "### Alteração de de instalações ou mudança de localização de escola de condução e funcionamento temporário de escola de condução em instalações provisórias",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/185-2015-67541743",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zc68v9c",
+ "proof_ids": []
+}

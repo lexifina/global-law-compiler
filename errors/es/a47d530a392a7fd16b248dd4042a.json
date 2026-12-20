@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a47d530a392a7fd16b248dd4042a",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1998-001",
+ "act_title": "Ley 1/1998, de 20 de abril, de los Derechos y la Atención al Menor.",
+ "provision": "ley-1998-001#art:59",
+ "quoted_words": "a) Infracciones leves: Amonestación por escrito o multa de hasta 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2021-08-30",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-14944",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h02sh55",
+ "proof_ids": []
+}

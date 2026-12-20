@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ce847f4b71829f79758b0ceb2357bf5e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/78305_PLU_20190314",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Herbeville",
+ "provision": "acts/reglement/2019/78305_PLU_20190314#ann:9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78305/00f9cdb3b94273b926e514d30cdcb6d4/78305_reglement_20190314.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxzj918",
+ "proof_ids": []
+}

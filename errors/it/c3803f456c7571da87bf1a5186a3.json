@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c3803f456c7571da87bf1a5186a3",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legge/2023/13",
+ "act_title": "Disposizioni urgenti per l'attuazione del Piano nazionale di ripresa e resilienza (PNRR) e del Piano nazionale degli investimenti complementari al PNRR (PNC), nonche' per l'attuazione delle politiche di coesione e della politica agricola comune. (23G00022)",
+ "provision": "normativa/decreto-legge/2023/13#art:15",
+ "quoted_words": "Per le medesime finalita' di cui al comma 1, il Ministero della difesa individua individua beni del demanio militare o a qualunque titolo in uso al medesimo Ministero da destinare, anche per il tramite della Difesa Servizi S.p.A., alla realizzazione e valorizzazione di opere di protezione ambientale",
+ "reason": "'individua individua': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c7ekqb4",
+ "proof_ids": []
+}

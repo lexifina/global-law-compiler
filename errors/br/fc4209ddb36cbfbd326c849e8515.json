@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fc4209ddb36cbfbd326c849e8515",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/1956/1088",
+ "act_title": "LEI Nº 1.088",
+ "provision": "acts/lei/1956/1088#art:5",
+ "quoted_words": "e acessórios, a serem assumidos pela Escelsa perante o Banco Nacional do Desenvolvimento Econômico, em contratos de financiamento até o valor de Cr$ 500.000,00 (quinhentos milhões de cruzeiros) de principal.",
+ "reason": "'500.000,00 (quinhentos milhões de cruzeiros)': the words say 500000000, the figures 500000",
+ "official_url": "https://conteudo.seg.es.gov.br/APINormas/AtoNormativo/7140291",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0073g13ad",
+ "proof_ids": []
+}

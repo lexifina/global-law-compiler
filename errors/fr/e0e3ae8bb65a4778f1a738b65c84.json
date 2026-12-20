@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0e3ae8bb65a4778f1a738b65c84",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-07-28-054191",
+ "act_title": "Arrêté du 28 juillet 2006 relatif aux véhicules à moteur équipés de systèmes radar à courte portée dans la bande de fréquences des 24 GHz.",
+ "provision": "textes/arrete/2006/arrete-2006-07-28-054191#art:2",
+ "quoted_words": "Au sens du présent arrêté, on entend par \" véhicule \" tout véhicule des catégories internationales M et N définies à l'annexe II de la directive 2007/46/CE susvisée.",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2p06b6",
+ "proof_ids": []
+}

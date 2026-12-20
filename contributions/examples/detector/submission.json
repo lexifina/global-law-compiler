@@ -1,0 +1,17 @@
+{
+ "schema": "glc-contribution/1",
+ "type": "detector",
+ "title": "Example: the same word twice in a row",
+ "contributor": {"credit_as": "anonymous"},
+ "licence": "CC0-1.0",
+ "interface": "glc-detector/1",
+ "entry": "doubled_word.py",
+ "files": ["doubled_word.py"],
+ "description": "Flags a word of two or more letters that is immediately repeated, ignoring numbers and a few words that repeat in correct text.",
+ "kind": "Repeated word",
+ "question": "Is the repeated word a slip in the official text?",
+ "languages": ["*"],
+ "self_test": {"scope": "Example only: 5,000 provisions of one national corpus, at its commit of 1 December 2026.",
+   "units_scanned": 5000, "flags": 41, "sample_size": 30, "sample_correct": 24, "seed": "example-1",
+   "how_checked": "Each sampled flag was compared with the official publisher's page; flags in our copy only were counted as wrong."}
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a6ee5eae2bad578b4d8f124358bb",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "ley/2020/ley-de-educacion",
+ "act_title": "LEY DE EDUCACION PARA EL ESTADO DE TLAXCALA",
+ "provision": "ley/2020/ley-de-educacion#art:35",
+ "quoted_words": "XXVI. Los demás necesarios para el cumplimiento de los fines y criterios de la educación establecidos en en (sic) el artículo 3o. de la Constitución Federal.",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=/HNedHfTnA2nOeiqjv6hycvOVKfGtk41zMThkUbk1GcYaICOlNBA4B/bNAjttEJu",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01mh9zm3a",
+ "proof_ids": []
+}

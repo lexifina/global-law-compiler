@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:590dd539d3474c747c2f32ac34757684",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "acts/perda/2007/7",
+ "act_title": "PERATURAN DAERAH KABUPATEN PATI NOMOR 7 TAHUN 2007 TENTANG  PERATURAN DESA",
+ "provision": "acts/perda/2007/7#art:11",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://api-jdih.patikab.go.id/uploads/docs/07_TH_2007_PERATURAN_DESA.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00tsqek4e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:61d0503453489b5723a201daa58e8005",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1922/227",
+ "act_title": "Ustawa z dnia 7 kwietnia 1922 r. o zmianie w ustawach o uposażeniu z dnia 13 lipca 1920 r. postanowień, dotyczących podziału na grupy ze względu na stosunki rodzinne.",
+ "provision": "ustawa/1922/227#art:2",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1922/227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0dsh98",
+ "proof_ids": []
+}

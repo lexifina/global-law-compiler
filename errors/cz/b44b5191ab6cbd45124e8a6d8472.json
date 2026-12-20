@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b44b5191ab6cbd45124e8a6d8472",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/1992/634",
+ "act_title": "Zákon o ochraně spotřebitele",
+ "provision": "sb/1992/634#par:24",
+ "quoted_words": "m) neposkytne spotřebiteli některou z informací podle § 14 nebo čl. 14 nařízení Evropského parlamentu a Rady (EU) č. 524/2013,",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1992/634",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dvgm966",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ab26bab61918b08aad51ea0a5a0e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/01/arrete-2008-01-22-991210",
+ "act_title": "Arrêté du 22 janvier 2008 portant autorisation du 11e rallye Monte-Carlo historique",
+ "provision": "2008/01/arrete-2008-01-22-991210#art:1",
+ "quoted_words": "lye Monte-Carlo historique organisé par l'Automobile-Club de Monaco est autorisé à se dérouler sur le territoire national du jeudi 31 janvier 2008 au mercredi 8 février 2008 conformément aux modalités exposées dans la demande susvisée, sur un parcours qui traversera les départements suivants : Ain,",
+ "reason": "'mercredi 8 février 2008': 2008-02-08 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kams7a0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_fc0826ae042e09a1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

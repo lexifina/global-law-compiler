@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8901b96a887d067a962f1deb6cb",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/enks",
+ "act_title": "Energiamajanduse korralduse seadus (EnKS)",
+ "provision": "seadused/enks#para:32b-12",
+ "quoted_words": "(1) Nõukogu määruse (EL) 2022/2577, millega kehtestatakse raamistik taastuvenergia kasutuselevõtu kiirendamiseks (ELT L 335, 29.12.2022, lk 36–44), artiklit 6 kohaldatakse käesoleva seaduse § 32¹¹ lõike 1 punktides 1, 3 ja 4 nimetatud juhul ehitise ning sellega seotud võrguühenduse ja salvestusseadm",
+ "reason": "cites määruse (EL) 2022/2577, which is expired since 2025-06-30",
+ "official_url": "https://www.riigiteataja.ee/akt/103072026021",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gnyq81d",
+ "proof_ids": []
+}

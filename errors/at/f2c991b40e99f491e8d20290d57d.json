@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2c991b40e99f491e8d20290d57d",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:2",
+ "quoted_words": "insoweit sie zur Durchführung dieser Verordnung dienen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Erfüllung der gemäß der Verordnung (EU) Nr. 517/2014 sowie gemäß den in Z 5 bis 10 angeführten Verordnungen übertragenen Aufgaben sicherzustellen.",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmt932",
+ "proof_ids": []
+}

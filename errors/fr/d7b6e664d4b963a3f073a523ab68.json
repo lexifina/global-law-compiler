@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d7b6e664d4b963a3f073a523ab68",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624259",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des rétroviseurs des véhicules à moteur à deux ou trois roues et des quadricycles à moteur ainsi qu'à la réception communautaire (CE) de ces véhicules en ce qui concerne le montage des rétroviseurs",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624259#art:1",
+ "quoted_words": "Le présent arrêté s'applique aux véhicules à moteur à deux ou trois roues et quadricycles à moteur tels que définis à l'article 1er de la directive 92/61/CEE susvisée.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knfks47",
+ "proof_ids": []
+}

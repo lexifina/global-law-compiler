@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f50fffe8e92ff2bae83cc516051e",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:35",
+ "quoted_words": "Plommi paigaldamise viis peab välistama plommi eemaldamise seda rikkumata. Plommi panemise kohta teeb veterinaarjärelevalve ametnik Euroopa Komisjoni määrusega 136/2004/EÜ ettenähtud dokumendile märke.\n\n(6) Plommi purunemisest, kaotsiminekust või ettenägematus olukorras eemaldamisest, samuti sissemu",
+ "reason": "cites määrusega 136/2004/EÜ, which is repealed since 2021-04-20 (replaced by CELEX 32019R2130)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsfwce",
+ "proof_ids": []
+}

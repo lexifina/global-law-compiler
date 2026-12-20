@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bd6192cb918b5f9a35c81079970",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "pravilnik/2005/18",
+ "act_title": "Pravilnik o priznavanju sorata poljoprivrednog bilja",
+ "provision": "pravilnik/2005/18#art:22",
+ "quoted_words": "Zahtjev i prateća dokumentacija iz iz članka 2. ovoga Pravilnika za kukuruz podnosi se do: 1. veljače.",
+ "reason": "'iz iz': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2005/2/18",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hr",
+ "provision_key": "p:00rnnx079",
+ "proof_ids": []
+}

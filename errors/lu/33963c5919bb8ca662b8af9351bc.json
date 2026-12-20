@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33963c5919bb8ca662b8af9351bc",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2006/05/19/n1",
+ "act_title": "",
+ "provision": "loi/2006/05/19/n1#art:4",
+ "quoted_words": "utres Etats membres au sens de la présente loi et les autres autorités chargées de contrôler les marchés des capitaux, en application notamment de la directive 2004/39/CE, de la directive 2001/34/CE, de la directive 2004/109/CE, de la directive 2003/6/CE et de la directive 2003/71/CE du Parlement eu",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0g728a",
+ "proof_ids": []
+}

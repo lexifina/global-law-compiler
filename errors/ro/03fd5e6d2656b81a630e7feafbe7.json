@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "03fd5e6d2656b81a630e7feafbe7",
+ "country": "ro",
+ "kind": "List numbering",
+ "act": "regulament/justitie/2014/07-30",
+ "act_title": "Regulament din 30 iulie 2014 de ordine interioară al parchetelor*)",
+ "provision": "regulament/justitie/2014/07-30#art:173",
+ "quoted_words": "4. Condica de prezență (C-5).",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/161638",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:01zzrqc55",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_9b608c5483efdb46",
+  "pf-a05ca6f52d0b#par_repeat_b69af6fba0de",
+  "pf-ba3abca734e9#doubled_spec",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

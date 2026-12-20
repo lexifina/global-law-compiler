@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "fdc0ce5b0a4e485c3b6cc352f50d",
+ "country": "al",
+ "kind": "Contradictions",
+ "act": "al/vendim/2008/1549",
+ "act_title": "Point 1 fixes (a) at \"3 045\" and (b) at \"1 400\", yet point 2 says the same quotas \"ndahen në raportin 2:1\" between (a) and (b",
+ "provision": "vendim/2008/1549#pt:2",
+ "quoted_words": "2. Kuotat e pranimeve të reja për programet e studimit të ciklit të parë, me kohë të pjesshme, sipas shkronjave “a” e “b” të pikës 1 të këtij vendimi, shpërndahen sipas programeve të studimit dhe institucioneve publike të arsimit të lartë, pasqyruar në tabelën nr.1, që i bashkëlidhet këtij vendimi. Këto kuota ndahen në raportin 2:1, përkatësisht, pranime të reja për programet e studimit të ciklit të parë, me kohë të pjesshme, sipas shkronjës “a” të pikës 1, dhe programe të dyta studimi, sipas shkronjës “b” të pikës 1.",
+ "reason": "Point 1 fixes (a) at \"3 045\" and (b) at \"1 400\", yet point 2 says the same quotas \"ndahen në raportin 2:1\" between (a) and (b). 3,045 is not twice 1,400: the excess of 245 places exceeds what per-cell rounding across the table's positive cells could produce. Nothing shown (point 8, 14 or 15) allows the split or the figures to be adjusted at the initial setting.",
+ "official_url": "https://qbz.gov.al/eli/vendim/2008/11/19/1549",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0009bakb3",
+ "proof_ids": [
+  "pf-edda86bc3427"
+ ]
+}

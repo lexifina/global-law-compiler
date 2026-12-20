@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ba2354c2d7c49a1f882ab1855ea4d923",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/97209_PLU_20250930",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fort-de-France",
+ "provision": "acts/reglement/2025/97209_PLU_20250930#art:9~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97209/42c93674689f983b631c9bde4205680b/97209_reglement_20250930.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxn7jb1",
+ "proof_ids": []
+}

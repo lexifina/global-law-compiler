@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6d4dc5d12e737e18f3e1eb0c533",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-commerce",
+ "act_title": "Code de commerce",
+ "provision": "codes/code-de-commerce#art:r441-1",
+ "quoted_words": "Les produits de grande consommation mentionnés au I de l'article L. 441-4 et les références auxquelles ils correspondent dans l'annexe II du règlement (CE) n° 1749/1999 de la Commission du 23 juillet 1999 modifiant le règlement (CE) n° 2214/96 relatif aux sous-indices des indices des prix à la conso",
+ "reason": "cites règlement (CE) n° 1749/1999, which is repealed since 2020-08-23",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwvms6c",
+ "proof_ids": []
+}

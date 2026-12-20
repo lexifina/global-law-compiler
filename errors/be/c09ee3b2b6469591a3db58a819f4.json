@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c09ee3b2b6469591a3db58a819f4",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/region-wallonne/2007/2008027072",
+ "act_title": "11 décembre 2007. - Arrêté ministériel portant approbation des modèles de règlement d'ordre intérieur régissant le fonctionnement du conseil d'administration, le fonctionnement du comité d'attribution des logements et du comité de direction des sociétés de logement de service public.",
+ "provision": "arrete/region-wallonne/2007/2008027072#art:25",
+ "quoted_words": "Lorsque le nombre d'administrateurs prévu par les statuts est réduit de plus de la moitié, le principe de cooptation due à l'urgence s'applique (pour rappel, la moitié des administrateurs doit être présente pour délibérer valablement.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://etaamb.openjustice.be/fr/2008027072.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004xj0y17",
+ "proof_ids": []
+}

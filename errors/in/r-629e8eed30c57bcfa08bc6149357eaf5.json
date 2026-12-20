@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:629e8eed30c57bcfa08bc6149357eaf5",
+ "country": "in",
+ "kind": "Repeated word",
+ "act": "acts/statute/1888/act-1888-bombay-03",
+ "act_title": "The Mumbai Municipal Corporation Act",
+ "provision": "acts/statute/1888/act-1888-bombay-03#sch:d~4",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/202502111812322925.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00w36r9ef",
+ "proof_ids": []
+}

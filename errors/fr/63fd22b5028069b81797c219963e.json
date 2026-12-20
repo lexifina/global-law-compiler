@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63fd22b5028069b81797c219963e",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/2005/arrete-2005-12-28-260041",
+ "act_title": "Arrêté du 28 décembre 2005 relatif aux redevances pour services rendus par l'Etat pour la sécurité et la sûreté de l'aviation civile et pris pour l'application des articles R. 611-3, R. 611-4 et R. 611-5 du code de l'aviation civile",
+ "provision": "textes/arrete/2005/arrete-2005-12-28-260041#art:12",
+ "quoted_words": "FR ROW 1: dont le CdN est échu depuis plus de six mois, la redevance est établie sur la base du temps passé || FR ROW 2: dont le CdN est valide ou est échu depuis moins de six mois, seuls les frais administratifs définis au paragraphe D du présent article sont dus",
+ "reason": "Gap at 6: rows: 1 = fee based on time spent; 2 = only administrative fees due",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

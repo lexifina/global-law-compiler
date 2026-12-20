@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "70b069a9b2f70e13fd9260cd591b",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2018/130042020027",
+ "act_title": "Meetme „Tööturul osalemist toetavad hoolekandeteenused” toetuse andmise tingimused uudsete lahenduste väljatöötamiseks ja elluviimiseks sotsiaalvaldkonnas",
+ "provision": "acts/maarus/2018/130042020027#par:10",
+ "quoted_words": "Kui väiketoetuse ja põhitoetuse raames antav abi on vähese tähtsusega abi Euroopa Komisjoni määruse (EL) nr 1407/2013, milles käsitletakse Euroopa Liidu toimimise lepingu artiklite 107 ja 108 kohaldamist vähese tähtsusega abi suhtes (ELT L 352, 24.12.2013, lk 1–8), artikli 3 tähenduses, kohaldatakse",
+ "reason": "cites määruse (EL) nr 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.riigiteataja.ee/akt/130042020027",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00grbnx4c",
+ "proof_ids": []
+}

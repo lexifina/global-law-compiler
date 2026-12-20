@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f86008b776fbd902eb338b352ffb",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2009/23",
+ "act_title": "Attuazione della direttiva 2006/117/Euratom, relativa alla sorveglianza e al controllo delle spedizioni di rifiuti radioattivi e di combustibile nucleare esaurito.",
+ "provision": "normativa/decreto-legislativo/2009/23#art:1",
+ "quoted_words": "b) operazioni di di ritrattamento sul combustibile nucleare esaurito introdotto nel territorio italiano destinato a tali operazioni.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cfx0451",
+ "proof_ids": []
+}

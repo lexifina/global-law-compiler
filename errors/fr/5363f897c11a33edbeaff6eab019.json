@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5363f897c11a33edbeaff6eab019",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/1998/decret-98-196",
+ "act_title": "Décret n°98-196 du 20 mars 1998 instituant une prime au maintien des systèmes d'élevage extensifs",
+ "provision": "textes/decret/1998/decret-98-196#art:14",
+ "quoted_words": "ficiaire ne respecte pas les engagements sur les surfaces mentionnés à l'article 3, le préfet applique le régime de sanctions proportionnées prévu au règlement (CEE) n° 3887/92. Sauf cas de force majeure, la prime effectivement versée est calculée sur la superficie constatée diminuée de deux fois l'",
+ "reason": "cites règlement (CEE) n° 3887/92, which is repealed since 2001-12-12 (replaced by CELEX 32001R2419)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nc9ss31",
+ "proof_ids": []
+}

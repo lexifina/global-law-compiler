@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "936d445e8491e97eb3cd44281064",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1998/07/arrete-1998-07-03-388667",
+ "act_title": "Arrêté du 3 juillet 1998 portant ouverture au titre de l'année 1998 de concours pour le recrutement d'assistantes et d'assistants de service social (femmes et hommes)",
+ "provision": "1998/07/arrete-1998-07-03-388667#text",
+ "quoted_words": "Les épreuves écrites auront lieu le mardi 5 novembre 1998 à Bordeaux, Dijon, Lille, Lyon, Marseille, Metz, Tours, Rennes et Lognes (77 - Marne-la-Vallée).",
+ "reason": "'mardi 5 novembre 1998': 1998-11-05 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kaaw6ba",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_e9e2258e0e7aec3f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

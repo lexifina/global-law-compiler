@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c725b02d69f54f009549c23bbb4",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2004/BOE-A-2004-14245",
+ "act_title": "Real Decreto 1780/2004, de 30 de julio, sobre el desarrollo y seguimiento de las campañas de determinados cítricos enviados a la transformación.",
+ "provision": "estatal/real-decreto/2004/BOE-A-2004-14245#art:1",
+ "quoted_words": "Mediante este real decreto se desarrollan determinadas condiciones contenidas en el Reglamento (CE) n.º 2202/96 del Consejo, de 28 de octubre de 1996, por el que se establece un régimen de ayuda a los productores de determinados cítricos, y en el Reglamento (CE) n.º 2111/2003 de la Comisión, de 1 de",
+ "reason": "cites Reglamento (CE) n.º 2202/96, which is repealed since 2007-12-31 (replaced by CELEX 32007R1182)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-14245",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqdsm35",
+ "proof_ids": []
+}

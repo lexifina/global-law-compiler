@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3da2e2cb82e6faedd1f03319ec174e0c",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1965/law-1965-c2607-414417-52723627",
+ "act_title": "太良町育英資金の給付及び貸付に関する条例",
+ "provision": "acts/ordinance/1965/law-1965-c2607-414417-52723627#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-414417-52723627&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dwqn96f",
+ "proof_ids": []
+}

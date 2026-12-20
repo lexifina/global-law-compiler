@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "59cbf292cd463dbd2531c8982b25",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/07/arrete-2012-06-27-166770",
+ "act_title": "Arrêté du 27 juin 2012 autorisant au titre de l'année 2013 l'ouverture de concours pour le recrutement de bibliothécaires assistants spécialisés de classe supérieure",
+ "provision": "2012/07/arrete-2012-06-27-166770#text",
+ "quoted_words": "Le dossier de demande d'équivalence de diplôme dûment complété devra être renvoyé obligatoirement par voie postale et en recommandé simple en cinq exemplaires au service académique chargé des inscriptions au plus tard le jeudi 7 novembre 2012, avant minuit (le cachet de la poste faisant foi).",
+ "reason": "'jeudi 7 novembre 2012': 2012-11-07 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m42xe97",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_752f7919c2de237e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa0d517106df29c615c0f6385e71",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:14",
+ "quoted_words": "Ein Betriebsinhaber kann gleichwertige Methoden nach Maßgabe des Artikels 43 Absatz 3 der Verordnung (EU) Nr. 1307/2013 nicht anwenden.",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0ssja6",
+ "proof_ids": []
+}

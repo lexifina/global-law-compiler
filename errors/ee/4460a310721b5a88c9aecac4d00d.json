@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4460a310721b5a88c9aecac4d00d",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:39",
+ "quoted_words": "oomne toit laaditakse väljaspool Euroopa Liidu territoriaalvett rahvusvahelisi vedusid teostavale laevale, peab toimuma tollikontrolli all EÜ Nõukogu määruses 2913/92/EMÜ sätestatud protseduuri T1 kohaselt.\n\n(4) Kui mittenõuetekohase loomse toidu toimetamisega väljaspool Euroopa Liidu territoriaalve",
+ "reason": "cites määruses 2913/92/EMÜ, which is repealed since 2016-04-30 (replaced by CELEX 32008R0450)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsg09b",
+ "proof_ids": []
+}

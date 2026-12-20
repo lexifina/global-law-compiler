@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0d52c00ef9c6444ba20430f323bf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2023/decret-2023-42",
+ "act_title": "Décret n° 2023-42 du 30 janvier 2023 portant création d'un dispositif d'aide aux planteurs de canne à sucre de la Guadeloupe, de la Martinique et de La Réunion",
+ "provision": "textes/decret/2023/decret-2023-42#art:2",
+ "quoted_words": "1° Etre une petite et moyenne entreprise au sens de l'article 2 de l'annexe I du règlement (UE) n° 702/2014 du 25 juin 2014 susvisé ;",
+ "reason": "cites règlement (UE) n° 702/2014, which is expired since 2025-12-31",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mept350",
+ "proof_ids": []
+}

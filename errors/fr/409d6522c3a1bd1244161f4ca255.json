@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "409d6522c3a1bd1244161f4ca255",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2006/decret-2006-1440",
+ "act_title": "Décret n°2006-1440 du 24 novembre 2006 relatif à l'octroi de dotations et de droits à paiement unique supplémentaires issus de la réserve nationale au titre de la période transitoire et modifiant le code rural.",
+ "provision": "textes/decret/2006/decret-2006-1440#art:2",
+ "quoted_words": "3° Droits à paiement unique jachère disponibles les droits à paiement unique établis pour un agriculteur en application de l'article 53 du règlement (CE) n° 1782/2003 du 29 septembre 2003 susvisé, auxquels sont ajoutés ou soustraits ceux de ces droits qui respectivement lui ont été transférés ou qu'",
+ "reason": "cites règlement (CE) n° 1782/2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nm57425",
+ "proof_ids": []
+}

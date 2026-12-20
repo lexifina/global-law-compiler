@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b8e7db1715475009454c3fc00c3a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2018/law-2018-regolamento-di-contabilita-73fd0147",
+ "act_title": "Regolamento di contabilità",
+ "provision": "acts/regolamento/2018/law-2018-regolamento-di-contabilita-73fd0147#art:58",
+ "quoted_words": "beni la cui utilità si esaurisce al momento dell’utilizzo);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.comune.massimeno.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-di-contabilita",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bxf47b6",
+ "proof_ids": []
+}

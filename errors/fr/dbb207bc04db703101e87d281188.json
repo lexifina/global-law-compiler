@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dbb207bc04db703101e87d281188",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/12/arrete-2020-12-08-658183",
+ "act_title": "Arrêté du 8 décembre 2020 autorisant au titre de l'année 2021 l'ouverture des concours externe et interne pour le recrutement de directeurs techniques de l'administration pénitentiaire",
+ "provision": "2020/12/arrete-2020-12-08-658183#text",
+ "quoted_words": "Les résultats de l'épreuve d'admissibilité de ce concours pourront être consultés sur le site internet du ministère de la justice à l'adresse suivante : www.justice.gouv.fr rubrique « métiers » à partir du mercredi 30 mars 2021.",
+ "reason": "'mercredi 30 mars 2021': 2021-03-30 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmg288f",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_5d2319cdd5b13568",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

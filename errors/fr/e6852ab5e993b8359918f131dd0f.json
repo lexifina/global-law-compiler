@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6852ab5e993b8359918f131dd0f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-10-27-986627",
+ "act_title": "Arrêté du 27 octobre 2010 relatif à l'immatriculation des véhicules ferroviaires mentionnés au second alinéa de l'article 57 du décret du 19 octobre 2006 relatif à la sécurité des circulations ferroviaires et à l'interopérabilité du système ferroviaire",
+ "provision": "textes/arrete/2010/arrete-2010-10-27-986627#art:2",
+ "quoted_words": "― \"numéro d'identification européen\" : numéro d'autorisation de mise en exploitation commerciale du véhicule comportant 12 chiffres déterminés selon les modalités fixées par l'appendice 2 de la décision 2007/756/CE du 9 novembre 2007 susvisée ;",
+ "reason": "cites décision 2007/756/CE, which is repealed since 2021-06-15 (replaced by CELEX 32018D1614)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k6s9mf8",
+ "proof_ids": []
+}

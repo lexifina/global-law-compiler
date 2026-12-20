@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b1aa81a560c842cbc347c03a381",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2022/801",
+ "act_title": "Lov om tilgængelighedskrav for produkter og tjenester",
+ "provision": "lov/2022/801#par:3",
+ "quoted_words": "29) Personbefordring med tog: Alle jernbanetjenester som omhandlet i artikel 2, stk. 1, i Europa-Parlamentets og Rådets forordning (EF) nr. 1371/2007 bortset fra tjenester omhandlet i nævnte forordnings artikel 2, stk. 2.",
+ "reason": "cites forordning (EF) nr. 1371/2007, which is repealed since 2023-06-06 (replaced by CELEX 32021R0782)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2022/801",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fxcna68",
+ "proof_ids": []
+}

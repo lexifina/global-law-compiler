@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f9f670ade34a845fa5d530d2f6e8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/12/arrete-2017-11-15-120905",
+ "act_title": "Arrêté du 15 novembre 2017 autorisant au titre de l'année 2018 l'ouverture du concours externe sur titres pour le recrutement d'éducateurs de la protection judiciaire de la jeunesse",
+ "provision": "2017/12/arrete-2017-11-15-120905#text",
+ "quoted_words": "La date limite de retrait et de dépôt des dossiers d'inscription est fixée au lundi 5 février 2018, terme de rigueur. Les registres d'inscription seront ouverts du lundi 18 décembre 2018 jusqu'au lundi 5 février 2018 à minuit, heure de Paris.",
+ "reason": "'lundi 18 décembre 2018': 2018-12-18 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmrxm2f",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_f8fd67a7eb16c58a",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

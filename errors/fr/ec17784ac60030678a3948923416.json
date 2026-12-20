@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ec17784ac60030678a3948923416",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/11/arrete-2022-11-03-538244",
+ "act_title": "Arrêté du 3 novembre 2022 fixant le nombre et la répartition des postes ouverts en 2023 aux concours de l'assistanat des hôpitaux des armées",
+ "provision": "2022/11/arrete-2022-11-03-538244#text",
+ "quoted_words": "a direction de la formation, de la recherche et de l'innovation, bureau gestion des concours, 1, place Alphonse-Laveran, 75230 Paris Cedex 5, pour le mercredi 5 décembre 2022.",
+ "reason": "'mercredi 5 décembre 2022': 2022-12-05 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfad70e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_596b69c441dc8c65",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

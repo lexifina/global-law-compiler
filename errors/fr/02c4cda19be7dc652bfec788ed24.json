@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "02c4cda19be7dc652bfec788ed24",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2002/07/arrete-2002-07-04-779542",
+ "act_title": "Arrêté du 4 juillet 2002 portant ouverture de concours pour le recrutement dans le cadre d'emplois des bibliothécaires territoriaux (session 2002)",
+ "provision": "2002/07/arrete-2002-07-04-779542#text",
+ "quoted_words": "Les épreuves de ces concours auront lieu conformément à l'arrêté en date du 27 juin 2002 pris par le président du Centre national de la fonction publique territoriale à compter du lundi 3 décembre 2002.",
+ "reason": "'lundi 3 décembre 2002': 2002-12-03 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k499hf7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_50cd9cbf16986e3c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

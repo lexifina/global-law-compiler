@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0ba6e5e342dad7865897a8fbf3a43b3c",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "estados/acre/leis/2008/lei-2027-de-2008",
+ "act_title": "Lei nº 2.027, de 4 de novembro de 2008, do Estado do Acre",
+ "provision": "estados/acre/leis/2008/lei-2027-de-2008#art:2",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/5246",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0075hrt12",
+ "proof_ids": []
+}

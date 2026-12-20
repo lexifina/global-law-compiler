@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b034c1d252e7c13de4d9b4a9b129",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-04-13-618600",
+ "act_title": "Arrêté du 13 avril 1995 relatif aux conditions d'application du premier alinéa de l'article R. 47 du code de la route",
+ "provision": "textes/arrete/1995/arrete-1995-04-13-618600#art:7",
+ "quoted_words": "- temps de réponse conforme aux prescriptions du paragraphe 3.4 de l'annexe III de la directive 71/320/CEE susvisée, pour tous les cylindres de frein ;",
+ "reason": "cites directive 71/320/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz8yj3f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2f2f8b8fb170e55e597ef4bf2f05",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2016/sv171-42578",
+ "act_title": "Правилник за составот, квалитетот и кројот на униформата и ознаките на униформата на Полицијата",
+ "provision": "pravilnik/2016/sv171-42578#art:22",
+ "quoted_words": "Мерките за амблемот „ПОСЕБНА ЕДИНИЦА ЗА ПОДДРШКА“ за урбана средина се наведени во во потточка 4.1.3 од овој член и Табелата бр. 313.",
+ "reason": "'во во': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=42578",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k2d6m02",
+ "proof_ids": []
+}

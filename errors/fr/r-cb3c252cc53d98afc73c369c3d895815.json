@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cb3c252cc53d98afc73c369c3d895815",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/69086_PLU_20240916",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fleurieux-sur-l'Arbresle",
+ "provision": "acts/reglement/2024/69086_PLU_20240916#doc:2/chap:1~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69086/db10fdc66ee41853609bcc46ae2f977b/69086_reglement_20190909.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029my9ra3",
+ "proof_ids": []
+}

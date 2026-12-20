@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ebd13187f7f978a5438b90d9c48e",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/a/1921/1921-09-09-n1",
+ "act_title": "Arrêté du 9 septembre 1921 concernant l'allocation des subsides en faveur des écoles et sociétés de musique vocale et instrumentale pour l'année 1920.",
+ "provision": "acts/a/1921/1921-09-09-n1#art:4",
+ "quoted_words": "ue), Doncols, Dudelange (Loreley), Dudelange (Eintracht), Dudelange (Cäcilia), Ehnen, Eischen, Ermsdorf, Everlange, Erpeldange (Diekirch), Esch-s.-Alz) (Polzecht), Esch.-s.-Alz (Harmonie), Esch-s.-Sûre, Eschdorf, Fentange, Flaxweiler, Folschette, Fouhren, Garnich, Gilsdorf, Goesdorf, Gostingen, Grei",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1921/09/09/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnc8c35",
+ "proof_ids": []
+}

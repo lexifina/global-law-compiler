@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:4a4fd4d7c04ea1b8fd931249ae56fd79",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/turrialba/2017/reglamento-para-la-operacion-y-administracion-de-los-acueduc",
+ "act_title": "Reglamento municipal (2017-05-05)",
+ "provision": "municipal/turrialba/2017/reglamento-para-la-operacion-y-administracion-de-los-acueduc#art:1",
+ "quoted_words": "jueves 05 de mayo del 2017",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=85919&param2=111275&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dk1mh0f",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_6dfb9eb019114c8d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

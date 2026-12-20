@@ -1,0 +1,71 @@
+{
+ "case": "two_forms",
+ "what": "One text held in two forms (a marked-up file and a page image of it): the same work and version built from each rendition. Both forms give the same provision keys.",
+ "generation": "g1",
+ "mint": [
+  [
+   "work",
+   "w"
+  ],
+  [
+   "expression",
+   "v1"
+  ],
+  [
+   "expression",
+   "v2"
+  ]
+ ],
+ "steps": [
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "xml",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two",
+     "2"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ],
+   "rendition": "xml"
+  },
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "pdf",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two",
+     "2"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ],
+   "rendition": "pdf"
+  }
+ ]
+}

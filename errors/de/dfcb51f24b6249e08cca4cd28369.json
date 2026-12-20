@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfcb51f24b6249e08cca4cd28369",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/luftvzo",
+ "act_title": "Luftverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/luftvzo#par:2",
+ "quoted_words": "Nummer 8 erteilt der Beauftragte nach § 31c des Luftverkehrsgesetzes, im Übrigen das Luftfahrt-Bundesamt die Musterzulassung, soweit nicht gemäß der Verordnung (EG) Nr. 216/2008 die Europäische Agentur für Flugsicherheit zuständig ist.",
+ "reason": "cites Verordnung (EG) Nr. 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f28d193",
+ "proof_ids": []
+}

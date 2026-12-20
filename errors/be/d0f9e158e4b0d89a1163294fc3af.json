@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0f9e158e4b0d89a1163294fc3af",
+ "country": "be",
+ "kind": "Contradictions",
+ "act": "27 juin 1996. - Arrêté d'application du Collège de la Commission communautaire française relatif à la fixation des conditions et des modalités d'agrément et de subventionnement des organismes exercant des activités de formation professionnelle dans le cadre de dispositifs coordonnés d'insertion soci [arrete/cocof/1996/1997031228]",
+ "act_title": "Overlap at 24000: row 1 = category A operator; row 2 = category B operator",
+ "provision": "arrete/cocof/1996/1997031228#art:8",
+ "quoted_words": "FR ROW 1: une moyenne annuelle entre 9 600 heures minimum et 24 000 heures maximum prestées || FR ROW 2: une moyenne annuelle comprise entre 24 000 heures minimum et 48 000 heures maximum de formation prestées",
+ "reason": "Overlap at 24000: row 1 = category A operator; row 2 = category B operator",
+ "official_url": "https://etaamb.openjustice.be/fr/1997031228.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

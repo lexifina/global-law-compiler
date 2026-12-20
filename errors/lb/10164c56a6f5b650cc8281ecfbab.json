@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "10164c56a6f5b650cc8281ecfbab",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/1947/12/991",
+ "act_title": "يختص بزراعة التبغ في لبنان خلال سنة 1948",
+ "provision": "القرارات/1947/12/991#art:14",
+ "quoted_words": "ستمسك ادارة الحصر حسابا خاصا للمصاريف على اختلاف انواعها التي قد تضطر الى انفاقها في سبيل صيانة هذا التبغ المعد للتصدير واعداده للبيع من الخارج كما تقيد فيه نفقات التخزين والتأمين (حسب المادتين 33 و34 من القرار رقم 16/ل.ر.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=198326&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h0ms9a9",
+ "proof_ids": []
+}

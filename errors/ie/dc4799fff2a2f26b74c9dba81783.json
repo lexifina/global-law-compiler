@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc4799fff2a2f26b74c9dba81783",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:8",
+ "quoted_words": "(b) authorised investment business firms for the purpose of Council Directive 93/6/EEC of 15 March 1993(1).",
+ "reason": "cites Directive 93/6/EEC, which is repealed since 2006-07-19 (replaced by CELEX 32006L0049)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcn12a",
+ "proof_ids": []
+}

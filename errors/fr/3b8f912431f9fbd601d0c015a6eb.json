@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3b8f912431f9fbd601d0c015a6eb",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/10/arrete-2006-10-13-610935",
+ "act_title": "Arrêté du 13 octobre 2006 autorisant au titre de l'année 2007 l'ouverture d'un concours commun pour le recrutement de techniciens supérieurs (femmes et hommes)",
+ "provision": "2006/10/arrete-2006-10-13-610935#text",
+ "quoted_words": "La date limite de dépôt des dossiers est fixée au vendredi 25 novembre 2006.",
+ "reason": "'vendredi 25 novembre 2006': 2006-11-25 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kgfk0e9",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_f3751487536c80c0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

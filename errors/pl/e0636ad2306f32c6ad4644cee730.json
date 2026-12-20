@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e0636ad2306f32c6ad4644cee730",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2012/1512",
+ "act_title": "Ustawa z dnia 9 listopada 2012 r. o nasiennictwie",
+ "provision": "ustawa/2012/1512#art:104",
+ "quoted_words": "- 6) sadzonki winorośli dopuszczone do obrotu na podstawie decyzji Komisji 2010/680/UE z dnia 9 listopada 2010 r. zwalniającej Bułgarię, Republikę Czeską, Danię, Niemcy, Estonię, Irlandię, Hiszpanię, Francję, Cypr, Łotwę, Litwę, Maltę, Niderlandy, Polskę, Słowenię, Słowację, Finlandię, Szwecję i Zje",
+ "reason": "cites decyzji Komisji 2010/680/UE, which is repealed since 2017-12-31 (replaced by CELEX 32017D0478)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1512",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkjdtcb",
+ "proof_ids": []
+}

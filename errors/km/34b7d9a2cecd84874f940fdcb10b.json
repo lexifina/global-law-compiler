@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "34b7d9a2cecd84874f940fdcb10b",
+ "country": "km",
+ "kind": "Punctuation",
+ "act": "lois/2012/12-008-relative-a-la-loi-portant-lutte-contre-le",
+ "act_title": "LOI N°12-008/AU DU 28 JUIN 2012, RELATIVE A LA LOI PORTANT LUTTE CONTRE LE BLANCHIMENT D'ARGENT ET LE FINANCEMENT DU TERRORISME",
+ "provision": "lois/2012/12-008-relative-a-la-loi-portant-lutte-contre-le#art:3",
+ "quoted_words": "- ils agissent ou prennent des mesures afin qu’une autre personne agisse) en qualité de dirigeant ou de gérant d’une société de capitaux, d’associé d’une société de personnes ou de titulaire d’une fonction similaire pour d’autres types de personnes morale ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01ehya6aa",
+ "proof_ids": []
+}

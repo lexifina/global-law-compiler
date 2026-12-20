@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b052d9502083486657eff25a27af",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/11/arrete-2023-11-23-480919",
+ "act_title": "Arrêté du 23 novembre 2023 autorisant au titre de l'année 2024 l'ouverture d'un concours sur titres pour le recrutement d'administrateurs principaux des affaires maritimes",
+ "provision": "2023/11/arrete-2023-11-23-480919#text",
+ "quoted_words": "Le certificat médical doit être transmis par le candidat au plus tard le lundi 5 mars 2024 conformément au décret du 4 mai 2020 relatif à la portabilité des équipements contribuant à l'adaptation du poste de travail et aux dérogations aux règles normales des concours, des procédures de recrutement e",
+ "reason": "'lundi 5 mars 2024': 2024-03-05 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m3ma7f9",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ef9cc0fd98ff30d3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

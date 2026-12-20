@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1e26ca2c4af83d1f8c599311ae1",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2020/BOE-A-2020-13663",
+ "act_title": "Orden PCM/1030/2020, de 30 de octubre, por la que se publica el Procedimiento de actuación contra la desinformación aprobado por el Consejo de Seguridad Nacional.",
+ "provision": "estatal/orden/2020/BOE-A-2020-13663#art:3",
+ "quoted_words": "Los organismos que componen la Comisión Permanente designarán, para para cada nivel, el órgano u organismo de su ámbito de competencia que les represente.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-13663",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hv0qdac",
+ "proof_ids": []
+}

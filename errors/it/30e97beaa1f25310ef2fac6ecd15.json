@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30e97beaa1f25310ef2fac6ecd15",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1953/1066",
+ "act_title": "Concessione alla \"Societa' Seggiovie di Cortina\", con sede in Cortina d'Ampezzo, dell'impianto e dell'esercizio delle funivie monofuni Campo Corona-Col Fiere e Base Ovest Col Druscie-Pomedes (Tofana).",
+ "provision": "normativa/dpr/1953/1066#art:1",
+ "quoted_words": "Visto il testo unico delle disposizioni di legge per le ferrovie concesse all'industria privata, le tramvie a trazione meccanica e le automobili, approvato con regio (decreto 9 maggio 1942, n. 1447, e successive modificazioni;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c84vv41",
+ "proof_ids": []
+}

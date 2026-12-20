@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42c1790b3070edfb6668ea08f225",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2015/sv150-38413",
+ "act_title": "Закон за изменување и дополнување на Законот за заштита на децата",
+ "provision": "zakon/2015/sv150-38413#art:4",
+ "quoted_words": "а и во состав на правни лица, високообразовна установа и на приватно училиште и на агенција за давање услуги за чување и нега на деца од предучилишна возраст возраст, ако:\n- организира политичко или верско организирање и дејствување и во установата за деца, односно кај агенцијата се врши злоупотреба",
+ "reason": "'возраст возраст': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=38413",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k25h661",
+ "proof_ids": []
+}

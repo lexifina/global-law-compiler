@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fcd51f105dd564aa1142f6f3b60d",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/decreto-lei/2005/22",
+ "act_title": "Decreto-Lei n.º 22/2005",
+ "provision": "legislacao/decreto-lei/2005/22#art:1",
+ "quoted_words": "91/414/CE",
+ "reason": "91/414: 162/163 European mentions use EEC, consistent with 1991 numbering. Held title: Council Directive 91/414/EEC of 15 July 1991 concerning the placing of pl. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2005-624467",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01ywh1w48",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f3461c94ad9d9ecafa67dad83aa7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1961/1917",
+ "act_title": "Istituzione di un Istituto professionale di Stato per il commercio in Terracina (Latina).",
+ "provision": "normativa/dpr/1961/1917#art:5",
+ "quoted_words": "Qualora tale spesa, ritenuta indispensabile dal Consiglio di amministrazione, non possa essere sostenuta) dal bilancio dell'Istituto, potra' provvedersi all'istituzione di nuove scuole, sezioni e corsi mediante la normale procedura e con i fondi annualmente stanziati nel bilancio del Ministero della",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cf8c7cf",
+ "proof_ids": []
+}

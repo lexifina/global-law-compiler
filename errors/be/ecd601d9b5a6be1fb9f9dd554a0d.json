@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ecd601d9b5a6be1fb9f9dd554a0d",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1923/1923072450",
+ "act_title": "24 JUILLET 1923. - LOI sur la protection des pigeons militaires et la répression de l'emploi des pigeons pour l'espionnage.",
+ "provision": "loi/justel/1923/1923072450#art:10",
+ "quoted_words": "Quiconque aura contrevenu aux dispositions de la présente loi ou des arrêtés pris en exécution de celle-ci, sera puni d'une amende de 50 à 1,000 francs sans préjudice de l'application de peines plus sévères prévues par le Code pénal.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2005-03-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1923/07/24/1923072450/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gzk31",
+ "proof_ids": []
+}

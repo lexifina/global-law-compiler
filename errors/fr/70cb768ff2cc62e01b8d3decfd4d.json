@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "70cb768ff2cc62e01b8d3decfd4d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2001/10/arrete-2001-10-22-591355",
+ "act_title": "Arrêté du 22 octobre 2001 relatif à l'organisation de la session 2002 des examens des brevets de technicien supérieur",
+ "provision": "2001/10/arrete-2001-10-22-591355#text",
+ "quoted_words": "plôme de conseiller en économie sociale et familiale et diplôme de technicien supérieur en imagerie médicale et radiologie thérapeutique est fixée au vendredi 22 novembre 2001. La date d'ouverture du registre est laissée à la diligence des académies.\n\nLes registres d'inscription seront ouverts à la",
+ "reason": "'vendredi 22 novembre 2001': 2001-11-22 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mgsrmca",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_d4f62290682b3d8e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

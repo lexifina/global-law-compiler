@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f9267f44aa5768b6d2d51bd4783",
+ "country": "co",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/1995/301",
+ "act_title": "Por medio del cual se expide el manual de funciones y requisitos para las casillas creadas en el Decreto 0180 de febrero 24 de 1995 del cargo Profesional I.",
+ "provision": "acts/decreto/1995/301#art:2o",
+ "quoted_words": "Dado en Santiago de Cali, a los dos (27) días del mes de marzo de mil novecientos noventa y cinco (1995)",
+ "reason": "'dos (27)': the words say 2, the figures 27",
+ "official_url": "https://normagrama.cali.gov.co/compilacion/docs/d_alcacali_0301_1995.htm",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00cwxrqa1",
+ "proof_ids": []
+}

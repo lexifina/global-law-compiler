@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a15e881a5a8a981035ff7a51e77f58ba",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/95365_PLU_20171218",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mareil-en-France",
+ "provision": "acts/reglement/2017/95365_PLU_20171218#doc:7/art:14",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95365/a4cfbc5c78f78c842ac4adab9bce31ab/95365_Reglement_20171218.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz6v295",
+ "proof_ids": []
+}

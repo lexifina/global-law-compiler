@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05a0ccc265be1d703d3426326447",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1994/arrete-1994-03-29-615680",
+ "act_title": "Arrêté du 29 mars 1994 fixant les conditions sanitaires exigées pour l'agrément des centres d'insémination artificielle de l'espèce caprine autorisés au sens de l'article 5 de la loi n° 66-1005 du 28 décembre 1966, pour les boucs utilisés en monte publique artificielle et pour le sperme destiné aux échanges intracommunautaires",
+ "provision": "textes/arrete/1994/arrete-1994-03-29-615680#art:6",
+ "quoted_words": "b) A l'égard de la brucellose, à une épreuve à l'antigène tamponné associée à une épreuve de fixation du complément révélant un titre brucellique inférieur à 20 unités CEE conformément aux dispositions de l'annexe C de la directive 91/68/CEE du 28 janvier 1991 modifiée susvisée ;",
+ "reason": "cites directive 91/68/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjfyxa0",
+ "proof_ids": []
+}

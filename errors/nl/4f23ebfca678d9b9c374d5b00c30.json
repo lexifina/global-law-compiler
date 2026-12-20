@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4f23ebfca678d9b9c374d5b00c30",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2011/13453",
+ "act_title": "Uitvoeringsregeling zeevisserij",
+ "provision": "ministeriele-regeling/2011/13453#art:1",
+ "quoted_words": "– verordening nr. 640/2010: Verordening (EU) nr. 640/2010 van het Europees Parlement en de Raad van 7 juli 2010 tot vaststelling van een vangstdocumentatieprogramma voor blauwvintonijn Thunnus thynnus en tot wijziging van Verordening (EG) nr. 1984/2003 van de Raad (PbEU L 194);",
+ "reason": "cites Verordening (EU) nr. 640/2010, which is repealed since 2024-01-08 (replaced by CELEX 32023R2833)",
+ "official_url": "https://wetten.overheid.nl/BWBR0030288",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv19c96",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "69f1101c9baab2efb5795792f73a",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "zakon/2008/dv098-10761",
+ "act_title": "Закон за изменение и допълнение на Закона за устройството на държавния бюджет",
+ "provision": "zakon/2008/dv098-10761#text-text",
+ "quoted_words": "Да се обнародва в “Държавен вестник” Законът за за изменение и допълнение на Закона за устройството на държавния бюджет, приет от ХL Народно събрание на 30 октомври 2008 г.",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=10761",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "bg",
+ "provision_key": "p:0059cx46b",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1b3ddcb4cbeb302da7144803d6a2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/06/arrete-2006-06-09-788823",
+ "act_title": "Arrêté du 9 juin 2006 autorisant au titre de l'année 2006 l'ouverture d'un examen professionnel pour le recrutement d'adjoint(e)s administratif(ve)s d'administration centrale du ministère de l'intérieur et de l'aménagement du territoire",
+ "provision": "2006/06/arrete-2006-06-09-788823#text",
+ "quoted_words": "La date de l'épreuve écrite d'admission est fixée au lundi 12 septembre 2006.",
+ "reason": "'lundi 12 septembre 2006': 2006-09-12 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mwcmaf0",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_48329b5207e221cf",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

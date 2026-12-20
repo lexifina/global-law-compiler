@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "74ef8d4311e4bfe1fcbd23a4e52a",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2007/sd-0423-temporary-closure-no-3-order-2oo7",
+ "act_title": "(TEMPORARY CLOSURE) (NO 3) ORDER 2OO7",
+ "provision": "statutory-documents/2007/sd-0423-temporary-closure-no-3-order-2oo7#text",
+ "quoted_words": "Wednesday 30 May 2006 until Sunday 10 June 2007.",
+ "reason": "'Wednesday 30 May 2006': 2006-05-30 is not a Wednesday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_274b57fd3a60b9aa",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

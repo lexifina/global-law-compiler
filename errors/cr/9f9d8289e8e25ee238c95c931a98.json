@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9f9d8289e8e25ee238c95c931a98",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2011/36505",
+ "act_title": "Decreto Ejecutivo 36505",
+ "provision": "decretos-ejecutivos/2011/36505#art:1",
+ "quoted_words": "VII.—Que se requiere precisar la jurisdicción territorial de cada una de las Direcciones Regionales, así como de las Administraciones Tributarias establecidas en el Decreto Ejecutivo número 35688-H de de fecha 27 de noviembre del 2009 citado. Por tanto,",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=70045&param2=84377&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:029dzst9a",
+ "proof_ids": []
+}

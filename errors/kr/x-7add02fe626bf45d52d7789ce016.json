@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:7add02fe626bf45d52d7789ce016",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "부령/2000/국민건강보험법시행규칙",
+ "act_title": "",
+ "provision": "부령/2000/국민건강보험법시행규칙#art:30",
+ "quoted_words": "영 제28조제1항제2호에서 “보건복지부령으로 정하는 기관”",
+ "reason": "Decree 28(1) item 2 concerns publication of appropriateness assessment results. Only Decree 28(1) item 3 in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290599&efYd=20260928&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

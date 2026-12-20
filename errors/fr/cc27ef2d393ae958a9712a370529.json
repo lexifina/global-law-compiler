@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc27ef2d393ae958a9712a370529",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2002/arrete-2002-03-08-632441",
+ "act_title": "Arrêté du 8 mars 2002 relatif à la distillation de vins produits dans certains vignobles",
+ "provision": "textes/arrete/2002/arrete-2002-03-08-632441#art:4",
+ "quoted_words": "Les producteurs qui achètent des moûts de raisin en vue de produire des moûts concentrés et des moûts concentrés rectifiés au sens de l'article 26, paragraphe 1, point b, du règlement (CE) n° 1623/2000 de la Commission ne sont pas soumis à l'article 3 du présent arrêté.",
+ "reason": "cites règlement (CE) n° 1623/2000, which is repealed since 2008-07-31 (replaced by CELEX 32008R0555)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kz39573",
+ "proof_ids": []
+}

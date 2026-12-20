@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e842d840a766ded086753b9f675f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1948/1487",
+ "act_title": "Variazioni dell'organico della Scuola tecnica industriale di Terni.",
+ "provision": "normativa/dpr/1948/1487#art:1",
+ "quoted_words": "Visto il decreto interministeriale 30 agosto 1941, registrato alla (Corte dei conti il 29 aprile 1942, registro n. 15, foglio n. 69, con il quale e' stata approvata la tabella organica del predetto Istituto;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chhteeb",
+ "proof_ids": []
+}

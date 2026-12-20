@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b4ec8fb51ce9870391c66d8fb32d861a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/77371_PLU_20250902",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pommeuse",
+ "provision": "acts/reglement/2025/77371_PLU_20250902#art:v",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77371/9cfb078a416a7aad1df955dc1968d65d/77371_reglement_20250902.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0tvt47",
+ "proof_ids": []
+}

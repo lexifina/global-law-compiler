@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a9acbdfcf2ca57562ad31e8cdd1",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/2021/mpg-2021",
+ "act_title": "",
+ "provision": "bundesgesetze/2021/mpg-2021#par:13",
+ "quoted_words": "scher Sprache vorzulegen. Dem Antrag ist eine allgemeine Übersicht über die klinische Prüfung gemäß Anhang XV Kapitel II, Punkt 3.1.5. der Verordnung (EU Nr. 745/2017 in deutscher Übersetzung anzuschließen.\n\n(5) Die Unterlagen, die für die Prüfungsteilnehmer bestimmt sind, sind jedenfalls in deutsch",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjw12e",
+ "proof_ids": []
+}

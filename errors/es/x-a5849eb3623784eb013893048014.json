@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:a5849eb3623784eb013893048014",
+ "country": "es",
+ "kind": "Wrong references",
+ "act": "estatal/real-decreto/2022/BOE-A-2022-21135",
+ "act_title": "Real Decreto 989/2022, de 29 de noviembre, por el que se establecen normas básicas para el registro de los agentes del sector lácteo, movimientos de la leche y el control en el ámbito de la producción primaria y hasta la primera descarga.",
+ "provision": "estatal/real-decreto/2022/BOE-A-2022-21135#art:2-7",
+ "quoted_words": "(CE) n.º 37/2010",
+ "reason": "37/2010: 123/123 European mentions use EU, consistent with 2010 numbering. Held title: COMMISSION REGULATION (EU) No 37/2010. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21135",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvrv855",
+ "proof_ids": []
+}

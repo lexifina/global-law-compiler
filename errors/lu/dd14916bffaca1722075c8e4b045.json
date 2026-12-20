@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd14916bffaca1722075c8e4b045",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1999/06/10/n5",
+ "act_title": "",
+ "provision": "loi/1999/06/10/n5#art:2",
+ "quoted_words": "- a) les substances radioactives, telles que définies à l’article 1er de la directive 96/29/Euratom du Conseil du 13 mai 1996 fixant les normes de base relatives à la protection sanitaire de la population et des travailleurs contre les dangers résultant des rayonnements ionisants;",
+ "reason": "cites directive 96/29/Euratom, which is repealed since 2018-02-05 (replaced by CELEX 32013L0059)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1ckh58",
+ "proof_ids": []
+}

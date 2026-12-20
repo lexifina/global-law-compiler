@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47275a1a8e4a6db44c96d7d6123e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-17911",
+ "act_title": "Real Decreto 948/2021, de 2 de noviembre, por el que se establecen las bases reguladoras para la concesión de ayudas estatales destinadas a la ejecución de proyectos de inversión dentro del Plan de impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (III) en el marco del Plan de Recuperación, Transformación y Resiliencia.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-17911#ai:4",
+ "quoted_words": "ayudas de minimis solicitadas o recibidas durante los dos ejercicios fiscales anteriores y durante el ejercicio fiscal en curso que estén sujetas al Reglamento (UE) n.º 1407/2013 de la Comisión, de 18 de diciembre de 2013, o a otros reglamentos de minimis, u otras ayudas solicitadas o percibidas pa",
+ "reason": "cites Reglamento (UE) n.º 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17911",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvef501",
+ "proof_ids": []
+}

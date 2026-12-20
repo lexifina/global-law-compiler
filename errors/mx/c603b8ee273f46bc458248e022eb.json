@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c603b8ee273f46bc458248e022eb",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2014",
+ "act_title": "",
+ "provision": "acts/reglamento/2014#scjn:103759",
+ "quoted_words": "a) Cada operador será responsable de de (sic) custodiar la tarjeta y la contraseña, con las que podrá realizar los actos que requiera la prestación de los servicios de la autoridad certificadora.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kh35y42",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "383ca86fe100d349b8596d83c75c",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2003/12/11677",
+ "act_title": "نقل اعتماد من احتياطي الموازنة الى موازنة وزارة الطاقة والمياه-المديرية العامة للنفط لعام 2003",
+ "provision": "المراسيم/2003/12/11677#art:1",
+ "quoted_words": "النبذة 3 ـ اتصالات سلكية ولاسلكية (بدل مقطوعية). /28863000/ل.ل. (فقط ثمانية وعشرون مليونا وثمانماية وثلاثة وستون ألف ليرة لبنانية.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=208672&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h1xph34",
+ "proof_ids": []
+}

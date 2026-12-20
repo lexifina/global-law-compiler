@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6553b4077467e1cda2cf021deea",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/1993/2031",
+ "act_title": "Zakon o načinu i uvjetima podmirivanja obveza po kreditima međunarodnih financijskih organizacija odobrenim korisnicima iz Republike Hrvatske",
+ "provision": "zakon/1993/2031#art:7",
+ "quoted_words": "Za privredni prijestup iz stavka 1. ovoga članka kaznit će se i odgovorna osoba u poduzeću ili drugoj pravnoj osobi novčanom kaznom u domćoj valuti protuvrijednosti od od 300 do 5.000 DEM.",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/1993/106/2031",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rjezg8f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83bf0e8760a2ae0ce1aaafcee700",
+ "country": "hk",
+ "kind": "Dead references",
+ "act": "acts/regulation/2024/369r",
+ "act_title": "Merchant Shipping (Safety) (Cargo Ship Construction and Survey) (Ships Built Before 1 September 1984) Regulations",
+ "provision": "acts/regulation/2024/369r#sec:80",
+ "quoted_words": "nspected, tested, marked and certified in accordance with the corresponding type of protection specified in The European Economic Communities Council Directive 79/196/EEC of 6 February 1979 and 76/117/EEC of December 1975 or to any other standard approved by the Director as being equivalent thereto.",
+ "reason": "cites Directive 79/196/EEC, which is repealed since 2003-06-30 (replaced by CELEX 31994L0009)",
+ "official_url": "https://www.elegislation.gov.hk/hk/cap369R!en",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00r8w8mbf",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "88277786f7606d2896bedd123c5b",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2006/sd-0178-fainryay-drive-ramsey-temporary-footway-closure-order-2006",
+ "act_title": "Fainryay Drive (Ramsey) (Temporary Footway Closure) Order 2006",
+ "provision": "statutory-documents/2006/sd-0178-fainryay-drive-ramsey-temporary-footway-closure-order-2006#text",
+ "quoted_words": "The Order shall continue in force from 6.00am on Sunday 1 April 2006 until 6.00pm on Sunday 1",
+ "reason": "'Sunday 1 April 2006': 2006-04-01 is not a Sunday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c784f1f92405a5ee",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

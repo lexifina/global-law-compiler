@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "032f2bc00b76632e43b32ace7612",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "lei/1992/lei-8458-de-1992",
+ "act_title": "Lei nº 8.458, de 11/09/1992",
+ "provision": "lei/1992/lei-8458-de-1992#pre",
+ "quoted_words": "§ 1° O empréstimo de que trata o inciso II deste artigo não poderá exceder o valor corrente de Cr$ 220.000.000.000,00 (duzentos e vinte bilhões de cruzeiros), e terá prazo de vencimento até 31 de junho de 1992.",
+ "reason": "'31 de junho de 1992': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009v2t897",
+ "proof_ids": [
+  "pf-7460665ea9f2#cal_58995290aaba1c3d",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

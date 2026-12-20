@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d11b9eed3ea329e47e0be34efe7a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2021/236",
+ "act_title": "Besluit energie-audit",
+ "provision": "amvb/2021/236#art:5",
+ "quoted_words": "2. De energie- of milieubeheersystemen of keurmerken voldoen aan de minimumcriteria, bedoeld in bijlage VI bij richtlijn 2012/27/EU.",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0045194",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx8vv59",
+ "proof_ids": []
+}

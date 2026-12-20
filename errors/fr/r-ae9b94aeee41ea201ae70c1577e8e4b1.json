@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ae9b94aeee41ea201ae70c1577e8e4b1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/35145_PLU_20200611",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Langon",
+ "provision": "acts/reglement/2020/35145_PLU_20200611#chap:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_35145/860091db09d2b40592f632c0d62092a3/35145_reglement_20200611.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a68m3d0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "00d5dcf456335b9304a583f985c6",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive 2013/34/EU (accounting)",
+ "act_title": "The maximum write-off period \"shall not be shorter than five years and shall not exceed 10 years\" (English); the Spanish",
+ "provision": "Art. 12(11), second subparagraph",
+ "quoted_words": "EN: That maximum period shall not be shorter than five years and shall not exceed 10 years. || ES: Dicho plazo máximo será inferior a 5 años ni superior a 10.",
+ "reason": "The maximum write-off period \"shall not be shorter than five years and shall not exceed 10 years\" (English); the Spanish \"será inferior a 5 años ni superior a 10\" drops the negation, so a 7-year period is lawful only in English.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013L0034 | https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32013L0034",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, es",
+ "provision_key": "",
+ "proof_ids": []
+}

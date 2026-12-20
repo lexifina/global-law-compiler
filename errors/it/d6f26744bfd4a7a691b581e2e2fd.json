@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6f26744bfd4a7a691b581e2e2fd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/regio-decreto/1941/1023",
+ "act_title": "Disposizioni di coordinamento, transitorie e di attuazione dei Codici penali militari di pace e di guerra. (041U1023)",
+ "provision": "normativa/regio-decreto/1941/1023#art:56",
+ "quoted_words": "o di condanna che importa la degradazione).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdzxed3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf967d35fd448e478bcb056fc3a7",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1992/7-environmental-protection-agency-act-1992",
+ "act_title": "Environmental Protection Agency Act 1992",
+ "provision": "acts/1992/7-environmental-protection-agency-act-1992#sec:89",
+ "quoted_words": "(b) such provisions as appear to the Minister to be necessary for the purposes or in consequence of the requirements of Council Directive 85/337/EC of 27 June 1985 on the assessment of the effects of certain public and private projects on the environment.",
+ "reason": "cites Directive 85/337/EC, which is repealed since 2012-02-16 (replaced by CELEX 32011L0092)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1992/act/7/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vt7t9ff",
+ "proof_ids": []
+}

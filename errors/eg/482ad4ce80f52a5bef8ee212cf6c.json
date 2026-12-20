@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "482ad4ce80f52a5bef8ee212cf6c",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1999/17-قانون-التجارة-ال",
+ "act_title": "قانون التجارة – القانون رقم 17 لسنة 1999",
+ "provision": "قوانين/1999/17-قانون-التجارة-ال#art:526",
+ "quoted_words": "في المواعيد المقرره لذلك امتدت هذه المواعيد . 2- وعلى الحامل أن يخطر دون ابطاء من ظهر له الشيك بالقوة القاهرة وأن يثبت هذا الإخطار مؤرخا ًوموقعاً منه في في الشيك , وتسلسل الإخطارات وفقاً للمادة 440 من هذا القانون . 3- وعلى الحامل بعد زوال القوة القاهرة تقديم الشيك للوفاء دون ابطاء وعمل الاحتجاج أو م",
+ "reason": "'في في': the word is printed twice",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt6q142",
+ "proof_ids": []
+}

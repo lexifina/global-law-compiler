@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "43b99a2570b620596ea811bd28e2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/1198",
+ "act_title": "Istituzione della Facolta' di lettere e filosofia presso l'Universita' di Macerata.",
+ "provision": "normativa/dpr/1964/1198#art:2",
+ "quoted_words": "ndo e dell'art. 100, comma secondo del testo unico delle leggi sull'istruzione superiore - approvato con regio decreto 31 agosto 1933, n. 1592 - n. 8 (otto posti di professore di ruolo da destinarsi a quegli insegnamenti della Facolta' stessa che verranno in un primo tempo designati nelle forme dovu",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgptqa8",
+ "proof_ids": []
+}

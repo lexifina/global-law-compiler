@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a29d6981b7316dd1753f4b3ce790",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2003/2003-350-chargeant-monsieur-gregoire-laourou-ministre-des",
+ "act_title": "Décret n° 2003-350 du 5 septembre 2003 chargeant Monsieur Grégoire LAOUROU, Ministre des Finances et de l'Economie, de l'intérim de Monsieur Fatiou AKPLOGAN, Ministre de l'Industrie, du Commerce et de la Promotion de I'Emploi, pour compter du vendredi 05 septembre 2003",
+ "provision": "decrets/2003/2003-350-chargeant-monsieur-gregoire-laourou-ministre-des#text",
+ "quoted_words": "DECRE,I'E Ârticle 1\": Pour compter du vendredi 05 août 2003 Monsieur Grégoire IÂOUROU' f,.lirriro. des Finances èt de l'Economie, est char$ de l'intérim du Ministre de l'Industrie, du commerce er de lâ Promotion de I'Emploi, Monsieur Fatiou ÂKPLOGAN, pendant son âbsence.",
+ "reason": "'vendredi 05 août 2003': 2003-08-05 is not a vendredi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2003-350/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005rjtt11",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_2b5f3726001a9294",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

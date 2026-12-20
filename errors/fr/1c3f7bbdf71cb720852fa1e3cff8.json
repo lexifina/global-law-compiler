@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1c3f7bbdf71cb720852fa1e3cff8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/02/arrete-2015-02-13-257862",
+ "act_title": "Arrêté du 13 février 2015 modifiant l'arrêté du 1er décembre 2014 autorisant l'ouverture au titre de l'année 2015 d'un concours pour le recrutement de surveillants et surveillantes de l'administration pénitentiaire",
+ "provision": "2015/02/arrete-2015-02-13-257862#text",
+ "quoted_words": "Les registres d'inscription seront ouverts du lundi 1er décembre 2014 jusqu'au lundi 3 mars 2015, à minuit, heure de Paris.",
+ "reason": "'lundi 3 mars 2015': 2015-03-03 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m9ykjc9",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_0fc5e495f10676ee",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

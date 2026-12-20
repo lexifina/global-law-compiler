@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c10500a1a8609c48be54979a74049f88",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/2024/123",
+ "act_title": "LEI COMPLEMENTAR Nº 123, DE 20 DE AGOSTO DE 2024",
+ "provision": "acts/lei-complementar/2024/123#art:9",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/57ba8f13-990d-4cdb-b9d9-36384619b06f/resource/d3077ce3-ab73-49bf-83ab-dc011a4738ce/download/cigadados_publicacoes_2024_08_20_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008p84m7c",
+ "proof_ids": []
+}

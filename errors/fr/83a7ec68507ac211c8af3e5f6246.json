@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83a7ec68507ac211c8af3e5f6246",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1982/arrete-1982-09-27-071501",
+ "act_title": "Arrêté du 27 septembre 1982 relatif aux prix des concessions de chauffage urbain",
+ "provision": "textes/arrete/1982/arrete-1982-09-27-071501#art:2",
+ "quoted_words": "Produits pétroliers d'usage énergétique dont la liste a été précisée par le communiqué paru au BOCC du 29 juin 1982 relatif à l'article 2 de l'arrêté n° 82-17/A du 14 juin 1982).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8bty69",
+ "proof_ids": []
+}

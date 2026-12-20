@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4b59298a8f8f25de81741ba2f0dc",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2011/decret-2011-1927",
+ "act_title": "Décret n° 2011-1927 du 22 décembre 2011 relatif à la mise en œuvre d'aides à la filière sucrière des départements de la Guadeloupe, de la Martinique et de La Réunion",
+ "provision": "textes/decret/2011/decret-2011-1927#art:1",
+ "quoted_words": "Dans la limite du plafond annuel prévu à l'article 16 du règlement (CE) n° 247/2006 susvisé, sont créées :",
+ "reason": "cites règlement (CE) n° 247/2006, which is repealed since 2013-03-20 (replaced by CELEX 32013R0228)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mwq1f8a",
+ "proof_ids": []
+}

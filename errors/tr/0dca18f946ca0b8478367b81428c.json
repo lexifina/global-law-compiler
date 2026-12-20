@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0dca18f946ca0b8478367b81428c",
+ "country": "tr",
+ "kind": "Contradictions",
+ "act": "tr/regulation/kafkas-universitesi/2026/46301",
+ "act_title": "Art 12(1) lists \"Müdür, müdür yardımcıları ile ... görevlendirilen beş üye olmak üzere toplam dokuz üyeden oluşur\". Art 8(2) ",
+ "provision": "regulation/kafkas-universitesi/2026/46301#art:8",
+ "quoted_words": "Müdür\nMADDE 8- (1) Müdür; Merkezin faaliyet alanlarıyla ilgili çalışmaları bulunan Üniversite öğretim üyeleri arasından Rektör tarafından üç yıllık süre için görevlendirilir. Görev süresi sona eren Müdür aynı usulle yeniden görevlendirilebilir. Müdürün altı aydan fazla görevinin başında bulunmaması halinde görevi kendiliğinden sona erer ve yerine yeni bir Müdür görevlendirilir.\n(2) Müdüre çalışmalarında yardımcı olmak üzere, Merkezin faaliyet alanlarıyla ilgili çalışmaları bulunan Üniversitede devamlı statüde çalışan iki öğretim elemanı Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için müdür yardımcısı olarak görevlendirilir. Müdür yardımcıları Müdürün vereceği görevleri yerine getirir. Müdür, görevi başında bulunmadığı zamanlarda müdür yardımcılarından birini vekil olarak bırakır. Müdür yardımcılarının görev süresi Müdürün görev süresi sona erdiğinde kendiliğinden sona erer. Görevinden ayrılan müdür yardımcısının yerine kalan süreyi tamamlamak üzere yine aynı usulle yeni bir müdür yardımcısı görevlendirilir.",
+ "reason": "Art 12(1) lists \"Müdür, müdür yardımcıları ile ... görevlendirilen beş üye olmak üzere toplam dokuz üyeden oluşur\". Art 8(2) provides for exactly \"iki öğretim elemanı\" as deputies, so the closed list gives 1+2+5 = 8, not nine. The \"veya\" names alternative sources for the five members, not an extra seat, and Art 17's gap rule cannot apply where composition is expressly provided.",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=8&MevzuatNo=46301&MevzuatTertip=5",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:023sna049",
+ "proof_ids": [
+  "pf-d31a0f8e77f3",
+  "pf-f5fc7d89f605"
+ ]
+}

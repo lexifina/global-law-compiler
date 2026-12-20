@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ff216dfee4772385bd6c9367c5f79f7e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/78439_PLU_20190703",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mulcent",
+ "provision": "acts/reglement/2019/78439_PLU_20190703#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_78439/b525cd06b2220d46d4987a07d7050b63/78439_reglement_20190703.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzvr0f9",
+ "proof_ids": []
+}

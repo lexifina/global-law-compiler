@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a2088ba21d12661eeb968a00bf7184d3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/97416_PLU_20240625",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Pierre",
+ "provision": "acts/reglement/2024/97416_PLU_20240625#chap:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97416/6c6320c68195297390a319acb951dc4b/97416_reglement_20240625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6k7b8e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3cb34f17464d3941061b50c00c04",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/parecer/pgr/2013/9-2013",
+ "act_title": "",
+ "provision": "legislacao/parecer/pgr/2013/9-2013#parecer",
+ "quoted_words": "Artigo 21.º com com a epígrafe Formas de pagamento.",
+ "reason": "'com com': the word is printed twice",
+ "official_url": "https://www.ministeriopublico.pt/pareceres-pgr/1992",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zmb7s68",
+ "proof_ids": []
+}

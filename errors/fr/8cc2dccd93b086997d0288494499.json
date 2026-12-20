@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8cc2dccd93b086997d0288494499",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d641-20-2",
+ "quoted_words": "Les modifications mentionnées au premier alinéa sont communiquées à la Commission européenne dans les conditions fixées par le règlement délégué (UE) n° 664/2014 de la Commission du 18 décembre 2013.",
+ "reason": "cites règlement délégué (UE) n° 664/2014, which is repealed since 2025-01-17 (replaced by CELEX 32025R0027)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7b131c",
+ "proof_ids": []
+}

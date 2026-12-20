@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:5ebd8a58135b3325352672191aac9c87",
+ "country": "au",
+ "kind": "Numbers and dates",
+ "act": "acts/instrument/2025/F2025L00213",
+ "act_title": "National Health (Minimum Stockholding) Amendment Determination (No. 2) 2025",
+ "provision": "acts/instrument/2025/F2025L00213#text",
+ "quoted_words": "31 June 2025",
+ "reason": "invalid date",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2025L00213',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00361aw6a",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_c8142903ffef129e",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

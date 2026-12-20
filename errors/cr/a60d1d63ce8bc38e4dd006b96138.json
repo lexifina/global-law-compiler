@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a60d1d63ce8bc38e4dd006b96138",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "municipal/aserri/2005/reglamento-tesoreria-organizacion-y-funciones",
+ "act_title": "Reglamento municipal (2005-05-30)",
+ "provision": "municipal/aserri/2005/reglamento-tesoreria-organizacion-y-funciones#art:34",
+ "quoted_words": "Artículo 34.—El Director del Departamento Financiero velará por el el cumplimiento de este Reglamento.",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=55040&param2=60312&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dbmt8d9",
+ "proof_ids": []
+}

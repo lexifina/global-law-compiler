@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b7bc2d07e4a08649e9ca9c15f98",
+ "country": "qa",
+ "kind": "Punctuation",
+ "act": "ministerial-decision/2025/ministerial-decision-2025-4",
+ "act_title": "قرار وزير الخارجية رقم (4) لسنة 2025 بإصدار لائحة شؤون أعضاء السلكين الدبلوماسي والقنصلي",
+ "provision": "ministerial-decision/2025/ministerial-decision-2025-4#art:19",
+ "quoted_words": "3-(50 % من الراتب الأساسي لرؤساء الأقسام ورؤساء الأقـســام بالإنابة.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://almeezan.qa/legislations/ministerial-decision/2025/4/general",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01zrsj1b0",
+ "proof_ids": []
+}

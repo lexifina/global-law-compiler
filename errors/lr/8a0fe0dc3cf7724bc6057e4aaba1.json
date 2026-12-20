@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8a0fe0dc3cf7724bc6057e4aaba1",
+ "country": "lr",
+ "kind": "Numbers and dates",
+ "act": "regulations/2010/regulations-relating-to-fisheries-fishing-and-related-activi",
+ "act_title": "Regulations relating to fisheries, fishing and related activities, for the marine fisheries sector in the Republic of Liberia, 2010 (New Fisheries Regulations)",
+ "provision": "regulations/2010/regulations-relating-to-fisheries-fishing-and-related-activi#pre",
+ "quoted_words": "VOL.  IX               MONDAY, NOVEMBER 24, 2010            NO. 43",
+ "reason": "'MONDAY, NOVEMBER 24, 2010': 2010-11-24 is not a MONDAY",
+ "official_url": "https://faolex.fao.org/docs/pdf/lbr132701.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:05hbkan5d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_5cda748b681cc87e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

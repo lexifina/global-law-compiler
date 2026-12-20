@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b51ef6b05d239962cd726a2a902b0f74",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/2001/394-2001-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 394/2001 - RECLAMO DRC N§ 38/00 DISTRIBUIDORA DE GAS CUYANA S..A C/ DEMO MARIA MONICA S/ RECURSO JERARQUICO CONTRA RESOL. DEL FUNCIONARIO RESPONSABLE. RATIFICAR LO RESUELTO OPORTUNAMENTE POR EL FUNCIONARIO RESPONSABLE.",
+ "provision": "acts/resolucion-mj/2001/394-2001-t1-r9#text",
+ "quoted_words": "las las",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=394&Ano=2001&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c1g255",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1fce535efddd76b2dc4549eaf7a7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/09/arrete-2008-09-05-460914",
+ "act_title": "Arrêté du 5 septembre 2008 modifiant l'arrêté du 21 juillet 2008 autorisant au titre de l'année 2009 l'ouverture d'un examen professionnel pour l'accès au grade d'inspecteur principal de l'action sanitaire et sociale du ministère de la santé, de la jeunesse, des sports et de la vie associative",
+ "provision": "2008/09/arrete-2008-09-05-460914#text",
+ "quoted_words": "La date de clôture des inscriptions est fixée au lundi 30 septembre 2008, délai de rigueur.",
+ "reason": "'lundi 30 septembre 2008': 2008-09-30 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mq7xe36",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_5384884bda7a8dc3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

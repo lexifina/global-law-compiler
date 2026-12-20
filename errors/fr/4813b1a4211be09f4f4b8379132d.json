@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4813b1a4211be09f4f4b8379132d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:l531-2",
+ "quoted_words": "ansport accomplissant les tâches qui leur incombent en application des articles L. 321-6 à L. 321-17 ou L. 431-3 à L. 431-6 du code de l'énergie, des règlements (CE) n° 714/2009 et n° 715/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les conditions d'accès au réseau pour les",
+ "reason": "cites règlements (CE) n° 714/2009, which is repealed since 2019-12-31 (replaced by CELEX 32019R0943)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7jxa02",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd471d7d1290659bb6a61e4139a4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2000/17",
+ "act_title": "Abrogazione delle leggi regionali 9 gennaio 1985 n. 1 (modifica della legge regionale 30 novembre 1976 n. 38 in materia di interventi in conto capitale a sostegno delle strutture turistico-ricettive) e 19 dicembre 1983 n. 48 (provvedimenti per l'incentivazione delle strutture turistico-ricettive).",
+ "provision": "acts/legge-regionale/2000/17#art:1",
+ "quoted_words": "d) la legge regionale 29 aprile 1997 n. 14 (modificazioni alla legge regionale 19 dicembre 1983 n. 48 \"Provvedimenti per l'incentivazione delle strutture turistico-ricettive\".",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/10/14/000R0373/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bktq0e6",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:179fdeaacf8aa600b73274f0deb9c31d",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/1973/0043-le-da-uso-asociacion-teatro-circulo",
+ "act_title": "Ley 43 de 1973: POR LA CUAL SE LE DA EN USO A LA ASOCIACION DEL TEATRO EN CIRCULO DE PANAMA UN LOTE DE TERRENO.",
+ "provision": "leyes/1973/0043-le-da-uso-asociacion-teatro-circulo#art:4",
+ "quoted_words": "Miércoles 11 de Julio de 1975",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/cbe80c75-a27f-4443-acdc-810982abf905",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pm5zbbb",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_95d1c7c68dcefd1b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

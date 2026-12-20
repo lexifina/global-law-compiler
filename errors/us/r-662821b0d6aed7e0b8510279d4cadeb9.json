@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:662821b0d6aed7e0b8510279d4cadeb9",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "local/san-jose/code/03981-housing",
+ "act_title": "HOUSING",
+ "provision": "local/san-jose/code/03981-housing#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:024qm9x35",
+ "proof_ids": []
+}

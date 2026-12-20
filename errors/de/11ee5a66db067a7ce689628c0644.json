@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "11ee5a66db067a7ce689628c0644",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/stvzo_2012",
+ "act_title": "Straßenverkehrs-Zulassungs-Ordnung",
+ "provision": "bund/gesetze/stvzo_2012#par:47",
+ "quoted_words": "9. der Richtlinie 1999/102/EG der Kommission vom 15. Dezember 1999 zur Anpassung der Richtlinie 70/220/EWG des Rates über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 334 vom 28.12.1999, S. 43) oder",
+ "reason": "cites Richtlinie 1999/102/EG, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "de",
+ "provision_key": "p:00f3c8ta8",
+ "proof_ids": []
+}

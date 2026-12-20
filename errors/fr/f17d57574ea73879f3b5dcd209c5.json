@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f17d57574ea73879f3b5dcd209c5",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1988/arrete-1988-12-15-058730",
+ "act_title": "Arrêté du 15 décembre 1988 relatif aux conditions de délivrance et d'emploi en agriculture de certains insecticides et nématicides du sol",
+ "provision": "textes/arrete/1988/arrete-1988-12-15-058730#art:5",
+ "quoted_words": "Chlorpyriphos ou thiophosphate de 0,0 -diéthyle et de 0-(trichloro-3,5,6 pyridyle-2 (granulés - concentration maximale :",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n88qe36",
+ "proof_ids": []
+}

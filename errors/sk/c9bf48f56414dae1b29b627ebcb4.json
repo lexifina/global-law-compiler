@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9bf48f56414dae1b29b627ebcb4",
+ "country": "sk",
+ "kind": "Repeated word",
+ "act": "local/banskabystrica/2013/18/text",
+ "act_title": "Všeobecne záväzné nariadenie Mesta Banská Bystrica č. 18/2013, ktorým sa vyhlasuje záväzná časť ÚPN CMZ Banská Bystrica, Zmeny a doplnky, časť Blok 12",
+ "provision": "local/banskabystrica/2013/18/text#par:4",
+ "quoted_words": "zamestnancov a osôb prevzatých do starostlivosti podľa podľa Doložky CO v súlade s ustanoveniami",
+ "reason": "'podľa podľa': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sk",
+ "provision_key": "p:021n12s15",
+ "proof_ids": []
+}

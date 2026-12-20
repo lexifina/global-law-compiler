@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "db2c9fd1bdc0c5a04e587fa01076",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1983-015",
+ "act_title": "Ley 15/1983, de 14 de julio, de higiene y control alimentarios.",
+ "provision": "ley-1983-015#art:20",
+ "quoted_words": "a) Infracciones leves: hasta quinientas mil pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2010-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1983-23846",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h5sz1b5",
+ "proof_ids": []
+}

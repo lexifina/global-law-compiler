@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01be31c896517fddb928744bca0f",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1971/24-central-bank-act-1971",
+ "act_title": "Central Bank Act 1971",
+ "provision": "acts/1971/24-central-bank-act-1971#sec:9g",
+ "quoted_words": "nderwriting of financial instruments or placing of financial instruments on a firm commitment basis included under point 6 of Section A of Annex I to Directive 2004/39/EC of the European Parliament and of the Council of 21 April 2004 shall not be taken into account provided that those rights are not",
+ "reason": "cites Directive 2004/39/EC, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1971/act/24/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vrhj210",
+ "proof_ids": []
+}

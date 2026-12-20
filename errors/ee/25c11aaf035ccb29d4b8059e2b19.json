@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "25c11aaf035ccb29d4b8059e2b19",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/123022011013",
+ "act_title": "Loomade ja loomsete saadustega kauplemise ning nende impordi ja ekspordi veterinaarjärelevalve seadus",
+ "provision": "acts/seadus/2004/123022011013#par:44",
+ "quoted_words": "g on möödunud või kui kaubasaadetise eest vastutav isik annab selle hävitamiseks kohe loa, hävitatakse kaubasaadetis Euroopa Parlamendi ja EL Nõukogu määruses 1774/2002/EÜ ettenähtud nõuete kohaselt või käideldakse seda veterinaarjärelevalve all muul viisil nii, et see ei ohusta inimese või looma te",
+ "reason": "cites määruses 1774/2002/EÜ, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "https://www.riigiteataja.ee/akt/123022011013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gqsg60d",
+ "proof_ids": []
+}

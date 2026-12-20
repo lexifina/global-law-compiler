@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5cf67537ee461e08226bee654e6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-02-09-243054",
+ "act_title": "Arrêté du 9 février 2009 fixant les caractéristiques et le mode de pose des plaques d'immatriculation des véhicules",
+ "provision": "textes/arrete/2009/arrete-2009-02-09-243054#art:3",
+ "quoted_words": "Si le véhicule dispose d'un emplacement pour la pose de la plaque d'immatriculation, au sens de la directive 70/222/CEE ou 74/151/CEE ou 93/94/CE susvisée, la plaque d'immatriculation est fixée à cet emplacement, lui même pourvu de l'éclaireur de plaque visé à l'article R. 313-12 du code de la route",
+ "reason": "cites directive 70/222/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kd9t080",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58aef97aee38063507521bf69664",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/130040000000/ortsrecht/honorarordnung-ho-der-vhs-ehm-welk-honorarordnung-der-volkshochschule-ehm-welk-schwerin-in-der-fassung-der-2-a",
+ "act_title": "Honorarordnung (HO) der vhs „Ehm Welk“ Honorarordnung der Volkshochschule „Ehm Welk“ Schwerin in der Fassung der 2. Änderungssatzung zur Änderung der Honorarordnung der Volkshochschule „Ehm Welk“ der Landeshauptstadt Schwerin ab dem 01.01.2025",
+ "provision": "kommunen/130040000000/ortsrecht/honorarordnung-ho-der-vhs-ehm-welk-honorarordnung-der-volkshochschule-ehm-welk-schwerin-in-der-fassung-der-2-a#par:2",
+ "quoted_words": "Für das Kursangebot des Fachbereichs gilt Honorargruppe IV (gilt für Kurse gemäß Verordnung über die Prüfungen zum Erwerb der Abschlüsse des Sekundarbereichs I an",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f08je73",
+ "proof_ids": []
+}

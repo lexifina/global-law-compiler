@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:16ab2e5129d52d14eb371334e5e273f0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/90039_PLU_20230411",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Essert",
+ "provision": "acts/reglement/2023/90039_PLU_20230411#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90039/38ffd774272185838e00b236090e3870/90039_reglement_20230411.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a679qc7",
+ "proof_ids": []
+}

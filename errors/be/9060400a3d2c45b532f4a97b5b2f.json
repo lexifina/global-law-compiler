@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9060400a3d2c45b532f4a97b5b2f",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/brussels-capital/2001/2002031129",
+ "act_title": "21 septembre 2001. - Arrêté ministériel fixant l'indemnité accordée au président et au président suppléant de la commission de recours du Ministère de la Région de Bruxelles-Capitale.",
+ "provision": "arrete/brussels-capital/2001/2002031129#art:1",
+ "quoted_words": "Une indemnité forfaitaire de 5 000 francs par séance est accordée au président et au président suppléant de la commission de recours du Ministère de la Région de Bruxelles-Capitale.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2002-09-27",
+ "official_url": "https://etaamb.openjustice.be/fr/2002031129.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004qs5t83",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "74a079946e9ede0a507b10faf15d",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihomoravsky/obec-brezina-00280020/2019/4",
+ "act_title": "O místním poplatku ze psů",
+ "provision": "local/jihomoravsky/obec-brezina-00280020/2019/4#pre",
+ "quoted_words": "Zastupitelstvo obce Březiny se na svém zasedání dne 16. prosince 2019, usnesením č. 6 usneslo usneslo vydat na základě § 14 zákona č. 565/1990 Sb., o místních poplatcích, ve znění pozdějších předpisů (dále jen „zákon o místních poplatcích“), a v souladu s § 10 písm. d) a § 84 odst. 2 písm. h) zákona",
+ "reason": "'usneslo usneslo': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPTUBIRVMFMYZ6K",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00eatc09d",
+ "proof_ids": []
+}

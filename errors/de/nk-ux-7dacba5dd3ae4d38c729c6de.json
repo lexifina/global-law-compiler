@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:7dacba5dd3ae4d38c729c6de",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/kvlg_1989",
+ "act_title": "Zweites Gesetz über die Krankenversicherung der Landwirte",
+ "provision": "bund/gesetze/kvlg_1989#stand",
+ "quoted_words": "Änderung der Inhaltsübersicht durch Art. 23 Nr. 1 G v. 12.12.2019 I 2652 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat",
+ "reason": "The official consolidated text of the KVLG 1989 notes that an amending instruction (Art. 23 Nr. 1 G v. 12.12.2019 I 2652) cannot be carried out (no official table of contents). Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/kvlg_1989/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

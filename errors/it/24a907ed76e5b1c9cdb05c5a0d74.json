@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24a907ed76e5b1c9cdb05c5a0d74",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1953/39",
+ "act_title": "Testo unico delle leggi sulle tasse automobilistiche.",
+ "provision": "normativa/dpr/1953/39#testo:unic/art:39",
+ "quoted_words": "((I ricorsi in via amministrativa sulle questioni relative all'applicazione della tassa di di circolazione sono decisi dall'intendente di finanza. Contro tali decisioni se l'ammontare controverso della tassa superi le L. 50.000, e' ammesso ricorso al Ministro per le finanze nel termine di giorni tre",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cft0t9c",
+ "proof_ids": []
+}

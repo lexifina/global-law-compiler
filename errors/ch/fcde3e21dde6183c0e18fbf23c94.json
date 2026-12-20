@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fcde3e21dde6183c0e18fbf23c94",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "4-1-2",
+ "act_title": "Betriebsreglement inkl. Tarifordnung Schulergänzende Betreuung Oberrieden, Hort Momina",
+ "provision": "4-1-2#art:2",
+ "quoted_words": "1 Das Volksschulgesetz verpflichtet die Gemeinden, ergänzend zu Kindergarten und Schule bedarfsgerechte Betreuungsangebote bereitzustellen und damit einen Beitrag zur Vereinbarkeit von Familie und Beruf zu leisten (Volksschulgesetz § 11 Abs. 4, § 30a. ff. / Volkschulverordnung; § 32a. ff.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://oberrieden.tlex.ch/app/de/texts_of_law/4.1-2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b5x3m3f",
+ "proof_ids": []
+}

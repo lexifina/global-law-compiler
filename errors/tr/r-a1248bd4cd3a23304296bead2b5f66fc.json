@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a1248bd4cd3a23304296bead2b5f66fc",
+ "country": "tr",
+ "kind": "Repeated word",
+ "act": "acts/belediye_meclis_karari/2026/2026-23",
+ "act_title": "Kartal Belediye Meclisi Kararı (2026/23)",
+ "provision": "acts/belediye_meclis_karari/2026/2026-23#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://yonsis.kartal.bel.tr/Dokumanlar/KurumsalSite/Upload/Document/MeclisKarar/2026-23.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "tr",
+ "provision_key": "p:022yqg9f1",
+ "proof_ids": []
+}

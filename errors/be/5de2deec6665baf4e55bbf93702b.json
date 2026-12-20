@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5de2deec6665baf4e55bbf93702b",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/brussels-capital/2003/2003031496",
+ "act_title": "18 septembre 2003. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale portant communication des dates des vacances scolaires pour l'année scolaire 2003-2004.",
+ "provision": "arrete/brussels-capital/2003/2003031496#art:1",
+ "quoted_words": "ministere de la region de bruxelles-capitale Ordonnance relative aux permis d'environnement fermer relative aux permis d'environnement s'étale : - du lundi 27 octobre 2002 au vendredi 31 octobre 2003 inclus (congé de Toussaint); - du lundi 22 décembre 2003 au vendredi 2 janvier 2004 inclus (congé de",
+ "reason": "'lundi 27 octobre 2002': 2002-10-27 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2003031496.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004rz3fa4",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_6de123c218d49d9d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

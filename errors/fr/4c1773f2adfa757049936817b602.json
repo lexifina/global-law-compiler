@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c1773f2adfa757049936817b602",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2019/arrete-2019-07-18-995298",
+ "act_title": "Arrêté du 18 juillet 2019 relatif aux pneumatiques",
+ "provision": "textes/arrete/2019/arrete-2019-07-18-995298#art:3",
+ "quoted_words": "Le montage des pneumatiques sur les véhicules visés à l'annexe II de la directive 2007/46/CE susvisée respecte les dispositions du règlement (UE) n° 458/2011 susvisé.",
+ "reason": "cites directive 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ktq5126",
+ "proof_ids": []
+}

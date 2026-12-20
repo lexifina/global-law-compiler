@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b901ef099d1c28eedf19bcc0082f9c3a",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2017/F2017L01621",
+ "act_title": "Determination 2017/24: Parliamentary Retirement Travel",
+ "provision": "acts/instrument/2017/F2017L01621#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2017L01621',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035n8ddc",
+ "proof_ids": []
+}

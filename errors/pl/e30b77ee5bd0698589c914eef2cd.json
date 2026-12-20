@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e30b77ee5bd0698589c914eef2cd",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:38",
+ "quoted_words": "wanych gazów cieplarnianych z systemów klimatyzacji w niektórych pojazdach silnikowych, kierując się zakresem części praktycznej szkoleń określonym w rozporządzeniu (WE) nr 307/2008, jak też potrzebą zapewnienia bezpieczeństwa osób wykonujących czynności objęte szkoleniem oraz zapewnienia ochrony śr",
+ "reason": "cites rozporządzeniu (WE) nr 307/2008, which is repealed since 2025-10-08 (replaced by CELEX 32025R1893)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrj3d7",
+ "proof_ids": []
+}

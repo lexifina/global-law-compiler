@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "058a2ff142e91286daae8248b784",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1992/bfing",
+ "act_title": "",
+ "provision": "bundesgesetze/1992/bfing#par:2",
+ "quoted_words": "(7) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Aufgaben eines Auktionators gemäß Art. 23 der Verordnung (EU) Nr. 1031/2010 über den zeitlichen und administrativen Ablauf sowie sonstige Aspekte der Versteigerung von Treibhausgasemissionszertifikaten gemäß der Richtlinie 2003/87/EG über ein",
+ "reason": "cites Verordnung (EU) Nr. 1031/2010, which is repealed since 2023-12-20 (replaced by CELEX 32023R2830)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hwyzdf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09fc7c4284243158948b4b3a992b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-02-16-781412",
+ "act_title": "Arrêté du 16 février 1996 relatif à l'exploitation de services de transport aérien",
+ "provision": "textes/arrete/1996/arrete-1996-02-16-781412#art:3",
+ "quoted_words": "I.-Sur les liaisons auxquelles le règlement (CEE) n° 2408 / 92 du 23 juillet 1992 susvisé ne s'applique pas et qui sont situées à l'intérieur de la zone constituée par la Réunion, les îles françaises de l'océan Indien, l'île Maurice, l'île Rodrigues, Madagascar, Mayotte, le Swaziland, l'Afrique du S",
+ "reason": "cites règlement (CEE) n° 2408 / 92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nc8tq6f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa12491f93ee3c9f5d1fdd05d3d3",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-15888",
+ "act_title": "Real Decreto 685/2002, de 12 de julio, por el que se establecen determinadas medidas para su aplicación en el sector de los productos transformados a base de frutas y hortalizas.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-15888#art:8",
+ "quoted_words": "1. Los órganos que en el ejercicio de su competencia procedan a declarar extinguido el reconocimiento, previsto en el Reglamento (CE) 2200/1996, a una organización de productores, o los que hayan dictado resolución sancionadora firme en la vía administrativa por la que se excluya a una organización",
+ "reason": "cites Reglamento (CE) 2200/1996, which is repealed since 2008-06-30 (replaced by CELEX 32008R0361)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-15888",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1fga4",
+ "proof_ids": []
+}

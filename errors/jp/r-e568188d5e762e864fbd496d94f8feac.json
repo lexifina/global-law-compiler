@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e568188d5e762e864fbd496d94f8feac",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2005/law-2005-c2401-294411-06344356",
+ "act_title": "吉野町人事行政の運営等の状況の公表に関する条例",
+ "provision": "acts/ordinance/2005/law-2005-c2401-294411-06344356#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2401-294411-06344356&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01e0f3fe9",
+ "proof_ids": []
+}

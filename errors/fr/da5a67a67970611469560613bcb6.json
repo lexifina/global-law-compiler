@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "da5a67a67970611469560613bcb6",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/01/arrete-2011-01-05-448495",
+ "act_title": "Arrêté du 5 janvier 2011 portant ouverture d'un concours externe pour l'accès au grade de rédacteur territorial",
+ "provision": "2011/01/arrete-2011-01-05-448495#text",
+ "quoted_words": "La date limite de dépôt des dossiers de candidature est fixée au mardi 21 avril 2011 (le cachet de la poste faisant foi).",
+ "reason": "'mardi 21 avril 2011': 2011-04-21 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00knr4h71",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_68115c5b43dc92f6",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

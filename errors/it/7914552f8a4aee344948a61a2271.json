@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7914552f8a4aee344948a61a2271",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/2000/1",
+ "act_title": "Norme per la tutela e la valorizzazione del bergamotto.",
+ "provision": "acts/legge-regionale/2000/1#art:12",
+ "quoted_words": "2. I soci produttori, al fine di consentire al consorzio l'elaborazione dei programmi annui di di lavoro, devono comunicare, almeno un mese prima dell'inizio della raccolta, la presumibile quantita' di frutti che potranno raccogliere salvo i casi in cui la produzione stimata non si discosti sostanzi",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2000/07/01/000R0246/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqzhp91",
+ "proof_ids": []
+}

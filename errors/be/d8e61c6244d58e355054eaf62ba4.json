@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d8e61c6244d58e355054eaf62ba4",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/justel/1938/1938122650",
+ "act_title": "26 DECEMBRE 1938. - Arrêté royal relatif au régime des pensions du personnel communal.",
+ "provision": "arrete/justel/1938/1938122650#art:24",
+ "quoted_words": "§ 1. Une indemnité de 100 francs par trimestre est établie en faveur des titulaires des pensions de moins de 4 000 francs, sans que le montant trimestriel de la pension et de l'indemnité puisse dépasser 1 000 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2016-01-03",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1938122650&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004bezbf7",
+ "proof_ids": []
+}

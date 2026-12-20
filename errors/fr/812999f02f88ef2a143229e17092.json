@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "812999f02f88ef2a143229e17092",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-06-23-808252",
+ "act_title": "Arrêté du 23 juin 2009 relatif à l'octroi d'une indemnité à l'abandon total ou partiel de la production laitière et à la mise en œuvre d'un dispositif spécifique de transfert de quotas laitiers pour la campagne 2009-2010",
+ "provision": "textes/arrete/2009/arrete-2009-06-23-808252#art:8",
+ "quoted_words": "― à ne pas faire usage des dispositions figurant à l'article 74 du règlement (CE) n° 1234/2007 susvisé et à ne procéder à aucun transfert foncier jusqu'à la date de la décision d'attribution de l'indemnité.",
+ "reason": "cites règlement (CE) n° 1234/2007, which is repealed since 2015-06-30 (replaced by CELEX 32013R1308)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2ce8af",
+ "proof_ids": []
+}

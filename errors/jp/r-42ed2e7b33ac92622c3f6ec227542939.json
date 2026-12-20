@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:42ed2e7b33ac92622c3f6ec227542939",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/regulation/2010/law-2010-c2607-053490-98471584",
+ "act_title": "平成22年12月に支給する期末手当に関する特例措置に関する規則",
+ "provision": "acts/regulation/2010/law-2010-c2607-053490-98471584#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-053490-98471584&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d1e7pa2",
+ "proof_ids": []
+}

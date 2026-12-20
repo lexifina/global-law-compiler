@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3fd3446d1042c9891976abacd935",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2018/58-4",
+ "act_title": "Правилник о ближим условима и начину остваривања права на финансијску подршку породици са децом",
+ "provision": "pravilnik/2018/58-4#art:2",
+ "quoted_words": "6) извод из евиденције Централног регистра обавезног социјалног социјалног осигурања о основици на коју су плаћени доприноси на примања која имају карактер зараде, у складу са чланом 13. Закона, за последњих 18 месеци који претходе првом месецу отпочињања одсуства због компликација у вези са одржава",
+ "reason": "'социјалног социјалног': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/7c4d2866-2090-40b8-8f65-e29c7e03b12f",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020n242e7",
+ "proof_ids": []
+}

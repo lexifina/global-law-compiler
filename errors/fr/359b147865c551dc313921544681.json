@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "359b147865c551dc313921544681",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-consommation",
+ "act_title": "Code de la consommation",
+ "provision": "codes/code-de-la-consommation#art:l614-2",
+ "quoted_words": "Le médiateur fournit sur son site internet un lien électronique vers la plate-forme européenne de résolution en ligne des litiges prévue par le règlement (UE) n° 524/2013 du Parlement européen et du Conseil du 21 mai 2013 relatif au règlement en ligne des litiges de consommation et modifiant le règl",
+ "reason": "cites règlement (UE) n° 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n004z99",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "18f48b70c2ae32e372662f6109ce",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/saatverkg_1985",
+ "act_title": "Saatgutverkehrsgesetz",
+ "provision": "bund/gesetze/saatverkg_1985#par:52",
+ "quoted_words": "3. die Bundesrepublik Deutschland nach Artikel 15 oder 19 der Richtlinie 70/457/EWG oder nach Artikel 16 oder 18 der Richtlinie 70/458/EWG ermächtigt ist, die Verwendung der Sorte im gesamten Bundesgebiet oder in dessen Teilen zu untersagen,",
+ "reason": "cites Richtlinie 70/457/EWG, which is repealed since 2002-08-08 (replaced by CELEX 32002L0053)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6hvqcf",
+ "proof_ids": []
+}

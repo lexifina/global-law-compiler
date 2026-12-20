@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "25a249ec8b91560f7f87c459679c",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "upatstvo/2015/sv036-35940",
+ "act_title": "Упатство за практикување на медицина заснована на докази при реактивен артритис",
+ "provision": "upatstvo/2015/sv036-35940#art:1",
+ "quoted_words": "Со ова упатство се пропишува практикувањето на на медицина заснована на докази при реактивен артритис.",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=35940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k21cdc1",
+ "proof_ids": []
+}

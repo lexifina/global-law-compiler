@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f6ef690a5bbfe80a3130a76b9b52",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قوانين/1981/2-قانون-بربط-حساب-ختامى-الموازنة-العامة-للدولة-للسنة-المالية-1978",
+ "act_title": "قانون رقم 2 لسنة 1981 بربط حساب ختامى الموازنة العامة للدولة للسنة المالية 1978",
+ "provision": "قوانين/1981/2-قانون-بربط-حساب-ختامى-الموازنة-العامة-للدولة-للسنة-المالية-1978#art:3",
+ "quoted_words": "(ب) تربط جملة ختامى الباب الرابع - القروض والتسهيلات الائتمانية بمبلغ 1117.941.978 ألف ومائة وسبعة عشر مليونا وتسعمائة وواحد وأربعين ألفا وتسعمائة وثمانيه وسبعين جنيها) موزعة وفقا للجدول المرفق رقم (7).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=40515&Type=6&NID=51931",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gwhdr66",
+ "proof_ids": []
+}

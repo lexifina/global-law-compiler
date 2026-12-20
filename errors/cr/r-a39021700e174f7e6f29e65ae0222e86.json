@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:a39021700e174f7e6f29e65ae0222e86",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/vazquez-de-coronado/2008/reglamento-para-el-manejo-discriminando-de-desechos-solidos",
+ "act_title": "Reglamento municipal (2008-12-24)",
+ "provision": "municipal/vazquez-de-coronado/2008/reglamento-para-el-manejo-discriminando-de-desechos-solidos#art:1",
+ "quoted_words": "lunes 24 de diciembre, 2008",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=64714&param2=75205&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00ddyhx40",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_bf2ca3c2bb34c410",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

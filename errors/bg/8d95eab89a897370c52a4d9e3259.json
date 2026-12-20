@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d95eab89a897370c52a4d9e3259",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2018/dv029-124555",
+ "act_title": "Наредба № 3 от 20 март 2018 г. за определяне на пакета от здравни дейности, гарантиран от бюджета на Националната здравноосигурителна каса",
+ "provision": "naredba/2018/dv029-124555#ann:1",
+ "quoted_words": "1.5.1. Контрол на здравното състояние на пациента и медицинско заключение за липса на медицински риск от приключване на болничното лечение въз основа на обективни данни за стабилно общо състояние състояние (клинични/параклинични) и:",
+ "reason": "'състояние състояние': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=124555",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005a5rf5d",
+ "proof_ids": []
+}

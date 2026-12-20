@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e76333405b79c67218d202e4ba1b",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/1967/flag",
+ "act_title": "",
+ "provision": "bundesgesetze/1967/flag#par:43",
+ "quoted_words": "§ 43. (1Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das für die Erhebung der Lohnsteuer zuständige Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewäh",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jjn7a3",
+ "proof_ids": []
+}

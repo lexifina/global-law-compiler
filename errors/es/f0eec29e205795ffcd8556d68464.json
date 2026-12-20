@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0eec29e205795ffcd8556d68464",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2009/BOE-A-2009-20384",
+ "act_title": "Orden EHA/3408/2009, de 17 de diciembre, por la que se crean sedes electrónicas en el Ministerio de Economía y Hacienda.",
+ "provision": "estatal/orden/2009/BOE-A-2009-20384#art:5",
+ "quoted_words": "d) La titularidad de la sede electrónica corresponderá a la Dirección General de de Seguros y Fondos de Pensiones.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-20384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrgtp6a",
+ "proof_ids": []
+}

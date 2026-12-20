@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:832dfb2024862028009d95e7eadc6718",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/10.403",
+ "act_title": "DECRETO Nº 10.403/2024",
+ "provision": "acts/decreto/2024/10.403#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/580782d8-5c0f-4004-8d0d-58247be13f5d/resource/40b14d9c-e3a7-4521-9198-62f2fa208512/download/cigadados_publicacoes_2024_11_01_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006wvc538",
+ "proof_ids": []
+}

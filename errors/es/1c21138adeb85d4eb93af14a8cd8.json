@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1c21138adeb85d4eb93af14a8cd8",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1993/BOE-A-1993-17031",
+ "act_title": "Real Decreto 853/1993, de 4 de junio, sobre ejercicio de las funciones de Médico de Medicina General en el Sistema Nacional de Salud.",
+ "provision": "estatal/real-decreto/1993/BOE-A-1993-17031#art:3",
+ "quoted_words": "1. De conformidad con lo previsto en los artículos 7.4 y 8.2 de la Directiva 86/457/CEE, los médicos a los que se refiere el artículo 2 podrán solicitar una certificación acreditativa de encontrarse en la situación de hecho prevista en dicho artículo, a efectos del ejercicio del derecho a desempeñar",
+ "reason": "cites Directiva 86/457/CEE, which is repealed since 1993-04-15 (replaced by CELEX 31993L0016)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1993-17031",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnxfdd5",
+ "proof_ids": []
+}

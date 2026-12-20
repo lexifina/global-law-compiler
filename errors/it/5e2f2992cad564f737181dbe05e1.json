@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5e2f2992cad564f737181dbe05e1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1962/2129",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e l'artigianato in Giulianova (Teramo).",
+ "provision": "normativa/dpr/1962/2129#art:9",
+ "quoted_words": "Nelle sezioni delle scuole professionali indicate nel precedente art. 2 si impartiscono i seguenti insegnamenti: educazione civica) e cultura generale; matematica; fisica; tecnica professionale (laboratorio tecnologico, disegno, apparecchiature radioelettriche, tecnologia, impianti elettrici); elett",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6wmcd0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e787fea0669602a5deb36c231f1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-17-630580",
+ "act_title": "Arrêté du 17 janvier 2001 relatif aux contrôles des émissions de gaz polluants et de particules polluantes provenant des moteurs destinés à la propulsion des tracteurs agricoles et forestiers",
+ "provision": "textes/arrete/2001/arrete-2001-01-17-630580#art:1",
+ "quoted_words": "- aux moteurs à combustion interne destinés à la propulsion des tracteurs agricoles et forestiers, tels que définis à l'annexe I de la directive 2000/25/CE susvisée, modifiée par la directive 2014/43/UE.",
+ "reason": "cites directive 2000/25/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0167)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxsg5f1",
+ "proof_ids": []
+}

@@ -1,0 +1,60 @@
+7 labels dup Two sections have the same label|One parent list, level, edition; include displaced labels and annexes separately|1 2 2 3
+7 skipped skip A number is skipped|Intended consecutive siblings; repeal, reserved numbers and insertions reviewed|1 2 4
+8 doubled repeat A word is printed twice in a row|Adjacent lexical tokens in a single clause, not two list cells|the the law
+8 omission omit A parallel clause has one more word|Matched frame and independent warrant for exact wording|shall apply / shall not apply
+8 brackets balance A closing mark has no partner or a pair stays open|Complete unit and literal marks, ignoring no quoted material|())
+8 spelling reader A word looks misspelt or wrong|Edition lexicon, grammatical role, intended word and original typography|form or from
+3 destination ne The instruction promises a list but reaches a fee|Extant resolved unit; required and supplied item independently typed; no forwarding|list / fee
+3 pinpoint absent Section 12(c) has no such part|Final target inventory including annexes, amendments and other editions|c / a b
+3 locator ne Two citations identify different sections|Same instrument, label level, event and referred matter|2 / 3
+3 amendment absent An instruction cannot find its edit point|Exact target version at effect, all candidate strings including converted typography|old / new
+1 figures ne Words and digits give different amounts|Normalize scale, decimal marks and units; exclude section numbers|3 / 30
+1 calendar date The day does not exist|Gregorian calendar stated or verified; year 1 through 9999|2025-02-29
+1 weekday weekday The weekday is wrong|Same calendar, local day and weekday; Monday is zero|2026-12-16 / 1
+1 year length A year has the wrong number of digits|Four digit style applies here, not a short year or another era|20256
+1 totals sum Stated total differs from its parts|Same precision, exhaustive disjoint parts, no balancing adjustment|101 / 60 40
+1 direction gt An announced increase is a cut|Old then new value, common index and base, no transition|20 / 18
+1 interest product A fixed number of compounding periods gives another balance|Principal, exact factor numerator then denominator, count and stated balance; no interim rounding|100 11 10 2 120
+1 intention reader A plausible number may have been swapped|Draft history, intended target and unit; rarity cannot prove a typo|five not fifty
+4 bands gap A table leaves an integer uncovered|Closed finite eligible domain; exhaustive rows, defaults and exceptions included|0 9 / 0 3 5 9
+4 impossible empty No amount meets all the conditions|All bounds required together on one integer, already adjusted for open ends|0 4 5 8
+4 feasibility sat No assignment meets all the conditions|Complete finite alternatives as clauses of signed choices; no unrecorded dependencies|1 ; -1
+4 clocks diff A set of deadlines cannot all be met|Each triple means event i minus event j at most d ticks; trigger and pauses explicit|0 1 -1 1 0 0
+4 allocation capacity Not enough slots to meet every claim|Universal eligibility, interchangeable slots, unit demand and no sharing|6 / 5
+4 general reader Is the rule satisfiable on an unrestricted domain|Bound the population, arithmetic, aggregation and nesting first|Every case creates another case
+2 missing absent The act is missing from the governing list|Complete and controlling register, not merely what we hold|A / B C
+2 ended outside A reference falls outside a target version including not yet in force|Day of application then first and last included days, status, savings and redirects|23 / 2 22
+2 name absent A former body or currency is still used|Official contemporary accepted names including aliases and transition|ECU / EUR
+2 sunset gt A binding deadline or sunset has passed|As of day then last included day; still presented as operative; not a historical event|8 / 7
+2 extension gt An extension starts after expiry|Effective start then last day plus one; check revival and retroactivity|15 / 12
+2 replacement reach No route from the old rule to an operative replacement|Complete express redirects only, same unresolved question; first node is source, second destination|1 4 / 1 2 2 3
+2 reliance reader An ended act might still govern the facts|Incorporation, transitional clause, date and case history|old licences
+5 parallel ne Authentic versions give different values|Same provision, language status, normalized unit and referent|30 / 90
+5 polarity clash Two language versions give opposite commands|Aligned actor, act, trigger, date, place, live exceptions and controlling status|must / forbid
+5 meaning reader Translations may shift a concept|Bilingual legal reading, authoritative versions and reconciliation rule|resident or national
+6 ceiling limit A lower rule allows a longer detention|Common arrest, end event, excluded time and mandatory ceiling|48 / 24
+6 eligibility sets A new ground excludes a qualified person|Complete eligibility sets for the same office and date|A B / A C
+6 judgment record The text still prints an annulled term|Dispositive order, effective date, exact part, appeal, publication rule and later enactment|annulled until replaced
+6 constitutional ne A constitutional citation points to another clause|Authoritative article number in the right revision|4 / 5
+9 overlap overlap Two rows cover the same value|Closed normalized bands for different outcomes and same variable; no default priority|0 4 4 8
+9 duties clash One person must and must not do the same thing|Live contrary duties for one possible case, exceptions and overrides checked|must / forbid
+9 precedence defeat Contrary duties survive the stated priorities|Finite active rules on one case; first number is rank then sign; no unresolved exceptions|3 1 3 -1 2 1
+9 recursion cycle Following the same question returns to the start|Dependencies of answers, not just citations; no decreasing parameter|1 2 2 1
+9 solutions fixed The circle has no unique answer|One simultaneous Boolean equation per variable; each signed index copies or negates, constants T F|2 1
+9 open reader Is an exception reasonable|Settled interpretation or decision; do not encode uncertainty as false|good cause
+10 powers absent A subject is missing from the grant of powers|Exclusive complete grants, shared powers, special statutes, preemption and date|rent / parks roads
+10 wages floor A state permits less pay|Common worker, coverage, currency, time basis and binding floor|9 / 10
+10 fine limit A city allows a higher fine|Same violation, offence count, delegation, conversion and exceptions|125 / 100
+10 fees limit A fee exceeds its enabling ceiling|Same service and schedule, calculation base and special power|30 / 25
+10 federal ne Two copies cite different federal authority|Instrument and date identified; two witnesses to the same citation|3 / 4
+11 implementation sets National protection covers a different set|Complete finite classes under maximum harmonisation after all exclusions|seller maker / maker
+11 minimum subset A protected class is omitted|National classes first, required minimum second, closed world for both|worker / worker trainee
+11 eu_date ne The adoption date differs from the register|Same directive and event, not publication, effect or amendment|2010-01-02 / 2010-01-03
+12 treaty floor The minimum age falls below a binding promise|State bound on date, named activity and category, declarations and exceptions|14 / 15
+12 reservations record Which obligation did the state accept|Authentic instrument, ratification, entry into force, reservations and objections|excludes training
+12 neither neither Neither state grants citizenship|All routes exhausted on the same birth facts and laws in force; decisions 0 or 1|0 / 0
+12 both both Both states grant citizenship|Same birth facts, simultaneous grants, not by itself an error|1 / 1
+12 treaty_date ne Two witnesses give different treaty days|Same instrument, date role, authentic calendar and status|1970-05-03 / 1970-05-04
+0 body short A record has no body|Validated record boundary; number of nonblank characters|0
+0 truncation record The copy may end too soon|Full authenticated source and attachments; length alone does not decide|abrupt end
+0 record_date ne Court heading date differs from registry|Compare the same judicial event in two independent fields|2011-01-01 / 2012-01-01

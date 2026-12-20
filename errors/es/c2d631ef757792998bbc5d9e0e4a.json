@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2d631ef757792998bbc5d9e0e4a",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1998-011",
+ "act_title": "Ley 11/1998, de 9 de julio, de Protección de los Consumidores de la Comunidad de Madrid.",
+ "provision": "ley-1998-011#art:45",
+ "quoted_words": "to. El plazo señalado debe ser, en todo caso, suficiente para el cumplimiento de la obligación de que se trata y la multa no podrá exceder de 200.000 pesetas.\nSi la Administración comprobase el incumplimiento de lo ordenado, podrá reiterar las citadas multas por periodos que no pueden ser inferiores",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2024-12-27",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-20651",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00he0bh68",
+ "proof_ids": []
+}

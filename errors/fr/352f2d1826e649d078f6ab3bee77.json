@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "352f2d1826e649d078f6ab3bee77",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2002/02/decision-2002-46-226041",
+ "act_title": "Décision n° 2002-46 du 5 février 2002 relative à la date limite de dépôt des dossiers de candidature pour l'édition de services de télévision à vocation nationale diffusés par voie numérique hertzienne",
+ "provision": "2002/02/decision-2002-46-226041#text",
+ "quoted_words": "Les dossiers pourront également être adressés par voie postale au conseil au plus tard le mardi 9 mars 2002 à 24 heures (le cachet de la poste faisant foi). Ils seront alors envoyés sous pli recommandé avec accusé de réception.",
+ "reason": "'mardi 9 mars 2002': 2002-03-09 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m0thf1a",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_7ee499cca211e83d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

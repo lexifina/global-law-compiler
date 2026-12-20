@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "6c666040697ec6e0a6b1a24f1d38",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/justel/1980/1980111808",
+ "act_title": "18 NOVEMBRE 1980. _ Arrêté ministériel reportant l'entrée en vigueur de la modification de la teneur en soufre de certaines huiles minérales lourdes destinées à être utilisées comme combustibles.",
+ "provision": "arrete/justel/1980/1980111808#art:1",
+ "quoted_words": "Les huiles minérales lourdes classées dans les catégories fuel-oil intermédiaire, fuel-oil lourd et fuel-oil extra lourd peuvent présenter comme teneur en soufre jusqu'au 31 septembre 1983, celle à laquelle elles devaient respectivement répondre au 1er octobre 1978.",
+ "reason": "'31 septembre 1983': no such date",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1980111808&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004csb2cb",
+ "proof_ids": [
+  "pf-1402003c310f#date_1983_9_31",
+  "pf-8b831bd403dd#cal_a96ceb392aae67b3",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

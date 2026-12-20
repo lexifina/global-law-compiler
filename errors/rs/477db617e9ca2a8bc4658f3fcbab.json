@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "477db617e9ca2a8bc4658f3fcbab",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "uredba/2025/28-4",
+ "act_title": "Уредба о утврђивању Просторног плана подручја посебне намене инфраструктурног коридора нафтоводa граница Мађарске - Нови Сад са елементима детаљне регулације",
+ "provision": "uredba/2025/28-4#art:8",
+ "quoted_words": "ним појасом нафтовода ширине 200 m, обухвата појас уже заштите ширине 30 m и радном појасу (појас непосредне заштите) ширине 5 m са обе стране од осе цевовода цевовода, као и појас потребан за изградњу нафтовода), у укупној дужини од ~ 120 km.\nНа основу предлога трасе нафтовода из техничке документа",
+ "reason": "'цевовода цевовода': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/fb12af66-3dc2-4580-a455-04abd350fa53",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020q9a6d4",
+ "proof_ids": []
+}

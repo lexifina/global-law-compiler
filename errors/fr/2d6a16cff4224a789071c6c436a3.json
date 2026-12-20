@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d6a16cff4224a789071c6c436a3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-05-02-634452",
+ "act_title": "Arrêté du 2 mai 2003 relatif à la réception et à la réglementation technique des véhicules à moteur à deux ou trois roues et des quadricycles à moteur et de leurs systèmes et équipements.",
+ "provision": "textes/arrete/2003/arrete-2003-05-02-634452#art:9",
+ "quoted_words": "icules d'intérêt général prioritaires définis à l'article R. 311-1, figurent en annexe I du présent arrêté, en application des annexes I et III de la directive 2002/24/CE modifiée par la directive 2013/60/UE modifiée par la directive 2005/30/ CE susvisée.",
+ "reason": "cites directive 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n84j79e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:7258b9dc785752d17824c3451994",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/ordinance/1951/1951-02-13-2",
+ "act_title": "職員の給与に関する条例",
+ "provision": "acts/ordinance/1951/1951-02-13-2#text",
+ "quoted_words": "午後10時から翌日の午後5時",
+ "reason": "Compare the clock labels for overnight work. Extended periods can be deliberate.",
+ "official_url": "https://www.vill.sai.lg.jp/reiki_int/reiki_honbun/c057RG00000123.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01drz01b5",
+ "proof_ids": []
+}

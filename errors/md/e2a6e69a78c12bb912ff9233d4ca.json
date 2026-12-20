@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2a6e69a78c12bb912ff9233d4ca",
+ "country": "md",
+ "kind": "Repeated word",
+ "act": "law/2022/226",
+ "act_title": "Legea nr. 226 din 30.09.2022 pentru promulgarea Legii privind modificarea unor acte normative",
+ "provision": "law/2022/226#art:ii",
+ "quoted_words": "mează publicul cu privire la aprobarea de dezvoltare a activității planificate prin publicarea anunțurilor într-un ziar local sau, după caz, național și și prin plasarea acesteia pe pagina sa web oficială.\n\n(3) În cazul evaluării impactului asupra mediului în context transfrontalier, Agenția de Medi",
+ "reason": "'și și': the word is printed twice",
+ "official_url": "https://monitorul.gov.md/ro/monitor/2563",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ro",
+ "provision_key": "p:01jg93cf3",
+ "proof_ids": []
+}

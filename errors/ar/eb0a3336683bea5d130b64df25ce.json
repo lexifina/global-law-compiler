@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eb0a3336683bea5d130b64df25ce",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2023/enacom-resolucion-2023-r94172",
+ "act_title": "Resolución 1739 ENACOM/23",
+ "provision": "acts/resolucion/2023/enacom-resolucion-2023-r94172#text",
+ "quoted_words": "Que la presente medida se dicta en ejercicio de la facultades conferidas por el el Decreto de Necesidad y Urgencia",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2023/res1739.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:00289nsd8",
+ "proof_ids": []
+}

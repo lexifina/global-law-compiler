@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f75ed06de956414dedf762a24dc4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/3607",
+ "act_title": "Trasferimento in proprieta' all'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' di Arcieri Maria fu Nunzio, in comune di Roma.",
+ "provision": "normativa/dpr/1952/3607#art:1",
+ "quoted_words": "cadenti nel comune di Roma (provincia di Roma), per una superficie di ettari 20.82.10, specificamente descritti nell'elenco n. 1 allegato al presente (decreto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c68wd7a",
+ "proof_ids": []
+}

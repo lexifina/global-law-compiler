@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea244f64084dfe5f3514cc2fb6f5",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1991/600-BWBR0005290",
+ "act_title": "Burgerlijk Wetboek Boek 7",
+ "provision": "wet/1991/600-BWBR0005290#art:522a",
+ "quoted_words": "3. In overeenstemming met Richtlijn 95/46/EG bestaat de in eerste lid bedoelde bevestiging uitsluitend uit een antwoord in de vorm van een eenvoudig „ja» of „nee», en niet uit een rekeningafschrift van het saldo. Dit antwoord wordt niet opgeslagen of voor andere doeleinden gebruikt dan voor de uitvo",
+ "reason": "cites Richtlijn 95/46/EG, which is repealed since 2018-05-24 (replaced by CELEX 32016R0679)",
+ "official_url": "https://wetten.overheid.nl/BWBR0005290",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nr85343",
+ "proof_ids": []
+}

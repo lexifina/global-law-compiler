@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4dab0155e1adb8937eacf301e77e",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1998-003",
+ "act_title": "Ley 3/1998, de 24 de junio, de accesibilidad y supresión de barreras.",
+ "provision": "ley-1998-003#art:42",
+ "quoted_words": "c) Por faltas leves, multa de 50.001 hasta 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2019-10-08",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-20056",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h4dp875",
+ "proof_ids": []
+}

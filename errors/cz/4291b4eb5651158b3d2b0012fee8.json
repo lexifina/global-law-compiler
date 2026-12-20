@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4291b4eb5651158b3d2b0012fee8",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/plzensky/obec-chocenice/2026/5",
+ "act_title": "kterou se stanovují pravidla pro pohyb psů v obci Chocenice",
+ "provision": "local/plzensky/obec-chocenice/2026/5#art:3",
+ "quoted_words": "d) pozemek pozemek parc. č. 433 k.ú. Chocenická lhota.",
+ "reason": "'pozemek pozemek': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPK6LDOSQQL72KS",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e7pjsb0",
+ "proof_ids": []
+}

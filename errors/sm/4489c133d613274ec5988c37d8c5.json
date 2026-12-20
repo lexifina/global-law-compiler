@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4489c133d613274ec5988c37d8c5",
+ "country": "sm",
+ "kind": "Punctuation",
+ "act": "leggi/1982/100-dotazione-organica-dei-dipartimenti-e-settori",
+ "act_title": "Promulghiamo e mandiamo a pubblicare la seguente legge approvata dal Consiglio Grande e",
+ "provision": "leggi/1982/100-dotazione-organica-dei-dipartimenti-e-settori#art:4",
+ "quoted_words": "- Legge 30 luglio 1980 n. 59 (Integrazione dei titoli richiesti per il posto di Tecnico Laboratorio",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:021wewdae",
+ "proof_ids": []
+}

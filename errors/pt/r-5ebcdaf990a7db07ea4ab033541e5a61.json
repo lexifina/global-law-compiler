@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5ebcdaf990a7db07ea4ab033541e5a61",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1978/51",
+ "act_title": "Decreto-Lei n.º 51/78",
+ "provision": "legislacao/decreto-lei/1978/51#art:110",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-1978-456873",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z1w5001",
+ "proof_ids": []
+}

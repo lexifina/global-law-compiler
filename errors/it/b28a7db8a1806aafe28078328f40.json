@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b28a7db8a1806aafe28078328f40",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2001/22",
+ "act_title": "Norme per la valorizzazione del tempo libero e dell'educazione permanente degli adulti",
+ "provision": "acts/legge-regionale/2001/22#art:6",
+ "quoted_words": "di funzionamento sono a carico della stessa). Oltre al predetto trattamento, ai membri del comitato si applica la legge regionale 4 giugno 1996 n. 25 (nuova disciplina dei compensi ai componenti di collegi, commissioni e comitati operanti presso la Regione e sono corrisposte le indennita' di cui all",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2001/12/29/001R0608/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bkv313e",
+ "proof_ids": []
+}

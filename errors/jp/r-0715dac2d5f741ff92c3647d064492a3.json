@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0715dac2d5f741ff92c3647d064492a3",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1996/law-1996-c2607-252018-04604991",
+ "act_title": "大津市行政手続条例",
+ "provision": "acts/ordinance/1996/law-1996-c2607-252018-04604991#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-252018-04604991&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01drcwyb6",
+ "proof_ids": []
+}

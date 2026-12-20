@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52198a7c79aba77f9ac28e692992",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bafg",
+ "act_title": "Gesetz über die Errichtung des Bundesaufsichtsamtes für Flugsicherung",
+ "provision": "bund/gesetze/bafg#par:1",
+ "quoted_words": "3. Verordnung (EG) Nr. 552/2004 des Europäischen Parlaments und des Rates vom 10. März 2004 über die Interoperabilität des europäischen Flugverkehrsmanagementnetzes („Interoperabilitäts-Verordnung“) (ABl. EU Nr. L 96 S. 26) und",
+ "reason": "cites Verordnung (EG) Nr. 552/2004, which is repealed since 2023-09-11 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f311sc6",
+ "proof_ids": []
+}

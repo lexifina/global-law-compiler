@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6a0edbb39439d1c110bb82bf4a8",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/halderberge/zoning-plans/2015/NL.IMRO.1655.BP1012-C001",
+ "act_title": "Maria ter Engelen",
+ "provision": "acts/halderberge/zoning-plans/2015/NL.IMRO.1655.BP1012-C001#art:3",
+ "quoted_words": "a. tuinen en verhardingen bij de de op de aangrenzende gronden gelegen hoofdgebouwen;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://app.cadac.com/nedplan/halderberge/NL.IMRO.1655.BP1012-C001/r_NL.IMRO.1655.BP1012-C001.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nmrkx58",
+ "proof_ids": []
+}

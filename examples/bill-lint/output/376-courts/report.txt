@@ -1,0 +1,381 @@
+Bill lint report
+================
+Bill:          Sněmovní tisk 376/0, kterým se mění zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, a zákon č. 111/1994 Sb., o silniční dopravě, ve znění pozdějších předpisů
+Official text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392 (sent to members 2026-11-26)
+Law:           czechia-law at commit ef2c0b671d4b; record to 2026-11-13; shallow clone: latest texts, no history checks
+Date:          the law in force on 2026-12-17
+Scope:         all (levels: constitution, acts, secondary, regional, local); international: yes; courts: J1, J2, J3, J4
+Read:          17 of 17 amendment instructions understood; 14 of them match the text we hold; 4 articles
+Findings:      0 errors, 19 leads, 13 notes
+
+An error is a fault the texts themselves show. A lead is for a person to look at: a clash with higher law is
+always a lead until a court or parliament decides. A note is context.
+
+AMENDMENT
+---------
+
+[1] LEAD  targetTextNotFound
+    The words the instruction replaces ('§ 283 odst. 5') are not in the unit it names on 2026-12-17. This may not be the bill's fault: other bills not yet law in our record change § 88 too (print 7, 111, 207, 213); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 1: V § 88 odst. 2 písm. c) se text „§ 283 odst. 5“ nahrazuje textem „§ 283 odst. 6“.
+    Provision: § 88 odst. 2 písm. c) 40/2009 Sb.
+    Words:     § 283 odst. 5
+    Law text:  c) dvě třetiny uloženého nebo podle rozhodnutí prezidenta České republiky zmírněného trestu odnětí svobody, jde-li o pachatele odsouzeného za trestný čin vraždy (§ 140), zabití podle § 141 odst. 2, těžkého ublížení na zdraví podle § 145 odst. 3, mučení a jiného nelidského a krutého zacházení podle…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[2] LEAD  renumberMissing
+    The bill renumbers odst 4, 5, 6, but § 283 does not have 6 on 2026-12-17 (it has 1, 2, 3, 4, 5). This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 13: V § 283 se za odstavec 3 vkládá nový odstavec 4, který zní: „(4) Odnětím svobody na tři léta až deset let nebo propadnutím majetku bude pachatel potrestán, spáchá-li čin uvedený v odstavci 1 nebo 2 jako člen organizované skupiny.“. Dosavadní odstavce 4 až 6 se označují jako odstavce 5 až 7.
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[3] LEAD  targetTextNotFound
+    The words the instruction replaces ('§ 283 odst. 4, 5') are not in the unit it names on 2026-12-17. This may not be the bill's fault: other bills not yet law in our record change § 73a too (print 207); the bill lists amending acts of 141/1961 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. II bod 1: V § 73a odst. 1 se text „§ 283 odst. 4, 5“ nahrazuje textem „§ 283 odst. 5, 6“.
+    Provision: § 73a odst. 1 141/1961 Sb.
+    Words:     § 283 odst. 4, 5
+    Law text:  (1) Je-li dán důvod vazby uvedený v § 67 písm. a) nebo c), může orgán rozhodující o vazbě ponechat obviněného na svobodě nebo ho propustit na svobodu též tehdy, jestliže přijme složenou peněžitou záruku, jejíž výši určil. Je-li však obviněný stíhán pro trestný čin vraždy (§ 140 trestního zákoníku),…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+REFERENCES
+----------
+
+[4] LEAD  staleReference
+    This provision cites odstavec 4 of § 283 (40/2009 Sb.), which the bill renumbered as 5 (Čl. I bod 13) without changing this reference; after the bill it would point to a different unit or to nothing. This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 13
+    Provision: § 73a odst. 1 141/1961 Sb.
+    Words:     § 283 odst. 3, 4 trestního zákoníku
+    Law text:  (1) Je-li dán důvod vazby uvedený v § 67 písm. a) nebo c), může orgán rozhodující o vazbě ponechat obviněného na svobodě nebo ho propustit na svobodu též tehdy, jestliže přijme složenou peněžitou záruku, jejíž výši určil. Je-li však obviněný stíhán pro trestný čin vraždy (§ 140 trestního zákoníku),…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[5] LEAD  staleReference
+    This provision cites odstavec 4 of § 283 (40/2009 Sb.), which the bill renumbered as 5 (Čl. I bod 13) without changing this reference; after the bill it would point to a different unit or to nothing. This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.
+    Bill:      Čl. I bod 13
+    Provision: § 88 odst. 2 písm. c) 40/2009 Sb.
+    Words:     § 283 odst. 4
+    Law text:  c) dvě třetiny uloženého nebo podle rozhodnutí prezidenta České republiky zmírněného trestu odnětí svobody, jde-li o pachatele odsouzeného za trestný čin vraždy (§ 140), zabití podle § 141 odst. 2, těžkého ublížení na zdraví podle § 145 odst. 3, mučení a jiného nelidského a krutého zacházení podle…
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+COLLISIONS
+----------
+
+[6] LEAD  pendingBillSameUnit
+    Print 2025/7 (pending: 1. čtení (last step 2025-12-17)) also changes § 88 (Čl. XI bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=265064
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[7] LEAD  pendingBillSameUnit
+    Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=267623
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[8] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[9] LEAD  pendingBillSameUnit
+    Print 2025/213 (pending: 3. čtení (last step 2026-12-04)) also changes § 88 (Čl. XI bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271314
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[10] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 283 (Čl. I bod 10, Čl. I bod 11, Čl. I bod 9). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 12, Čl. I bod 13
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[11] LEAD  pendingBillSameUnit
+    Print 2025/216 (pending: Garanční výbor (last step 2026-12-01)) also changes § 283 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. I bod 12, Čl. I bod 13
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271414
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[12] LEAD  pendingBillSameUnit
+    Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 73a (Čl. II bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. II bod 1
+    Provision: § 73a 141/1961 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=271152
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[13] LEAD  pendingBillSameUnit
+    Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88a (Čl. II bod 3). Whichever passes second may be drafted against text the first has changed; check both against each other.
+    Bill:      Čl. II bod 2
+    Provision: § 88a 141/1961 Sb.
+    Official:  https://www.psp.cz/sqw/text/orig2.sqw?idd=267623
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+TERMS
+-----
+
+[14] LEAD  termDefinedElsewhere
+    The bill uses 'motorové vozidlo'. The amended act does not define it; 361/2000 Sb. § 2 písm. g) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.
+    Bill:      Čl. I bod 3: Za § 103 se vkládá nový § 103a, který včetně nadpisu zní: „§ 103a Zabrání motorového vozidla (1) Soud může uložit zabrání motorového vozidla, které pachatel jako řidič užil ke spáchání úmyslného trestného činu nebo takového činu jinak trestného v souvislosti s provozem na pozemních komunikacích, po…
+    Provision: § 103a 40/2009 Sb.
+    Words:     motorové vozidlo
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[15] LEAD  termDefinedElsewhere
+    The bill uses 'zastavit vozidlo'. The amended act does not define it; 361/2000 Sb. § 2 písm. p) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.
+    Bill:      Čl. I bod 7: Za § 273 se vkládá nový § 273a, který včetně nadpisu zní: „§ 273a Ohrožení v silničním provozu (1) Kdo řídí na pozemní komunikaci motorové vozidlo zvlášť bezohledným způsobem, zejména a) vytlačuje vozidlo jiného účastníka provozu na pozemních komunikacích z jeho jízdní dráhy, nebo b) prudkým nebo n…
+    Provision: § 273a 40/2009 Sb.
+    Words:     zastavení vozidla
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+[16] LEAD  termDefinedElsewhere
+    The bill uses 'účastník provozu na pozemních komunikacích'. The amended act does not define it; 361/2000 Sb. § 2 písm. a) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.
+    Bill:      Čl. I bod 7: Za § 273 se vkládá nový § 273a, který včetně nadpisu zní: „§ 273a Ohrožení v silničním provozu (1) Kdo řídí na pozemní komunikaci motorové vozidlo zvlášť bezohledným způsobem, zejména a) vytlačuje vozidlo jiného účastníka provozu na pozemních komunikacích z jeho jízdní dráhy, nebo b) prudkým nebo n…
+    Provision: § 273a 40/2009 Sb.
+    Words:     účastníka provozu na pozemních komunikacích
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+
+HIGHER LAW
+----------
+
+[17] LEAD  constitutionalReview
+    The constitutional court has decided on this provision in 26 decisions we hold, citing more often than in its decisions in general čl. 5 Úmluvy (9 of them, 45.1 times as often), čl. 8 Listiny (10 of them, 13.1 times as often), čl. 2 Listiny (7 of them, 6.2 times as often), čl. 40 Listiny (5 of them, 4.7 times as often). Check the change against those articles; a clash is a lead until a court decides.
+    Bill:      Čl. II bod 1
+    Provision: § 73a 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2005-05-13 IV.ÚS 230/04 ECLI:CZ:US:2005:4.US.230.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-230-04
+      - 2005-02-15 IV.ÚS 229/04 ECLI:CZ:US:2005:4.US.229.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-229-04
+      - 2005-02-08 III.ÚS 684/04 ECLI:CZ:US:2005:3.US.684.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=3-684-04
+      - 2004-12-02 IV.ÚS 59/04 ECLI:CZ:US:2004:4.US.59.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-59-04
+      - 2004-10-27 III.ÚS 383/04 ECLI:CZ:US:2004:3.US.383.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=3-383-04
+
+[18] LEAD  constitutionalReview
+    The constitutional court has decided on this provision in 5 decisions we hold. Check the change against their reasoning; a clash is a lead until a court decides.
+    Bill:      Čl. II bod 2
+    Provision: § 88a 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2004-04-29 IV.ÚS 554/03 ECLI:CZ:US:2004:4.US.554.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-554-03
+      - 2004-02-18 I.ÚS 28/04 ECLI:CZ:US:2004:1.US.28.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=1-28-04
+      - 2004-02-12 III.ÚS 120/03 ECLI:CZ:US:2004:3.US.120.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=3-120-03
+      - 2003-08-25 IV.ÚS 39/03 ECLI:CZ:US:2003:4.US.39.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-39-03
+      - 2002-09-25 IV.ÚS 259/2000 ECLI:CZ:US:2002:4.US.259.2000 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-259-2000
+
+[19] LEAD  constitutionalReview
+    The constitutional court has decided on this provision in 1 decision we hold. Check the change against their reasoning; a clash is a lead until a court decides.
+    Bill:      Čl. II bod 3
+    Provision: § 362 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2004-01-14 IV.ÚS 255/03 ECLI:CZ:US:2004:4.US.255.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-255-03
+
+COURTS
+------
+
+[20] NOTE  courtCitations
+    21 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-10-11. The bill changes it (Čl. I bod 1).
+    Bill:      Čl. I bod 1
+    Provision: § 88 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2017-10-11 7 Td 43/2017 ECLI:CZ:NS:2017:7.TD.43.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/2281F9680CB717E8C12581F30036925D?openDocument (cited as: § 88 odst. 1, 4 tr. zákoníku)
+      - 2017-07-19 5 Tdo 1549/2015 ECLI:CZ:NS:2017:5.TDO.1549.2015.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/9DB234BA015BBC0EC125821600369A6A?openDocument (cited as: § 88 odst. 3 tr. zákoníku)
+      - 2016-11-30 11 Tdo 1101/2016 ECLI:CZ:NS:2016:11.TDO.1101.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/3A08908D77736FDAC12580C700418BCB?openDocument (cited as: § 88 odst. 1 tr. zákoníku)
+      - 2016-10-12 11 Tcu 40/2016 ECLI:CZ:NS:2016:11.TCU.40.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/7BCE2BFDF0EABFB8C12580A700407695?openDocument (cited as: § 88 odst. 1 písm. a) tr. zákoníku)
+      - 2016-08-31 7 Tdo 1119/2016 ECLI:CZ:NS:2016:7.TDO.1119.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/F71AFC5A409EEC48C125806400412A90?openDocument (cited as: § 88 odst. 1, 4 tr. zákoníku)
+
+[21] NOTE  courtCitations
+    843 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2025-03-27. The bill changes it (Čl. I bod 12).
+    Bill:      Čl. I bod 12
+    Provision: § 283 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2025-03-27 11 Tdo 204/2025 ECLI:CZ:NS:2025:11.TDO.204.2025.1 https://sbirka.nsoud.cz/sbirka/25503/ (cited as: § 283 odst. 1, odst. 3 písm. c) tr. zákoníku)
+      - 2024-11-28 11 Tdo 835/2024 ECLI:CZ:NS:2024:11.TDO.835.2024.1 https://sbirka.nsoud.cz/sbirka/25185/ (cited as: § 283 odst. 1, odst. 2 písm. a) tr. zákoníku)
+      - 2018-09-13 11 Tdo 1134/2016 ECLI:CZ:NS:2018:11.TDO.1134.2016.3 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/9D97CDBAC251E0E9C12583510042F897?openDocument (cited as: § 283 odst. 1, odst. 2 písm. b) tr. zákoníku)
+      - 2018-03-08 11 Tdo 1755/2016 ECLI:CZ:NS:2018:11.TDO.1755.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/C6C89B372314DF05C125829F00264075?openDocument (cited as: § 283 odst. 1, odst. 2 písm. b) a písm. c) tr. zákoníku)
+      - 2018-01-25 11 Tvo 26/2017 ECLI:CZ:NS:2018:11.TVO.26.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/00D22DF1E1565B6DC125826B003C37FD?openDocument (cited as: § 283 odst. 1, odst. 3 písm. c), odst. 4 písm. c) tr. zákoníku)
+
+[22] NOTE  courtCitations
+    7 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-05-24. The bill changes it (Čl. I bod 2).
+    Bill:      Čl. I bod 2
+    Provision: § 102 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2017-05-24 5 Tdo 394/2017 ECLI:CZ:NS:2017:5.TDO.394.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/6BFEAECEBED9782EC125818A00310E4B?openDocument (cited as: § 102 tr. zákoníku)
+      - 2016-07-28 11 Tdo 403/2016 ECLI:CZ:NS:2016:11.TDO.403.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/58481823E5C75DDFC125804B00261A9B?openDocument (cited as: § 102 tr. zákoníku)
+      - 2016-06-29 5 Tdo 1557/2015 ECLI:CZ:NS:2016:5.TDO.1557.2015.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/AE688664C4E64729C125803300286B75?openDocument (cited as: § 102 tr. zákoníku)
+      - 2015-12-01 5 Tdo 839/2015 ECLI:CZ:NS:2015:5.TDO.839.2015.3 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/63BC00138BE542D5C1257F7F001F7E14?openDocument (cited as: § 101 odst. 2 písm. b) a § 102 tr. zákoníku)
+      - 2015-06-24 3 Tdo 777/2015 ECLI:CZ:NS:2015:3.TDO.777.2015.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/E96D6ACA8EC4A988C1257EBA0030D379?openDocument (cited as: § 102 odst. 1 písm. a) tr. zákoníku)
+
+[23] NOTE  courtCitations
+    14 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-08-23. The bill changes it (Čl. I bod 4).
+    Bill:      Čl. I bod 4
+    Provision: § 135 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2017-08-23 5 Tdo 1541/2016 ECLI:CZ:NS:2017:5.TDO.1541.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/052974F07CB717D7C12581CD004CDD97?openDocument (cited as: § 135 tr. zákoníku)
+      - 2017-04-12 4 Tdo 376/2017 ECLI:CZ:NS:2017:4.TDO.376.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/76CAA388D745944CC125816E002618DB?openDocument (cited as: § 135 tr. zákoníku)
+      - 2016-09-08 4 Tdo 1034/2016 ECLI:CZ:NS:2016:4.TDO.1034.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/BFED5488C5834979C1258077001FBAE3?openDocument (cited as: § 135 tr. zákoníku)
+      - 2016-07-28 11 Tdo 403/2016 ECLI:CZ:NS:2016:11.TDO.403.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/58481823E5C75DDFC125804B00261A9B?openDocument (cited as: § 135 tr. zákoníku)
+      - 2016-06-23 11 Tdo 778/2016 ECLI:CZ:NS:2016:11.TDO.778.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/D46F4DF87DBFEF9EC12580260047180A?openDocument (cited as: § 135 tr. zákoníku)
+
+[24] NOTE  courtCitations
+    6 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-08-09. The bill changes it (Čl. I bod 5).
+    Bill:      Čl. I bod 5
+    Provision: § 253 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2017-08-09 8 Tcu 16/2017 ECLI:CZ:NS:2017:8.TCU.16.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/CF12C1B180DC6C64C12581C300310DD4?openDocument (cited as: § 223, 249, 253, 255, § 22, § 23, § 52, § 53 trestního zákoníku)
+      - 2016-08-31 6 Tz 9/2016 ECLI:CZ:NS:2016:6.TZ.9.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/376FDBB364B00179C125807A00360B5A?openDocument (cited as: § 253 odst. 1 tr. zákoníku)
+      - 2016-07-20 3 Tdo 771/2016 ECLI:CZ:NS:2016:3.TDO.771.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/57244CA1D1FB882AC12580480025F83A?openDocument (cited as: § 253 odst. 2 tr. zákoníku)
+      - 2014-09-03 7 Tdo 805/2014 ECLI:CZ:NS:2014:7.TDO.805.2014.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/C82BC2BC45D2DF9FC1257D5B001EA5F9?openDocument (cited as: § 253 odst. 1 tr. zákoníku)
+      - 2014-08-26 29 Cdo 902/2012 ECLI:CZ:NS:2014:29.CDO.902.2012.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/5342715EB15E016EC1257D55004ADC61?openDocument (cited as: § 253 zákona č. 40/2009 Sb.)
+
+[25] NOTE  courtCitations
+    349 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2025-05-28. The bill changes it (Čl. I bod 5).
+    Bill:      Čl. I bod 5
+    Provision: § 274 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2025-05-28 3 Tz 17/2025 ECLI:CZ:NS:2025:3.TZ.17.2025.1 https://sbirka.nsoud.cz/sbirka/25170/ (cited as: § 274 odst. 1 tr. zákoníku)
+      - 2018-01-10 7 Td 63/2017 ECLI:CZ:NS:2018:7.TD.63.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/509B37A37AD2FA99C12582500036B93B?openDocument (cited as: § 274 odst. 1, 2 písm. a) tr. zákoníku)
+      - 2017-12-18 4 Tz 9/2017 ECLI:CZ:NS:2017:4.TZ.9.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/E9F250BD98B3AF12C1258259002B9D83?openDocument (cited as: § 274 odst. 1, odst. 2 písm. c) tr. zákoníku)
+      - 2017-06-26 6 Tz 10/2017 ECLI:CZ:NS:2017:6.TZ.10.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/6186D639435AEFECC12581AA00261A58?openDocument (cited as: § 274 odst. 1 tr. zákoníku)
+      - 2017-06-07 3 Tdo 350/2017 ECLI:CZ:NS:2017:3.TDO.350.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/A76C8FE77CAC0F0EC1258198003C1B25?openDocument (cited as: § 274 odst. 1, 2 písm. a) tr. zákoníku)
+
+[26] NOTE  courtCitations
+    34 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-05-24. The bill changes it (Čl. I bod 6).
+    Bill:      Čl. I bod 6
+    Provision: § 273 40/2009 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/2009/40
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2017-05-24 8 Tdo 494/2017 ECLI:CZ:NS:2017:8.TDO.494.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/3A7D711CD0023D64C125816E00475C89?openDocument (cited as: § 273 odst. 1, odst. 2 písm. b) tr. zákoníku)
+      - 2017-04-12 4 Tdo 376/2017 ECLI:CZ:NS:2017:4.TDO.376.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/76CAA388D745944CC125816E002618DB?openDocument (cited as: § 273 odst. 1 tr. zákoníku)
+      - 2017-03-21 4 Tdo 233/2017 ECLI:CZ:NS:2017:4.TDO.233.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/D72496449D460A84C1258132003C3385?openDocument (cited as: § 273 odst. 1, odst. 2, písm. b), c) tr. zákoníku)
+      - 2017-03-15 8 Tdo 215/2017 ECLI:CZ:NS:2017:8.TDO.215.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/6516B3DD81B48FCAC1258144003C2396?openDocument (cited as: § 273 odst. 1, 2 písm. b), c), odst. 3 písm. b) tr. zákoníku)
+      - 2017-02-23 7 Tdo 167/2017 ECLI:CZ:NS:2017:7.TDO.167.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/5FB862FD35BD3A07C125811C0030F72B?openDocument (cited as: § 273 odst. 1, odst. 2 písm. b), c) tr. zákoníku)
+
+[27] NOTE  courtCitations
+    55 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-10-26. The bill changes it (Čl. II bod 1).
+    Bill:      Čl. II bod 1
+    Provision: § 73a 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2017-10-26 11 Tvo 20/2017 ECLI:CZ:NS:2017:11.TVO.20.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/67B9F769F49D54C7C125820F00368759?openDocument (cited as: § 73a odst. 2 písm. b) tr. ř.)
+      - 2017-08-31 11 Tvo 17/2017 ECLI:CZ:NS:2017:11.TVO.17.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/3934EAEC1F1D7274C12581CD004CDD7F?openDocument (cited as: § 73 a § 73a tr. ř.)
+      - 2017-05-31 11 Tvo 11/2017 ECLI:CZ:NS:2017:11.TVO.11.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/7EA9B26BC10BB68AC1258176003C29EC?openDocument (cited as: § 73a odst. 2 písm. b) tr. ř.)
+      - 2017-01-11 11 Tvo 39/2016 ECLI:CZ:NS:2017:11.TVO.39.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/281C5E1033ACD4B8C12580E2004CA7BE?openDocument (cited as: § 73a odst. 2 písm. b) tr. ř.)
+      - 2016-12-14 11 Tvo 36/2016 ECLI:CZ:NS:2016:11.TVO.36.2016.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/BB4F78CAF26A3C78C12580C2004CC909?openDocument (cited as: § 73a odst. 1 písm. b) tr. ř.)
+
+[28] NOTE  courtCitations
+    26 decisions of the constitutional court (J2) we hold cite this provision, newest 2005-05-13. The bill changes it (Čl. II bod 1).
+    Bill:      Čl. II bod 1
+    Provision: § 73a 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2005-05-13 IV.ÚS 230/04 ECLI:CZ:US:2005:4.US.230.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-230-04 (cited as: § 73a odst. 2 písm. b) tr. ř.)
+      - 2005-02-15 IV.ÚS 229/04 ECLI:CZ:US:2005:4.US.229.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-229-04 (cited as: § 73a odst. 2 trestního řádu)
+      - 2005-02-08 III.ÚS 684/04 ECLI:CZ:US:2005:3.US.684.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=3-684-04 (cited as: § 73a odst. 1 trestního řádu)
+      - 2004-12-02 IV.ÚS 59/04 ECLI:CZ:US:2004:4.US.59.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-59-04 (cited as: § 73a odst. 4 trestního řádu)
+      - 2004-10-27 III.ÚS 383/04 ECLI:CZ:US:2004:3.US.383.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=3-383-04 (cited as: § 73 a 73a tr. ř.)
+
+[29] NOTE  courtCitations
+    63 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2025-09-18. The bill changes it (Čl. II bod 2).
+    Bill:      Čl. II bod 2
+    Provision: § 88a 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2025-09-18 4 Tdo 666/2025 ECLI:CZ:NS:2025:4.TDO.666.2025.1 https://sbirka.nsoud.cz/sbirka/25587/ (cited as: § 88a tr. ř.)
+      - 2024-11-27 4 Tdo 970/2024 ECLI:CZ:NS:2024:4.TDO.970.2024.1 https://sbirka.nsoud.cz/sbirka/24644/ (cited as: § 88 a § 88a tr. ř.)
+      - 2018-03-08 4 Pzo 5/2017 ECLI:CZ:NS:2018:4.PZO.5.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/E384A76521243D27C12582980026417C?openDocument (cited as: § 88a odst. 1 tr. ř.)
+      - 2018-01-24 4 Pzo 6/2017 ECLI:CZ:NS:2018:4.PZO.6.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/AACE3F3456CB34F7C125826700312859?openDocument (cited as: § 88a odst. 1 tr. ř.)
+      - 2017-07-03 4 Pzo 2/2017 ECLI:CZ:NS:2017:4.PZO.2.2017.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/0DDCB06F9B56EAD2C12581A7002629BA?openDocument (cited as: § 88a odst. 1 tr. ř.)
+
+[30] NOTE  courtCitations
+    5 decisions of the constitutional court (J2) we hold cite this provision, newest 2004-04-29. The bill changes it (Čl. II bod 2).
+    Bill:      Čl. II bod 2
+    Provision: § 88a 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2004-04-29 IV.ÚS 554/03 ECLI:CZ:US:2004:4.US.554.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-554-03 (cited as: § 88a tr. ř.)
+      - 2004-02-18 I.ÚS 28/04 ECLI:CZ:US:2004:1.US.28.04 https://nalus.usoud.cz/Search/GetText.aspx?sz=1-28-04 (cited as: § 88a trestního řádu)
+      - 2004-02-12 III.ÚS 120/03 ECLI:CZ:US:2004:3.US.120.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=3-120-03 (cited as: § 88a odst. 1 trestního řádu)
+      - 2003-08-25 IV.ÚS 39/03 ECLI:CZ:US:2003:4.US.39.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-39-03 (cited as: § 67 až § 88a trestního řádu)
+      - 2002-09-25 IV.ÚS 259/2000 ECLI:CZ:US:2002:4.US.259.2000 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-259-2000 (cited as: § 88a tr. ř.)
+
+[31] NOTE  courtCitations
+    1 decision of the constitutional court (J2) we hold cites this provision, newest 2004-01-14. The bill changes it (Čl. II bod 3).
+    Bill:      Čl. II bod 3
+    Provision: § 362 141/1961 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1961/141
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2004-01-14 IV.ÚS 255/03 ECLI:CZ:US:2004:4.US.255.03 https://nalus.usoud.cz/Search/GetText.aspx?sz=4-255-03 (cited as: § 315 až § 362 trestního řádu)
+
+[32] NOTE  courtCitations
+    2 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2015-05-20. The bill changes it (Čl. III).
+    Bill:      Čl. III
+    Provision: § 9 111/1994 Sb.
+    Official:  https://www.e-sbirka.cz/eli/cz/sb/1994/111
+    Bill text: https://www.psp.cz/sqw/text/orig2.sqw?idd=283392
+      - 2015-05-20 4 Tdo 383/2015 ECLI:CZ:NS:2015:4.TDO.383.2015.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/DF897FE0C8C18DF7C1257EE4001ACDA9?openDocument (cited as: § 9 odst. 1, 2 písm. a) zákona č. 111/1994 Sb.)
+      - 2011-06-29 6 Tdo 427/2011 ECLI:CZ:NS:2011:6.TDO.427.2011.1 https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/9E0B69B6A2541F39C1257A4E006AAF61?openDocument (cited as: § 9 odst. 3 zákona č. 111/1994 Sb.)
+
+INSTRUCTIONS
+------------
+- Čl. I bod 1 (sb/2009/40.md): replace; mismatch: targetTextNotFound
+- Čl. I bod 2 (sb/2009/40.md): after; matches the text
+- Čl. I bod 3 (sb/2009/40.md): unit_insert; matches the text
+- Čl. I bod 4 (sb/2009/40.md): append; matches the text
+- Čl. I bod 5 (sb/2009/40.md): replace; matches the text
+- Čl. I bod 6 (sb/2009/40.md): after; matches the text
+- Čl. I bod 7 (sb/2009/40.md): unit_insert; matches the text
+- Čl. I bod 8 (sb/2009/40.md): delete, after, append; matches the text
+- Čl. I bod 9 (sb/2009/40.md): delete; matches the text
+- Čl. I bod 10 (sb/2009/40.md): after; matches the text
+- Čl. I bod 11 (sb/2009/40.md): unit_append; matches the text
+- Čl. I bod 12 (sb/2009/40.md): unit_replace; matches the text
+- Čl. I bod 13 (sb/2009/40.md): renumber, unit_insert; mismatch: renumberMissing
+- Čl. II bod 1 (sb/1961/141.md): replace; mismatch: targetTextNotFound
+- Čl. II bod 2 (sb/1961/141.md): after; matches the text
+- Čl. II bod 3 (sb/1961/141.md): after; matches the text
+- Čl. III (sb/1994/111.md): after; matches the text
+
+NOT CHECKED
+-----------
+- Čl. I: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- Čl. II: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- Čl. III: list of amending acts ('ve znění'): needs the law repository's history; the clone is shallow
+- detector module checks/modules/refs.py: not loaded: its data file refs_keys.json.gz is held separately
+- detector module checks/modules/cross.py: not loaded: its data file cross_pt.json.gz is held separately
+- J4 international courts: not in the public law repository; pass --courts-extra J4=PATH
+- J1 highest ordinary court: 118 decisions: the repository holds their metadata only, not their texts, so their citations cannot be read
+- J2 constitutional court: 383 decisions: the repository holds their metadata only, not their texts, so their citations cannot be read
+- J3 highest specialist court: 85567 decisions: the repository holds their metadata only, not their texts, so their citations cannot be read
+- texts on another date than the record's latest: shallow clone: the record's latest text is used; fragments not yet in force are read from their '(účinnost od …)' marks
+
+NOTES
+-----
+- Pending bills: 152 bills of term 2025 are not law in our record; 152 of them have a main text we hold and were read.
+- Consequential references: 65725 held files of the chosen levels read, 213 contain a citation of an amended act (27.7 s).
+- 141/1961 Sb. transposes 35 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- 111/1994 Sb. transposes 24 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- 40/2009 Sb. transposes 55 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.
+- Commencement: Čl. IV takes effect on 2028-01-01 (bill sent to members on 2026-11-26).
+- Courts: 122630 decision texts read (J1 100849, J2 21781).
+- The record ends on 2026-11-13; law published after that day is not seen.
+
+Timing (seconds): slips 0.12, amendments 0.59, pending_bills 7.41, references 27.73, terms 10.59, higher_law 0.52, courts 51.73, total 98.71
+lint_bill 0.1.0; text and links from the official publishers; nothing here decides what the law is.

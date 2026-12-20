@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "65949ad64bf276eb7d3453b4250b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2017/law-2017-regolamento-del-consiglio-comunale-501e154b",
+ "act_title": "Regolamento del Consiglio comunale",
+ "provision": "acts/regolamento/2017/law-2017-regolamento-del-consiglio-comunale-501e154b#art:14",
+ "quoted_words": "pareri di cui all’art. 81 del Testo Unico delle le ggi regionali sull’ordinamento dei Comuni (DPReg. 1",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.comune.cimone.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-del-Consiglio-comunale",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01btrx916",
+ "proof_ids": []
+}

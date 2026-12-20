@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53c84f115ea5c4c5777ebd8cc57d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-09-25-619692",
+ "act_title": "Arrêté du 25 septembre 1995 relatif aux conditions sanitaires régissant les échanges intracommunautaires de certains produits d'origine animale",
+ "provision": "textes/arrete/1995/arrete-1995-09-25-619692#art:3",
+ "quoted_words": "c) Les produits d'origine animale visés à l'article 2, point b, de la directive 77/99/CEE ne peuvent faire l'objet d'échanges que s'ils satisfont aux exigences de ladite directive et du présent arrêté.",
+ "reason": "cites directive 77/99/CEE, which is repealed since 2005-12-31 (replaced by CELEX 32004L0041)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m2t8s99",
+ "proof_ids": []
+}

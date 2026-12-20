@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d90fe93e5db5b95e7d75414b15c2",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2019/icbf-resolucion-10078-2019",
+ "act_title": "RESOLUCIÓN 10078 2019 Por medio de la cual se modifica temporalmente la jornada laboral en la Sede de la Dirección General y en las Direcciones Regionales del Instituto Colombiano de Bienestar Familiar - Cecilia de la Fuente de Lleras",
+ "provision": "acts/resolución/2019/icbf-resolucion-10078-2019#pre",
+ "quoted_words": "Que la modalidad fortalecimiento de capacidades de niños niños, niñas adolescentes y sus familias”, que transita desde la dirección protección a la dirección de Niñez y Adolescencia, tiene contratos suscritos para ^operación de esta modalidad hasta el 31 de octubre, por ello se está adelantando desd",
+ "reason": "'niños niños': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-10078-de-2019",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyptm63",
+ "proof_ids": []
+}

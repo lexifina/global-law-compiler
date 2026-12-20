@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a17fe84cae269e7e1030f71e4b95",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "lei-1990-06932",
+ "act_title": "Lei nº 6.932, de 16/07/1990 (Reajusta os vencimentos, salários, valor-base de remuneração e proventos dos funcionários, servidores e inativos do Estado e dá outras providências)",
+ "provision": "lei-1990-06932#art:8",
+ "quoted_words": "Artigo 8.º - Quando, com com o reajuste concedido por esta lei, resultar retribuição global mensal inferior aos valores fixados nos incisos deste artigo, será concedido ao funcionário ou servidor um reajuste complementar, para que sua retribuição global corresponda a esses valores, na seguinte confo",
+ "reason": "'com com': the word is printed twice",
+ "official_url": "https://www.al.sp.gov.br/norma/22382",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:009bpta3b",
+ "proof_ids": []
+}

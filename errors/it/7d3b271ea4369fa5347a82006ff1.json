@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7d3b271ea4369fa5347a82006ff1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1963/629",
+ "act_title": "Istituzione di un Istituto superiore di educazione fisica pareggiato in Firenze.",
+ "provision": "normativa/dpr/1963/629#art:21",
+ "quoted_words": "10) Teoria della musica e solfeggio con esercitazioni: maschile annuale, femminile biennale);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c970z82",
+ "proof_ids": []
+}

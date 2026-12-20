@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "212789091806c60a397d2f99b8e9",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "zakon/2008/2034",
+ "act_title": "Zakon o radnom vremenu, obveznim odmorima mobilnih radnika i uređajima za bilježenje u cestovnom prijevozu",
+ "provision": "zakon/2008/2034#art:17",
+ "quoted_words": "b) vozilima na pogon zemnim ili ukapljenim plinom ili na električni pogon, čija najveća dopuštena masa, uključujući i masu priključnog vozila, ne prelazi 7.5 t, a koja se koriste za prijevoz tereta u krugu do 50 km od od mjesta utovara do mjesta istovara,",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2008/60/2034",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rpyrd51",
+ "proof_ids": []
+}

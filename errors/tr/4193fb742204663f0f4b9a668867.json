@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4193fb742204663f0f4b9a668867",
+ "country": "tr",
+ "kind": "Contradictions",
+ "act": "tr/regulation/inonu-universitesi/2021/38383",
+ "act_title": "Art 8(2) requires two deputy directors (\"iki kişi müdür yardımcısı olarak görevlendirilir\"). Art 10(1) makes the Board \"Müdür",
+ "provision": "regulation/inonu-universitesi/2021/38383#text",
+ "quoted_words": "MADDE 8 – (1) Müdür; Üniversitede tam zamanlı görev yapan ve Merkezin faaliyet alanlarıyla ilgili çalışmaları olan öğretim üyeleri arasından Rektör tarafından üç yıl süreyle görevlendirilir. Süresi dolan Müdür tekrar görevlendirilebilir. (2) Müdürün önerisi ile Rektör tarafından, Üniversitede görev yapan ve Merkezin faaliyet alanlarıyla ilgili çalışmaları olan öğretim elemanları arasından iki kişi müdür yardımcısı olarak görevlendirilir.",
+ "reason": "Art 8(2) requires two deputy directors (\"iki kişi müdür yardımcısı olarak görevlendirilir\"). Art 10(1) makes the Board \"Müdür, müdür yardımcıları, … görevlendirilen üç üye olmak üzere toplam beş üyeden oluşur\", but 1 + 2 + 3 = 6, not five, before the Rector (\"doğal üyesidir\") is even counted. No reading of the listed categories reaches five, and the gap-filling rule in Art 14 cannot repair an express arithmetic contradiction.",
+ "official_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=8&MevzuatNo=38383&MevzuatTertip=5",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:023qzvh97",
+ "proof_ids": [
+  "pf-3de90114cddd",
+  "pf-e01517e0db08"
+ ]
+}

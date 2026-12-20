@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4a8f447aba36eb4975e0c5276176",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2008/sd-0456-market-square-castletown-temporary-suspension-of-parking-places-order-2008",
+ "act_title": "Market Square (Castletown) (Temporary Suspension of Parking places) order 2008",
+ "provision": "statutory-documents/2008/sd-0456-market-square-castletown-temporary-suspension-of-parking-places-order-2008#text",
+ "quoted_words": "order 2008 and shall come into operation at 7.00pm on Thursday 7 June 2008.",
+ "reason": "'Thursday 7 June 2008': 2008-06-07 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_c7b71d9ea04b66ed",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

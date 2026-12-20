@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0cd0246aaedc4dff484b6dff1dbd",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/law/2004/environmental-management-act_ffce",
+ "act_title": "Environmental Management Act",
+ "provision": "acts/law/2004/environmental-management-act_ffce#art:18.16g",
+ "quoted_words": "of krachtens de in de de artikelen 18.16a, eerste en tweede lid, eerste volzin en 18.16b, eerste lid en",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://cdn.climatepolicyradar.org/navigator/NLD/2004/environmental-management-act-2004_4348b4089ce3ffb587c00b7ae02ea890.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nq28d15",
+ "proof_ids": []
+}

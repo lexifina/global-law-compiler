@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b28112ccb5c2c83561a332617dc8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/12/arrete-2016-12-14-623675",
+ "act_title": "Arrêté du 14 décembre 2016 portant ouverture des concours d'admission au cycle de formation des élèves attachés d'administration hospitalière",
+ "provision": "2016/12/arrete-2016-12-14-623675#text",
+ "quoted_words": "La deuxième épreuve écrite d'admissibilité se déroulera le mercredi 8 juin 2017 de 13 heures à 17 heures (heure de Paris) ;",
+ "reason": "'mercredi 8 juin 2017': 2017-06-08 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfazzb9",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c90f6705aee4ec46",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

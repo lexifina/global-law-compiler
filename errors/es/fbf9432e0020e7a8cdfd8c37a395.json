@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fbf9432e0020e7a8cdfd8c37a395",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2012/BOE-A-2012-9112",
+ "act_title": "Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.",
+ "provision": "estatal/ley/2012/BOE-A-2012-9112#art:3",
+ "quoted_words": "entre partes que residan en distintos Estados miembros de la Unión Europea, el domicilio se determinará de conformidad con los artículos 59 y 60 del Reglamento (CE) n.º 44/2001 del Consejo, de 22 de diciembre de 2000, relativo a la competencia judicial, el reconocimiento y la ejecución de resolucio",
+ "reason": "cites Reglamento (CE) n.º 44/2001, which is repealed since 2015-01-09 (replaced by CELEX 32012R1215)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-9112",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hsc8n4f",
+ "proof_ids": []
+}

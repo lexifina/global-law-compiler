@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "979e703ca3faac994c888fe32f76",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/ordonnance/1958/ordonnance-58-1453",
+ "act_title": "Ordonnance n° 58-1453 du 31 décembre 1958 modifiant et complétant la loi n° 46-2389 du 28 octobre 1946 sur les dommages de guerre.",
+ "provision": "textes/ordonnance/1958/ordonnance-58-1453#art:4",
+ "quoted_words": "finances et des ministres intéressés, après avis d'une commission dont la composition est fixée par arrêté du ministre de l'équipement et du logement).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n4sxfa8",
+ "proof_ids": []
+}

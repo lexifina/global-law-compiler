@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:8fb5509917c6783a0308857a9baf",
+ "country": "cz",
+ "kind": "Wrong references",
+ "act": "sb/2026/23",
+ "act_title": "Nařízení vlády, kterým se mění nařízení vlády č. 73/2023 Sb., o stanovení pravidel podmíněnosti plateb zemědělcům, ve znění pozdějších předpisů",
+ "provision": "sb/2026/23#art:i",
+ "quoted_words": "(ES) 2023/915",
+ "reason": "2023/915: 16/16 European mentions use EU, consistent with 2023 numbering. Held title: Commission Regulation (EU) 2023/915 of 25 April 2023 on maximum levels for certa. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2026/23",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dzhpp34",
+ "proof_ids": []
+}

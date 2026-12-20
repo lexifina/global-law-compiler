@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0a5bf676653312a0a34ee9aa3ad4",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2017/35004",
+ "act_title": "Regeling technische eisen en gebruikersinformatie over de infrastructuur van alternatieve brandstoffen",
+ "provision": "ministeriele-regeling/2017/35004#art:1",
+ "quoted_words": "bijlage II: bijlage II bij richtlijn 2014/94/EU;",
+ "reason": "cites richtlijn 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "https://wetten.overheid.nl/BWBR0039677",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwak955",
+ "proof_ids": []
+}

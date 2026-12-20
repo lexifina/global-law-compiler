@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d7ba1d58a0ed5fd480966616c6d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/decreto/1998/349",
+ "act_title": "Regolamento recante norme concernenti le regole tecniche per l'omologazione degli apparati monocanali per il servizio fisso e mobile terrestre ad uso privato.",
+ "provision": "normativa/decreto/1998/349#art:2",
+ "quoted_words": "TS 300-086, che e' reperibile (per consultazione e per acquisto) presso il CEI - Comitato elettrotecnico italiano - Viale Monza, 259 - 20126 Milano e (per la sola consultazione presso il CONCIT-ISCTI - Comitato nazionale di coordinamento per l'informatica e le telecomunicazioni - Istituto superiore",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cjkta57",
+ "proof_ids": []
+}

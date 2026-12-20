@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "641d794ed0bf87e7ef917efe7af8",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/code/1980/23214-icrc126569",
+ "act_title": "Ley N° 23214, Código de Justicia Militar, 1980",
+ "provision": "acts/code/1980/23214-icrc126569#art:375",
+ "quoted_words": "el Tribunal o el Juez podrá dictar el auto apertorio de instrucción, previo dictamen del Auditor, el el",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://ihl-databases.icrc.org/system/files/national_practice/ni/ME_PE_LN_0995.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pwbfe06",
+ "proof_ids": []
+}

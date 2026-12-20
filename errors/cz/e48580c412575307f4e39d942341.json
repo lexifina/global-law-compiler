@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e48580c412575307f4e39d942341",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/mesto-sobotka/2023/1",
+ "act_title": "o místním poplatku ze psů",
+ "provision": "local/kralovehradecky/mesto-sobotka/2023/1#art:1",
+ "quoted_words": "(2) Správcem poplatku je Městský úřad Sobotka .",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPMUXND442BKZQU",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e8k9813",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_0554cdb0bc8b7a7b",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

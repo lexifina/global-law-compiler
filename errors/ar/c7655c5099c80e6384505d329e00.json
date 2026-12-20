@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7655c5099c80e6384505d329e00",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2012/2256-2012-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2256/2012 - RESUELVE: SANCIONAR A LA COOPERATIVA DE TABACALEROS DE JUJUY LIMITADA CON APERCIBIMIENTO POR HABER INCURRIDO EN LOS INCUMPLIMIENTOS DETALLADOS EN LAS ACTAS DE INSPECCION N° 01/2011 DE FECHA 27 DE ENERO DE 2011 N° 2 DE FECHA 26 DE MAYO DE 2011 Y SUS RESPECTIVOS INFORMES DE RESULTADOS",
+ "provision": "acts/resolucion/2012/2256-2012-t0-r9#pre",
+ "quoted_words": "importante repetir que los carteles fueron sustraídos y que para para tener una",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2256&Ano=2012&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cngm4d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eb4269a0757307dff14496345e206a77",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2019/F2019L00153",
+ "act_title": "National Recovery Plan for the Littoral Rainforest and Coastal Vine Thickets of Eastern Australia Ecological Community",
+ "provision": "acts/instrument/2019/F2019L00153#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2019L00153',asAtSpecification='Latest',type='Primary',format='Word',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035qbb93",
+ "proof_ids": []
+}

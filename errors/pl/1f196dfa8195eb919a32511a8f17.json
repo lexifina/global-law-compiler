@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1f196dfa8195eb919a32511a8f17",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/287",
+ "act_title": "Ustawa z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej",
+ "provision": "ustawa/2004/287#art:32",
+ "quoted_words": "any w zakładzie, w którym jest prowadzona produkcja wyłącznie gwarantowanych tradycyjnych specjalności wpisanych do rejestru, o którym mowa w art. 22 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1151/2012 z dnia 21 listopada 2012 r. w sprawie systemów jakości produktów rolnych i środków sp",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/287",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbf63c",
+ "proof_ids": []
+}

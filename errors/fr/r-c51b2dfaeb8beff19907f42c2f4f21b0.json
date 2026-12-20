@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c51b2dfaeb8beff19907f42c2f4f21b0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/26288_PLU_20211108",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sahune",
+ "provision": "acts/reglement/2021/26288_PLU_20211108#doc:2/art:15",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26288/73a085f00569187a95fad971121076dd/26288_reglement_20211108.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1hda3a",
+ "proof_ids": []
+}

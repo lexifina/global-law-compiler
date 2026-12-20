@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61c5626480576b6418d759d894db",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "predlog/11/2923-17",
+ "act_title": "Предлог закона о потврђивању Споразума између Републике Србије и Краљевине Белгије о полицијској сарадњи",
+ "provision": "predlog/11/2923-17#text",
+ "quoted_words": " стране одређују као надлежне органе:\n- у у Републици Србији: Дирекција полиције и друге организационе је",
+ "reason": "doubled \"у у\" before \"Републици Србији\"; official PDF has the double, single form absent",
+ "official_url": "https://www.parlament.gov.rs/upload/archive/files/cir/pdf/predlozi_zakona/2923-17.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "bill",
+ "language": "sr",
+ "provision_key": "p:020jq3bc5",
+ "proof_ids": []
+}

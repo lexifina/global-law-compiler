@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:0f714e75027aafe088a65efe22be",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/portaria/1988/435",
+ "act_title": "Portaria n.º 435/88",
+ "provision": "legislacao/portaria/1988/435#text",
+ "quoted_words": "Decreto-Lei n.º 75-Q/77, de 28 de Dezembro",
+ "reason": "1977-12-28; 649/656 act-date pairs for this number give 1977-02-28. Held start field also gives 1977-02-28. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/435-1988-373384",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

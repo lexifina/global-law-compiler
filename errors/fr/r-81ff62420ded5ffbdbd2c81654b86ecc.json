@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:81ff62420ded5ffbdbd2c81654b86ecc",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/81046_PLU_20241107",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cadalen",
+ "provision": "acts/reglement/2024/81046_PLU_20241107#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_81046/0b6ffe3edfc6a91f20bf73c0a1257537/81046_reglement_20241107.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvwh972",
+ "proof_ids": []
+}

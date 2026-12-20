@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "176f87ba8d567e0eaec6480a1880",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:2",
+ "quoted_words": "(h) credit institutions which provide investment business services or investment advice and which, in so doing, do not exceed the terms of authorisations under Directive No. 77/780/EEC of 12 December 1977(4)(4) OJ. No. L.322 17/12/77.",
+ "reason": "cites Directive No. 77/780/EEC, which is repealed since 2000-06-14 (replaced by CELEX 32000L0012)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcjz0e",
+ "proof_ids": []
+}

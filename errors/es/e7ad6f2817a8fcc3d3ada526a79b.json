@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7ad6f2817a8fcc3d3ada526a79b",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2021/BOE-A-2021-15860",
+ "act_title": "Orden HFP/1030/2021, de 29 de septiembre, por la que se configura el sistema de gestión del Plan de Recuperación, Transformación y Resiliencia.",
+ "provision": "estatal/orden/2021/BOE-A-2021-15860#art:7",
+ "quoted_words": "3. Respecto a la doble financiación, el Reglamento (UE, Euratom) 2018/1046, del Parlamento Europeo y del Consejo, de 18 de julio de 2018, sobre las normas financieras aplicables al Presupuesto General de la Unión (Reglamento Financiero), establece expresamente en su artículo 188 la prohibición de la",
+ "reason": "cites Reglamento (UE, Euratom) 2018/1046, which is repealed since 2024-09-29 (replaced by CELEX 32024R2509)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-15860",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvdhc14",
+ "proof_ids": []
+}

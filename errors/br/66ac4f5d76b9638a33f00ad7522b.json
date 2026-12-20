@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "66ac4f5d76b9638a33f00ad7522b",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/020",
+ "act_title": "DECRETO Nº 020 - TORNA OBRIGATÓRIO O USO DE MÁSCARAS",
+ "provision": "acts/decreto/2020/020#art:2",
+ "quoted_words": "I - aos cidadãos: multa equivalente a 28 (vinte) UFRM’s;",
+ "reason": "'28 (vinte)': the words say 20, the figures 28",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c307e887-3354-49ba-b001-adb2fdd3cc21/resource/7b13d442-37ce-4c51-ad66-26acf3db6765/download/cigadados_publicacoes_2020_04_13.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007kwzy9e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "19438ec738c1e2942b5d8ae23d85",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2013/arrete-2013-09-11-976249",
+ "act_title": "Arrêté du 11 septembre 2013 relatif aux mesures de sûreté de l'aviation civile",
+ "provision": "textes/arrete/2013/arrete-2013-09-11-976249#art:1-1",
+ "quoted_words": "précise les modalités d'organisation et de réalisation des examens de certification des agents relevant des points 11.2.3.1 à 11.2.3.5 de l'annexe du règlement (UE) n° 185/2010 susvisé, des agents qui les supervisent directement ainsi que des instructeurs chargés de dispenser leur formation ainsi qu",
+ "reason": "cites règlement (UE) n° 185/2010, which is repealed since 2015-11-14 (replaced by CELEX 32015R1998)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvns3b5",
+ "proof_ids": []
+}

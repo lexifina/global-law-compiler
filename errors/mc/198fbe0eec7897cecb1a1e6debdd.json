@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "198fbe0eec7897cecb1a1e6debdd",
+ "country": "mc",
+ "kind": "Dead references",
+ "act": "ordonnances-souveraines/2003/16.043-portant-application-de-reglements-communautaires",
+ "act_title": "Ordonnance Souveraine n° 16.043 du 5 novembre 2003 portant application de règlements communautaires",
+ "provision": "ordonnances-souveraines/2003/16.043-portant-application-de-reglements-communautaires#art:1",
+ "quoted_words": "Règlement (CE) n° 2309/93 du Conseil du 22 juillet 1993 établissant des procédures communautaires pour l'autorisation et la surveillance des médicaments à usage humain et à usage vétérinaire et instituant une agence européenne pour l'évaluation des médicaments (JO L 214/08/1993, p. 1), modifié par :",
+ "reason": "cites Règlement (CE) n° 2309/93, which is repealed since 2005-11-19 (replaced by CELEX 32004R0726)",
+ "official_url": "https://legimonaco.mc/tnc/ordonnance/2003/11-05-16.043@2003.11.15/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01jfde62e",
+ "proof_ids": []
+}

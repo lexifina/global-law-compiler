@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6db972d9592e4d4b3a95315d1c4c",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1998/BOE-A-1998-2743",
+ "act_title": "Real Decreto 71/1998, de 23 de enero, por el que se regula el ejercicio de la pesca de túnidos y especies afines en el Mediterráneo.",
+ "provision": "estatal/real-decreto/1998/BOE-A-1998-2743#art:9",
+ "quoted_words": "Sin perjuicio de lo contenido en el Reglamento (CE) 1626/94, del Consejo, por el que se establecen medidas técnicas de conservación en el Mediterráneo, en materia de vedas, el Ministerio de Agricultura, Pesca y Alimentación podrá establecer, para cada año o para períodos de tiempo superiores, vedas",
+ "reason": "cites Reglamento (CE) 1626/94, which is repealed since 2007-01-28 (replaced by CELEX 32006R1967)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2743",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hph4f35",
+ "proof_ids": []
+}

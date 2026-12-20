@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cbe1f1081856516661edf73874aa",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/premier-ministre/1985/1985021271",
+ "act_title": "22 JANVIER 1985. - Loi de redressement contenant des dispositions sociales.",
+ "provision": "loi/premier-ministre/1985/1985021271#art:146",
+ "quoted_words": "Sont considérées comme personnes à charge les personnes ne bénéficiant pas de revenus personnels d'au moins 160 000 francs par an. Ce montant est lié à l'évolution de l'indice des prix à la consommation du Royaume.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2026-09-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1985021271&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004d1ka28",
+ "proof_ids": []
+}

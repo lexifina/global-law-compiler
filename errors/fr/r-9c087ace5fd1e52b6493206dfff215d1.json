@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9c087ace5fd1e52b6493206dfff215d1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/33146_PLU_20180711",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cussac-Fort-Médoc",
+ "provision": "acts/reglement/2018/33146_PLU_20180711#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33146/17680788adfafe71a67235b29b0620e4/33146_reglement_20180711.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx6cvf9",
+ "proof_ids": []
+}

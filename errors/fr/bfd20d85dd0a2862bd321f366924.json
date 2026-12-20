@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bfd20d85dd0a2862bd321f366924",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r641-12",
+ "quoted_words": "3° Le projet de cahier des charges et, le cas échéant, de document unique prévu par le règlement (CE) n° 110/2008 du Parlement européen et du Conseil du 15 janvier 2008, le règlement (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novembre 2012, le règlement (UE) n° 1308/2013 du Parlemen",
+ "reason": "cites règlement (CE) n° 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h6h48",
+ "proof_ids": []
+}

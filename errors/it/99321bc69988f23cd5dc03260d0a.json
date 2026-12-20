@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "99321bc69988f23cd5dc03260d0a",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/provvedimento/2026/10304940",
+ "act_title": "Parere sullo schema di decreto del Ministero del lavoro e delle politiche...",
+ "provision": "acts/provvedimento/2026/10304940#text",
+ "quoted_words": "VISTA la richiesta di parere del Ministero del Lavoro e delle Politiche Sociali del 24 luglio 2026 (prot. n. 12396), come successivamente integrata con note del del 4 settembre (prot. n. 14356) e del 11 settembre 2026 (prot. n. 14661)",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10304940",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cqyzndc",
+ "proof_ids": []
+}

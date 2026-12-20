@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c071b7a045f6f93748066905f330",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/053160000000/ortsrecht",
+ "act_title": "",
+ "provision": "kommunen/053160000000/ortsrecht#fernwaermesatzung:5-61-1",
+ "quoted_words": "einen immissionsfreien Betrieb im Sinne des Gesetzes zum Schutz vor Luftverunreinigungen, Geräuschen und Erschütterungen Bundesimmissionsschutzgesetz) in der jeweils geltenden Fassung gewährleisten (wie z.B. die mit Elektrizität, Flüssig-, Kokerei- und Erdgas betriebenen Heizeinrichtungen).\n§3\nDer",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f7rkwe7",
+ "proof_ids": []
+}

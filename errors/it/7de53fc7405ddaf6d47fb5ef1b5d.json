@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7de53fc7405ddaf6d47fb5ef1b5d",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/1991/412",
+ "act_title": "Disposizioni in materia di finanza pubblica.",
+ "provision": "normativa/legge/1991/412#art:5",
+ "quoted_words": "posti resisi vacanti per cessazioni dal servizio, previsto dall'articolo 1, comma 1, della legge 29 dicembre 1988, n. 554, e quello del 50 per cento previsto previsto dall'articolo 1, comma 3, della stessa legge, sono ridotti, rispettivamente, al 10 ed al 25 per cento.\n\n2.\n\nI riferimenti temporali",
+ "reason": "'previsto previsto': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01cb2v1af",
+ "proof_ids": []
+}

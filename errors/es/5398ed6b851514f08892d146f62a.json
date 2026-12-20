@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5398ed6b851514f08892d146f62a",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-foral-2001-017",
+ "act_title": "Ley Foral 17/2001, de 12 de julio, reguladora del comercio en Navarra.",
+ "provision": "ley-foral-2001-017#art:71",
+ "quoted_words": "a) Las infracciones leves se sancionarán con apercibimiento o multa de hasta 500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2016-04-22",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-15779",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hesa1e3",
+ "proof_ids": []
+}

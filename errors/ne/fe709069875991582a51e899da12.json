@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe709069875991582a51e899da12",
+ "country": "ne",
+ "kind": "Punctuation",
+ "act": "codes/code-penal",
+ "act_title": "Code pénal (ordonnance n° 2026-09 du 16 février 2026 portant institution du Code pénal)",
+ "provision": "codes/code-penal#art:578",
+ "quoted_words": "es hydrocarbures, du gaz naturel liquéfié, ou d'autres substances nocives ou potentiellement dangereuses, qui ne sont pas visées au point a) ci-dessus), en quantités ou concentrations qui provoquent ou risquent de provoquer des dommages corporels ou matériels graves ;\nc) utilise un navire de manière",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://database.ilga.org/api/downloader/download/1/NE%20-%20LEG%20-%20Penal%20Code%20(2026",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01n1hfz51",
+ "proof_ids": []
+}

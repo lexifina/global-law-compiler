@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "279c15591eb0796b267f7cf7f2c6",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decreto-ley/2001/212-2001",
+ "act_title": "Decreto Ley N° 212/2001 - Creación del Instituto Correntino del Agua y del Ambiente ICAA.",
+ "provision": "acts/decreto-ley/2001/212-2001#art:9",
+ "quoted_words": "8. administrar la normativa necesaria para para la organización de",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://digestocorrientes.gob.ar/archivo/leyes-actualizadas/Ley212-2001.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:0022n4q93",
+ "proof_ids": []
+}

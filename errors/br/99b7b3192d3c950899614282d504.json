@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "99b7b3192d3c950899614282d504",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/13.453",
+ "act_title": "DECRETO Nº 13.453/16",
+ "provision": "acts/decreto/2016/13.453#art:1",
+ "quoted_words": "Fica aprovado o desmembramento de 18 (dezoito) áreas distintas, sendo o lote nº 01 com 3.846,44 m2 (três mil oitocentos e quarenta e seis metros metros e quarenta e quatro decímetros quadrados), o lote nº 02 com 763,45 m2 (setecentos e sessenta e três metros e quarenta e cinco decímetros quadrados),",
+ "reason": "'metros metros': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a9b4fd40-ded1-482f-be0c-3f34d551d60b/resource/62f68652-3637-487e-908d-8f9e7c32ad13/download/cigadados_publicacoes_2016_11_01.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009kc7h8a",
+ "proof_ids": []
+}

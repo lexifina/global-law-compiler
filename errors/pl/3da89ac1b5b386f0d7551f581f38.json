@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3da89ac1b5b386f0d7551f581f38",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2003/2221",
+ "act_title": "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw oraz rynku chmielu",
+ "provision": "ustawa/2003/2221#art:2",
+ "quoted_words": "2. Oprócz przypadków, o których mowa w art. 114 i art. 115 rozporządzenia wykonawczego Komisji (UE) nr 543/2011 z dnia 7 czerwca 2011 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1234/2007 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i w",
+ "reason": "cites rozporządzenia wykonawczego Komisji (UE) nr 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2003/2221",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkarze6",
+ "proof_ids": []
+}

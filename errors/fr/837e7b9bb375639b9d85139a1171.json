@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "837e7b9bb375639b9d85139a1171",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/05/arrete-2024-05-03-503585",
+ "act_title": "Arrêté du 3 mai 2024 autorisant au titre de l'année 2024 l'ouverture d'un concours réservé sur titres pour l'accès au corps des infirmiers de l'Etat de classe normale",
+ "provision": "2024/05/arrete-2024-05-03-503585#text",
+ "quoted_words": "Les dossiers d'inscription par voie postale devront obligatoirement être transmis en pli suivi ou en recommandé avec accusé de réception à l'adresse susmentionnée, au plus tard le vendredi 17 juin 2024, terme de rigueur, le cachet de la poste faisant foi.",
+ "reason": "'vendredi 17 juin 2024': 2024-06-17 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzh4z84",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_bb3810dd5544d579",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

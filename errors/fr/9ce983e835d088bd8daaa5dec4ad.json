@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ce983e835d088bd8daaa5dec4ad",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-01-22-115623",
+ "act_title": "Arrêté du 22 janvier 2007 relatif à l'autorisation d'exploitation des services aériens réguliers entre la France et les pays situés hors de l'Union européenne par des transporteurs aériens communautaires établis en France",
+ "provision": "textes/arrete/2007/arrete-2007-01-22-115623#art:1",
+ "quoted_words": "- « transporteur aérien communautaire » : tout transporteur aérien titulaire d'une licence en application du règlement (CEE) n° 2407/92 susvisé et délivrée par la France ou un autre Etat membre de la Communauté européenne ;",
+ "reason": "cites règlement (CEE) n° 2407/92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mark00f",
+ "proof_ids": []
+}

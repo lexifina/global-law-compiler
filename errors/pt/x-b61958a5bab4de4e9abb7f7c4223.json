@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b61958a5bab4de4e9abb7f7c4223",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/portaria/2016/58",
+ "act_title": "Portaria n.º 58/2016",
+ "provision": "legislacao/portaria/2016/58#art:4",
+ "quoted_words": "(CE) n.º 1151/2012",
+ "reason": "1151/2012: 104/104 European mentions use EU, consistent with 2012 numbering. Held title: REGULATION (EU) No 1151/2012 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/58-2016-73973892",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zffza4e",
+ "proof_ids": []
+}

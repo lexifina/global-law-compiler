@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ab67d38aaf50427beeb6d6a43e36",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2008/arrete-2008-04-21-732019",
+ "act_title": "Arrêté du 21 avril 2008 fixant la liste des pièces d'identité exigées des candidats et des électeurs aux élections prud'homales",
+ "provision": "textes/arrete/2008/arrete-2008-04-21-732019#art:1",
+ "quoted_words": "7° Titre de pensions (carnet à coupons ou brevet d'inscription avec photographie justifiant de l'identité du titulaire ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8bvkb3",
+ "proof_ids": []
+}

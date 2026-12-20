@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef5ca3270a6dd95038b4d179e26e",
+ "country": "mr",
+ "kind": "Punctuation",
+ "act": "codes/code-de-procedure-civile-commerciale-et-administrative",
+ "act_title": "Code de procédure civile, commerciale et administrative",
+ "provision": "codes/code-de-procedure-civile-commerciale-et-administrative#art:181",
+ "quoted_words": "N'est pas considérée comme nouvelle la demande procédant directement de la (demande originaire,et tendant aux même fins. Bien que se fondant sur des causes ou des motifs différents.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://web.archive.org/web/20200414192846/http://www.droit-afrique.com/upload/doc/mauritanie/Mauritanie-Code-1999-procedure-civile.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01kbtbv51",
+ "proof_ids": []
+}

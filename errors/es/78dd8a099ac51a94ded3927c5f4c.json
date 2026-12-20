@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78dd8a099ac51a94ded3927c5f4c",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1998-011",
+ "act_title": "Ley 11/1998, de 9 de julio, de Protección de los Consumidores de la Comunidad de Madrid.",
+ "provision": "ley-1998-011#art:56",
+ "quoted_words": "a) El Director general de la Comunidad de Madrid que tenga atribuida la competencia de protección y defensa del consumidor, para la imposición de sanciones de hasta 2.500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2024-12-27",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-20651",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00he0bx68",
+ "proof_ids": []
+}

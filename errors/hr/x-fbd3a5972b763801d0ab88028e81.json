@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:fbd3a5972b763801d0ab88028e81",
+ "country": "hr",
+ "kind": "Wrong references",
+ "act": "zakon/2013/725",
+ "act_title": "Zakon o prehrambenim aditivima, aromama i prehrambenim enzimima",
+ "provision": "zakon/2013/725#art:4",
+ "quoted_words": "(EU) br. 1334/2008",
+ "reason": "1334/2008: 59/59 European mentions use EC, consistent with 2008 numbering. Held title: REGULATION (EC) No 1334/2008 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2013_04_39_725.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rzrvs04",
+ "proof_ids": []
+}

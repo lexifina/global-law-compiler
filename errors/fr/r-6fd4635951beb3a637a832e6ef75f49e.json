@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6fd4635951beb3a637a832e6ef75f49e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/37208_PLU_20260408",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Avertin",
+ "provision": "acts/reglement/2026/37208_PLU_20260408#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37208/73b07f1a17fc4bdf0fb3a316e65e42c4/37208_reglement_20240325.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1kk32a",
+ "proof_ids": []
+}

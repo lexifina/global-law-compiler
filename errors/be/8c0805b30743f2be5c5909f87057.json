@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c0805b30743f2be5c5909f87057",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1932/1932080450",
+ "act_title": "4 AOUT 1932. - Loi électorale communale. (Egalement désignée comme code électoral communal bruxellois.)",
+ "provision": "loi/justel/1932/1932080450#art:74~2",
+ "quoted_words": "§ 3. Toute personne ayant introduit une réclamation qui s'avère non fondée et pour laquelle l'intention de nuire est établie sera punie d'une amende de 50 à 500 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2020-01-31",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1932080450&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bct6eb",
+ "proof_ids": []
+}

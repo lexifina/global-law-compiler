@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8b9aa53a04ddb4808c64874c2b31",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1962/137-sale-goods",
+ "act_title": "Sale of Goods Act, 1962 (Act 137)",
+ "provision": "acts/1962/137-sale-goods#sec:73",
+ "quoted_words": "od of one month, the defaulter shall be guilty of an offence under this section and shall be liable on conviction thereof to a fine not exceeding ten pounds.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1962-07-11",
+ "official_url": "https://repository.parliament.gh/handle/123456789/2070",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qv3gtf0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "522459ac7649e8e27f5d976aeabf",
+ "country": "bo",
+ "kind": "Repeated word",
+ "act": "leyes/1846/sn-1113-13-de-noviembre-de-1846",
+ "act_title": "Ley de 13 de noviembre de 1846",
+ "provision": "leyes/1846/sn-1113-13-de-noviembre-de-1846#art:26",
+ "quoted_words": "Artículo 26°.- Los Prefectos formarán formarán un resumen de estos cuadros en un estado general, cuyo modelo de estos remitido por el ministerio de Instrucción Publica, y después que haya sido aprobado por el Gobierno, será la regla del bienio, tanto para la contribución local recaudable, como para",
+ "reason": "'formarán formarán': the word is printed twice",
+ "official_url": "https://www.lexivox.org/norms/BO-L-18461113-1.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:005yp7xe3",
+ "proof_ids": []
+}

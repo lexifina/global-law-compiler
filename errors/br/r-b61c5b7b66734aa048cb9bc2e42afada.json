@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b61c5b7b66734aa048cb9bc2e42afada",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/3.123",
+ "act_title": "DECRETO Nº 3.123/2023",
+ "provision": "acts/decreto/2023/3.123#pre",
+ "quoted_words": "do do",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/da86f458-094d-43dc-a58d-c821792fb4c9/resource/695ff650-af01-4d1a-b829-54d5a9df59f1/download/cigadados_publicacoes_2023_05_15.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006gq6sf6",
+ "proof_ids": []
+}

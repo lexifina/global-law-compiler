@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae3230c69b7b597ad07a99927c9f",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/regeling/undated/regeling-2026-CVDR393883",
+ "act_title": "Gemeenschappelijke regeling DCMR Milieudienst Rijnmond 2015",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR393883#art:37",
+ "quoted_words": "De hoeveelheid toe te wijzen indirect personeel en de overige rechten en verplichtingen worden bepaald op basis van de de begroting over het jaar voorafgaand aan het jaar van uittreding.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR393883/2",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01npxmk98",
+ "proof_ids": []
+}

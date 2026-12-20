@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a7a5507d61dccdb5cb2426fbc238",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "codigo-penal",
+ "act_title": "Código Penal",
+ "provision": "codigo-penal#art:315",
+ "quoted_words": "ausado la muerte o grave daño para la salud de alguna persona. En los demás, los correspondientes procesos criminales quedarán sometidos a las normas de de las causas que se siguen de oficio.\nNo será aplicable al Ministerio Público ni a los funcionarios del Servicio Nacional de Salud respecto de est",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bm5hd56",
+ "proof_ids": []
+}

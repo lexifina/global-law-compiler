@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2b6d6b98985cefd75c5e3ac0641",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2012/7",
+ "act_title": "Regolamento attuativo della legge regionale 29 marzo 2006, n. 9 (Promozione e valorizzazione dell'agricoltura integrata in Campania) - con allegato.",
+ "provision": "acts/regolamento/2012/7#art:13",
+ "quoted_words": "1) irregolarita' che determinano un'interruzione nel sistema di tracciabilita' del prodotto, mancato rispetto delle modalita' d'uso di cui all'articolo 4 del presente regolamento, mancata o inadeguata registrazione delle informazioni necessarie al controllo del metodo di produzione integrata);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2012/09/01/012R0489/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqhfh1b",
+ "proof_ids": []
+}

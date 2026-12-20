@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "306a057156afd0eb2faa1595461d",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2005/07/13/n2",
+ "act_title": "",
+ "provision": "loi/2005/07/13/n2#art:2/objet-et-champ:d/'-application",
+ "quoted_words": "- b) institutions qui relèvent de la directive 73/239/CEE, de la directive 85/611/CEE, de la directive 93/22/CEE, de la directive 2000/12/CE et de la directive 2002/83/CE;",
+ "reason": "cites directive 73/239/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1wdnd5",
+ "proof_ids": []
+}

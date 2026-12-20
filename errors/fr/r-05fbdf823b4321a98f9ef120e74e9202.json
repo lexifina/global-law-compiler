@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:05fbdf823b4321a98f9ef120e74e9202",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/51523_PLU_20240627",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sarcy",
+ "provision": "acts/reglement/2024/51523_PLU_20240627#ann:iii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_51523/3e77ff0f216b14a76ff2b81872fa0275/51523_reglement_20240627.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2j5ffa",
+ "proof_ids": []
+}

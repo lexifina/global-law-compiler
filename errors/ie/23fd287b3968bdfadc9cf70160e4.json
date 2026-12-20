@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23fd287b3968bdfadc9cf70160e4",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2006/8-sea-fisheries-and-maritime-jurisdiction-act-2006",
+ "act_title": "Sea-Fisheries and Maritime Jurisdiction Act 2006",
+ "provision": "acts/2006/8-sea-fisheries-and-maritime-jurisdiction-act-2006#sec:37",
+ "quoted_words": "(f) any data received by a Fisheries Monitoring Centre (within the meaning of Commission Regulation (EC) No. 2244/2003 of 18 December 2003 laying down detailed provisions regarding satellite-based vessel monitoring systems) monitoring the fishing activities of the boat from which it so appears that",
+ "reason": "cites Regulation (EC) No. 2244/2003, which is repealed since 2011-05-06 (replaced by CELEX 32011R0404)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2006/act/8/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vv9zz5d",
+ "proof_ids": []
+}

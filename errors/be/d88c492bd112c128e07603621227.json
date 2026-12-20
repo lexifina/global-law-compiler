@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d88c492bd112c128e07603621227",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "code/electoral",
+ "act_title": "Code électoral (12 avril 1894)",
+ "provision": "code/electoral#art:193",
+ "quoted_words": "menaces, auront retardé ou empêché les opérations électorales, seront punis d'un emprisonnement de quinze jours à un an et d'une amende de 100 à 1 000 francs.\nSi le scrutin a été violé, le maximum de ces peines sera prononcé et elles pourront être portées au double.\nSi les coupables étaient porteurs",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2024-05-05",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1894/04/12/1894041255/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040gnc78",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d8677ecfcc3adb6c8305c6887f8",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/stredocesky/obec-predboj/2024/2",
+ "act_title": "Požární řád obce Předboj",
+ "provision": "local/stredocesky/obec-predboj/2024/2#art:9",
+ "quoted_words": "Seznam sil a prostředků jednotek požární ochrany podle výpisu z požárního poplachového plánu Středočeského kraje kraje je uveden v příloze č. 1 vyhlášky.",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPCY2V2BI52WU3K",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e59ge60",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a1096c831c457a0d91677df9e01592ee",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1981/1981-12-21-14",
+ "act_title": "臨時的に任用された職員の分限に関する条例",
+ "provision": "acts/ordinance/1981/1981-12-21-14#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://huggingface.co/datasets/endomorphosis/ipfs_japan_municipal_laws/tree/f2d0d8c23194313bcf6cc68560e48d4cd81ebea5",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dz9f380",
+ "proof_ids": []
+}

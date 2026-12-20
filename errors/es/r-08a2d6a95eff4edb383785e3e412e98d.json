@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:08a2d6a95eff4edb383785e3e412e98d",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2026/23234",
+ "act_title": "REGLAMENTO DE ORGANIZACIÓN Y SERVICIOS DE LA POLICÍA LOCAL DE TARIFA",
+ "provision": "acts/reglamento/2026/23234#art:44~2",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/02_febrero/BOP039_27-02-26.pdf#page=17",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h39f447",
+ "proof_ids": []
+}

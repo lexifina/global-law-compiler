@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4573cb2d9b8868bdacb042c31bba",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2008/sv155-15834",
+ "act_title": "Правилник за условите по однос на просторот, опремата, кадарот и потребната документација за запишување во регистарот на специјализирани продавници на медицински помагала",
+ "provision": "pravilnik/2008/sv155-15834#art:10",
+ "quoted_words": "5. оказ за стручен кадар (М1/М2 образец, договор за работа, уверение за завршено средно или високо високо образование, доказ за положен стручен испит и копија од лична карта);",
+ "reason": "'високо високо': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=15834",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k053aee",
+ "proof_ids": []
+}

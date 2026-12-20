@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd315907ff6c39e0f4d2f2889e11",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/french-community/1995/1995029347",
+ "act_title": "17 JANVIER 1995. - Arrêté du Gouvernement de la Communauté française modifiant l'arrêté de l'Exécutif de la Communauté française du 25 octobre 1983 portant fixation du cadre du personnel de la Radio-Télévision belge de la Communauté française (RTBF).",
+ "provision": "arrete/french-community/1995/1995029347#art:1",
+ "quoted_words": "laboratoire);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1995029347&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004ewv556",
+ "proof_ids": []
+}

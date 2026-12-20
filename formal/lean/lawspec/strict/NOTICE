@@ -1,0 +1,19 @@
+Internal research only, 17 December 2026. No distribution.
+This profile inherits ../LICENSE and ../NOTICE (including the Apache 2.0
+modified audit and private code attributions) and ../bound/NOTICE (including
+UK, EU, US and proof-audit materials). StrictAudit.lean is new, calls
+that audit, and contains no further passages from the reference project.
+The generated Source*.lean, input, output, ledgers and challenges use short
+selections. Existing 233: see ../bound/data.jsonl and ../bound/NOTICE.
+Contains public sector information licensed under the Open Government Licence
+v3.0. Incubator for AI, UK Cabinet Office, Lex experimental export 2026-12-13,
+derived from legislation.gov.uk, The National Archives. See ../bound/UK-LICENSE.
+© European Union, https://eur-lex.europa.eu, 1998-2026. Publications Office,
+Cellar, retrieved 2 November 2026. See ../bound/EU-LICENSE for conditions
+including authenticity and non-liability notices. Code of Federal Regulations,
+United States: Office of the Federal Register and Government Publishing Office;
+see ../bound/CFR-LICENSE. Additional 648: held US CFR Markdown, titles 40 and
+47, not page images. File locations, hashes, offsets, context and exact tokens
+in supplement.jsonl, joined with the previous set in usage.jsonl. See origin.py
+for selection. No claim of official transcription, accuracy, legal effect or
+endorsement. Edited inputs are artificial.

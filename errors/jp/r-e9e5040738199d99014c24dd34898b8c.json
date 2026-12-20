@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e9e5040738199d99014c24dd34898b8c",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1960/law-1960-c2607-332046-83775150",
+ "act_title": "玉野市緊急援護資金貸付条例",
+ "provision": "acts/ordinance/1960/law-1960-c2607-332046-83775150#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-332046-83775150&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dwka063",
+ "proof_ids": []
+}

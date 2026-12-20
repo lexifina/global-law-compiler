@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8e8820f562f94022e93a5e086fbd",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-commerce",
+ "act_title": "Code de commerce",
+ "provision": "codes/code-de-commerce#art:r441-1",
+ "quoted_words": "Référence des produits de l'annexe II du règlement (CE)",
+ "reason": "cites règlement (CE)\n\nn° 1749/1999, which is repealed since 2020-08-23",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwvms6c",
+ "proof_ids": []
+}

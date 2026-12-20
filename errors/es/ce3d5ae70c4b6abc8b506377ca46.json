@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce3d5ae70c4b6abc8b506377ca46",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2002/BOE-A-2002-18533",
+ "act_title": "Real Decreto 970/2002, de 24 de septiembre, por el que se regula el reconocimiento de las agrupaciones de productores de patatas de consumo, no destinadas a la industria feculera, y se establecen diversas medidas de apoyo a las mismas.",
+ "provision": "estatal/real-decreto/2002/BOE-A-2002-18533#art:1-6",
+ "quoted_words": "ayudas públicas concedidas con arreglo al presente Real Decreto serán incompatibles con la percepción de ayudas comunitarias obtenidas en virtud del Reglamento (CE) 1257/1999, del Consejo, de 17 de mayo, sobre la ayuda al desarrollo rural a cargo del Fondo Europeo de Orientación y de Garantía Agríc",
+ "reason": "cites Reglamento (CE) 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18533",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq1nj59",
+ "proof_ids": []
+}

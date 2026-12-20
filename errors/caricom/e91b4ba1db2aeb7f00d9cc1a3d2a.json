@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e91b4ba1db2aeb7f00d9cc1a3d2a",
+ "country": "caricom",
+ "kind": "Numbers and dates",
+ "act": "ccj-2020-10-aj",
+ "act_title": "",
+ "provision": "ccj-2020-10-aj#text",
+ "quoted_words": "Georgetown, Monday 29th May, 2020",
+ "reason": "'Monday 29th May, 2020': 2020-05-29 is not a Monday",
+ "official_url": "http://www.ccj.org/wp-content/uploads/2021/02/2020-CCJ-10-AJ.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:029mf1pd7",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_f9942e3d447961cd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

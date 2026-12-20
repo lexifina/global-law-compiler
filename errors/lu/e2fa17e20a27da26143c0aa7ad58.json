@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e2fa17e20a27da26143c0aa7ad58",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1994/1994-02-04-n1",
+ "act_title": "Règlement ministériel du 4 février 1994 portant exécution de l'article 3 du règlement grand-ducal du 15 mars 1993 concernant les modalités de délivrance des licences et des copies de licences communautaires pour le transport de marchandises par route.",
+ "provision": "acts/rmin/1994/1994-02-04-n1#art:3",
+ "quoted_words": "La demande doit obligatoirement mentionner les numéros d'immatriculation des véhicules à moteur dont le demandeur a la disposition en conformité avec le paragraphe 2 de l'article 5 du règlement (CEE) no 881/92.",
+ "reason": "cites règlement (CEE) no 881/92, which is repealed since 2011-12-03 (replaced by CELEX 32009R1072)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1994/02/04/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzeew04",
+ "proof_ids": []
+}

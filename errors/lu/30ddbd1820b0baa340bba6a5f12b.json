@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "30ddbd1820b0baa340bba6a5f12b",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2015/12/18/n7",
+ "act_title": "",
+ "provision": "loi/2015/12/18/n7#art:172",
+ "quoted_words": "- 5. Les dépôts effectués par des entreprises d’investissement au sens de l’article 4, paragraphe 1er, point 1., de la directive 2004/39/UE ;",
+ "reason": "cites directive 2004/39/UE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j12vy54",
+ "proof_ids": []
+}

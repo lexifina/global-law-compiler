@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d107f96d3eccfb2b62a928bad8b",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/1999/notifg-1999",
+ "act_title": "",
+ "provision": "bundesgesetze/1999/notifg-1999#par:6",
+ "quoted_words": "§ 6. In den Text einer technischen Vorschrift im Anwendungsbereich dieses Bundesgesetzes ist ein Hinweis auf die Einhaltung des Notifikationsverfahrens der Richtlinie 98/34/EG aufzunehmen.",
+ "reason": "cites Richtlinie 98/34/EG, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002h61j0f",
+ "proof_ids": []
+}

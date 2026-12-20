@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "33a820d8feb9f992ad0a8115d379",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2014/sv060-31765",
+ "act_title": "Правилник за формата и содржината на годишната сметка за осигурителни и реосигурителни друштва",
+ "provision": "pravilnik/2014/sv060-31765#art:5",
+ "quoted_words": "Со денот на влегување во сила на овој правилник престанува да важи Правилникот за формата и содржината на на годишната сметка за осигурителни и реосигурителни друштва („Службен весник на Република Македонија“ бр. 4/12).",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=31765",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k1vm967",
+ "proof_ids": []
+}

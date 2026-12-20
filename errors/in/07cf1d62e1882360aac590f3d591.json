@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "07cf1d62e1882360aac590f3d591",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2018/08/21",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2018/08/21#jharkhand:791",
+ "quoted_words": "Jharkhand Gazette (Extraordinary), Thursday, 17th August, 2018",
+ "reason": "'Thursday, 17th August, 2018': 2018-08-17 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0158ff5a7",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_60aef212ef8537d0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "954a8af65183e48cd77acb189930",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/1991/930-a",
+ "act_title": "Portaria n.º 930-A/91",
+ "provision": "legislacao/portaria/1991/930-a#text",
+ "quoted_words": "portaria, todos os movimentos e manobras descritos no Regulamento do Serviço de Pilotagem dos Portos e Barras, aprovado pelo Decreto-Lei n.º 166/89, de de 19 de Maio, poderão ser livremente realizados por comandantes da marinha mercante de experiência reconhecida, sejam ou não titulares de licença",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/930-a-1991-272845",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "",
+ "proof_ids": []
+}

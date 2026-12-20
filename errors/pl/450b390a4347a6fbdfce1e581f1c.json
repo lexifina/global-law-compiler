@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "450b390a4347a6fbdfce1e581f1c",
+ "country": "pl",
+ "kind": "Repeated word",
+ "act": "acts/uchwala/2020/pl-sk-2020-0-2274",
+ "act_title": "Uchwała nr XIX/135/2020 Rady Gminy w Nagłowicach z dnia 10 czerwca 2020 r. w sprawie wyboru metody ustalenia opłaty za gospodarowanie odpadami komunalnymi oraz ustalenia stawki takiej opłaty oraz zwolnienia w części z opłaty za gospodarowanie odpadami komunalnymi dla właścicieli nieruchomości zabudowanych budynkami mieszkalnymi jednorodzinnymi kompostujących bioodpady stanowiące odpady komunalne w kompostowniku przydomowym",
+ "provision": "acts/uchwala/2020/pl-sk-2020-0-2274#par:3",
+ "quoted_words": "stanowiące odpady komunalne w kompostowniku przydomowym w wysokości 1,00 zł od od każdej osoby",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://edziennik.kielce.uw.gov.pl/GetActPdf.ashx?year=2020&book=0&position=2274",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01te3r777",
+ "proof_ids": []
+}

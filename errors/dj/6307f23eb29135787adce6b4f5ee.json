@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "6307f23eb29135787adce6b4f5ee",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1970/70-1304-sg-esj-periodes-dinterruption-des-classes-pour-lannee-s",
+ "act_title": "Décision n° 70-1304/SG/ESJ fixant les périodes d’interruption des classes pour l’année scolaire 1970-1971.",
+ "provision": "decisions/1970/70-1304-sg-esj-periodes-dinterruption-des-classes-pour-lannee-s#text",
+ "quoted_words": "Pâques : du mercredi 31 mars 1971 au soir au mardi 15 avril 1971 au matin.",
+ "reason": "'mardi 15 avril 1971': 1971-04-15 is not a mardi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n-70-1304-sg-esj-fixant-les-periodes-dinterruption-des-classes-pour-lannee-scolaire-1970-1971/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9ev031",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_19e6c4154410c148",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

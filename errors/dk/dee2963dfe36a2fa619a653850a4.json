@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dee2963dfe36a2fa619a653850a4",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2002/227",
+ "act_title": "Lov om tjenester i informationssamfundet, herunder visse aspekter af elektronisk handel",
+ "provision": "lov/2002/227#par:5",
+ "quoted_words": "3) Markedsføring af andele i investeringsforeninger i henhold til artikel 44, stk. 2, i Rådets direktiv 85/611/EØF om samordning af love og administrative bestemmelser om visse institutter for kollektiv investering i værdipapirer.",
+ "reason": "cites direktiv 85/611/EØF, which is repealed since 2011-07-01 (replaced by CELEX 32009L0065)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2002/227",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fcpqzf1",
+ "proof_ids": []
+}

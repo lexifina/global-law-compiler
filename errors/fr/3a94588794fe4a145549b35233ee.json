@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3a94588794fe4a145549b35233ee",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1994/arrete-1994-07-05-616283",
+ "act_title": "Arrêté du 5 juillet 1994 relatif au contrôle des émissions d'échappement lors des visites techniques des véhicules à moteur",
+ "provision": "textes/arrete/1994/arrete-1994-07-05-616283#art:2",
+ "quoted_words": "02, les contrôles de ces véhicules lors des visites techniques seront effectués conformément aux dispositions du point 8.2.1 (b) de l'annexe II de la directive 96/96/CE du Conseil du 20 décembre 1996, telle que modifiée par la directive 2001/9/CE de la Commission du 12 février 2001.",
+ "reason": "cites directive 96/96/CE, which is repealed since 2009-06-25 (replaced by CELEX 32009L0040)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kekdzf0",
+ "proof_ids": []
+}

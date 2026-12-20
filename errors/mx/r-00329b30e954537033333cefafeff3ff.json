@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:00329b30e954537033333cefafeff3ff",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reforma/2025/2025-11-07-p43195",
+ "act_title": "Acuerdo mediante el cual se aprueban las reformas y adiciones al artículo 8 del Reglamento de Justicia Cívica y Cotidiana del Municipio de San Joaquín, Querétaro",
+ "provision": "acts/reforma/2025/2025-11-07-p43195#text",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/getfile.php?p1=20251190-01.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m78cn85",
+ "proof_ids": []
+}

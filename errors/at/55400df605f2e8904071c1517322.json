@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "55400df605f2e8904071c1517322",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2001/umg",
+ "act_title": "",
+ "provision": "bundesgesetze/2001/umg#par:21",
+ "quoted_words": "Teile von Anlagen, die nach dem UVP-G 2000 genehmigungspflichtig sind oder die in Anlage 3 der GewO 1994, Anhang 5 des AWG 2002 oder in Anhang I der Richtlinie 96/61/EG des Rates über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. Oktober 1996, S 26, auf",
+ "reason": "cites Richtlinie 96/61/EG, which is repealed since 2008-02-17 (replaced by CELEX 32008L0001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hef0d2",
+ "proof_ids": []
+}

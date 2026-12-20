@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "1c8d622b38fc97705511addad931",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/agence-federale-medicaments-produits-sante/2021/2021031923",
+ "act_title": "8 juin 2021. - Arrêté royal portant agréation de l'organisation visée à l'article 44, § 1er de la loi du 18 décembre 2016 portant des dispositions diverses en matière de santé",
+ "provision": "arrete/agence-federale-medicaments-produits-sante/2021/2021031923#pre",
+ "quoted_words": "Vu que l'ASBL Mdeon est le seul qui a introduit une demande d'agrément pour la date limite du 31 avril 2021 ;",
+ "reason": "'31 avril 2021': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2021031923.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00559mn4c",
+ "proof_ids": [
+  "pf-1402003c310f#date_2021_4_31",
+  "pf-8b831bd403dd#cal_350baa6f0d6e79fd",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "91d531c61adc9801a270367f42dd",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/1992/634",
+ "act_title": "Zákon o ochraně spotřebitele",
+ "provision": "sb/1992/634#par:23b",
+ "quoted_words": "1824, § 1824a odst. 1, § 1825 odst. 1, § 1826, 1826a, 1827, § 1828 odst. 1 a 3 a § 1830 odst. 2 občanského zákoníku a povinností stanovených v čl. 14 nařízení Evropského parlamentu a Rady (EU) č. 524/2013 provádí na úseku služeb elektronických komunikací a poštovních služeb Český telekomunikační úřa",
+ "reason": "cites nařízení Evropského parlamentu a Rady (EU) č. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1992/634",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dvgm2e2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "571cdb55680e3c4e12666f3fc544",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2019/BOE-A-2019-6607",
+ "act_title": "Real Decreto 284/2019, de 22 de abril, por el que se establecen las disposiciones de aplicación de la reglamentación de la Unión Europea en el sector del lúpulo, y se aprueban las bases reguladoras para la concesión de ayudas estatales de minimis destinadas a dicho sector.",
+ "provision": "estatal/real-decreto/2019/BOE-A-2019-6607#art:2-10",
+ "quoted_words": "b) No tener la consideración de empresa en crisis conforme a la definición establecida en el artículo 2 del Reglamento (CE) n.º 702/2014.",
+ "reason": "cites Reglamento (CE) n.º 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6607",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htyhab2",
+ "proof_ids": []
+}

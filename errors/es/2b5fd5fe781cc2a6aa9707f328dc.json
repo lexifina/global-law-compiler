@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b5fd5fe781cc2a6aa9707f328dc",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2007/BOE-A-2007-13973",
+ "act_title": "Orden ITC/2212/2007, de 12 de julio, por la que se establecen obligaciones y requisitos para los gestores de múltiples digitales de la televisión digital terrestre y por la que se crea y regula el registro de parámetros de información de los servicios de televisión digital terrestre.",
+ "provision": "estatal/orden/2007/BOE-A-2007-13973#anii",
+ "quoted_words": "b) Cálculo de la potencia de salida del transmisor. Se efectuará tomando como base la potencia radiada aparente inscrita el el correspondiente Plan técnico nacional o, en su caso, el notificado por la Administración General del Estado, y la ganancia del sistema de antenas, las pérdidas de las líneas",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13973",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqzp309",
+ "proof_ids": []
+}

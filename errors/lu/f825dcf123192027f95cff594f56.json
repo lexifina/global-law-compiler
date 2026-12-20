@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f825dcf123192027f95cff594f56",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/1998/03/12/n2",
+ "act_title": "",
+ "provision": "loi/1998/03/12/n2#art:ii",
+ "quoted_words": "b) Le point a) s’applique également lorsque l’autre société relève du droit d’un pays tiers et a une forme juridique comparable à celles visées à l’article 1er de la directive 68/151/CEE.",
+ "reason": "cites directive 68/151/CEE, which is repealed since 2009-10-20 (replaced by CELEX 32009L0101)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0e4668",
+ "proof_ids": []
+}

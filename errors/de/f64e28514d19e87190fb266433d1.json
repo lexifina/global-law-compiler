@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f64e28514d19e87190fb266433d1",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/g_g_2008",
+ "act_title": "Gesetz zur Überwachung des Verkehrs mit Grundstoffen, die für die unerlaubte Herstellung von Betäubungsmitteln missbraucht werden können",
+ "provision": "bund/gesetze/g_g_2008#par:5",
+ "quoted_words": "keln 23, 25, 26 Abs. 2 und Artikel 27 Abs. 1 und 3 (Ausfuhr- und Einfuhrgenehmigung) und Artikel 31 (Widerruf offener Einzelausfuhrgenehmigungen) der Verordnung (EG) Nr. 1277/2005.\n(2)\nZuständige Behörden für die Überwachung der Ein- und Ausfuhr von Grundstoffen sowie des Warenverkehrs mit diesen St",
+ "reason": "cites Verordnung (EG) Nr. 1277/2005, which is repealed since 2015-06-29 (replaced by CELEX 32015R1011)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f13kxc1",
+ "proof_ids": []
+}

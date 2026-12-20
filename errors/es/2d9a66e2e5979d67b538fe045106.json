@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2d9a66e2e5979d67b538fe045106",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-2027",
+ "act_title": "Real Decreto 36/2023, de 24 de enero, por el que se establece un sistema de Certificados de Ahorro Energético.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-2027#art:1-10",
+ "quoted_words": "icación en todo el territorio nacional, teniendo en cuenta que sirve para el cumplimiento de las obligaciones del SNOEE, conforme al artículo 7 de la Directiva de 2012/27/UE del Parlamento Europeo y del Consejo, de 25 de octubre de 2012, relativa a la eficiencia energética.\n\n3. El mencionado catálog",
+ "reason": "cites Directiva de 2012/27/UE, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-2027",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw1b26a",
+ "proof_ids": []
+}

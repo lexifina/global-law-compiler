@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "547d837acd0232e0dadb759329ca",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/02/arrete-2025-02-21-235971",
+ "act_title": "Arrêté du 21 février 2025 autorisant au titre de l'année 2025 l'ouverture du concours professionnel pour l'accès au grade de technicien supérieur principal du développement durable",
+ "provision": "2025/02/arrete-2025-02-21-235971#art:6",
+ "quoted_words": "ar l'administration et comportant la mention de l'aménagement relatif à la visioconférence. Le certificat médical devra être transmis au plus tard le vendredi 27 septembre 2025 à 23 h 59 (heure de Paris).",
+ "reason": "'vendredi 27 septembre 2025': 2025-09-27 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mx4ygeb",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_40da5e7c4b827615",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e79a869763640fae0d9a16425f777182",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/82121_PLU_20251125",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montauban",
+ "provision": "acts/reglement/2025/82121_PLU_20251125#chap:xi",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_82121/36ac0d1e1a7ef986df0e69d33423395d/82121_reglement_20251125.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vf8p38",
+ "proof_ids": []
+}

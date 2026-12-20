@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40df3f7c4b594e32f71e89ab5a88",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2017/204",
+ "act_title": "Besluit infrastructuur alternatieve brandstoffen",
+ "provision": "amvb/2017/204#art:5",
+ "quoted_words": "d. een waterstoftankpunt als bedoeld in bijlage II, onderdelen 2.1 en 2.3, van richtlijn 2014/94/EU;",
+ "reason": "cites richtlijn 2014/94/EU, which is repealed since 2024-04-12 (replaced by CELEX 32023R1804)",
+ "official_url": "https://wetten.overheid.nl/BWBR0039567",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwaa009",
+ "proof_ids": []
+}

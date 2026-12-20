@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6e77ef2278cab78be9028b76c13ecfe7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/83112_PLU_20260929",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Cyr-sur-Mer",
+ "provision": "acts/reglement/2026/83112_PLU_20260929#doc:5/title:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83112/8d8ea5b67ab229f5157ee594e8f07d9a/83112_reglement_20260929.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fxh8b",
+ "proof_ids": []
+}

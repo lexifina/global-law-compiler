@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa8ab802395faa6ac6b734b20d82",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "kommunen/057110000000/ortsrecht",
+ "act_title": "",
+ "provision": "kommunen/057110000000/ortsrecht#par:1-3",
+ "quoted_words": "(1) Das in dem eingegliederten Gebiet geltende Ortsrecht tritt mit der Eingliederung außer außer Kraft; zum gleichen Zeitpunkt tritt das Ortsrecht der Stadt Minden in Kraft.",
+ "reason": "'außer außer': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f6rxe7f",
+ "proof_ids": []
+}

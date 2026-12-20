@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b758f278243761b6416ccba58c3e",
+ "country": "ga",
+ "kind": "Numbers and dates",
+ "act": "decrets/2018/07/000168-ter-pr-misddl-du-04-07-2018-portant-ouverture-de-la",
+ "act_title": "Décret N° 000168 Ter/PR/MISDDL du 04/07/2018 portant ouverture de la campagne électorale et convocation du collège électoral pour l'élection partielle d'un sénateur dans le siège unique de la commune de Booué, province de l'Ogooué-Ivindo, de l'année 2018",
+ "provision": "decrets/2018/07/000168-ter-pr-misddl-du-04-07-2018-portant-ouverture-de-la#art:1",
+ "quoted_words": "La campagne électorale pour l'élection partielle d'un Sénateur dans le siège unique de la commune de Booué, province de l'Ogooué-Ivindo, sera ouverte le mercredi 24 juillet 2018 à 00 heure et sera close le vendredi 27 juillet 2018 à 00 heure.",
+ "reason": "'mercredi 24 juillet 2018': 2018-07-24 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ns1t8ff",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_cd7b55e5fd0fa9a3",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

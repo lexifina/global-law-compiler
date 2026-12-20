@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0dfc101a19986d8ac13790a10693",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "codigo-procesal-civil-y-comercial",
+ "act_title": "Código Procesal Civil y Comercial de la Nación (Ley 17.454, texto ordenado 1981)",
+ "provision": "codigo-procesal-civil-y-comercial#art:329",
+ "quoted_words": "Cuando sin justa causa el interpelado no cumpliere la la orden del juez en el plazo fijado, o diere informaciones falsas o que pudieren inducir a error o destruyere u ocultare los instrumentos o cosas cuya exhibición o presentación se hubiere requerido, se le aplicará una multa que no podrá ser meno",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16547/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00294gd5a",
+ "proof_ids": []
+}

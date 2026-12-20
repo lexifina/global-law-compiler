@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "00d24cae708213fa325565df55f8",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2003/10/arrete-2003-10-24-797081",
+ "act_title": "Arrêté du 24 octobre 2003 portant fixation des régions de provenance des essences forestières",
+ "provision": "2003/10/arrete-2003-10-24-797081#art:3",
+ "quoted_words": "75732 Paris Cedex 15, soit au CEMAGREF (unité de recherche ressources génétiques et plants forestiers), domaine des Barres, 45290 Nogent-sur-Vernisson).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mjgrr3d",
+ "proof_ids": []
+}

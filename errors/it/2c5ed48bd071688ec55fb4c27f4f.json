@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c5ed48bd071688ec55fb4c27f4f",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/regio-decreto/1910/cclxxiv",
+ "act_title": "Che approva gli annessi statuto e ruolo organico del personale dell'Istituto froebeliano «Vittorio Emanuele II» in Napoli. (1000274R)",
+ "provision": "normativa/regio-decreto/1910/cclxxiv#statuto-ruolo-organico",
+ "quoted_words": "Compenso di L. 150 annue annue a ciascuno degli insegnanti nel corso per le maestre dei giardini d'infanzia.",
+ "reason": "'annue annue': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cabbf88",
+ "proof_ids": []
+}

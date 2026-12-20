@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c94ff2f202e6798b3d0bde9d5e5",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/aktg",
+ "act_title": "Aktiengesetz",
+ "provision": "bund/gesetze/aktg#par:111c",
+ "quoted_words": "Ist die Gesellschaft Mutterunternehmen im Sinne der internationalen Rechnungslegungsstandards, die durch die Verordnung (EG) Nr. 1126/2008 übernommen wurden, gelten Absatz 1 Satz 1 sowie die Absätze 2 und 3 entsprechend für ein Geschäft eines Tochterunternehmens mit der Gesellschaft nahestehenden Pe",
+ "reason": "cites Verordnung (EG) Nr. 1126/2008, which is repealed since 2023-10-15 (replaced by CELEX 32023R1803)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f7kye97",
+ "proof_ids": []
+}

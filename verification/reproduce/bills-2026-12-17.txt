@@ -1,0 +1,27 @@
+# Test of docs/reproduce/bills.md, 2026-12-17T13:04Z
+# Guide commit d4bed5e0a928ce97ca0764e84011128b31982f7e; Ubuntu 24.04.5 LTS; Python 3.12.3; git version 2.43.0
+# This run used a draft (d4bed5e0a928ce97ca0764e84011128b31982f7e) of the guide commit; the commands of this page are identical in a79bd999.
+# Fresh folder, fresh clones and venvs. Blocks run: all bash blocks, in one Bash shell; each command is shown after $.
+$ set -euo pipefail
+$ : <work>/glc
+$ pin=ef2c0b671d4b6db4ddca2a675f48c511fb04c0e9
+$ git init -q czechia-law
+$ git -C czechia-law fetch -q --depth 1 --filter=blob:none https://github.com/lexifina/czechia-law.git ef2c0b671d4b6db4ddca2a675f48c511fb04c0e9
+$ git -C czechia-law sparse-checkout set sb sbms eu local data/czechvoc navrhy/data navrhy/snemovna/2025
+$ git -C czechia-law checkout -q FETCH_HEAD
+$ python3 <work>/glc/tools/lint_bill.py --country cz --law czechia-law --bill czechia-law/navrhy/snemovna/2025/376 --date 2026-12-17 --without-courts --out out/376
+Sněmovní tisk 376/0: 17 of 17 instructions read; 0 errors, 16 leads, 0 notes; 37.1 s -> out/376
+$ python3 <work>/glc/examples/bill-lint/control.py czechia-law/navrhy/snemovna/2025/376/t037600.md control-376.md
+planted 6
+$ python3 <work>/glc/tools/lint_bill.py --country cz --law czechia-law --bill control-376.md --date 2026-12-17 --without-courts --out out/control
+Sněmovní tisk 376/0: 17 of 17 instructions read; 5 errors, 19 leads, 0 notes; 38.6 s -> out/control
+$ ls out/376
+findings.json
+report.html
+report.txt
+$ sed -n 7,9p out/376/report.txt
+Scope:         all (levels: constitution, acts, secondary, regional, local); international: yes; courts: no
+Read:          17 of 17 amendment instructions understood; 14 of them match the text we hold; 4 articles
+Findings:      0 errors, 16 leads, 0 notes
+# exit 0
+# end 2026-12-17T13:07Z

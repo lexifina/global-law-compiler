@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24c84113ea3903954923f3c4e0a1",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2026/arrete-2026-07-29-610499",
+ "act_title": "Arrêté du 29 juillet 2026 portant création d'un dispositif temporaire de validation par l'expérience pour l'obtention du certificat de compétences de formateur en sauvetage aquatique",
+ "provision": "textes/arrete/2026/arrete-2026-07-29-610499#art:2",
+ "quoted_words": "- titulaires du certificat de compétences d'équipiers-secouriste (PSE2, ou équivalent, à jour de formation continue ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mncmrbd",
+ "proof_ids": []
+}

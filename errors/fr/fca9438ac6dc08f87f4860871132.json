@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fca9438ac6dc08f87f4860871132",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/08/arrete-2013-08-20-899841",
+ "act_title": "Arrêté du 20 août 2013 autorisant au titre de l'année 2014 l'ouverture d'un examen professionnalisé réservé pour le recrutement de magasiniers des bibliothèques principaux de 2e classe",
+ "provision": "2013/08/arrete-2013-08-20-899841#text",
+ "quoted_words": "Le dossier d'inscription au concours dûment complété devra être renvoyé par voie postale en recommandé simple au plus tard le mardi 2 octobre 2013 avant minuit, le cachet de la poste faisant foi.",
+ "reason": "'mardi 2 octobre 2013': 2013-10-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00khzqga6",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_169030a26319a00c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

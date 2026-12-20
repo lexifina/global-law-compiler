@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b695fabbb4324f805af806d6be1",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/portaria/2003/1xxx/1049",
+ "act_title": "Portaria n.º 1049/2003",
+ "provision": "legislacao/portaria/2003/1xxx/1049#text",
+ "quoted_words": "O disposto na presente portaria portaria produz efeitos desde a data de entrada em vigor da Portaria n.º 913-E/2003, de 30 de Agosto.",
+ "reason": "'portaria portaria': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/portaria/1049-2003-494488",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zaqm35a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "09d2b2e476310dec803624499ad7",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1952/3957",
+ "act_title": "Approvazione del piano particolareggiato di espropriazione compilato dall'Ente per la colonizzazione della Maremma tosco-laziale e del territorio del Fucino di terreni di proprieta' della \"La Lustignana\" Societa' Anonima Immobiliare, con sede in Milano, in comune di Pomarance (Pisa).",
+ "provision": "normativa/dpr/1952/3957#art:2",
+ "quoted_words": "atore dei Registri Immobiliari, competente per territorio, e' autorizzato ad iscrivere il vincolo di indisponibilita' in applicazione dell'articolo 8 (della legge 21 ottobre 1950, n. 841, sui terreni indicati nell'elenco n. 2 unito al presente decreto e costituenti il terzo residuo, di complessivi e",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c928hdb",
+ "proof_ids": []
+}

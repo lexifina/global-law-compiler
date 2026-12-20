@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29ec04aa57ec8e0ce054704fb7a9",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/963",
+ "act_title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "provision": "ustawa/2004/963#art:8j",
+ "quoted_words": "- 2) art. 15 lub 16 rozporządzenia Rady (WE) nr 519/94 z dnia 7 marca 1994 r. w sprawie wspólnych reguł przywozu z niektórych państw trzecich i uchylającego rozporządzenia (EWG) nr 1765/82, (EWG) nr 1766/82 oraz (EWG) nr 3420/83 (Dz. Urz. WE L 67 z 10.03.1994), ostatnio zmienionego rozporządzeniem R",
+ "reason": "cites rozporządzenia Rady (WE) nr 519/94, which is repealed since 2009-08-05 (replaced by CELEX 32009R0625)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbxwd8",
+ "proof_ids": []
+}

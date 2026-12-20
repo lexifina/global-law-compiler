@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fb91046787c14fdedc3bbd746653",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2001/2001-03-30-n1",
+ "act_title": "Règlement grand-ducal du 30 mars 2001 relatif aux mesures de contrôle requises pour la mise en oeuvre du règlement grand-ducal du 18 janvier 2001 relatif à certaines mesures de protection à l'égard des encéphalopathies spongiformes transmissibles et à l'utilisation de protéines animales dans l'alimentation des animaux.",
+ "provision": "acts/rgd/2001/2001-03-30-n1#art:3",
+ "quoted_words": "aux aliments pour animaux familiers visés au chapitre 4 de l'annexe I de la directive 92/118/CEE, ni",
+ "reason": "cites directive 92/118/CEE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2001/03/30/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxr85bc",
+ "proof_ids": []
+}

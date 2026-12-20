@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b64be467385a89c93f4ce26f0e3a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2006/BOE-A-2006-4512",
+ "act_title": "Orden APA/677/2006, de 28 de febrero, por la que se establece la norma técnica específica de la identificación de garantía nacional de producción integrada del ajo.",
+ "provision": "estatal/orden/2006/BOE-A-2006-4512#si:4",
+ "quoted_words": "Se podrán emplear las sustancias activas incluidas en el Anexo I de la Directiva 91/414/CEE, de 15 de julio, relativa a la comercialización de productos fitosanitarios respetando siempre las restricciones impuestas, y siempre que se cumplan los requisitos propios de la producción integrada en el cul",
+ "reason": "cites Directiva 91/414/CEE, which is repealed since 2011-06-13 (replaced by CELEX 32009R1107)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-4512",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqw3j1d",
+ "proof_ids": []
+}

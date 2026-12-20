@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a084a4542cc7c1345d9d9ce0129",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "153-721",
+ "act_title": "Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur",
+ "provision": "153-721#art:6",
+ "quoted_words": "Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 5’000.– nicht übersteigen (§ 4 Abs. 1 Kulturförderungsgesetz, § 9 Abs. 2 Finanzhaushaltgesetz, § 7 Abs. 1 Einführungsgesetz zum Bundesgesetz über Geldspiele.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://bgs.zg.ch/app/de/texts_of_law/153.721",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00bc24j0c",
+ "proof_ids": []
+}

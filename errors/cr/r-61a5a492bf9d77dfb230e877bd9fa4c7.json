@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:61a5a492bf9d77dfb230e877bd9fa4c7",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/limon/2023/reglamento-para-el-uso-de-vehiculos-de-la-municipalidad-de-l",
+ "act_title": "Reglamento municipal (2023-05-18)",
+ "provision": "municipal/limon/2023/reglamento-para-el-uso-de-vehiculos-de-la-municipalidad-de-l#art:1",
+ "quoted_words": "miércoles 18 de mayo del 2023",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=99654&param2=136413&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dpvzhe9",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_6bb76ff2d4615c01",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

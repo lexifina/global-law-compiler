@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e60c9dfe4ea33e616647a481841c",
+ "country": "mq",
+ "kind": "Punctuation",
+ "act": "acts/reglement/2024/24-189-1",
+ "act_title": "AIDES ET BOURSES APPRENANTS (ELEVES ET ETUDIANTS) REGLEMENT TERRITORIAL",
+ "provision": "acts/reglement/2024/24-189-1#art:58",
+ "quoted_words": "professeurs,) mentionnant le passage en année supérieure).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.collectivitedemartinique.mq/download/delib-n24-189-1-modification-reglement-aides-aux-apprenants-eleves-et-etudiants/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "fr",
+ "provision_key": "p:01kawkncd",
+ "proof_ids": []
+}

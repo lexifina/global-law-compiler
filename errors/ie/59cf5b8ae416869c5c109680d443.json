@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "59cf5b8ae416869c5c109680d443",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:78",
+ "quoted_words": "(g) the Bank or the Minister for Enterprise and Employment or any other competent authority for the purposes of Council Directives 93/22/EEC of 10 May 1993(1)(1) O.J. No. L.141 11/6/93.",
+ "reason": "cites Directives 93/22/EEC, which is repealed since 2007-10-31 (replaced by CELEX 31997L0009, 32004L0039)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcmz22",
+ "proof_ids": []
+}

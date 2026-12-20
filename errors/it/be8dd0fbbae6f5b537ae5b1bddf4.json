@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be8dd0fbbae6f5b537ae5b1bddf4",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1960/1077",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori addetti alle imprese ittico-conserviere.",
+ "provision": "normativa/dpr/1960/1077#ccnl-lavoratori-industria-ittica-conserviera-parte:iii/art:33",
+ "quoted_words": "All'impiegato dimissionario verranno corrisponde le sottoindicate percentuali dell'indennita' di di anzianita' di cui all'articolo precedente:",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgwa8a6",
+ "proof_ids": []
+}

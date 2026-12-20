@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:9de36f751c9fd5a64171f5fb5a13",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/2003/322",
+ "act_title": "Regolamento recante disposizioni sui contrassegni di Stato e sull'esclusione dai vincoli di deposito e di circolazione per i prodotti alcolici.",
+ "provision": "normativa/decreto/2003/322#art:1",
+ "quoted_words": "(CE) n. 2658/87",
+ "reason": "2658/87: 113/114 European mentions use EEC, consistent with 1987 numbering. Held title: COUNCIL REGULATION (EEC) No 2658/87. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfc419f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8d7f94a2100032bb980a553aede5",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2015/4318",
+ "act_title": "LEI Nº 4318/2015",
+ "provision": "acts/lei/2015/4318#art:35",
+ "quoted_words": "III – Infrações graves serão punidas com o cancelamento do cadastro do motorista, sendo autorizado novo cadastramento somente com a apresentação de curso de reciclagem, cancelamento da concessão da permissão, além de multa de até 50 (quinhentos) URM.",
+ "reason": "'50 (quinhentos)': the words say 500, the figures 50",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/26b82a28-a5ec-4a5e-b4fd-fdaeba1ec41d/resource/1740a0fa-96bc-4907-9d90-7ed7a7883911/download/cigadados_publicacoes_2015_05_19.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00911sy7e",
+ "proof_ids": []
+}

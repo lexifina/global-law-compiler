@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f033f766c1557720836c1e56d29c",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/sug",
+ "act_title": "Gesetz zur Verbesserung der Sicherheit der Seefahrt durch die Untersuchung von Seeunfällen und anderen Vorkommnissen",
+ "provision": "bund/gesetze/sug#par:20",
+ "quoted_words": "Die Sicherheitsuntersuchung erfolgt auf der Grundlage der in Artikel 2 Buchstabe e der Verordnung (EG) Nr. 1406/2002 des Europäischen Parlaments und des Rates vom 27. Juni 2002 zur Errichtung einer Europäischen Agentur für die Sicherheit des Seeverkehrs (ABl. L 208 vom 5.8.2002, S. 1) bezeichneten,",
+ "reason": "cites Verordnung (EG) Nr. 1406/2002, which is repealed since 2026-01-17 (replaced by CELEX 32025R2434)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0cs21b",
+ "proof_ids": []
+}

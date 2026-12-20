@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "83b61d685f706969ce2455c7561b",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/wallonia-service/2021/2022030904",
+ "act_title": "22 décembre 2021. - Décret contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2022",
+ "provision": "decret/wallonia-service/2021/2022030904#art:61",
+ "quoted_words": "ers les articles de base 33.12 et 43.02 (les domaines fonctionnels 109.004 (code SEC 33) et 109.021 (code SEC 43)) du programme 21 programme WBFIN 109) de la division organique 18.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2022030904.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0055pqqdc",
+ "proof_ids": []
+}

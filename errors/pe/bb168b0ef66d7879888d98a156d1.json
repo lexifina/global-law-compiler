@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bb168b0ef66d7879888d98a156d1",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2019/decreto-de-alcaldia-016-2019-mdjm",
+ "act_title": "Aprueban modificación del TUPA de la Municipalidad",
+ "provision": "acts/decreto-de-alcaldia/2019/decreto-de-alcaldia-016-2019-mdjm#text",
+ "quoted_words": "y directivas”; “Los decretos de alcaldía establecen normas reglamentarias y de aplicación de las ordenanzas, sancionan los procedimientos necesarios para para la correcta y eficiente administración municipal y resuelven o regulan asuntos de orden general y de interés para el vecindario, que no sean",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/AycEn54DaM48cM9QNcgcKQ/*/1810464-2.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp9h6d1",
+ "proof_ids": []
+}

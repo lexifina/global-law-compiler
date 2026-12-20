@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6a3e2b14980d29a6c983cb4132f84c5e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/68252_PLU_20260206",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ostheim",
+ "provision": "acts/reglement/2026/68252_PLU_20260206#art:11",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68252/c86255d3892e50ce0a581669d3f5e0c9/68252_reglement_20260206.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k03d042",
+ "proof_ids": []
+}

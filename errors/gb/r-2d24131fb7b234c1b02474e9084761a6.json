@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:2d24131fb7b234c1b02474e9084761a6",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/1998/2353",
+ "act_title": "The Electricity (Non-Fossil Fuel Sources) (England and Wales) Order 1998",
+ "provision": "acts/uksi/1998/2353#par:1~2",
+ "quoted_words": "31 November 2018",
+ "reason": "invalid date",
+ "official_url": "https://www.legislation.gov.uk/uksi/1998/2353/made",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qb7cg38",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_e08e008b9b956b43",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:7f615a65428ff6e8a62e86019b42b3cc",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2012",
+ "act_title": "",
+ "provision": "acts/reglamento/2012#scjn:92869",
+ "quoted_words": "jueves 7 de diciembre de 2012",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ma086ed",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_f99ca95c2a5b5ce5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

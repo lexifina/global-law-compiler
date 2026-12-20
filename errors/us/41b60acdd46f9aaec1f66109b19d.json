@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41b60acdd46f9aaec1f66109b19d",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/1994/zoning-ordinance",
+ "act_title": "Exmore Zoning Ordinance",
+ "provision": "acts/ordinance/1994/zoning-ordinance#art:i",
+ "quoted_words": "Lot, Come : A lot abuttin- on two (1) or more streets at their intersection. Of the two",
+ "reason": "'two (1)': the words say 2, the figures 1",
+ "official_url": "https://www.govinfo.gov/content/pkg/CZIC-kfv2999-e96-t69-1995/html/CZIC-kfv2999-e96-t69-1995.htm",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0273f25f1",
+ "proof_ids": []
+}

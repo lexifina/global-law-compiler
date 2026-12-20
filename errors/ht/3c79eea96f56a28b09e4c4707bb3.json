@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3c79eea96f56a28b09e4c4707bb3",
+ "country": "ht",
+ "kind": "Numbers and dates",
+ "act": "lois/2016/05-04-remplacant-le-decret-du-16-fevrier-2005",
+ "act_title": "Loi du 4 Mai 2016 Remplaçant le décret du 16 Février 2005 sur le processus d'élaboration et d'exécution des lois de Finances",
+ "provision": "lois/2016/05-04-remplacant-le-decret-du-16-fevrier-2005#art:117",
+ "quoted_words": "Donnée au Sénat de la République le mercredi 12 mai 2014, An 211' de l'Indépendance. Donnée à la Chambre des Députés le mercredi 4 mai 2016, An 213ème de l'Indépendance. la.",
+ "reason": "'mercredi 12 mai 2014': 2014-05-12 is not a mercredi",
+ "official_url": "https://www.mef.gouv.ht/storage/app/uploads/public/621/ff9/ea9/621ff9ea99351107048036.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00s0ptya7",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_ee3f467f86e0476c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

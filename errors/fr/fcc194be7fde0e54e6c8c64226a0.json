@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fcc194be7fde0e54e6c8c64226a0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/11/arrete-2022-11-08-548641",
+ "act_title": "Arrêté du 8 novembre 2022 autorisant au titre de l'année 2023 l'ouverture de l'examen professionnel pour l'accès au corps interministériel des attachés d'administration de l'Etat",
+ "provision": "2022/11/arrete-2022-11-08-548641#text",
+ "quoted_words": "Leur demande devra être adressée au plus tard le mardi 31 mai 2023 par courriel au service organisateur des concours à l'adresse électronique suivante : [email address removed].",
+ "reason": "'mardi 31 mai 2023': 2023-05-31 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8jed61",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_5ba90e23758923ef",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bef626b209b8abdbf6eb1cee6d441c42",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1980/122-قانون-التعاون-الزراعي-ال",
+ "act_title": "قانون التعاون الزراعي – القانون رقم 122 لسنة 1980",
+ "provision": "قوانين/1980/122-قانون-التعاون-الزراعي-ال#art:18",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gtgha2b",
+ "proof_ids": []
+}

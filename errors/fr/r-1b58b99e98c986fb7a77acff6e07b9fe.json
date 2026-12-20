@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1b58b99e98c986fb7a77acff6e07b9fe",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/36031_PLU_20251113",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Buzançais",
+ "provision": "acts/reglement/2025/36031_PLU_20251113#ann:2~2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_36031/a9555e7cc4ab6fd43f30b70ba1908527/36031_reglement_20251113.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvqv8ba",
+ "proof_ids": []
+}

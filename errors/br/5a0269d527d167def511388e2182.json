@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a0269d527d167def511388e2182",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2018/1.394",
+ "act_title": "LEI N.º 1.394/2018",
+ "provision": "acts/lei/2018/1.394#art:23",
+ "quoted_words": "obtenção do recurso e prestar contas no prazo de até 90 (sessenta) dias, contados do recebimento do recurso, na forma estabelecida pelas normas de controle interno. (Art. 70, Parágrafo único da CF)",
+ "reason": "'90 (sessenta)': the words say 60, the figures 90",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3b0ec9c-c35c-4ca4-b058-d253f41c2fc6/resource/b2fbb5c1-39f5-4af9-a946-1def517327f4/download/cigadados_publicacoes_2018_12_12.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007tc63e1",
+ "proof_ids": []
+}

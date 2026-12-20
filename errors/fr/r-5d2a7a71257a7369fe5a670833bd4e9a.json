@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5d2a7a71257a7369fe5a670833bd4e9a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/83017_PLU_20171211",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Belgentier",
+ "provision": "acts/reglement/2017/83017_PLU_20171211#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83017/35dd0bf1a78b738082a62b2ff3ff8394/83017_reglement_20171211.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv9z174",
+ "proof_ids": []
+}

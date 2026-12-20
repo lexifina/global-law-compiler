@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "157d0c9351b540c78cf238e2767a",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:l641-12",
+ "quoted_words": "Si la demande d'enregistrement en spécialité traditionnelle garantie est refusée ou si l'enregistrement en spécialité traditionnelle garantie est annulé en application de l'article 54 du règlement (UE) n° 1151/2012, le produit perd le bénéfice de l'homologation de son cahier des charges.",
+ "reason": "cites règlement (UE) n° 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7dzz22",
+ "proof_ids": []
+}

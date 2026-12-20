@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "73f80185e38ec46032fae93f6cbb",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/pravilnik/2003/prav5216",
+ "act_title": "Pravilnik o higienskih zahtevah za ladijski prevoz posameznih živil po morju",
+ "provision": "acts/pravilnik/2003/prav5216#art:1",
+ "quoted_words": "Ta pravilnik v skladu z Direktivo Komisije 96/3/ES z dne 26. januarja 1996 o odstopanju od nekaterih določb Direktive Sveta 93/43/EGS o higieni živil pri morskem prevozu neembaliranega tekočega olja in maščob (UL L št. 21 z dne 27. 1. 1996, z vsemi spremembami; v nadaljnjem besedilu: Direktiva Komis",
+ "reason": "cites Direktivo Komisije 96/3/ES, which is repealed since 2014-06-17 (replaced by CELEX 32014R0579)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=PRAV5216",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021hqyhb3",
+ "proof_ids": []
+}

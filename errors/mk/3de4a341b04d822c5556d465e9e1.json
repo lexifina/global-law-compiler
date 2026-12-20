@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "3de4a341b04d822c5556d465e9e1",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "zakon/2018/sv082-42778",
+ "act_title": "Закон за високото образование",
+ "provision": "zakon/2018/sv082-42778#art:168",
+ "quoted_words": "3. има наставно и стручно искуство во областа во која се избира,",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=42778",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k2dxd36",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d562e039c2f76ab9",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

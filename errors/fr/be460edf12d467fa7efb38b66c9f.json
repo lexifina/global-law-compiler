@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "be460edf12d467fa7efb38b66c9f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/01/arrete-2011-01-17-470801",
+ "act_title": "Arrêté du 17 janvier 2011 autorisant l'ouverture au titre de l'année 2011 de concours externe et interne pour le recrutement de techniciens de l'administration pénitentiaire",
+ "provision": "2011/01/arrete-2011-01-17-470801#text",
+ "quoted_words": "as d'impossibilité de s'inscrire par téléprocédure, les candidats conservent la possibilité de retirer le dossier imprimé établi à cette fin jusqu'au vendredi 4 mars 2010 en écrivant au ministère de la justice et des libertés, direction de l'administration pénitentiaire, bureau RH 4, concours de tec",
+ "reason": "'vendredi 4 mars 2010': 2010-03-04 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kw040fb",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_09e3a7a44afdda55",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

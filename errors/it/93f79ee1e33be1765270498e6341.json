@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "93f79ee1e33be1765270498e6341",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1951/1216",
+ "act_title": "Approvazione degli elenchi delle imperfezioni ed infermita' esimenti dal servizio nella Marina militare o determinanti la ridotta attitudine militare e relative istituzioni.",
+ "provision": "normativa/dpr/1951/1216#elenco-a-imperfezioni-ed-infermita-causa:di/art:65",
+ "quoted_words": "L'ipertrofia cronica tonsillare con accentuati disturbi della deglutizione, della respirazione o della fonazione (dopo osservazione in ospedale militare e, se ritenuti suscettibile di utile modificazione, trascorso il periodo della rivedibilita'.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c70vn45",
+ "proof_ids": []
+}

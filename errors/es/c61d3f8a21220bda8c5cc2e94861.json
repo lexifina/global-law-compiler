@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c61d3f8a21220bda8c5cc2e94861",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-14167",
+ "act_title": "Real Decreto 740/2021, de 24 de agosto, por el que se regulan la Estrategia Nacional sobre Adicciones y sus planes de acción; y se modifican cuatro reales decretos para adaptar la composición de algunos órganos colegiados del Plan Nacional sobre Drogas y la competencia ministerial con relación a la Orden al Mérito del Plan Nacional sobre Drogas a la nueva organización ministerial.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-14167#pr",
+ "quoted_words": "y teniendo en cuenta los numerosos cambios de adscripción ministerial de la estructura orgánica para la coordinación y la ejecución del Plan Nacional sobre sobre Drogas realizados con posterioridad a la creación del mencionado Plan y a la creación de la Orden, es necesario, asimismo, que la correspo",
+ "reason": "'sobre sobre': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-14167",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvcq8a9",
+ "proof_ids": []
+}

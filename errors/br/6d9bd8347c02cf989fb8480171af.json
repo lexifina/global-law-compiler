@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d9bd8347c02cf989fb8480171af",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/392",
+ "act_title": "DECRETO 392, DE 15 DE JANEIRO DE 2016.",
+ "provision": "acts/decreto/2016/392#text",
+ "quoted_words": "Art. 8º Ficam o Procurador-Geral do Estado e o Colégio de Procuradores autorizados a, nos limites de suas atribuições, assim definidas pela Constituição Estadual e pela pela Lei Complementar nº 111/2002:",
+ "reason": "'pela pela': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/321c93b6fb8ef6df84257f3e003ea3f0?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081cfc55",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:52468f41c47bcc12fc16d43a5cf853c0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.728",
+ "act_title": "DECRETO Nº 3.728, \\\"APROVA A RETIFICAÇÃO DE IMÓVEL URBANO DE PROPRIEDADE DE FLAVIO ANTONIO GOS, CONFORME ESPECIFICADO",
+ "provision": "acts/decreto/2026/3.728#text",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f3842d47-d22e-4c2c-995a-46283d85168a/resource/33e3ef07-1e2f-4572-accc-40743c550fa7/download/cigadados_publicacoes_2026_10_08_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00873yne1",
+ "proof_ids": []
+}

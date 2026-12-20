@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cf06c2863a1773ee3d774575bf9d",
+ "country": "me",
+ "kind": "List numbering",
+ "act": "pravilnik/2026/395957",
+ "act_title": "Pravilnik o mjerama zaštite od opasnosti od eksplozije, štetnog vazduha i požara",
+ "provision": "pravilnik/2026/395957#art:12",
+ "quoted_words": "(8) Oprema mora biti označena znakovima, u skladu sa propisom kojim se uređuju znakovi za zaštitu i zdravlje na radu i ti znakovi moraju biti postavljeni na odgovarajućim mjestima i izrađeni od trajnog materijala.",
+ "reason": "two subdivisions of one list are designated (8)",
+ "official_url": "https://www.sluzbenilist.me/propisi/395957",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:01js4px67",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_21f5c6cb9757b2cc",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

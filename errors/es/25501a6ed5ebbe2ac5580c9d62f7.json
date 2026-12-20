@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "25501a6ed5ebbe2ac5580c9d62f7",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2005/BOE-A-2005-7137",
+ "act_title": "Orden FOM/1190/2005, de 25 de abril, por la que se regula la implantación del tacógrafo digital.",
+ "provision": "estatal/orden/2005/BOE-A-2005-7137#art:10",
+ "quoted_words": "Las empresas titulares o arrendatarias de vehículos dotados del aparato de control a que hace referencia el anexo I B del Reglamento (CEE) número 3821/85, deberán solicitar, ante el órgano competente en materia de transporte por carretera que corresponda al lugar en que aquéllas tengan su domicilio",
+ "reason": "cites Reglamento (CEE) número 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-7137",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqq1fd8",
+ "proof_ids": []
+}

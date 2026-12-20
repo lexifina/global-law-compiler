@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:de03219b12cbc40d1f9d002a0c979ed0",
+ "country": "kr",
+ "kind": "Repeated word",
+ "act": "대통령령/2020/자율주행자동차 상용화 촉진 및 지원에 관한 법률 시행령",
+ "act_title": "자율주행자동차 상용화 촉진 및 지원에 관한 법률 시행령",
+ "provision": "대통령령/2020/자율주행자동차 상용화 촉진 및 지원에 관한 법률 시행령#art:8",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=013745&ancYnChk=0",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "p:01gpt2s4f",
+ "proof_ids": []
+}

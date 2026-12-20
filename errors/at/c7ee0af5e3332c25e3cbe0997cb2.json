@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7ee0af5e3332c25e3cbe0997cb2",
+ "country": "at",
+ "kind": "Punctuation",
+ "act": "bundesgesetze/2017/wtbg-2017",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/wtbg-2017#par:239a",
+ "quoted_words": "nd Abwicklungsgesetzes, BGBl. I Nr. 86/2024, und betreffend Förderungen nach dem UnternehmensEnergiekostenzuschussgesetz (UEZG), BGBl. I. Nr. 117/2022) und der aufgrund des § 5 UEZG erlassenen Förderrichtlinien berechtigt.\n\n(7) Im Rahmen der Tätigkeiten gemäß Abs. 6 ist die Haftung des Berufsberecht",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j13850",
+ "proof_ids": []
+}

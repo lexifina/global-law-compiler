@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:088f0d00ba0e3177832c5c836c83adcb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2012/22131_PLU_20121213",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Loguivy-Plougras",
+ "provision": "acts/reglement/2012/22131_PLU_20121213#title:v~2",
+ "quoted_words": "le le",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22131/c20a4c44152741b8f663e36eb74e5fbc/22131_reglement_20121213.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029ve0h52",
+ "proof_ids": []
+}

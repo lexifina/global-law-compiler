@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2b382825fce066d754f106f6857a",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1961/1955",
+ "act_title": "Istituzione di un istituto professionale di di Stato per il commercio in Genova.",
+ "provision": "normativa/dpr/1961/1955#pre",
+ "quoted_words": "Istituzione di un istituto professionale di di Stato per il commercio in Genova.",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cex6wcd",
+ "proof_ids": []
+}

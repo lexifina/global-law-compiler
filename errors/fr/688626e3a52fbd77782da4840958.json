@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "688626e3a52fbd77782da4840958",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/08/reglement-2017-08-29-463412",
+ "act_title": "Additif temporaire au règlement des jeux de La Francaise des jeux dénommés LOTO FOOT relatif à l'opération dénommée « COUPON PROMOTIONNEL PARIONSSPORT POINT DE VENTE - LOTO FOOT 15 - SEPTEMBRE 2017 »",
+ "provision": "2017/08/reglement-2017-08-29-463412#art:3",
+ "quoted_words": "3.4. Afin que les joueurs puissent utiliser le coupon de réduction, toute demande de celui-ci doit être formulée avant le vendredi 22 octobre 2017 à 16 heures.",
+ "reason": "'vendredi 22 octobre 2017': 2017-10-22 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc62v65",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_58e33a5fa6e03808",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

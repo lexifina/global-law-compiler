@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e7c1e987d8dbd140d91916942fda",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1949/821",
+ "act_title": "Approvazione del regolamento per gli esami di ammissione e di promozione nei ruoli del personale di segreteria del Consiglio di Stato.",
+ "provision": "normativa/dpr/1949/821#regolamento-per-gli-esami-del-personale:di/segreteria-del-consiglio:di/art:8",
+ "quoted_words": "Ai concorsi per esami a posti di vice-segretario aggiunto) di 2ª classe del Consiglio di Stato (gruppo B, grado 11°) possono partecipare coloro che siano in possesso dei seguenti requisiti:",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c831453",
+ "proof_ids": []
+}

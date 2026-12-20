@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e90e46ec8babba5fd630713806a4ec3a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/83070_PLU_20241022",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Lavandou",
+ "provision": "acts/reglement/2024/83070_PLU_20241022#art:dc~16",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83070/f703961daf165da96d7f099b077bf69c/83070_reglement_20241022.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyrz087",
+ "proof_ids": []
+}

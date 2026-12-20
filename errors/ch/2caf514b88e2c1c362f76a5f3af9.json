@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2caf514b88e2c1c362f76a5f3af9",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "6-4-1-8",
+ "act_title": "Gebührenreglement Freizeit und Sport",
+ "provision": "6-4-1-8#art:10",
+ "quoted_words": "3 Sitzungszimmer Halle):",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://kloten.tlex.ch/app/de/texts_of_law/6.4-1.8",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b3kr03b",
+ "proof_ids": []
+}

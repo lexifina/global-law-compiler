@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "ecacc7114c501d5ca4f2a8f98fc7",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/01/arrete-2010-01-04-751561",
+ "act_title": "Arrêté du 4 janvier 2010 portant ouverture d'un concours externe d'ingénieur territorial",
+ "provision": "2010/01/arrete-2010-01-04-751561#text",
+ "quoted_words": "La date limite de dépôt des dossiers de candidature est fixée au jeudi 22 avril 2009, de 8 h 30 à 12 heures et de 14 heures à 17 heures au centre de gestion de la Haute-Garonne ou par voie postale, à minuit (le cachet de la poste faisant foi).",
+ "reason": "'jeudi 22 avril 2009': 2009-04-22 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n180d69",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_c2a029e0a3d57d15",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

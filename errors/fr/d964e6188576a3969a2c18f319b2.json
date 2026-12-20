@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d964e6188576a3969a2c18f319b2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-03-20-630760",
+ "act_title": "Arrêté du 20 mars 2001 relatif aux conditions d'attribution de la prime d'abandon définitif de superficies viticoles",
+ "provision": "textes/arrete/2001/arrete-2001-03-20-630760#art:13",
+ "quoted_words": "Pour les producteurs membres d'un groupement de producteurs tel que défini à l'article 39 du règlement (CE) n° 1493/1999 susvisé, la prime peut être réduite de 15 % et la somme correspondant à cette réduction est versée par l'ONIVINS au groupement de producteurs en question, si ce dernier en a fait",
+ "reason": "cites règlement (CE) n° 1493/1999, which is repealed since 2008-07-31 (replaced by CELEX 32008R0479)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mcgm361",
+ "proof_ids": []
+}

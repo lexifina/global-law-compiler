@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ad28a64d9c03ff7a0bb5f5fca9f7",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "decreto/1852/decreto-928-de-1852",
+ "act_title": "Decreto nº 928, de 05/03/1852",
+ "provision": "decreto/1852/decreto-928-de-1852#text",
+ "quoted_words": "Art. 2º Continuão em vigor, na parte que não são alteradas por este Decreto, as disposições dos de 26 de Abril, 20 de de Julho e 15 de Novembro de 1844.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009nh1eac",
+ "proof_ids": []
+}

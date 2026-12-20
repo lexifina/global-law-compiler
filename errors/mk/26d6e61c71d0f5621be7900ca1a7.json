@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26d6e61c71d0f5621be7900ca1a7",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2011/sv136-23393",
+ "act_title": "Закон за изменување и дополнување на Законот за контрола на извоз на стоки и технологии со двојна употреба",
+ "provision": "zakon/2011/sv136-23393#art:1",
+ "quoted_words": "д три работни дена од денот на истекување на рокот да поднесе барање до писарницата на министерот за економија заради донесување на решение од страна на на министерот за економија.\n(7) Формата и содржината на образецот на барањето од ставот (6) на овој член ги пропишува министерот за економија.\n(8)",
+ "reason": "'на на': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=23393",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k0zqv28",
+ "proof_ids": []
+}

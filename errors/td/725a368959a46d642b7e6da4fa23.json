@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "725a368959a46d642b7e6da4fa23",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/2011/13-032-autorisant-le-transfert-a-glencore-exploration",
+ "act_title": "Arrêté n° 13-032 du 17 mai 2011",
+ "provision": "arretes/2011/13-032-autorisant-le-transfert-a-glencore-exploration#art:1",
+ "quoted_words": "Le transfert par Griffiths Energy) (Chad) Ltd à Glencore Exploration (Doseo Borogop) Limited de 33,33% de droits légaux et de jouissance, titres et intérêts indivis attachés aux droits, avantages et obligations de Griffiths Energy (Chad) Ltd.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-13-032-2011-05-17-pr-pm-mep/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02276c457",
+ "proof_ids": []
+}

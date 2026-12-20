@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d7f5b9bb3869c12f40a63a038363",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2005/arrete-2005-12-28-260041",
+ "act_title": "Arrêté du 28 décembre 2005 relatif aux redevances pour services rendus par l'Etat pour la sécurité et la sûreté de l'aviation civile et pris pour l'application des articles R. 611-3, R. 611-4 et R. 611-5 du code de l'aviation civile",
+ "provision": "textes/arrete/2005/arrete-2005-12-28-260041#art:1",
+ "quoted_words": "(iii) Lorsque l'entreprise a également une activité d'entretien selon la partie 145 du règlement (CE) n° 2042/2003 du 20 novembre 2003 de la Commission relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à l'agrément des organismes et",
+ "reason": "cites règlement (CE) n° 2042/2003, which is repealed since 2015-01-05 (replaced by CELEX 32014R1321)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mqetf36",
+ "proof_ids": []
+}

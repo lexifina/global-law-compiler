@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6b969c691eabd844b58d874cc0a0",
+ "country": "eg",
+ "kind": "Punctuation",
+ "act": "قوانين/2016/82-قانون-مكافحة-الهجرة-غير-الشرعية-وتهريب-المهاجرين-ال",
+ "act_title": "قانون مكافحة الهجرة غير الشرعية وتهريب المهاجرين – القانون رقم 82 لسنة 2016",
+ "provision": "قوانين/2016/82-قانون-مكافحة-الهجرة-غير-الشرعية-وتهريب-المهاجرين-ال#art:18",
+ "quoted_words": "تسرى على الجرائم المنصوص عليها فى هذا القانون أحكام المواد أرقام (208 مكررا ً أ و 208 مكررا ً ب و 208 مكرراً ج من قانون الإجراءات الجنائية .",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt2fd80",
+ "proof_ids": []
+}

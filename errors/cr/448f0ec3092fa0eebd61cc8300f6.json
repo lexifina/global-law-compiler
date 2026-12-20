@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "448f0ec3092fa0eebd61cc8300f6",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2007/33948",
+ "act_title": "Decreto Ejecutivo 33948",
+ "provision": "decretos-ejecutivos/2007/33948#art:1",
+ "quoted_words": "Artículo 1º—Se fijan las dietas que devengarán los miembros del Consejo Nacional de Migración por las sesiones ordinarias y extraordinarias, en la suma de de veinticuatro mil ciento cuarenta y un colones con treinta y dos céntimos (¢ 24.141,32).",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=60960&param2=68935&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dcykea0",
+ "proof_ids": []
+}

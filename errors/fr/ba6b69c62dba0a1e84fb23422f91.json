@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ba6b69c62dba0a1e84fb23422f91",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/loi/1994/loi-94-1163",
+ "act_title": "Loi n° 94-1163 du 29 décembre 1994 de finances rectificative pour 1994 (1)",
+ "provision": "textes/loi/1994/loi-94-1163#art:18",
+ "quoted_words": "icle 1698 et les dispositions de l'article 1698 ter s'appliquent à la cotisation à la production sur le sirop d'inuline instituée par l'article 28 du règlement (CE) n° 1785 / 81 du Conseil du 30 juin 1981 modifié par le règlement (CE) n° 133 / 94 du Conseil du 24 janvier 1994.",
+ "reason": "cites règlement (CE) n° 1785 / 81, which is repealed since 1999-09-24 (replaced by CELEX 31999R2038)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mz6t3ef",
+ "proof_ids": []
+}

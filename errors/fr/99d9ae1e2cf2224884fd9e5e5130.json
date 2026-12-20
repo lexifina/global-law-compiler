@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "99d9ae1e2cf2224884fd9e5e5130",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:18",
+ "quoted_words": "5. Les soutiens accordés sur la base des animaux sont contrôlés conformément aux articles 36, 38 et 40 du règlement (CE) n° 2419/2001 susvisé.",
+ "reason": "cites règlement (CE) n° 2419/2001, which is repealed since 2004-05-06 (replaced by CELEX 32004R0796)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h24c7",
+ "proof_ids": []
+}

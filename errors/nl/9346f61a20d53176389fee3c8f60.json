@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9346f61a20d53176389fee3c8f60",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:17",
+ "quoted_words": "3. Binnen vier weken na de kennisgeving, bedoeld in het tweede lid, kan een belanghebbende als bedoeld in artikel 49, derde lid, van verordening (EU) 1151/2012 bedenkingen tegen de aanvraag of het verzoek kenbaar maken bij de Minister.",
+ "reason": "cites verordening (EU) 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxped7",
+ "proof_ids": []
+}

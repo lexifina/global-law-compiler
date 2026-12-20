@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "580a782ba71042441b858eaa5444",
+ "country": "es",
+ "kind": "Outdated name",
+ "act": "ley-1997-003",
+ "act_title": "Ley 3/1997, de 28 de mayo, de Ordenación Farmacéutica de la Región de Murcia.",
+ "provision": "ley-1997-003#art:53",
+ "quoted_words": "El Director general de Salud será competente para imponer sanciones hasta 2.500.000 pesetas.",
+ "reason": "states an amount in Spanish peseta, which ceased on 2002-02-28, in text in force from 2011-01-01",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-21768",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hdqvjca",
+ "proof_ids": []
+}

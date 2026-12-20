@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cad0019351acefb77cf12d6ae49f",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2022/arrete-2022-02-07-394685",
+ "act_title": "Arrêté du 7 février 2022 modifiant l'arrêté du 29 août 2016 portant désignation du site Natura 2000 « Collines du Narbonnais » renommé « Collines d'Ensérune » (zone spéciale de conservation)",
+ "provision": "textes/arrete/2022/arrete-2022-02-07-394685#art:1",
+ "quoted_words": "emplacent les cartes annexées à l'arrêté du 29 août 2016 portant désignation du site Natura 2000 \" Collines d'Ensérune \" zone spéciale de conservation) FR9101439. L'espace ainsi délimité s'étend dans le département de l'Hérault sur tout ou partie du territoire des communes suivantes : Lespignan, Nis",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ngfkt48",
+ "proof_ids": []
+}

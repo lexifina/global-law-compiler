@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77efe98f98863860229357fb65f3",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16387",
+ "act_title": "Real Decreto 1644/2008, de 10 de octubre, por el que se establecen las normas para la comercialización y puesta en servicio de las máquinas.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16387#art:1",
+ "quoted_words": "k) Los productos eléctricos y electrónicos que se incluyan en los ámbitos siguientes, en la medida en que estén cubiertos por la Directiva 73/23/CEE del Consejo, de 19 de febrero de 1973, relativa a la aproximación de las legislaciones de los Estados miembros sobre el material eléctrico destinado a",
+ "reason": "cites Directiva 73/23/CEE, which is repealed since 2007-01-15 (replaced by CELEX 32006L0095)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16387",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr9527a",
+ "proof_ids": []
+}

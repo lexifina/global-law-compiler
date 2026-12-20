@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "902e27c8cf434e51097e1e9d0d7c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:6",
+ "quoted_words": "Conformément aux dispositions du point 4.5 de l'annexe III de la directive 74/408/CEE susvisée, dans le cas des véhicules de catégorie M3, les ancrages pour sièges du véhicule seront considérés comme répondant aux dispositions des paragraphes 4.1 et 4.2 de ladite annexe dès lors que les ancrages de",
+ "reason": "cites directive 74/408/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfee550",
+ "proof_ids": []
+}

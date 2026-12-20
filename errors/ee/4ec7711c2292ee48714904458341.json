@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ec7711c2292ee48714904458341",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/ls",
+ "act_title": "Liiklusseadus (LS)",
+ "provision": "seadused/ls#para:78b-4",
+ "quoted_words": "(6) Tehnilise teenistuse tegevuskategooria määratakse lähtuvalt tehnilise teenistuse pädevusvaldkonnast vastavalt Euroopa Parlamendi ja nõukogu direktiivi 2007/46/EÜ, millega kehtestatakse raamistik mootorsõidukite ja nende haagiste ning selliste sõidukite jaoks mõeldud süsteemide, osade ja eraldi s",
+ "reason": "cites direktiivi 2007/46/EÜ, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://www.riigiteataja.ee/akt/111072026045",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gpqaq07",
+ "proof_ids": []
+}

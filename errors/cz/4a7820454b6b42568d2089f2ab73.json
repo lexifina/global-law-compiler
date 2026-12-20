@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4a7820454b6b42568d2089f2ab73",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/stredocesky/obec-jikev/2025/1",
+ "act_title": "Nařízení obce Jíkev, o zákazu podomního a pochůzkového prodeje a o zákazu některých forem prodeje v energetice",
+ "provision": "local/stredocesky/obec-jikev/2025/1#art:1",
+ "quoted_words": "(2) Za podomní či pochůzkový prodejem se považuje též nabízení a prodej zboží či nabízení a poskytování služeb při výkonu výkonu licencované činnosti držitelem licence nebo při výkonu zprostředkovatelské činnosti v energetických odvětvích podle zákona č. 458/2000 Sb., o podmínkách podnikání a o výko",
+ "reason": "'výkonu výkonu': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP2GZA32LBIPK3G",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e2ap76c",
+ "proof_ids": []
+}

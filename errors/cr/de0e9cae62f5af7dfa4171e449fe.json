@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de0e9cae62f5af7dfa4171e449fe",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1965/3583",
+ "act_title": "Reforma Ingresos para AyA y el ICE",
+ "provision": "leyes/1965/3583#art:3",
+ "quoted_words": "56 de la Ley Nº 2035 de 17 de julio de 1956, reformado por por la Ley Nº",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=33397&param2=35223&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8ez015",
+ "proof_ids": []
+}

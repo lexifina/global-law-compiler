@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58ac80e9da7e1b17d784afdc3203",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "ordin/transporturi/2024/2386",
+ "act_title": "Ordinul nr. 2.386/2024 pentru aprobarea Reglementărilor privind omologarea individuală, eliberarea cărții de identitate și certificarea autenticității vehiculelor rutiere, precum și eliberarea atestatului tehnic pentru mașinile autopropulsate și pentru vehiculele lente - RNTR 7",
+ "provision": "ordin/transporturi/2024/2386#ann:1/text",
+ "quoted_words": "CISPR 12 - Vehicule, bărci și motoare cu ardere internă - Caracteristici de perturbare radio - Limite și metode de măsurare pentru protecția receptoarelor din din exterior",
+ "reason": "'din din': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/286489",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:0208rzsc2",
+ "proof_ids": []
+}

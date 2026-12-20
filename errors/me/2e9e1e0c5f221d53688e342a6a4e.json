@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2e9e1e0c5f221d53688e342a6a4e",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/2020/310068",
+ "act_title": "Zakon o putevima",
+ "provision": "zakon/2020/310068#art:111",
+ "quoted_words": "Za prekršaj iz stava 1 ovog člana kazniće se i fizičko lice novčanom kaznom u iznosu od od 1.500 eura do 2.000 eura.",
+ "reason": "'od od': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/310068",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jhxkq3f",
+ "proof_ids": []
+}

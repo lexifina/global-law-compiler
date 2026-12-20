@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "80a88995d364ae7022c99f048dc9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2010/arrete-2010-02-25-091197",
+ "act_title": "Arrêté du 25 février 2010 portant création d'un traitement relatif au dédouanement en ligne par transmission automatisée (DELTA)",
+ "provision": "textes/arrete/2010/arrete-2010-02-25-091197#art:4",
+ "quoted_words": "Les pièces justificatives se rapportant à la constatation et à la mise à disposition des ressources propres traditionnelles doivent être conservées selon les règles définies à l'article 3 du règlement (CE) n° 1150/2000 du 22 mai 2000.",
+ "reason": "cites règlement (CE) n° 1150/2000, which is repealed since 2013-12-31 (replaced by CELEX 32014R0609)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n4t1a9b",
+ "proof_ids": []
+}

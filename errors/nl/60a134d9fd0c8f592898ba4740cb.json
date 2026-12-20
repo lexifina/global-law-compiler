@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "60a134d9fd0c8f592898ba4740cb",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/gouda/regeling/undated/regeling-2026-CVDR429849",
+ "act_title": "Beleidsregels ten behoeve van de beoordeling van aanvragen ontheffingen op grond van artikel 87 van het Reglement verkeersregels en verkeerstekens 1990.",
+ "provision": "acts/gouda/regeling/undated/regeling-2026-CVDR429849#sec:1.1",
+ "quoted_words": "euronorm 5: de norm voor voertuigen die voldoen aan Richtlijn 2005/55/EG van het Europees Parlement en de Raad van 28 september 2005 inzake de onderlinge aanpassing van wetgevingen van de lidstaten met betrekking tot maatregelen tegen de emissie van verontreinigende gassen en deeltjes door voertuigm",
+ "reason": "cites Richtlijn 2005/55/EG, which is repealed since 2013-12-30 (replaced by CELEX 32009R0595)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR429849/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01ncn3c1f",
+ "proof_ids": []
+}

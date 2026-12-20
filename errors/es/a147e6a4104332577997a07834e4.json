@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a147e6a4104332577997a07834e4",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-19966",
+ "act_title": "Real Decreto 1515/2007, de 16 de noviembre, por el que se aprueba el Plan General de Contabilidad de Pequeñas y Medianas Empresas y los criterios contables específicos para microempresas.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-19966#grupo:2-2",
+ "quoted_words": "b2) Cuando se enajene el inmovilizado financiero o se de de baja del activo por cualquier otro motivo, con abono a cuentas del subgrupo 25.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19966",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr3g937",
+ "proof_ids": []
+}

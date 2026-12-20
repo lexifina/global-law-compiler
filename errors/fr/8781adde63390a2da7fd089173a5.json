@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8781adde63390a2da7fd089173a5",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/03/arrete-2016-03-08-182572",
+ "act_title": "Arrêté du 8 mars 2016 autorisant au titre de l'année 2016 l'ouverture d'examens professionnalisés réservés pour le recrutement d'assistants ingénieurs et fixant le nombre et la répartition des postes offerts à ce recrutement",
+ "provision": "2016/03/arrete-2016-03-08-182572#text",
+ "quoted_words": "ofessionnelle, dûment complétés, doivent être envoyés obligatoirement par voie postale et en recommandé simple au centre organisateur au plus tard le mardi 28 avril 2016 avant minuit, le cachet de la poste faisant foi.\n\nEn cas d'impossibilité de se connecter pour télécharger leur dossier, les candid",
+ "reason": "'mardi 28 avril 2016': 2016-04-28 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kamyf86",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_1ecd52755bd24b35",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

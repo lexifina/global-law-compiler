@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fd9eea8ef1e24f84831073bec75ef06d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/13008_PLU_20250527",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Aurons",
+ "provision": "acts/reglement/2025/13008_PLU_20250527#ann:11~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_13008/7113865521dd5b6d69369b22e208b00c/13008_reglement_20250527.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv1r3b2",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2cda3d64e99e7ac00df5a2ee231d",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei-complementar/2015/118",
+ "act_title": "LEI COMPLEMENTAR N. 118",
+ "provision": "acts/lei-complementar/2015/118#par:9",
+ "quoted_words": "I – excelente (E) – maior de 960 (novecentos) a 1200 (mil e duzentos) pontos - (maior de 80 % a 100 %);",
+ "reason": "'960 (novecentos)': the words say 900, the figures 960",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/97bbe4a9-c7f0-421d-afd3-67bc73665867/resource/5dfeb575-14c2-4cd3-aa71-a76856b21019/download/cigadados_publicacoes_2015_09_23.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007ke32f3",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "865bc9f25bd20f0fb0d9e88af93a",
+ "country": "ro",
+ "kind": "Numbers and dates",
+ "act": "ordin/educatie/2007/634",
+ "act_title": "Ordinul nr. 634/2007 privind organizarea și desfășurarea bacalaureatului român - filiera bilingv-francofonă",
+ "provision": "ordin/educatie/2007/634#art:4",
+ "quoted_words": "Pentru anul scolar 2006-2007, proba anticipată este propusă, în mod facultativ, elevilor din clasa a XI-a care au participat la MIP în timpul anului. Data susținerii probei anticipate pentru 2006-2007 este vineri, 26 mai 2007.",
+ "reason": "'vineri, 26 mai 2007': 2007-05-26 is not a vineri",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/83482",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ro",
+ "provision_key": "p:020gf66a5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_52efb2b50fcd2046",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

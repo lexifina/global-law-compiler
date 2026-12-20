@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7675d06f1c6d74a460da91918c01",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2006/591-BWBR0020586",
+ "act_title": "Wet handhaving consumentenbescherming",
+ "provision": "wet/2006/591-BWBR0020586#art:8-13",
+ "quoted_words": "lid, onderdeel b, van de Implementatiewet buitengerechtelijke geschillenbeslechting consumenten, op wie artikel 14 eerste, tweede of zevende lid van verordening (EU) nr. 524/2013 van toepassing is, en de dienstverlener die een onlinemarktplaats aanbiedt en op wie artikel 14, eerste lid, van verorde",
+ "reason": "cites verordening (EU) nr. 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://wetten.overheid.nl/BWBR0020586",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nssqnc7",
+ "proof_ids": []
+}

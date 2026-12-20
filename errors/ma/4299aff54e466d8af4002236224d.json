@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4299aff54e466d8af4002236224d",
+ "country": "ma",
+ "kind": "Punctuation",
+ "act": "acts/code/1971/2-71-icrc126941",
+ "act_title": "Loi n° 2-71 du 3 joumada II 1391 (26 juillet 1971) modifiant et complétant le dahir n° 1-56-270 du 6 rebia II 1376 (10 novembre 1956) formant code de justice militaire",
+ "provision": "acts/code/1971/2-71-icrc126941#art:2",
+ "quoted_words": "l'enquête préliminaire, par le commissaire du Gouvernement (procureur du Roi,",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://ihl-databases.icrc.org/system/files/national_practice/ni/ME_MA_LN_1380.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "und",
+ "provision_key": "p:01jdatrb0",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:398c58c472373c34aa6975f071b77b5f",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/brussels-capital/2015/2015031436",
+ "act_title": "2 juillet 2015. - Arrêté du Gouvernement de la Région de Bruxelles-Capitale modifiant l'arrêté de l'Exécutif de la Région de Bruxelles-Capitale du 29 juin 1992 relatif aux commissions de concertation",
+ "provision": "arrete/brussels-capital/2015/2015031436#pre",
+ "quoted_words": "00 juillet 2015",
+ "reason": "invalid date",
+ "official_url": "https://etaamb.openjustice.be/fr/2015031436.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "fr",
+ "provision_key": "p:0052jm0fc",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_39fdaca108401565",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

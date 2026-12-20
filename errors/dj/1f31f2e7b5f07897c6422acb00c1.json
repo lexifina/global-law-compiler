@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "1f31f2e7b5f07897c6422acb00c1",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1973/73-1476-sg-at-convocation-du-college-electoral",
+ "act_title": "Arrêté n° 73-1476/SG/AT portant convocation du collège électoral.",
+ "provision": "arretes/1973/73-1476-sg-at-convocation-du-college-electoral#art:1",
+ "quoted_words": "— En vue de procéder au renouvellement des membres de la Chambre des Députés, le collège électoral du Territoire Français des Afars et des Issas est Convoqué pour le dimanche 18 novembre 1978.",
+ "reason": "'dimanche 18 novembre 1978': 1978-11-18 is not a dimanche",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-73-1476-sg-at-portant-convocation-du-college-electoral/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8x8qc2",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_a9e1875d8fc5ca28",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

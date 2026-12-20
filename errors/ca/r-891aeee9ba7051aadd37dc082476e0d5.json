@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:891aeee9ba7051aadd37dc082476e0d5",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2026/law-2026-cqlr-c-c-11-5-4e286437",
+ "act_title": "Charter of Ville de Québec, national capital of Québec",
+ "provision": "acts/statute/2026/law-2026-cqlr-c-c-11-5-4e286437#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahhph19",
+ "proof_ids": []
+}

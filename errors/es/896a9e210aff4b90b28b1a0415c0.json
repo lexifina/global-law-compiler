@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "896a9e210aff4b90b28b1a0415c0",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2007/BOE-A-2007-12946",
+ "act_title": "Ley 15/2007, de 3 de julio, de Defensa de la Competencia.",
+ "provision": "estatal/ley/2007/BOE-A-2007-12946#art:7",
+ "quoted_words": "c) Las operaciones realizadas por sociedades de participación financiera en el sentido del apartado 3 del artículo 5 de la cuarta Directiva 78/660/CEE del Consejo, de 25 de julio de 1978, que adquieran con carácter temporal participaciones en otras empresas, siempre que los derechos de voto inherent",
+ "reason": "cites Directiva 78/660/CEE, which is repealed since 2013-07-18 (replaced by CELEX 32013L0034)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-12946",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hqytw07",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "efe7677fee1acb4dfedeea063883",
+ "country": "mc",
+ "kind": "Numbers and dates",
+ "act": "arretes-municipaux/2024/2024-3560-reglementant-le-stationnement-la-circulation-des",
+ "act_title": "Arrêté municipal n° 2024-3560 du 30 juillet 2024 réglementant le stationnement, la circulation des véhicules et des piétons à l'occasion du 33ème Monaco Yacht Show",
+ "provision": "arretes-municipaux/2024/2024-3560-reglementant-le-stationnement-la-circulation-des#art:14",
+ "quoted_words": "Du lundi 23 septembre à 00 heure 01 au mardi 2 octobre 2024 à 23 heures 59, les emplacements de stationnement matérialisés à l'avenue de la Quarantaine sont réservés à l'usage exclusif des camions de livraison des exposants participant au 33ème Monaco Yacht Show, à l'exception de l'aire de livraison",
+ "reason": "'mardi 2 octobre 2024': 2024-10-02 is not a mardi",
+ "official_url": "https://legimonaco.mc/tnc/arrete-municipal/2024/07-30-2024-3560@2024.08.03/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01jeva048",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_58d34b024dcc034e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

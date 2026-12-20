@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4057dfff197891949b56e47c884e",
+ "country": "np",
+ "kind": "Punctuation",
+ "act": "ऐन/2053/7-नेपाल-नागरिक-उड्डयन-प्राधिकरण-ऐन",
+ "act_title": "",
+ "provision": "ऐन/2053/7-नेपाल-नागरिक-उड्डयन-प्राधिकरण-ऐन#sec:5",
+ "quoted_words": "(झ) वायुयान, वायुयान राख्‍ने स्थान, वायुयान उडान तथा वायुयान सेवा सञ्‍चालन सम्बन्धी व्यवस्था र वायुयान मर्मत तथा परीक्षण सहितको विस्तृत मर्मत ओभरहल) गर्ने स्थानको निरीक्षण गर्ने ।",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ne",
+ "provision_key": "p:01p5jbm78",
+ "proof_ids": []
+}

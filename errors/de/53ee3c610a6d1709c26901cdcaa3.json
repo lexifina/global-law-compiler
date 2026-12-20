@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53ee3c610a6d1709c26901cdcaa3",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/enwg_2005",
+ "act_title": "Gesetz über die Elektrizitäts- und Gasversorgung",
+ "provision": "bund/gesetze/enwg_2005#par:57",
+ "quoted_words": "Hoheitsgebiet Deutschlands liegt, mit den zuständigen Behörden des betroffenen Drittstaates nach Maßgabe des Verfahrens nach Artikel 41 Absatz 1 der Richtlinie 2009/73/EG zusammenarbeiten.\n(2)\nBei der Wahrnehmung der Aufgaben nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Verordnu",
+ "reason": "cites Richtlinie 2009/73/EG, which is repealed since 2024-08-03 (replaced by CELEX 32024L1788)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ewqw8ed",
+ "proof_ids": []
+}

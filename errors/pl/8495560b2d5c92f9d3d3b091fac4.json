@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8495560b2d5c92f9d3d3b091fac4",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2002/1112",
+ "act_title": "Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze",
+ "provision": "acts/DU/2002/1112#art:130",
+ "quoted_words": "żeglugi    powietrznej,    zgodnie   z przepisami    rozporządzenia   nr 391/2013/UE,",
+ "reason": "cites rozporządzenia   nr 391/2013/UE, which is repealed since 2019-12-31 (replaced by CELEX 32019R0317)",
+ "official_url": "https://eli.gov.pl/eli/DU/2002/1112/ogl",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:029ap75f3",
+ "proof_ids": []
+}

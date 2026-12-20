@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bcda11966bacb8bbf65700471d56",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/wallonia-service/2023/2024002233",
+ "act_title": "13 décembre 2023. - Décret contenant le budget général des dépenses de la Région wallonne pour l'année budgétaire 2024",
+ "provision": "decret/wallonia-service/2023/2024002233#art:63",
+ "quoted_words": "ers les articles de base 33.12 et 43.02 (les domaines fonctionnels 109.004 (code SEC 33) et 109.021 (code SEC 43)) du programme 21 programme WBFIN 109) de la division organique 18.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2024002233.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0056j0ee5",
+ "proof_ids": []
+}

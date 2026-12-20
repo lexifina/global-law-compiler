@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "353973b7a86be3bbc3a994ad061a",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/2004/2004-0460-pr-menesup-periodes-des-vacances-interruptives-des-cours-po",
+ "act_title": "Décision n° 2004-0460/PR/MENESUP fixant les périodes des vacances interruptives des cours pour l’année 2004-2005 et la rentrée 2005-2006.",
+ "provision": "decisions/2004/2004-0460-pr-menesup-periodes-des-vacances-interruptives-des-cours-po#art:1",
+ "quoted_words": "| du jeudi 31 mars 2005 après le dernier cours au vendredi 8 mars 2005 inclus",
+ "reason": "'vendredi 8 mars 2005': 2005-03-08 is not a vendredi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n2004-0460-pr-menesup-fixant-les-periodes-des-vacances-interruptives-des-cours-pour-lannee-2004-2005-et-la-rentree-2005-2006/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9f97bd",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_c86740d140c00c0e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

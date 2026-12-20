@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "47cfa3311677865e8cf8cd5d9ea2",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-4482",
+ "act_title": "Real Decreto 170/2008, de 8 de febrero, por el que se delimita la zona de promoción económica de la Comunidad Autónoma de Extremadura.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-4482#art:4",
+ "quoted_words": "El objetivo que se pretende conseguir con la creación de la zona de promoción económica de de la Comunidad Autónoma de Extremadura es impulsar y desarrollar el tejido socioeconómico con especial atención al aumento del nivel de vida en el territorio, en particular en sus zonas más deprimidas, a trav",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-4482",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrcff01",
+ "proof_ids": []
+}

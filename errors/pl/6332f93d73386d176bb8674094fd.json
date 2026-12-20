@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6332f93d73386d176bb8674094fd",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2003/2221",
+ "act_title": "Ustawa z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw oraz rynku chmielu",
+ "provision": "ustawa/2003/2221#art:20",
+ "quoted_words": "- 5) sprawuje urzędowy nadzór w zakresie określonym w rozporządzeniu Komisji (WE) nr 1850/2006 z dnia 14 grudnia 2006 r. ustanawiającym szczegółowe zasady certyfikacji chmielu i produktów chmielowych (Dz. Urz. UE L 355 z 15.12.2006, str. 72, z późn. zm.), zwanym dalej „rozporządzeniem nr 1850/2006”;",
+ "reason": "cites rozporządzeniu Komisji (WE) nr 1850/2006, which is repealed since 2024-03-06 (replaced by CELEX 32024R0602)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2003/2221",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkas02f",
+ "proof_ids": []
+}

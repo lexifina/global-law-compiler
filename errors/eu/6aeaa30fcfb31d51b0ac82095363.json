@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6aeaa30fcfb31d51b0ac82095363",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2023/1616",
+ "act_title": "Commission Delegated Regulation (EU) 2023/1616 of 3 May 2023 supplementing Regulation (EU) 2021/23 of the European Parliament and of the Council with regard to regulatory technical standards specifying the circumstances in which a person is deemed to be independent from the resolution authority and from the central counterparty, the methodology for assessing the value of assets and liabilities of a central counterparty, the separation of the valuations, the methodology for calculating the buffer for additional losses to be included in provisional valuations, and the methodology for carrying out the valuation for the application of the ‘no creditor worse off’ principle (Text with EEA relevance)",
+ "provision": "regulation/2023/1616#art:13",
+ "quoted_words": "subject to significant valuation uncertainty which have a significant impact on the overall valuation for the purpose of Article 24(2) of Regulation (EU 2021/23.\nFor the areas referred to in the first subparagraph, the valuer, or the resolution authority where conducting a provisional valuation pur",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1616",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j619ae4",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4a8bb0057dc02dd54af51aa678d3",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2006/2006-306-chargeant-monsieur-emmanuel-tiando-ministre-du",
+ "act_title": "Décret n° 2006-306 du 29 juin 2006 Chargeant Monsieur Emmanuel TIANDO, Ministre du Travail et de la Fonction Publique de l'intérim de Monsieur Théophile MONTCHO, Ministre de la Culture, des Sports et Loisirs pour compter du mercredi 28 juin au vendredi 05 juillet 2006 inclus",
+ "provision": "decrets/2006/2006-306-chargeant-monsieur-emmanuel-tiando-ministre-du#pre",
+ "quoted_words": "de la Fonction Publique de l'intérim de Monsieur Théophile MONTCHO, Ministre de la Culture, des Sports et Loisirs pour compter du mercredi 28 juin au vendredi 05 juillet 2006 inclus.\nLe Président de la République Chef de l'Etat, Chef du Gouvemement Vu : la loi no 90-032 du I I décembre 1990 portant",
+ "reason": "'vendredi 05 juillet 2006': 2006-07-05 is not a vendredi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2006-306/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005rprr5a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_97181097fa2c0609",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

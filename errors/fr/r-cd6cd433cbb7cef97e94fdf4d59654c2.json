@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cd6cd433cbb7cef97e94fdf4d59654c2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/77139_PLU_20221003",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Courtry",
+ "provision": "acts/reglement/2022/77139_PLU_20221003#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77139/d8b604863f2ba6fcc9c8fc45023b5d1d/77139_reglement_20221003.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx41eb9",
+ "proof_ids": []
+}

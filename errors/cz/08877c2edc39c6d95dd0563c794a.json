@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "08877c2edc39c6d95dd0563c794a",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/jihocesky/obec-dobrohost/2023/3",
+ "act_title": "o místním poplatku za obecní systém odpadového hospodářství",
+ "provision": "local/jihocesky/obec-dobrohost/2023/3#art:7",
+ "quoted_words": "(3) Údaj rozhodný pro osvobození dle odst. 1 a odst. 2 tohoto článku je poplatník povinen ohlásit ve lhůtě do 30 dnů od skutečnosti zakládající nárok na osvobození.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPP7PUQH6ARLGY4M",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e46cpcb",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_d9834c45492c1bc7",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

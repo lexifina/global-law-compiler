@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fc243c50d1fe025fda704d57602fb6a5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/91085_PLU_20251218",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Boissy-sous-Saint-Yon",
+ "provision": "acts/reglement/2025/91085_PLU_20251218#doc:3/title:iv",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_91085/02bedcdc64940977b6da1c0a087af624/91085_reglement_20251218.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029txcq3d",
+ "proof_ids": []
+}

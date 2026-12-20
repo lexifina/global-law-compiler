@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b80b155b5c8bfe935cb81bf0a465",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/portaria/2021/252",
+ "act_title": "PORTARIA N° 252/2021-SEFAZ",
+ "provision": "acts/portaria/2021/252#art:36",
+ "quoted_words": "§ 3° Os eventos previstos nos incisos III, XI, XII, XIII, XVII, XVIII e XXII do § 1° deste artigo serão registrados de forma automática por por meio de sistemas da administração tributária. (cf. Ajuste SINIEF 38/2021 - efeitos a partir de 1° de dezembro de 2021)",
+ "reason": "'por por': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/ddd5d1395590ad5d042587b90064b323?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081vgfb8",
+ "proof_ids": []
+}

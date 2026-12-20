@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c2fe31b3d71e3f4ac3aa042d8e2d10e3",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/29060_PLU_20171214",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Gouesnach",
+ "provision": "acts/reglement/2017/29060_PLU_20171214#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_29060/feb6630068940109abceb5b1c3b67a73/29060_reglement_20171214.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxtw07c",
+ "proof_ids": []
+}

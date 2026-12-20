@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54bc7b2c5c92d91bcc10364610b0",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/2257",
+ "act_title": "DECRETO N° 2257, DE 12 DE SETEMBRO DE 2025",
+ "provision": "acts/decreto/2025/2257#pre",
+ "quoted_words": "O Prefeito de Barra Velha, Estado de Santa Catarina, no uso das atribuições que lhe são conferidas pela pela legislação vigente, e de conformidade com a o artigo 71, inciso VII, da Lei Orgânica Municipal.",
+ "reason": "'pela pela': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a05386f9-18be-4f52-ab03-4986368a5687/resource/22bb7385-34b7-476a-95fa-b6da3d45a04e/download/cigadados_publicacoes_2025_09_12_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006d7r48c",
+ "proof_ids": []
+}

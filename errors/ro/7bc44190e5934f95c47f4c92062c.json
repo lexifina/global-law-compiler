@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7bc44190e5934f95c47f4c92062c",
+ "country": "ro",
+ "kind": "Contradictions",
+ "act": "ro/lege/2015/208",
+ "act_title": "Art. 94(6)(a) computes the coefficient from votes for qualifying lists and independents only, truncated \"fără zecimale, nerot",
+ "provision": "lege/2015/208#art:5",
+ "quoted_words": "(1) Senatorii și deputații se aleg prin scrutin de listă, potrivit principiului reprezentării proporționale.\n(2) Norma de reprezentare pentru alegerea Camerei Deputaților este de un deputat la 73.000 de locuitori.\n(3) Norma de reprezentare pentru alegerea Senatului este de un senator la 168.000 de locuitori.\n(4) Numărul locuitorilor care se iau în calcul este conform populației după domiciliu, raportat de Institutul Național de Statistică la data de 1 ianuarie a anului precedent anului în care au loc alegeri la termen.\n(5) Numărul de mandate pentru Senat, respectiv pentru Camera Deputaților se determină prin raportarea numărului de locuitori al fiecărei circumscripții electorale la normele de reprezentare prevăzute la alin. (2)-(4), la care se adaugă un mandat de senator, respectiv de deputat, pentru ceea ce depășește jumătatea normei de reprezentare, fără ca numărul mandatelor de senator dintr-o circumscripție electorală să fie mai mic de 2, iar cel de deputat, mai mic de 4.\n(6) Numărul de mandate pentru Senat, respectiv pentru Camera Deputaților, pe fiecare circumscripție în parte, sunt prevăzute în anexa nr. 1.\n(7) În cazul alegerilor parlamentare anticipate se iau în calcul datele utilizate la ultimele alegeri parlamentare la termen.",
+ "reason": "Art. 94(6)(a) computes the coefficient from votes for qualifying lists and independents only, truncated \"fără zecimale, nerotunjit\". Art. 94(6)(d) then gives each independent \"câte un mandat\" if they reach that coefficient, with no cap or ranking. With 11 counted votes and 4 seats, the coefficient is 2, so five independents on 2 votes each must all be elected, exceeding the 4 mandates fixed by art. 5 and the annex. No provision shown (94(6)(e) covers only unallocated mandates) resolves the excess, so the two rules cannot both be obeyed.",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/170037",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0200f1473",
+ "proof_ids": [
+  "pf-3c0dfa58635b",
+  "pf-e5be01b208ea"
+ ]
+}

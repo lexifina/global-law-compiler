@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "85f7358f98529308a90c6e8d3e81",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2006/decret-2006-1440",
+ "act_title": "Décret n°2006-1440 du 24 novembre 2006 relatif à l'octroi de dotations et de droits à paiement unique supplémentaires issus de la réserve nationale au titre de la période transitoire et modifiant le code rural.",
+ "provision": "textes/decret/2006/decret-2006-1440#art:4",
+ "quoted_words": "- les montants de référence des exploitations du département au sens de l'article 37 du règlement (CE) n° 1782/2003 du 29 septembre 2003 susvisé, à l'exclusion des montants correspondant aux paiements directs liés à la production laitière mentionnés à l'annexe VI de ce règlement et des montants moye",
+ "reason": "cites règlement (CE) n° 1782/2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00nm576da",
+ "proof_ids": []
+}

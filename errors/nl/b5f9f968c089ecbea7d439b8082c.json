@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5f9f968c089ecbea7d439b8082c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2001/111",
+ "act_title": "Regeling boorduitrusting",
+ "provision": "ministeriele-regeling/2001/111#art:1",
+ "quoted_words": "Uitvoeringsverordening (EU) nr. 1079/2012 van de Commissie van 16 november 2012 tot vaststelling van de eisen voor de kanaalafstand bij mondelinge communicatie in het gemeenschappelijke Europese luchtruim (pbEU 2012, L 320);",
+ "reason": "cites Uitvoeringsverordening (EU) nr. 1079/2012, which is repealed since 2023-10-04 (replaced by CELEX 32023R1770)",
+ "official_url": "https://wetten.overheid.nl/BWBR0012538",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ns3cjbd",
+ "proof_ids": []
+}

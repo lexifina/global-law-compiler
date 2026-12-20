@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4531634dddbe62468ea814640684",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2012/2012029274",
+ "act_title": "14 mai 2012. - Arrêté ministériel fixant le régime des vacances et des congés dans la section secondaire belge de l'Ecole internationale du SHAPE pour l'année scolaire 2012-2013",
+ "provision": "arrete/french-community/2012/2012029274#art:5",
+ "quoted_words": "Les vacances d'été débutent le lundi 1er juillet 2012.",
+ "reason": "'lundi 1er juillet 2012': 2012-07-01 is not a lundi",
+ "official_url": "https://etaamb.openjustice.be/fr/2012029274.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00507pz06",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_31f36ffe19170679",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

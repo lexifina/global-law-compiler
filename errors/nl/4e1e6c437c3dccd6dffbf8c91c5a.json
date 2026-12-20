@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e1e6c437c3dccd6dffbf8c91c5a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/1991/600-BWBR0005289",
+ "act_title": "Burgerlijk Wetboek Boek 6",
+ "provision": "wet/1991/600-BWBR0005289#art:230g",
+ "quoted_words": "v. richtlijn nr. 2002/65/EG: richtlijn nr. 2002/65/EG van het Europees Parlement en de Raad van de Europese Unie van 23 september 2002 betreffende de verkoop op afstand van financiële diensten aan consumenten (PbEG L 271/16);",
+ "reason": "cites richtlijn nr. 2002/65/EG, which is repealed since 2026-06-18 (replaced by CELEX 32023L2673)",
+ "official_url": "https://wetten.overheid.nl/BWBR0005289",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nr7j15c",
+ "proof_ids": []
+}

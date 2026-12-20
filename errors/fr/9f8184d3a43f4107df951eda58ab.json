@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9f8184d3a43f4107df951eda58ab",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-monetaire-et-financier",
+ "act_title": "Code monétaire et financier",
+ "provision": "codes/code-monetaire-et-financier#art:l621-18-5",
+ "quoted_words": "rsonne ayant reçu l'autorisation mentionnée au I ou à l'article L. 613-70 manque à ses obligations au titre des paragraphes 2 et 3 de l'article 59 du règlement (UE) n° 1031/2010 de la Commission européenne du 12 novembre 2010.",
+ "reason": "cites règlement (UE) n° 1031/2010, which is repealed since 2023-12-20 (replaced by CELEX 32023R2830)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00k7kme48",
+ "proof_ids": []
+}

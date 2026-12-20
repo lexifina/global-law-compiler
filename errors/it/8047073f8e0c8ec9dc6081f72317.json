@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8047073f8e0c8ec9dc6081f72317",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1997/10",
+ "act_title": "Norme in materia di valorizzazione e razionale utilizzazione delle risorse idriche e di tutela delle acque dall'inquinamento. Delimitazione degli ambiti territoriali ottimali (A.T.O.) per la gestione del servizio idrico integrato",
+ "provision": "acts/legge-regionale/1997/10#art:5",
+ "quoted_words": "'Agenzia regionale di cui all'articolo 3 del decreto legge 4 dicembre 1993, n. 496, convertito, con modificazioni, nella legge 21 gennaio 1994, n. 61 (Disposizioni urgenti sulla riorganizzazione dei controlli ambientali e istituzione dell'Agenzia nazionale per la protezione dell'ambiente.\n2. In atte",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1998/01/31/097R0930/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqz3616",
+ "proof_ids": []
+}

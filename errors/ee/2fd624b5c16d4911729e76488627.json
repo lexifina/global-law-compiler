@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2fd624b5c16d4911729e76488627",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/maarus/2016/124042019007",
+ "act_title": "Kalapüügieeskiri",
+ "provision": "acts/maarus/2016/124042019007#par:31",
+ "quoted_words": "(2) Lõigetes 1 ja 5 nimetamata juhul ning nõukogu määruse (EÜ) nr 2187/2005 III lisas nimetamata kalaliikide püügil on keelatud kasutada nakkevõrku väiksema silmasuurusega kui 70 mm.",
+ "reason": "cites määruse (EÜ) nr 2187/2005, which is repealed since 2019-08-13 (replaced by CELEX 32019R1241)",
+ "official_url": "https://www.riigiteataja.ee/akt/124042019007",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "et",
+ "provision_key": "p:00gqwks6d",
+ "proof_ids": []
+}

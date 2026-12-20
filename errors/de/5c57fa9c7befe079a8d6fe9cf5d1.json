@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5c57fa9c7befe079a8d6fe9cf5d1",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/146120000000/ortsrecht/benutzungssatzung-der-staedtischen-bibliotheken-dresden",
+ "act_title": "Benutzungssatzung der Städtischen Bibliotheken Dresden",
+ "provision": "kommunen/146120000000/ortsrecht/benutzungssatzung-der-staedtischen-bibliotheken-dresden#par:3",
+ "quoted_words": "(6) Die Leihfrist kann auf Antrag der Benutzerin/des Benutzers vor Ablauf telefonisch, mündlich oder online über das Benutzerkonto (unter katalog.bibo-dresden.de einmal verlängert werden, wenn keine bibliotheksinternen Gründe entgegenstehen. Über weitere Verlängerungen entscheidet die Leitung der SB",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00ewfvkd8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ed03363e55f0ac2ddee7c76781871cae",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/38230_PLU_20170505",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Meyrié",
+ "provision": "acts/reglement/2017/38230_PLU_20170505#chap:2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38230/aa567d88f5da260e45650d8b16458f46/38230_reglement_20170505.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vexgbf",
+ "proof_ids": []
+}

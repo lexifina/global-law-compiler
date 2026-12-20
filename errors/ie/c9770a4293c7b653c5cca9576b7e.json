@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9770a4293c7b653c5cca9576b7e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1995/11-investment-intermediaries-act-1995",
+ "act_title": "Investment Intermediaries Act, 1995",
+ "provision": "acts/1995/11-investment-intermediaries-act-1995#sec:2",
+ "quoted_words": "(e) insurance undertakings as defined in Article 1 of Council Directive 73/239/EEC(1)(1) OJ. No. L.228 16/8/73.",
+ "reason": "cites Directive 73/239/EEC, which is repealed since 2015-12-31 (replaced by CELEX 32009L0138)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1995/act/11/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtcjz0e",
+ "proof_ids": []
+}

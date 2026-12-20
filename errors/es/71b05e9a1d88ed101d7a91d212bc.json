@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71b05e9a1d88ed101d7a91d212bc",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-2694",
+ "act_title": "Real Decreto 64/2010, de 29 de enero, por el que se establece el título de Técnico Deportivo en Espeleología y se fijan sus enseñanzas mínimas y los requisitos de acceso.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-2694#ai:21",
+ "quoted_words": "b. Se han identificado los diferentes tipos de de redes hidrológicas.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-2694",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrrzq05",
+ "proof_ids": []
+}

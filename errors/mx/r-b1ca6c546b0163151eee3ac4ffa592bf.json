@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:b1ca6c546b0163151eee3ac4ffa592bf",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2007",
+ "act_title": "",
+ "provision": "acts/reglamento/2007#scjn:54993",
+ "quoted_words": "miércoles 14 de mayo de 2007",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ktae62f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_1ccb898ad2af205b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

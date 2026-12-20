@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:e33cf804a8074eeaa7c0909ac7f1",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/2014/관상어산업의 육성 및 지원에 관한 법률 시행령",
+ "act_title": "",
+ "provision": "대통령령/2014/관상어산업의 육성 및 지원에 관한 법률 시행령#art:10",
+ "quoted_words": "법 제12조제2항 단서에서 “대통령령으로 정하는 경우”",
+ "reason": "Act 12(2) concerns five-day notification of acceptance, without a proviso. Only Act 12(4) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=270071&efYd=20260326&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

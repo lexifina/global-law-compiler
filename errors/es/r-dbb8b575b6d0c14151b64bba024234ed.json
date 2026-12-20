@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:dbb8b575b6d0c14151b64bba024234ed",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2020/216",
+ "act_title": "DECRETO 216/2020, de 3 de diciembre, por el que se establece la estructura orgánica de la Consellería de Política Social.",
+ "provision": "acts/decree/2020/216#art:35",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2020/20201217/AnuncioG0425-091220-0001_es.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h9h0y39",
+ "proof_ids": []
+}

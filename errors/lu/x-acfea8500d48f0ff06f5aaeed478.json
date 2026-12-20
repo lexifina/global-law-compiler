@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:acfea8500d48f0ff06f5aaeed478",
+ "country": "lu",
+ "kind": "Wrong references",
+ "act": "acts/rgd/2003/2003-02-24-n2",
+ "act_title": "Règlement grand-ducal du 24 février 2003 concernant la mise en décharge des déchets.",
+ "provision": "acts/rgd/2003/2003-02-24-n2#ann:i~2",
+ "quoted_words": "1999/31/CEE",
+ "reason": "1999/31: 27/27 European mentions use EC, consistent with 1999 numbering. Held title: Council Directive 1999/31/EC of 26 April 1999 on the landfill of waste. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2003/02/24/n2/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxtdj13",
+ "proof_ids": []
+}

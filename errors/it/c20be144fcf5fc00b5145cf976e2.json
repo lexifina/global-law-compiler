@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c20be144fcf5fc00b5145cf976e2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2018/29",
+ "act_title": "Disposizioni collegate alla legge di stabilita' per l'anno 2019.",
+ "provision": "acts/legge-regionale/2018/29#art:4",
+ "quoted_words": "Modifica alla legge regionale 6 giugno 2017, n. 13 (Modifiche alla",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2019/04/13/19R00034/s3",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm2xd60",
+ "proof_ids": []
+}

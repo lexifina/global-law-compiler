@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "62148d357bf1a6a6b02824eff29d",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2008/04/18/n1",
+ "act_title": "",
+ "provision": "loi/2008/04/18/n1#art:28",
+ "quoted_words": "(4) Les mesures visées au paragraphe 2 bénéficient d'une subvention en capital dont le taux d'aide est fixé à 40% des frais éligibles. Ce taux est fixé à 50% pour les surfaces situées dans des zones défavorisées au sens de la directive 75/268/CEE.",
+ "reason": "cites directive 75/268/CEE, which is repealed since 1997-06-09 (replaced by CELEX 31997R0950)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j11k21e",
+ "proof_ids": []
+}

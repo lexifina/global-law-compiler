@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53ee492f4b14a70dd27214499fcf",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations",
+ "act_title": "EU Legislation (Aquatic Animal Health) (Jersey) Regulations 2016",
+ "provision": "regulations-and-orders/2016/042-eu-legislation-aquatic-animal-health-regulations#reg:30",
+ "quoted_words": "(a) considers that the disease should be subject in Jersey to a measure that requires approval under Article 43(2) of Directive 2006/88/EC;",
+ "reason": "cites Directive 2006/88/EC, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_42_2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw5tt56",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "29d9e5e6d468d6cb5fffc9a61a7d",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2018/2018-01-31-bop-zamora-13-201800304",
+ "act_title": "Reglamento para la creación y supresión de ficheros de datos de carácter personal de la Diputación Provincial de Zamora el pleno de la diputación provincial",
+ "provision": "acts/reglamento/2018/2018-01-31-bop-zamora-13-201800304#ann:i",
+ "quoted_words": "de de derecho público.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.diputaciondezamora.es/opencms/export/sites/dipu-zamora/servicios/BOP/.Archivos/documentos/BOP/2018/20180131-13.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00h6ntz24",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7fad1edd03c2334a9b9c405d4f12eae9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2019/1645",
+ "act_title": "Lei nº 1645 de 25 de junho de 2019",
+ "provision": "acts/lei/2019/1645#par:2~30",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f822ccbe-ffd2-4d71-92ac-97674f2d2d07/resource/d420e540-9940-49b2-96ab-b3c99186900e/download/cigadados_publicacoes_2019_08_01.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006aggs4d",
+ "proof_ids": []
+}

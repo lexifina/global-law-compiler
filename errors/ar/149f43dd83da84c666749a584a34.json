@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "149f43dd83da84c666749a584a34",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2018/enacom-resolucion-2018-r78785",
+ "act_title": "Resolución 552 -E ENACOM/18",
+ "provision": "acts/resolucion/2018/enacom-resolucion-2018-r78785#text",
+ "quoted_words": "intervención de la la Comisión de Selección Documental, constituida por Resolución CNC Nº 2.006/2012,",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2018/res552.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0027x6h43",
+ "proof_ids": []
+}

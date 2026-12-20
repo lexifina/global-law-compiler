@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:df89b1056b18fa983dac16f728e6f547",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2007/ordenanza-1099",
+ "act_title": "Aprueban el reajuste integral de la Zonificación de los Usos del Suelo de los distritos de San Miguel, Ate, Chaclacayo y Lurigancho - Chosica",
+ "provision": "acts/ordenanza/2007/ordenanza-1099#text",
+ "quoted_words": "los los",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/3llkcgOrKXnAkwg8oUEy_w/*/141855-1.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01ppkcz4e",
+ "proof_ids": []
+}

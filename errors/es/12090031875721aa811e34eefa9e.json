@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12090031875721aa811e34eefa9e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2023/BOE-A-2023-22763",
+ "act_title": "Real Decreto 813/2023, de 8 de noviembre, sobre el régimen jurídico de las empresas de servicios de inversión y de las demás entidades que prestan servicios de inversión.",
+ "provision": "estatal/real-decreto/2023/BOE-A-2023-22763#art:1-63",
+ "quoted_words": "lite la consolidación de la información con datos similares de otras fuentes, con sujeción a las normas específicas contenidas en el capítulo III del Reglamento Delegado (UE) n.º 2017/571, de 2 de junio de 2016, y en los términos previstos en el artículo 84 del Reglamento delegado (UE) n.º 2017/565",
+ "reason": "cites Reglamento Delegado (UE) n.º 2017/571, which is repealed since 2025-11-22 (replaced by CELEX 32025R1143)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-22763",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw1q1a1",
+ "proof_ids": []
+}

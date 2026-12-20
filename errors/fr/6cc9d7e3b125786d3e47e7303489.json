@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6cc9d7e3b125786d3e47e7303489",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-05-23-181213",
+ "act_title": "Arrêté du 23 mai 2011 pris en application des articles R. 521-59, R. 521-60, R. 521-61 et R. 521-63 du code de l'environnement pour le secteur des équipements fixes de protection contre l'incendie",
+ "provision": "textes/arrete/2011/arrete-2011-05-23-181213#art:10",
+ "quoted_words": "Les personnes physiques possédant un certificat au titre de l'article 5 du règlement (CE) n° 304/2008 suivent, au plus tard d'ici le 12 mars 2029, une évaluation de la remise à niveau ponctuelle conformément à l'article 9 du règlement d'exécution (UE) 2025/625. En l'absence de suivi de cette évaluat",
+ "reason": "cites règlement (CE) n° 304/2008, which is repealed since 2025-04-19 (replaced by CELEX 32025R0625)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kczpcfd",
+ "proof_ids": []
+}

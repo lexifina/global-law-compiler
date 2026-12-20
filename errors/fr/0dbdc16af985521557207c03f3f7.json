@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0dbdc16af985521557207c03f3f7",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1980/arrete-1980-06-25-303557",
+ "act_title": "Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP).",
+ "provision": "textes/arrete/1980/arrete-1980-06-25-303557#art:u32",
+ "quoted_words": "r un éclairage réalisé par des blocs autonomes pour habitation satisfaisant à l'aptitude à la fonction définie dans la norme NF C 71-805 décembre 2000). Dans ces conditions, les blocs autonomes d'éclairage de sécurité sont mis automatiquement à l'état de repos dès l'absence de tension en provenance",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvfyka9",
+ "proof_ids": []
+}

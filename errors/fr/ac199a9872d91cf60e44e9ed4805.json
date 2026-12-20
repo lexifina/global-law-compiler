@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac199a9872d91cf60e44e9ed4805",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-02-628338",
+ "act_title": "Arrêté du 2 juin 1999 relatif à la réception des véhicules automobiles et de leurs équipements en matière de contrôle des émissions polluantes.",
+ "provision": "textes/arrete/1999/arrete-1999-06-02-628338#art:13",
+ "quoted_words": "A partir du 1er juin 2003, la vérification de la conformité en service s'effectue conformément aux dispositions du point 7 de l'annexe I de la directive 70/220/CEE, modifiée par la directive 2002/80/CE susvisée, pour les véhicules ayant fait l'objet d'une réception conformément aux dispositions de l",
+ "reason": "cites directive 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42xvd8",
+ "proof_ids": []
+}

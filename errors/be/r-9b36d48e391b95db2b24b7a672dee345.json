@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:9b36d48e391b95db2b24b7a672dee345",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "reglement/brussels-capital/2000/2002031225",
+ "act_title": "14 décembre 2000. - Règlement contenant l'ajustement du budget générale des dépenses de l'agglomération de Bruxelles-Capitale pour l'année budgétaire 2000.",
+ "provision": "reglement/brussels-capital/2000/2002031225#art:3",
+ "quoted_words": "vendredi 8 décembre 2002",
+ "reason": "weekday",
+ "official_url": "https://etaamb.openjustice.be/fr/2002031225.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "fr",
+ "provision_key": "p:004qscefe",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_568588eb3d365ede",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

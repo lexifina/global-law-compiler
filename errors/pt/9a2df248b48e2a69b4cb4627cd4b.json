@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a2df248b48e2a69b4cb4627cd4b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1982/252-a",
+ "act_title": "Decreto-Lei n.º 252-A/82",
+ "provision": "legislacao/decreto-lei/1982/252-a#art:107",
+ "quoted_words": "2) Orientar, coordenar e controlar a actividade das respectivas direcções de serviços, de de acordo com as disposições legais e regulamentares e com as directrizes superiores;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yg4fvdc",
+ "proof_ids": []
+}

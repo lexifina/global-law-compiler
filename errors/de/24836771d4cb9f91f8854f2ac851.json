@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "24836771d4cb9f91f8854f2ac851",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/enstatg_2017",
+ "act_title": "Energiestatistikgesetz",
+ "provision": "bund/gesetze/enstatg_2017#par:13",
+ "quoted_words": "echtlicher Pflichten der Bundesrepublik Deutschland zur Emissionsberichterstattung, zur Berichterstattung im Rahmen des Fortschrittsberichts nach der Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und",
+ "reason": "cites Richtlinie 2009/28/EG, which is repealed since 2021-06-30 (replaced by CELEX 32018L2001)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f5sqg72",
+ "proof_ids": []
+}

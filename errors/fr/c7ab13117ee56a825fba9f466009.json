@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7ab13117ee56a825fba9f466009",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:r621-56",
+ "quoted_words": "En fin d'exercice, les montants recouvrés par l'établissement en application du règlement (CE) n° 1290 / 2005 relatif au financement de la politique agricole commune et qui ont fait l'objet d'une décision de refus d'apurement de la Commission européenne sont reversés au budget national. Les autres m",
+ "reason": "cites règlement (CE) n° 1290 / 2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1306)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7h485d",
+ "proof_ids": []
+}

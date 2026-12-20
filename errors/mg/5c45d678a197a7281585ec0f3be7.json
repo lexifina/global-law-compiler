@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5c45d678a197a7281585ec0f3be7",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "arretes/2013/30181-2013-portant-ouverture-et-organisation-du-concours-d",
+ "act_title": "Arrêté n° 30181/2013 du 10 octobre 2013 portant ouverture et organisation du concours d'entrée en première année à l'Ecole Supérieure des Sciences Agronomiques d'Antananarivo au titre de l'année 2013/2014",
+ "provision": "arretes/2013/30181-2013-portant-ouverture-et-organisation-du-concours-d#art:6",
+ "quoted_words": "Le dossier d’inscription est reçu à partir du lundi 04 octobre 2013 jusqu’au jeudi 07 novembre 2013 à 15h 30:",
+ "reason": "'lundi 04 octobre 2013': 2013-10-04 is not a lundi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=30181/2013#id=42574",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jy6b7fd",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_93ed4ec5d104440f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

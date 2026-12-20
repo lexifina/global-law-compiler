@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2e01a5894ef205ec474a2ac8ce27",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2022/459-2022-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 459/2022 - RESUELVE: ARTÍCULO 1º: AUTORIZAR LA EJECUCIÓN DE LA OBRA DENOMINADA “PROVISIÓN DE GAS NATURAL A VECINOSDE CALLE Nº 120 Y OTRAS – COLONIA VICENTE AGÜERO - DC05045/001 - PROVINCIA DE CÓRDOBA” EN LOS TÉRMINOS DEL ARTÍCULO 16 DE LA LEY N° 24.076 SU REGLAMENTACIÓN Y DE LA RESOLUCIÓN ENARGAS N° I-910/09 P",
+ "provision": "acts/resolucion/2022/459-2022-t9-r9#text",
+ "quoted_words": "solamente a la ejecución de las obras precedentemente descriptas, necesarias para para la distribución de Gas",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=459&Ano=2022&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dc55db",
+ "proof_ids": []
+}

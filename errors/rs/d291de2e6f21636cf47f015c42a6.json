@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d291de2e6f21636cf47f015c42a6",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2018/9-56",
+ "act_title": "Правилник о условима за обављање ваздушног саобраћаја",
+ "provision": "pravilnik/2018/9-56#text",
+ "quoted_words": "ц) Без обзира на став б), излети одређеног трајања између између 13.000 ft и 16.000 ft могу се обављати без залиха кисеоника у складу са SPO.OP.195 став б).",
+ "reason": "'између између': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b89075c8-f87d-4ed6-b1dc-2c7e86dbc6fd",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020p4hr01",
+ "proof_ids": []
+}

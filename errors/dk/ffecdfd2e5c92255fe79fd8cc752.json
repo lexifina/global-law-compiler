@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ffecdfd2e5c92255fe79fd8cc752",
+ "country": "dk",
+ "kind": "Dead references",
+ "act": "lov/2009/384",
+ "act_title": "Lov om tjenesteydelser i det indre marked",
+ "provision": "lov/2009/384#par:12",
+ "quoted_words": "3) områder, der er omfattet af Europa-Parlamentets og Rådets direktiv nr. 95/46/EF af 24. oktober1995 om beskyttelse af fysiske personer i forbindelse med behandling af personoplysninger og om fri udveksling af sådanne oplysninger,",
+ "reason": "cites direktiv nr. 95/46/EF, which is repealed since 2018-05-24 (replaced by CELEX 32016R0679)",
+ "official_url": "https://www.retsinformation.dk/eli/lta/2009/384",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "da",
+ "provision_key": "p:00fetr632",
+ "proof_ids": []
+}

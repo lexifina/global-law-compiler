@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ef5974bf269211a2e1d049005fa844a5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/57415_PLU_20210920",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lorry-lès-Metz",
+ "provision": "acts/reglement/2021/57415_PLU_20210920#doc:2/art:9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57415/7f7c66104c2345a3a6c73c3524035f8c/57415_reglement_20210920.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz2a99a",
+ "proof_ids": []
+}

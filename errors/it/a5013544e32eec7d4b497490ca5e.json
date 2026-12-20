@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a5013544e32eec7d4b497490ca5e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1959/1229",
+ "act_title": "Ordinamento degli ufficiali giudiziari e degli aiutanti ufficiali giudiziari.",
+ "provision": "normativa/dpr/1959/1229#art:30",
+ "quoted_words": "essere data notizia delle sedi vacanti che non debbano essere ricoperta d'ufficio a norma delle disposizioni precedenti. Le domande di trasferimento (debbono essere trasmesse al Ministero, per via gerarchica, nel termine di giorni venti dalla data del Bollettino ufficiale; quelle presentate prima o",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c54c92f",
+ "proof_ids": []
+}

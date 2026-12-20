@@ -1,0 +1,11 @@
+# generated trees, IR and drafts live in the build store, not here
+build/
+store/
+out/
+*.parquet
+*.jsonl
+__pycache__/
+*.pyc
+.lake/
+!/compiler/store/
+!/compiler/tests/store/

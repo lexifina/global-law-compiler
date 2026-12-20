@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2c9823a90364b1e4de27ba21a442",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/ustecky/mesto-vernerice/2022/2",
+ "act_title": "o místním poplatku za užívání veřejného prostranství",
+ "provision": "local/ustecky/mesto-vernerice/2022/2#art:4",
+ "quoted_words": "3) Povinnost ohlásit údaj podle odstavce 2 nebo jeho změnu se nevztahuje na údaj, který může správce poplatku automatizovaným způsobem zjistit z rejstříků nebo evidencí, do nichž má zřízen automatizovaný přístup. Okruh těchto údajů zveřejní správce poplatku na své úřední desce.)",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPLLM4UKY7PR2Y4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e85tq4e",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_3ddbbdbfc1bd4b41",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

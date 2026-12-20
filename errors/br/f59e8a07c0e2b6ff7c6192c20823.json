@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f59e8a07c0e2b6ff7c6192c20823",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/163",
+ "act_title": "DECRETO Nº 163/2020",
+ "provision": "acts/decreto/2020/163#art:1",
+ "quoted_words": "Ao Contribuinte que optar pelo pagamento parcelado, será permitido efetuá-lo em até 06 (cinco) parcelas, com o valor mínimo de R$ 53,86 (cinquenta e três reais e oitenta e seis centavos), sendo seus vencimentos: 05 de março, 05 de abril, 05 de maio, 04 de junho e 06 de julho, do exercício financeiro",
+ "reason": "'06 (cinco)': the words say 5, the figures 6",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/cba969db-bcdb-499d-9c2b-1c2d97edb83a/resource/4377f7c7-5b05-45d7-ac51-91ebcfb83a17/download/cigadados_publicacoes_2020_12_08.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006b0wg9c",
+ "proof_ids": []
+}

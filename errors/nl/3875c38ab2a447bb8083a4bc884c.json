@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3875c38ab2a447bb8083a4bc884c",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2007/344",
+ "act_title": "Landbouwkwaliteitsbesluit 2007",
+ "provision": "amvb/2007/344#art:1",
+ "quoted_words": "– verordening (EU) 543/2011: uitvoeringsverordening (EU) nr. 543/2011 van de Commissie van 7 juni 2011 tot vaststelling van nadere bepalingen voor de toepassing van Verordening (EG) nr. 1234/2007 van de Raad, wat de sectoren groenten en fruit en verwerkte groenten en fruit betreft (PbEU 2011, L 157)",
+ "reason": "cites verordening (EU) 543/2011, which is repealed since 2024-12-31 (replaced by CELEX 32023R2429)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022535",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxnj3b",
+ "proof_ids": []
+}

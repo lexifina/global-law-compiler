@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7f413fcf598775147e010a7359cd",
+ "country": "fi",
+ "kind": "Numbers and dates",
+ "act": "saadoskokoelma/2003/0xxx/116",
+ "act_title": "",
+ "provision": "saadoskokoelma/2003/0xxx/116#par:1",
+ "quoted_words": "asavallan presidentti on ratifioinut 4 päivänä tammikuuta 2002 ja jota koskeva ratifioimiskirja on talletettu Italian tasavallan hallituksen huostaan 29 päivänä helmikuuta 2002, on voimassa 1 päivästä helmikuuta 2003 niin kuin siitä on sovittu.",
+ "reason": "'29 päivänä helmikuuta 2002': no such date",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fi",
+ "provision_key": "p:00jnfh75a",
+ "proof_ids": [
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-c8c3b6cae5a0#date_2002_2_29"
+ ]
+}

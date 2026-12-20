@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35c1158c7f3a5bb50ad11f00cdf3",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1989/18-children-act-1989",
+ "act_title": "Children Act, 1989",
+ "provision": "acts/1989/18-children-act-1989#sec:4",
+ "quoted_words": "(4) Where a child or young person is dealt with under paragraph (a) of subsection (1) he shall be deemed to be boarded out under section 55 of the Health Act, 1953, but the consent of any person under that section shall not be required.",
+ "reason": "cites section 55 of the Health Act, 1953, which Health Act 1953 holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/1989/act/18/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vt2y8ef",
+ "proof_ids": []
+}

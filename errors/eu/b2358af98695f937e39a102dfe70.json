@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2358af98695f937e39a102dfe70",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "eu-legislation/instruments/32020R0687.md",
+ "act_title": "",
+ "provision": "eu-legislation/instruments/32020R0687.md#text",
+ "quoted_words": "2. The extent of the zones shall be set on a case-to-case basis, taking into account factors influencing the risk of spreading the disease. To that end, the the competent authority shall consider the following data and criteria:",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R0687",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "",
+ "proof_ids": []
+}

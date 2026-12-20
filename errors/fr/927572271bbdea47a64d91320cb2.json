@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "927572271bbdea47a64d91320cb2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2008/11/arrete-2008-10-30-766033",
+ "act_title": "Arrêté du 30 octobre 2008 modifiant l'arrêté du 23 septembre 2008 portant ouverture de concours de recrutement de rédacteurs territoriaux",
+ "provision": "2008/11/arrete-2008-10-30-766033#text",
+ "quoted_words": "La date limite de préinscription et de demande de dossiers par voie postale (le cachet de la poste faisant foi), par télécopie ou par courrier électronique, est fixée au jeudi 5 février 2008.",
+ "reason": "'jeudi 5 février 2008': 2008-02-05 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxgsh79",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_6b18402ec34a1f22",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

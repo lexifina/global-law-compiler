@@ -1,0 +1,8420 @@
+{
+ "about": "One entry per check: what it flags, how it works, and where its code is.",
+ "detectors": {
+  "Changed power": {
+   "countries": [
+    "cn",
+    "cr",
+    "es",
+    "eu",
+    "fr",
+    "gi",
+    "id",
+    "ie",
+    "ke",
+    "nl",
+    "pl",
+    "tn"
+   ],
+   "description": "Instrument made under a power that was later changed or repealed",
+   "kinds": [
+    "Changed power"
+   ],
+   "method": "script",
+   "source_function": "rows14",
+   "source_repo": "pipeline/ledger/detect/subsequent.py",
+   "version": "14"
+  },
+  "Changed public body": {
+   "countries": [
+    "au",
+    "gb",
+    "gg",
+    "ie",
+    "im",
+    "je",
+    "lk",
+    "mu",
+    "nz",
+    "ph",
+    "pk",
+    "sg",
+    "za"
+   ],
+   "description": "Provision names a public body that was later renamed or dissolved",
+   "kinds": [
+    "Changed public body"
+   ],
+   "method": "script",
+   "source_function": "rows14",
+   "source_repo": "pipeline/ledger/detect/subsequent.py",
+   "version": "14"
+  },
+  "b7": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "african",
+    "ag",
+    "ai",
+    "al",
+    "aladi",
+    "am",
+    "andean",
+    "ao",
+    "ar",
+    "arab",
+    "aripo",
+    "asean",
+    "asia",
+    "asian",
+    "at",
+    "au",
+    "aw",
+    "ax",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "benelux",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bimstec",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "bq",
+    "br",
+    "brazil",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "caricom",
+    "cd",
+    "cemac",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "cima",
+    "cis",
+    "ck",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "comesa",
+    "council",
+    "cptpp",
+    "cr",
+    "cu",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "d8",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "eac",
+    "eaeu",
+    "ec",
+    "ecb",
+    "eccas",
+    "eccb",
+    "eco",
+    "ecowas",
+    "ee",
+    "eea",
+    "efta",
+    "eg",
+    "er",
+    "es",
+    "esa",
+    "et",
+    "eu",
+    "euratom",
+    "fao",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "france",
+    "ga",
+    "gb",
+    "gcc",
+    "gd",
+    "ge",
+    "geneva",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hague",
+    "hcch",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "iaea",
+    "icao",
+    "id",
+    "ie",
+    "ifad",
+    "il",
+    "ilo",
+    "im",
+    "imf",
+    "imo",
+    "in",
+    "informea",
+    "iq",
+    "ir",
+    "is",
+    "it",
+    "itu",
+    "japan",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kp",
+    "kr",
+    "kw",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mekong",
+    "mercosur",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mo",
+    "mq",
+    "mr",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "nc",
+    "ne",
+    "netherlands",
+    "nf",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "nordic",
+    "np",
+    "nr",
+    "nz",
+    "oapi",
+    "oas",
+    "ohada",
+    "oic",
+    "om",
+    "osce",
+    "pa",
+    "pacer",
+    "pacific",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pr",
+    "ps",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "rcep",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "saarc",
+    "sadc",
+    "sb",
+    "sc",
+    "sco",
+    "sd",
+    "se",
+    "sg",
+    "sh",
+    "si",
+    "sica",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sprep",
+    "sprfmo",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sweden",
+    "sx",
+    "sy",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tk",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tw",
+    "tz",
+    "ua",
+    "uemoa",
+    "ug",
+    "uk",
+    "un",
+    "uncitral",
+    "unesco",
+    "unga",
+    "unido",
+    "upu",
+    "us",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "wco",
+    "wcpfc",
+    "who",
+    "wipo",
+    "wmo",
+    "world",
+    "ws",
+    "wto",
+    "xk",
+    "ye",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "List numbering fault from the bulk scan of all texts",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "bulk7",
+   "source_repo": "pipeline/ledger/detect/align.py",
+   "version": "7"
+  },
+  "b8": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "ao",
+    "ar",
+    "au",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "bq",
+    "br",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ea",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "it",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kw",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mo",
+    "mq",
+    "mr",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "nc",
+    "ne",
+    "nf",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nr",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pr",
+    "ps",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "sb",
+    "sc",
+    "sd",
+    "se",
+    "sg",
+    "sh",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sx",
+    "sy",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tw",
+    "tz",
+    "ua",
+    "ug",
+    "us",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "wf",
+    "ws",
+    "xk",
+    "ye",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Repeated word or list numbering fault found by the bulk scan of all texts",
+   "kinds": [
+    "Repeated word",
+    "Wording"
+   ],
+   "method": "tree",
+   "source_function": "bulk8",
+   "source_repo": "pipeline/ledger/detect/align.py",
+   "version": "8"
+  },
+  "bands": {
+   "countries": [
+    "al",
+    "am",
+    "ar",
+    "az",
+    "be",
+    "bg",
+    "bo",
+    "by",
+    "ch",
+    "co",
+    "cr",
+    "cv",
+    "cz",
+    "de",
+    "eg",
+    "es",
+    "fi",
+    "gb",
+    "gr",
+    "hr",
+    "hu",
+    "id",
+    "in",
+    "intl",
+    "is",
+    "it",
+    "ke",
+    "kz",
+    "lk",
+    "lr",
+    "lu",
+    "me",
+    "mx",
+    "nl",
+    "ph",
+    "pl",
+    "ro",
+    "th",
+    "tn",
+    "ua",
+    "us",
+    "vn"
+   ],
+   "description": "Gaps in coverage: Consecutive integral ranges with a gap or overlap in list rows",
+   "kinds": [
+    "Gaps in coverage"
+   ],
+   "method": "tree",
+   "source_function": "reg bands",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "cjk-num": {
+   "countries": [
+    "cn",
+    "kr"
+   ],
+   "description": "a Gregorian date written YYYY年M月D日 or YYYY년 M월 D일 that is not a calendar date (existing year range and notdate guards; no era years inferred)",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/ledger/detect/rules_cjk.py",
+   "version": "cjk-482b9ec1d898132481cbc63662e4"
+  },
+  "cjk-par": {
+   "countries": [
+    "cn",
+    "jp",
+    "kr",
+    "tw"
+   ],
+   "description": "a full-width bracket （ or ） left unbalanced in zh/ja/ko text after folding width variants; only where the ASCII rule found nothing, one imbalance, no amendment quotes, not after a list label",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "tree",
+   "source_function": null,
+   "source_repo": "pipeline/ledger/detect/rules_cjk.py",
+   "version": "cjk-482b9ec1d898132481cbc63662e4"
+  },
+  "context-swap": {
+   "countries": [
+    "pt"
+   ],
+   "description": "real word in contexts it never has (Portugal)",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/flagging/recall/src/ctxword.py",
+   "version": "0.3"
+  },
+  "correction-unapplied": {
+   "countries": [
+    "pt"
+   ],
+   "description": "the text still has words a published rectification declared wrong (Portugal)",
+   "kinds": [
+    "Other, to classify later"
+   ],
+   "method": "comparison",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/flagging/recall/src/unapplied.py",
+   "version": "0.1"
+  },
+  "courts-apex v2 text checks (appellate punct.py PR regex, narrowed)": {
+   "countries": [
+    "bd",
+    "ca",
+    "gb",
+    "ke",
+    "ng",
+    "ph",
+    "sg",
+    "us",
+    "za",
+    "zm"
+   ],
+   "description": "Doubled or clashing punctuation mark in a court decision (narrowed regex)",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": "one",
+   "source_repo": null,
+   "version": "v2"
+  },
+  "courts-appellate": {
+   "countries": [
+    "al",
+    "ba",
+    "bn",
+    "bs",
+    "gb",
+    "gi",
+    "hr",
+    "lu",
+    "oecs",
+    "pe",
+    "qa",
+    "se",
+    "us",
+    "za"
+   ],
+   "description": "Repeated word, numbering, date or punctuation fault in an appellate court decision (strict text checks)",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "one",
+   "source_repo": null,
+   "version": "v4-links"
+  },
+  "courts-first": {
+   "countries": [
+    "ba",
+    "ch",
+    "cl",
+    "fi",
+    "lu",
+    "nz",
+    "sr",
+    "tr",
+    "ua"
+   ],
+   "description": "Repeated word or date fault in a first-instance court decision",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "one",
+   "source_repo": null,
+   "version": "v1"
+  },
+  "courts-intl": {
+   "countries": [
+    "adb",
+    "au",
+    "benelux",
+    "caricom",
+    "eac",
+    "ecowas",
+    "eea",
+    "epo",
+    "eu",
+    "mercosur",
+    "nato",
+    "oas",
+    "ohada",
+    "pcij",
+    "sl",
+    "uemoa",
+    "un"
+   ],
+   "description": "Repeated word, number or punctuation fault in an international court decision",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "one",
+   "source_repo": null,
+   "version": "v1"
+  },
+  "cross:figures": {
+   "countries": [
+    "al"
+   ],
+   "description": "Different written quantities across versions",
+   "kinds": [
+    "Language differences"
+   ],
+   "method": "comparison",
+   "source_function": "kind figures",
+   "source_repo": "pipeline/checks/detectors/detect/modules/cross_work/ext.py",
+   "version": "1.0"
+  },
+  "cross:implementation": {
+   "countries": [
+    "al",
+    "ch",
+    "it"
+   ],
+   "description": "Different numbers in treaty copies",
+   "kinds": [
+    "Differences in implementation"
+   ],
+   "method": "comparison",
+   "source_function": "kind implementation",
+   "source_repo": "pipeline/checks/detectors/detect/modules/cross_work/ext.py",
+   "version": "1.0"
+  },
+  "cross:languages": {
+   "countries": [
+    "ph",
+    "tn",
+    "za"
+   ],
+   "description": "Different numbers across language versions",
+   "kinds": [
+    "Language differences"
+   ],
+   "method": "comparison",
+   "source_function": "kind languages",
+   "source_repo": "pipeline/checks/detectors/detect/modules/cross_work/ext.py",
+   "version": "1.0"
+  },
+  "cross:may": {
+   "countries": [
+    "al"
+   ],
+   "description": "Different duties (may/shall) across language versions",
+   "kinds": [
+    "Language differences"
+   ],
+   "method": "comparison",
+   "source_function": "kind may",
+   "source_repo": "pipeline/checks/detectors/detect/modules/cross_work/ext.py",
+   "version": "1.0"
+  },
+  "cross:na-07": {
+   "countries": [
+    "us"
+   ],
+   "description": "Boundary coordinates that do not close or do not fit",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "define na-07",
+   "source_repo": "pipeline/checks/modules/cross.py",
+   "version": "1.1"
+  },
+  "d8": {
+   "countries": [
+    "af",
+    "am",
+    "bd",
+    "bg",
+    "by",
+    "cn",
+    "cy",
+    "eg",
+    "et",
+    "ge",
+    "gr",
+    "il",
+    "iq",
+    "ir",
+    "jp",
+    "kg",
+    "kh",
+    "kr",
+    "kz",
+    "la",
+    "lk",
+    "ma",
+    "mk",
+    "mm",
+    "mn",
+    "np",
+    "rs",
+    "ru",
+    "sa",
+    "th",
+    "tj",
+    "tw",
+    "ua"
+   ],
+   "description": "Word printed twice in a row, from the second-round repeated-word scan (channel dup8)",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "dup8",
+   "source_repo": "pipeline/ledger/detect/align.py",
+   "version": "8"
+  },
+  "dp001-cfrref": {
+   "countries": [
+    "us"
+   ],
+   "description": "US CFR references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "us1"
+  },
+  "dp002-shift": {
+   "countries": [
+    "gb"
+   ],
+   "description": "Internal regulation",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp002/shift.py",
+   "version": "20261219.1"
+  },
+  "dp003-inner": {
+   "countries": [
+    "in"
+   ],
+   "description": "IN internal subsection",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "dp004-bounds": {
+   "countries": [
+    "pl"
+   ],
+   "description": "Adjacent plan labels",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp004/rule.py",
+   "version": "20261219.1"
+  },
+  "dp005-depara": {
+   "countries": [
+    "de"
+   ],
+   "description": "DE federal paragraph joins",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp005/pilot.py",
+   "version": "20261219.1"
+  },
+  "dp006-point": {
+   "countries": [
+    "fr"
+   ],
+   "description": "French same-code point references",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp006/pilot.py",
+   "version": "20261219.1"
+  },
+  "dp007-ayat": {
+   "countries": [
+    "id"
+   ],
+   "description": "Indonesian paragraph",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp007/circular.py",
+   "version": "20261219.1"
+  },
+  "dp007-duration": {
+   "countries": [
+    "id"
+   ],
+   "description": "Indonesian definition",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp007d/duration.py",
+   "version": "20261219.1"
+  },
+  "dp008-alinea": {
+   "countries": [
+    "pt"
+   ],
+   "description": "Portuguese same-act letter references",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp008/pilot.py",
+   "version": "20261219.1"
+  },
+  "dp009-cond": {
+   "countries": [
+    "intl"
+   ],
+   "description": "International paragraph",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp009/strict.py",
+   "version": "20261219.1"
+  },
+  "dp009-eeadate": {
+   "countries": [
+    "intl"
+   ],
+   "description": "EEA reference",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp009b/strict.py",
+   "version": "20261219.1"
+  },
+  "dp010-hurange": {
+   "countries": [
+    "hu"
+   ],
+   "description": "Hungarian same-section range references",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "dp010b-hudeep": {
+   "countries": [
+    "hu"
+   ],
+   "description": "Hungarian definitions and title references",
+   "kinds": [
+    "Contradictions",
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "dp011-locator": {
+   "countries": [
+    "ar"
+   ],
+   "description": "Spanish same-act article locator conflict",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp011/locator.py",
+   "version": "20261219.1"
+  },
+  "dp012-sole": {
+   "countries": [
+    "au"
+   ],
+   "description": "AU sole section",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "dp016-sor": {
+   "countries": [
+    "ca"
+   ],
+   "description": "CA subsection",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "dp016b-cross": {
+   "countries": [
+    "ca"
+   ],
+   "description": "CA cross-instrument",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "dp017-euxref": {
+   "countries": [
+    "eu"
+   ],
+   "description": "EU external paragraph pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp017/rule.py",
+   "version": "20261219.1"
+  },
+  "dp021-ordinal": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Paragraph number, external article citation",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp021/rule.py",
+   "version": "20261219.1"
+  },
+  "dup": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "am",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "au-qld",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "br",
+    "br-sc",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ea",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "ge",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "it",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kp",
+    "kr",
+    "kw",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mo",
+    "mq",
+    "mr",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "nc",
+    "ne",
+    "nf",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nr",
+    "nu",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pm",
+    "pr",
+    "ps",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "sb",
+    "sc",
+    "sd",
+    "se",
+    "sg",
+    "sh",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sx",
+    "sy",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tw",
+    "tz",
+    "ua",
+    "ug",
+    "uk-treaty",
+    "us",
+    "us-ca",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "ws",
+    "xk",
+    "ye",
+    "yu",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Repeated word: Adjacent letters with one white space",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "reg dup",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "dup-before-ref": {
+   "countries": [
+    "bg",
+    "br",
+    "by",
+    "kg",
+    "kz",
+    "rs",
+    "ru"
+   ],
+   "description": "Word printed twice just before a reference",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "reviewed",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "dup-scripts": {
+   "countries": [
+    "af",
+    "am",
+    "au",
+    "bd",
+    "bg",
+    "br",
+    "by",
+    "cn",
+    "cy",
+    "eg",
+    "et",
+    "ge",
+    "gr",
+    "il",
+    "intl",
+    "iq",
+    "ir",
+    "jp",
+    "kg",
+    "kh",
+    "kr",
+    "kz",
+    "la",
+    "lk",
+    "ma",
+    "mk",
+    "mm",
+    "mn",
+    "np",
+    "rs",
+    "ru",
+    "sa",
+    "th",
+    "tj",
+    "tn",
+    "tw",
+    "ua"
+   ],
+   "description": "Repeated word from the second shortlist of non-Latin script checks",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "reviewed",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "eu": {
+   "countries": [
+    "ag",
+    "ai",
+    "al",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "aw",
+    "ba",
+    "bb",
+    "be",
+    "bg",
+    "bj",
+    "bm",
+    "bn",
+    "br",
+    "bz",
+    "ca",
+    "cg",
+    "ch",
+    "cl",
+    "co",
+    "cr",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "dk",
+    "do",
+    "ec",
+    "ee",
+    "er",
+    "es",
+    "eu",
+    "fi",
+    "finland",
+    "fj",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gn",
+    "gr",
+    "gw",
+    "hk",
+    "hn",
+    "hr",
+    "hu",
+    "ie",
+    "im",
+    "in",
+    "intl",
+    "is",
+    "it",
+    "je",
+    "kh",
+    "ki",
+    "km",
+    "ky",
+    "li",
+    "lt",
+    "lu",
+    "lv",
+    "mc",
+    "md",
+    "me",
+    "mg",
+    "mk",
+    "ml",
+    "mt",
+    "mv",
+    "mx",
+    "mz",
+    "ng",
+    "ni",
+    "nl",
+    "nz",
+    "oecd",
+    "pa",
+    "pe",
+    "ph",
+    "pl",
+    "pm",
+    "pt",
+    "ro",
+    "sb",
+    "se",
+    "sg",
+    "si",
+    "sk",
+    "sm",
+    "sr",
+    "st",
+    "sx",
+    "tc",
+    "tg",
+    "ua",
+    "ug",
+    "us",
+    "va",
+    "vg",
+    "wf",
+    "za"
+   ],
+   "description": "EU act cited that is repealed or expired, or under the wrong type",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": "eu_faults",
+   "source_repo": "pipeline/checks/modules/engine_refdata.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "figures": {
+   "countries": [
+    "ad",
+    "ae",
+    "african",
+    "ag",
+    "al",
+    "aladi",
+    "am",
+    "andean",
+    "ao",
+    "ar",
+    "asean",
+    "at",
+    "au",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "benelux",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bis",
+    "bj",
+    "bn",
+    "bo",
+    "br",
+    "brazil",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "canada",
+    "caricom",
+    "cd",
+    "cemac",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "cima",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "comesa",
+    "council",
+    "cr",
+    "cu",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "eac",
+    "ebrd",
+    "ec",
+    "ecowas",
+    "ee",
+    "eea",
+    "efta",
+    "eg",
+    "es",
+    "esa",
+    "et",
+    "eu",
+    "fao",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "ge",
+    "gg",
+    "gi",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "icao",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "india",
+    "informea",
+    "io",
+    "iq",
+    "is",
+    "it",
+    "italy",
+    "jm",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kr",
+    "kw",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lnts",
+    "lr",
+    "lt",
+    "lu",
+    "lv",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mercosur",
+    "mexico",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mn",
+    "ms",
+    "mt",
+    "mx",
+    "my",
+    "mz",
+    "nato",
+    "ne",
+    "netherlands",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "nr",
+    "nz",
+    "oapi",
+    "oas",
+    "oecs",
+    "ohada",
+    "osce",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pm",
+    "poland",
+    "pr",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sadc",
+    "sb",
+    "sc",
+    "se",
+    "sg",
+    "si",
+    "sica",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "spain",
+    "sr",
+    "ss",
+    "st",
+    "sweden",
+    "switzerland",
+    "sx",
+    "sy",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tl",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tw",
+    "tz",
+    "ua",
+    "uemoa",
+    "ug",
+    "uk",
+    "un",
+    "unsc",
+    "unts",
+    "upu",
+    "us",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vn",
+    "vu",
+    "wf",
+    "wipo",
+    "world",
+    "xk",
+    "xx",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Number words and figures disagree, or a date that cannot exist",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_figures.py",
+   "version": "0.1"
+  },
+  "formal": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "ag",
+    "al",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "br",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "id",
+    "ie",
+    "im",
+    "in",
+    "ir",
+    "is",
+    "it",
+    "je",
+    "jm",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kr",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mo",
+    "mr",
+    "mt",
+    "mu",
+    "mw",
+    "mx",
+    "my",
+    "my-06",
+    "mz",
+    "na",
+    "ne",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nr",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pr",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "ro-galati",
+    "rs",
+    "ru",
+    "rw",
+    "sb",
+    "sc",
+    "sd",
+    "se",
+    "sg",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sz",
+    "td",
+    "tg",
+    "tj",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tz",
+    "ua",
+    "ug",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "ws",
+    "xk",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Fault found by the combination of methods: formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "formal",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "formal+world": {
+   "countries": [
+    "cw",
+    "ie",
+    "im",
+    "iq",
+    "kr",
+    "ky",
+    "lv",
+    "md",
+    "nl",
+    "np",
+    "pl",
+    "sx",
+    "tc"
+   ],
+   "description": "Fault found by the combination of methods: formal, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "formal",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "gap": {
+   "countries": [
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "am",
+    "au",
+    "ba",
+    "bb",
+    "bd",
+    "bm",
+    "bn",
+    "bs",
+    "bt",
+    "bw",
+    "bz",
+    "ca",
+    "ck",
+    "cm",
+    "cn",
+    "cz",
+    "dm",
+    "ee",
+    "eg",
+    "er",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "gb",
+    "gd",
+    "gg",
+    "gh",
+    "gi",
+    "gm",
+    "gr",
+    "gy",
+    "hk",
+    "hr",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "kn",
+    "kr",
+    "ky",
+    "la",
+    "lb",
+    "lc",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "ly",
+    "mc",
+    "me",
+    "mh",
+    "mk",
+    "mm",
+    "mn",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "my",
+    "na",
+    "nf",
+    "ng",
+    "np",
+    "nr",
+    "nu",
+    "nz",
+    "om",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pw",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sb",
+    "sc",
+    "se",
+    "sg",
+    "si",
+    "sl",
+    "so",
+    "ss",
+    "st",
+    "sz",
+    "tc",
+    "th",
+    "tl",
+    "tm",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tz",
+    "ua",
+    "ug",
+    "us",
+    "uz",
+    "vc",
+    "vg",
+    "vn",
+    "vu",
+    "ws",
+    "ye",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Wording: Incomplete phrases and parallel obligations",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "tree",
+   "source_function": "reg gap",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "jk-alias": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Japanese unclosed definition delimiter",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/local3.py",
+   "version": "jk-1"
+  },
+  "jk-calendar": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Japanese era nonleap February 29; Korean ledger matches suppressed",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/local3.py",
+   "version": "jk-1"
+  },
+  "jk-dup": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Japanese repeated contiguous submission object phrase with particle",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/register.py",
+   "version": "jk-1"
+  },
+  "jk-extent": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Korean amendment date field outside calendar range",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/register39.py",
+   "version": "jk-1"
+  },
+  "jk-mark": {
+   "countries": [
+    "jp",
+    "kr"
+   ],
+   "description": "Double ideographic punctuation or doubled comma/period after Hangul (not ellipsis)",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/register.py",
+   "version": "jk-1"
+  },
+  "jk-pair": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Single unmatched Korean title mark after stack cancellation; box tables excluded",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/release2.py",
+   "version": "jk-1"
+  },
+  "jk-particle": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Korean repeated noun before case particle",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/register39.py",
+   "version": "jk-1"
+  },
+  "jk-repealed": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Japanese operative same-act citation of explicitly deleted article",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/repealed.py",
+   "version": "jk-1"
+  },
+  "jk-shortyear": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Korean three-digit year after modern date in amendment or application clause",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/year7.py",
+   "version": "jk-1"
+  },
+  "jk-spaced": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Korean adjacent repeated three-word ability modifier after Hangul verb stem",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/release2.py",
+   "version": "jk-1"
+  },
+  "jk-topic": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Korean repeated opening subject",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/local3.py",
+   "version": "jk-1"
+  },
+  "jk-void": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Korean later paragraph expressly cites deleted first-paragraph item",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/jk/deleted5.py",
+   "version": "jk-1"
+  },
+  "jud-body": {
+   "countries": [
+    "ar",
+    "au",
+    "benelux",
+    "bj",
+    "br",
+    "bs",
+    "ca",
+    "cd",
+    "cg",
+    "ch",
+    "co",
+    "cr",
+    "cz",
+    "de",
+    "eg",
+    "es",
+    "eu",
+    "fi",
+    "fr",
+    "ge",
+    "gn",
+    "gt",
+    "hr",
+    "hu",
+    "in",
+    "iq",
+    "is",
+    "lt",
+    "lv",
+    "md",
+    "mx",
+    "nl",
+    "nz",
+    "pe",
+    "ph",
+    "pl",
+    "pt",
+    "ro",
+    "ru",
+    "rw",
+    "se",
+    "si",
+    "sk",
+    "tr",
+    "tz",
+    "ua",
+    "un",
+    "us"
+   ],
+   "description": "Court decision record whose body is empty or cut off",
+   "kinds": [
+    "truncatedBody"
+   ],
+   "method": "script",
+   "source_function": "check",
+   "source_repo": "pipeline/checks/detectors/mech/wlmech-jud-89/jcheck_v16_89.py",
+   "version": "jud-0.16"
+  },
+  "jud-dates": {
+   "countries": [
+    "aw",
+    "bg",
+    "bo",
+    "co",
+    "cw",
+    "cz",
+    "de",
+    "eu",
+    "gr",
+    "gt",
+    "hr",
+    "hu",
+    "in",
+    "iq",
+    "is",
+    "it",
+    "lt",
+    "md",
+    "ro",
+    "rs",
+    "sg",
+    "si",
+    "sk",
+    "us"
+   ],
+   "description": "Court decision date that is not a calendar date or lies in the future",
+   "kinds": [
+    "dateMismatch"
+   ],
+   "method": "script",
+   "source_function": "check",
+   "source_repo": "pipeline/checks/detectors/mech/wlmech-jud-89/jcheck_v16_89.py",
+   "version": "jud-0.16"
+  },
+  "jud-ids": {
+   "countries": [
+    "si"
+   ],
+   "description": "Two court decision records with the same decision id or official identifier",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "check",
+   "source_repo": "pipeline/checks/detectors/mech/wlmech-jud-89/jcheck_v16_89.py",
+   "version": "jud-0.16"
+  },
+  "jud-refs": {
+   "countries": [
+    "bg",
+    "cz",
+    "de",
+    "eu",
+    "fr",
+    "hr",
+    "hu",
+    "it",
+    "lt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "si",
+    "sk"
+   ],
+   "description": "Court decision cites a provision that does not exist",
+   "kinds": [
+    "refToMissing"
+   ],
+   "method": "script",
+   "source_function": "check",
+   "source_repo": "pipeline/checks/detectors/mech/wlmech-jud-89/jcheck_v16_89.py",
+   "version": "jud-0.16"
+  },
+  "lint-engine 20def68cc53c figures": {
+   "countries": [
+    "am",
+    "at",
+    "au",
+    "ba",
+    "be",
+    "bo",
+    "br",
+    "ca",
+    "co",
+    "cr",
+    "cz",
+    "de",
+    "do",
+    "dz",
+    "eg",
+    "fi",
+    "fr",
+    "ge",
+    "gr",
+    "gt",
+    "hr",
+    "hu",
+    "il",
+    "in",
+    "it",
+    "lb",
+    "lt",
+    "lv",
+    "ma",
+    "md",
+    "mk",
+    "mn",
+    "nl",
+    "pe",
+    "ph",
+    "pl",
+    "pr",
+    "pt",
+    "ro",
+    "rs",
+    "sg",
+    "si",
+    "sk",
+    "sn",
+    "tr",
+    "us"
+   ],
+   "description": "Number or date fault in a court decision, such as an invalid date (pinned lint engine 20def68cc53c, figures family)",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": null,
+   "version": "v1"
+  },
+  "lint-engine 20def68cc53c wording": {
+   "countries": [
+    "am",
+    "at",
+    "au",
+    "az",
+    "ba",
+    "be",
+    "bj",
+    "bo",
+    "br",
+    "ca",
+    "ci",
+    "co",
+    "cr",
+    "cz",
+    "de",
+    "do",
+    "es",
+    "fi",
+    "fr",
+    "gb",
+    "ge",
+    "gn",
+    "gr",
+    "gt",
+    "hr",
+    "hu",
+    "id",
+    "in",
+    "is",
+    "it",
+    "ke",
+    "kz",
+    "lb",
+    "lk",
+    "lr",
+    "lt",
+    "lu",
+    "lv",
+    "md",
+    "mg",
+    "mk",
+    "ml",
+    "mn",
+    "ng",
+    "nl",
+    "no",
+    "pe",
+    "ph",
+    "pk",
+    "pl",
+    "pr",
+    "pt",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "se",
+    "sg",
+    "si",
+    "sk",
+    "sr",
+    "td",
+    "to",
+    "tr",
+    "us",
+    "uz",
+    "vu",
+    "za"
+   ],
+   "description": "Word printed twice in a court decision (pinned lint engine 20def68cc53c, wording family; same file bytes as 6d35a618)",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_wording.py",
+   "version": "v1"
+  },
+  "logic.fact_band": {
+   "countries": [
+    "cz",
+    "ph"
+   ],
+   "description": "Figure outside the band set by another provision",
+   "kinds": [
+    "Gaps in coverage"
+   ],
+   "method": "script",
+   "source_function": "rows",
+   "source_repo": "pipeline/checks/detectors/detect/modules/logic_work/ext.py",
+   "version": "2"
+  },
+  "logic.gaps": {
+   "countries": [
+    "ad",
+    "ca",
+    "cr",
+    "es",
+    "fr",
+    "ga",
+    "ke",
+    "mt",
+    "na",
+    "pt",
+    "ru",
+    "zw"
+   ],
+   "description": "Ranges leave a boundary value unassigned",
+   "kinds": [
+    "Gaps in coverage"
+   ],
+   "method": "script",
+   "source_function": "reg gaps",
+   "source_repo": "pipeline/checks/modules/logic.py",
+   "version": "1.1"
+  },
+  "logic.impossible": {
+   "countries": [
+    "be"
+   ],
+   "description": "Interval that no value can satisfy",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": "reg impossible",
+   "source_repo": "pipeline/checks/modules/logic.py",
+   "version": "1.1"
+  },
+  "logic.nd-01": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Version and short name disagree (Japanese)",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": "reg nd-01",
+   "source_repo": "pipeline/checks/modules/logic.py",
+   "version": "1.1"
+  },
+  "logic.nd-02": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Counting unit for a period is inconsistent",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": "reg nd-02",
+   "source_repo": "pipeline/checks/modules/logic.py",
+   "version": "1.1"
+  },
+  "logic.nd-03": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Night window stated with impossible hours",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": "reg nd-03",
+   "source_repo": "pipeline/checks/modules/logic.py",
+   "version": "1.0"
+  },
+  "model": {
+   "countries": [
+    "bn",
+    "bz",
+    "cv",
+    "gg",
+    "id-bandung-city-law-jdihn",
+    "in-nagpur",
+    "lr",
+    "nf-norfolk-island-continued",
+    "ng",
+    "pl-krakow",
+    "py-asuncion",
+    "sc",
+    "sl",
+    "za"
+   ],
+   "description": "Fault found by the combination of methods: reading",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "reading",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "model+formal": {
+   "countries": [
+    "ph-bangsamoro"
+   ],
+   "description": "Fault found by the combination of methods: reading, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "reading",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "model+world": {
+   "countries": [
+    "id"
+   ],
+   "description": "Fault found by the combination of methods: reading, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "reading",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "names": {
+   "countries": [
+    "al",
+    "be",
+    "bg",
+    "hr",
+    "it",
+    "md",
+    "nz",
+    "pl",
+    "ro",
+    "sk",
+    "tr",
+    "vn",
+    "za"
+   ],
+   "description": "Outdated name of a body, place or currency from the reference tables",
+   "kinds": [
+    "Outdated name"
+   ],
+   "method": "script",
+   "source_function": "name_faults",
+   "source_repo": "pipeline/checks/modules/engine_refdata.py",
+   "version": "0.1"
+  },
+  "nb-01": {
+   "countries": [
+    "de"
+   ],
+   "description": "Paragraph reference matches the later sibling instead",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": "reg nb-01",
+   "source_repo": "pipeline/checks/modules/refs.py",
+   "version": "1.0"
+  },
+  "nc-01": {
+   "countries": [
+    "fr",
+    "it",
+    "pt"
+   ],
+   "description": "Outlying date for an act number",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "comparison",
+   "source_function": "reg nc-01",
+   "source_repo": "pipeline/checks/modules/refs.py",
+   "version": "1.0"
+  },
+  "nc-02": {
+   "countries": [
+    "be",
+    "dj",
+    "fr",
+    "ga",
+    "gb",
+    "im",
+    "lu",
+    "mg",
+    "ro",
+    "tg"
+   ],
+   "description": "Weekday does not match the date",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "reg nc-02",
+   "source_repo": "pipeline/checks/modules/text.py",
+   "version": "1.1"
+  },
+  "nc-06": {
+   "countries": [
+    "cd",
+    "cg",
+    "fr",
+    "it"
+   ],
+   "description": "Heading and signing dates disagree",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "reg nc-06",
+   "source_repo": "pipeline/checks/modules/text.py",
+   "version": "1.1"
+  },
+  "nc-07": {
+   "countries": [
+    "ad",
+    "be",
+    "cy",
+    "cz",
+    "de",
+    "dk",
+    "ee",
+    "es",
+    "eu",
+    "fi",
+    "fr",
+    "gb",
+    "gi",
+    "gr",
+    "hr",
+    "ie",
+    "im",
+    "it",
+    "li",
+    "lt",
+    "lu",
+    "mt",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "si",
+    "sk"
+   ],
+   "description": "European instrument series differs from year and number",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "comparison",
+   "source_function": "reg nc-07",
+   "source_repo": "pipeline/checks/modules/refs.py",
+   "version": "1.0"
+  },
+  "nd-04": {
+   "countries": [
+    "jp",
+    "mt"
+   ],
+   "description": "Quantity with the wrong dimension",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "reg nd-04",
+   "source_repo": "pipeline/checks/modules/text.py",
+   "version": "1.0"
+  },
+  "nd-05": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Era year before the era began (Japanese)",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "reg nd-05",
+   "source_repo": "pipeline/checks/modules/text.py",
+   "version": "1.0"
+  },
+  "nk-ref-repealed": {
+   "countries": [
+    "cr",
+    "cz",
+    "dk",
+    "fr",
+    "gh",
+    "ie",
+    "ke",
+    "na",
+    "nl",
+    "pt",
+    "sz",
+    "tz",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "provision cites a national act the register records as repealed",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/flagging/newkinds/src/nk_ref_repealed.py",
+   "version": "0.1"
+  },
+  "nk-ref-struck": {
+   "countries": [
+    "cz",
+    "es",
+    "fr",
+    "gr",
+    "hr",
+    "ie",
+    "it",
+    "lu",
+    "ro",
+    "se",
+    "sk"
+   ],
+   "description": "living provision cites an EU act the Court of Justice declared invalid or annulled, or an article struck whole (leads)",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "0.1"
+  },
+  "nk-unexec": {
+   "countries": [
+    "de"
+   ],
+   "description": "official consolidator notes that an amending instruction cannot be carried out (Germany, federal)",
+   "kinds": [
+    "Unapplied change"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/flagging/newkinds/src/nk_unexec.py",
+   "version": "0.1"
+  },
+  "nk-zombie": {
+   "countries": [
+    "us"
+   ],
+   "description": "provision a binding court ruling struck, printed unmarked in the official text (leads)",
+   "kinds": [
+    "Constitutional questions"
+   ],
+   "method": "comparison",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/flagging/newkinds/src/nk_zombie.py",
+   "version": "0.1"
+  },
+  "notes": {
+   "countries": [
+    "ca",
+    "eu",
+    "gb",
+    "im",
+    "na",
+    "sg",
+    "un",
+    "us"
+   ],
+   "description": "Editorial note or punctuation fault on one provision",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "reading",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_punctuation.py",
+   "version": "0.1"
+  },
+  "num": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "am",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "br",
+    "bs",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "ge",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "it",
+    "je",
+    "jm",
+    "jo",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kw",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mq",
+    "ms",
+    "mt",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "ne",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pm",
+    "pr",
+    "ps",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "sb",
+    "sc",
+    "sd",
+    "se",
+    "sg",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tl",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tz",
+    "ua",
+    "ug",
+    "us",
+    "uy",
+    "uz",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "ws",
+    "xk",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Numbers and dates: Calendar, length of year and words versus parenthesised numbers",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": "reg num",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "numbering": {
+   "countries": [
+    "ad",
+    "african",
+    "ag",
+    "al",
+    "am",
+    "andean",
+    "ao",
+    "ar",
+    "arab",
+    "aripo",
+    "asean",
+    "at",
+    "au",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "be",
+    "benelux",
+    "bg",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "bq",
+    "br",
+    "brazil",
+    "bs",
+    "bt",
+    "bw",
+    "bz",
+    "ca",
+    "cd",
+    "cemac",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cl",
+    "cm",
+    "co",
+    "comesa",
+    "council",
+    "cptpp",
+    "cr",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "eac",
+    "ec",
+    "ee",
+    "er",
+    "es",
+    "estonia",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "gb",
+    "ge",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gr",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "hu",
+    "icao",
+    "ie",
+    "ilo",
+    "im",
+    "imo",
+    "in",
+    "is",
+    "italy",
+    "je",
+    "jm",
+    "jp",
+    "ke",
+    "kg",
+    "ki",
+    "km",
+    "kn",
+    "kr",
+    "ky",
+    "kz",
+    "lc",
+    "li",
+    "lk",
+    "lnts",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "md",
+    "me",
+    "mercosur",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mn",
+    "mo",
+    "mt",
+    "mu",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "ne",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nr",
+    "nz",
+    "oapi",
+    "oas",
+    "oecs",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pr",
+    "pt",
+    "py",
+    "rcep",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sadc",
+    "sb",
+    "sc",
+    "sco",
+    "se",
+    "sg",
+    "si",
+    "sica",
+    "sk",
+    "sl",
+    "sn",
+    "so",
+    "spain",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sweden",
+    "sx",
+    "sz",
+    "tg",
+    "tj",
+    "tl",
+    "tm",
+    "to",
+    "tt",
+    "tv",
+    "tw",
+    "tz",
+    "ua",
+    "ug",
+    "un",
+    "us",
+    "uy",
+    "uz",
+    "vc",
+    "ve",
+    "vg",
+    "vu",
+    "ws",
+    "xk",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Duplicate designation or a gap in a list designation",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_numbering.py",
+   "version": "0.1"
+  },
+  "oth-adrdbl": {
+   "countries": [
+    "gr",
+    "hr"
+   ],
+   "description": "Greek, Croatian and Slovene internal repeated letters",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc478/lex.py",
+   "version": "20261219.1"
+  },
+  "oth-adrlex": {
+   "countries": [
+    "gr",
+    "hr",
+    "si"
+   ],
+   "description": "Greek, Croatian and Slovene letter transpositions and deletions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc223/lex.py",
+   "version": "20261219.1"
+  },
+  "oth-adrrep": {
+   "countries": [
+    "gr",
+    "hr",
+    "si"
+   ],
+   "description": "Greek, Croatian and Slovene function-led repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc733/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-aliassplit-01": {
+   "countries": [
+    "co",
+    "pe"
+   ],
+   "description": "Acronym expansion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc499a/rule.py",
+   "version": "20261219.1"
+  },
+  "oth-alprep": {
+   "countries": [
+    "at",
+    "ch"
+   ],
+   "description": "German internal repeat",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc216/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-andeslex": {
+   "countries": [
+    "co",
+    "pe",
+    "ph"
+   ],
+   "description": "Spanish and Philippine English letter doublings, transpositions and deletions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-andpair": {
+   "countries": [
+    "co",
+    "pe",
+    "ph"
+   ],
+   "description": "Spanish and English immediate phrase or conjunction repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc737/latin.py",
+   "version": "20261219.1"
+  },
+  "oth-andrep": {
+   "countries": [
+    "co",
+    "pe",
+    "ph"
+   ],
+   "description": "Spanish and English function-led repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc482/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-angdup": {
+   "countries": [
+    "au",
+    "us"
+   ],
+   "description": "English repeated article, joined function word or repeated phrase",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc469/angdup.py",
+   "version": "20261219.1"
+  },
+  "oth-anglex": {
+   "countries": [
+    "in",
+    "za"
+   ],
+   "description": "English legal spelling or missing word boundary",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-arletra": {
+   "countries": [
+    "ar"
+   ],
+   "description": "Argentine Spanish internal transposition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv011/arletra.py",
+   "version": "20261219.1"
+  },
+  "oth-auinfix": {
+   "countries": [
+    "au"
+   ],
+   "description": "Australian English insertion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv012/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-baltdup": {
+   "countries": [
+    "eu",
+    "lt",
+    "lv"
+   ],
+   "description": "Native repeated term, joined function word or repeated phrase",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc479/baltdup.py",
+   "version": "20261219.1"
+  },
+  "oth-baltlex": {
+   "countries": [
+    "ee"
+   ],
+   "description": "Estonian municipal native word transposition or deletion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc730m/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-baltranspose": {
+   "countries": [
+    "eu",
+    "lt"
+   ],
+   "description": "Adjacent transposition or doubled letter",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc224/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-benlswap": {
+   "countries": [
+    "be"
+   ],
+   "description": "Dutch whole-word adjacent transposition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv013/benlswap.py",
+   "version": "20261219.1"
+  },
+  "oth-brformula": {
+   "countries": [
+    "br"
+   ],
+   "description": "Portuguese municipal formula spelling",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv018/formula.py",
+   "version": "20261219.1"
+  },
+  "oth-cafred": {
+   "countries": [
+    "ca"
+   ],
+   "description": "French interior deletion or adjacent swap",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv016/cafred.py",
+   "version": "20261219.1"
+  },
+  "oth-calendar": {
+   "countries": [
+    "il"
+   ],
+   "description": "Hebrew and parenthetic Gregorian equivalents differ by more than one day",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/pairdate.py",
+   "version": "20261218.1"
+  },
+  "oth-carpathlex": {
+   "countries": [
+    "bg",
+    "hu",
+    "ro"
+   ],
+   "description": "Hungarian, Bulgarian or Romanian native word transposition or deletion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc732/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-coastspell": {
+   "countries": [
+    "dk",
+    "nl",
+    "se"
+   ],
+   "description": "Dutch, Danish or Swedish native word transposition or deletion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc474s/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-comma": {
+   "countries": [
+    "bd",
+    "la"
+   ],
+   "description": "Adjacent commas between two same-script items within a list with single comma and space on each side",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_comma.py",
+   "version": "20261218.1"
+  },
+  "oth-contentpair": {
+   "countries": [
+    "rs",
+    "tr",
+    "ua"
+   ],
+   "description": "Turkish, Serbian and Ukrainian immediate content-led multiword phrase repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc740/native.py",
+   "version": "20261219.1"
+  },
+  "oth-crdrop": {
+   "countries": [
+    "cr"
+   ],
+   "description": "Costa Rican Spanish omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv023b/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-crgaz": {
+   "countries": [
+    "cr"
+   ],
+   "description": "Costa Rican Gazette Spanish omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv023d/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-crswap": {
+   "countries": [
+    "cr"
+   ],
+   "description": "Costa Rican Spanish transposition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv023/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-dachlex": {
+   "countries": [
+    "at",
+    "ch",
+    "de"
+   ],
+   "description": "German legal spelling or missing word boundary",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc471/dachlex.py",
+   "version": "20261219.1"
+  },
+  "oth-dachmun": {
+   "countries": [
+    "ch"
+   ],
+   "description": "German substitution",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc726x/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-dachsub": {
+   "countries": [
+    "at",
+    "ch"
+   ],
+   "description": "German substitution",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc726/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-danube": {
+   "countries": [
+    "bg",
+    "hu",
+    "ro"
+   ],
+   "description": "Bulgarian, Hungarian and Romanian immediate phrase or connective repetition and tripled suffix letters",
+   "kinds": [
+    "Repeated word",
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc222/danube.py",
+   "version": "20261219.1"
+  },
+  "oth-deinfix": {
+   "countries": [
+    "de"
+   ],
+   "description": "German insertion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv005/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-diplomat": {
+   "countries": [
+    "intl"
+   ],
+   "description": "English treaty internal transposition or letter omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv009/diplomat.py",
+   "version": "20261219.1"
+  },
+  "oth-eastform": {
+   "countries": [
+    "jp",
+    "kr",
+    "tw"
+   ],
+   "description": "Native orthographic variants JP KR TW",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc483/native483.py",
+   "version": "20261219.1"
+  },
+  "oth-eastnoun": {
+   "countries": [
+    "kr",
+    "tw"
+   ],
+   "description": "Adjacent content nouns JP KR TW",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc228/native228.py",
+   "version": "20261219.1"
+  },
+  "oth-eastpair": {
+   "countries": [
+    "jp",
+    "kr",
+    "tw"
+   ],
+   "description": "Native grammatical repetition JP KR TW",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc738/native738.py",
+   "version": "20261219.1"
+  },
+  "oth-enedit": {
+   "countries": [
+    "gh",
+    "ke",
+    "ng"
+   ],
+   "description": "English internal transposition or letter omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-enflip": {
+   "countries": [
+    "in"
+   ],
+   "description": "English adjacent transposition or doubled consonant",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc735/enflip.py",
+   "version": "20261219.1"
+  },
+  "oth-engadj": {
+   "countries": [
+    "ca"
+   ],
+   "description": "English statutory terms with single internal letter substitution",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-engletter": {
+   "countries": [
+    "ca"
+   ],
+   "description": "English statutory terms with missing or doubled internal letter",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-englex": {
+   "countries": [
+    "au",
+    "us"
+   ],
+   "description": "English statutory terms with swapped letters or missing word boundary",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc724/englex.py",
+   "version": "20261219.1"
+  },
+  "oth-englocal": {
+   "countries": [
+    "gb"
+   ],
+   "description": "Local planning English internal transpositions and triple letters",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-engpair": {
+   "countries": [
+    "gb"
+   ],
+   "description": "English phrase or article repeat",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc470/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-engrep": {
+   "countries": [
+    "gb",
+    "ie",
+    "nz"
+   ],
+   "description": "English word repeat",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc215/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-engspell": {
+   "countries": [
+    "us"
+   ],
+   "description": "US AU English statutory terms (employe excluded) with missing or doubled internal letter",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.2"
+  },
+  "oth-engsubst": {
+   "countries": [
+    "us"
+   ],
+   "description": "English statutory terms with single internal letter substitution",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-engswap": {
+   "countries": [
+    "gb",
+    "ie",
+    "nz"
+   ],
+   "description": "English internal transpositions and triple letters",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-enpair": {
+   "countries": [
+    "gh",
+    "ke"
+   ],
+   "description": "English repeated article, joined function word or repeated phrase",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc739/enpair.py",
+   "version": "20261219.1"
+  },
+  "oth-enstutter": {
+   "countries": [
+    "ke"
+   ],
+   "description": "English internal character or syllable repetition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc484/enstutter.py",
+   "version": "20261219.1"
+  },
+  "oth-esgroup": {
+   "countries": [
+    "es"
+   ],
+   "description": "Spanish adjacent repeated words",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv015d/esgroup.py",
+   "version": "20261219.1"
+  },
+  "oth-eualias": {
+   "countries": [
+    "eu"
+   ],
+   "description": "EU acronym",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-eudate": {
+   "countries": [
+    "eu"
+   ],
+   "description": "EU cross-act citation conflict",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc241/rule.py",
+   "version": "20261219.1"
+  },
+  "oth-eukey": {
+   "countries": [
+    "eu"
+   ],
+   "description": "English whole-word internal deletion or neighboring keyboard letter",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv017/eukey.py",
+   "version": "20261219.1"
+  },
+  "oth-finpair": {
+   "countries": [
+    "fi"
+   ],
+   "description": "Finnish grammatical phrase repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc475edge/edge.py",
+   "version": "20261219.1"
+  },
+  "oth-fraccord": {
+   "countries": [
+    "be",
+    "fr",
+    "lu"
+   ],
+   "description": "French nominal agreement",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc217/fraccord.py",
+   "version": "20261219.1"
+  },
+  "oth-frlex": {
+   "countries": [
+    "be",
+    "fr",
+    "lu"
+   ],
+   "description": "French administrative spelling near misses",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc472/frlex.py",
+   "version": "20261219.1"
+  },
+  "oth-frmodal": {
+   "countries": [
+    "fr"
+   ],
+   "description": "French modal followed by participle",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv006/modal.py",
+   "version": "20261219.1"
+  },
+  "oth-frpair": {
+   "countries": [
+    "be",
+    "fr",
+    "lu"
+   ],
+   "description": "French repeated elision, joined function word or repeated phrase",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc727/frpair.py",
+   "version": "20261219.1"
+  },
+  "oth-gbintletter": {
+   "countries": [
+    "gb"
+   ],
+   "description": "GB English missing or extra internal letters",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-huinsert": {
+   "countries": [
+    "hu"
+   ],
+   "description": "Hungarian insertion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv010/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-iberpair": {
+   "countries": [
+    "es",
+    "pt"
+   ],
+   "description": "Spanish and Portuguese immediate phrase repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc728/latin.py",
+   "version": "20261219.1"
+  },
+  "oth-idswap": {
+   "countries": [
+    "id"
+   ],
+   "description": "Indonesian adjacent letter transposition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv007/idswap.py",
+   "version": "20261219.1"
+  },
+  "oth-iedrop": {
+   "countries": [
+    "ie"
+   ],
+   "description": "Irish English omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv014/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-inloss": {
+   "countries": [
+    "in"
+   ],
+   "description": "Indian English internal letter omission or Indic syllable repetition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv003/inloss.py",
+   "version": "20261219.1"
+  },
+  "oth-innerpair": {
+   "countries": [
+    "bg",
+    "hu",
+    "ro"
+   ],
+   "description": "Hungarian, Bulgarian or Romanian native word internal repeat",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc477/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-join": {
+   "countries": [
+    "in",
+    "np"
+   ],
+   "description": "Separated Nepali and Gujarati adjacent coordinating conjunctions",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_join.py",
+   "version": "20261218.1"
+  },
+  "oth-jpjoin": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Japanese municipal impossible era dates",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv021/jp.py",
+   "version": "20261219.1"
+  },
+  "oth-kdphrase": {
+   "countries": [
+    "ng"
+   ],
+   "description": "Kaduna English embedded repeated phrase, same-line witness",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc739kd/kdphrase.py",
+   "version": "20261219.1"
+  },
+  "oth-latbase": {
+   "countries": [
+    "ar",
+    "br",
+    "mx"
+   ],
+   "description": "Spanish and Portuguese letter substitutions and insertions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-latlex": {
+   "countries": [
+    "ar",
+    "br",
+    "mx"
+   ],
+   "description": "Spanish and Portuguese letter doublings, transpositions and deletions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-latlexb": {
+   "countries": [
+    "mx"
+   ],
+   "description": "Spanish and Portuguese letter doublings, transpositions and deletions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-latpair": {
+   "countries": [
+    "ar",
+    "br",
+    "mx"
+   ],
+   "description": "Spanish and Portuguese immediate phrase or conjunction repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc481/latin.py",
+   "version": "20261219.1"
+  },
+  "oth-lexecho": {
+   "countries": [
+    "rs",
+    "tr",
+    "ua"
+   ],
+   "description": "Native orthography",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc230b/echochar.py",
+   "version": "20261219.2"
+  },
+  "oth-lexjoin": {
+   "countries": [
+    "tr"
+   ],
+   "description": "Native word boundary",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc230/fusion.py",
+   "version": "20261219.1"
+  },
+  "oth-list": {
+   "countries": [
+    "la"
+   ],
+   "description": "Immediate repeated Lao member inside a coordinated list",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_list.py",
+   "version": "20261218.1"
+  },
+  "oth-ltd1": {
+   "countries": [
+    "lt"
+   ],
+   "description": "LT repeal citation",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc241b/edition.py",
+   "version": "20261219.1"
+  },
+  "oth-lvterm": {
+   "countries": [
+    "lv"
+   ],
+   "description": "Adjacent transposition or omitted letter",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc224c/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-mxecho": {
+   "countries": [
+    "mx"
+   ],
+   "description": "Spanish intra-word echo",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv025/mxecho.py",
+   "version": "20261219.1"
+  },
+  "oth-nativepair": {
+   "countries": [
+    "rs",
+    "tr"
+   ],
+   "description": "Turkish, Serbian and Ukrainian immediate phrase or conjunction repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc485/native.py",
+   "version": "20261219.1"
+  },
+  "oth-nlcluster": {
+   "countries": [
+    "nl"
+   ],
+   "description": "Dutch whole-word cluster insertion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv022/nlcluster.py",
+   "version": "20261219.1"
+  },
+  "oth-nordadjnb": {
+   "countries": [
+    "no"
+   ],
+   "description": "Finnish, Norwegian or Estonian native adjacent repeated word",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc220b/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-nordlex": {
+   "countries": [
+    "ee",
+    "fi",
+    "no"
+   ],
+   "description": "Finnish, Norwegian or Estonian native word transposition or deletion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc730/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-nordpair": {
+   "countries": [
+    "ee",
+    "no"
+   ],
+   "description": "Norwegian and Estonian phrase or Norwegian particle repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc475/nord.py",
+   "version": "20261219.1"
+  },
+  "oth-nordsub": {
+   "countries": [
+    "ee",
+    "fi"
+   ],
+   "description": "Finnish, Norwegian or Estonian native word internal substitution",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc220/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-nzart": {
+   "countries": [
+    "nz"
+   ],
+   "description": "Adjacent incompatible English articles",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc470nz/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-ordinal": {
+   "countries": [
+    "mv"
+   ],
+   "description": "Repeated Dhivehi ordinal within an article citation",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_ordinal.py",
+   "version": "20261218.1"
+  },
+  "oth-pereg": {
+   "countries": [
+    "pe"
+   ],
+   "description": "Peruvian regional Spanish spelling",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv026d/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-phrase": {
+   "countries": [
+    "ge"
+   ],
+   "description": "Georgian repeated conjunction phrase",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_phrase.py",
+   "version": "20261218.1"
+  },
+  "oth-plswap": {
+   "countries": [
+    "pl"
+   ],
+   "description": "Polish whole-word adjacent transposition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv004/plswap.py",
+   "version": "20261219.1"
+  },
+  "oth-ptletra": {
+   "countries": [
+    "pt"
+   ],
+   "description": "Portuguese internal transposition or consonant omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv008/ptletra.py",
+   "version": "20261219.1"
+  },
+  "oth-repeat": {
+   "countries": [
+    "th"
+   ],
+   "description": "Thai continuous spelling: adjacent conjunctions และ or หรือ or formula แห่งพระราชบัญญัติ repeated exactly once. Exclude ambiguous possessive and repeated locations",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_repeat.py",
+   "version": "20261218.1"
+  },
+  "oth-rodrop": {
+   "countries": [
+    "ro"
+   ],
+   "description": "Romanian omission",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv024/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-romjoin": {
+   "countries": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "description": "Missing spaces in IT ES PT fixed phrases and PT ordinal citations",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc218/latin.py",
+   "version": "20261219.1"
+  },
+  "oth-romlocal": {
+   "countries": [
+    "es",
+    "pt"
+   ],
+   "description": "ES PT native local boundary including ordinal citations",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc218b/latin.py",
+   "version": "20261219.1"
+  },
+  "oth-romspell": {
+   "countries": [
+    "es",
+    "it",
+    "pt"
+   ],
+   "description": "Italian immediate phrase repetition and Italian, Spanish and Portuguese consonant tripling",
+   "kinds": [
+    "Repeated word",
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc728b/latin.py",
+   "version": "20261219.1"
+  },
+  "oth-s140native": {
+   "countries": [
+    "es"
+   ],
+   "description": "Catalan adjacent repeated words",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/fo1030s140/native.py",
+   "version": "20261219.1"
+  },
+  "oth-seapair": {
+   "countries": [
+    "dk",
+    "nl",
+    "se"
+   ],
+   "description": "Dutch, Danish or Swedish phrase or preposition repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc729/sea.py",
+   "version": "20261219.1"
+  },
+  "oth-shoreword": {
+   "countries": [
+    "se"
+   ],
+   "description": "Dutch, Danish or Swedish native full single-word repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc474x/shore.py",
+   "version": "20261219.1"
+  },
+  "oth-sklex": {
+   "countries": [
+    "sk"
+   ],
+   "description": "Slovak internal omissions and transpositions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc731b/lex.py",
+   "version": "20261219.1"
+  },
+  "oth-slavcase": {
+   "countries": [
+    "cz",
+    "pl",
+    "sk"
+   ],
+   "description": "Slavic nominal agreement",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc221/agreement.py",
+   "version": "20261219.1"
+  },
+  "oth-slavcivil": {
+   "countries": [
+    "cz"
+   ],
+   "description": "Slavic calendar contradiction pilot",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc748/civil.py",
+   "version": "20261219.1"
+  },
+  "oth-slaveudate": {
+   "countries": [
+    "cz"
+   ],
+   "description": "Directive date contradiction pilot",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc748b/deep.py",
+   "version": "20261219.1"
+  },
+  "oth-slavjoin": {
+   "countries": [
+    "cz",
+    "pl"
+   ],
+   "description": "Slavic nominal fusion",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc731/fusion.py",
+   "version": "20261219.1"
+  },
+  "oth-slavpair": {
+   "countries": [
+    "cz",
+    "pl",
+    "sk"
+   ],
+   "description": "West Slavic immediate phrase or conjunction repetition",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc476/slavic.py",
+   "version": "20261219.1"
+  },
+  "oth-slavrep": {
+   "countries": [
+    "cz",
+    "pl"
+   ],
+   "description": "Slavic word repeat",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc731c/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-sldbl": {
+   "countries": [
+    "si"
+   ],
+   "description": "Additional Slovene internal repeated letters",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc478si/lex.py",
+   "version": "20261219.2"
+  },
+  "oth-splitpair": {
+   "countries": [
+    "dk",
+    "nl",
+    "se"
+   ],
+   "description": "Dutch, Danish or Swedish native missing boundary between words",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc219/orth.py",
+   "version": "20261219.1"
+  },
+  "oth-trswap": {
+   "countries": [
+    "tr"
+   ],
+   "description": "Turkish transposition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv027/repeat.py",
+   "version": "20261219.1"
+  },
+  "oth-usphrase": {
+   "countries": [
+    "us"
+   ],
+   "description": "English statutory terms with real-word confusions",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "oth-vngroup": {
+   "countries": [
+    "vn"
+   ],
+   "description": "Vietnamese adjacent repeated words",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/cv020/vngroup.py",
+   "version": "20261219.1"
+  },
+  "oth-void": {
+   "countries": [
+    "il"
+   ],
+   "description": "Hebrew operative regulations pointing to a deletion marker",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/other/oth_void.py",
+   "version": "20261218.1"
+  },
+  "other": {
+   "countries": [
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "am",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "bs",
+    "bt",
+    "bw",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "ge",
+    "gg",
+    "gh",
+    "gi",
+    "gm",
+    "gn",
+    "gq",
+    "gt",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "kn",
+    "kr",
+    "kw",
+    "ky",
+    "la",
+    "lb",
+    "lc",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "mc",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mr",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "ne",
+    "nf",
+    "ng",
+    "ni",
+    "np",
+    "nr",
+    "nu",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pm",
+    "pr",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "sb",
+    "sc",
+    "sd",
+    "sg",
+    "si",
+    "sl",
+    "sn",
+    "so",
+    "ss",
+    "st",
+    "sv",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tk",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tt",
+    "tv",
+    "tz",
+    "ua",
+    "ug",
+    "us",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "ws",
+    "ye",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Wording: Two pairs of flanks match around a frequent inserted word in other law",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "comparison",
+   "source_function": "reg other",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "outdated": {
+   "countries": [
+    "ad",
+    "au",
+    "be",
+    "bg",
+    "br",
+    "ca",
+    "co",
+    "cz",
+    "de",
+    "ee",
+    "es",
+    "eu",
+    "fr",
+    "gb",
+    "ge",
+    "gh",
+    "gr",
+    "hk",
+    "hr",
+    "ie",
+    "il",
+    "in",
+    "lt",
+    "lv",
+    "nl",
+    "nz",
+    "pe",
+    "pt",
+    "ro",
+    "si",
+    "sk",
+    "sr",
+    "to",
+    "tr",
+    "ua",
+    "us",
+    "uy",
+    "za",
+    "zm"
+   ],
+   "description": "Amount in a currency that had ceased, or another outdated name",
+   "kinds": [
+    "Outdated name"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_outdated.py",
+   "version": "0.1"
+  },
+  "paired comparison": {
+   "countries": [
+    "al",
+    "ar",
+    "au",
+    "az",
+    "br",
+    "bs",
+    "ca",
+    "ch",
+    "co",
+    "cr",
+    "cz",
+    "dk",
+    "es",
+    "fr",
+    "gi",
+    "hk",
+    "hr",
+    "hu",
+    "ie",
+    "in",
+    "it",
+    "je",
+    "kz",
+    "lv",
+    "na",
+    "ng",
+    "nl",
+    "nz",
+    "pa",
+    "tt",
+    "zw"
+   ],
+   "description": "Two official versions of one provision differ in wording",
+   "kinds": [
+    "Differences in implementation"
+   ],
+   "method": "script",
+   "source_function": "rows13",
+   "source_repo": "pipeline/ledger/detect/subsequent.py",
+   "version": "13"
+  },
+  "paired review": {
+   "countries": [
+    "al",
+    "hr",
+    "ie"
+   ],
+   "description": "Fault found in a paired review of two readings",
+   "kinds": [
+    "Differences in implementation"
+   ],
+   "method": "script",
+   "source_function": "credit",
+   "source_repo": null,
+   "version": null
+  },
+  "par": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "am",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "bq",
+    "br",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ea",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "ge",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "it",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kp",
+    "kr",
+    "kw",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mo",
+    "mq",
+    "mr",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "nc",
+    "ne",
+    "nf",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nr",
+    "nu",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pm",
+    "pr",
+    "ps",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "sb",
+    "sc",
+    "sd",
+    "se",
+    "sg",
+    "sh",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sx",
+    "sy",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tw",
+    "tz",
+    "ua",
+    "ug",
+    "us",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "wf",
+    "ws",
+    "xk",
+    "ye",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "Punctuation: Unmatched bracket on one logical line",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "tree",
+   "source_function": "reg par",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "parallel": {
+   "countries": [
+    "gb",
+    "ky",
+    "ms",
+    "na",
+    "us"
+   ],
+   "description": "Fault found by comparing parallel structure of two units (tree)",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "tree",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "rare-variant": {
+   "countries": [
+    "pt"
+   ],
+   "description": "non-word misspelling (Portugal)",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/flagging/recall/src/spell.py",
+   "version": "0.4"
+  },
+  "reading": {
+   "countries": [
+    "ad",
+    "am",
+    "ar",
+    "au",
+    "bd",
+    "be",
+    "br",
+    "caricom",
+    "cn",
+    "cw",
+    "cy",
+    "dj",
+    "dz",
+    "eg",
+    "et",
+    "fr",
+    "gi",
+    "gr",
+    "gt",
+    "gy",
+    "hu",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "iq",
+    "ir",
+    "je",
+    "kg",
+    "ky",
+    "kz",
+    "la",
+    "lc",
+    "md",
+    "mg",
+    "mk",
+    "mn",
+    "mu",
+    "np",
+    "pk",
+    "pl",
+    "ro",
+    "rs",
+    "ru",
+    "sa",
+    "sc",
+    "sn",
+    "tc",
+    "th",
+    "tj",
+    "tr",
+    "tt",
+    "ua",
+    "ug",
+    "us",
+    "ws",
+    "za",
+    "zm"
+   ],
+   "description": "Fault found by reading the official text",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": "0.1"
+  },
+  "reading:blind05": {
+   "countries": [
+    "cm",
+    "ph",
+    "za"
+   ],
+   "description": "Fault found by reading the official text (input blind05)",
+   "kinds": [
+    "Language differences"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples": {
+   "countries": [
+    "ad",
+    "bg",
+    "bw",
+    "co",
+    "de",
+    "do",
+    "er",
+    "fi",
+    "gb",
+    "gr",
+    "hn",
+    "hr",
+    "lc",
+    "lu",
+    "mh",
+    "mt",
+    "np",
+    "ph",
+    "ro",
+    "si",
+    "ua",
+    "za",
+    "zm"
+   ],
+   "description": "Fault found by reading the official text (input examples)",
+   "kinds": [
+    "Gaps in coverage"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/comparison": {
+   "countries": [
+    "comesa",
+    "de",
+    "dz",
+    "et-diredawa",
+    "gt",
+    "gy",
+    "hn",
+    "lr",
+    "my",
+    "na",
+    "ng",
+    "pw",
+    "tt-tobago",
+    "ug",
+    "za",
+    "za-freestateprovince"
+   ],
+   "description": "Fault found by reading the official text (input examples/comparison)",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/control": {
+   "countries": [
+    "cg"
+   ],
+   "description": "Fault found by reading the official text",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/model": {
+   "countries": [
+    "caricom",
+    "comesa",
+    "gi",
+    "gy",
+    "hn",
+    "kn",
+    "mt",
+    "sz",
+    "td"
+   ],
+   "description": "Fault found by reading the official text (input examples/model)",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/records": {
+   "countries": [
+    "bg"
+   ],
+   "description": "Fault found by reading the official text (input examples/records)",
+   "kinds": [
+    "European rules"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/script": {
+   "countries": [
+    "ca",
+    "co",
+    "es",
+    "gt",
+    "im",
+    "kn-nevis",
+    "lc",
+    "lr",
+    "mh",
+    "mt",
+    "mx-guadalajara",
+    "na-gobabismunicipality",
+    "pk",
+    "ru",
+    "sn",
+    "td",
+    "un",
+    "za"
+   ],
+   "description": "Fault found by reading the official text (input examples/script)",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/tree": {
+   "countries": [
+    "cd",
+    "cm",
+    "cv",
+    "dj",
+    "gb",
+    "gt-coban",
+    "hn",
+    "je",
+    "jp",
+    "km",
+    "kn-nevis",
+    "mt",
+    "ro",
+    "ug",
+    "us",
+    "za"
+   ],
+   "description": "Fault found by reading the official text (input examples/tree)",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:examples/z3": {
+   "countries": [
+    "za"
+   ],
+   "description": "Fault found by reading the official text (input examples/z3)",
+   "kinds": [
+    "Language differences"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-adjudicated/lean": {
+   "countries": [
+    "al",
+    "ar",
+    "at",
+    "be",
+    "ca",
+    "caricom",
+    "ch",
+    "cr",
+    "cz",
+    "de",
+    "dz",
+    "ee",
+    "es",
+    "eu",
+    "fr",
+    "ga",
+    "hr",
+    "hu",
+    "is",
+    "it",
+    "jp",
+    "lu",
+    "mc",
+    "me",
+    "ml",
+    "mx",
+    "nl",
+    "nz",
+    "pa",
+    "pe",
+    "pk",
+    "pl",
+    "pt",
+    "ro",
+    "se",
+    "si",
+    "sk",
+    "sn",
+    "sy",
+    "tl",
+    "tr",
+    "tw",
+    "us"
+   ],
+   "description": "Fault found by reading the official text (input wlform-adjudicated/lean)",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-adjudicated/z3": {
+   "countries": [
+    "br",
+    "cg",
+    "co",
+    "cv",
+    "de",
+    "dz",
+    "er",
+    "es",
+    "fi",
+    "gr",
+    "hr",
+    "id",
+    "ke",
+    "km",
+    "kn",
+    "ml",
+    "mt",
+    "mx",
+    "mz",
+    "na",
+    "nf",
+    "ng",
+    "no",
+    "np",
+    "ph",
+    "pk",
+    "pl",
+    "ro",
+    "se",
+    "sn",
+    "sr",
+    "sz",
+    "tr",
+    "tz",
+    "za"
+   ],
+   "description": "Fault found by reading the official text (input wlform-adjudicated/z3)",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-ast/script": {
+   "countries": [
+    "iq",
+    "kr",
+    "ph",
+    "tw"
+   ],
+   "description": "Fault found by reading the official text (input wlform-ast/script)",
+   "kinds": [
+    "Exploration"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-ast/tree": {
+   "countries": [
+    "de",
+    "ee",
+    "es",
+    "ie"
+   ],
+   "description": "Fault found by reading the official text (input wlform-ast/tree)",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-global/comparison": {
+   "countries": [
+    "be",
+    "ie",
+    "mt",
+    "rw",
+    "tz"
+   ],
+   "description": "Fault found by reading the official text (input wlform-global/comparison)",
+   "kinds": [
+    "Exploration"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-intl": {
+   "countries": [
+    "ar",
+    "br",
+    "dk",
+    "es",
+    "fr",
+    "gr",
+    "mx"
+   ],
+   "description": "Fault found by reading the official text (input wlform-intl)",
+   "kinds": [
+    "Exploration"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-intl/script": {
+   "countries": [
+    "mt"
+   ],
+   "description": "Fault found by reading the official text (input wlform-intl/script)",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-lean": {
+   "countries": [
+    "es",
+    "ie"
+   ],
+   "description": "Fault found by reading the official text (input wlform-lean)",
+   "kinds": [
+    "Exploration"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-lean/script": {
+   "countries": [
+    "br",
+    "dj",
+    "es"
+   ],
+   "description": "Fault found by reading the official text (input wlform-lean/script)",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-nation": {
+   "countries": [
+    "co",
+    "cz",
+    "de",
+    "ee",
+    "es",
+    "ie",
+    "jp",
+    "si",
+    "sk",
+    "us"
+   ],
+   "description": "Fault found by reading the official text (input wlform-nation)",
+   "kinds": [
+    "Exploration"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "reading:wlform-z3": {
+   "countries": [
+    "al",
+    "co",
+    "es",
+    "jp",
+    "ph",
+    "xk"
+   ],
+   "description": "Fault found by reading the official text (input wlform-z3)",
+   "kinds": [
+    "Exploration"
+   ],
+   "method": "reading",
+   "source_function": "intake",
+   "source_repo": "pipeline/ledger/detect/build.py",
+   "version": null
+  },
+  "refs": {
+   "countries": [
+    "ar",
+    "at",
+    "bd",
+    "ca",
+    "cr",
+    "cz",
+    "de",
+    "fo",
+    "fr",
+    "ie",
+    "lu",
+    "mg",
+    "na",
+    "nl",
+    "pl",
+    "ug"
+   ],
+   "description": "Cited unit is not in the cited act, or a placeholder reference",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_refs.py",
+   "version": "0.1"
+  },
+  "rtl-date": {
+   "countries": [
+    "eg",
+    "ir",
+    "lb",
+    "ye"
+   ],
+   "description": "invalid logical-order numeric calendar date near a date cue; lunar and Solar ceilings without inferring leap months",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "3d4e6fcd35f7e2ae86a2"
+  },
+  "rtl-month": {
+   "countries": [
+    "bh"
+   ],
+   "description": "named month beyond calendar upper bound; excludes historical Persian uncertainty",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/ar/month.py",
+   "version": "2236128f4c5480a32759"
+  },
+  "rtl-pair": {
+   "countries": [
+    "bh",
+    "eg",
+    "ir",
+    "lb"
+   ],
+   "description": "single unmatched round delimiter in prose or doubled around a number, list controls",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/ar/preview.py",
+   "version": "c14fa1908cdc38734b25"
+  },
+  "rtl-particle": {
+   "countries": [
+    "lb"
+   ],
+   "description": "short particles and particle-led adjacent two-token phrases in running text; excludes disjunctive lists",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/ar/seven/particle.py",
+   "version": "94364ad19b0204b4c81a"
+  },
+  "rtl-repeat": {
+   "countries": [
+    "bh",
+    "eg",
+    "ir",
+    "lb",
+    "ly",
+    "ps",
+    "qa",
+    "sy",
+    "tn",
+    "ye"
+   ],
+   "description": "adjacent repeated 3-4 word phrase with function word and exclusions for names and tabular usage",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "3d4e6fcd35f7e2ae86a2"
+  },
+  "rtl-sep": {
+   "countries": [
+    "af",
+    "bh",
+    "eg",
+    "iq",
+    "ir",
+    "jo",
+    "kw",
+    "lb",
+    "ma",
+    "ps",
+    "qa",
+    "tn",
+    "ye"
+   ],
+   "description": "adjacent Arabic separators between letters, excluding longer runs and common formal contexts",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "3d4e6fcd35f7e2ae86a2"
+  },
+  "rtl-word": {
+   "countries": [
+    "af",
+    "bh",
+    "ir"
+   ],
+   "description": "isolated adjacent long token in running prose after heading and role exclusions",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/ar/preview.py",
+   "version": "c14fa1908cdc38734b25"
+  },
+  "sc232-siid": {
+   "countries": [
+    "gb",
+    "ie"
+   ],
+   "description": "Domestic instrument identity",
+   "kinds": [
+    "Numbers and dates",
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc232/rule.py",
+   "version": "20261219.1"
+  },
+  "sc234-d1fr": {
+   "countries": [
+    "fr"
+   ],
+   "description": "French numbered domestic citations",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc234/intake.py",
+   "version": "20261219.1"
+  },
+  "sc235-actdate": {
+   "countries": [
+    "es",
+    "pt"
+   ],
+   "description": "Domestic instrument date",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc235/widecheck.py",
+   "version": "20261219.1"
+  },
+  "sc237-cross": {
+   "countries": [
+    "ee"
+   ],
+   "description": "EE cross-act repeal",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc237c/cross.py",
+   "version": "20261219.1"
+  },
+  "sc237-tomb": {
+   "countries": [
+    "ee"
+   ],
+   "description": "EE same regulation repeal",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc237/rule.py",
+   "version": "20261219.1"
+  },
+  "sc239-treaty": {
+   "countries": [
+    "ro"
+   ],
+   "description": "RO treaty designator",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc240-issue": {
+   "countries": [
+    "hr"
+   ],
+   "description": "Croatian journal issue",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc242-title": {
+   "countries": [
+    "za"
+   ],
+   "description": "Number-title",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc242/rule.py",
+   "version": "20261219.1"
+  },
+  "sc243-dms": {
+   "countries": [
+    "ar"
+   ],
+   "description": "Argentine coordinate notation",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc243/verify.py",
+   "version": "20261219.1"
+  },
+  "sc244-title": {
+   "countries": [
+    "pe"
+   ],
+   "description": "Number-title",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc244/rule.py",
+   "version": "20261219.1"
+  },
+  "sc247-issue": {
+   "countries": [
+    "tr"
+   ],
+   "description": "Turkish citation date",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc247/rule.py",
+   "version": "20261219.1"
+  },
+  "sc247-sym": {
+   "countries": [
+    "rs"
+   ],
+   "description": "Serbian symbol conflict",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc457-series": {
+   "countries": [
+    "be",
+    "cz",
+    "es",
+    "hr",
+    "ie",
+    "pt",
+    "ro"
+   ],
+   "description": "Instrument series mismatch",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc457/deps/series457.py",
+   "version": "1a0ae0e0e7016d78327909e6660b"
+  },
+  "sc487-actno": {
+   "countries": [
+    "gb",
+    "ie",
+    "nz"
+   ],
+   "description": "Domestic title-number",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc487/citation.py",
+   "version": "20261219.1"
+  },
+  "sc489-card": {
+   "countries": [
+    "fr"
+   ],
+   "description": "French closed list quantities",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc489/pilot.py",
+   "version": "20261219.1"
+  },
+  "sc491-dkdom": {
+   "countries": [
+    "dk"
+   ],
+   "description": "DK statutory title",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc491/rule.py",
+   "version": "20261219.1"
+  },
+  "sc492-food": {
+   "countries": [
+    "no"
+   ],
+   "description": "NO definition",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc492/food.py",
+   "version": "20261219.1"
+  },
+  "sc494-notice": {
+   "countries": [
+    "ro"
+   ],
+   "description": "RO protection notices",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc495-interval": {
+   "countries": [
+    "hr"
+   ],
+   "description": "Croatian interval",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc496-treaty": {
+   "countries": [
+    "eu"
+   ],
+   "description": "EU regulation designator",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc497-form": {
+   "countries": [
+    "in"
+   ],
+   "description": "IN dated form IPC repeal",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc497/form.py",
+   "version": "20261219.1"
+  },
+  "sc498-mxref": {
+   "countries": [
+    "mx"
+   ],
+   "description": "Domestic D1",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc498/rule.py",
+   "version": "20261219.1"
+  },
+  "sc499-amend": {
+   "countries": [
+    "co",
+    "ph"
+   ],
+   "description": "Amendment heading",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc499/rule.py",
+   "version": "20261219.1"
+  },
+  "sc499-twin": {
+   "countries": [
+    "ph"
+   ],
+   "description": "Paired amendment",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc499t/rule.py",
+   "version": "20261219.1"
+  },
+  "sc502-domref": {
+   "countries": [
+    "rs",
+    "tr"
+   ],
+   "description": "Domestic D1",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc502/rule.py",
+   "version": "20261219.1"
+  },
+  "sc742-gloss": {
+   "countries": [
+    "gb"
+   ],
+   "description": "Cross-Act section gloss",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc742/gloss.py",
+   "version": "20261219.1"
+  },
+  "sc743-seil": {
+   "countries": [
+    "de"
+   ],
+   "description": "DE Saxony D1",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc743/hook.py",
+   "version": "20261219.1"
+  },
+  "sc744-date": {
+   "countries": [
+    "fr"
+   ],
+   "description": "French instrument date mismatches",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc744/pilot.py",
+   "version": "20261219.1"
+  },
+  "sc746-date": {
+   "countries": [
+    "dk"
+   ],
+   "description": "Danish instrument date mismatches",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc746/scan.py",
+   "version": "20261219.1"
+  },
+  "sc749-crrdate": {
+   "countries": [
+    "hu"
+   ],
+   "description": "HU CRR citation date",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc750-domdate": {
+   "countries": [
+    "hr"
+   ],
+   "description": "Domestic citation date disagreement",
+   "kinds": [
+    "Contradictions"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc750e/stage.py",
+   "version": "20261219.1"
+  },
+  "sc750-domref": {
+   "countries": [
+    "gr",
+    "hr"
+   ],
+   "description": "Domestic repeal citations",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc750/intake.py",
+   "version": "20261219.2"
+  },
+  "sc751-issue": {
+   "countries": [
+    "eu"
+   ],
+   "description": "EU journal issue",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc752-inref": {
+   "countries": [
+    "in"
+   ],
+   "description": "Domestic repeal citations",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc752/pilot.py",
+   "version": "20261219.1"
+  },
+  "sc753-brdate": {
+   "countries": [
+    "br"
+   ],
+   "description": "Brazilian instrument date mismatches",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc753-weekday": {
+   "countries": [
+    "br"
+   ],
+   "description": "Brazilian weekday mismatches",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "sc754-coyear": {
+   "countries": [
+    "co"
+   ],
+   "description": "Colombian instrument date mismatches",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc754x/route.py",
+   "version": "20261219.1"
+  },
+  "sc755-intdel": {
+   "countries": [
+    "kr",
+    "tw"
+   ],
+   "description": "Explicit deletion, internal article citation",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc755/rule.py",
+   "version": "20261219.1"
+  },
+  "sc757-adopt": {
+   "countries": [
+    "tr"
+   ],
+   "description": "Turkish citation date",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "script": {
+   "countries": [
+    "bz",
+    "kn-nevis"
+   ],
+   "description": "Fault found by the combination of methods: script",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+formal": {
+   "countries": [
+    "id-bandung-city-law-jdihn",
+    "mx-guadalajara"
+   ],
+   "description": "Fault found by the combination of methods: script, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+formal+world": {
+   "countries": [
+    "mh"
+   ],
+   "description": "Fault found by the combination of methods: script, formal, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+model+formal": {
+   "countries": [
+    "lr"
+   ],
+   "description": "Fault found by the combination of methods: script, reading, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+model+formal+world": {
+   "countries": [
+    "ad",
+    "hr-dubrovnik",
+    "me"
+   ],
+   "description": "Fault found by the combination of methods: script, reading, formal, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+model+world": {
+   "countries": [
+    "st"
+   ],
+   "description": "Fault found by the combination of methods: script, reading, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree": {
+   "countries": [
+    "cv",
+    "gg",
+    "in",
+    "lr"
+   ],
+   "description": "Fault found by the combination of methods: script, tree",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+formal": {
+   "countries": [
+    "id",
+    "ie",
+    "kn"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+formal+world": {
+   "countries": [
+    "cr",
+    "mz",
+    "ng"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, formal, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+model": {
+   "countries": [
+    "hr",
+    "id",
+    "il"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, reading",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+model+formal": {
+   "countries": [
+    "bn"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, reading, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+model+formal+world": {
+   "countries": [
+    "bb",
+    "cm",
+    "er",
+    "gt",
+    "ke"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, reading, formal, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+model+world": {
+   "countries": [
+    "sg"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, reading, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+tree+world": {
+   "countries": [
+    "ky",
+    "ve"
+   ],
+   "description": "Fault found by the combination of methods: script, tree, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "script+world": {
+   "countries": [
+    "ph-bangsamoro"
+   ],
+   "description": "Fault found by the combination of methods: script, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "script",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "scs-cad1": {
+   "countries": [
+    "ca"
+   ],
+   "description": "Canadian domestic repeal references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc231/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dachact": {
+   "countries": [
+    "ch"
+   ],
+   "description": "German-language external act references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc488x/whole.py",
+   "version": "20261219.1"
+  },
+  "scs-dachref": {
+   "countries": [
+    "de"
+   ],
+   "description": "German-language domestic section references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc488/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-domref": {
+   "countries": [
+    "es"
+   ],
+   "description": "Spanish domestic repeal references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc745/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp002-def": {
+   "countries": [
+    "gb"
+   ],
+   "description": "Road term wording",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp002def/defrule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp003-adj": {
+   "countries": [
+    "in"
+   ],
+   "description": "IN repeated definition wording",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "scs-dp004-plan": {
+   "countries": [
+    "pl"
+   ],
+   "description": "Plan title-date and definition",
+   "kinds": [
+    "Numbers and dates",
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp004b/deeper.py",
+   "version": "20261219.1"
+  },
+  "scs-dp005-date": {
+   "countries": [
+    "de"
+   ],
+   "description": "DE municipal gazette year",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "scs-dp007-terms": {
+   "countries": [
+    "id"
+   ],
+   "description": "Indonesian definition",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp007w/headterm.py",
+   "version": "20261219.1"
+  },
+  "scs-dp013-duration": {
+   "countries": [
+    "be"
+   ],
+   "description": "French period pilot",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp013b/refined.py",
+   "version": "20261219.1"
+  },
+  "scs-dp013-justel": {
+   "countries": [
+    "be"
+   ],
+   "description": "French instrument citation pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp013/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp014-ieact": {
+   "countries": [
+    "ie"
+   ],
+   "description": "Irish SI instrument citation pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp014/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp015-d1": {
+   "countries": [
+    "es"
+   ],
+   "description": "Spanish citation pilot",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp015d/regional.py",
+   "version": "20261219.1"
+  },
+  "scs-dp015-title": {
+   "countries": [
+    "es"
+   ],
+   "description": "Spanish citation pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp015/title.py",
+   "version": "20261219.1"
+  },
+  "scs-dp018-amend": {
+   "countries": [
+    "br"
+   ],
+   "description": "Portuguese amendment article number conflict",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp018/amend.py",
+   "version": "20261219.1"
+  },
+  "scs-dp019-dir": {
+   "countries": [
+    "it"
+   ],
+   "description": "Italian directional reference pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp019/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp019-win": {
+   "countries": [
+    "it"
+   ],
+   "description": "Italian historical interval pilot",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "scs-dp020-vndate": {
+   "countries": [
+    "vn"
+   ],
+   "description": "Vietnamese decree instrument citation pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp020/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp022-nld1": {
+   "countries": [
+    "nl"
+   ],
+   "description": "Dutch municipal D1 pilot",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp022/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp022-nlpair": {
+   "countries": [
+    "nl"
+   ],
+   "description": "Dutch provincial paired-reference pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp022b/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp022-nlwindow": {
+   "countries": [
+    "nl"
+   ],
+   "description": "Dutch provincial inclusive dates pilot",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp022c/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp024-rogaz": {
+   "countries": [
+    "ro"
+   ],
+   "description": "Romanian Gazette instrument citation pilot",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp024/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp025-ended": {
+   "countries": [
+    "mx"
+   ],
+   "description": "MX ended title history pilot",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp025b/deep.py",
+   "version": "20261219.1"
+  },
+  "scs-dp025-tomb": {
+   "countries": [
+    "mx"
+   ],
+   "description": "MX internal repeal marker pilot",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp025/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp026-ped1": {
+   "countries": [
+    "pe"
+   ],
+   "description": "Explicit numbered citation after whole-law repeal, with operative context and year screen",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp026/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp026-peover": {
+   "countries": [
+    "pe"
+   ],
+   "description": "Internal article outside contiguous range; numbered headings and closing formula in the text",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp026b/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp026-pequant": {
+   "countries": [
+    "pe"
+   ],
+   "description": "Conflicting written and parenthesized cardinal quantities next to a following noun, Spanish including apocopated forms",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp026d/qrule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp026-pequote": {
+   "countries": [
+    "pe"
+   ],
+   "description": "Numbered article followed immediately by 32 words matching the opening text of another article in the named law, under explicit conformity formula",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp026c/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp028-nzdead": {
+   "countries": [
+    "nz"
+   ],
+   "description": "NZ same-act dead reference pilot",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp028/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp028-nzother": {
+   "countries": [
+    "nz"
+   ],
+   "description": "NZ external dead reference pilot",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp028b/extra.py",
+   "version": "20261219.1"
+  },
+  "scs-dp035-coover": {
+   "countries": [
+    "co"
+   ],
+   "description": "Explicit Spanish internal citation beyond continuous headings 1 to 7 ending in commencement",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp035/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-dp039-angle": {
+   "countries": [
+    "ph"
+   ],
+   "description": "Numeric quadrant degrees or angular minutes or seconds outside their bounds in a multi-segment traverse",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/dp039/angle.py",
+   "version": "20261219.1"
+  },
+  "scs-find1": {
+   "countries": [
+    "fi"
+   ],
+   "description": "Finnish domestic repeal references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc747/rule.py",
+   "version": "20261219.1"
+  },
+  "scs-nordd1": {
+   "countries": [
+    "no"
+   ],
+   "description": "Norwegian domestic repeal references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc747b/logic.py",
+   "version": "20261219.1"
+  },
+  "scs-nordsec": {
+   "countries": [
+    "nl",
+    "se"
+   ],
+   "description": "NL and SE citation and deleted section pairs",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "scs-qldacts": {
+   "countries": [
+    "au"
+   ],
+   "description": "Queensland named Acts",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "scs-qldxref": {
+   "countries": [
+    "au"
+   ],
+   "description": "Queensland section references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc741/receipt.py",
+   "version": "20261219.1"
+  },
+  "scs-sc245-item": {
+   "countries": [
+    "kr"
+   ],
+   "description": "Explicit deletion, external item citation",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc245/items.py",
+   "version": "20261219.1"
+  },
+  "scs-sc245-list": {
+   "countries": [
+    "jp",
+    "kr"
+   ],
+   "description": "Repeal list, external article citation",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc245d/deeper.py",
+   "version": "20261219.1"
+  },
+  "scs-sc246-chapter": {
+   "countries": [
+    "ke"
+   ],
+   "description": "Explicit repeal, external chapter citation",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc246/detector.py",
+   "version": "20261219.1"
+  },
+  "scs-sc246-paired": {
+   "countries": [
+    "gh",
+    "ke"
+   ],
+   "description": "External citation identifiers and repeal",
+   "kinds": [
+    "Dead references",
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc246b/narrow.py",
+   "version": "20261219.1"
+  },
+  "scs-sc495annex-day": {
+   "countries": [
+    "hr"
+   ],
+   "description": "Croatian annex day",
+   "kinds": [
+    "Numbers and dates"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "20261219.1"
+  },
+  "scs-sc500-quote": {
+   "countries": [
+    "jp"
+   ],
+   "description": "Near-match substitution wording",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc500/delta.py",
+   "version": "20261219.1"
+  },
+  "scs-sc501-cycle": {
+   "countries": [
+    "ke"
+   ],
+   "description": "Circular operative reference",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc501/cycle.py",
+   "version": "20261219.1"
+  },
+  "scs-sc501-list": {
+   "countries": [
+    "gh",
+    "ke"
+   ],
+   "description": "Numbered reference against repeal list",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc501d/selectD.py",
+   "version": "20261219.1"
+  },
+  "scs-sc755-cross": {
+   "countries": [
+    "kr",
+    "tw"
+   ],
+   "description": "Explicit deletion, external article citation",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc755b/deep.py",
+   "version": "20261219.1"
+  },
+  "scs-sc756-inline": {
+   "countries": [
+    "ke"
+   ],
+   "description": "Inline repeal annotation and operative reference",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc756/inline.py",
+   "version": "20261219.1"
+  },
+  "scs-skd1": {
+   "countries": [
+    "sk"
+   ],
+   "description": "Slovak domestic repeal references",
+   "kinds": [
+    "Dead references"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/sc493/logic.py",
+   "version": "20261219.1"
+  },
+  "seq": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "ag",
+    "ai",
+    "al",
+    "am",
+    "ao",
+    "ar",
+    "at",
+    "au",
+    "aw",
+    "az",
+    "ba",
+    "bb",
+    "bd",
+    "be",
+    "bf",
+    "bg",
+    "bh",
+    "bi",
+    "bj",
+    "bm",
+    "bn",
+    "bo",
+    "br",
+    "bs",
+    "bt",
+    "bw",
+    "by",
+    "bz",
+    "ca",
+    "cd",
+    "cf",
+    "cg",
+    "ch",
+    "ci",
+    "ck",
+    "cl",
+    "cm",
+    "cn",
+    "co",
+    "cr",
+    "cu",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "dj",
+    "dk",
+    "dm",
+    "do",
+    "dz",
+    "ea",
+    "ec",
+    "ee",
+    "eg",
+    "er",
+    "es",
+    "et",
+    "eu",
+    "fi",
+    "fj",
+    "fm",
+    "fo",
+    "fr",
+    "ga",
+    "gb",
+    "gd",
+    "ge",
+    "gg",
+    "gh",
+    "gi",
+    "gl",
+    "gm",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "gy",
+    "hk",
+    "hn",
+    "hr",
+    "ht",
+    "hu",
+    "id",
+    "ie",
+    "il",
+    "im",
+    "in",
+    "intl",
+    "iq",
+    "ir",
+    "is",
+    "it",
+    "je",
+    "jm",
+    "jo",
+    "jp",
+    "ke",
+    "kg",
+    "kh",
+    "ki",
+    "km",
+    "kn",
+    "kp",
+    "kr",
+    "kw",
+    "ky",
+    "kz",
+    "la",
+    "lb",
+    "lc",
+    "li",
+    "lk",
+    "lr",
+    "ls",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mg",
+    "mh",
+    "mk",
+    "ml",
+    "mm",
+    "mn",
+    "mo",
+    "mr",
+    "ms",
+    "mt",
+    "mu",
+    "mv",
+    "mw",
+    "mx",
+    "my",
+    "mz",
+    "na",
+    "nc",
+    "ne",
+    "nf",
+    "ng",
+    "ni",
+    "nl",
+    "no",
+    "np",
+    "nr",
+    "nu",
+    "nz",
+    "om",
+    "pa",
+    "pe",
+    "pg",
+    "ph",
+    "pk",
+    "pl",
+    "pm",
+    "pr",
+    "ps",
+    "pt",
+    "pw",
+    "py",
+    "qa",
+    "ro",
+    "rs",
+    "ru",
+    "rw",
+    "sa",
+    "sb",
+    "sc",
+    "sd",
+    "se",
+    "sg",
+    "si",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "so",
+    "sr",
+    "ss",
+    "st",
+    "sv",
+    "sx",
+    "sy",
+    "sz",
+    "tc",
+    "td",
+    "tg",
+    "th",
+    "tj",
+    "tl",
+    "tm",
+    "tn",
+    "to",
+    "tr",
+    "tt",
+    "tv",
+    "tw",
+    "tz",
+    "ua",
+    "ug",
+    "us",
+    "uy",
+    "uz",
+    "va",
+    "vc",
+    "ve",
+    "vg",
+    "vn",
+    "vu",
+    "ws",
+    "xk",
+    "ye",
+    "za",
+    "zm",
+    "zw"
+   ],
+   "description": "List numbering: Same typed enumerator twice among at least three siblings",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "tree",
+   "source_function": "reg seq",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "strong-cee": {
+   "countries": [
+    "ee"
+   ],
+   "description": "Fault found in a separate read of Central and East European texts",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "tree",
+   "source_function": "validate",
+   "source_repo": null,
+   "version": "strong/1-E-1"
+  },
+  "strong-east": {
+   "countries": [
+    "jp",
+    "kr"
+   ],
+   "description": "Fault found in a separate read of East Asian texts",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "comparison",
+   "source_function": "validate",
+   "source_repo": null,
+   "version": "Strong/1-E3-KR"
+  },
+  "sum": {
+   "countries": [
+    "ao",
+    "ar",
+    "be",
+    "br",
+    "ca",
+    "cr",
+    "fr",
+    "gb",
+    "in",
+    "intl",
+    "it",
+    "ke",
+    "km",
+    "lk",
+    "lu",
+    "mx",
+    "ph",
+    "pk",
+    "pt",
+    "ro",
+    "tg",
+    "us",
+    "za"
+   ],
+   "description": "Staff totals: Explicit sums and totals of neighbouring table rows",
+   "kinds": [
+    "Staff totals"
+   ],
+   "method": "tree",
+   "source_function": "reg sum",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "tree": {
+   "countries": [
+    "au",
+    "au-qld",
+    "be",
+    "br",
+    "dz",
+    "eu",
+    "gb",
+    "id",
+    "intl",
+    "kn-nevis",
+    "kz",
+    "me",
+    "mh",
+    "mx",
+    "nz",
+    "ph-bangsamoro",
+    "pl",
+    "tn",
+    "tr",
+    "us"
+   ],
+   "description": "Fault found by the combination of methods: tree",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "tree",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "tree+formal": {
+   "countries": [
+    "bz"
+   ],
+   "description": "Fault found by the combination of methods: tree, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "tree",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "tree+model": {
+   "countries": [
+    "et",
+    "vc",
+    "vn"
+   ],
+   "description": "Fault found by the combination of methods: tree, reading",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "tree",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "tree+model+formal": {
+   "countries": [
+    "ph-bangsamoro"
+   ],
+   "description": "Fault found by the combination of methods: tree, reading, formal",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "tree",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "tree+world": {
+   "countries": [
+    "it"
+   ],
+   "description": "Fault found by the combination of methods: tree, world",
+   "kinds": [
+    "List numbering"
+   ],
+   "method": "tree",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "wording": {
+   "countries": [
+    "ad",
+    "ae",
+    "af",
+    "african",
+    "al",
+    "aladi",
+    "andean",
+    "ao",
+    "apec",
+    "ar",
+    "arab",
+    "argentina",
+    "aripo",
+    "asean",
+    "asia",
+    "at",
+    "au",
+    "aw",
+    "ax",
+    "ba",
+    "be",
+    "benelux",
+    "bf",
+    "bg",
+    "bh",
+    "bimstec",
+    "bo",
+    "br",
+    "brazil",
+    "canada",
+    "caricom",
+    "cemac",
+    "cf",
+    "ch",
+    "cima",
+    "cis",
+    "ck",
+    "cl",
+    "co",
+    "comesa",
+    "council",
+    "cptpp",
+    "cr",
+    "cu",
+    "cv",
+    "cw",
+    "cy",
+    "cz",
+    "de",
+    "do",
+    "dz",
+    "eac",
+    "eaeu",
+    "ec",
+    "ecb",
+    "ecmwf",
+    "ecowas",
+    "ee",
+    "eea",
+    "efta",
+    "eg",
+    "es",
+    "esa",
+    "estonia",
+    "eu",
+    "fao",
+    "fr",
+    "france",
+    "gcc",
+    "gn",
+    "gq",
+    "gr",
+    "gt",
+    "gw",
+    "hn",
+    "hr",
+    "hu",
+    "icao",
+    "icj",
+    "il",
+    "ilo",
+    "imo",
+    "in",
+    "india",
+    "informea",
+    "intl",
+    "iq",
+    "it",
+    "italy",
+    "itu",
+    "jo",
+    "km",
+    "kw",
+    "lb",
+    "li",
+    "lnts",
+    "lt",
+    "lu",
+    "lv",
+    "ly",
+    "ma",
+    "mc",
+    "md",
+    "me",
+    "mercosur",
+    "mexico",
+    "mg",
+    "mk",
+    "ml",
+    "mq",
+    "mr",
+    "ms",
+    "mx",
+    "nato",
+    "nc",
+    "ne",
+    "netherlands",
+    "nf",
+    "ni",
+    "nl",
+    "nordic",
+    "np",
+    "oas",
+    "oecd",
+    "oecs",
+    "ohada",
+    "oic",
+    "om",
+    "pa",
+    "pacific",
+    "pe",
+    "pl",
+    "pm",
+    "poland",
+    "pr",
+    "pt",
+    "py",
+    "qa",
+    "rcep",
+    "ro",
+    "rs",
+    "sa",
+    "saarc",
+    "sadc",
+    "sco",
+    "sd",
+    "si",
+    "sica",
+    "sk",
+    "sl",
+    "sm",
+    "sn",
+    "spain",
+    "sprfmo",
+    "sv",
+    "sweden",
+    "switzerland",
+    "sx",
+    "sy",
+    "tc",
+    "td",
+    "tg",
+    "tn",
+    "tr",
+    "uemoa",
+    "uk",
+    "un",
+    "unesco",
+    "unga",
+    "unsc",
+    "unts",
+    "upu",
+    "uy",
+    "va",
+    "ve",
+    "wcpfc",
+    "wipo",
+    "world",
+    "wto",
+    "xk",
+    "xx",
+    "ye"
+   ],
+   "description": "Word printed twice or unbalanced parentheses",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": "faults",
+   "source_repo": "pipeline/checks/modules/engine_wording.py",
+   "version": "0.1"
+  },
+  "world": {
+   "countries": [
+    "au",
+    "au-nsw",
+    "au-qld",
+    "be",
+    "br",
+    "by",
+    "fo",
+    "gg",
+    "hk",
+    "id",
+    "in",
+    "it",
+    "jo",
+    "kw",
+    "kz",
+    "la",
+    "mg",
+    "my",
+    "nz",
+    "pl",
+    "pl-krakow",
+    "sz",
+    "ug",
+    "us",
+    "us-ca",
+    "vc",
+    "vn"
+   ],
+   "description": "Fault found by the combination of methods: world",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "comparison",
+   "source_function": "alias",
+   "source_repo": "pipeline/ledger/detect/imports.py",
+   "version": null
+  },
+  "xref": {
+   "countries": [
+    "af",
+    "ar",
+    "au",
+    "be",
+    "co",
+    "es",
+    "eu",
+    "fr",
+    "gb",
+    "gi",
+    "hr",
+    "ie",
+    "intl",
+    "it",
+    "ke",
+    "kh",
+    "ki",
+    "ky",
+    "lu",
+    "me",
+    "mk",
+    "ml",
+    "pt",
+    "rs",
+    "tg",
+    "tn",
+    "us",
+    "vu"
+   ],
+   "description": "Wrong references: Local cross-reference to absent numbered paragraph among contiguous peers",
+   "kinds": [
+    "Wrong references"
+   ],
+   "method": "tree",
+   "source_function": "reg xref",
+   "source_repo": "pipeline/ledger/detect/rules.py",
+   "version": "bcd5473ff4fc149fcab82cd23dbc"
+  },
+  "zh-compound": {
+   "countries": [
+    "cn",
+    "tw"
+   ],
+   "description": "Repeated adjacent Chinese compounds under contextual guards",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/sixteen/batch16.py",
+   "version": "zh18.7"
+  },
+  "zh-edge": {
+   "countries": [
+    "cn",
+    "tw"
+   ],
+   "description": "Adjacent repeated Han fragments or complete duplicate list text across line wraps",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/eleven/batche.py",
+   "version": "zh18.5"
+  },
+  "zh-fraction": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Phonetic letter in a Chinese fraction",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/twentythree/batch23.py",
+   "version": "zh18.9"
+  },
+  "zh-lex": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Adjacent repeated Chinese administrative expression; excludes noun-verb homographs and clusters",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "zh18.3"
+  },
+  "zh-mark": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Adjacent Chinese stops or separators without intervening text; require internal Han context and exclude layout clusters",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "zh18.1"
+  },
+  "zh-modal": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Adjacent Chinese modal before a narrow set of adverbs or verbs, or doubled demonstrative",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "zh18.2"
+  },
+  "zh-ordinal": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Repeated ordinal markers or classifiers in native citations",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/twelve/batch12.py",
+   "version": "zh18.6"
+  },
+  "zh-pair": {
+   "countries": [
+    "cn"
+   ],
+   "description": "One unmatched internal Chinese title or quotation mark near sentence punctuation; exclude layout clusters",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "zh18.1"
+  },
+  "zh-particle": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Chinese particle repeat",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/seven/seventh.py",
+   "version": "zh18.4"
+  },
+  "zh-repeat": {
+   "countries": [
+    "cn",
+    "tw"
+   ],
+   "description": "Adjacent repeated Chinese conjunction, selected verb phrase or expression of four to twelve characters; exclude citation boundaries, signature and layout clusters",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": null,
+   "version": "zh18.1"
+  },
+  "zh-rocdate": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Phonetic letter in a Republic calendar date",
+   "kinds": [
+    "Wording"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/twentyfour/batch24.py",
+   "version": "zh18.10"
+  },
+  "zh-separator": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Mixed Chinese and ASCII adjacent separators in continuous Han",
+   "kinds": [
+    "Punctuation"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/seven/seventh.py",
+   "version": "zh18.4"
+  },
+  "zh-syntax": {
+   "countries": [
+    "tw"
+   ],
+   "description": "Repeated adjacent Chinese function characters under contextual guards",
+   "kinds": [
+    "Repeated word"
+   ],
+   "method": "script",
+   "source_function": null,
+   "source_repo": "pipeline/checks/detectors/scriptchecks/zh/twentyone/batch21.py",
+   "version": "zh18.8"
+  }
+ },
+ "format": 1
+}

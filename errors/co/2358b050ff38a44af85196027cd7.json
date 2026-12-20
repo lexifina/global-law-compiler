@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2358b050ff38a44af85196027cd7",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/decree/2015/decreto--1068-2015",
+ "act_title": "Decreto 1068 de 2015",
+ "provision": "acts/decree/2015/decreto--1068-2015#art:2.5.5.5.5",
+ "quoted_words": "entidades públicas y a las personas jurídicas de derecho privado sin ánimo de lucro, la Sociedad de Activos Especiales -S. A.S., como administradora del del Fondo para la Rehabilitación, Inversión Social y Lucha contra el Crimen Organizado (Frisco), desarrollará las siguientes actividades.\n\n1. Divu",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/decreto_1068_2015.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cxsxh5a",
+ "proof_ids": []
+}

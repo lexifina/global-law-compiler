@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "350f791d7b76a70272edcc8b3f0c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1495",
+ "act_title": "Norme sul trattamento economico e normativo degli operai dipendenti dalle imprese delle province di Novara, Cuneo, Cremona e del comune di Voghera, che eseguono la lavorazione delle pietre naturali e sintetiche per orologeria, per tutte le altre applicazioni industriali e per bigiotteria.",
+ "provision": "normativa/dpr/1960/1495#contratto-interprovinciale:di/lavoro:4/marzo:1953/art:12",
+ "quoted_words": "Gli operai che non fruiscono del riposo settimanale in domenica, come ad esempio gli addetti a lavori (discontinui o di semplice attesa e custodia, dovranno usufruire del riposo in altro giorno della settimana che si chiamera' \"riposo compensativo\".",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cesxwd6",
+ "proof_ids": []
+}

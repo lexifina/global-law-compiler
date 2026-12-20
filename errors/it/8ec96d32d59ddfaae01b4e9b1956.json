@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ec96d32d59ddfaae01b4e9b1956",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1967/1500",
+ "act_title": "Istituzione dell'istituto superiore pareggiato di educazione fisica di Perugia.",
+ "provision": "normativa/dpr/1967/1500#istituto-superiore:di/art:22",
+ "quoted_words": "giuochi sportivi: pallacanestro, pallavolo (biennale) 1° e 2° anno);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdrjr0e",
+ "proof_ids": []
+}

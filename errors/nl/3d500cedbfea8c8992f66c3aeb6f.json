@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3d500cedbfea8c8992f66c3aeb6f",
+ "country": "nl",
+ "kind": "Repeated word",
+ "act": "acts/venlo/zoning-plans/2014",
+ "act_title": "",
+ "provision": "acts/venlo/zoning-plans/2014#nl-imro:983/bpl:201313/debremhol-va:1",
+ "quoted_words": "Kas met een maximale hoogte van 2,5 meter die gedurende maximaal zes maanden maanden per jaar mag worden opgericht ter ondersteuning van de vollegrondsgroenteteelt, boomteelt, fruitteelt, bloementeelt, sierplantenteelt en/of bloembollenteelt. De kas is eenvoudig te monteren en te demonteren en heeft",
+ "reason": "'maanden maanden': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nmmkz6a",
+ "proof_ids": []
+}

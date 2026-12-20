@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:84d4f80516bedef94e80680d6b9db60c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/17395_PLU_20260312",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Sauvant",
+ "provision": "acts/reglement/2026/17395_PLU_20260312#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17395/aa724e1b9cfd91e7eeb07ea993a5a05f/17395_reglement_20260312.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6km4aa",
+ "proof_ids": []
+}

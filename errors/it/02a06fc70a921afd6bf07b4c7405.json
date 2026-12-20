@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02a06fc70a921afd6bf07b4c7405",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1953/626",
+ "act_title": "Norme di esecuzione alla legge 24 luglio 1942, n. 1023, modificata dalla legge 28 luglio 1950, n. 595, relativa alla costituzione di un fondo autonomo per l'assegnazione di borse di pratico commerciale all'estero.",
+ "provision": "normativa/dpr/1953/626#art:18",
+ "quoted_words": "Qualora il titolare della borsa venisse autorizzato dal Ministero ad assentarsi (temporaneamente, per giustificativi motivi personali, dalla sede assegnatagli, il Ministro esaminera' la convenienza di sospendere, o meno, durante tale periodo il godimento della borsa e di prorogarlo di un periodo egu",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c7ghf53",
+ "proof_ids": []
+}

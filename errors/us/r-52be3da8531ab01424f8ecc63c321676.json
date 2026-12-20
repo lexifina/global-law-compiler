@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:52be3da8531ab01424f8ecc63c321676",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/1994/zoning-ordinance",
+ "act_title": "Exmore Zoning Ordinance",
+ "provision": "acts/ordinance/1994/zoning-ordinance#art:i",
+ "quoted_words": "ten (110)",
+ "reason": "values disagree",
+ "official_url": "https://www.govinfo.gov/content/pkg/CZIC-kfv2999-e96-t69-1995/html/CZIC-kfv2999-e96-t69-1995.htm",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0273f25f1",
+ "proof_ids": []
+}

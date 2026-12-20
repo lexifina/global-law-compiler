@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fa04ec0d817b2d78e0b04c0df87b",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/02/arrete-2010-01-05-822513",
+ "act_title": "Arrêté du 5 janvier 2010 portant convocation de l'assemblée plénière, du bureau, des commissions permanentes et des commissions temporaires de l'Assemblée des Français de l'étranger",
+ "provision": "2010/02/arrete-2010-01-05-822513#text",
+ "quoted_words": "Les commissions permanentes se réuniront le lundi 1er, le mardi 2 et le mercredi 3 septembre 2010. Les commissions temporaires se réuniront le lundi 1er et le mardi 2 mars 2010.",
+ "reason": "'mercredi 3 septembre 2010': 2010-09-03 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kpaa358",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_171b1a3dedb33805",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d400c930da094c73af6751ae471b5d6a",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legge/2010/78",
+ "act_title": "Entrata in vigore del decreto: 31/5/2010.Decreto-Legge convertito con modificazioni dalla L. 30 luglio 2010, n. 122 (in SO n.174, relativo alla G.U. 30/07/2010, n.176).",
+ "provision": "normativa/decreto-legge/2010/78#art:9",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c715b03",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef90e74ca34e480ba6f8779538c3",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "decret/autorite-flamande/2019/2020030067",
+ "act_title": "20 DECEMBRE 2019. - Décret contenant le budget des Dépenses de la Communauté flamande pour l'année budgétaire 2020",
+ "provision": "decret/autorite-flamande/2019/2020030067#art:27",
+ "quoted_words": "Les dépenses préfinancées sont imputées aux articles budgétaires DB0-1DDA2BB-WT (FONCTIONNEMENT ET ALLOCATIONS - REPRESENTATIONS DU GOUVERNEMENT FLAMAND), DB0-1DAX2ZZ-WT (FONCTIONNEMENT ET ALLOCATIONS) et DB0-1DAA2ZZ-WT (FONCTIONNEMENT ET ALLOCATIONS) - MISSIONS ETRANGERS DU MINISTRE-PRESIDENT).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/decret/2019/12/20/2020030067/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:003zf7kbf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f61481a0aeead00802be343da96fb3f7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/54314_PLU_20260305",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lexy",
+ "provision": "acts/reglement/2026/54314_PLU_20260305#art:5",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_54314/ee2e82a14fa08665db5dafe1c8999f92/54314_reglement_20260305.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyzev53",
+ "proof_ids": []
+}

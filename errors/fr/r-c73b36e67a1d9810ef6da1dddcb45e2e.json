@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c73b36e67a1d9810ef6da1dddcb45e2e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/68226_PLU_20260917",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Munster",
+ "provision": "acts/reglement/2026/68226_PLU_20260917#chap:vii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68226/ca76d44466efa38ad6a336ebe99229ec/68226_reglement_20260917.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vgh4e6",
+ "proof_ids": []
+}

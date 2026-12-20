@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "5320ea18a589b6bef5389b63215a",
+ "country": "tl",
+ "kind": "Contradictions",
+ "act": "tl/leis/2017/9-quarta-alteracao-a-lei-n-o-6-2006-de-28-de-dezembro-lei",
+ "act_title": "Art 13.2 says lists under 4% \"não têm direito à atribuição de mandatos\". When every list falls below 4% (possible with 26 or ",
+ "provision": "leis/2017/9-quarta-alteracao-a-lei-n-o-6-2006-de-28-de-dezembro-lei#ann:anexo/art:13",
+ "quoted_words": "1. A conversão dos votos em mandatos faz-se de acordo com o sistema de representação proporcional segundo o método da média mais alta de Hondt, obedecendo às seguintes regras:\n\na) Apura-se o número total de votos válidos recebidos por cada lista;\n\nb) O número de votos válidos apurados por cada lista é dividido, sucessivamente, por um, dois, três, quatro, cinco, e assim, por conseguinte, sendo os quocientes alinhados pela ordem decrescente da sua grandeza numa série de tantos termos quantos os mandatos atribuídos ao círculo eleitoral único;\n\nc) Os mandatos pertencem às listas a que correspondem os termos da série estabelecida pela regra anterior, recebendo cada uma das listas tantos mandatos quantos os seus termos na série;\n\nd) No caso de restar um só mandato para distribuir e de os termos seguintes da série serem iguais e de listas diferentes, o mandato cabe à lista que tiver obtido menor número de votos.\n\n2. As listas que obtiverem menos de 4% do total dos votos válidos, excluídos os votos em branco, não têm direito à atribuição de mandatos.",
+ "reason": "Art 13.2 says lists under 4% \"não têm direito à atribuição de mandatos\". When every list falls below 4% (possible with 26 or more lists), none of the 65 seats of art 10 can be allocated under 13.1. The Parliament would then fall below Constituição art 93.2's \"mínimo de cinquenta e dois\". The material shows no rule for this case: no new election, no threshold waiver, and art 15 only refills from the same list.",
+ "official_url": "https://www.mj.gov.tl/jornal/public/docs/2017/serie_1/SERIE_I_NO_17_A.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:022jp1p41",
+ "proof_ids": [
+  "pf-3810da537ff5"
+ ]
+}

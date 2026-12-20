@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "nk-ux:7f6ead734b3b0d1f395c1596",
+ "country": "de",
+ "kind": "Unapplied change",
+ "act": "bund/gesetze/bfdg",
+ "act_title": "Gesetz über den Bundesfreiwilligendienst",
+ "provision": "bund/gesetze/bfdg#stand",
+ "quoted_words": "Änderung der Inhaltsübersicht durch Art. 50 Nr. 1 G v. 12.12.2019 I 2652 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat",
+ "reason": "The official consolidated text of the BFDG notes that an amending instruction (Art. 50 Nr. 1 G v. 12.12.2019 I 2652) cannot be carried out (no official table of contents). Is the amending act's instruction defective as published?",
+ "official_url": "https://www.gesetze-im-internet.de/bfdg/",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "",
+ "proof_ids": []
+}

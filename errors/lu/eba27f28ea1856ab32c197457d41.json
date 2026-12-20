@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "eba27f28ea1856ab32c197457d41",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2011/05/24/n1",
+ "act_title": "",
+ "provision": "loi/2011/05/24/n1#art:1/er",
+ "quoted_words": "- c) les services et réseaux de communications électroniques ainsi que les ressources et services associés pour ce qui concerne les matières régies par les textes nationaux transposant les directives 2002/19/CE, 2002/20/CE, 2002/21/CE, 2002/22/CE et 2002/58/CE;",
+ "reason": "cites directives 2002/19/CE, which is repealed since 2020-12-20 (replaced by CELEX 32018L1972)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j0sh6c3",
+ "proof_ids": []
+}

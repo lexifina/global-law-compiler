@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8208cf746de396f5c9be20da9495",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1070",
+ "act_title": "Norme per la disciplina del trattamento economico del lavoratori dipendenti dalle imprese industriali.",
+ "provision": "normativa/dpr/1960/1070#concordato:27/ottobre:1946~2",
+ "quoted_words": "are qualifiche operaie, i salari in atto siano fissati in misura superiore ai livelli generali in quanto compensano particolari condizioni lavorative (pericolo o disagio e simili le Associazioni nazionali potranno determinare le nuove paghe anche i limiti superiori a quelli indicati dall'articolo 1",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cj201bc",
+ "proof_ids": []
+}

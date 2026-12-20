@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "31d1ebdb54f45fbcf46f6be06e77",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:1",
+ "quoted_words": "g. verordening (EU) 206/2010: Verordening (EU) nr. 206/2010 van de Commissie van 12 maart 2010 tot vaststelling van lijsten van derde landen en gebieden, of delen daarvan, waaruit bepaalde dieren en vers vlees in de Europese Unie mogen worden binnengebracht, en van de voorschriften inzake veterinair",
+ "reason": "cites Verordening (EU) nr. 206/2010, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6mfe",
+ "proof_ids": []
+}

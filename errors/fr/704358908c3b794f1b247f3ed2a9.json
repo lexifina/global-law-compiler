@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "704358908c3b794f1b247f3ed2a9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-05-26-714376",
+ "act_title": "Arrêté du 26 mai 2009 relatif aux conditions d'attribution de l'aide à la restructuration et à la reconversion du vignoble",
+ "provision": "textes/arrete/2009/arrete-2009-05-26-714376#art:9",
+ "quoted_words": "L'indemnisation pour pertes de recettes n'est pas due pour les plantations réalisées en application de la procédure de replantation anticipée prévue à l'article 92, paragraphe 2, du règlement (CE) n° 479/2008, ou lorsque l'arrachage n'est pas né de l'action de restructuration.",
+ "reason": "cites règlement (CE) n° 479/2008, which is repealed since 2009-07-31 (replaced by CELEX 32009R0491, 32014R1144)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m0he592",
+ "proof_ids": []
+}

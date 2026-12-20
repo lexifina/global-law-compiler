@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c5d0606deedb641fbcfb5a69511",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "162-626-geschr-eschk",
+ "act_title": "Geschäftsreglement der Enteignungsschätzungskommission",
+ "provision": "162-626-geschr-eschk#art:12",
+ "quoted_words": "f die Erklärung der Parteien, wonach der Entscheid über den Bestand eines Rechts dem Spruchkörper anheim gestellt wird (Art. 48 Abs. 2 des Gesetzes vom 3. Oktober 1965 über die Enteignung, im Wortlaut;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.belex.sites.be.ch/app/de/texts_of_law/162.626",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00ax7fze6",
+ "proof_ids": []
+}

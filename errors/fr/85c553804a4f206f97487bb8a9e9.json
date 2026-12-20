@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "85c553804a4f206f97487bb8a9e9",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2007/decret-2007-1303",
+ "act_title": "Décret n°2007-1303 du 3 septembre 2007 fixant les règles nationales d'éligibilité des dépenses des programmes cofinancés par les fonds structurels pour la période 2007-2013.",
+ "provision": "textes/decret/2007/decret-2007-1303#art:8",
+ "quoted_words": "es éligibles à condition qu'ils soient réellement et définitivement supportés par le bénéficiaire et liés à l'opération. A ce titre, conformément aux règlements (CE) n° 1080/2006 et n° 1081/2006 du 5 juillet 2006 et n° 1083/2006 du 11 juillet 2006 du Parlement européen et du Conseil susvisé, la TVA",
+ "reason": "cites règlements (CE) n° 1080/2006, which is repealed since 2013-12-31 (replaced by CELEX 32013R1301)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n72vx16",
+ "proof_ids": []
+}

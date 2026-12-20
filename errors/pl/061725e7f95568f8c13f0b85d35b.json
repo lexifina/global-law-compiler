@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "061725e7f95568f8c13f0b85d35b",
+ "country": "pl",
+ "kind": "List numbering",
+ "act": "acts/uchwala/2023/7531",
+ "act_title": "Uchwała nr LVIII/529/23 Rady Gminy Gorzyce z dnia 28 września 2023 r. w sprawie Statutu Sołectwa Olza",
+ "provision": "acts/uchwala/2023/7531#par:25",
+ "quoted_words": "2) przygotowanie kart do głosowania,",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://dzienniki.slask.eu/GetActPdf.ashx?year=2023&book=0&position=7531",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pl",
+ "provision_key": "p:01rg1gm86",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_9e10dfb410afbd11",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

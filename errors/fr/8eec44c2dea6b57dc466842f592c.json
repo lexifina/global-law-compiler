@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8eec44c2dea6b57dc466842f592c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2006/decret-2006-710",
+ "act_title": "Décret n°2006-710 du 19 juin 2006 relatif à la mise en oeuvre de l'aide au revenu prévue par le règlement (CE) n° 1782/2003 du Conseil du 29 septembre 2003",
+ "provision": "textes/decret/2006/decret-2006-710#art:6",
+ "quoted_words": "En application du 4 de l'article 12 du règlement (CE) n° 795/2004 du 21 avril 2004 susvisé, l'organisme payeur compétent établit à titre définitif les droits à paiement unique au plus tard à la date de notification du paiement de ces droits pour la première année d'application du régime de paiement",
+ "reason": "cites règlement (CE) n° 795/2004, which is repealed since 2009-12-31 (replaced by CELEX 32009R1120)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ncmj354",
+ "proof_ids": []
+}

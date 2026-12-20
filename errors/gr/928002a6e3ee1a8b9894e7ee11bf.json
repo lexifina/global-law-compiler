@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "928002a6e3ee1a8b9894e7ee11bf",
+ "country": "gr",
+ "kind": "Repeated word",
+ "act": "laws/1992/2071/text",
+ "act_title": "ν. 2071/1992",
+ "provision": "laws/1992/2071/text#art:25",
+ "quoted_words": "3. Το κέντρο αυτό επιχορηγείται από τον προϋπολογισμό του Υπουργείου Υγείας, Πρόνοιας και Κοινωνικών Ασφαλίσεων, από το πρόγραμμα δημόσιων επενδύσεων, από δωρεές, κληροδοτήματα και και κάθε άλλη επιχορήγηση από τρίτους και έσοδα από τυχόν παροχή υπηρεσιών.",
+ "reason": "'και και': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "el",
+ "provision_key": "p:05gyv0n13",
+ "proof_ids": []
+}

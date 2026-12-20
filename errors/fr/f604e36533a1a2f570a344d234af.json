@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f604e36533a1a2f570a344d234af",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/2013/decret-2013-1273",
+ "act_title": "Décret n° 2013-1273 du 27 décembre 2013 relatif au Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA)",
+ "provision": "textes/decret/2013/decret-2013-1273#art:19",
+ "quoted_words": "vigueur du présent décret, sont affectés par arrêté au Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (et placés sous l'autorité de son directeur général, les fonctionnaires de l'Etat titulaires et stagiaires qui exercent des missions correspondant à c",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6v5f46",
+ "proof_ids": []
+}

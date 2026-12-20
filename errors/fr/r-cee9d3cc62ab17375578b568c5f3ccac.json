@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cee9d3cc62ab17375578b568c5f3ccac",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/37179_PLU_20260928",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Parçay-Meslay",
+ "provision": "acts/reglement/2026/37179_PLU_20260928#art:2au-10",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37179/6bb5c2c58d7e45521aa98a749fb8506a/37179_reglement_20260928.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k05bn61",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:1815dad13071ab7c580c6aa062db",
+ "country": "cz",
+ "kind": "Wrong references",
+ "act": "sb/2004/670",
+ "act_title": "Zákon, kterým se mění zákon č. 458/2000 Sb., o podmínkách podnikání a o výkonu státní správy v energetických odvětvích a o změně některých zákonů (energetický zákon), ve znění pozdějších předpisů",
+ "provision": "sb/2004/670#art:i",
+ "quoted_words": "(EHS) 139/2004",
+ "reason": "139/2004: 28/28 European mentions use EC, consistent with 2004 numbering. Held title: Council Regulation (EC) No 139/2004 of 20 January 2004 on the control of concent. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2004/670",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dx1rm68",
+ "proof_ids": []
+}

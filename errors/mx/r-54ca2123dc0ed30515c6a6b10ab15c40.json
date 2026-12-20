@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:54ca2123dc0ed30515c6a6b10ab15c40",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2016/acuerdo-2016-12-20-po102-seccion-1-p68",
+ "act_title": "ACUERDO del Municipio de Saltillo por el cual se aprueba la creación del Reglamento sobre Carreras Deportivas y Recreación del Municipio de Saltillo, Coahuila de Zaragoza.",
+ "provision": "acts/acuerdo/2016/acuerdo-2016-12-20-po102-seccion-1-p68#pre",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://periodico.segobcoahuila.gob.mx/ArchivosPO/102-PS-20-DIC-2016.PDF",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kqt6s7b",
+ "proof_ids": []
+}

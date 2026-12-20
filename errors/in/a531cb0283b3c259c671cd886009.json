@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a531cb0283b3c259c671cd886009",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "acts",
+ "act_title": "",
+ "provision": "acts#parent:992643/eb:917b",
+ "quoted_words": "Agartala, Monday, May 30, 1979 A.D.",
+ "reason": "'Monday, May 30, 1979': 1979-05-30 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00w3p4ga5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_b9d54d068f081869",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

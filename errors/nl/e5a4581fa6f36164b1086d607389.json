@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5a4581fa6f36164b1086d607389",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR719097",
+ "act_title": "Subsidieregeling Energiefonds Overijssel 2024",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR719097#art:2.1.6",
+ "quoted_words": "10% zijn ten opzichte van de drempel die is vastgesteld voor de vereisten van bijna energieneutrale gebouwen in nationale maatregelen ter omzetting van Richtlijn 2010/31/EU in het geval van nieuwe gebouwen.",
+ "reason": "cites Richtlijn 2010/31/EU, which is repealed since 2026-05-29 (replaced by CELEX 32024L1275)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR719097/4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01nnx98c3",
+ "proof_ids": []
+}

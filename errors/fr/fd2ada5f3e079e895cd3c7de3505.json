@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd2ada5f3e079e895cd3c7de3505",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1958/decret-58-873",
+ "act_title": "Décret n°58-873 du 16 septembre 1958 déterminant le classement des cours d'eau en deux catégories",
+ "provision": "textes/decret/1958/decret-58-873#art:64",
+ "quoted_words": "9° Le ruisseau le Luy de France, en amont du barrage de Monget (commune de Montagut); le ruisseau de la Rance, en amont du pont de Montagut) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8snreb",
+ "proof_ids": []
+}

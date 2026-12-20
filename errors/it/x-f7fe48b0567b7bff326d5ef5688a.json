@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:f7fe48b0567b7bff326d5ef5688a",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/1999/386",
+ "act_title": "Regolamento recante norme per l'individuazione delle caratteristiche tecniche ed i requisiti del riflettore radar, da utilizzare esclusivamente sulle unita' da diporto.",
+ "provision": "normativa/decreto/1999/386#pre~2",
+ "quoted_words": "legge 21 agosto 1988, n. 400",
+ "reason": "1988-08-21; 4835/4870 act-date pairs for this number give 1988-08-23. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cbe2340",
+ "proof_ids": []
+}

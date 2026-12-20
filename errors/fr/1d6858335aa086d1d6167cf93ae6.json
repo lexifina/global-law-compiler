@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d6858335aa086d1d6167cf93ae6",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2026/arrete-2026-07-06-558946",
+ "act_title": "Arrêté du 6 juillet 2026 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « Assurance »",
+ "provision": "textes/arrete/2026/arrete-2026-07-06-558946#legiarti:54559004",
+ "quoted_words": "(1) Deux enseignants différents si dédoublement (afin d'éviter qu'un même enseignant assure les 2 × 3 heures, et préconiser les 3 heures en barrette pour permettre de la coanimation.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gvz427f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0f7fed03f1eb86c57aabccac40a2",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/871",
+ "act_title": "Ustawa z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych",
+ "provision": "ustawa/2004/871#art:2",
+ "quoted_words": "- 4) wielostronne banki rozwoju, o których mowa w części 1 sekcji 4 załącznika VI dyrektywy 2006/48/WE Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie podejmowania i prowadzenia działalności przez instytucje kredytowe (Dz. Urz. UE L 177 z 30.06.2006, str. 1, z późn. zm.);",
+ "reason": "cites dyrektywy 2006/48/WE, which is repealed since 2013-12-31 (replaced by CELEX 32013L0036)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/871",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbtbea",
+ "proof_ids": []
+}

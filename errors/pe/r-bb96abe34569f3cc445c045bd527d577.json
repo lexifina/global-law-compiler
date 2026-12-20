@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bb96abe34569f3cc445c045bd527d577",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2019/acuerdo-de-concejo-018-2019-mps",
+ "act_title": "Acuerdo de Concejo N.° 018-2019/MPS",
+ "provision": "acts/acuerdo-de-concejo/2019/acuerdo-de-concejo-018-2019-mps#text",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2394341/ACUERDO%20DE%20CONCEJO%20N%C2%B0%20018-2019/MPS.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pr1gw51",
+ "proof_ids": []
+}

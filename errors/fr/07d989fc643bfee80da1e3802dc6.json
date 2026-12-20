@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "07d989fc643bfee80da1e3802dc6",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1996/arrete-1996-12-05-622294",
+ "act_title": "Arrêté du 5 décembre 1996 relatif aux ceintures et systèmes de retenue, aux ancrages des ceintures de sécurité, à la résistance des sièges et de leurs ancrages et aux appuis-tête dans les véhicules à moteur",
+ "provision": "textes/arrete/1996/arrete-1996-12-05-622294#art:1",
+ "quoted_words": "(1) Pour la résistance des sièges et de leur ancrage, dans le cas des véhicules de catégorie N2 et N3, le niveau de la directive 74/408/CEE seule est également acceptable.",
+ "reason": "cites directive 74/408/CEE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfedy84",
+ "proof_ids": []
+}

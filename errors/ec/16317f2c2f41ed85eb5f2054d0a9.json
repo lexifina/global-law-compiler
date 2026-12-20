@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "16317f2c2f41ed85eb5f2054d0a9",
+ "country": "ec",
+ "kind": "Repeated word",
+ "act": "acuerdos/2010/acuerdo-1686-las-disposiciones-del-presente-reglamento",
+ "act_title": "MINISTRO DEL INTERIOR",
+ "provision": "acuerdos/2010/acuerdo-1686-las-disposiciones-del-presente-reglamento#pre",
+ "quoted_words": "Que, mediante Acuerdo Ministerial Nº 85, publicado en el el Reglamento para la Administración y Uso de Vehículos del Ministerio de Gobierno;",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ge6dtef",
+ "proof_ids": []
+}

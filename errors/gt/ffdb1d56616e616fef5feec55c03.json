@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ffdb1d56616e616fef5feec55c03",
+ "country": "gt",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-civil",
+ "act_title": "Código Civil",
+ "provision": "codigos/codigo-civil#articulos:1-500/art:402",
+ "quoted_words": "rá el capitán la misma obligación; 3o.- Si el nacimiento ocurriere en buque que navegue con bandera extranjera en aguas no jurisdiccionales, el parte del del nacimiento se dará por los padres, parientes, encargados del recién nacido o cualquier persona que hubiere estado a bordo en el primer lugar d",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://faolex.fao.org/en/documents/LEX-FAOC205168/decreto-ley-n-106-codigo-civil-gtm-1963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00r6k7y02",
+ "proof_ids": []
+}

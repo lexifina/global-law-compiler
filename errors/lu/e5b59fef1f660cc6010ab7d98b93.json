@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e5b59fef1f660cc6010ab7d98b93",
+ "country": "lu",
+ "kind": "Punctuation",
+ "act": "acts/agd/1920/1920-07-26-n1",
+ "act_title": "Arrêté grand-ducal du 26 juillet 1920 par lequel l'exportation de certains produits et objets est rendue libre.",
+ "provision": "acts/agd/1920/1920-07-26-n1#art:1",
+ "quoted_words": "10°carton et boîtes (d'emballage en carton, cellulose mécanique et chimique, sacs en papier;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/agd/1920/07/26/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hnvt71f",
+ "proof_ids": []
+}

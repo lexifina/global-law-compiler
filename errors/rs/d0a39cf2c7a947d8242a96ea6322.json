@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d0a39cf2c7a947d8242a96ea6322",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "local/beograd-vracar/2024/172-2",
+ "act_title": "Одлука о буџету Градске општине Врачар за 2025. годину са пројекцијама за 2026. и 2027. годину",
+ "provision": "local/beograd-vracar/2024/172-2#art:29",
+ "quoted_words": "Укупно за за пројекат 1201-4010 150,000 0 150,000 154,950 160,063",
+ "reason": "'за за': the word is printed twice",
+ "official_url": "https://www.sllistbeograd.rs/pdf/2024/172-2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "sr",
+ "provision_key": "p:020jbw609",
+ "proof_ids": []
+}

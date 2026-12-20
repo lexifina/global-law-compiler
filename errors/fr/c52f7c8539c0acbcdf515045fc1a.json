@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c52f7c8539c0acbcdf515045fc1a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/01/arrete-2010-01-04-720448",
+ "act_title": "Arrêté du 4 janvier 2010 portant ouverture d'un examen professionnel d'accès au grade d'attaché principal territorial",
+ "provision": "2010/01/arrete-2010-01-04-720448#text",
+ "quoted_words": "La date limite de dépôt des dossiers de candidature est fixée au mardi 15 avril 2010, de 8 h 30 à 12 heures et de 14 heures à 17 heures, au centre de gestion de la Haute-Garonne ou par voie postale minuit (le cachet de la poste faisant foi).",
+ "reason": "'mardi 15 avril 2010': 2010-04-15 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ncgcv22",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ee2a3f34aace1fb7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

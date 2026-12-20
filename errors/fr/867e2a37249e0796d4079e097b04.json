@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "867e2a37249e0796d4079e097b04",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2026/arrete-2026-11-06-083040",
+ "act_title": "Arrêté du 6 novembre 2026 autorisant au titre de l'année 2027 l'ouverture d'un concours externe sur titres pour le recrutement d'éducateurs de la protection judiciaire de la jeunesse",
+ "provision": "textes/arrete/2026/arrete-2026-11-06-083040#art:2",
+ "quoted_words": "ale de la protection judiciaire de la jeunesse de leur choix (liste jointe). La date limite de dépôt des dossiers d'inscription imprimés est fixée au lundi 8 janvier 2027, le cachet de la poste faisant foi.\n\nAfin de finaliser leur inscription, les candidats devront adresser leurs pièces justificativ",
+ "reason": "'lundi 8 janvier 2027': 2027-01-08 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m29wd6d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_02d7d2910f754884",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

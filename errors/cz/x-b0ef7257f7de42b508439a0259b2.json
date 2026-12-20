@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b0ef7257f7de42b508439a0259b2",
+ "country": "cz",
+ "kind": "Wrong references",
+ "act": "sb/1997/110",
+ "act_title": "Zákon o potravinách a tabákových výrobcích a o změně a doplnění některých souvisejících zákonů",
+ "provision": "sb/1997/110#par:28",
+ "quoted_words": "(EU) č. 178/2002",
+ "reason": "178/2002: 163/163 European mentions use EC, consistent with 2002 numbering. Held title: Regulation (EC) No 178/2002 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1997/110",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dw035f7",
+ "proof_ids": []
+}

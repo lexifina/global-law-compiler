@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5dcda2534093f2323372188989e9",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/20679-BWBR0035474",
+ "act_title": "Regeling nationale EZ-, LVVN- en KGG-subsidies",
+ "provision": "ministeriele-regeling/2014/20679-BWBR0035474#art:3-25-1",
+ "quoted_words": "financieel reglement: verordening (EU, Euratom) 2018/1046 van het Europees Parlement en de Raad van 18 juli 2018 tot vaststelling van de financiële regels van toepassing op de algemene begroting van de Unie, tot wijziging van Verordeningen (EU) nr. 1296/2013, (EU) nr. 1301/2013, (EU) nr. 1303/2013,",
+ "reason": "cites verordening (EU, Euratom) 2018/1046, which is repealed since 2024-09-29 (replaced by CELEX 32024R2509)",
+ "official_url": "https://wetten.overheid.nl/BWBR0035474",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvnf1f8",
+ "proof_ids": []
+}

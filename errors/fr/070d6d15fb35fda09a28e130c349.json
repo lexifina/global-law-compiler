@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "070d6d15fb35fda09a28e130c349",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2007/arrete-2007-08-03-128258",
+ "act_title": "Arrêté du 3 août 2007 relatif à l'exploitation de services de transport aérien par la société Corsair",
+ "provision": "textes/arrete/2007/arrete-2007-08-03-128258#art:2",
+ "quoted_words": "Sur les liaisons auxquelles s'applique le règlement (CEE) n° 2408 / 92 du 23 juillet 1992 susvisé, la société peut exercer des droits de trafic, sous réserve des dispositions de ce règlement, notamment son article 4. 1 (j), et des articles R. 330-8 et R. 330-9 du code de l'aviation civile.",
+ "reason": "cites règlement (CEE) n° 2408 / 92, which is repealed since 2008-10-31 (replaced by CELEX 32008R1008)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mp02g53",
+ "proof_ids": []
+}

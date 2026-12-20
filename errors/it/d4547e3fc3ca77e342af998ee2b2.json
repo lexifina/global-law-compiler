@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d4547e3fc3ca77e342af998ee2b2",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1958/956",
+ "act_title": "Approvazione delle norme concernenti la disciplina della circolazione stradale.",
+ "provision": "normativa/dpr/1958/956#art:144",
+ "quoted_words": "La competenza per le materie disciplinate dagli articoli 32 sagoma limite) 33 (pesi massimi) 69 (limiti di sagoma e di peso delle macchine agricole) 121 (trasporto di cose sui veicoli a motore e sui rimorchi) 122 (trasporto di persone e di oggetti sugli autoveicoli, sui motoveicoli e sui ciclomotori",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5kg15c",
+ "proof_ids": []
+}

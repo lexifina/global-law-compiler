@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9cb714d1021bb08311327a9abdd",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/legge/1965/920",
+ "act_title": "il regolamento del traffico di persone, nonche' dei trasporti e delle",
+ "provision": "normativa/legge/1965/920#art:9",
+ "quoted_words": "Gli stessi diritti dei proprietari avranno i titolari di usufrutto su beni immobili agrari di cui al punto 1) dell'articolo 7 a condizione che siano coniugati o congiunti (figli, nipoti, genitori, fratelli e sorelle, nonni con il proprietario.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c6pwp11",
+ "proof_ids": []
+}

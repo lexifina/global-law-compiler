@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1d2d04b310804a68a5bcd6d16a69",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1955/arrete-1955-08-18-297813",
+ "act_title": "Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles",
+ "provision": "textes/arrete/1955/arrete-1955-08-18-297813#art:46",
+ "quoted_words": "La distance d'arrêt sur route sèche en palier des tracteurs agricoles ou forestiers doit être conforme aux dispositions reprises par la directive 76/432/CEE modifiée relative au freinage des tracteurs agricoles ou forestiers à roues.",
+ "reason": "cites directive 76/432/CEE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0167)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n7xpxb8",
+ "proof_ids": []
+}

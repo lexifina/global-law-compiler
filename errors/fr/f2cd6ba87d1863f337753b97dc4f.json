@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f2cd6ba87d1863f337753b97dc4f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/05/arrete-2025-05-26-662160",
+ "act_title": "Arrêté du 26 mai 2025 autorisant au titre de l'année 2026 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire d'administration de classe normale de la Caisse des dépôts et consignations",
+ "provision": "2025/05/arrete-2025-05-26-662160#art:4",
+ "quoted_words": "il convient impérativement de procéder à la validation de son inscription sur le service électronique dans le délai de rigueur, soit au plus tard le mardi 2 juillet 2025 (12 heures - heure de Paris). Il ne sera plus possible de valider son inscription après 12 heures le mardi 2 juillet 2025.\n\nToute",
+ "reason": "'mardi 2 juillet 2025': 2025-07-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma8btec",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_08282b1b6ad27688",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

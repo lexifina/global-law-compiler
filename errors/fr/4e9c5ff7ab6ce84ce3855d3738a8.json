@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4e9c5ff7ab6ce84ce3855d3738a8",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/05/arrete-2025-04-28-549221",
+ "act_title": "Arrêté du 28 avril 2025 portant ouverture au titre de l'année 2025 de l'examen des capacités professionnelles pour l'accès au grade de major pénitentiaire de la filière encadrement",
+ "provision": "2025/05/arrete-2025-04-28-549221#art:7",
+ "quoted_words": "Les résultats d'admission de cet examen des capacités professionnelles pourront être consultés sur le site Apnet de l'administration pénitentiaire à partir du jeudi 19 décembre 2025.",
+ "reason": "'jeudi 19 décembre 2025': 2025-12-19 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k8rj329",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_3628d1676e213cb4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

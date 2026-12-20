@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "afca8cf813c3f206475779adfe47",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2007/BOE-A-2007-5674",
+ "act_title": "Real Decreto 172/2007, de 9 de febrero, por el que se modifica la demarcación de los Registros de la Propiedad, Mercantiles y de Bienes Muebles.",
+ "provision": "estatal/real-decreto/2007/BOE-A-2007-5674#ani",
+ "quoted_words": "Se forma por segregación del Registro de la Propiedad de de Alcorcón número 2.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-5674",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr69r50",
+ "proof_ids": []
+}

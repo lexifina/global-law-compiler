@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "410ac00248f9fdb2e1f1408cf627",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2021/BOE-A-2021-16407",
+ "act_title": "Real Decreto 809/2021, de 21 de septiembre, por el que se aprueba el Reglamento de equipos a presión y sus instrucciones técnicas complementarias.",
+ "provision": "estatal/real-decreto/2021/BOE-A-2021-16407#art:1",
+ "quoted_words": "i) Directiva 2007/46/CE del Parlamento Europeo y del Consejo, de 5 de septiembre de 2007, por la que se crea un marco para la homologación de los vehículos de motor y de los remolques, sistemas, componentes y unidades técnicas independientes destinados a dichos vehículos.",
+ "reason": "cites Directiva 2007/46/CE, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-16407",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvdxv51",
+ "proof_ids": []
+}

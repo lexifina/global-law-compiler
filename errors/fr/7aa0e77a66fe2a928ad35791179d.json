@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7aa0e77a66fe2a928ad35791179d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-des-transports",
+ "act_title": "Code des transports",
+ "provision": "codes/code-des-transports#art:d1511-17",
+ "quoted_words": "- les projets, relatifs aux corridors de réseau central, tels qu'ils sont identifiés en vertu de la partie 1 de l'annexe du règlement (UE) n° 1316/2013, dont le coût total excède trois cents millions d'euros,",
+ "reason": "cites règlement (UE) n° 1316/2013, which is repealed since 2020-12-31 (replaced by CELEX 32021R1153)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwby69c",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d268fd9d39bdd8891ba0290a010b",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/15",
+ "act_title": "Interventi per la tutela, lo sviluppo e la valorizzazione del territorio montano.",
+ "provision": "acts/legge-regionale/2003/15#art:20",
+ "quoted_words": "izio dei diritti alla persona (poliambulatori, servizi per l'emergenza-urgenza), assistenza domiciliare integrata, residenze assistenziali geriatriche).\n4. La Regione predispone un programma di sostegno a favore dei servizi alle persone anziane sole, residenti nei comuni montani, anche attraverso in",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/10/25/003R0438/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq9yv47",
+ "proof_ids": []
+}

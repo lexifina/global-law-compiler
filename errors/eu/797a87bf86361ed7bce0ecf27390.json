@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "797a87bf86361ed7bce0ecf27390",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2024/1689 (AI Act)",
+ "act_title": "Corrective action \"in any event within the shorter of 15 working days\" (English; French, Italian, Spanish alike) but \"in",
+ "provision": "Art. 79 (period for corrective action)",
+ "quoted_words": "EN: and in any event within the shorter of 15 working days, or as provided for in the relevant Union harmonisation || DE: in jedem Fall innerhalb von weniger als 15 Arbeitstagen",
+ "reason": "Corrective action \"in any event within the shorter of 15 working days\" (English; French, Italian, Spanish alike) but \"innerhalb von weniger als 15 Arbeitstagen\" in German: a 15-working-day period.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689 | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, de",
+ "provision_key": "",
+ "proof_ids": []
+}

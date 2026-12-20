@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fc4479dc187e91cfc0335e0040f0",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2008/240",
+ "act_title": "Handelsregisterbesluit 2008",
+ "provision": "amvb/2008/240#art:1",
+ "quoted_words": "d. richtlijn 68/151/EEG: richtlijn (EEG) nr. 68/151 van de Raad van de Europese Gemeenschappen van 9 maart 1968 met betrekking tot de openbaarmakingsvereisten voor bepaalde soorten ondernemingen (PbEG 1968 L 65);",
+ "reason": "cites richtlijn 68/151/EEG, which is repealed since 2009-10-20 (replaced by CELEX 32009L0101)",
+ "official_url": "https://wetten.overheid.nl/BWBR0024067",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nt1gq63",
+ "proof_ids": []
+}

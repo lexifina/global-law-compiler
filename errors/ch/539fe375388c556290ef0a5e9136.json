@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "539fe375388c556290ef0a5e9136",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "641-1-verwaltungsgebuhrentarif",
+ "act_title": "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen",
+ "provision": "641-1-verwaltungsgebuhrentarif#art:4a",
+ "quoted_words": "38.21. Externe Nutzer/innen von Bildungs- und Forschungsinstitutionen sowie Partnerorganisationen) und in weiteren begründeten Fällen: Gebührenreduktion oder -verzicht möglich.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://bgs.zg.ch/app/de/texts_of_law/641.1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00bc7v044",
+ "proof_ids": []
+}

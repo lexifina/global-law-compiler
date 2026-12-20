@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d9d62c943054802dfd04130fcbe5e300",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/09312_PLU_20211209",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Tour-du-Crieu",
+ "provision": "acts/reglement/2021/09312_PLU_20211209#text",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_09312/de9b7d089fb0f1e817ece6dbef8cc54e/09312_reglement_20211209.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyhe0a1",
+ "proof_ids": []
+}

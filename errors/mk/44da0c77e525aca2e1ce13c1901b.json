@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "44da0c77e525aca2e1ce13c1901b",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "pravilnik/2009/sv131-18000",
+ "act_title": "Правилник за одобрување на тип на моторни возила со две и со три тркала",
+ "provision": "pravilnik/2009/sv131-18000#art:9",
+ "quoted_words": "(3) При издавањето на национално одобрение за тип на возило, согласно одредбите од од член 7 став (1), алинеја 1 од Законот за возила, во Потврдата за сообразност од Прилог IV на овој правилник се изоставува зборот „ЕУ”, како и симболите кои се однесуваат на Европската Унија.",
+ "reason": "'од од': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=18000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k0c5652",
+ "proof_ids": []
+}

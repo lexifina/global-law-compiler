@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "aa533fea323c4127a58d6e1a5242",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1996/96-125-portant-statut-particulier-des-corps-de-la-sante",
+ "act_title": "Décret n° 96-125 du 6 mars 1996",
+ "provision": "decrets/1996/96-125-portant-statut-particulier-des-corps-de-la-sante#art:7",
+ "quoted_words": "En cas de maladie, le personnel et sa famille (conjoint et enfants légitimes bénéficient de l’assistance de l’Etat, dans les établissements Etatiques dans les conditions suivantes:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-96-125-1996-01-22-pr-mfpt-96/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022895bbf",
+ "proof_ids": []
+}

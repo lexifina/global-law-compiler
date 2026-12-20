@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:45a98417fa698e919b8849820e42ffd6",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/legge/1995/496",
+ "act_title": "Ratifica ed esecuzione della convenzione sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione, con annessi, fatta a Parigi il 13 gennaio 1993.",
+ "provision": "normativa/legge/1995/496#convenzione-annesso:3",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c8ym906",
+ "proof_ids": []
+}

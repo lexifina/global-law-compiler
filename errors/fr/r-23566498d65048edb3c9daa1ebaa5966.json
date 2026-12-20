@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:23566498d65048edb3c9daa1ebaa5966",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/07273_PLU_20190412",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Maurice-d'Ibie",
+ "provision": "acts/reglement/2019/07273_PLU_20190412#art:10~2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07273/2eb349d3b38f1c27b44460b34be78fe2/07273_reglement_20190412.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k231j51",
+ "proof_ids": []
+}

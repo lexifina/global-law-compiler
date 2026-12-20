@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5bbe41671a8009c405a72f12b510",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/normativa-afsca-comfer/2015/enacom-normativa-afsca-comfer-2015-a51194",
+ "act_title": "Resolución 1248 AFSCA/15",
+ "provision": "acts/normativa-afsca-comfer/2015/enacom-normativa-afsca-comfer-2015-a51194#pre",
+ "quoted_words": "existencia de de una transmisión en red tiene en cuenta la emisión simultánea de la",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/resoluciones-afsca-comfer/pecfr/2015/R20151248.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:0028dds5f",
+ "proof_ids": []
+}

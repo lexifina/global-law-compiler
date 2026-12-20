@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:849d4faad23a0e12b9646aa7e98b9046",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2020/2431",
+ "act_title": "DECRETO N° 2431",
+ "provision": "acts/decreto/2020/2431#pre",
+ "quoted_words": "370 (trezentos)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9d74bb0b-2087-4116-ae38-304d3f5b8fdb/resource/2ba28ffe-4e86-4f54-b9d5-f107fa556287/download/cigadados_publicacoes_2020_05_29.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080msa5e",
+ "proof_ids": []
+}

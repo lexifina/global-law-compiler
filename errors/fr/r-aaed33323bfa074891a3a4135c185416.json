@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aaed33323bfa074891a3a4135c185416",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/69206_PLU_20240502",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Georges-de-Reneins",
+ "provision": "acts/reglement/2024/69206_PLU_20240502#title:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69206/593e6b114549ee9896d4591c4f890f31/69206_reglement_20240502.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6get58",
+ "proof_ids": []
+}

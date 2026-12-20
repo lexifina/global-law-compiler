@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2bc3c89ce3c830b89f755fd2c9a3",
+ "country": "mc",
+ "kind": "Numbers and dates",
+ "act": "arretes-ministeriels/2004/2004-14-portant-fixation-du-calendrier-des-vacances",
+ "act_title": "Arrêté ministériel n° 2004-14 du 20 janvier 2004 portant fixation du calendrier des vacances scolaires pour l'année 2004/2005",
+ "provision": "arretes-ministeriels/2004/2004-14-portant-fixation-du-calendrier-des-vacances#art:1",
+ "quoted_words": "- du vendredi 22 octobre 2004 après la classe au lundi 2 novembre 2004 au matin",
+ "reason": "'lundi 2 novembre 2004': 2004-11-02 is not a lundi",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2004/01-20-2004-14@2005.04.09/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jedx6c6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_daa4d9535d0332be",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

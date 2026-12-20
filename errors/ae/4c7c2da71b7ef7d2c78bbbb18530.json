@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c7c2da71b7ef7d2c78bbbb18530",
+ "country": "ae",
+ "kind": "Punctuation",
+ "act": "أنظمة-المصرف-المركزي/نظام-شركات-التمويل",
+ "act_title": "نظام شركات التمويل",
+ "provision": "أنظمة-المصرف-المركزي/نظام-شركات-التمويل#art:29",
+ "quoted_words": "1-29 يجب على شركات التمويل محدودة التراخيص والوكلاء الامتثال (حيثما يكون منطبقاً بالمتطلبات ذات الصلة بالشفافية والإفصاح على النحو المنصوص عليه في أنظمة ومعايير المصرف المركزي حول حماية المستهلك.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:00052hc7d",
+ "proof_ids": []
+}

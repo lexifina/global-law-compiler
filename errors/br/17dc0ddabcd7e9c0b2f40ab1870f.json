@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17dc0ddabcd7e9c0b2f40ab1870f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/5.730",
+ "act_title": "DECRETO N.° 5.730, DE 22 DE JULHO DE 2026",
+ "provision": "acts/decreto/2026/5.730#art:3",
+ "quoted_words": "a) Creche de Educação Infantil: Instituições que oferecem somente atendimento a etapa creche em período integral ou parcial para crianças crianças a partir de quatro meses até os três anos e onze meses;",
+ "reason": "'crianças crianças': the word is printed twice",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/96fc487c-b296-438d-83cd-b84944287366/resource/cf4cb19d-2743-4bf8-a4cb-13a47a0c4348/download/cigadados_publicacoes_2026_07_28_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006aa0de8",
+ "proof_ids": []
+}

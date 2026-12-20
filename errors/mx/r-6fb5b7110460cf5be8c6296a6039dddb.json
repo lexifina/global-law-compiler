@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6fb5b7110460cf5be8c6296a6039dddb",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo/2006/2006-10-02-p5441",
+ "act_title": "Acuerdo por el que se aprueba el Dictamen relativo a la Cuenta Pública del Municipio de Pinal de Amoles, Querétaro, correspondiente al periodo comprendido del 1° de enero al 30 de junio de 2005.",
+ "provision": "acts/acuerdo/2006/2006-10-02-p5441#art:único~5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://lasombradearteaga.segobqueretaro.gob.mx/2006/20061068-01.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:029a6bf21",
+ "proof_ids": []
+}

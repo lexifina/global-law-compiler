@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:9ad99a7cc9cc5e949e092e99b5aac10a",
+ "country": "pe",
+ "kind": "Numbers and dates",
+ "act": "acts/acuerdo-de-concejo/2025/acuerdo-de-concejo-104-2025-mph-cm",
+ "act_title": "Acuerdo de Concejo N.° 104-2025-MPH/CM.",
+ "provision": "acts/acuerdo-de-concejo/2025/acuerdo-de-concejo-104-2025-mph-cm#text",
+ "quoted_words": "viernes 13 de mayo de 2025",
+ "reason": "weekday",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/8457757/7019257-acm25n104.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp10y03",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_caa5ef52e46096c0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

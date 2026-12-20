@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c0af560baf343f8ad8e9d0bfc82",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1983/23740-el-gobierno-promulgo-la-ley-anual-del-presupuesto-del",
+ "act_title": "Ley N° 23740, EL GOBIERNO PROMULGO LA LEY ANUAL DEL PRESUPUESTO DEL SECTOR PUBLICO PARA EL AÑO 1984",
+ "provision": "leyes/1983/23740-el-gobierno-promulgo-la-ley-anual-del-presupuesto-del#art:590",
+ "quoted_words": "respecto al avance financiero y de resultados en función de las metas previstas, dentro de los treinta (30) días calendaño siguientes al vencimiento de de cada semestre.\n\nLa evaluación del Presupuesto Global del Gobierno Central se efectuará por el Ministerio de Economía, Finanzas y Comercio, en co",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/23740.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pyafzbb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "460cea3ab762a46802ba794bb7bd",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/elts",
+ "act_title": "Elektrituruseadus (ELTS)",
+ "provision": "seadused/elts#para:39",
+ "quoted_words": "- 4) piirkondliku, riikliku ja Euroopa tasandi säästva arengu eesmärke, sealhulgas nende projektide puhul, mis on Euroopa Parlamendi ja nõukogu otsuse nr 1229/2003/EÜ üleeuroopaliste energiavõrkude suuniste kehtestamise ja otsuse nr 1254/96/EÜ kehtetuks tunnistamise kohta (ELT L 176, 15.07.2003, lk",
+ "reason": "cites otsuse nr 1229/2003/EÜ, which is repealed since 2006-10-11 (replaced by CELEX 32006D1364)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grdq79a",
+ "proof_ids": []
+}

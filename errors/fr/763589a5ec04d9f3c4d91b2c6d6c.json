@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "763589a5ec04d9f3c4d91b2c6d6c",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/04/arrete-2010-04-15-120333",
+ "act_title": "Arrêté du 15 avril 2010 autorisant au titre de l'année 2010 l'ouverture de concours pour le recrutement des greffiers des services judiciaires",
+ "provision": "2010/04/arrete-2010-04-15-120333#text",
+ "quoted_words": "par le candidat en vue de l'épreuve orale d'admission. Ce dossier doit être envoyé par le candidat par voie postale, en cas d'admissibilité, pour le jeudi 15 septembre 2010, date impérative, au service organisateur des concours à l'adresse suivante : ministère de la justice et des libertés, directi",
+ "reason": "'jeudi 15 septembre 2010': 2010-09-15 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m6mrq90",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_fd26a07e6bee6d0b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

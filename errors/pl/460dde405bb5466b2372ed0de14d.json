@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "460dde405bb5466b2372ed0de14d",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2016/669",
+ "act_title": "Ustawa z dnia 13 kwietnia 2016 r. o bezpieczeństwie obrotu prekursorami materiałów wybuchowych",
+ "provision": "ustawa/2016/669#art:7",
+ "quoted_words": "je niezbędne do ich zidentyfikowania, w tym niezbędne do ustalenia tożsamości przeciętnego użytkownika, osoby fizycznej, o której mowa w art. 3 pkt 9 rozporządzenia (UE) nr 98/2013, lub osoby działającej w imieniu podmiotu gospodarczego, zwanych dalej „klientem”, o ile są one znane zgłaszającemu:\n\n-",
+ "reason": "cites rozporządzenia (UE) nr 98/2013, which is repealed since 2021-01-31 (replaced by CELEX 32019R1148)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2016/669",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xktrp43",
+ "proof_ids": []
+}

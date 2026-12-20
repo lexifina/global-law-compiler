@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42235a429adf5c1ba748fe350bc8",
+ "country": "mc",
+ "kind": "Dead references",
+ "act": "arretes-ministeriels/2018/2018-613-relatif-aux-caracteristiques-thermiques-des",
+ "act_title": "Arrêté ministériel n° 2018-613 du 26 juin 2018 relatif aux caractéristiques thermiques des nouveaux bâtiments, des réhabilitations de bâtiments existants et des extensions",
+ "provision": "arretes-ministeriels/2018/2018-613-relatif-aux-caracteristiques-thermiques-des#art:79",
+ "quoted_words": "nce frigorifique inférieure ou égale à 12 kW doivent appartenir à la classe de performance énergétique B ou à une classe supérieure, définie selon la directive européenne 2002/31/CE.\n\n2. Les autres climatiseurs et les refroidisseurs de liquide à compression utilisant l'électricité, installés ou remp",
+ "reason": "cites directive européenne 2002/31/CE, which is repealed since 2012-12-31 (replaced by CELEX 32011R0626)",
+ "official_url": "https://legimonaco.mc/tnc/arrete-ministeriel/2018/06-26-2018-613@2024.10.12/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jekrp72",
+ "proof_ids": []
+}

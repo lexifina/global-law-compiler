@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d3458922a81f5db8e0327e28e809",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2012/03/arrete-2012-03-08-491400",
+ "act_title": "Arrêté du 8 mars 2012 autorisant au titre de l'année 2012 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire administratif de classe normale de l'intérieur et de l'outre-mer",
+ "provision": "2012/03/arrete-2012-03-08-491400#text",
+ "quoted_words": "dèle de dossier de reconnaissance des acquis de l'expérience professionnelle ainsi que le guide d'aide au remplissage seront disponibles à compter du mardi 2 mai 2012 sur le site internet du ministère de l'intérieur : www.interieur.gouv.fr, à la rubrique « Métiers, filière administrative - catégorie",
+ "reason": "'mardi 2 mai 2012': 2012-05-02 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kf6g7bd",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_32a115801863822d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

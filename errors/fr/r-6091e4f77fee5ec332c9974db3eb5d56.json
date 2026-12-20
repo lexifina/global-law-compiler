@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6091e4f77fee5ec332c9974db3eb5d56",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/2017/loi-2017-1836",
+ "act_title": "LOI n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018 (1)",
+ "provision": "textes/loi/2017/loi-2017-1836#legiarti:36358418",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n2759b3",
+ "proof_ids": []
+}

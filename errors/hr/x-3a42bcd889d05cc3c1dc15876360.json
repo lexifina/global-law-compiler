@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:3a42bcd889d05cc3c1dc15876360",
+ "country": "hr",
+ "kind": "Wrong references",
+ "act": "zakon/2013/2123",
+ "act_title": "Zakon o održivom gospodarenju otpadom",
+ "provision": "zakon/2013/2123#art:2",
+ "quoted_words": "2010/75/EZ",
+ "reason": "2010/75: 195/195 European mentions use EU, consistent with 2010 numbering. Held title: Directive 2010/75/EU of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2013/94/2123",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rsmv933",
+ "proof_ids": []
+}

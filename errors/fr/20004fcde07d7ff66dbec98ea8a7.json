@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "20004fcde07d7ff66dbec98ea8a7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2014/arrete-2014-08-29-449446",
+ "act_title": "Arrêté du 29 août 2014 relatif à l'aptitude physique et mentale du personnel navigant professionnel de l'aéronautique civile (personnels d'essais et de réceptions)",
+ "provision": "textes/arrete/2014/arrete-2014-08-29-449446#art:4",
+ "quoted_words": "ux articles 1er et 2 doivent effectuer leur visite médicale (classe 1 ou 2) dans un centre aéromédical (AeMC) agréé, conformément aux dispositions du règlement (CE) n° 216/2008 du Parlement européen et du Conseil du 20 février 2008 et du règlement (UE) n° 1178/2011 de la Commission du 3 novembre 201",
+ "reason": "cites règlement (CE) n° 216/2008, which is repealed since 2018-09-10 (replaced by CELEX 32018R1139)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00memrbbe",
+ "proof_ids": []
+}

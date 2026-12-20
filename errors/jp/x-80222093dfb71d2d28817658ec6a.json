@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:80222093dfb71d2d28817658ec6a",
+ "country": "jp",
+ "kind": "Contradictions",
+ "act": "acts/ordinance/2005/2005-10-11-H417901010033",
+ "act_title": "観音寺市職員の勤務時間、休日、休暇等に関する条例",
+ "provision": "acts/ordinance/2005/2005-10-11-H417901010033#text",
+ "quoted_words": "午後10時から翌日の午後５時",
+ "reason": "Compare the clock labels for overnight work. Extended periods can be deliberate.",
+ "official_url": "https://www.city.kanonji.kagawa.jp/d1w_reiki/H417901010033/H417901010033_j.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01df5zj29",
+ "proof_ids": []
+}

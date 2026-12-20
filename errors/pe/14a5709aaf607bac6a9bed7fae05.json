@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14a5709aaf607bac6a9bed7fae05",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-leyes/1972/19585-amplian-presupuesto-bienal-del-sector-publico-nacional-por-la",
+ "act_title": "Decreto Ley N° 19585, Amplían Presupuesto Bienal del Sector Público Nacional por la suma de 1 millón 350 mil soles",
+ "provision": "decretos-leyes/1972/19585-amplian-presupuesto-bienal-del-sector-publico-nacional-por-la#text",
+ "quoted_words": "Estando a lo informado por cl Instituto Nacional de Planificación y por la Dirección General de de Economía y Finanzas;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/19585.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxyr118",
+ "proof_ids": []
+}

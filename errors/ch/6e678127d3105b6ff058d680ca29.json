@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e678127d3105b6ff058d680ca29",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "acts/ordinanza/2021/1.2.16",
+ "act_title": "Ordinanza municipale per il personale sui regali in natura e altri vantaggi personali del 28 ottobre 2021",
+ "provision": "acts/ordinanza/2021/1.2.16#art:1",
+ "quoted_words": "con fornitori del Comune (vedi art. 28 lett. a ROCC.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.lugano.ch/law/16176688/1-2-16-Ordinanza-municipale-per-il-personale-sui-regali-in-natura-e-altri-vantaggi-personali-del-28-ottobre-2021",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:00b4cjq2b",
+ "proof_ids": []
+}

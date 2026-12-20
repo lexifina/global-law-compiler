@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "50ee5dee4d19fc08ee5c49f872c8",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/decreto/2001/455",
+ "act_title": "Regolamento concernente le modalita' di intervento degli Istituti vendite giudiziarie nella procedura esecutiva e fissazione dei compensi ad essi spettanti.",
+ "provision": "normativa/decreto/2001/455#pre~2",
+ "quoted_words": "articolo 71, comma 2, del decreto del Presidente della Repubblica n. 602 del 1973, come sostituito dall'articolo 16, comma 1, del decreto legislativo 29 febbraio 1999, n. 46, che prevede la possibilita' di stabilire, con decreto del Ministro delle finanze, di concerto con il Ministro di grazia e giu",
+ "reason": "'29 febbraio 1999': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c6842ec",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_69bbcbc9038d59e5",
+  "pf-6bae4d5da6de#date_1999_2_29",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

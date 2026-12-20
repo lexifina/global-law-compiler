@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e16a568dc1fbcb82255c5bfb992b",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "sb/2001/196",
+ "act_title": "Vyhláška Ministerstva spravedlnosti o odměnách a náhradách notářů, správců pozůstalosti a Notářské komory České republiky (notářský tarif)",
+ "provision": "sb/2001/196#par:3",
+ "quoted_words": "(1) Výše odměny notáře se stanoví podle sazby odměny za úkon nebo úhrn úkonů notářské činnosti (dále jen „úkon“) určené pevnou částkou nebo procentuálně z hodnoty předmětu předmětu úkonu (dále jen „tarifní hodnota“).",
+ "reason": "'předmětu předmětu': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2001/196",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dweat35",
+ "proof_ids": []
+}

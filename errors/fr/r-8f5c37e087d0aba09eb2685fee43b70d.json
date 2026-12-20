@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8f5c37e087d0aba09eb2685fee43b70d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/77038_PLU_20240913",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Boissettes",
+ "provision": "acts/reglement/2024/77038_PLU_20240913#title:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77038/6f4db3e4aa9938c330f872b7f4b35a2f/77038_reglement_20240913.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029txb948",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4c414050a2b7382fbb7cb603acdb",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2011/arrete-2011-12-21-029795",
+ "act_title": "Arrêté du 21 décembre 2011 relatif à la tarification des accidents du travail et des maladies professionnelles et fixant les risques bénéficiant des mesures d'ajustement des coûts moyens",
+ "provision": "textes/arrete/2011/arrete-2011-12-21-029795#art:1",
+ "quoted_words": "- gestion d'équipements et centres sportifs (personnel non visé par ailleurs et notamment aux risques 92. 6CH et 92. 6CI ;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzms847",
+ "proof_ids": []
+}

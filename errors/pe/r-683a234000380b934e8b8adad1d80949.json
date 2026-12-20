@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:683a234000380b934e8b8adad1d80949",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2010/decreto-de-alcaldia-018",
+ "act_title": "Aprueban Directiva \\\"Disposiciones para el Sorteo VPSI - 2010\\",
+ "provision": "acts/decreto-de-alcaldia/2010/decreto-de-alcaldia-018#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/2h5PWw73q3NBpI1v_C_3r1/*/562876-1.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqp3a95",
+ "proof_ids": []
+}

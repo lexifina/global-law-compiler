@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7f9fb2502a4f3e672d941918e069",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1998/01/arrete-1997-12-15-738174",
+ "act_title": "Arrêté du 15 décembre 1997 autorisant au titre de l'année 1998 l'ouverture de concours pour le recrutement de médecins de l'éducation nationale",
+ "provision": "1998/01/arrete-1997-12-15-738174#text",
+ "quoted_words": "Le registre des inscriptions sera ouvert du jeudi 5 février 1998 au jeudi 5 mars 1997.",
+ "reason": "'jeudi 5 mars 1997': 1997-03-05 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00k6jym3b",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3c7caf0892c599a1",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

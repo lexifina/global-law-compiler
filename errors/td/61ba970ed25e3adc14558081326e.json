@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61ba970ed25e3adc14558081326e",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "decrets/1986/86-644-approuvant-la-convention-detablissement-passee",
+ "act_title": "Décret n° 86-644 du 31 décembre 1986",
+ "provision": "decrets/1986/86-644-approuvant-la-convention-detablissement-passee#art:1",
+ "quoted_words": "La Convention d’Établissement passée entre la République du Tchad et la Société Tchadienne d’Exploitation Hôtelière (SOTEXHO est approuvée.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/decrets/decret-86-644-1987-12-31-pr-mci/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02285ncdf",
+ "proof_ids": []
+}

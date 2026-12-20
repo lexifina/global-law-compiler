@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68f4d366b5e95e7de80048e652e4",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1998/43-carriage-of-dangerous-goods-by-road-act-1998",
+ "act_title": "Carriage of Dangerous Goods by Road Act, 1998",
+ "provision": "acts/1998/43-carriage-of-dangerous-goods-by-road-act-1998#sec:1",
+ "quoted_words": "and Council Directive No. 95/50/EC of 6 October 1995(2) (2)O.J. No. L 249 of 17.10.1995 p.35",
+ "reason": "cites Directive No. 95/50/EC, which is repealed since 2022-11-12 (replaced by CELEX 32022L1999)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1998/act/43/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtn2t58",
+ "proof_ids": []
+}

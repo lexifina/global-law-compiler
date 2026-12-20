@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "38f476b1d98bdc5562047158679d",
+ "country": "jo",
+ "kind": "Punctuation",
+ "act": "الأنظمة/1973/76-نظام-التقاعد-و-التأمين-الاجتماعي-لاعضاء-نقابة-المهندسين-صادر-بالاستناد",
+ "act_title": "نظام التقاعد و التأمين الاجتماعي لاعضاء نقابة المهندسين / صادر بالاستناد لأحكام المادة 95 من قانون نقابة المهندسين رقم (15) لسنة 1972",
+ "provision": "الأنظمة/1973/76-نظام-التقاعد-و-التأمين-الاجتماعي-لاعضاء-نقابة-المهندسين-صادر-بالاستناد#art:16",
+ "quoted_words": "عدا السنوات السابقة لتأسيس النقابة في سنة 958).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.lob.gov.jo/?v=2&lang=ar#!/LegislationDetails?LegislationID=3387&LegislationType=3&isMod=false",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01cz1xb38",
+ "proof_ids": []
+}

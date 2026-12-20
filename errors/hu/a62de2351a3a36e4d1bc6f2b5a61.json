@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a62de2351a3a36e4d1bc6f2b5a61",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2011/328-2011-korm-rendelet",
+ "act_title": "328/2011. (XII. 29.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2011/328-2011-korm-rendelet#art:2",
+ "quoted_words": "(4)[^7] Az egyházi fenntartású vagy a nem állami fenntartású intézmény intézmény esetében az intézményi térítési díjat a fenntartó vezető testülete vagy a képviseletre jogosult személy állapítja meg.",
+ "reason": "'intézmény intézmény': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2011-328-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00spb11bc",
+ "proof_ids": []
+}

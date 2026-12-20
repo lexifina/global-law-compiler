@@ -1,0 +1,8 @@
+name = "prooforderbounds"
+version = "0.1.0"
+defaultTargets = ["ProofOrderBounds"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofOrderBounds"
+roots = ["Audit", "Forward", "Grid", "Juris.Intervals", "Juris.Reading", "arrows.Bounds", "ladder.Check", "ladder.Cut", "orders.Layers", "orders.Link", "orders.Reason", "roots.End", "roots.Rank", "stages.Choice"]

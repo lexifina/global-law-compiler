@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02404f45cf7b96a7ec254ba08677",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:8",
+ "quoted_words": "t und Arbeit unterrichtet worden ist, dass die betreffenden Güter ganz oder teilweise für eine der Verwendungen im Sinne von Art. 4 Abs. 1 oder 3 der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, bestimmt sind oder bestimmt sein können, oder\n\n- 2. dem Ausführer bekannt ist, dass d",
+ "reason": "cites Verordnung (EG) Nr. 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjpd23",
+ "proof_ids": []
+}

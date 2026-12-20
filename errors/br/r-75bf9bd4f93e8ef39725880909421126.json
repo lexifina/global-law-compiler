@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:75bf9bd4f93e8ef39725880909421126",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/134",
+ "act_title": "DECRETO 134/2026",
+ "provision": "acts/decreto/2026/134#par:2",
+ "quoted_words": "das das",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/7d82ba47-4318-4ee8-8e55-1d8d294f87f8/resource/1b9a129c-b242-4e97-997c-deb211e7919e/download/cigadados_publicacoes_2026_11_24_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009a60v7b",
+ "proof_ids": []
+}

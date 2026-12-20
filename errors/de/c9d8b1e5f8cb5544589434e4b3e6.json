@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c9d8b1e5f8cb5544589434e4b3e6",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/eregg",
+ "act_title": "Eisenbahnregulierungsgesetz",
+ "provision": "bund/gesetze/eregg#par:36",
+ "quoted_words": "Betreibers der Schienenwege insgesamt steigen. § 31 Absatz 2 bleibt unberührt. Der Betreiber der Schienenwege kann die Differenzierung auf die in der Verordnung (EU) 2016/919 genannten Schienenstrecken beschränken, auf denen auch Züge verkehren dürfen, die nicht mit ETCS ausgerüstet sind. Der Betrei",
+ "reason": "cites Verordnung (EU) 2016/919, which is repealed since 2023-09-27 (replaced by CELEX 32023R1695)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f3t0d53",
+ "proof_ids": []
+}

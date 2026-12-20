@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d48a7a12bdc4435a73c7774c1d45",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/1990/arrete-1990-09-03-076933",
+ "act_title": "Arrêté du 3 septembre 1990 relatif au contrôle sanitaire des végétaux et produits végétaux",
+ "provision": "textes/arrete/1990/arrete-1990-09-03-076933#art:b21087027",
+ "quoted_words": "Autres plantes vivantes (y compris leurs racines), boutures et greffons ; blanc de champignons à l'exception des plantes d'aquarium) (1).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv6bk52",
+ "proof_ids": []
+}

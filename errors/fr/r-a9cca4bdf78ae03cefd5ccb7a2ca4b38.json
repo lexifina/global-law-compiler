@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a9cca4bdf78ae03cefd5ccb7a2ca4b38",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/37203_PLU_20250507",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rochecorbon",
+ "provision": "acts/reglement/2025/37203_PLU_20250507#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37203/e774d207a2e85f89f2ec594de78ebe1b/37203_reglement_20191125.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1d9b28",
+ "proof_ids": []
+}

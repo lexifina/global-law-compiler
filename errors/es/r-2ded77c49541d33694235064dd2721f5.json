@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2ded77c49541d33694235064dd2721f5",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/ley/2002/BOE-A-2002-22807",
+ "act_title": "Ley 44/2002, de 22 de noviembre, de Medidas de Reforma del Sistema Financiero.",
+ "provision": "estatal/ley/2002/BOE-A-2002-22807#art:13",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22807",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hq2dv90",
+ "proof_ids": []
+}

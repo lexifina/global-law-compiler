@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9c704eaa0ef3f6040b2f9cb542fa",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2007/07/13/n1",
+ "act_title": "",
+ "provision": "loi/2007/07/13/n1#art:30",
+ "quoted_words": "Elle constitue le point de contact luxembourgeois au sens de la directive 2004/39/CE.",
+ "reason": "cites directive 2004/39/CE, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j193122",
+ "proof_ids": []
+}

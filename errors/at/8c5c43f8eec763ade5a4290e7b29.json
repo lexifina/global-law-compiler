@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c5c43f8eec763ade5a4290e7b29",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2008/muthg",
+ "act_title": "",
+ "provision": "bundesgesetze/2008/muthg#par:3",
+ "quoted_words": "- 6. die Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Person mit Anspruch auf internationalem Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Sc",
+ "reason": "cites Richtlinie 2011/95/EU, which is repealed since 2026-06-11 (replaced by CELEX 32024R1347)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hzhw41",
+ "proof_ids": []
+}

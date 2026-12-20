@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "dbd4e6e99d179cf08e7558068d49",
+ "country": "gb",
+ "kind": "Numbers and dates",
+ "act": "acts/uksi/2013/1550",
+ "act_title": "The A5036 Trunk Road (Hawthorn Road to Crosby Road) (Temporary Prohibition of Traffic) Order 2013",
+ "provision": "acts/uksi/2013/1550#sec:2",
+ "quoted_words": "“the works period” means periods overnight between 2200 hours and 0500 hours during a period starting on Monday 8 July 2013 and ending on Friday 7 September 2013. However, work may start and continue between the same times on subsequent nights or continue overnight until completed, for such period",
+ "reason": "'Friday 7 September 2013': 2013-09-07 is not a Friday",
+ "official_url": "https://www.legislation.gov.uk/uksi/2013/1550",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00qk16p63",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_d13f0e6fecb3eaee",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

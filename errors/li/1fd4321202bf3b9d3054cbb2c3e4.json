@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fd4321202bf3b9d3054cbb2c3e4",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-730-3-2002144000",
+ "act_title": "Gesetz vom 20. Juni 2002 über den Elektrizitätsmarkt (Elektrizitätsmarktgesetz; EMG)",
+ "provision": "lr-730-3-2002144000#art:26",
+ "quoted_words": "- 5. Sie bestimmt einen oder mehrere Übertragungsnetzbetreiber und einen oder mehrere Verteilernetzbetreiber nach Art. 10 und 24 der Richtlinie 2009/72/EG.",
+ "reason": "cites Richtlinie 2009/72/EG, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "https://www.gesetze.li/konso/2002144000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hba530a",
+ "proof_ids": []
+}

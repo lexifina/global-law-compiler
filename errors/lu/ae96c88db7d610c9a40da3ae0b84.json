@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ae96c88db7d610c9a40da3ae0b84",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2013/07/12/n1",
+ "act_title": "",
+ "provision": "loi/2013/07/12/n1#art:2",
+ "quoted_words": "- b) aux institutions de retraite professionnelle qui relèvent de la directive 2003/41/CE, y compris, le cas échéant, les entités autorisées qui sont chargées de la gestion de ces institutions et qui agissent en leur nom, visées à l’article 2, paragraphe (1), de ladite directive, ou les gestionnaire",
+ "reason": "cites directive 2003/41/CE, which is repealed since 2019-01-12 (replaced by CELEX 32016L2341)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j1cwj73",
+ "proof_ids": []
+}

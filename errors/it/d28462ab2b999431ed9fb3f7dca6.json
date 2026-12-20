@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d28462ab2b999431ed9fb3f7dca6",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2008/26",
+ "act_title": "Modifica dell'art. 12, comma 5, della legge regionale 12 settembre 2007, n. 24, avente ad oggetto: «Primo intervento per l'attuazione del programma di razionalizzazione della spesa previsto dalla legge regionale n. 22 marzo 2007, n. 8».",
+ "provision": "acts/legge-regionale/2008/26#art:1",
+ "quoted_words": "1. All'art. 12, comma 5, della legge regionale n. 12 settembre 2007, n. 24 (Primo intervento per l'attuazione del programma di razionalizzazione della spesa previsto dalla legge regionale 22 marzo 2007, n. 8, come modificato dall'art. 1, comma 1, della legge regionale 31 dicembre 2007, n. 31, e dall",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2009/02/28/008R0493/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bqbzm0f",
+ "proof_ids": []
+}

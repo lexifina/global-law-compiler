@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "284f71a4708f47bcb567c60fca6d",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/2014/decret-2014-1717",
+ "act_title": "Décret n° 2014-1717 du 30 décembre 2014 portant création d'un traitement automatisé de données à caractère personnel dénommé « Système d'information du compte personnel de formation » relatif à la gestion des droits inscrits ou mentionnés au compte personnel de formation",
+ "provision": "textes/decret/2014/decret-2014-1717#legiarti:30045383",
+ "quoted_words": "Pour les financements complémentaires, et par financeur, et par type de financeur, nom de l'organisme financeur, nombre d'heures financées, montant financé en euros, commentaire).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:05gv22x48",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "77797bc2f97c55284fb2a7d66d97",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/1996/130",
+ "act_title": "Intervento a favore del Museo Ittico di Pescara",
+ "provision": "acts/legge-regionale/1996/130#art:4",
+ "quoted_words": "n L. 1.000.000.000 si provvede: per l'anno 1996 mediante utilizzazione per un importo pari a 500.000.000 delle risorse disponibili sul capitolo 62431 (interventi progettuali nel campo della cultura L.R. 64/86 per il restante importo si provvedera' negli esercizi 1997 e 1998 con appositi e successivi",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1997/04/19/097R0185/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bpta41a",
+ "proof_ids": []
+}

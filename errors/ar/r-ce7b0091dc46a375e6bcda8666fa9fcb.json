@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ce7b0091dc46a375e6bcda8666fa9fcb",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/493-2025-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 493/2025 - RESUELVE: ARTÍCULO 1°.- APROBAR LA CONVOCATORIA A LA LICITACIÓN PÚBLICA IDENTIFICADA BAJO EL PROCEDIMIENTO N° 55-0004-LPU25 PARA LA CONTRATACIÓN DE UN UN SERVICIO DE DISEÑO FABRICACIÓN E IMPRESIÓN DE OBLEAS DE GAS NATURAL VEHICULAR (GNV) Y CÉDULAS DEL MERCOSUR – A UTILIZARSE A PARTIR DEL AÑO 2026 Y",
+ "provision": "acts/resolucion/2025/493-2025-t9-r9#pre",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=493&Ano=2025&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dfr6eb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ffa3b3be6c91f44ddbccbac27d0e",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/1993/34",
+ "act_title": "Aanwijzing werkzaamheden veterinaire hoofdinspecteur",
+ "provision": "ministeriele-regeling/1993/34#art:1",
+ "quoted_words": "De veterinaire hoofdinspecteur neemt bij de vervulling van zijn taak Richtlijn 89/608/EEG van de Raad van 21 november 1989 betreffende de wederzijdse bijstand tussen de administratieve autoriteiten van de Lid-Staten en samenwerking tussen deze autoriteiten en de Commissie, met het oog op de juiste t",
+ "reason": "cites Richtlijn 89/608/EEG, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://wetten.overheid.nl/BWBR0005871",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nrd1p18",
+ "proof_ids": []
+}

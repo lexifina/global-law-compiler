@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9a423b23012d82b3c0ddf1120443bc61",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-13256",
+ "act_title": "Real Decreto 1075/2014, de 19 de diciembre, sobre la aplicación a partir de 2015 de los pagos directos a la agricultura y a la ganadería y otros regímenes de ayuda, así como sobre la gestión y control de los pagos directos y de los pagos al desarrollo rural.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-13256#disp-transitoria",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-13256",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hspdj36",
+ "proof_ids": []
+}

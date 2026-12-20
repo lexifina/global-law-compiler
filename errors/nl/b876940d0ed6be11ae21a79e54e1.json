@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b876940d0ed6be11ae21a79e54e1",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2005/645",
+ "act_title": "Uitvoeringsbesluit Meststoffenwet",
+ "provision": "amvb/2005/645#art:1",
+ "quoted_words": "g. meststoffenverordening: verordening (EG) nr. 2003/2003 van het Europees Parlement en de Raad van 13 oktober 2003 inzake meststoffen (PbEU L 304);",
+ "reason": "cites verordening (EG) nr. 2003/2003, which is repealed since 2022-07-15 (replaced by CELEX 32019R1009)",
+ "official_url": "https://wetten.overheid.nl/BWBR0019031",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nskc1b0",
+ "proof_ids": []
+}

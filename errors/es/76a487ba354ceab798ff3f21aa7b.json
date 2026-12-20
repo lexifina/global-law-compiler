@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76a487ba354ceab798ff3f21aa7b",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/decree/2024/143",
+ "act_title": "DECRETO 143/2024, de 20 de mayo, por el que se establece la estructura orgánica del Instituto Gallego de la Vivienda y Suelo.",
+ "provision": "acts/decree/2024/143#art:16",
+ "quoted_words": "d) La gestión de la adquisición, cesión y enajenación de suelo destinado a los fines del del IGVS.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.xunta.gal/dog/Publicados/2024/20240527/AnuncioG0765-210524-0002_es.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00ha89ma9",
+ "proof_ids": []
+}

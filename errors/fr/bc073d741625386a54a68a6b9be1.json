@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bc073d741625386a54a68a6b9be1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d615-35",
+ "quoted_words": "I.-Le ratio des prairies permanentes mentionné au 2 de l'article 45 du règlement (UE) n° 1307/2013 du Parlement européen et du Conseil du 17 décembre 2013 est fixé par le ministre chargé de l'agriculture au niveau régional.",
+ "reason": "cites règlement (UE) n° 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7axee6",
+ "proof_ids": []
+}

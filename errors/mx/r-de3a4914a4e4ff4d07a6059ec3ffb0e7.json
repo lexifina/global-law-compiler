@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:de3a4914a4e4ff4d07a6059ec3ffb0e7",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/2003",
+ "act_title": "",
+ "provision": "acts/reglamento/2003#scjn:33588",
+ "quoted_words": "martes 15 de agosto de 2003",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m78d02b",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_02ad239d46331bab",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

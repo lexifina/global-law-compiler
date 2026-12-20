@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5300f592588ce82585d2b5f9eb5f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2010/07/arrete-2010-07-12-502982",
+ "act_title": "Arrêté du 12 juillet 2010 autorisant au titre de l'année 2011 l'ouverture d'un examen professionnel pour l'avancement au grade d'attaché principal d'administration des affaires sociales",
+ "provision": "2010/07/arrete-2010-07-12-502982#text",
+ "quoted_words": "Vendredi 10 septembre 2009, à minuit",
+ "reason": "'Vendredi 10 septembre 2009': 2009-09-10 is not a Vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kew11a1",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_4d48c25011b0caac",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

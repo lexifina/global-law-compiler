@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "927a5151d57f77df71e6b0b3f698",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2010/16164",
+ "act_title": "Regeling overige pyrotechnische artikelen",
+ "provision": "ministeriele-regeling/2010/16164#art:1",
+ "quoted_words": "richtlijn 2007/23/EG: richtlijn nr. 2007/23/EG van het Europees Parlement en de Raad van de Europese Unie van 23 mei 2007 betreffende het in de handel brengen van pyrotechnische artikelen (PbEU L 154);",
+ "reason": "cites richtlijn nr. 2007/23/EG, which is repealed since 2015-06-30 (replaced by CELEX 32013L0029)",
+ "official_url": "https://wetten.overheid.nl/BWBR0028868",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01ntvkh8d",
+ "proof_ids": []
+}

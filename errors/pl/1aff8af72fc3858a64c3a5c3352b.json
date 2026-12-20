@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1aff8af72fc3858a64c3a5c3352b",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/963",
+ "act_title": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "provision": "ustawa/2004/963#art:9",
+ "quoted_words": "- c) zgodnie z art. 26 ust. 2 rozporządzenia Rady (WE) nr 517/94 z dnia 7 marca 1994 r. w sprawie wspólnych reguł dotyczących przywozu wyrobów włókienniczych z niektórych państw trzecich, nieobjętych umowami dwustronnymi, protokołami, innymi ustaleniami lub innymi szczegółowymi normami Wspólnoty d",
+ "reason": "cites rozporządzenia Rady (WE) nr 517/94, which is repealed since 2015-07-14 (replaced by CELEX 32015R0936)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/963",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbxxe1",
+ "proof_ids": []
+}

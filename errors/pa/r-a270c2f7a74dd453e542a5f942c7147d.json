@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:a270c2f7a74dd453e542a5f942c7147d",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "leyes/1995/0037-aprueba-convenio-integracion-cinematografica-iberoamericana",
+ "act_title": "Ley 37 de 1995: POR LA CUAL SE APRUEBA EL CONVENIO DE INTEGRACION CINEMATOGRAFICA IBEROAMERICANA, HECHO EN CARACAS EL 11 DE NOVIEMBRE DE 1989.",
+ "provision": "leyes/1995/0037-aprueba-convenio-integracion-cinematografica-iberoamericana#art:1",
+ "quoted_words": "viernes 14 de julio de 1985",
+ "reason": "weekday",
+ "official_url": "https://legispan.asamblea.gob.pa/norms/b8281603-3441-4a70-9275-7ce4ef89dd40",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pm1qe45",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_c6f604af72423bc5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

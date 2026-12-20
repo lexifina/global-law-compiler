@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d81990751460732260a0b6be279b",
+ "country": "be",
+ "kind": "Punctuation",
+ "act": "arrete/justice/2004/2004009823",
+ "act_title": "9 décembre 2004. - Arrêté royal portant exécution de l'article 1409, § 2, du Code judiciaire.",
+ "provision": "arrete/justice/2004/2004009823#art:2",
+ "quoted_words": "Le montant mentionné à l'article 1409, § 1er, alinéa 4, et § 1er bis, alinéa 4, du même Code, est adapté conformément à la formule suivante compte tenu de l'indice calculé et nommé à cet effet du mois de novembre 2004 : 2.000 : 40,3399) x 114,48/105,21 = 53,9470596 EUR.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://etaamb.openjustice.be/fr/2004009823.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004sd637b",
+ "proof_ids": []
+}

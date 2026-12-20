@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7e10e7e284f4d9e681217ca904c3",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/1997/gukg",
+ "act_title": "",
+ "provision": "bundesgesetze/1997/gukg#par:28",
+ "quoted_words": "(6) Personen mit einem Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege gemäß gemäß Abs. 1 Z 2 und 5, die in einen Fachhochschul-Bachelorstudiengang in der allgemeinen Gesundheits- und Krankenpflege oder in ein entsprechendes Upgrade-Programm aufgenommen werden, ist ihre bere",
+ "reason": "'gemäß gemäß': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdfje9",
+ "proof_ids": []
+}

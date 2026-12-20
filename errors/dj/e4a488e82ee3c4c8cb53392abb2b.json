@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "e4a488e82ee3c4c8cb53392abb2b",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1995/95-0360-pr-en-periodes-dinterruption-des-classes-pour-lannee-1",
+ "act_title": "Décision n° 95-0360/PR/EN fixant les périodes d’interruption des classes pour l’année 1995-1996 et la rentrée 1996-1997",
+ "provision": "decisions/1995/95-0360-pr-en-periodes-dinterruption-des-classes-pour-lannee-1#art:1",
+ "quoted_words": "d) Les chefs d’établissements du premier Degré, des collèges, du CFPEN et du CRIPEN resteront à leur poste jusqu’au jeudi 23 juin 1996 inclus.",
+ "reason": "'jeudi 23 juin 1996': 1996-06-23 is not a jeudi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n95-0360-pr-en-fixant-les-periodes-dinterruption-des-classes-pour-lannee-1995-1996-et-la-rentree-1996-1997/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9fd42d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_bf213620d1a80a06",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

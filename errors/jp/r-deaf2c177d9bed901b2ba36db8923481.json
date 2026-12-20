@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:deaf2c177d9bed901b2ba36db8923481",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1996/law-1996-c2607-272159-48093043",
+ "act_title": "寝屋川市における東部大阪都市計画成田東が丘地区地区計画の区域内における建築物等に関する条例",
+ "provision": "acts/ordinance/1996/law-1996-c2607-272159-48093043#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-272159-48093043&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d41qn88",
+ "proof_ids": []
+}

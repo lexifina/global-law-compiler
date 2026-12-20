@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "05c484531f7053f71d0224e29ff8",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "acts/DU/2015/531",
+ "act_title": "Rozporządzenie Ministra Skarbu Państwa z dnia 20 marca 2015 r. w sprawie pomocy publicznej udzielanej w celu ratowania lub restrukturyzacji przedsiębiorców",
+ "provision": "acts/DU/2015/531#par:26",
+ "quoted_words": "stawie art. 4 ust. 3 albo art. 7 ust. 3 lub 4 rozporządzenia Rady (WE) nr 659/1999 z dnia 22 marca 1999 r. ustanawiającego",
+ "reason": "cites rozporządzenia Rady (WE) nr 659/1999, which is repealed since 2015-10-13 (replaced by CELEX 32015R1589)",
+ "official_url": "https://eli.gov.pl/eli/DU/2015/531/ogl",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xsje541",
+ "proof_ids": []
+}

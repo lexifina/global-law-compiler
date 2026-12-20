@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:682371b894ad9cf31ec8bd6a623d",
+ "country": "it",
+ "kind": "Wrong references",
+ "act": "normativa/decreto/1989/405",
+ "act_title": "Regolamento per l'organizzazione del laboratorio di scienze naturali ed umanistiche presso la Scuola superiore internazionale di studi avanzati di Trieste.",
+ "provision": "normativa/decreto/1989/405#art:1",
+ "quoted_words": "legge 9 marzo 1989 n. 168",
+ "reason": "1989-03-09; 141/142 act-date pairs for this number give 1989-05-09. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c83g52c",
+ "proof_ids": []
+}

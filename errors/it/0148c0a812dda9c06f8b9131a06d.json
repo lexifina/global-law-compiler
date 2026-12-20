@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0148c0a812dda9c06f8b9131a06d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento/2016/law-2016-regolamento-uso-delle-sale-comunali-2016-74accfe7",
+ "act_title": "Regolamento uso delle sale comunali 2016",
+ "provision": "acts/regolamento/2016/law-2016-regolamento-uso-delle-sale-comunali-2016-74accfe7#art:3",
+ "quoted_words": "più di 99 (novantanove) persone (presso la sala C.Busetti e la sala della Comunità.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.comune.croviana.tn.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-uso-delle-sale-comunali-2016",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bv0kbb7",
+ "proof_ids": []
+}

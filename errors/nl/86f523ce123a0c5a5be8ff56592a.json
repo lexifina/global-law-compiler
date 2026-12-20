@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "86f523ce123a0c5a5be8ff56592a",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2012/25949",
+ "act_title": "Regeling dierlijke producten",
+ "provision": "ministeriele-regeling/2012/25949#art:2-19",
+ "quoted_words": "aanzien van nationale productdossiers voor zuivelproducten, eieren en vlees van pluimvee verantwoordelijk voor de controles met betrekking tot de in verordening (EU) nr. 1151/2012 gestelde verplichtingen en voor de verificatie inzake de inachtneming van productdossiers voordat een product op de mar",
+ "reason": "cites verordening (EU) nr. 1151/2012, which is repealed since 2024-05-12 (replaced by CELEX 32024R1143)",
+ "official_url": "https://wetten.overheid.nl/BWBR0032462",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nv8wb35",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c3bced37b056f8766b3d7cf35ba928fe",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2017/BOE-A-2017-15368",
+ "act_title": "Real Decreto 1042/2017, de 22 de diciembre, sobre la limitación de las emisiones a la atmósfera de determinados agentes contaminantes procedentes de las instalaciones de combustión medianas y por el que se actualiza el anexo IV de la Ley 34/2007, de 15 de noviembre, de calidad del aire y protección de la atmósfera.",
+ "provision": "estatal/real-decreto/2017/BOE-A-2017-15368#disp-final",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-15368",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00htgb813",
+ "proof_ids": []
+}

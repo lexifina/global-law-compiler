@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc05397095a3e8ce95d2912e6fdf",
+ "country": "at",
+ "kind": "Repeated word",
+ "act": "bundesgesetze/1972/buag",
+ "act_title": "",
+ "provision": "bundesgesetze/1972/buag#par:40",
+ "quoted_words": "(31) §§ 13a Abs. 1 Z 10 bis 12 und 13c Abs. 5 in der Fassung des Bundesgsetzes BGBl. I Nr. 152/2015 treten mit mit 1. Jänner 2016 in Kraft.",
+ "reason": "'mit mit': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002j967d2",
+ "proof_ids": []
+}

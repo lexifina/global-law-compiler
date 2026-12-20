@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "623f4195683ded2df77072a90244",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "1995/12/arrete-1995-12-05-738897",
+ "act_title": "Arrêté du 5 décembre 1995 fixant la date des épreuves des examens professionnels d'accès au grade d'attaché territorial principal (session de 1996) (fonction publique territoriale)",
+ "provision": "1995/12/arrete-1995-12-05-738897#text",
+ "quoted_words": "Par arrêté du président du Centre national de la fonction publique territoriale en date du 5 décembre 1995, la date des épreuves écrites des examens professionnels d'accès au grade d'attaché territorial principal est fixée au mardi 14 mai 1995.",
+ "reason": "'mardi 14 mai 1995': 1995-05-14 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m704r5d",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_8f8e962ba14875e4",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:38c184746bcad9b745f32795642b",
+ "country": "lu",
+ "kind": "Wrong references",
+ "act": "acts/rgd/2008/2008-08-12-n1",
+ "act_title": "Règlement grand-ducal du 12 août 2008 portant application de la directive 2006/22/CE du Parlement européen et du Conseil du 15 mars 2006 établissant les conditions minimales à respecter pour la mise en oeuvre des règlements du Conseil (CEE) n° 3820/85 et (CEE) n° 3821/85 concernant la législation sociale relative aux activités de transports routiers et abrogeant la directive 88/599/CEE du Conseil.",
+ "provision": "acts/rgd/2008/2008-08-12-n1#art:14",
+ "quoted_words": "(CEE) n° 561/2006",
+ "reason": "561/2006: 22/22 European mentions use EC, consistent with 2006 numbering. Held title: REGULATION (EC) No 561/2006 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2008/08/12/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hy21k2b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0b60b65b1f3faa1c3d2eca44972",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:170-3",
+ "quoted_words": "3. Avant le départ du navire à passagers, le nombre de personnes à bord est communiqué au capitaine du navire et notifié par des moyens techniques appropriés au guichet unique établi conformément à l'article 5 de la directive 2010/65/UE du Parlement européen et du Conseil.",
+ "reason": "cites directive 2010/65/UE, which is repealed since 2025-08-14 (replaced by CELEX 32019R1239)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00njkb9e6",
+ "proof_ids": []
+}

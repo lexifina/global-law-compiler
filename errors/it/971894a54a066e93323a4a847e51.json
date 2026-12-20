@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "971894a54a066e93323a4a847e51",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2003/21",
+ "act_title": "Disposizioni per la formazione del bilancio annuale e pluriennale della Regione autonoma Valle d'Aosta (legge finanziaria per gli anni 2004/2006). Modificazioni di leggi regionali ed altri interventi.",
+ "provision": "acts/legge-regionale/2003/21#art:4",
+ "quoted_words": "c) trasferimnenti finanziari con vincolo) settoriale di destinazione: euro 31 .723.357 (obiettivi programmatici 2.1.1.02 e 3.2) ripartiti ed autorizzati nelle misure indicate nell'allegato A, ai sensi dell'Art. 27 della legge regionale n. 48/1995.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2004/04/24/004R0118/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bhwdre6",
+ "proof_ids": []
+}

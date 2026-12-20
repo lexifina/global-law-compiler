@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f0d9f108376eeca9b72df7a1c603ff30",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "decreto-legislativo-2010-001",
+ "act_title": "Decreto Legislativo 1/2010, de 3 de agosto, por el que se aprueba el texto refundido de la Ley de urbanismo.",
+ "provision": "decreto-legislativo-2010-001#art:47",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13883",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00h63hke0",
+ "proof_ids": []
+}

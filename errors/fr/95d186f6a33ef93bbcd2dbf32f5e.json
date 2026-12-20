@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "95d186f6a33ef93bbcd2dbf32f5e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2016/10/arrete-2016-10-13-273935",
+ "act_title": "Arrêté du 13 octobre 2016 portant ouverture de l'examen d'accès au diplôme national de thanatopracteur pour la session 2016-2017",
+ "provision": "2016/10/arrete-2016-10-13-273935#text",
+ "quoted_words": "Les épreuves théoriques d'admissibilité auront lieu le mardi 20 janvier 2017.",
+ "reason": "'mardi 20 janvier 2017': 2017-01-20 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kq5b84b",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_d722c3b3befb2175",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

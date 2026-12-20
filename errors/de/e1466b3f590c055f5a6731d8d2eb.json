@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e1466b3f590c055f5a6731d8d2eb",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/einsig",
+ "act_title": "Einlagensicherungsgesetz",
+ "provision": "bund/gesetze/einsig#par:6",
+ "quoted_words": "5. Einlagen von Wertpapierfirmen im Sinne des Artikels 4 Absatz 1 Nummer 1 der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europä",
+ "reason": "cites Richtlinie 2004/39/EG, which is repealed since 2018-01-02 (replaced by CELEX 32014L0065)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00exf4h5f",
+ "proof_ids": []
+}

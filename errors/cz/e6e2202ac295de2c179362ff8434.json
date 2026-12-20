@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e6e2202ac295de2c179362ff8434",
+ "country": "cz",
+ "kind": "Dead references",
+ "act": "sb/2023/243",
+ "act_title": "Vyhláška o provedení některých ustanovení zákona o látkách, které poškozují ozonovou vrstvu, a o fluorovaných skleníkových plynech",
+ "provision": "sb/2023/243#par:11",
+ "quoted_words": "f) vymezení činnosti, k jejímuž výkonu je fyzická osoba na základě certifikátu oprávněna, v případě certifikátů vydávaných podle prováděcího nařízení Komise (EU) 2015/2067<sup>3</sup>) včetně uvedení kategorie certifikátu,",
+ "reason": "cites nařízení Komise (EU) 2015/2067, which is repealed since 2024-09-28 (replaced by CELEX 32024R2215)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2023/243",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dz6q6e4",
+ "proof_ids": []
+}

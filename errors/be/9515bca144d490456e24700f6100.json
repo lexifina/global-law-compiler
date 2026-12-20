@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9515bca144d490456e24700f6100",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/emploi-travail-affaires-sociales-sante-publique-/2000/2000022425",
+ "act_title": "14 mai 2000. - Arrêté royal rendant obligatoire la décision du 23 septembre 1999 de la Commission paritaire de l'industrie textile de l'Arrondissement administratif de Verviers concernant la fixation des dates de vacances pour l'année 2000.",
+ "provision": "arrete/emploi-travail-affaires-sociales-sante-publique-/2000/2000022425#art:1~2",
+ "quoted_words": "cances annuelles seront octroyées collectivement en 2000 au cours des périodes suivantes : 1° octroi de la période allant du lundi 17 juillet 2000 au samedi 4 août 2000 inclus.2° Octroi le :lundi 6 mars 2000; vendredi 21 avril 2000; lundi 14 août 2000; jeudi 2 novembre 2000; vendredi 3 novembre 2000",
+ "reason": "'samedi 4 août 2000': 2000-08-04 is not a samedi",
+ "official_url": "https://etaamb.openjustice.be/fr/2000022425.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004ncp040",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_179fb0fa95bfc0f9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

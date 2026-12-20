@@ -1,0 +1,8 @@
+name = "proofweekday"
+version = "0.1.0"
+defaultTargets = ["ProofWeekday"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofWeekday"
+roots = ["Calendar", "Check", "Civil", "Run", "Steps", "Week"]

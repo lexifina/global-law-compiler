@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "02c0970f4a1e19e445702c7fb4a7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile",
+ "act_title": "Code de l'entrée et du séjour des étrangers et du droit d'asile",
+ "provision": "codes/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile#art:l531-41",
+ "quoted_words": "Ces dispositions s'appliquent sans préjudice du règlement (UE) n° 604/2013 du Parlement européen et du Conseil, du 26 juin 2013.",
+ "reason": "cites règlement (UE) n° 604/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1351)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mthg10a",
+ "proof_ids": []
+}

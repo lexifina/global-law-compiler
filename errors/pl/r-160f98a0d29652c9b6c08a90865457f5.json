@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:160f98a0d29652c9b6c08a90865457f5",
+ "country": "pl",
+ "kind": "Punctuation",
+ "act": "ustawa/1921/125",
+ "act_title": "Ustawa z dnia 25 lutego 1921 r. zmieniająca ustawę z dnia 16 marca 1920 r. w przedmiocie zmiany niektórych postanowień ustaw karnych obowiązujących w b. zaborze austrjackim, tudzież § 7 austrjackiej ustawy o postępowaniu karnem.",
+ "provision": "ustawa/1921/125#art:4",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://eli.gov.pl/api/acts/DU/1921/125",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01y0d6kca",
+ "proof_ids": []
+}

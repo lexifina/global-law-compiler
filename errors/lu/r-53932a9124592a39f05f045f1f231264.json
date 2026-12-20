@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:53932a9124592a39f05f045f1f231264",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/amin/1959/1959-02-12-n1",
+ "act_title": "Arrêté ministériel du 12 février 1959 réglant les conditions d'admission aux emplois de brigadier et de chef-brigadier forestiers de l'administration des Eaux et Forêts.",
+ "provision": "acts/amin/1959/1959-02-12-n1#art:1",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1959/02/12/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpqq714",
+ "proof_ids": []
+}

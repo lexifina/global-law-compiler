@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e5822333f326a56315b511c06f1",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2015/1714",
+ "act_title": "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 października 2015 r. w sprawie znakowania psów, kotów i zwierząt z rzędu naczelnych",
+ "provision": "rozporzadzenie/2015/1714#par:1",
+ "quoted_words": "użytkowników, znakuje się przez umieszczenie pod skórą zwierzęcia transpondera (mikroczipa), który spełnia warunki, o których mowa w załączniku II do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 576/2013 z dnia 12 czerwca 2013 r. w sprawie przemieszczania o charakterze niehandlowym zwierzą",
+ "reason": "cites rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/1714",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkq4997",
+ "proof_ids": []
+}

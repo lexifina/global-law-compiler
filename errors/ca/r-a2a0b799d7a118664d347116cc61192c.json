@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a2a0b799d7a118664d347116cc61192c",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1999/law-1999-cqlr-c-c-67-1-ac83e1fa",
+ "act_title": "Act approving the Northeastern Québec Agreement",
+ "provision": "acts/statute/1999/law-1999-cqlr-c-c-67-1-ac83e1fa#text",
+ "quoted_words": "for for",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahgtw00",
+ "proof_ids": []
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Global law compiler"
+abstract: "A compiler for the world's law: it parses law held in Git repositories into one canonical syntax tree, checks it for errors, and states rules for the Lean prover and the Z3 solver."
+authors:
+  - name: "Lexifina"
+license: CC0-1.0
+repository-code: "https://github.com/lexifina/global-law-compiler"

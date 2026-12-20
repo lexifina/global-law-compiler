@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f67650d84b7d3240b145457bac94",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/1995/arrete-1995-08-04-619279",
+ "act_title": "Arrêté du 4 août 1995 fixant la date et les modalités d'organisation des élections pour le renouvellement des représentants des communes au Conseil supérieur de la fonction publique territoriale",
+ "provision": "textes/arrete/1995/arrete-1995-08-04-619279#art:6",
+ "quoted_words": "re dûment désigné au ministère de la réforme de l'Etat, de la décentralisation et de la citoyenneté (direction générale des collectivités locales) le mardi 18 octobre 1995, à 17 heures au plus tard.\n\nLe dépôt donne lieu à un récépissé par le ministère.\n\nLes listes de candidats sont adressées aux pré",
+ "reason": "'mardi 18 octobre 1995': 1995-10-18 is not a mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mtkbr7a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_c7b0511c0a0a971b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

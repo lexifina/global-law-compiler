@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:6766ee95bc6917a3b57bcb0b87fc",
+ "country": "pt",
+ "kind": "Wrong references",
+ "act": "legislacao/decreto-lei/1993/155",
+ "act_title": "Decreto-Lei n.º 155/93",
+ "provision": "legislacao/decreto-lei/1993/155#art:8",
+ "quoted_words": "Decreto-Lei n.º 442/91, de 15 de Dezembro",
+ "reason": "1991-12-15; 132/135 act-date pairs for this number give 1991-11-15. Held start field also gives 1991-11-15. Apparent error naming date? Consider publication, enactment, local series, wrong number and transcription.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1993-274409",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yv72h23",
+ "proof_ids": []
+}

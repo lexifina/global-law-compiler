@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9e699c283e96d7dbba090dafd55c",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1992/92-0439-pr-en-periodes-dinterruption-des-classes-pour-lannee-1",
+ "act_title": "Décision n° 92-0439 / PR/EN, fixant les périodes d’interruption des classes pour l’année 1992—1993 et la rentrée 1993—19004.",
+ "provision": "decisions/1992/92-0439-pr-en-periodes-dinterruption-des-classes-pour-lannee-1#text",
+ "quoted_words": "f) le samedi 18 septembre 1993 au matin pour le second degre Les écoles primairés, les établissements du second degré generale technique, le CFPEN et le CRIPEN seront ouverts à compte dimanche 1er septembre 1993.",
+ "reason": "'dimanche 1er septembre 1993': 1993-09-01 is not a dimanche",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n92-0439-pr-en-fixant-les-periodes-dinterruption-des-classes-pour-lannee-1992-1993-et-la-rentree-1993-19004/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9fcs3a",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_06a41c952c1a7f3e",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

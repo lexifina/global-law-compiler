@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3f7e88495c857ea23fe95e2b1b3a",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-11153",
+ "act_title": "Real Decreto 865/2010, de 2 de julio, sobre sustratos de cultivo.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-11153#art:18",
+ "quoted_words": "3. Las materias primas de origen animal utilizadas en la elaboración de sustratos deberán cumplir los requisitos previstos en el Reglamento (CE) n.º 1774/2002, del Parlamento Europeo y del Consejo, de 3 de octubre de 2002.",
+ "reason": "cites Reglamento (CE) n.º 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-11153",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrmqj0c",
+ "proof_ids": []
+}

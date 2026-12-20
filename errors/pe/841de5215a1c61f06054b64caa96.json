@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "841de5215a1c61f06054b64caa96",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-legislativos/1981/99-ley-de-la-empresa-corporacion-peruana-de-aeropuertos-y",
+ "act_title": "Decreto Legislativo N° 99, LEY DE LA EMPRESA CORPORACION PERUANA DE AEROPUERTOS Y AVIACION COMERCIAL",
+ "provision": "decretos-legislativos/1981/99-ley-de-la-empresa-corporacion-peruana-de-aeropuertos-y#art:2",
+ "quoted_words": "En el ejercicio de su objeto social, CORPAC actúa con autonomía económica, financiera, técpica y administrativa y con arreglo a la política, objetivos -y metas que apruebe el Ministerio de de Transportes y Comunicaciones.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00099.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01pwvp7bd",
+ "proof_ids": []
+}

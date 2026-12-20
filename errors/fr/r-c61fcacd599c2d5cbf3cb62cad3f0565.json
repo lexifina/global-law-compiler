@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c61fcacd599c2d5cbf3cb62cad3f0565",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/08294_PLU_20180227",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Moncelle",
+ "provision": "acts/reglement/2018/08294_PLU_20180227#art:1au.2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_08294/4bb28404f5800f2b17718b2af98080ce/08294_reglement_20180227.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyd8wa4",
+ "proof_ids": []
+}

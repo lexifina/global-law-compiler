@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b7e8c1f6259242bc430561817794",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Directive (EU) 2016/2341 (IORP II)",
+ "act_title": "The extra information is due \"where members bear investment risk or can take investment decisions\" (English, German, Ita",
+ "provision": "Art. 41(2)",
+ "quoted_words": "EN: Where members bear investment risk or can take investment decisions || FR: Lorsque les affiliés supportent le risque d'investissement et qu'ils peuvent prendre des décisions",
+ "reason": "The extra information is due \"where members bear investment risk or can take investment decisions\" (English, German, Italian) but only where they bear the risk \"et\" can decide (French).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016L2341 | https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016L2341",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, fr",
+ "provision_key": "",
+ "proof_ids": []
+}

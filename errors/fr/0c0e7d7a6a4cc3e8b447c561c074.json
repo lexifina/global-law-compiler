@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c0e7d7a6a4cc3e8b447c561c074",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2004/arrete-2004-07-22-823509",
+ "act_title": "Arrêté du 22 juillet 2004 portant modalités d'application du règlement (CE) n° 1535/03 de la Commission du 29 août 2003 relatif au régime d'aide aux produits transformés à base de fruits et légumes",
+ "provision": "textes/arrete/2004/arrete-2004-07-22-823509#art:17",
+ "quoted_words": "Les registres visés à l'article 30 du règlement (CE) n° 1535/03 sont référencés de manière quotidienne pour chaque campagne et chaque produit. Les informations contenues dans les registres sont renseignées de manière chronologique et sont numérotées. Pour les données quantitatives, un total doit êtr",
+ "reason": "cites règlement (CE) n° 1535/03, which is expired since 2014-03-12",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ma6j5fa",
+ "proof_ids": []
+}

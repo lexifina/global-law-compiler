@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2668eaf47a353352ab193a06a995",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "torvenyek/2007/2007-evi-lxxxvi-torveny",
+ "act_title": "2007. évi LXXXVI. törvény a villamos energiáról",
+ "provision": "torvenyek/2007/2007-evi-lxxxvi-torveny#art:120",
+ "quoted_words": "120. § Villamosmű, termelői vezeték, magánvezeték, közvetlen vezeték és ideiglenes vezeték vezeték saját ingatlanon – az e törvény szerinti kivételekkel – a Hatóság építési engedélye alapján építhető.",
+ "reason": "'vezeték vezeték': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2007-86-00-00",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hu",
+ "provision_key": "p:00snnapd0",
+ "proof_ids": []
+}

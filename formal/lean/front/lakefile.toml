@@ -1,0 +1,8 @@
+name = "prooffront"
+version = "0.1.0"
+defaultTargets = ["ProofFront"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ProofFront"
+roots = ["AttacksF", "AttacksS", "Consumer", "ConsumerF", "Front", "FrontProof", "MaskProof", "MaskV", "Packet", "PacketF", "PacketV", "Query", "Refresh", "RefreshProof", "RuleSpan", "SpanProof"]

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "5aa6f4055a3751eae2a237286ef6",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2012/610/610-1951-revision-du-calendrier-academique-2011-2012-de",
+ "act_title": "",
+ "provision": "ordonnances/2012/610/610-1951-revision-du-calendrier-academique-2011-2012-de#art:1",
+ "quoted_words": "Pentecôte. Dimanche 1 er juillet 2012 : Fête de l’Indépendance. Vendredi 27 juillet 2012 : 3ème Session du Conseil d’Administration de l’Université. Mercredi 14 août 2012 : Fin du 1er semestre. Mercredi 15 août 2012 : Fête de l’Assomption. Samedi 13 octobre 2012 : Commémoration de l’Assassi-nat du",
+ "reason": "'Mercredi 14 août 2012': 2012-08-14 is not a Mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005pfr3e4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4e2f4d3299a720bd",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

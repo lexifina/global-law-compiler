@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2376fe0c2dca524f32496d3e48b1",
+ "country": "si",
+ "kind": "Dead references",
+ "act": "acts/uredba/2005/ured3914",
+ "act_title": "Uredba o izvajanju Uredbe Sveta (EGS) in Uredbe Komisije (EGS) o pravilih za dobavo hrane iz intervencijskih zalog",
+ "provision": "acts/uredba/2005/ured3914#art:5",
+ "quoted_words": "-       izvaja naloge iz 9. člena Uredbe 3149/92/EGS;",
+ "reason": "cites Uredbe 3149/92/EGS, which is repealed since 2010-10-03 (replaced by CELEX 32002R1921, 32010R0807)",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=URED3914",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sl",
+ "provision_key": "p:021jtrk0b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e8050ac7f099f6ba29387dfffdaa",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "4-2-3",
+ "act_title": "Elternratsreglement der Schule Kloten",
+ "provision": "4-2-3#art:8",
+ "quoted_words": "b. organisiert die Wahlen der Elternratsvertretungen (Klassendelegierte und Vorstand;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://kloten.tlex.ch/app/de/texts_of_law/4.2-3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b3k8d4c",
+ "proof_ids": []
+}

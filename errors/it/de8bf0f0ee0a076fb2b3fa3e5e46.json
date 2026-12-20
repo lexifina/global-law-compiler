@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de8bf0f0ee0a076fb2b3fa3e5e46",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1262",
+ "act_title": "Norme sul trattamento economico e normativo del lavoratori dipendenti dalle imprese produttrici dell'aminato trasparente di viscosa (cellofan).",
+ "provision": "normativa/dpr/1960/1262#ccnl-industria-del-laminato-trasparente:di/viscosa-parte:ii/art:33",
+ "quoted_words": "le ex categorie speciali di cui ai preesistenti accordi interconfederali 30 marzo 1946 e 27 ottobre 1946 per il Nord, 23 maggio 1946 per il Centro-Sud), e' considerata utile, agli effetti del presente articolo, per il 50% della sua entita'.\n\nIl lavoratore dimissionario e' tenuto a dare un preavviso",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c5rc19d",
+ "proof_ids": []
+}

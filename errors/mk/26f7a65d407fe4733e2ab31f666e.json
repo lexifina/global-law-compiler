@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26f7a65d407fe4733e2ab31f666e",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2013/sv082-28599",
+ "act_title": "Закон за филмската дејност",
+ "provision": "zakon/2013/sv082-28599#art:56",
+ "quoted_words": "(1) Глоба во износ од 15. 000 до 20.000 евра во денарска противвредност ќе му се изрече за прекршок на правното лице, ако во во рок од 30 дена од добивањето на решението, не ги уплати надоместоците на сметка на Агенцијата (член 13 став (2)).",
+ "reason": "'во во': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=28599",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1j5j3d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dd88c5cb09a0a352c7cb2e3ff757",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/1982/02/4828",
+ "act_title": "تعديل المرسوم رقم 4049 تاريخ 16-6-1981 المتضمن الاجازة للاتحاد الوطني للتسليف - التعاوني استعمال سلفة خزينة لتأمين شراء صناديق تعبئة التفاح لموسم عام 1981",
+ "provision": "المراسيم/1982/02/4828#art:2",
+ "quoted_words": "الغي نص المادة الثانية من المرسوم رقم 4049 تاريخ 16/6/981 واستعيض عنه بالنص التالي: المادة الثانية- تسدد السلفة خلال سبع سنوات اعتبارا من تاريخ 1/9/1982 وتحسب عليها فائدة قدرها 7 بالمئة (سبعة بالماية) للسنوات الخمس الاولى و9 بالمئة (تسعة بالمايةً للسنتين الاخيرتين.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=204205&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h1c2884",
+ "proof_ids": []
+}

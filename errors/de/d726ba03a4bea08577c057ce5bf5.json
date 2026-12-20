@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d726ba03a4bea08577c057ce5bf5",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/rpflg_1969",
+ "act_title": "Rechtspflegergesetz",
+ "provision": "bund/gesetze/rpflg_1969#par:19a",
+ "quoted_words": "2. die Anordnung von Sicherungsmaßnahmen nach Artikel 38 der Verordnung (EG) Nr. 1346/2000.",
+ "reason": "cites Verordnung (EG) Nr. 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f6a4976",
+ "proof_ids": []
+}

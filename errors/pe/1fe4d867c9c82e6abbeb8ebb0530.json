@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1fe4d867c9c82e6abbeb8ebb0530",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "decretos-legislativos/1987/437-ley-organica-del-ejercito-peruano",
+ "act_title": "Decreto Legislativo N° 437, LEY ORGANICA DEL EJERCITO PERUANO",
+ "provision": "decretos-legislativos/1987/437-ley-organica-del-ejercito-peruano#art:220",
+ "quoted_words": ".— La Oficina de Economía del Ejército es responsable de las actividades de Ejecución Presupuestal, Tesorería y Contabilidad de de la Unidad Presupuestaria del Ejército.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/DecretosLegislativos/00437.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:01pwywh81",
+ "proof_ids": []
+}

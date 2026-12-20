@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e22f07ed5bec5367a55bd856fbc9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1956/1733",
+ "act_title": "Istituzione di un Istituto professionale per l'industria e l'artigianato in Lucca.",
+ "provision": "normativa/dpr/1956/1733#art:12",
+ "quoted_words": "Le Commissioni di esami sono costituite dal direttore della scuola, da insegnanti di materie tecniche e da insegnanti tecnici pratici della scuola stessa e da (due esperti delle categorie economiche e produttive interessate anche non appartenenti all'Amministrazione dello Stato.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ck6ewbd",
+ "proof_ids": []
+}

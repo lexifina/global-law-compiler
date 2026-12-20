@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:679a64315dc15071f6e0c6e3a7dd7762",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2026/54",
+ "act_title": "DECRETO Nº 54, DE 2026",
+ "provision": "acts/decreto/2026/54#text",
+ "quoted_words": "24 (vinte e três)",
+ "reason": "values disagree",
+ "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2026/dc_20260527_000000054.html",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007bkdc7e",
+ "proof_ids": []
+}

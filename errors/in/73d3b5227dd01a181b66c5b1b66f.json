@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "73d3b5227dd01a181b66c5b1b66f",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/haryana/gazette/2024/10/08/haryana-extra-ordinary-no-434-har-la-2024-1",
+ "act_title": "kind: \"gazette-notification\"",
+ "provision": "states/haryana/gazette/2024/10/08/haryana-extra-ordinary-no-434-har-la-2024-1#text",
+ "quoted_words": "No. 153-2024/Ext.] CHANDIGARH, SUNDAY, OCTOBER 8, 2024 (ASVINA 16, 1946 SAKA)",
+ "reason": "'SUNDAY, OCTOBER 8, 2024': 2024-10-08 is not a SUNDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:0117q5ae1",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_8c270e84e93020c5",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

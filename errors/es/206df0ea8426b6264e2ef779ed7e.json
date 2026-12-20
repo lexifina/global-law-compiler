@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "206df0ea8426b6264e2ef779ed7e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1986/BOE-A-1986-14539",
+ "act_title": "Real Decreto 1076/1986, de 2 de mayo, por el que se regula la constitución de Agrupaciones de Productores de Algodón y sus Uniones.",
+ "provision": "estatal/real-decreto/1986/BOE-A-1986-14539#ar:6",
+ "quoted_words": "r su funcionamiento durante los tres años siguientes a la fecha de su reconocimiento, en las condiciones establecidas en el artículo 4 del mencionado Reglamento (CEE) número 389/1982 del Consejo, de 15 de febrero.\n\nAsimismo, las Agrupaciones de Productores de Algodón y sus Uniones tendrán acceso a l",
+ "reason": "cites Reglamento (CEE) número 389/1982, which is expired since 1992-02-25",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-14539",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnbk994",
+ "proof_ids": []
+}

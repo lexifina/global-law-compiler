@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b60c824b92cb74b2f324db1f947b",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1977/439-b",
+ "act_title": "Decreto-Lei n.º 439-B/77",
+ "provision": "legislacao/decreto-lei/1977/439-b#art:1",
+ "quoted_words": "º - 1 - Fica o Governo autorizado, através do Ministro das Finanças, a celebrar um contrato de empréstimo com os Caminhos de Ferro Portugueses, E. P., até ao limite máximo do contravalor em em escudos de US $ 600000.",
+ "reason": "'em em': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/439-b-1977-582382",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z0dx811",
+ "proof_ids": []
+}

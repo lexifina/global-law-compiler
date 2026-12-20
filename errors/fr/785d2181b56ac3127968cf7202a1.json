@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "785d2181b56ac3127968cf7202a1",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2010/decret-2010-91",
+ "act_title": "Décret n° 2010-91 du 22 janvier 2010 fixant pour l'année 2010 les modalités d'application de l'article L. 361-8 du code rural en vue de favoriser le développement de l'assurance contre certains risques agricoles",
+ "provision": "textes/decret/2010/decret-2010-91#art:8",
+ "quoted_words": "qui souhaitent bénéficier d'une prise en charge de leurs contrats d'assurance sont soumis aux exigences en matière de gestion fixées à l'annexe II du règlement (CE) n° 73/2009 du Conseil du 19 janvier 2009 susvisé. Ils doivent établir leur demande de prise en charge dans le cadre de leur déclaration",
+ "reason": "cites règlement (CE) n° 73/2009, which is repealed since 2013-12-31 (replaced by CELEX 32013R1307)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kmevx62",
+ "proof_ids": []
+}

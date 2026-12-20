@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "cd9654fd373d6fc4684596b6aeee",
+ "country": "hr",
+ "kind": "List numbering",
+ "act": "zakon/2003/2261",
+ "act_title": "Zakon o tehničkim zahtjevima za proizvode i ocjeni sukladnosti",
+ "provision": "zakon/2003/2261#art:14",
+ "quoted_words": "(3) Ako nadležno inspekcijsko tijelo ne raspolaže potrebnim stručnim znanjem ili opremom za provedbu pregleda ili ispitivanja iz prethodnog stavka, provedbu pojedinih radnji u okviru inspekcijskog nadzora može povjeriti osposobljenoj ustanovi.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://narodne-novine.nn.hr/eli/sluzbeni/2003/158/2261",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "hr",
+ "provision_key": "p:00rmy3ka0",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_decbbb58fba616ee",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

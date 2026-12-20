@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "855a8949653332ed5a4c705b7e67",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-securite-sociale",
+ "act_title": "Code de la sécurité sociale",
+ "provision": "codes/code-de-la-securite-sociale#art:l162-17-4",
+ "quoted_words": "conomiques, postérieurement à l'obtention de l'autorisation de mise sur le marché visée à l'article L. 5121-8 du code de la santé publique ou dans le règlement (CEE) n° 2309/93 du Conseil, du 22 juillet 1993, établissant des procédures communautaires pour l'autorisation et la surveillance des médica",
+ "reason": "cites règlement (CEE) n° 2309/93, which is repealed since 2005-11-19 (replaced by CELEX 32004R0726)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gts6m2d",
+ "proof_ids": []
+}

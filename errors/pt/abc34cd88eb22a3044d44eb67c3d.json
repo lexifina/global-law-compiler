@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abc34cd88eb22a3044d44eb67c3d",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "acts/municipio-condeixa-a-nova/2012/regulamento-439-2012",
+ "act_title": "Regulamento n.º 439/2012: Regulamento do Serviço de Saneamento de Águas Residuais Urbanas do Município de Condeixa-a-Nova",
+ "provision": "acts/municipio-condeixa-a-nova/2012/regulamento-439-2012#art:56",
+ "quoted_words": "b) Execução de ramais de ligação, nas situações previstas no artigo artigo 34.º;",
+ "reason": "'artigo artigo': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/regulamento/439-2012-3237381",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:01y9avx75",
+ "proof_ids": []
+}

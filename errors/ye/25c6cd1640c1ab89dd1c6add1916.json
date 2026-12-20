@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "25c6cd1640c1ab89dd1c6add1916",
+ "country": "ye",
+ "kind": "Punctuation",
+ "act": "قوانين/2006/1-اللائحة-الداخلية-لمجلس-النواب",
+ "act_title": "",
+ "provision": "قوانين/2006/1-اللائحة-الداخلية-لمجلس-النواب#art:170",
+ "quoted_words": "مادة (170 : يجب موافقة مجلس النواب على نقل أي مبلغ من باب إلى آخر من أبواب الموازنة العامة وكل مصرف غير وارد بها أو زائد في إيراداتها يتعين أن يحدد بقانون .",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:028s8t786",
+ "proof_ids": []
+}

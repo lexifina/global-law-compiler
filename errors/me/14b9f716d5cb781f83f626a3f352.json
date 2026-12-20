@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "14b9f716d5cb781f83f626a3f352",
+ "country": "me",
+ "kind": "Repeated word",
+ "act": "zakon/2026/390558",
+ "act_title": "Zakon o ljekovima*",
+ "provision": "zakon/2026/390558#art:294",
+ "quoted_words": "Uprava vrši provjeru ispunjenosti uslova propisanih ovim zakonom u roku od tri mjeseca od dana izdavanja dozvole dozvole za promet veterinarskih ljekova na malo.",
+ "reason": "'dozvole dozvole': the word is printed twice",
+ "official_url": "https://www.sluzbenilist.me/propisi/390558",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:01jrn0g92",
+ "proof_ids": []
+}

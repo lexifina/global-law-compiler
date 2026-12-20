@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a7f0c375fd9b61aced8067c54c1d",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2015/esaeg",
+ "act_title": "",
+ "provision": "bundesgesetze/2015/esaeg#par:38",
+ "quoted_words": "(4) Soweit ein Mitgliedsinstitut unter unterschiedlichen Marken gemäß Art. 2 der Richtlinie 2008/95/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Marken, ABl. Nr. L 299 vom 08.11.2008 S. 25, auftritt, so hat es den Einleger über diesen Umstand zu informieren und darüber aufz",
+ "reason": "cites Richtlinie 2008/95/EG, which is repealed since 2019-01-14 (replaced by CELEX 32015L2436)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hdrb85",
+ "proof_ids": []
+}

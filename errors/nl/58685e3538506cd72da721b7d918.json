@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58685e3538506cd72da721b7d918",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/amsterdam/regeling/2025/regeling-2025-CVDR734995",
+ "act_title": "Algemeen ondermandaatbesluit en vervangingsregeling Amsterdam – Juridische Zaken",
+ "provision": "acts/amsterdam/regeling/2025/regeling-2025-CVDR734995#art:11.5",
+ "quoted_words": "Artikel 8 en artikel 9 van Besluit 2012/21/EU (PbEU 20012, L 7/3, ‘DAEB Vrijstellingsbesluit’)",
+ "reason": "cites Besluit 2012/21/EU, which is repealed since 2026-01-07 (replaced by CELEX 32025D2630)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR734995/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nl",
+ "provision_key": "p:01nhnz52f",
+ "proof_ids": []
+}

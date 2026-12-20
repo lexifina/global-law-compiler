@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "41ac227121bee3c16a9e7130dc48",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1348",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese delle materie plastiche.",
+ "provision": "normativa/dpr/1960/1348#ccnl:7/novembre:1958/part:ii/art:11",
+ "quoted_words": "date dalle ore 6 alle ore 22, la mezz'ora di riposo prevista dalla legge n. 653 dei 26 aprile 1934 sulla tutela del lavoro delle donne e dei fanciulli), mentre non puo' dar luogo alla riduzione della retribuzione mensile, d'altra, parte si deve intendere esclusa, dal computo afferente alla maggioraz",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c8t4p35",
+ "proof_ids": []
+}

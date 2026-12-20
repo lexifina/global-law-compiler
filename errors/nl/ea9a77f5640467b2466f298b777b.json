@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ea9a77f5640467b2466f298b777b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR743947",
+ "act_title": "Uitvoeringsregeling subsidie Gebiedsproces Noordelijke Vechtstreek Noord-Holland 2025",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR743947#art:1",
+ "quoted_words": "Landbouwvrijstellingsverordening: Verordening (EU) nr. 702/2014 van de Commissie",
+ "reason": "cites Verordening (EU) nr. 702/2014, which is expired since 2025-12-31",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR743947/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01nnsgf90",
+ "proof_ids": []
+}

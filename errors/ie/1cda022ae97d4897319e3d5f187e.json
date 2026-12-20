@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1cda022ae97d4897319e3d5f187e",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010",
+ "act_title": "Criminal Justice (Money Laundering and Terrorist Financing) Act 2010",
+ "provision": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010#sec:35",
+ "quoted_words": "(4) Except as provided by section 36, a designated person who fails to comply with this section commits an offence and is liable—",
+ "reason": "cites section 36, which this act holds only as repealed",
+ "official_url": "https://www.irishstatutebook.ie/eli/2010/act/6/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvmm727",
+ "proof_ids": []
+}

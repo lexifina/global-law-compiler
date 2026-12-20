@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e8fa5d7a9d342e38174413e93dd5df41",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/57505_PLU_20190523",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Niderviller",
+ "provision": "acts/reglement/2019/57505_PLU_20190523#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57505/77683b4cbae21f4635c514dbec7764f5/57505_reglement_20190523.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzyvv08",
+ "proof_ids": []
+}

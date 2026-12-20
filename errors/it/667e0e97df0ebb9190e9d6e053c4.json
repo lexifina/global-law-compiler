@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "667e0e97df0ebb9190e9d6e053c4",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1326",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese grafiche e affini.",
+ "provision": "normativa/dpr/1960/1326#ccnl-aziende-grafiche-parte:v/norme-tecniche-fonditori:di/art:2",
+ "quoted_words": "nferiore. Devono compiere almeno tre mesi di tirocinio al taglio, un anno alle macchine, sotto la sorveglianza di un istruttore e un periodo di prova (della durata pur di tre mesi, dopo il quale saranno assegnati alla categoria, operai qualificati.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ccfrc1d",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "fa2451ee5cc8f7b4aa6ee9a048f0",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2013/02/arrete-2013-02-08-063741",
+ "act_title": "Arrêté du 8 février 2013 portant ouverture des concours d'admission au cycle de formation des élèves attachés d'administration hospitalière",
+ "provision": "2013/02/arrete-2013-02-08-063741#text",
+ "quoted_words": "Le lundi 17 juin 2012, de 13 heures à 17 heures (heure de Paris), pour la première épreuve ;",
+ "reason": "'lundi 17 juin 2012': 2012-06-17 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mm0an0f",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_4a0d7eae3d0b06f8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

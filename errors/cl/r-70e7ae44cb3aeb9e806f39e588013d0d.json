@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:70e7ae44cb3aeb9e806f39e588013d0d",
+ "country": "cl",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto-alcaldicio/2024/maipu-5664-2024-09-10",
+ "act_title": "Promulga texto aprobatorio que modifica la ordenanza local de Maipú",
+ "provision": "acts/decreto-alcaldicio/2024/maipu-5664-2024-09-10#text",
+ "quoted_words": "lunes 19 de enero de 2024",
+ "reason": "weekday",
+ "official_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/09/13/43950/01/2545334.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00bkb4761",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_32dbcb3b646fc15f",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

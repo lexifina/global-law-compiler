@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7aaa6d0ed8307edfafe4acd6517b",
+ "country": "hk",
+ "kind": "Dead references",
+ "act": "acts/regulation/2019/400i",
+ "act_title": "Noise Control (Motor Vehicles) Regulation",
+ "provision": "acts/regulation/2019/400i#sec:1~3",
+ "quoted_words": "Directive 97/24/EC of 17 June 1997 made by the European Parliament and the Council of the European Union on certain components and characteristics of two or three-wheel motor vehicles.",
+ "reason": "cites Directive 97/24/EC, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://www.elegislation.gov.hk/hk/cap400I!en",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00r8ya326",
+ "proof_ids": []
+}

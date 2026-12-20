@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "301bbe45b9dc671b351ee55f866e",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2025/09/arrete-2025-09-08-212457",
+ "act_title": "Arrêté du 8 septembre 2025 relatif à l'application des III et IV. A et B de l'article 175 de la loi de finances pour 2025",
+ "provision": "2025/09/arrete-2025-09-08-212457#art:3",
+ "quoted_words": "- à compter du 1er octobre 2025 pour les contrats conclus en application du 2° de l'article L. 311-12 du code de l'énergie dont l'avis d'appel d'offres a été publié avant le 31 juin 2024 pour les installations de production à partir de l'énergie mécanique du vent et situées en mer.",
+ "reason": "'31 juin 2024': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mdfcf99",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_6041a3ca8054fd29",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

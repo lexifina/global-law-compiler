@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a4e16c2e9645ca123da04f2c992bd1da",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/87202_PLU_20260227",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Veyrac",
+ "provision": "acts/reglement/2026/87202_PLU_20260227#chap:1~9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_87202/32fbebec4f55981fe49dc96faa14fbe1/87202_reglement_20260227.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6s0g71",
+ "proof_ids": []
+}

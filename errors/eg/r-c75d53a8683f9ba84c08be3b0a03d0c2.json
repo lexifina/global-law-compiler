@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c75d53a8683f9ba84c08be3b0a03d0c2",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1952/1305-اتفاقية-فارسوفيا",
+ "act_title": "اتفاقية فارسوفيا",
+ "provision": "قوانين/1952/1305-اتفاقية-فارسوفيا#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/dataflare/egypt-legal-corpus",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gthcn83",
+ "proof_ids": []
+}

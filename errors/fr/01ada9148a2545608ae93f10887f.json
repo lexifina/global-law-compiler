@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "01ada9148a2545608ae93f10887f",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2026/02/arrete-2026-02-25-580203",
+ "act_title": "Arrêté du 25 février 2026 portant interdiction de déplacement des supporters du club de football de l'Olympique Lyonnais lors de la rencontre du dimanche 1er mars 2026 à 20 h 45 avec l'Olympique de Marseille",
+ "provision": "2026/02/arrete-2026-02-25-580203#pre",
+ "quoted_words": "la qualité de supporter de l'Olympique Lyonnais à l'occasion de la rencontre de football opposant l'Olympique de Marseille à l'Olympique Lyonnais le dimanche 1er juin 2026 ;\n\nConsidérant qu'en application de l'article L. 332-16-1 du code du sport, le ministre de l'intérieur peut, par arrêté, interd",
+ "reason": "'dimanche 1er juin 2026': 2026-06-01 is not a dimanche",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kcqfdf6",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_6580d71185ebcf9b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

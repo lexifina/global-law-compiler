@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "13e66d5cd63f93b0b4bdb8221b89",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1957/1957060301",
+ "act_title": "3 JUIN 1957. - Loi relative aux polders.",
+ "provision": "loi/justel/1957/1957060301#art:109",
+ "quoted_words": "Le refus d'obéir à cet appel et l'excitation à l'insubordination seront punis d'un emprisonnement d'un jour à sept jours et d'une amende d'un franc à 25 francs, ou d'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2016-01-08",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1957060301&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bphr38",
+ "proof_ids": []
+}

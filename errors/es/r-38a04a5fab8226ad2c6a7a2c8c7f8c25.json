@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:38a04a5fab8226ad2c6a7a2c8c7f8c25",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/orden/2024/BOE-A-2024-1518",
+ "act_title": "Orden EFD/42/2024, de 25 de enero, por la que se regulan los procesos electorales en las federaciones deportivas españolas.",
+ "provision": "estatal/orden/2024/BOE-A-2024-1518#ai:2",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-1518",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hw8j97b",
+ "proof_ids": []
+}

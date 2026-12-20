@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aaa0083b5df9c464d7e87c2578c2ae10",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2013/od1366",
+ "act_title": "Regolamento Vincolo Idrogeologico",
+ "provision": "acts/regulation/2013/od1366#art:3",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://www.comune.follonica.gr.it/api/opendata/v2/content/search/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:05knf2724",
+ "proof_ids": []
+}

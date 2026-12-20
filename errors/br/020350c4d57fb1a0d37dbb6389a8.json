@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "020350c4d57fb1a0d37dbb6389a8",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2016/054",
+ "act_title": "DECRETO Nº 054/2016",
+ "provision": "acts/decreto/2016/054#art:3",
+ "quoted_words": "II – FGM – Diretor Escolar Nível 2 – para unidades escolares municipais que possuam entre 61(setenta e um) a 120(cento e vinte) alunos matriculados, inclusive;",
+ "reason": "'61(setenta e um)': the words say 71, the figures 61",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/1fe2dd8a-964f-4d72-bc07-3904c4da7032/resource/2d409bf9-3a8e-4f16-9bd0-813649ccf5e3/download/cigadados_publicacoes_2016_03_10.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007902104",
+ "proof_ids": []
+}

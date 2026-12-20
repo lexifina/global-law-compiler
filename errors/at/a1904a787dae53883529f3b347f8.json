@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a1904a787dae53883529f3b347f8",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2006/ausshv-2005",
+ "act_title": "",
+ "provision": "bundesgesetze/2006/ausshv-2005#par:2",
+ "quoted_words": "- 2. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 2 oder 3 der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind.",
+ "reason": "cites Verordnung (EG) Nr. 1334/2000, which is repealed since 2009-08-26 (replaced by CELEX 32009R0428)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hjp74b",
+ "proof_ids": []
+}

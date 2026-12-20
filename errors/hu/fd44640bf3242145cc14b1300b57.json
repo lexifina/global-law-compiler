@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd44640bf3242145cc14b1300b57",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/kormany/2007/329-2007-korm-rendelet",
+ "act_title": "329/2007. (XII. 13.) Korm. rendelet",
+ "provision": "rendeletek/kormany/2007/329-2007-korm-rendelet#art:8",
+ "quoted_words": "8. §[^78] (1)[^79] A 2. § (1) bekezdés b) pontjában megjelölt megjelölt szerv kivételével az ORFK az általános rendőri szerv egyes feladatok ellátására létrehozott szervei tekintetében a 6. § (4) bekezdése szerinti középirányító szervi feladatokat – az Rtv.-ben meghatározott kivételekkel – közvetlen",
+ "reason": "'megjelölt megjelölt': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2007-329-20-22",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00snk81f7",
+ "proof_ids": []
+}

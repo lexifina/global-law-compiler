@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4f1e6bbc28a8e12cc4ddb16f465a7904",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "decreto-legislativo-2005-002",
+ "act_title": "Decreto Legislativo 2/2005, de 28 de diciembre, por el que se aprueba el texto refundido de la Ley de subvenciones.",
+ "provision": "decreto-legislativo-2005-002#art:42bis",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOIB-i-2005-90013",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:00hc9gt81",
+ "proof_ids": []
+}

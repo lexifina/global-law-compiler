@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7fa9f00148b74ee344aba6efff51",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2005/11/15734",
+ "act_title": "نقل اعتماد من احتياطي الموازنة العامة الى موازنة وزارة الاشغال العامة والنقل لعام 2005 على اساس القاعدة الاثنتي عشرية.",
+ "provision": "المراسيم/2005/11/15734#art:1",
+ "quoted_words": "نقل البري والبحري. الوظيفة 335 ـ النقل البحري والمرافئ. البند 14 ـ التحويلات. الفقرة 3 ـ المساعدات داخل القطاع العام. النبذة 3 ـ مساعدات لمؤسسات عامة (مساهمة لمصلحة سكك الحديد والنقل المشترك لتسديد تعويضات الصرف المستحقة لمستخدمي المصلحة عن الأعوام 2004/2005 /2.000.000.000/ل.ل. ملياران ليرة لبنانية",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=212238&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h28jp5f",
+ "proof_ids": []
+}

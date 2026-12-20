@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "972add4f655bc774daa6fceae13a",
+ "country": "bd",
+ "kind": "Dead references",
+ "act": "act/1908/16",
+ "act_title": "The Registration Act, 1908",
+ "provision": "act/1908/16#sec:78",
+ "quoted_words": "(d) for every registration under section 30;",
+ "reason": "cites section 30, which this act holds only as repealed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "bn",
+ "provision_key": "p:003h2ev38",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f090ff61b30ce0da967227245548",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-consommation",
+ "act_title": "Code de la consommation",
+ "provision": "codes/code-de-la-consommation#art:r412-33",
+ "quoted_words": "6° Les dispositions du paragraphe 2 de l'article 4, de l'article 5, de l'article 13 et de l'annexe X du règlement d'exécution (UE) n° 668/2014 de la Commission du 13 juin 2014 portant modalités d'application du règlement (UE) n° 1151/2012 du Parlement européen et du Conseil relatif aux systèmes de q",
+ "reason": "cites règlement d'exécution (UE) n° 668/2014, which is repealed since 2025-01-17 (replaced by CELEX 32025R0026)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n00gx02",
+ "proof_ids": []
+}

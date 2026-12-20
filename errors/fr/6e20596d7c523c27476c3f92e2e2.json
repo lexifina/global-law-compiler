@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e20596d7c523c27476c3f92e2e2",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-06-02-628338",
+ "act_title": "Arrêté du 2 juin 1999 relatif à la réception des véhicules automobiles et de leurs équipements en matière de contrôle des émissions polluantes.",
+ "provision": "textes/arrete/1999/arrete-1999-06-02-628338#art:2",
+ "quoted_words": "raphe 2, de la directive 70/156/CEE susvisée. La réception en tant qu'entité technique, telle que définie à l'article 4, paragraphe 1, point d, de la directive 70/156/CEE susvisée, de ces catalyseurs est effectuée conformément aux dispositions techniques et administratives introduites par la directi",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n42y0ea",
+ "proof_ids": []
+}

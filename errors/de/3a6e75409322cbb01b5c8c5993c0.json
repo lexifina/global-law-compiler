@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3a6e75409322cbb01b5c8c5993c0",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:18",
+ "quoted_words": "Die Gewichtungsfaktoren zur Berechnung der Gesamthektarfläche der im Umweltinteresse genutzten Flächen des Betriebs nach Artikel 46 Absatz 3 der Verordnung (EU) Nr. 1307/2013 sind die in Anhang X der Verordnung (EU) Nr. 1307/2013 bezeichneten Werte.",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0ssqa5",
+ "proof_ids": []
+}

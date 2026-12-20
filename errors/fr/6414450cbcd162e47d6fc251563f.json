@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6414450cbcd162e47d6fc251563f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1969/arrete-1969-11-20-339673",
+ "act_title": "Arrêté du 20 novembre 1969 relatif aux rétroviseurs des véhicules",
+ "provision": "textes/arrete/1969/arrete-1969-11-20-339673#art:22d",
+ "quoted_words": "est repoussée de douze mois pour ce qui concerne les prescriptions applicables aux rétroviseurs/antéviseurs de la classe VI tels que définis dans la directive 2003/97/CE modifiée en dernier lieu par la directive 2005/27/CE susvisée.\n\nA compter du 26 janvier 2010 pour les véhicules des catégories in",
+ "reason": "cites directive 2003/97/CE, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2ayd56",
+ "proof_ids": []
+}

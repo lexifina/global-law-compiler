@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "513f0270b56d189a81f3810e3cce",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2011/06/arrete-2011-05-25-142185",
+ "act_title": "Arrêté du 25 mai 2011 autorisant au titre de l'année 2011 l'ouverture d'un concours sur épreuves professionnelles en vue de la promotion des inspecteurs du permis de conduire et de la sécurité routière de 3e classe en 2e classe",
+ "provision": "2011/06/arrete-2011-05-25-142185#text",
+ "quoted_words": "Tout dossier déposé après cette date ou parvenant au bureau ATET4 dans une enveloppe portant un cachet de la poste postérieur au vendredi 27 juillet 2011 ou parvenant après cette date dans une enveloppe ne portant aucun cachet de la poste sera refusé.",
+ "reason": "'vendredi 27 juillet 2011': 2011-07-27 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m9tj36d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_ba13bf1c682f4c06",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

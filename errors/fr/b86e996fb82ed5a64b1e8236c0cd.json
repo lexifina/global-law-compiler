@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "b86e996fb82ed5a64b1e8236c0cd",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2017/12/arrete-2017-11-28-162167",
+ "act_title": "Arrêté du 28 novembre 2017 autorisant l'ouverture de concours externe et interne pour le recrutement de techniciens de l'administration pénitentiaire, session 2018",
+ "provision": "2017/12/arrete-2017-11-28-162167#text",
+ "quoted_words": "Les épreuves débuteront le jeudi 8 février 2017.",
+ "reason": "'jeudi 8 février 2017': 2017-02-08 is not a jeudi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kv45q2d",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_443ce991fc833bb9",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

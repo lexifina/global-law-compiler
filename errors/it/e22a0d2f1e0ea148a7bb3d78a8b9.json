@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e22a0d2f1e0ea148a7bb3d78a8b9",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/statuto/2025/33",
+ "act_title": "Statuto comunale",
+ "provision": "acts/statuto/2025/33#art:13",
+ "quoted_words": "quest’ultimo, il Consiglio è presieduto dal Consigliere anziano ai sensi di legge. (È",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://bur.regione.emilia-romagna.it/area-bollettini/n-234-del-04-09-2025-parte-seconda/modifica-dello-statuto-comunale/statuto-comunale-del-comune-di-2025-09-01-1756736403",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01c4h843c",
+ "proof_ids": []
+}

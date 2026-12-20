@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "88f477548068e8d1a95a2bb411d2",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/emploi-travail-affaires-sociales-sante-publique-/2000/2000022424",
+ "act_title": "14 mai 2000. - Arrêté royal rendant obligatoire la décision du 28 juin 1999 de la Commission paritaire de l'industrie et du commerce du diamant concernant la fixation des dates de la troisième et de la quatrième semaine de vacances pour 2000.",
+ "provision": "arrete/emploi-travail-affaires-sociales-sante-publique-/2000/2000022424#art:2",
+ "quoted_words": "B. La quatrième semaine de vacances sera prise collectivement dans l'industrie et le commerce du diamant du jeudi 26 décembre 2000 au vendredi 29 décembre 2000 inclus. Le cinquième jour de la quatrième semaine de vacances sera pris le vendredi 30 juin 2000.",
+ "reason": "'jeudi 26 décembre 2000': 2000-12-26 is not a jeudi",
+ "official_url": "https://etaamb.openjustice.be/fr/2000022424.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004ncny0d",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_94c0d26717727695",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

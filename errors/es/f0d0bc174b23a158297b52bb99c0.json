@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0d0bc174b23a158297b52bb99c0",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2006/BOE-A-2006-9832",
+ "act_title": "Real Decreto 679/2006, de 2 de junio, por el que se regula la gestión de los aceites industriales usados.",
+ "provision": "estatal/real-decreto/2006/BOE-A-2006-9832#art:2",
+ "quoted_words": "este uso y, de ser necesario, del tratamiento previo o secundario que resulte necesario. Esta operación se corresponde con la R1 del anexo II B de la Decisión 96/350/CE de la Comisión, de 24 de mayo de 1996.\n\nj) «Tratamiento previo»: Toda operación consistente en la separación de las materias extrañ",
+ "reason": "cites Decisión 96/350/CE, which is repealed since 2006-05-16",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-9832",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqxtb19",
+ "proof_ids": []
+}

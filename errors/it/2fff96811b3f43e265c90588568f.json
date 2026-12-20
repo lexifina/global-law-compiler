@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2fff96811b3f43e265c90588568f",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1964/1695",
+ "act_title": "Istituzione di un Istituto professionale di Stato per l'industria e l'artigianato in Bagnone (Massa Carrara).",
+ "provision": "normativa/dpr/1964/1695#art:15",
+ "quoted_words": "I revisori esaminano il bilancio preventivo e il conto (consuntivo e compiono tutte le verifiche necessarie per assicurarsi del regolare andamento della gestione dell'Istituto.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c83jda4",
+ "proof_ids": []
+}

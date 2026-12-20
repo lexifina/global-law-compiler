@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "76703a303fa14cfee7dc532386b0",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "lr/2003/003",
+ "act_title": "Legge regionale 6 febbraio 2003, n. 3 - Bilancio di previsione della Regione Lazio per l'esercizio finanziario 2003 (1)",
+ "provision": "lr/2003/003#art:11",
+ "quoted_words": "cizio finanziario 1996) e successive modifiche, fermo restando quanto stabilito dall'articolo 13, comma 1 della legge regionale 16 aprile 2002, n. 9, (Bilancio di previsione della Regione Lazio per l'esercizio finanziario 2002 è fissato al 15 ottobre 2003.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.consiglio.regione.lazio.it/?vw=leggiregionalidettaglio&id=6957&sv=vigente",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bnx3j35",
+ "proof_ids": []
+}

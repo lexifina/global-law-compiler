@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c461c44902ffcc840482c39fd527",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "Peraturan Daerah Kotawaringin Barat 2018/31",
+ "act_title": "Peraturan Daerah Kotawaringin Barat 2018/31",
+ "provision": "Pasal 473",
+ "quoted_words": "dimaksud pada pada ayat (2)",
+ "reason": "doubled 'pada' in 2 places",
+ "official_url": "https://jdih.kotawaringinbaratkab.go.id",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "city",
+ "language": "id",
+ "provision_key": "p:00tjech41",
+ "proof_ids": []
+}

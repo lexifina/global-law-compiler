@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8c1aef911c2a1b96cdafc8211f9e",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto-ley/2010/BOE-A-2010-5879",
+ "act_title": "Real Decreto-ley 6/2010, de 9 de abril, de medidas para el impulso de la recuperación económica y el empleo.",
+ "provision": "estatal/real-decreto-ley/2010/BOE-A-2010-5879#pre",
+ "quoted_words": "l Decreto-ley 9/2009, de 26 de junio, sobre reestructuración bancaria y reforzamiento de los recursos propios de las entidades de crédito, con el fin de de facilitar la máxima prontitud y seguridad jurídica en la reestructuración ordenada del sector. Con esa intención se reducen los plazos previstos",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-5879",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00hrtgbd7",
+ "proof_ids": []
+}

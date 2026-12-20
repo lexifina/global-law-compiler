@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "33e9ff4176587f8eea3bae3a4258",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "textes/arrete/2007/arrete-2007-06-27-056568",
+ "act_title": "Arrêté du 27 juin 2007 portant application de l'article D. 1617-23 du code général des collectivités territoriales relatif à la dématérialisation des opérations en comptabilité publique.",
+ "provision": "textes/arrete/2007/arrete-2007-06-27-056568#art:10",
+ "quoted_words": "L'approbation dématérialisée des comptes, visés au premier alinéa du I de l'article 60 de la loi n° 63-156 du 29 février 1963, aux articles 21 et 52 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique et à l'article 1er du décret n° 79-124 du 5 février 197",
+ "reason": "'29 février 1963': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n5x3t33",
+ "proof_ids": [
+  "pf-8b831bd403dd#cal_ad61aaf545589f56",
+  "pf-a8adc65b198a#date_1963_2_29",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

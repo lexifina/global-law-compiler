@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "31e47049e0a7b2665a70bdc3cf46",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2017/prg",
+ "act_title": "",
+ "provision": "bundesgesetze/2017/prg#par:2",
+ "quoted_words": "- 3. die Autovermietung oder die Vermietung anderer Kraftfahrzeuge gemäß Artikel 3 Nummer 11 der Richtlinie 2007/46/EG zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahr",
+ "reason": "cites Richtlinie 2007/46/EG, which is repealed since 2020-08-31 (replaced by CELEX 32018R0858)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jhab68",
+ "proof_ids": []
+}

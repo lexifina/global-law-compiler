@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b23f87cc23a44bf1c8066523b4ae",
+ "country": "itu",
+ "kind": "Repeated word",
+ "act": "T-REC-J.366.4-201008-I",
+ "act_title": "",
+ "provision": "T-REC-J.366.4-201008-I#text",
+ "quoted_words": "SDP offer (in \"c=\" parameter), receives an error response indicating that the the IP address type",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-J.366.4-201008-I!!PDF-E&type=items",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "",
+ "provision_key": "p:01cvdke63",
+ "proof_ids": []
+}

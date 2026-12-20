@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "74b052cda9db2d03261927d186a2",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2023/02/arrete-2023-02-06-100514",
+ "act_title": "Arrêté du 6 février 2023 autorisant l'ouverture au titre de l'année 2023 de l'examen professionnel pour l'accès au corps des chefs des services pénitentiaires",
+ "provision": "2023/02/arrete-2023-02-06-100514#text",
+ "quoted_words": "nnaissance des acquis de l'expérience professionnelle devra être adressé par les candidats à la section du recrutement du bureau RH1, au plus tard le vendredi 25 août 2022, le cachet de la poste faisant foi, en version dématérialisée à l'adresse [email address removed] et par courrier à l'a",
+ "reason": "'vendredi 25 août 2022': 2022-08-25 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzeqq15",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_016cc7e059c17b85",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

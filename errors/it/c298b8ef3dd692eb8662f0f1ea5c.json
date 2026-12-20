@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "c298b8ef3dd692eb8662f0f1ea5c",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/dpr/1952/2595",
+ "act_title": "Riconoscimento, agli effetti civili, della erezione in parrocchia della Curazia autonoma di Maria SS.ma Ausiliatrice, in localita' Marignana del comune di Camaiore (Lucca).",
+ "provision": "normativa/dpr/1952/2595#art:1",
+ "quoted_words": "bre 1952, col quale, sulla proposta del Ministro per l'interno, viene riconosciuto, agli effetti civili, il decreto dell'Arcivescovo di Lucca in data 31 febbraio 1952, relativo all'erezione in parrocchia della Curazia autonoma di Maria SS.ma Ausiliatrice, in localita' Marignana del comune di Camaior",
+ "reason": "'31 febbraio 1952': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c79ace5",
+ "proof_ids": [
+  "pf-6bae4d5da6de#date_1952_2_31",
+  "pf-7460665ea9f2#cal_e8a84d45f661850b",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36b5cda49c3807875ab5e0254f12",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-9994",
+ "act_title": "Real Decreto 750/2010, de 4 de junio, por el que se regulan los procedimientos de homologación de vehículos de motor y sus remolques, máquinas autopropulsadas o remolcadas, vehículos agrícolas, así como de sistemas, partes y piezas de dichos vehículos.",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-9994#art:6",
+ "quoted_words": "rtificado de homologación del presente real decreto emitido por la autoridad de homologación estará inspirado en los modelos que se establecen en las Directivas 2002/24/CE, del Parlamento Europeo y del Consejo, de 18 de marzo, 2003/37/CE, del Parlamento Europeo y del Consejo, de 26 de mayo o 2007/46",
+ "reason": "cites Directivas 2002/24/CE, which is repealed since 2015-12-31 (replaced by CELEX 32013R0168)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9994",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrwk3c8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3960a495b328452f58bf40967f1e93d9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/74308_PLU_20220503",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Vinzier",
+ "provision": "acts/reglement/2022/74308_PLU_20220503#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74308/87472cc4761fab684b465bc078db954a/74308_reglement_20220503.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3zf521",
+ "proof_ids": []
+}

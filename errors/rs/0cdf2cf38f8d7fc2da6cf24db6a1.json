@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0cdf2cf38f8d7fc2da6cf24db6a1",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "pravilnik/2011/61-28",
+ "act_title": "Правилник о енергетскoj ефикасности зграда",
+ "provision": "pravilnik/2011/61-28#art:2",
+ "quoted_words": "36) коефицијент хлађења εC је однос однос између енергије хлађења и уложене погонске енергије;",
+ "reason": "'однос однос': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/f1bff297-1481-4eb6-b4c6-a05a73462484",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020q4z85d",
+ "proof_ids": []
+}

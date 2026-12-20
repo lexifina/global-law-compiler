@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9e390daccb432218bf9caff8151",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2015/881",
+ "act_title": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "provision": "ustawa/2015/881#art:45",
+ "quoted_words": "5. Kontrolę w zakresie zastosowań krytycznych halonów w odniesieniu do poszczególnych kategorii sprzętu lub obiektu wymienionych w załączniku VI do rozporządzenia (WE) nr 1005/2009 wykonują:",
+ "reason": "cites rozporządzenia (WE) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2015/881",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkrjb6d",
+ "proof_ids": []
+}

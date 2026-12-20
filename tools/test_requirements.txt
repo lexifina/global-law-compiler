@@ -1,0 +1,19 @@
+# Python packages the compiler tests import (the versions of the lint server's /data/lint/venv, 18 Dec 2026)
+certifi==2026.11.20
+charset-normalizer==3.5.3
+duckdb==2.0.1
+idna==3.22
+iniconfig==2.3.1
+lxml==6.2.1
+packaging==26.4
+pluggy==1.7.0
+polars==2.2.0
+polars-runtime-32==2.2.0
+pyarrow==26.0.1
+Pygments==2.21.0
+pytest==9.2.0
+PyYAML==6.0.4
+RapidFuzz==3.14.7
+regex==2026.12.10
+requests==2.34.2
+urllib3==2.8.0

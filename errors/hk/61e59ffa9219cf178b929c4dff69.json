@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "61e59ffa9219cf178b929c4dff69",
+ "country": "hk",
+ "kind": "Dead references",
+ "act": "acts/regulation/2026/374f",
+ "act_title": "Road Traffic (Safety Equipment) Regulations",
+ "provision": "acts/regulation/2026/374f#sec:4~2",
+ "quoted_words": "Directive 76/115/EEC of the European Economic Community, including amendment 82/318/EEC by the same authority;",
+ "reason": "cites Directive 76/115/EEC, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "https://www.elegislation.gov.hk/hk/cap374F!en",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00r8xnn06",
+ "proof_ids": []
+}

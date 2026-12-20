@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e4357bda3cc261ddf7ac4dc28190",
+ "country": "dz",
+ "kind": "Repeated word",
+ "act": "acts/statute/2001/01-21",
+ "act_title": "Loi n° 01-21 du 22 décembre 2001 portant loi de finances pour 2002",
+ "provision": "acts/statute/2001/01-21#art:229",
+ "quoted_words": "portant loi de de finances pour 1998, modifiées et complétées, sont modifiées et rédigées",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2001/F2001079.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gbbqp6d",
+ "proof_ids": []
+}

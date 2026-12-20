@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5a32b05aac1a2a1452eab978cd85",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-commerce",
+ "act_title": "Code de commerce",
+ "provision": "codes/code-de-commerce#art:r123-199-1",
+ "quoted_words": "ots : \"partie liée” et \"transactions entre parties liées” ont le même sens que celui défini par les normes comptables internationales adoptées par le règlement (CE) n° 2238/2004 de la Commission du 29 décembre 2004, notamment la partie de son annexe IAS 24 intitulée \"objet des informations relatives",
+ "reason": "cites règlement (CE) n° 2238/2004, which is repealed since 2008-12-02",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwtmpdb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8fa6d0df1a77fcef22f9f0ef91b6",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "6-4-1",
+ "act_title": "Gebührenordnung",
+ "provision": "6-4-1#art:a1-1",
+ "quoted_words": "i. Verordnung über den Mittagstisch für Kinder der Primarschule Ettingen Verordnung über Lagerbeiträge Ausrichtung von Lagerbeiträgen)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://ettingen.tlex.ch/app/de/texts_of_law/6.4-1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b03ks18",
+ "proof_ids": []
+}

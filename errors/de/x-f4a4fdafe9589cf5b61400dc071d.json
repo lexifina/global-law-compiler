@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:f4a4fdafe9589cf5b61400dc071d",
+ "country": "de",
+ "kind": "Wrong references",
+ "act": "laender/baden-wuerttemberg/gvbl/2013/017",
+ "act_title": "Gesetzblatt für Baden-Württemberg 2013 Nr. 17",
+ "provision": "laender/baden-wuerttemberg/gvbl/2013/017#ann:3",
+ "quoted_words": "92/43/EG",
+ "reason": "92/43: 152/152 European mentions use EEC, consistent with 1992 numbering. Held title: Council Directive 92/43/EEC of 21 May 1992 on the conservation of natura. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00emfyg48",
+ "proof_ids": []
+}

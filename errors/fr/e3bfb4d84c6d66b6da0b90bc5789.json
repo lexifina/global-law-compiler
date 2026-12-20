@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e3bfb4d84c6d66b6da0b90bc5789",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-energie",
+ "act_title": "Code de l'énergie",
+ "provision": "codes/code-de-l-energie#art:d141-5",
+ "quoted_words": "aux électriques étrangers, le gestionnaire du réseau public de transport d'électricité se fonde notamment sur les rapports prévus à l'article 4 de la directive 2009/72/CE du Parlement européen et du Conseil du 13 juillet 2009 concernant des règles communes pour le marché intérieur de l'électricité a",
+ "reason": "cites directive 2009/72/CE, which is repealed since 2020-12-31 (replaced by CELEX 32019L0944)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n3be3d5",
+ "proof_ids": []
+}

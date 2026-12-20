@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa4842f9a872a0f124fd61b660cf",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "arrete/french-community/1988/1989027313",
+ "act_title": "8 NOVEMBRE 1988. - Arrêté de l'Exécutif relatif au subventionnement de certains organismes exerçant des activités d'insertion socio-professionnelle et aux entreprises d'apprentissage professionnel (EAP).",
+ "provision": "arrete/french-community/1988/1989027313#art:5",
+ "quoted_words": "- 307 400 francs à l'indice 100 pour les personnes assurant les fonctions de direction et de gestion du projet,",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2008-01-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1989027313&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004dc3je8",
+ "proof_ids": []
+}

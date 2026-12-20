@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ec54de8b13ec78ee767254ee600a630a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200057941_PLUi_20261015",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — PLUI PARIS-EST-MARNE ET BOIS",
+ "provision": "acts/reglement/2026/200057941_PLUi_20261015#doc:4/chap:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200057941/1989b25c9689a63beb7b9b0f06a78b9b/200057941_reglement_20261015.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029n2xn24",
+ "proof_ids": []
+}

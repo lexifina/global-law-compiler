@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a3d68e3328658f0c6a43bd5cd55e",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "agreement/2020/0612-01",
+ "act_title": "FREE TRADE AGREEMENT BETWEEN THE EUROPEAN UNION AND THE SOCIALIST REPUBLIC OF VIET NAM",
+ "provision": "agreement/2020/0612-01#art:8-14",
+ "quoted_words": "limitations, unless otherwise specified in Appendix 8-A-3 to Annex 8-A (The Union's Schedule of Specific Commitments) and Appendix 8-B-2 to Annex 8-B (Viet Nam's Schedule of Specific Commitments, respectively.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22020A0612(01",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j0a5s61",
+ "proof_ids": []
+}

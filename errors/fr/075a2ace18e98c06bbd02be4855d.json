@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "075a2ace18e98c06bbd02be4855d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/04/arrete-2020-04-23-820961",
+ "act_title": "Arrêté du 23 avril 2020 modifiant l'arrêté du 20 janvier 2020 autorisant au titre de l'année 2021 l'ouverture d'un examen professionnel pour l'accès au grade de secrétaire des affaires étrangères principal",
+ "provision": "2020/04/arrete-2020-04-23-820961#text",
+ "quoted_words": "La date limite, pour les candidats admissibles, de choisir la visioconférence pour l'entretien avec le jury, fixée initialement au lundi 17 juin 2020, est reportée au 23 octobre 2020.",
+ "reason": "'lundi 17 juin 2020': 2020-06-17 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kjrk91a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_0757a5181242c253",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

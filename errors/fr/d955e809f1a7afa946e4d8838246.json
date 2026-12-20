@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d955e809f1a7afa946e4d8838246",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2010/decret-2010-1587",
+ "act_title": "Décret n° 2010-1587 du 16 décembre 2010 relatif à l'octroi de dotations issues de la réserve de droits à paiement unique",
+ "provision": "textes/decret/2010/decret-2010-1587#art:10",
+ "quoted_words": "― nombre de brebis déterminé : le nombre d'animaux déterminé au titre de la prime à la brebis conformément à l'article 113 du règlement (CE) n° 1782/2003 du 29 septembre 2003 susvisé. Une brebis primée équivaut à 0,15 UGB ;",
+ "reason": "cites règlement (CE) n° 1782/2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kxkt519",
+ "proof_ids": []
+}

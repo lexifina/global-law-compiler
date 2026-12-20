@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3c2f8e7f71ad4adf729abc6027f0",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/1971/24-central-bank-act-1971",
+ "act_title": "Central Bank Act 1971",
+ "provision": "acts/1971/24-central-bank-act-1971#sec:11",
+ "quoted_words": "s obligations to his creditors or suspends payments lawfully due by him or no longer possesses sufficient own funds (being own funds to which Council Directive 77/780/EEC of 12 December, 1977, relates) or can no longer be relied upon to fulfil his obligations towards his creditors, and in particular",
+ "reason": "cites Directive 77/780/EEC, which is repealed since 2000-06-14 (replaced by CELEX 32000L0012)",
+ "official_url": "https://www.irishstatutebook.ie/eli/1971/act/24/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vrhf9e5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7096c78799ad2b2f3f02ce4bafef5e8e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/86114_PLU_20240927",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Jardres",
+ "provision": "acts/reglement/2024/86114_PLU_20240927#doc:2/chap:2~5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_86114/8dab48ca9b2d7468ab925233bdc799f6/86114_reglement_20240927.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mz8334",
+ "proof_ids": []
+}

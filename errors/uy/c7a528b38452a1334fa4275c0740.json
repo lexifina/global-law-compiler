@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c7a528b38452a1334fa4275c0740",
+ "country": "uy",
+ "kind": "Repeated word",
+ "act": "leyes/2004/17849-ley-de-uso-de-envases-no-retornables",
+ "act_title": "Ley de Uso de Envases no Retornables (Ley Nº 17.849)",
+ "provision": "leyes/2004/17849-ley-de-uso-de-envases-no-retornables#art:12",
+ "quoted_words": "(Sanciones).- La violación de de las normas contenidas en la presente ley o su reglamentación constituyen actos de contaminación grave del medio ambiente.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.impo.com.uy/bases/leyes/17849-2004",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028adndfd",
+ "proof_ids": []
+}

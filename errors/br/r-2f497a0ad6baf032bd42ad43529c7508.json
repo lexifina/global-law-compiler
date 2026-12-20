@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2f497a0ad6baf032bd42ad43529c7508",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/9.544",
+ "act_title": "DECRETO Nº 9.544",
+ "provision": "acts/decreto/2021/9.544#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6a362260-0d17-439e-8d92-7c84b969d4d9/resource/70d52645-fea0-45ac-a9c8-4aae256c9b7f/download/cigadados_publicacoes_2021_07_19.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006jwc1bc",
+ "proof_ids": []
+}

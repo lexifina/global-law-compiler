@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "af110415e183df18fa1815a271d3",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2016/enacom-resolucion-2016-r63055",
+ "act_title": "Resolución 9496 -E ENACOM/16",
+ "provision": "acts/resolucion/2016/enacom-resolucion-2016-r63055#pre",
+ "quoted_words": "amparo del Artículo 9, inciso g) del del Anexo al Decreto reglamentario N° 1.030/16.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.enacom.gob.ar/multimedia/normativas/2016/res9496.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:002740d30",
+ "proof_ids": []
+}

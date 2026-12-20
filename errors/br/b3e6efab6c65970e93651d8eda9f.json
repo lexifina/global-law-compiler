@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b3e6efab6c65970e93651d8eda9f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/60462",
+ "act_title": "DECRETO Nº 60.462, DE 14 DE ABRIL DE 2026.",
+ "provision": "acts/decreto/2026/60462#ann:único",
+ "quoted_words": "1, de coordenadas E 296.120,135 m e N 9.120.653,696 m; deste, segue com ângulo interno 90°00'00\" e distância de 27,00 m, confrontando-se neste trecho com com a área verde, até o vértice V2, de coordenadas E 296.146,458 m e N 9.120.683,814 m; deste, segue com ângulo interno 90°00'00\" e distância de 4",
+ "reason": "'com com': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=88237&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008gpqwd7",
+ "proof_ids": []
+}

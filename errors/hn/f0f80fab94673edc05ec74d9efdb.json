@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f0f80fab94673edc05ec74d9efdb",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "codigos/codigo-penal",
+ "act_title": "Código Penal (Decreto 130-2017)",
+ "provision": "codigos/codigo-penal#art:209",
+ "quoted_words": "Lo dispuesto en este artículo, se debe aplicar sin perjuicio de de otra disposición del presente Código que tenga una pena mayor.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.tsc.gob.hn/web/leyes/Decreto_130-2017.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rf8gp6d",
+ "proof_ids": []
+}

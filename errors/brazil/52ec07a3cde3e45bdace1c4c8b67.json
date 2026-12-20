@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "52ec07a3cde3e45bdace1c4c8b67",
+ "country": "brazil",
+ "kind": "Repeated word",
+ "act": "acts/4264",
+ "act_title": "Acordo entre o Governo da República Federativa do Brasil e o Governo da Nova Zelândia sobre Serviços Aéreos",
+ "provision": "acts/4264#art:17",
+ "quoted_words": "ubseqüentes. Se qualquer das Partes Contratantes deixar de indicar um árbitro dentro do prazo especificado, ou se o terceiro árbitro não for indicado dentro dentro do prazo especificado, qualquer Parte Contratante poderá solicitar ao Presidente do Conselho da Organização da Aviação Civil Internacion",
+ "reason": "'dentro dentro': the word is printed twice",
+ "official_url": "https://concordia.itamaraty.gov.br/ApiConcordia/Acordo/ficha-acordo/4264",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "pt",
+ "provision_key": "p:00a2c4tf7",
+ "proof_ids": []
+}

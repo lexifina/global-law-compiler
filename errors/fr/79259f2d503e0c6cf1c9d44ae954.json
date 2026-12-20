@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79259f2d503e0c6cf1c9d44ae954",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/1958/decret-58-1039",
+ "act_title": "Décret n° 58-1039 du 31 octobre 1958 instituant au ministère de l'intérieur un office central chargé de faciliter la lutte contre le proxénétisme (devenu office central pour la répression de la traite des \"êtres humains\")",
+ "provision": "textes/decret/1958/decret-58-1039#art:5",
+ "quoted_words": "L'office central institué au ministère de l'intérieur direction générale de la sûreté nationale, direction des services de police judiciaire) est habilité à prendre contact et à correspondre directement avec les offices centraux des autres Etats, office international de police criminelle et tout aut",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ndnf51c",
+ "proof_ids": []
+}

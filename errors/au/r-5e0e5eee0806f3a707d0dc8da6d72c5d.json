@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5e0e5eee0806f3a707d0dc8da6d72c5d",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/notifiable/2019/F2019N00027",
+ "act_title": "Notice of Proposed Variation of Standards Relating to the Setting of Interchange Fees",
+ "provision": "acts/notifiable/2019/F2019N00027#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2019N00027',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035rg9cc",
+ "proof_ids": []
+}

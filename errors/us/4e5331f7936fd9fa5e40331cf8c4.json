@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4e5331f7936fd9fa5e40331cf8c4",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "acts/resolution/2022/zoning-resolution",
+ "act_title": "Hocking Township Zoning Resolution",
+ "provision": "acts/resolution/2022/zoning-resolution#art:xi",
+ "quoted_words": "removed within thirty (90) days, except as provided above.",
+ "reason": "'thirty (90)': the words say 30, the figures 90",
+ "official_url": "https://www.fairfieldcountyohio.gov/rpc/pdf/Hocking-Township-Zoning-Resolution.pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026gejj91",
+ "proof_ids": []
+}

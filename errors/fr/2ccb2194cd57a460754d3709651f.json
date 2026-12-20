@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2ccb2194cd57a460754d3709651f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1998/arrete-1998-10-28-627021",
+ "act_title": "Arrêté du 28 octobre 1998 établissant des mesures particulières applicables à certains produits d'origine bovine expédiés du Royaume-Uni",
+ "provision": "textes/arrete/1998/arrete-1998-10-28-627021#art:8",
+ "quoted_words": "- que les établissements du Royaume-Uni dont ils proviennent soient agréés par l'autorité compétente et que ces agréments aient été notifiés aux autorités françaises conformément aux dispositions de la décision 98/256/CE de la Commission susvisée ;",
+ "reason": "cites décision 98/256/CE, which is repealed since 2006-05-01 (replaced by CELEX 32006R0657)",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kt5nz8e",
+ "proof_ids": []
+}

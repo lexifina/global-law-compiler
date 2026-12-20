@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fca618540efb7a7668d06d2f4c77d42c",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-2945",
+ "act_title": "Decreto 2945/2026",
+ "provision": "acts/decretos/2026/decreto-2026-2945#pre",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/114639",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001z850d9",
+ "proof_ids": []
+}

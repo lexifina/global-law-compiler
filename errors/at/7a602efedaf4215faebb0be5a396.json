@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7a602efedaf4215faebb0be5a396",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2005/psg-2004",
+ "act_title": "",
+ "provision": "bundesgesetze/2005/psg-2004#par:5",
+ "quoted_words": "ationen und Konsumentenschutz hat die Fundstellen von Normen, die eine europäische Norm umsetzen, auf die die Europäische Kommission gemäß Art. 4 der Richtlinie über die allgemeine Produktsicherheit 2001/95/EG im Amtsblatt der Europäischen Gemeinschaften verwiesen hat, sowie die Streichung solcher F",
+ "reason": "cites Richtlinie über die allgemeine Produktsicherheit 2001/95/EG, which is repealed since 2024-12-12 (replaced by CELEX 32023R0988)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gr3192",
+ "proof_ids": []
+}

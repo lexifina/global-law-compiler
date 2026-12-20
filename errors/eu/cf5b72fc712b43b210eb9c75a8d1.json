@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf5b72fc712b43b210eb9c75a8d1",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2017/590",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) 2017/590",
+ "provision": "regulation/2017/590#art:13",
+ "quoted_words": "compliant with the ISO 17442 standard and that the code is included in the Global LEI database maintained by the Central Operating Unit appointed by the the Legal Entity Identifier Regulatory Oversight Committee and pertains to the client concerned.",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0590",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4kqx2e",
+ "proof_ids": []
+}

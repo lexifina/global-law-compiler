@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cf7cf2a87b9609e7183e1fb33a16",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1933/1933081450",
+ "act_title": "14 AOUT 1933. - Loi concernant la protection des eaux de boisson. -",
+ "provision": "loi/justel/1933/1933081450#art:5",
+ "quoted_words": "Les infractions aux dispositions de la présente loi et des arrêtés pris pour son exécution sont punies d'un emprisonnement de huit jours à un mois et d'une amende de 26 à 100 francs ou de l'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2010-11-28",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1933081450&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004bcxj01",
+ "proof_ids": []
+}

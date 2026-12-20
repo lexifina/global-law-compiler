@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de676087377b37066eec19b24e7b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1997/arrete-1997-09-03-624262",
+ "act_title": "Arrêté du 3 septembre 1997 relatif à la réception communautaire (CE) des cyclomoteurs à deux roues et des motocyclettes en ce qui concerne les mesures contre la manipulation",
+ "provision": "textes/arrete/1997/arrete-1997-09-03-624262#art:1",
+ "quoted_words": "Le présent arrêté s'applique aux cyclomoteurs à deux roues et aux motocyclettes tels que définis à l'article 1er de la directive 92/61/CEE susvisée.",
+ "reason": "cites directive 92/61/CEE, which is repealed since 2003-11-08 (replaced by CELEX 32002L0024)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mf39668",
+ "proof_ids": []
+}

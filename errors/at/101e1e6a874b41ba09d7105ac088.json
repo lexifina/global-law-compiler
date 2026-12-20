@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "101e1e6a874b41ba09d7105ac088",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2013/biozidprodukteg",
+ "act_title": "",
+ "provision": "bundesgesetze/2013/biozidprodukteg#par:1",
+ "quoted_words": "(6) Wenn in der Biozidprodukteverordnung auf die Richtlinie 90/167/EWG zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft, ABl. Nr. L 92 vom 07.04.1990 S. 42, die Richtlinie 2001/82/EG zur Schaffung eines Gemein",
+ "reason": "cites Richtlinie 90/167/EWG, which is repealed since 2022-01-27 (replaced by CELEX 32019R0004)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hf639a",
+ "proof_ids": []
+}

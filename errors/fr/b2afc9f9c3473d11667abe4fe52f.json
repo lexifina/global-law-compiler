@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b2afc9f9c3473d11667abe4fe52f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/decret/2009/decret-2009-1452",
+ "act_title": "Décret n° 2009-1452 du 24 novembre 2009 fixant les règles d'éligibilité des dépenses des programmes de développement rural",
+ "provision": "textes/decret/2009/decret-2009-1452#art:5",
+ "quoted_words": "b) Les coûts sont supportés par les structures sélectionnées par l'autorité de gestion et répondant aux conditions de l'article 62 du règlement (CE) n° 1698/2005 du 20 septembre 2005 susvisé pour les aides versées au titre du c de l'article 63 du même règlement.",
+ "reason": "cites règlement (CE) n° 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpyf670",
+ "proof_ids": []
+}

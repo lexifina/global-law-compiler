@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "15844fdbfb9822b8924dd2003d83",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2014/650",
+ "act_title": "COMMISSION IMPLEMENTING REGULATION (EU) No 650/2014",
+ "provision": "regulation/2014/650#art:6",
+ "quoted_words": "This Regulation shall enter into force on the the twentieth day following that of its publication in the Official Journal of the European Union.",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0650",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3znhb5",
+ "proof_ids": []
+}

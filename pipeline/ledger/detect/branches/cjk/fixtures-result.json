@@ -1,0 +1,298 @@
+{
+ "summary": {
+  "releases": {
+   "current": "330fbb4547772dbfc4a74826a18e",
+   "cjk": "482b9ec1d898132481cbc63662e4"
+  },
+  "planted": 10,
+  "planted_found": 10,
+  "controls": 9,
+  "controls_clear": 9,
+  "regression": 2,
+  "regression_same": 2,
+  "planted_found_by_current": 0,
+  "failed": []
+ },
+ "cases": [
+  {
+   "case": "zh-par-open",
+   "lang": "zh",
+   "check": "planted par '（' at 25",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "par",
+     25,
+     26,
+     "unmatched",
+     "（"
+    ]
+   ]
+  },
+  {
+   "case": "zh-par-close",
+   "lang": "zh",
+   "check": "planted par '）' at 24",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "par",
+     24,
+     25,
+     "unmatched",
+     "）"
+    ]
+   ]
+  },
+  {
+   "case": "zh-num-feb30",
+   "lang": "zh",
+   "check": "planted num '2023年2月30日' at 9",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "num",
+     9,
+     19,
+     "invalid date",
+     "2023年2月30日"
+    ]
+   ]
+  },
+  {
+   "case": "zh-num-sep31",
+   "lang": "zh",
+   "check": "planted num '1958年9月31日' at 4",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "num",
+     4,
+     14,
+     "invalid date",
+     "1958年9月31日"
+    ]
+   ]
+  },
+  {
+   "case": "ja-par-open",
+   "lang": "ja",
+   "check": "planted par '（' at 39",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "par",
+     39,
+     40,
+     "unmatched",
+     "（"
+    ]
+   ]
+  },
+  {
+   "case": "ja-par-close",
+   "lang": "ja",
+   "check": "planted par '）' at 30",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "par",
+     30,
+     31,
+     "unmatched",
+     "）"
+    ]
+   ]
+  },
+  {
+   "case": "ja-num-apr31",
+   "lang": "ja",
+   "check": "planted num '2019年4月31日' at 6",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "num",
+     6,
+     16,
+     "invalid date",
+     "2019年4月31日"
+    ]
+   ]
+  },
+  {
+   "case": "ko-par-open",
+   "lang": "ko",
+   "check": "planted par '（' at 37",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "par",
+     37,
+     38,
+     "unmatched",
+     "（"
+    ]
+   ]
+  },
+  {
+   "case": "ko-num-jun31",
+   "lang": "ko",
+   "check": "planted num '2021년 6월 31일' at 6",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "num",
+     6,
+     18,
+     "invalid date",
+     "2021년 6월 31일"
+    ]
+   ]
+  },
+  {
+   "case": "ko-num-feb29",
+   "lang": "ko",
+   "check": "planted num '2018년 2월 29일' at 5",
+   "ok": true,
+   "current": [],
+   "cjk": [
+    [
+     "num",
+     5,
+     17,
+     "invalid date",
+     "2018년 2월 29일"
+    ]
+   ]
+  },
+  {
+   "case": "zh-ctl-balanced",
+   "lang": "zh",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "zh-ctl-nested",
+   "lang": "zh",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "zh-ctl-quoted",
+   "lang": "zh",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "zh-ctl-listlabel",
+   "lang": "zh",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "zh-ctl-leap",
+   "lang": "zh",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "ja-ctl-era",
+   "lang": "ja",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "ja-ctl-nested",
+   "lang": "ja",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "ko-ctl-valid",
+   "lang": "ko",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "ko-ctl-balanced",
+   "lang": "ko",
+   "check": "control: no new hit",
+   "ok": true,
+   "current": [],
+   "cjk": []
+  },
+  {
+   "case": "en-same-open",
+   "lang": "en",
+   "check": "regression: same hit in both releases",
+   "ok": true,
+   "current": [
+    [
+     "par",
+     27,
+     28,
+     "unmatched",
+     "("
+    ]
+   ],
+   "cjk": [
+    [
+     "par",
+     27,
+     28,
+     "unmatched",
+     "("
+    ]
+   ]
+  },
+  {
+   "case": "zh-same-ascii",
+   "lang": "zh",
+   "check": "regression: same hit in both releases",
+   "ok": true,
+   "current": [
+    [
+     "par",
+     12,
+     13,
+     "unmatched",
+     ")"
+    ]
+   ],
+   "cjk": [
+    [
+     "par",
+     12,
+     13,
+     "unmatched",
+     ")"
+    ]
+   ]
+  }
+ ]
+}

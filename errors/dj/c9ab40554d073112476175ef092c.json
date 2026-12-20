@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c9ab40554d073112476175ef092c",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1999/99-0591-pr-men-periodes-dinterruption-des-classes-pour-lannee-1",
+ "act_title": "Décision n° 99-0591/PR/MEN fixant les périodes d’interruption des classes pour l’année 1999-2000 et la rentrée 2000-2001.",
+ "provision": "decisions/1999/99-0591-pr-men-periodes-dinterruption-des-classes-pour-lannee-1#art:1",
+ "quoted_words": "Du Jeudi 21 Avril 2000 après la classe au Samedi 29 Avril 2000 au matin.",
+ "reason": "'Jeudi 21 Avril 2000': 2000-04-21 is not a Jeudi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n99-0591-pr-men-fixant-les-periodes-dinterruption-des-classes-pour-lannee-1999-2000-et-la-rentree-2000-2001/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9fe0ee",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_caa77f85ad02a632",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

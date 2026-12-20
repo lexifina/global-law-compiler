@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c27d61b96bdbeb9aed785cfe8279",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/vs",
+ "act_title": "Veterinaarseadus (VS)",
+ "provision": "seadused/vs#para:33",
+ "quoted_words": "(7) Lemmikloomapassi väljastav veterinaararst säilitab Euroopa Parlamendi ja nõukogu määruse (EL) nr 576/2013 artikli 21 lõike 1 punktides a–c ja artikli 21 lõikes 3 nimetatud andmeid vähemalt kümme aastat lemmikloomapassi väljastamisest arvates.",
+ "reason": "cites määruse (EL) nr 576/2013, which is repealed since 2026-04-21 (replaced by CELEX 32016R0429)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026047",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grey3b8",
+ "proof_ids": []
+}

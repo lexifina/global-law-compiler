@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08cf528ee269821598c75a0253f7",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/leis/1914/lei-2842-de-1914",
+ "act_title": "Fixa a Despeza Geral da Republica dos Estados Unidos do Brazil para o exercicio de 1914 (Lei nº 2.842, de 03/01/1914)",
+ "provision": "federal/leis/1914/lei-2842-de-1914#art:94",
+ "quoted_words": "Art. 94. Para os effeitos do disposto no art. 21 da lei n. 1.144, de 30 de dezembro de 1903, consideram-se despezas despezas de caracter permanente todas aquellas que se prolongarem por mais de seis mezes consecutivos ou por mais de nove mezes interpolados.",
+ "reason": "'despezas despezas': the word is printed twice",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1914-01-03;2842",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xtgg2b",
+ "proof_ids": []
+}

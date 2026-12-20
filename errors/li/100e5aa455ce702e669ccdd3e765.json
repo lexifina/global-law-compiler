@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "100e5aa455ce702e669ccdd3e765",
+ "country": "li",
+ "kind": "Dead references",
+ "act": "lr-240-1992121000",
+ "act_title": "Gesetz vom 22. Oktober 1992 gegen den unlauteren Wettbewerb (UWG)",
+ "provision": "lr-240-1992121000#art:10",
+ "quoted_words": "des Verstosses in den Fällen irreführender Werbung nach Art. 3 in Liechtenstein, so kann der Anspruch auf Unterlassung auch von jeder nach Art. 3 der Richtlinie 2009/22/EG qualifizierten Einrichtung eines anderen EWR-Mitgliedstaats geltend gemacht werden, sofern die von dieser Einrichtung geschützte",
+ "reason": "cites Richtlinie 2009/22/EG, which is repealed since 2023-06-24 (replaced by CELEX 32020L1828)",
+ "official_url": "https://www.gesetze.li/konso/1992121000",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "de",
+ "provision_key": "p:01hb3xv6f",
+ "proof_ids": []
+}

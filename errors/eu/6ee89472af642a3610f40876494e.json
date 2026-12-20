@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6ee89472af642a3610f40876494e",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EU) 2021/782 (rail passengers)",
+ "act_title": "The announced reply period is \"less than three months\" (English, French, Spanish, Italian, Dutch) but \"höchstens drei Mo",
+ "provision": "Art. 28(2)",
+ "quoted_words": "EN: inform the passenger that he or she will receive a reply within a period of less than three months from the date of receipt of the complaint || DE: dass innerhalb eines Zeitraums von höchstens drei Monaten ab dem Tag des Eingangs der Beschwerde",
+ "reason": "The announced reply period is \"less than three months\" (English, French, Spanish, Italian, Dutch) but \"höchstens drei Monaten\" (German).",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0782 | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32021R0782",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "en, de",
+ "provision_key": "",
+ "proof_ids": []
+}

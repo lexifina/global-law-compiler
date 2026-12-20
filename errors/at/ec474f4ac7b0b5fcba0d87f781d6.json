@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec474f4ac7b0b5fcba0d87f781d6",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2011/dlg",
+ "act_title": "",
+ "provision": "bundesgesetze/2011/dlg#par:3",
+ "quoted_words": "- 3. Dienstleistungen und Netze der elektronischen Kommunikation sowie zugehörige Einrichtungen und Dienste in den Bereichen, die in der Zugangsrichtlinie 2002/19/EG, ABl. Nr. L 108 vom 24.04.2002 S. 7, der Genehmigungsrichtlinie 2002/20/EG, ABl. Nr. L 108 vom 24.04.2002 S. 21, der Rahmenrichtlinie",
+ "reason": "cites Zugangsrichtlinie 2002/19/EG, which is repealed since 2020-12-20 (replaced by CELEX 32018L1972)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002hg3da2",
+ "proof_ids": []
+}

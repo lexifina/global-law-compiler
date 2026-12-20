@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c5646650f33c22e7396348e270d4",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "codigo-procesal-penal",
+ "act_title": "Código Procesal Penal de la Nación (Ley 23.984)",
+ "provision": "codigo-procesal-penal#art:132bis",
+ "quoted_words": "En las causas en que se investigue alguno de los delitos previstos por los artículos 142 bis y 170 del CODIGO PENAL DE LA NACION, o que tramiten en forma forma conexa con aquéllas, cuando se encontrase en peligro la vida de la víctima o la demora en el procedimiento pudiese comprometer seriamente el",
+ "reason": "'forma forma': the word is printed twice",
+ "official_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:0028jc51e",
+ "proof_ids": []
+}

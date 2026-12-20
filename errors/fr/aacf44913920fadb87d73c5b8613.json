@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "aacf44913920fadb87d73c5b8613",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2009/07/arrete-2009-07-10-876356",
+ "act_title": "Arrêté du 10 juillet 2009 portant création d'une zone interdite temporaire dans la région du cap Nègre (Var)",
+ "provision": "2009/07/arrete-2009-07-10-876356#art:5",
+ "quoted_words": "Du lundi 27 juillet 2009 (0 heure) au vendredi 31 août 2009 (23 h 59).",
+ "reason": "'vendredi 31 août 2009': 2009-08-31 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kb2ek61",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_4f0248d7b71de011",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

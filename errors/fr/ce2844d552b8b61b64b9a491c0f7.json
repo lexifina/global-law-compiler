@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ce2844d552b8b61b64b9a491c0f7",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2006/arrete-2006-11-20-904792",
+ "act_title": "Arrêté du 20 novembre 2006 portant application du décret n° 2006-710 du 19 juin 2006 relatif à la mise en oeuvre de l'aide au revenu prévue par le règlement (CE) n° 1782/2003 du Conseil du 29 septembre 2003",
+ "provision": "textes/arrete/2006/arrete-2006-11-20-904792#art:6",
+ "quoted_words": "- et la somme du montant de référence, au sens de l'article 37 du règlement (CE) n° 1782 / 2003 du Conseil du 29 septembre 2003 susvisé, et du tiers du montant moyen perçu au titre d'un engagement agroenvironnemental calculé conformément à l'article 4 du présent arrêté.",
+ "reason": "cites règlement (CE) n° 1782 / 2003, which is repealed since 2009-12-31 (replaced by CELEX 32009R0073)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kgfxkc6",
+ "proof_ids": []
+}

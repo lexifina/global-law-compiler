@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe8a118c76f12a0c7e11a059b774",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "acts/peraturan-daerah/2018/1",
+ "act_title": "PENGELOLAAN PASAR RAKYAT",
+ "provision": "acts/peraturan-daerah/2018/1#art:6",
+ "quoted_words": "Pasar Rakyat dengan dengan operasional",
+ "reason": "doubled 'dengan'",
+ "official_url": "https://jdih.kebumenkab.go.id/v2/index.php/Produkhukum/download/1509",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00tgdzv46",
+ "proof_ids": []
+}

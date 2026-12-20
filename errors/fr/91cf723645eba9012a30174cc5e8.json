@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "91cf723645eba9012a30174cc5e8",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2021/arrete-2021-12-09-533697",
+ "act_title": "Arrêté du 9 décembre 2021 fixant les objectifs, les méthodes, les indicateurs de sécurité et la réglementation technique de sécurité et d'interopérabilité applicables sur le système ferroviaire",
+ "provision": "textes/arrete/2021/arrete-2021-12-09-533697#art:44",
+ "quoted_words": "En cas de transfert des véhicules ayant bénéficié de la dérogation accordée en application du 2 du point 7.4.3 de l'annexe du règlement (UE) 2016/919 du 27 mai 2016 susvisé à une autorité organisatrice de transport en application de l'article 21 de la loi n° 2018-515 du 27 juin 2018 pour un nouveau",
+ "reason": "cites règlement (UE) 2016/919, which is repealed since 2023-09-27 (replaced by CELEX 32023R1695)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kbsab23",
+ "proof_ids": []
+}

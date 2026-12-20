@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f9eec53b1226d7a761cfba65713d62a1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/68289_PLU_20211213",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Ruelisheim",
+ "provision": "acts/reglement/2021/68289_PLU_20211213#doc:18/sec:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68289/0f91846c24f478259c79a5d278e093d4/68289_reglement_20211213.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1fv905",
+ "proof_ids": []
+}

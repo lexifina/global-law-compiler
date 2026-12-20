@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "73ad4214d9c8da71b749cc598715",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/curridabat/2014/reglamento-de-teletrabajo-en-la-municipalidad-de-curridabat",
+ "act_title": "Reglamento municipal (2014-11-20)",
+ "provision": "municipal/curridabat/2014/reglamento-de-teletrabajo-en-la-municipalidad-de-curridabat#art:58",
+ "quoted_words": "Decreto N° 34704 Promoción del teletrabajo en las instituciones públicas, de 31 de setiembre del 2008.",
+ "reason": "'31 de setiembre del 2008': no such date",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=78645&param2=99179&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dh970fe",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_387d1bb536ea8e40",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

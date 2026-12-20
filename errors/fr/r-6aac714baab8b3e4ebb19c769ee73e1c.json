@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6aac714baab8b3e4ebb19c769ee73e1c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/38270_PLU_20250410",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Murette",
+ "provision": "acts/reglement/2025/38270_PLU_20250410#text",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38270/8429bddb0ceea0850ecc4abe4a83af11/38270_reglement_20250410.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jydc6a5",
+ "proof_ids": []
+}

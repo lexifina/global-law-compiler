@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b5a744904c79f4b09d8e9a9a1d83",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-3251",
+ "act_title": "Real Decreto 164/2014, de 14 de marzo, por el que se establecen normas complementarias para la producción, designación, presentación y etiquetado de determinadas bebidas espirituosas.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-3251#art:10",
+ "quoted_words": "Los productos regulados por este real decreto y por el Reglamento (CE) n.º 110/2008, de 15 de enero, se presentarán y comercializarán siempre debidamente envasados y etiquetados, quedando expresamente prohibido el trasvase o rellenado en los establecimientos de venta, mayoristas, detallistas, cafete",
+ "reason": "cites Reglamento (CE) n.º 110/2008, which is repealed since 2021-07-31 (replaced by CELEX 32019R0787)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3251",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsr7m14",
+ "proof_ids": []
+}

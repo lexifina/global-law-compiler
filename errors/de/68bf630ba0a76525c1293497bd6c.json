@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68bf630ba0a76525c1293497bd6c",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/bimschg",
+ "act_title": "Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge",
+ "provision": "bund/gesetze/bimschg#par:47",
+ "quoted_words": "sen Euro 4 und Euro 5, sofern diese im praktischen Fahrbetrieb in entsprechender Anwendung des Artikels 2 Nummer 41 in Verbindung mit Anhang IIIa der Verordnung (EG) Nr. 692/2008 der Kommission vom 18. Juli 2008 zur Durchführung und Änderung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlamen",
+ "reason": "cites Verordnung (EG) Nr. 692/2008, which is repealed since 2021-12-31 (replaced by CELEX 32017R1151)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f1vts33",
+ "proof_ids": []
+}

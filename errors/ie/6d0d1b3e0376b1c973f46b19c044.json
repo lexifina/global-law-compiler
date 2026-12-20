@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6d0d1b3e0376b1c973f46b19c044",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2007/30-water-services-act-2007",
+ "act_title": "Water Services Act 2007",
+ "provision": "acts/2007/30-water-services-act-2007#sec:5",
+ "quoted_words": "(d) Council Directive 98/83/EC of 3 November 1998 on the quality of water intended for human consumption ;",
+ "reason": "cites Directive 98/83/EC, which is repealed since 2023-01-12 (replaced by CELEX 32020L2184)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2007/act/30/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvc6z42",
+ "proof_ids": []
+}

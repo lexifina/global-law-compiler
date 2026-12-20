@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0cdc5fcbe9ba0ef784b92093aaac",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2018/resolucion-upme-372-2018",
+ "act_title": "Resolución 372 de 2018 UPME",
+ "provision": "acts/resolution/2018/resolucion-upme-372-2018#art:42",
+ "quoted_words": "En caso de que surja una segunda evaluación evaluación, el Ordenador del Gasto podrá apartarse de la evaluación inicial, para lo cual expondrá en el acto administrativo de adjudicación los fundamentos que motivan su decisión.",
+ "reason": "'evaluación evaluación': the word is printed twice",
+ "official_url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_upme_0372_2018.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cykska0",
+ "proof_ids": []
+}

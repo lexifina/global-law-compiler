@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:4db1cec2c38811e64d45498bfaa3",
+ "country": "cz",
+ "kind": "Wrong references",
+ "act": "sb/2022/434",
+ "act_title": "Vyhláška, kterou se mění vyhláška č. 209/2018 Sb., o hmotnostech, rozměrech a spojitelnosti vozidel",
+ "provision": "sb/2022/434#art:i",
+ "quoted_words": "(EU) č. 715/2007",
+ "reason": "715/2007: 49/49 European mentions use EC, consistent with 2007 numbering. Held title: REGULATION (EC) No 715/2007 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2022/434",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dz5aj6d",
+ "proof_ids": []
+}

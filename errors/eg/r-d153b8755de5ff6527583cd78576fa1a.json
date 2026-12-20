@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d153b8755de5ff6527583cd78576fa1a",
+ "country": "eg",
+ "kind": "Repeated word",
+ "act": "قوانين/1977/49-قانون-تاجير-وبيع-الاماكن-وتنظيم-العلاقة-بين-الموجر-والمستاجر-ال",
+ "act_title": "قانون تاجير وبيع الاماكن وتنظيم العلاقة بين الموجر والمستاجر – القانون رقم 49 لسنة 1977",
+ "provision": "قوانين/1977/49-قانون-تاجير-وبيع-الاماكن-وتنظيم-العلاقة-بين-الموجر-والمستاجر-ال#art:3",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/Sukuna404/Egyptian_legal_laws",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:00gt76v3f",
+ "proof_ids": []
+}

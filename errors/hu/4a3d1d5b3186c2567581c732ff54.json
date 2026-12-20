@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4a3d1d5b3186c2567581c732ff54",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/am/2019/29-2019-am-rendelet",
+ "act_title": "29/2019. (VI. 20.) AM rendelet",
+ "provision": "rendeletek/miniszteri/am/2019/29-2019-am-rendelet#art:5",
+ "quoted_words": "5. § (1)[^12] A támogatási kérelem tárgyév február 1. és február 28. között között elektronikus úton nyújtható be a Magyar Államkincstárhoz (a továbbiakban: Kincstár), az erre a célra rendszeresített űrlapkitöltő felületen (a továbbiakban: elektronikus űrlapkitöltő felület) keresztül a Kincstár honl",
+ "reason": "'között között': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2019-29-20-7R",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00srgyk96",
+ "proof_ids": []
+}

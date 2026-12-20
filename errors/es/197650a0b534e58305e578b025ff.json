@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "197650a0b534e58305e578b025ff",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2015/5803",
+ "act_title": "Reglamento del Inventario General del Ayuntamiento de Zaragoza",
+ "provision": "acts/reglamento/2015/5803#pre",
+ "quoted_words": "La actual regulación del inventario de bienes se contiene el el artículo 86 del Real Decreto Legislativo 781/1986, de 18 de abril, por el que se aprueba el Texto Refundido de las disposiciones legales vigentes en materia de régimen local, y en los artículos 17 a 36 del Reglamento de Bienes de las En",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.zaragoza.es/sede/servicio/normativa/eli/es-ar-01502973/reg/2015/09/25/(1)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hkwek00",
+ "proof_ids": []
+}

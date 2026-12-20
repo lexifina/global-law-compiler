@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "0158becd31e303f884560c027308",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "sb/1969/2",
+ "act_title": "Zákon České národní rady o zřízení ministerstev a jiných ústředních orgánů státní správy České socialistické republiky",
+ "provision": "sb/1969/2#par:4",
+ "quoted_words": "(4) Ministerstvo financí zjišťuje účetní záznamy pro potřeby státu včetně sestavování účetních výkazů za Českou republiku podle zákona upravujícího účetnictví.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1969/2",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "cs",
+ "provision_key": "p:00dt1q83d",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_2ae269411ca35622",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

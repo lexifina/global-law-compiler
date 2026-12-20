@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:b23dd5cbb54d3a92314770bb9e6f",
+ "country": "jp",
+ "kind": "Numbers and dates",
+ "act": "acts/ordinance/2006/law-2006-c2607-032093-49911917",
+ "act_title": "一関市火災予防条例",
+ "provision": "acts/ordinance/2006/law-2006-c2607-032093-49911917#text",
+ "quoted_words": "面積が500メートル",
+ "reason": "Does the unit contradict the quantity? Rule out a second dimension, a table, a divisor and an area marker on the next line.",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d0zpt9d",
+ "proof_ids": []
+}

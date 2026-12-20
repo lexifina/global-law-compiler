@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "caed01731752f475578501301323",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "leyes/1960/13381-ley-anual-del-presupuesto-general-de-la-republica-para",
+ "act_title": "Ley N° 13381, Ley Anual del Presupuesto General de la República para el año 1960",
+ "provision": "leyes/1960/13381-ley-anual-del-presupuesto-general-de-la-republica-para#art:46",
+ "quoted_words": "nsables. En estos casos, el Ministro respectivo propondrá el nombramiento en Consejo de Ministros y se resolverá la propuesta en la sesión siguiente, con con el voto aprobatorio del referido Consejo.\n\nEn los casos de excepción, cuya posibilidad se contempla en el presente artículo, las propuestas de",
+ "reason": "'con con': the word is printed twice",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/13381.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pxbs772",
+ "proof_ids": []
+}

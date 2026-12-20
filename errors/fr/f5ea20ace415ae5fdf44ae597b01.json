@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f5ea20ace415ae5fdf44ae597b01",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1995/arrete-1995-11-06-619877",
+ "act_title": "Arrêté du 6 novembre 1995 relatif à la surveillance et au contrôle des fournisseurs de matériels de multiplication ou de plantes ornementales et fruitières et de plants de légumes",
+ "provision": "textes/arrete/1995/arrete-1995-11-06-619877#art:3",
+ "quoted_words": "- des mesures devant être prises pour le respect de la directive 77/93/CEE concernant la non-introduction des organismes nuisibles aux végétaux et aux produits végétaux à l'intérieur des Etats ou des zones protégées ;",
+ "reason": "cites directive 77/93/CEE, which is repealed since 2000-07-29 (replaced by CELEX 32000L0029)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mg8b75d",
+ "proof_ids": []
+}

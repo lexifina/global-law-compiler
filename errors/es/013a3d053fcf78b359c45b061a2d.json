@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "013a3d053fcf78b359c45b061a2d",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2005/BOE-A-2005-17421",
+ "act_title": "Real Decreto 1264/2005, de 21 de octubre, por el que se regula la organización y funcionamiento del Registro nacional de derechos de emisión.",
+ "provision": "estatal/real-decreto/2005/BOE-A-2005-17421#art:12",
+ "quoted_words": "de unidades procedentes de los mecanismos de desarrollo limpio y aplicación conjunta, en los términos y condiciones establecidos en el anexo XVI del Reglamento (CE) n.º 2216/2004 de la Comisión, de 21 de diciembre de 2004.\n\n2. Excepto lo dispuesto en el apartado anterior, la información contenida e",
+ "reason": "cites Reglamento (CE) n.º 2216/2004, which is repealed since 2011-12-31 (replaced by CELEX 32008R0994, 32010R0920)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-17421",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqm696e",
+ "proof_ids": []
+}

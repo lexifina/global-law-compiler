@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:f7b138d5e416c6692b504019d05a",
+ "country": "ee",
+ "kind": "Wrong references",
+ "act": "seadused/hasms",
+ "act_title": "Hasartmänguseadus (HasMS)",
+ "provision": "seadused/hasms#para:42",
+ "quoted_words": "lisaks käesoleva paragrahvi lõikes 1 nimetatud andmetele",
+ "reason": "(1) says only “Loteriipilet on loteriis osalemise õigust tõendav ese.” A ticket is an object evidencing a right to participate. (2) alone says “Loteriipiletil peavad olema järgmised andmed:” and lists the five base items. §47(2) expressly refers to §42(2) points 3–5.",
+ "official_url": "https://www.riigiteataja.ee/akt/130122025009",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grjej39",
+ "proof_ids": []
+}

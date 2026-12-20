@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "68bf56254e95103969c1c3cf7af7",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/legge-regionale/1990/18",
+ "act_title": "Disciplina in materia di linee funiviarie in servizio pubblico, piste da sci e innevamento programmato.",
+ "provision": "acts/legge-regionale/1990/18#art:71",
+ "quoted_words": "3. Per le piste i contributi sono erogati in un'unica soluzione sulla base del certificato di regolare esecuzione dei lavori da parte del direttore dei lavori; l'erogazione e' comunque subordinata all'iscrizione della pista nel registro previsto previsto dall'art. 57.",
+ "reason": "'previsto previsto': the word is printed twice",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/1990/09/29/090R0405/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bjfyg05",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7bc19086ef032eaf78380b5ea358",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2006/04/arrete-2006-04-07-240816",
+ "act_title": "Arrêté du 7 avril 2006 relatif à la mise en application des dispositions concernant les passeports électroniques",
+ "provision": "2006/04/arrete-2006-04-07-240816#art:1",
+ "quoted_words": "- à compter du mercredi 18 avril 2006 dans l'arrondissement de Lesparre-Médoc ;",
+ "reason": "'mercredi 18 avril 2006': 2006-04-18 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n2y1q95",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_e6678f8b694d894c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

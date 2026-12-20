@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8ef0800aa8b18ef8177d30f4739592de",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2003/BOE-A-2003-15695",
+ "act_title": "Real Decreto 948/2003, de 18 de julio, por el que se establecen las condiciones mínimas que deben reunir las instalaciones de lavado interior o desgasificación y despresurización, así como las de reparación o modificación, de cisternas de mercancías peligrosas.",
+ "provision": "estatal/real-decreto/2003/BOE-A-2003-15695#art:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-15695",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hq748ce",
+ "proof_ids": []
+}

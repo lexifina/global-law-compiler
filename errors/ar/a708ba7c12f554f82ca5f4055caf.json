@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a708ba7c12f554f82ca5f4055caf",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolution/2022/365408",
+ "act_title": "REGLAMENTO DE CONSTRUCCIONES - MODIFICACION",
+ "provision": "acts/resolution/2022/365408#text",
+ "quoted_words": "Que mediante IF-2021-14599949-APN-DPR#APNAC la Dirección de Proyectos, dependiente de la Dirección Nacional de Infraestructura, propuso la modificación del del artículo 3.11.1 del citado REGLAMENTO DE CONSTRUCCIONES PARA LOS PARQUES NACIONALES MONUMENTOS NATURALES Y RESERVAS NACIONALES.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://www.argentina.gob.ar/normativa/nacional/365408/texto",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:0023yaz86",
+ "proof_ids": []
+}

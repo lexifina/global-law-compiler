@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a10439ae4ee984aab9a8d3f2783c",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "arretes/1949/1168-ouverture-de-la-deuxieme-session-du-conseil-repr",
+ "act_title": "Arrêté n° 1168 portant ouverture, de la deuxième session du conseil représentatif.",
+ "provision": "arretes/1949/1168-ouverture-de-la-deuxieme-session-du-conseil-repr#art:1",
+ "quoted_words": "— La deuxième session du conseil représentatif de la Côte française des Somalis et dépendances s’ouvrira le lundi 31 octobre 1948, à 8 h. 50.",
+ "reason": "'lundi 31 octobre 1948': 1948-10-31 is not a lundi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/arrete-n-1168-portant-ouverture-de-la-deuxieme-session-du-conseil-representatif/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f8bv0fc",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_05a2accbdec86c9c",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

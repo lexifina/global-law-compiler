@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "21ef2a1c5118f3f94671c1f046d1",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1971/1971031504",
+ "act_title": "15 MARS 1971. - Loi concernant les droits de navigation à percevoir sur les voies navigables administrées par l'Etat.",
+ "provision": "loi/justel/1971/1971031504#art:10",
+ "quoted_words": "Toute personne qui contreviendra aux dispositions relatives aux droits de navigation, sera passible d'une amende, à payer en même temps que le droit éludé, à dix fois celui-ci, sans qu'elle puisse être inférieure à 200 francs.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2022-06-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1971031504&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004c91795",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9ecf507df68edc3ac215957791a7",
+ "country": "eu",
+ "kind": "Language differences",
+ "act": "Regulation (EC) No 261/2004 (air passenger rights)",
+ "act_title": "The Finnish version excludes flights of exactly 3,500 km from the EUR 400 band (\"yli 1500 mutta alle 3500\"), which the F",
+ "provision": "Art. 7(1)(b) with (a) first",
+ "quoted_words": "FR: 400 euros pour tous les vols intracommunautaires de plus de 1500 kilomètres et pour tous les autres vols de 1500 à 3500 kilomètres || FI: 400 euroa yhteisön sisäisten lentojen osalta, joiden pituus on yli 1500 kilometriä, ja muiden lentojen osalta, joiden pituus on yli 1500 mutta alle 3500 kilometriä",
+ "reason": "The Finnish version excludes flights of exactly 3,500 km from the EUR 400 band (\"yli 1500 mutta alle 3500\"), which the French, Polish and Czech versions include; a non-intra-Community flight of exactly 3,500 km gets EUR 400 or EUR 600 depending on the language.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0261 | https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:32004R0261",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "",
+ "language": "fr, fi",
+ "provision_key": "",
+ "proof_ids": []
+}

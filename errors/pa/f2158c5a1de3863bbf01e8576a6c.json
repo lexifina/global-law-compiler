@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f2158c5a1de3863bbf01e8576a6c",
+ "country": "pa",
+ "kind": "Numbers and dates",
+ "act": "codigos/codigo-agrario",
+ "act_title": "Código Agrario: Código Agrario de la República de Panamá (Ley 37 de 1962), texto actualizado",
+ "provision": "codigos/codigo-agrario#art:467",
+ "quoted_words": "Es prohibido talar árboles de caoba o de cedro amargo que midan menos de sesenta y cinco (75) centímetros de diámetro a una altura de un metro cincuenta centímetros del nivel del suelo (1.50 mts.).",
+ "reason": "'sesenta y cinco (75)': the words say 65, the figures 75",
+ "official_url": "https://panama.justia.com/federales/codigos/codigo-agrario/gdoc/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01pjfb3b3",
+ "proof_ids": []
+}

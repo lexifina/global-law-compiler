@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "13d2a6bef7420b4c38f849df684e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1999/arrete-1999-02-25-627632",
+ "act_title": "Arrêté du 25 février 1999 relatif aux plantations nouvelles en vue de la culture de vignes mères de greffons",
+ "provision": "textes/arrete/1999/arrete-1999-02-25-627632#art:5",
+ "quoted_words": "icites par les services de la direction générale des douanes et droits indirects, et la production de celles-ci doit être distillée en application du règlement (CEE) n° 822/87.",
+ "reason": "cites règlement (CEE) n° 822/87, which is repealed since 2000-07-31 (replaced by CELEX 31999R1493)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mk86ca3",
+ "proof_ids": []
+}

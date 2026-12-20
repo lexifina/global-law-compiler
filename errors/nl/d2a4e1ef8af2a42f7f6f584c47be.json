@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2a4e1ef8af2a42f7f6f584c47be",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2005/180",
+ "act_title": "Regeling aanwijzing pyrotechnische artikelen ex artikel 2 Wet explosieven voor civiel gebruik",
+ "provision": "ministeriele-regeling/2005/180#art:1",
+ "quoted_words": "De voorwerpen, genoemd in bijlage II bij richtlijn nr. 2004/57/EG van de Commissie van de Europese Gemeenschappen van 23 april 2004 betreffende het identificeren van pyrotechnische voorwerpen en bepaalde munitie voor de doeleinden van richtlijn 93/15/EEG van de Raad betreffende de harmonisatie van d",
+ "reason": "cites richtlijn nr. 2004/57/EG, which is repealed since 2016-04-20 (replaced by CELEX 32014L0028)",
+ "official_url": "https://wetten.overheid.nl/BWBR0018720",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsj593f",
+ "proof_ids": []
+}

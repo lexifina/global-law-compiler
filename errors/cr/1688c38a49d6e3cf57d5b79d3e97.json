@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1688c38a49d6e3cf57d5b79d3e97",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1984/6962",
+ "act_title": "Ley de Presupuesto Extraordinario",
+ "provision": "leyes/1984/6962#art:9",
+ "quoted_words": "\"13) Por las fórmulas de cheques de cuentas corrientes de cualquiera de los bancos establecidos en en país, se pagará un impuesto de treinta céntimos de colón, el cual será cobrado por el banco respectivo en el momento de entregar los talonario. Del monto recaudado se girará a la Junta Administrativ",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=3800&param2=4028&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d8txe37",
+ "proof_ids": []
+}

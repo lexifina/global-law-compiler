@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1e0b465784b41c71f8858089e38d",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1951/1216",
+ "act_title": "Approvazione degli elenchi delle imperfezioni ed infermita' esimenti dal servizio nella Marina militare o determinanti la ridotta attitudine militare e relative istituzioni.",
+ "provision": "normativa/dpr/1951/1216#elenco-a-imperfezioni-ed-infermita-causa:di/art:28",
+ "quoted_words": "le con anomalie del carattere e della condotta saranno, invece, giudicate dopo osservazione in ospedale militare, merce' esame clinico convalidato da (documenti legali e, nei militari, dai rapporti informativi del comandante nonche' da appropriati rilievi psicologici che dovranno essere compiuti dal",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01c70tde3",
+ "proof_ids": []
+}

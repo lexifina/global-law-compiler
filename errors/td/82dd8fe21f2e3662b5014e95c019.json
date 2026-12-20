@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "82dd8fe21f2e3662b5014e95c019",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/1960/60-1689-portant-recensement-des-jeunes-gens-de-statut",
+ "act_title": "Arrêté n° 60-1689 du 20 juin 1960",
+ "provision": "arretes/1960/60-1689-portant-recensement-des-jeunes-gens-de-statut#art:3",
+ "quoted_words": "1) de la loi du 31 mars 1928, nés antérieurement au 1er août 1939, qui n’ont pas été inscrits sur les tableaux de recensement des classes précédentes (jeunes gens qui, en vertu des lois sur la nationalité, sont français de naissance et n’ont pas répudié la nationalité française dans les six mois qui",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-60-1689-1960-06-20-int-adg-60/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:02277ts90",
+ "proof_ids": []
+}

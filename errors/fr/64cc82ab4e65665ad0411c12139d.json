@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "64cc82ab4e65665ad0411c12139d",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/12/arrete-2020-12-01-607893",
+ "act_title": "Arrêté du 1er décembre 2020 relatif à la mise en œuvre d'un second arrêt temporaire aidé des entreprises de pêche à pied et de récolte de végétaux marins sur le rivage dans le cadre de l'épidémie du covid-19",
+ "provision": "2020/12/arrete-2020-12-01-607893#art:5",
+ "quoted_words": "de région compétent au sens du code rural et de la pêche maritime ou de ses représentants, par voie dématérialisée ou par tout autre moyen, jusqu'au lundi 14 janvier 2021 à 17 heures.\n\nLe demandeur précise lors du dépôt de son dossier de demande d'aide le nombre total de jours d'arrêt prévu pendant",
+ "reason": "'lundi 14 janvier 2021': 2021-01-14 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kwdek97",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_f55983e2d2397f14",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

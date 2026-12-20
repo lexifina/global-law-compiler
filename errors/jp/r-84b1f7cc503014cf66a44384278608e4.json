@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:84b1f7cc503014cf66a44384278608e4",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/2007/law-2007-c2607-072141-04033111",
+ "act_title": "本宮市水道事業及び下水道事業の設置等に関する条例",
+ "provision": "acts/ordinance/2007/law-2007-c2607-072141-04033111#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-072141-04033111&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01dms5j26",
+ "proof_ids": []
+}

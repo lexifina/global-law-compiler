@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:732ef3a46f6ebd4ca8d3658023f2",
+ "country": "kr",
+ "kind": "Wrong references",
+ "act": "대통령령/2008/중증장애인생산품 우선구매 특별법 시행령",
+ "act_title": "",
+ "provision": "대통령령/2008/중증장애인생산품 우선구매 특별법 시행령#art:10",
+ "quoted_words": "법 제7조제4항에서 “대통령령으로 정하는 이와 유사한 시설”",
+ "reason": "Act 7(4) concerns separately placing orders for products of persons with severe disabilities. Only Act 7(5) in this article contains the quoted delegation. The subject and specified implementation agree there. Even applying the latter by context cannot correct the printed locator.",
+ "official_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284873&efYd=20260324&chrClsCd=010202&ancYnChk=0",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ko",
+ "provision_key": "",
+ "proof_ids": []
+}

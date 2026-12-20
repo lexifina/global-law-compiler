@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "1aabe76d6744f5fb80a8624933f8",
+ "country": "it",
+ "kind": "Numbers and dates",
+ "act": "normativa/legge/1927/985",
+ "act_title": "Conversione in legge di Regi decreti-legge emanati anteriormente alla pubblicazione della legge 31 gennaio 1926, n. 100. (027U0985)",
+ "provision": "normativa/legge/1927/985#art:2",
+ "quoted_words": "29 febbraio 1919, n. 220. - Modifica la tabella allegata alla legge 6 luglio 1911, n. 685, relativamente alle paghe dei graduati, guardie scelte ed allievi del Corpo degli agenti di custodia, e reca inoltre altre disposizioni per il Corpo medesimo.",
+ "reason": "'29 febbraio 1919': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c67am74",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_b7c7b26b4a897aca",
+  "pf-6bae4d5da6de#date_1919_2_29",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

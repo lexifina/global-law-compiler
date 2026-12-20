@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b640886199e586e85d323fbf59f8",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2021/9541",
+ "act_title": "Regeling fytosanitaire uitvoeringsbesluiten",
+ "provision": "ministeriele-regeling/2021/9541#art:2",
+ "quoted_words": "uitvoeringsbesluit 2011/787: Uitvoeringsbesluit 2011/787/EU van de Commissie van 29 november 2011 tot machtiging van de lidstaten om tijdelijk noodmaatregelen te nemen tegen de verspreiding van Ralstonia solanacearum (Smith) Yabuuchi et al., wat Egypte betreft (PbEU 2011, L 319).",
+ "reason": "cites Uitvoeringsbesluit 2011/787/EU, which is repealed since 2025-07-22 (replaced by CELEX 32025R1289)",
+ "official_url": "https://wetten.overheid.nl/BWBR0044858",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nx6tp21",
+ "proof_ids": []
+}

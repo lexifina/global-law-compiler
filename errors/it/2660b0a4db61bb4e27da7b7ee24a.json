@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2660b0a4db61bb4e27da7b7ee24a",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1962/1271",
+ "act_title": "Istituzione di un posto di professore di ruolo convenzionato da destinare all'insegnamento di \"Politica economica e finanziaria\" presso la Facolta' di giurisprudenza dell'Universita' degli studi di Torino.",
+ "provision": "normativa/dpr/1962/1271#art:3",
+ "quoted_words": "stessa, oltre a quanto indicato nell'articolo precedente, la somma annua di lire 760.000 (lire settecentosessantamila), pari al 20% (venti per cento) (di quella di lire 3.800.000 indicata come spesa media annua prevista per un posto di professore di ruolo universitario, destinata a costituire uno sp",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01chn53b9",
+ "proof_ids": []
+}

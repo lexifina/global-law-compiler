@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "26c51b0aed19b9080eec54073ffd",
+ "country": "ve",
+ "kind": "Repeated word",
+ "act": "leyes/2001/37323-ley-de-pesca-y-acuicultura",
+ "act_title": "Ley de Pesca y Acuicultura",
+ "provision": "leyes/2001/37323-ley-de-pesca-y-acuicultura#art:44",
+ "quoted_words": "5. Por la expedición de autorizaciones para el cultivo de otros crustáceos realizados por productores y productoras rurales rurales, diez unidades tributarias (10 U.T.).",
+ "reason": "'rurales rurales': the word is printed twice",
+ "official_url": "https://faolex.fao.org/en/documents/LEX-FAOC094298/decreto-ley-n-5-930-08-ley-de-pesca-y-acuicultura-ven-2008",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:028dmzjf7",
+ "proof_ids": []
+}

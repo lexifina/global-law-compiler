@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c25b70bfc8a173555e2f1b1a04e8",
+ "country": "hu",
+ "kind": "Repeated word",
+ "act": "rendeletek/miniszteri/fvm/2001/53-2001-fvm-rendelet",
+ "act_title": "53/2001. (VIII. 17.) FVM rendelet",
+ "provision": "rendeletek/miniszteri/fvm/2001/53-2001-fvm-rendelet#art:3",
+ "quoted_words": "– Az agrár-környezetvédelmi intézkedések eredményeként nő a környezeti és és termőhelyi adottságokat fokozottan figyelembevevő gazdálkodásra átálló gazdaságok aránya.",
+ "reason": "'és és': the word is printed twice",
+ "official_url": "https://njt.jog.gov.hu/jogszabaly/2001-53-20-82",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "hu",
+ "provision_key": "p:00smy1f89",
+ "proof_ids": []
+}

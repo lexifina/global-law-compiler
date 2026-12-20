@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ff132e254982884a1973f44b3d5",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/regolamento-regionale/2002/10",
+ "act_title": "Regolamento concernente gli adempimenti regionali per le procedure di notifica degli aiuti di Stato.",
+ "provision": "acts/regolamento-regionale/2002/10#art:5",
+ "quoted_words": "10. Quali sono gli strumenti (o le forme) dell'aiuto? (cancellare le voci inutili:",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2002/09/07/002R0489/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bq9dg5c",
+ "proof_ids": []
+}

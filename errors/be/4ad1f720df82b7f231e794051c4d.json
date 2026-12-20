@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ad1f720df82b7f231e794051c4d",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1976/1976071205",
+ "act_title": "12 JUILLET 1976. - Loi relative à la réparation de certains dommages causés à des biens privés par des calamités naturelles.",
+ "provision": "loi/justel/1976/1976071205#art:43",
+ "quoted_words": "Sans préjudice de l'application du Code pénal, est puni de un à trois ans d'emprisonnement, et d'une amende de 1 000 à 100 000 francs ou d'une de ces peines seulement :",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2025-01-01",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1976071205&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004chm7f7",
+ "proof_ids": []
+}

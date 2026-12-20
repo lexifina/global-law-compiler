@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "74a790e638782e933e00d50e4473",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/emploi-travail/1999/1999012290",
+ "act_title": "29 avril 1999. - Arrêté royal rendant obligatoire la convention collective de travail du 16 juin 1997, conclue au sein de la Sous-commission paritaire pour le commerce du métal, relative à la cotisation spéciale au \" Fonds social des entreprises commerciales du métal \".",
+ "provision": "arrete/emploi-travail/1999/1999012290#art:3",
+ "quoted_words": "Cette cotisation spéciale est fixée comme suit du 1er octobre 1997 au 31 septembre 1999 inclus : - 0,35 p.c. des salaires bruts non plafonnés des ouvriers et des ouvrières. CHAPITRE III. - Perception et recouvrement",
+ "reason": "'31 septembre 1999': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/1999012290.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004m1tyec",
+ "proof_ids": [
+  "pf-1402003c310f#date_1999_9_31",
+  "pf-7460665ea9f2#cal_3ec2b2b858082828",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

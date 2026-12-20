@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "63c2b4ef33c64dd79581fd93f5fa",
+ "country": "ro",
+ "kind": "Repeated word",
+ "act": "lege/1994/135",
+ "act_title": "Legea nr. 135/1994 pentru aprobarea Ordonanţei Guvernului nr. 69 din 26 august 1994 privind unele măsuri pentru organizarea regiilor autonome de interes local",
+ "provision": "lege/1994/135#art:1",
+ "quoted_words": "\"Ordonanța privind unele măsuri pentru reorganizarea regiilor autonome autonome de interes local.\"",
+ "reason": "'autonome autonome': the word is printed twice",
+ "official_url": "https://legislatie.just.ro/Public/DetaliiDocument/4550",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ro",
+ "provision_key": "p:020c9at64",
+ "proof_ids": []
+}

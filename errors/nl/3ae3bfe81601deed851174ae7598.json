@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3ae3bfe81601deed851174ae7598",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2018/293",
+ "act_title": "Besluit activiteiten leefomgeving",
+ "provision": "amvb/2018/293#art:19-1",
+ "quoted_words": "i. voor HCBD: Richtlijn 88/347/EEG van de Raad van de Europese Gemeenschappen van 16 juni 1988 tot wijziging van bijlage II van Richtlijn 86/280/EEG betreffende grenswaarden en kwaliteitsdoelstellingen voor lozingen van bepaalde onder lijst I van de bijlage van Richtlijn 76/464/EEG vallende gevaarli",
+ "reason": "cites Richtlijn 88/347/EEG, which is repealed since 2012-12-22",
+ "official_url": "https://wetten.overheid.nl/BWBR0041330",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwm6193",
+ "proof_ids": []
+}

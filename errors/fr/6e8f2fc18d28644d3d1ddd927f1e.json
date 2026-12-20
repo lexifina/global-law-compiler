@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6e8f2fc18d28644d3d1ddd927f1e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-commerce",
+ "act_title": "Code de commerce",
+ "provision": "codes/code-de-commerce#art:r663-18",
+ "quoted_words": "Lorsqu'un liquidateur est désigné dans une procédure secondaire d'insolvabilité au sens du règlement (CE) n° 1346/2000 du Conseil du 29 mai 2000 relatif aux procédures d'insolvabilité, il perçoit un second émolument déterminé par un arrêté pris en application de l'article L. 444-3 au titre du devoir",
+ "reason": "cites règlement (CE) n° 1346/2000, which is repealed since 2017-06-25 (replaced by CELEX 32015R0848)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:05gwwd6fc",
+ "proof_ids": []
+}

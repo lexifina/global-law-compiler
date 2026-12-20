@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b567f959bd34a3b5ee32c77f35d1",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-provinciale/2003/1",
+ "act_title": "Nuove disposizioni in materia di beni culturali",
+ "provision": "acts/legge-provinciale/2003/1#art:9",
+ "quoted_words": "ci rinvenuti fortuitamente a seguito di lavori eseguiti regolarmente, concessi o autorizzati ai sensi della legge provinciale 5 settembre 1991, n. 22 (Ordinamento urbanistico e tutela del territorio, richieda modifiche parziali o totali del progetto in contrasto con le norme urbanisti- che, puo' ess",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2003/07/19/003R0343/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0hg1f6",
+ "proof_ids": []
+}

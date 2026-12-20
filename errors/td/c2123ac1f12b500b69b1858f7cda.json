@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2123ac1f12b500b69b1858f7cda",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "lois/1995/14-1995-relative-a-la-protection-de-vegetaux",
+ "act_title": "Loi N°14 PR/1995 du 13 juillet 1995 relative à la protection de végétaux;",
+ "provision": "lois/1995/14-1995-relative-a-la-protection-de-vegetaux#art:12",
+ "quoted_words": "professionnels (conditionneurs, courtiers, transporteurs ou emballeurs.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://faolex.fao.org/en/documents/LEX-FAOC245434/arrete-interministeriel-portant-reglement-technique-general-tcd-2017",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0226zndec",
+ "proof_ids": []
+}

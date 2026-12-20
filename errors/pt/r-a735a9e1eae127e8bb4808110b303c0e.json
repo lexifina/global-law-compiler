@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a735a9e1eae127e8bb4808110b303c0e",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/1997/230",
+ "act_title": "Decreto-Lei n.º 230/97",
+ "provision": "legislacao/decreto-lei/1997/230#art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1997-641998",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yws6we1",
+ "proof_ids": []
+}

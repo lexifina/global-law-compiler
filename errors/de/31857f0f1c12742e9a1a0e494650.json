@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "31857f0f1c12742e9a1a0e494650",
+ "country": "de",
+ "kind": "Repeated word",
+ "act": "acts/gesetz/SchumG",
+ "act_title": "Gesetz Nr. 994 über die Mitbestimmung und Mitwirkung im Schulwesen - Schulmitbestimmungsgesetz (SchumG) vom 27. März 1974 in der Fassung der Bekanntmachung vom 21. August 1996",
+ "provision": "acts/gesetz/SchumG#par:41",
+ "quoted_words": "nvertretung wählt aus der Mitte der Erziehungsberechtigten der Schule ihre Vorsitzende oder ihren Vorsitzenden (Elternsprecherin oder Elternsprecher) und und zwei Stellvertretungen im allgemeinbildenden Bereich beziehungsweise mindestens eine Stellvertretung im Bereich der beruflichen Schulen.\n\n(3)",
+ "reason": "'und und': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00eraf170",
+ "proof_ids": []
+}

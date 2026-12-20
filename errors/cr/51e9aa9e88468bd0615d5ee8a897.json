@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "51e9aa9e88468bd0615d5ee8a897",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1964/3458",
+ "act_title": "Reforma Código de Trabajo",
+ "provision": "leyes/1964/3458#art:1",
+ "quoted_words": "descanso en en cualquier día de la semana a juicio del patrono;",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=1152&param2=1235&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00d6frfa1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "faa36a6487c62e1892e03e4e484e",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16386",
+ "act_title": "Real Decreto 1643/2008, de 10 de octubre, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas al sector equino.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16386#ar:21",
+ "quoted_words": "1. El objeto de esta ayuda es facilitar la formación específica, según se recoge en el artículo 38 del Reglamento (CE) n.º 800/2008 de la Comisión, de 6 de agosto de 2008, de profesionales de alto nivel de cualificación en los distintos campos del ámbito ecuestre.",
+ "reason": "cites Reglamento (CE) n.º 800/2008, which is repealed since 2014-06-30 (replaced by CELEX 32014R0651)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16386",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr93h8b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b9b49c7b175a4d32653cdd899b8e",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/communications/1991/1991014234",
+ "act_title": "21 MAI 1991. - Loi relative à l'instauration d'un brevet de conduite pour la navigation sur les voies navigables du Royaume.",
+ "provision": "loi/communications/1991/1991014234#art:5",
+ "quoted_words": "§ 1. Est puni d'un emprisonnement de un jour à un mois et d'une amende de 10 francs à 500 francs ou d'une de ces peines seulement :",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2023-07-10",
+ "official_url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&numac_search=1991014234&caller=list",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:004dkq258",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "50caea12b7764e27155bdcde3cb0",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "leyes/1938/133",
+ "act_title": "Contrato con Compañía Bananera para Explotación en Golfito y Zona Sur",
+ "provision": "leyes/1938/133#art:1",
+ "quoted_words": "en en la región del Pacífico, un hospital moderno, de capacidad",
+ "reason": "'en en': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=7222&param2=7721&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00dfmgd18",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9c0308e800541d3737730e3551a42051",
+ "country": "no",
+ "kind": "Numbers and dates",
+ "act": "acts/forskrift/1998/ncc-22831",
+ "act_title": "Forskrift om vedtekter om direkte valg av ordfører for valgperioden 1999-2003, Lyngen kommune, Troms",
+ "provision": "acts/forskrift/1998/ncc-22831#text",
+ "quoted_words": "mandag 12. oktober 1999",
+ "reason": "weekday",
+ "official_url": "https://huggingface.co/datasets/NbAiLab/NCC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "nb",
+ "provision_key": "p:05httardb",
+ "proof_ids": []
+}

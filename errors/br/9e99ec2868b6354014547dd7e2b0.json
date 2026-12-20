@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9e99ec2868b6354014547dd7e2b0",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/lei/2018/1.455",
+ "act_title": "LEI Nº 1.455/2018, DE 19 DE ABRIL DE 2018.",
+ "provision": "acts/lei/2018/1.455#par:1~2",
+ "quoted_words": "% (cem por cento) da variação acumulada mês a mês do índice nacional de preço ao consumidor – INPC - IBGE, ocorrido a partir de 1° de abril de 2017 à 31 de novembro de 2017 de revisão anual.",
+ "reason": "'31 de novembro de 2017': no such date",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/13b93841-fae9-4ec2-8ca5-3ded7b5c6d40/resource/26fbfd42-6986-4fc0-bcaf-e6bdf1352265/download/cigadados_publicacoes_2018_04_20.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008k20s12",
+ "proof_ids": []
+}

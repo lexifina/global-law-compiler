@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35c0ad3181634b2c971d0b64b87f",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/1984/arrete-1984-07-17-074918",
+ "act_title": "Arrêté du 17 juillet 1984 relatif aux contrôles des émissions de gaz polluants des moteurs effectués sur les véhicules automobiles avant leur mise en circulation",
+ "provision": "textes/arrete/1984/arrete-1984-07-17-074918#art:2",
+ "quoted_words": "contrôle des émissions polluantes des moteurs, doivent être effectuées conformément aux dispositions administratives et aux procédures d'essais de la directive 70/220/CEE modifiée en dernier lieu par la directive 96/44/CE du 1er juillet 1996 susvisée.\n\nToutefois, les dispositions du précédent alinéa",
+ "reason": "cites directive 70/220/CEE, which is repealed since 2013-01-01 (replaced by CELEX 32007R0715)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n1jhw73",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dce2e16a122831bcd587c163beb4",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "2023/06/arrete-2023-06-22-720113",
+ "act_title": "Arrêté du 22 juin 2023 portant inscription d'activités de télésurveillance médicale sur la liste prévue à l'article L. 162-52 du code de la sécurité sociale",
+ "provision": "2023/06/arrete-2023-06-22-720113#sec:1~2",
+ "quoted_words": "- toutes les données relatives au traitement : doses d'insuline basales et bolus, débit de la pompe ou doses d'insuline injectées par stylos connectés).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n8sax54",
+ "proof_ids": []
+}

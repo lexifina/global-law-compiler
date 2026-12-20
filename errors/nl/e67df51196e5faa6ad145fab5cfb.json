@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e67df51196e5faa6ad145fab5cfb",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR609119",
+ "act_title": "Besluit van Gedeputeerde Staten van de provincie Groningen houdende regels omtrent SNL Subsidieregeling natuur- en landschapsbeheer Groningen",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR609119#sec:1.12",
+ "quoted_words": "3. Een begunstigde die een aanvraag indient voor een probleemgebiedensubsidie en de in aanmerking komende oppervlakte wenst uit te breiden met sloten als bedoeld in artikel 34, tweede lid, van Verordening (EG) nr. 1122/2009 geeft dit aan in de aanvraag, bedoeld in ar- tikel 4.2.4.",
+ "reason": "cites Verordening (EG) nr. 1122/2009, which is repealed since 2014-12-31 (replaced by CELEX 32014R0640)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR609119/1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01n8p2f42",
+ "proof_ids": []
+}

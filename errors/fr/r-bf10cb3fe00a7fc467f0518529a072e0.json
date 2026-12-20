@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bf10cb3fe00a7fc467f0518529a072e0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/06069_PLU_20250918",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Grasse",
+ "provision": "acts/reglement/2025/06069_PLU_20250918#title:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_06069/fe6e15ec0acd7305d388f37fc18af84b/06069_reglement_20250918.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v9c63d",
+ "proof_ids": []
+}

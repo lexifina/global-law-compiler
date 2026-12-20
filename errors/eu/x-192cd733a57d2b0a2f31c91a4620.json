@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:192cd733a57d2b0a2f31c91a4620",
+ "country": "eu",
+ "kind": "Wrong references",
+ "act": "regulation/2013/811",
+ "act_title": "COMMISSION DELEGATED REGULATION (EU) No 811/2013",
+ "provision": "regulation/2013/811#art:2",
+ "quoted_words": "2010/30/EC",
+ "reason": "2010/30: 64/64 European mentions use EU, consistent with 2010 numbering. Held title: DIRECTIVE 2010/30/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCI. Is this really the same act and an incorrect label, not a different instrument? Check exact instrument and historical series in the source language. Exclude defined shorthand, correction of OLD text and alternate instruments. Label accuracy only.",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0811",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3pdkf6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5858c3c2dd2039b327b9d0442635",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "المراسيم/2014/12/1152",
+ "act_title": "نقل إعتماد من احتياطي الموازنة العامة الى موازنة وزارة الثقافة - المديرية العامة للثقافة لعام 2014على اساس القاعدة الاثنتي عشرية",
+ "provision": "المراسيم/2014/12/1152#art:1",
+ "quoted_words": "ئية الفقرة 1 - احتياطي لنفقات طارئة النبذة 1 - احتياطي لتغذية مختلف بنود الموازنة /90.480.000/ل.ل. /فقط تسعون مليون وأربعماية وثمانون الف ليرة لبنانية). الى: الجزء الاول: الباب 20 - وزارة الثقافة الفصل 2 - المديرية العامة للثقافة الوظيفة 842 - ...تشغيل التجهيزات، المكتبات، المتاحف والمسارح، المعالم",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=239543&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h4p7280",
+ "proof_ids": []
+}

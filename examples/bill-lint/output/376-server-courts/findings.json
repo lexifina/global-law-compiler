@@ -1,0 +1,2213 @@
+{
+ "tool": "lint_bill",
+ "version": "0.1.0",
+ "country": "cz",
+ "bill": {
+  "label": "Sněmovní tisk 376/0",
+  "file": "navrhy/snemovna/2025/376/t037600.md",
+  "title": "kterým se mění zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, a zákon č. 111/1994 Sb., o silniční dopravě, ve znění pozdějších předpisů",
+  "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+  "distributed": "2026-11-26",
+  "sha256": "87a07fa9e365bb8de8f8b4ce85b9009556eb1d5fd9cf1aeff2a9910df7dfc40e"
+ },
+ "law": {
+  "repository": "czechia-law",
+  "commit": "ef2c0b671d4b6db4ddca2a675f48c511fb04c0e9",
+  "shallow": true,
+  "record_to": "2026-11-13"
+ },
+ "options": {
+  "date": "2026-12-17",
+  "scope": "all",
+  "levels": [
+   "constitution",
+   "acts",
+   "secondary",
+   "regional",
+   "local"
+  ],
+  "with_international": true,
+  "with_courts": true,
+  "court_levels": [
+   "J1",
+   "J2",
+   "J3"
+  ]
+ },
+ "coverage": {
+  "articles": 4,
+  "instructions": 17,
+  "instructions_read": 17,
+  "not_read": [],
+  "detector_modules": [
+   "text",
+   "logic"
+  ],
+  "instructions_matching": 14,
+  "out_of_scope_findings_dropped": 0
+ },
+ "instructions": [
+  {
+   "point": "Čl. I bod 1",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "replace"
+   ],
+   "result": "mismatch: targetTextNotFound"
+  },
+  {
+   "point": "Čl. I bod 2",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "after"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 3",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_insert"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 4",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "append"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 5",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "replace"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 6",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "after"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 7",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_insert"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 8",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "delete",
+    "after",
+    "append"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 9",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "delete"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 10",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "after"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 11",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_append"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 12",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "unit_replace"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. I bod 13",
+   "act": "sb/2009/40.md",
+   "operations": [
+    "renumber",
+    "unit_insert"
+   ],
+   "result": "mismatch: renumberMissing"
+  },
+  {
+   "point": "Čl. II bod 1",
+   "act": "sb/1961/141.md",
+   "operations": [
+    "replace"
+   ],
+   "result": "mismatch: targetTextNotFound"
+  },
+  {
+   "point": "Čl. II bod 2",
+   "act": "sb/1961/141.md",
+   "operations": [
+    "after"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. II bod 3",
+   "act": "sb/1961/141.md",
+   "operations": [
+    "after"
+   ],
+   "result": "matches the text"
+  },
+  {
+   "point": "Čl. III",
+   "act": "sb/1994/111.md",
+   "operations": [
+    "after"
+   ],
+   "result": "matches the text"
+  }
+ ],
+ "summary": {
+  "error": 0,
+  "lead": 26,
+  "note": 27
+ },
+ "findings": [
+  {
+   "check": "amendment",
+   "kind": "targetTextNotFound",
+   "severity": "lead",
+   "explanation": "The words the instruction replaces ('§ 283 odst. 5') are not in the unit it names on 2026-12-17. This may not be the bill's fault: other bills not yet law in our record change § 88 too (print 7, 111, 207, 213); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.",
+   "bill_point": "Čl. I bod 1",
+   "bill_quote": "V § 88 odst. 2 písm. c) se text „§ 283 odst. 5“ nahrazuje textem „§ 283 odst. 6“.",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 odst. 2 písm. c) 40/2009 Sb.",
+   "quote": "§ 283 odst. 5",
+   "law_quote": "c) dvě třetiny uloženého nebo podle rozhodnutí prezidenta České republiky zmírněného trestu odnětí svobody, jde-li o pachatele odsouzeného za trestný čin vraždy (§ 140), zabití podle § 141 odst. 2, těžkého ublížení na zdraví podle § 145 odst. 3, mučení a jiného nelidského a krutého zacházení podle…",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "id": "1491633d1515",
+   "attributed_to_pending": true
+  },
+  {
+   "check": "amendment",
+   "kind": "renumberMissing",
+   "severity": "lead",
+   "explanation": "The bill renumbers odst 4, 5, 6, but § 283 does not have 6 on 2026-12-17 (it has 1, 2, 3, 4, 5). This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.",
+   "bill_point": "Čl. I bod 13",
+   "bill_quote": "V § 283 se za odstavec 3 vkládá nový odstavec 4, který zní: „(4) Odnětím svobody na tři léta až deset let nebo propadnutím majetku bude pachatel potrestán, spáchá-li čin uvedený v odstavci 1 nebo 2 jako člen organizované skupiny.“. Dosavadní odstavce 4 až 6 se označují jako odstavce 5 až 7.",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "id": "a3c35cd5f723",
+   "attributed_to_pending": true
+  },
+  {
+   "check": "amendment",
+   "kind": "targetTextNotFound",
+   "severity": "lead",
+   "explanation": "The words the instruction replaces ('§ 283 odst. 4, 5') are not in the unit it names on 2026-12-17. This may not be the bill's fault: other bills not yet law in our record change § 73a too (print 207); the bill lists amending acts of 141/1961 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.",
+   "bill_point": "Čl. II bod 1",
+   "bill_quote": "V § 73a odst. 1 se text „§ 283 odst. 4, 5“ nahrazuje textem „§ 283 odst. 5, 6“.",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a odst. 1 141/1961 Sb.",
+   "quote": "§ 283 odst. 4, 5",
+   "law_quote": "(1) Je-li dán důvod vazby uvedený v § 67 písm. a) nebo c), může orgán rozhodující o vazbě ponechat obviněného na svobodě nebo ho propustit na svobodu též tehdy, jestliže přijme složenou peněžitou záruku, jejíž výši určil. Je-li však obviněný stíhán pro trestný čin vraždy (§ 140 trestního zákoníku),…",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "id": "43cfce30da1b",
+   "attributed_to_pending": true
+  },
+  {
+   "check": "references",
+   "kind": "staleReference",
+   "severity": "lead",
+   "explanation": "This provision cites odstavec 4 of § 283 (40/2009 Sb.), which the bill renumbered as 5 (Čl. I bod 13) without changing this reference; after the bill it would point to a different unit or to nothing. This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.",
+   "bill_point": "Čl. I bod 13",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a odst. 1 141/1961 Sb.",
+   "quote": "§ 283 odst. 3, 4 trestního zákoníku",
+   "law_quote": "(1) Je-li dán důvod vazby uvedený v § 67 písm. a) nebo c), může orgán rozhodující o vazbě ponechat obviněného na svobodě nebo ho propustit na svobodu též tehdy, jestliže přijme složenou peněžitou záruku, jejíž výši určil. Je-li však obviněný stíhán pro trestný čin vraždy (§ 140 trestního zákoníku),…",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "level": "acts",
+   "cited_act": "sb/2009/40.md",
+   "cited_section": "§ 283",
+   "id": "f018de47441d",
+   "attributed_to_pending": true
+  },
+  {
+   "check": "references",
+   "kind": "staleReference",
+   "severity": "lead",
+   "explanation": "This provision cites odstavec 4 of § 283 (40/2009 Sb.), which the bill renumbered as 5 (Čl. I bod 13) without changing this reference; after the bill it would point to a different unit or to nothing. This may not be the bill's fault: other bills not yet law in our record change § 283 too (print 207, 216); the bill lists amending acts of 40/2009 Sb. that are not in our record (.../2026 Sb.). The bill may be drafted against the text they would make; check it against them.",
+   "bill_point": "Čl. I bod 13",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 odst. 2 písm. c) 40/2009 Sb.",
+   "quote": "§ 283 odst. 4",
+   "law_quote": "c) dvě třetiny uloženého nebo podle rozhodnutí prezidenta České republiky zmírněného trestu odnětí svobody, jde-li o pachatele odsouzeného za trestný čin vraždy (§ 140), zabití podle § 141 odst. 2, těžkého ublížení na zdraví podle § 145 odst. 3, mučení a jiného nelidského a krutého zacházení podle…",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "level": "acts",
+   "cited_act": "sb/2009/40.md",
+   "cited_section": "§ 283",
+   "id": "6a7865f5a918",
+   "attributed_to_pending": true
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/7 (pending: 1. čtení (last step 2025-12-17)) also changes § 88 (Čl. XI bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=265064",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/7",
+   "id": "602ced05b07e"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267623",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/111",
+   "id": "d2ddbfa477a9"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 88 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271152",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/207",
+   "id": "6b6ce5479a79"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/213 (pending: 3. čtení (last step 2026-12-04)) also changes § 88 (Čl. XI bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271314",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "other_print": "2025/213",
+   "id": "b6c2e2694fea"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 283 (Čl. I bod 10, Čl. I bod 11, Čl. I bod 9). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 12, Čl. I bod 13",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271152",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "other_print": "2025/207",
+   "id": "b9276bc3b01b"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/216 (pending: Garanční výbor (last step 2026-12-01)) also changes § 283 (Čl. I bod 2). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. I bod 12, Čl. I bod 13",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271414",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "other_print": "2025/216",
+   "id": "e04a4ba5b7d3"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/207 (pending: 2. čtení - obecná rozprava (last step 2026-10-15)) also changes § 73a (Čl. II bod 1). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. II bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a 141/1961 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=271152",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "other_print": "2025/207",
+   "id": "555570eeb570"
+  },
+  {
+   "check": "collisions",
+   "kind": "pendingBillSameUnit",
+   "severity": "lead",
+   "explanation": "Print 2025/111 (pending: 1. čtení (last step 2026-02-19)) also changes § 88a (Čl. II bod 3). Whichever passes second may be drafted against text the first has changed; check both against each other.",
+   "bill_point": "Čl. II bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88a 141/1961 Sb.",
+   "official_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267623",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 88a",
+   "other_print": "2025/111",
+   "id": "41c2c217f36c"
+  },
+  {
+   "check": "terms",
+   "kind": "termDefinedElsewhere",
+   "severity": "lead",
+   "explanation": "The bill uses 'motorové vozidlo'. The amended act does not define it; 361/2000 Sb. § 2 písm. g) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.",
+   "bill_point": "Čl. I bod 3",
+   "bill_quote": "Za § 103 se vkládá nový § 103a, který včetně nadpisu zní: „§ 103a Zabrání motorového vozidla (1) Soud může uložit zabrání motorového vozidla, které pachatel jako řidič užil ke spáchání úmyslného trestného činu nebo takového činu jinak trestného v souvislosti s provozem na pozemních komunikacích, pokud nelze vyslovit jeho propadnutí podle § 70 odst. 2 písm. a) nebo zabrání podle § 101 odst. 1 a mo…",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 103a 40/2009 Sb.",
+   "quote": "motorové vozidlo",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 103a",
+   "id": "3cadc7520c48"
+  },
+  {
+   "check": "terms",
+   "kind": "termDefinedElsewhere",
+   "severity": "lead",
+   "explanation": "The bill uses 'zastavit vozidlo'. The amended act does not define it; 361/2000 Sb. § 2 písm. p) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.",
+   "bill_point": "Čl. I bod 7",
+   "bill_quote": "Za § 273 se vkládá nový § 273a, který včetně nadpisu zní: „§ 273a Ohrožení v silničním provozu (1) Kdo řídí na pozemní komunikaci motorové vozidlo zvlášť bezohledným způsobem, zejména a) vytlačuje vozidlo jiného účastníka provozu na pozemních komunikacích z jeho jízdní dráhy, nebo b) prudkým nebo náhlým snížením rychlosti jízdy nebo zastavením anebo nedodržováním bezpečné vzdálenosti nutí jiného…",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 273a 40/2009 Sb.",
+   "quote": "zastavení vozidla",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 273a",
+   "id": "28e77765797e"
+  },
+  {
+   "check": "terms",
+   "kind": "termDefinedElsewhere",
+   "severity": "lead",
+   "explanation": "The bill uses 'účastník provozu na pozemních komunikacích'. The amended act does not define it; 361/2000 Sb. § 2 písm. a) (361/2000 Sb.) defines it. Check that the bill means the same thing, or define it.",
+   "bill_point": "Čl. I bod 7",
+   "bill_quote": "Za § 273 se vkládá nový § 273a, který včetně nadpisu zní: „§ 273a Ohrožení v silničním provozu (1) Kdo řídí na pozemní komunikaci motorové vozidlo zvlášť bezohledným způsobem, zejména a) vytlačuje vozidlo jiného účastníka provozu na pozemních komunikacích z jeho jízdní dráhy, nebo b) prudkým nebo náhlým snížením rychlosti jízdy nebo zastavením anebo nedodržováním bezpečné vzdálenosti nutí jiného…",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 273a 40/2009 Sb.",
+   "quote": "účastníka provozu na pozemních komunikacích",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 273a",
+   "id": "d27253a2a2f0"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 446 decisions we hold, citing more often than in its decisions in general čl. 40 Listiny (261 of them, 10.0 times as often), čl. 91 Ústavy (96 of them, 2.1 times as often), čl. 87 Ústavy (188 of them, 1.9 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "decisions": [
+    {
+     "date": "2026-11-24",
+     "docket": "IV.ÚS 968/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.968.26.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-968-26_1"
+    },
+    {
+     "date": "2026-10-27",
+     "docket": "I.ÚS 1884/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1884.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1884-26_1"
+    },
+    {
+     "date": "2026-10-21",
+     "docket": "II.ÚS 2666/26",
+     "ecli": "ECLI:CZ:US:2026:2.US.2666.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2666-26_1"
+    },
+    {
+     "date": "2026-10-14",
+     "docket": "I.ÚS 2524/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.2524.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2524-26_1"
+    },
+    {
+     "date": "2026-10-14",
+     "docket": "III.ÚS 2934/26",
+     "ecli": "ECLI:CZ:US:2026:3.US.2934.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2934-26_1"
+    }
+   ],
+   "id": "789b1a264643"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 836 decisions we hold, citing more often than in its decisions in general čl. 39 Listiny (93 of them, 6.7 times as often), čl. 40 Listiny (303 of them, 6.2 times as often), čl. 8 Listiny (123 of them, 5.6 times as often), čl. 82 Ústavy (100 of them, 3.0 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 12",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "decisions": [
+    {
+     "date": "2026-11-03",
+     "docket": "IV.ÚS 2389/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.2389.26.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2389-26_1"
+    },
+    {
+     "date": "2026-10-27",
+     "docket": "I.ÚS 1385/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1385.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1385-26_1"
+    },
+    {
+     "date": "2026-10-21",
+     "docket": "III.ÚS 2848/26",
+     "ecli": "ECLI:CZ:US:2026:3.US.2848.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2848-26_1"
+    },
+    {
+     "date": "2026-10-21",
+     "docket": "IV.ÚS 2319/26",
+     "ecli": "ECLI:CZ:US:2026:4.US.2319.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2319-26_1"
+    },
+    {
+     "date": "2026-10-14",
+     "docket": "IV.ÚS 2764/26",
+     "ecli": "ECLI:CZ:US:2026:4.US.2764.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2764-26_1"
+    }
+   ],
+   "id": "0a41f48427d4"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 33 decisions we hold, citing more often than in its decisions in general čl. 39 Listiny (6 of them, 11.0 times as often), čl. 1 Dodatkového protokolu (9 of them, 7.8 times as often), čl. 11 Listiny (20 of them, 5.4 times as often), čl. 2 Listiny (6 of them, 3.8 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 102 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 102",
+   "decisions": [
+    {
+     "date": "2026-10-07",
+     "docket": "I.ÚS 2173/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.2173.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2173-26_1"
+    },
+    {
+     "date": "2026-02-20",
+     "docket": "IV.ÚS 1218/25 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.1218.25.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1218-25_1"
+    },
+    {
+     "date": "2025-11-26",
+     "docket": "II.ÚS 2968/25 #1",
+     "ecli": "ECLI:CZ:US:2025:2.US.2968.25.1P",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2968-25_1"
+    },
+    {
+     "date": "2025-04-16",
+     "docket": "IV.ÚS 709/24 #1",
+     "ecli": "ECLI:CZ:US:2025:4.US.709.24.1F",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-709-24_1"
+    },
+    {
+     "date": "2025-01-08",
+     "docket": "IV.ÚS 3149/23 #2",
+     "ecli": "ECLI:CZ:US:2025:4.US.3149.23.2B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3149-23_2"
+    }
+   ],
+   "id": "5b5300015f25"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 3 decisions we hold. Check the change against their reasoning; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 4",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 135 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 135",
+   "decisions": [
+    {
+     "date": "2018-03-06",
+     "docket": "II.ÚS 1611/17 #1",
+     "ecli": "ECLI:CZ:US:2018:3.US.1611.17.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-1611-17_1"
+    },
+    {
+     "date": "2018-02-27",
+     "docket": "IV.ÚS 2484/17 #1",
+     "ecli": "ECLI:CZ:US:2018:4.US.2484.17.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=4-2484-17_1"
+    },
+    {
+     "date": "2016-02-09",
+     "docket": "II.ÚS 3926/14 #1",
+     "ecli": "ECLI:CZ:US:2016:3.US.3926.14.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-3926-14_1"
+    }
+   ],
+   "id": "453a42e89392"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 4 decisions we hold, citing more often than in its decisions in general čl. 87 Ústavy (3 of them, 3.4 times as often), čl. 36 Listiny (4 of them, 2.3 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 253 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 253",
+   "decisions": [
+    {
+     "date": "2022-12-19",
+     "docket": "II.ÚS 3151/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.3151.22.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-3151-22_1"
+    },
+    {
+     "date": "2022-12-19",
+     "docket": "III.ÚS 3151/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.3151.22.1F",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3151-22_1"
+    },
+    {
+     "date": "2021-11-09",
+     "docket": "II.ÚS 2363/21 #1",
+     "ecli": "ECLI:CZ:US:2021:2.US.2363.21.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=2-2363-21_1"
+    },
+    {
+     "date": "2017-04-25",
+     "docket": "II.ÚS 1591/16 #2",
+     "ecli": "ECLI:CZ:US:2017:2.US.1591.16.2",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=2-1591-16_2"
+    }
+   ],
+   "id": "77eb51658e58"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 195 decisions we hold, citing more often than in its decisions in general čl. 39 Listiny (22 of them, 6.8 times as often), čl. 40 Listiny (76 of them, 6.7 times as often), čl. 91 Ústavy (48 of them, 2.4 times as often), čl. 87 Ústavy (85 of them, 1.9 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 274 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 274",
+   "decisions": [
+    {
+     "date": "2026-11-04",
+     "docket": "IV.ÚS 2930/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.2930.26.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2930-26_1"
+    },
+    {
+     "date": "2026-08-05",
+     "docket": "II.ÚS 3202/25",
+     "ecli": "ECLI:CZ:US:2026:2.US.3202.25.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3202-25_1"
+    },
+    {
+     "date": "2026-07-29",
+     "docket": "IV.ÚS 1634/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.1634.26.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1634-26_1"
+    },
+    {
+     "date": "2026-07-22",
+     "docket": "IV.ÚS 1621/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.1621.26.1D",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1621-26_1"
+    },
+    {
+     "date": "2026-06-03",
+     "docket": "III.ÚS 453/26 #1",
+     "ecli": "ECLI:CZ:US:2026:3.US.453.26.1H",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-453-26_1"
+    }
+   ],
+   "id": "fd2779a3f852"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 21 decisions we hold, citing more often than in its decisions in general čl. 96 Ústavy (3 of them, 5.4 times as often), čl. 40 Listiny (5 of them, 4.1 times as often), čl. 37 Listiny (4 of them, 2.5 times as often), čl. 87 Ústavy (11 of them, 2.3 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. I bod 6",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 273 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 273",
+   "decisions": [
+    {
+     "date": "2024-08-21",
+     "docket": "I.ÚS 1991/24 #1",
+     "ecli": "ECLI:CZ:US:2024:1.US.1991.24.1L",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1991-24_1"
+    },
+    {
+     "date": "2024-02-21",
+     "docket": "IV.ÚS 3102/23 #1",
+     "ecli": "ECLI:CZ:US:2024:4.US.3102.23.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3102-23_1"
+    },
+    {
+     "date": "2023-10-11",
+     "docket": "II.ÚS 1799/23 #1",
+     "ecli": "ECLI:CZ:US:2023:2.US.1799.23.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=2-1799-23_1"
+    },
+    {
+     "date": "2022-10-18",
+     "docket": "III.ÚS 2399/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.2399.22.1D",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2399-22_1"
+    },
+    {
+     "date": "2022-10-18",
+     "docket": "II.ÚS 2399/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.2399.22.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-2399-22_1"
+    }
+   ],
+   "id": "15e28d2b67eb"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 184 decisions we hold, citing more often than in its decisions in general čl. 5 Úmluvy (49 of them, 28.3 times as often), čl. 8 Listiny (55 of them, 11.3 times as often), čl. 40 Listiny (47 of them, 4.4 times as often), čl. 1 Ústavy (21 of them, 2.3 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. II bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "decisions": [
+    {
+     "date": "2026-10-13",
+     "docket": "I.ÚS 1983/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1983.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1983-26_1"
+    },
+    {
+     "date": "2026-09-23",
+     "docket": "I.ÚS 1542/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1542.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1542-26_1"
+    },
+    {
+     "date": "2026-08-12",
+     "docket": "I.ÚS 1214/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1214.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1214-26_1"
+    },
+    {
+     "date": "2026-07-20",
+     "docket": "I.ÚS 1514/26 #1",
+     "ecli": "ECLI:CZ:US:2026:1.US.1514.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1514-26_1"
+    },
+    {
+     "date": "2026-07-01",
+     "docket": "III.ÚS 1480/26 #1",
+     "ecli": "ECLI:CZ:US:2026:3.US.1480.26.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1480-26_1"
+    }
+   ],
+   "id": "0574c3dc22eb"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 50 decisions we hold, citing more often than in its decisions in general čl. 13 Listiny (23 of them, 281.0 times as often), čl. 7 Listiny (5 of them, 18.8 times as often), čl. 8 Úmluvy (10 of them, 11.3 times as often), čl. 10 Listiny (7 of them, 7.6 times as often). Check the change against those articles; a clash is a lead until a court decides.",
+   "bill_point": "Čl. II bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 88a",
+   "decisions": [
+    {
+     "date": "2026-10-29",
+     "docket": "III.ÚS 1757/26",
+     "ecli": "ECLI:CZ:US:2026:3.US.1757.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1757-26_1"
+    },
+    {
+     "date": "2026-07-08",
+     "docket": "II.ÚS 1694/26 #1",
+     "ecli": "ECLI:CZ:US:2026:2.US.1694.26.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1694-26_1"
+    },
+    {
+     "date": "2025-12-18",
+     "docket": "III.ÚS 2794/25 #1",
+     "ecli": "ECLI:CZ:US:2025:3.US.2794.25.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2794-25_1"
+    },
+    {
+     "date": "2025-08-19",
+     "docket": "I.ÚS 404/25 #1",
+     "ecli": "ECLI:CZ:US:2025:1.US.404.25.1W",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-404-25_1"
+    },
+    {
+     "date": "2024-11-06",
+     "docket": "III.ÚS 1966/24 #1",
+     "ecli": "ECLI:CZ:US:2024:3.US.1966.24.1P",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1966-24_1"
+    }
+   ],
+   "id": "2209d5a7c1ca"
+  },
+  {
+   "check": "higher law",
+   "kind": "constitutionalReview",
+   "severity": "lead",
+   "explanation": "The constitutional court has decided on this provision in 1 decision we hold. Check the change against their reasoning; a clash is a lead until a court decides.",
+   "bill_point": "Čl. II bod 3",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 362 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 362",
+   "decisions": [
+    {
+     "date": "2004-01-14",
+     "docket": "IV.ÚS 255/03",
+     "ecli": "ECLI:CZ:US:2004:4.US.255.03",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-255-03"
+    }
+   ],
+   "id": "776ec8638902"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "21 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-10-11. The bill changes it (Čl. I bod 1).",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2017-10-11",
+     "docket": "7 Td 43/2017",
+     "ecli": "ECLI:CZ:NS:2017:7.TD.43.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/2281F9680CB717E8C12581F30036925D?openDocument",
+     "cited_as": "§ 88 odst. 1, 4 tr. zákoníku"
+    },
+    {
+     "date": "2017-07-19",
+     "docket": "5 Tdo 1549/2015",
+     "ecli": "ECLI:CZ:NS:2017:5.TDO.1549.2015.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/9DB234BA015BBC0EC125821600369A6A?openDocument",
+     "cited_as": "§ 88 odst. 3 tr. zákoníku"
+    },
+    {
+     "date": "2016-11-30",
+     "docket": "11 Tdo 1101/2016",
+     "ecli": "ECLI:CZ:NS:2016:11.TDO.1101.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/3A08908D77736FDAC12580C700418BCB?openDocument",
+     "cited_as": "§ 88 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2016-10-12",
+     "docket": "11 Tcu 40/2016",
+     "ecli": "ECLI:CZ:NS:2016:11.TCU.40.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/7BCE2BFDF0EABFB8C12580A700407695?openDocument",
+     "cited_as": "§ 88 odst. 1 písm. a) tr. zákoníku"
+    },
+    {
+     "date": "2016-08-31",
+     "docket": "7 Tdo 1119/2016",
+     "ecli": "ECLI:CZ:NS:2016:7.TDO.1119.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/F71AFC5A409EEC48C125806400412A90?openDocument",
+     "cited_as": "§ 88 odst. 1, 4 tr. zákoníku"
+    }
+   ],
+   "count": 21,
+   "id": "f4a0ad726c48"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "446 decisions of the constitutional court (J2) we hold cite this provision, newest 2026-11-24. The bill changes it (Čl. I bod 1).",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2026-11-24",
+     "docket": "IV.ÚS 968/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.968.26.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-968-26_1",
+     "cited_as": "§ 88 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2026-10-27",
+     "docket": "I.ÚS 1884/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1884.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1884-26_1",
+     "cited_as": "§ 88 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2026-10-21",
+     "docket": "II.ÚS 2666/26",
+     "ecli": "ECLI:CZ:US:2026:2.US.2666.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2666-26_1",
+     "cited_as": "§ 88 trestního zákoníku"
+    },
+    {
+     "date": "2026-10-14",
+     "docket": "I.ÚS 2524/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.2524.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2524-26_1",
+     "cited_as": "§ 88 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2026-10-14",
+     "docket": "III.ÚS 2934/26",
+     "ecli": "ECLI:CZ:US:2026:3.US.2934.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2934-26_1",
+     "cited_as": "§ 88 trestního zákoníku"
+    }
+   ],
+   "count": 446,
+   "id": "9bde9152451a"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "11 decisions of the highest specialist court (J3) we hold cite this provision, newest 2026-02-06. The bill changes it (Čl. I bod 1).",
+   "bill_point": "Čl. I bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 88",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2026-02-06",
+     "docket": "5 As 135/2025 - 33",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:5.As.135.2025.33",
+     "cited_as": "§ 88 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2025-05-22",
+     "docket": "3 Azs 132/2024 - 30",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2025:3.Azs.132.2024.30",
+     "cited_as": "§ 88 trestního zákoníku"
+    },
+    {
+     "date": "2020-05-29",
+     "docket": "2 Azs 29/2019 - 33",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2020:2.Azs.29.2019.33",
+     "cited_as": "§ 88 trestního zákoníku"
+    },
+    {
+     "date": "2020-02-14",
+     "docket": "5 Azs 383/2019 - 40",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2020:5.Azs.383.2019.40",
+     "cited_as": "§ 88 trestního zákoníku"
+    },
+    {
+     "date": "2017-07-13",
+     "docket": "5 As 217/2015 - 39",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 88 zákona č. 40/2009 Sb."
+    }
+   ],
+   "count": 11,
+   "id": "520117e82a1e"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "866 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2026-03-19. The bill changes it (Čl. I bod 12).",
+   "bill_point": "Čl. I bod 12",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2026-03-19",
+     "docket": "6 Tdo 63/2026",
+     "ecli": "ECLI:CZ:NS:2026:6.TDO.63.2026.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25807/",
+     "cited_as": "§ 283 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2025-04-29",
+     "docket": "11 Tdo 305/2025",
+     "ecli": "ECLI:CZ:NS:2025:11.TDO.305.2025.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25744/",
+     "cited_as": "§ 283 odst. 1, odst. 2 písm. a), odst. 3 písm. c), odst. 4 písm. b) tr. zákoníku"
+    },
+    {
+     "date": "2025-03-27",
+     "docket": "11 Tdo 204/2025",
+     "ecli": "ECLI:CZ:NS:2025:11.TDO.204.2025.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25503/",
+     "cited_as": "§ 283 odst. 1, odst. 3 písm. c) tr. zákoníku"
+    },
+    {
+     "date": "2025-02-04",
+     "docket": "6 Tdo 65/2025",
+     "ecli": "ECLI:CZ:NS:2025:6.TDO.65.2025.3",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25750/",
+     "cited_as": "§ 283 odst. 1, odst. 2 písm. b) tr. zákoníku"
+    },
+    {
+     "date": "2024-11-28",
+     "docket": "11 Tdo 835/2024",
+     "ecli": "ECLI:CZ:NS:2024:11.TDO.835.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25185/",
+     "cited_as": "§ 283 odst. 1, odst. 2 písm. a) tr. zákoníku"
+    }
+   ],
+   "count": 866,
+   "id": "809c47f806df"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "836 decisions of the constitutional court (J2) we hold cite this provision, newest 2026-11-03. The bill changes it (Čl. I bod 12).",
+   "bill_point": "Čl. I bod 12",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2026-11-03",
+     "docket": "IV.ÚS 2389/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.2389.26.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2389-26_1",
+     "cited_as": "§ 283 odst. 1, odst. 2 písm. a), odst. 3 písm. c), odst. 4 písm. b) trestního zákoníku"
+    },
+    {
+     "date": "2026-10-27",
+     "docket": "I.ÚS 1385/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1385.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1385-26_1",
+     "cited_as": "§ 283 odst. 1, odst. 4 písm. a) trestního zákoníku"
+    },
+    {
+     "date": "2026-10-21",
+     "docket": "III.ÚS 2848/26",
+     "ecli": "ECLI:CZ:US:2026:3.US.2848.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2848-26_1",
+     "cited_as": "§ 283 odst. 1, odst. 2 písm. a), odst. 3 písm. b) a c) trestního zákoníku"
+    },
+    {
+     "date": "2026-10-21",
+     "docket": "IV.ÚS 2319/26",
+     "ecli": "ECLI:CZ:US:2026:4.US.2319.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2319-26_1",
+     "cited_as": "§ 283 odst. 1, odst. 3 písm. c), odst. 4 písm. b) a c) trestního zákoníku"
+    },
+    {
+     "date": "2026-10-14",
+     "docket": "IV.ÚS 2764/26",
+     "ecli": "ECLI:CZ:US:2026:4.US.2764.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2764-26_1",
+     "cited_as": "§ 20 odst. 1, § 283 odst. 1, odst. 3 písm. c) trestního zákoníku"
+    }
+   ],
+   "count": 836,
+   "id": "74511c39afa2"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "62 decisions of the highest specialist court (J3) we hold cite this provision, newest 2026-09-11. The bill changes it (Čl. I bod 12).",
+   "bill_point": "Čl. I bod 12",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 283 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 283",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2026-09-11",
+     "docket": "8 Azs 78/2026-83",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:8.Azs.78.2026.83",
+     "cited_as": "§ 283 odst. 1, odst. 3 písm. c) trestního zákoníku"
+    },
+    {
+     "date": "2026-07-22",
+     "docket": "3 Azs 38/2026 - 32",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:3.Azs.38.2026.32",
+     "cited_as": "§ 283 trestního zákoníku"
+    },
+    {
+     "date": "2026-04-15",
+     "docket": "9 Azs 9/2026 - 92",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:9.Azs.9.2026.92",
+     "cited_as": "§ 283 odst. 1, odst. 2 písm. c) trestního zákoníku"
+    },
+    {
+     "date": "2026-04-09",
+     "docket": "5 Azs 21/2026 - 37",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:5.Azs.21.2026.37",
+     "cited_as": "§ 283 odst. 1, 2 písm. a) a odst. 3 písm. c) zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2026-01-08",
+     "docket": "6 Azs 162/2025 - 21",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:6.Azs.162.2025.21",
+     "cited_as": "§ 283 odst. 1, odst. 3 písm. c) zákona č. 40/2009 Sb."
+    }
+   ],
+   "count": 62,
+   "id": "5c937d52f1f7"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "9 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2024-07-31. The bill changes it (Čl. I bod 2).",
+   "bill_point": "Čl. I bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 102 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 102",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2024-07-31",
+     "docket": "5 Tdo 454/2024",
+     "ecli": "ECLI:CZ:NS:2024:5.TDO.454.2024.2",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/23547/",
+     "cited_as": "§ 102 tr. zákoníku"
+    },
+    {
+     "date": "2019-12-12",
+     "docket": "5 Tdo 1069/2019",
+     "ecli": "ECLI:CZ:NS:2019:5.TDO.1069.2019.2",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/19672/",
+     "cited_as": "§ 102 tr. zákoníku"
+    },
+    {
+     "date": "2017-05-24",
+     "docket": "5 Tdo 394/2017",
+     "ecli": "ECLI:CZ:NS:2017:5.TDO.394.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/6BFEAECEBED9782EC125818A00310E4B?openDocument",
+     "cited_as": "§ 102 tr. zákoníku"
+    },
+    {
+     "date": "2016-07-28",
+     "docket": "11 Tdo 403/2016",
+     "ecli": "ECLI:CZ:NS:2016:11.TDO.403.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/58481823E5C75DDFC125804B00261A9B?openDocument",
+     "cited_as": "§ 102 tr. zákoníku"
+    },
+    {
+     "date": "2016-06-29",
+     "docket": "5 Tdo 1557/2015",
+     "ecli": "ECLI:CZ:NS:2016:5.TDO.1557.2015.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/AE688664C4E64729C125803300286B75?openDocument",
+     "cited_as": "§ 102 tr. zákoníku"
+    }
+   ],
+   "count": 9,
+   "id": "90c7ade2aece"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "33 decisions of the constitutional court (J2) we hold cite this provision, newest 2026-10-07. The bill changes it (Čl. I bod 2).",
+   "bill_point": "Čl. I bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 102 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 102",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2026-10-07",
+     "docket": "I.ÚS 2173/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.2173.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2173-26_1",
+     "cited_as": "§ 102 trestního zákoníku"
+    },
+    {
+     "date": "2026-02-20",
+     "docket": "IV.ÚS 1218/25 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.1218.25.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1218-25_1",
+     "cited_as": "§ 102 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2025-11-26",
+     "docket": "II.ÚS 2968/25 #1",
+     "ecli": "ECLI:CZ:US:2025:2.US.2968.25.1P",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2968-25_1",
+     "cited_as": "§ 102 a § 101 odst. 2 písm. e) tr. zákoníku"
+    },
+    {
+     "date": "2025-04-16",
+     "docket": "IV.ÚS 709/24 #1",
+     "ecli": "ECLI:CZ:US:2025:4.US.709.24.1F",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-709-24_1",
+     "cited_as": "§ 102 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2025-01-08",
+     "docket": "IV.ÚS 3149/23 #2",
+     "ecli": "ECLI:CZ:US:2025:4.US.3149.23.2B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3149-23_2",
+     "cited_as": "§ 102 trestního zákoníku"
+    }
+   ],
+   "count": 33,
+   "id": "703021066574"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "16 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2024-08-27. The bill changes it (Čl. I bod 4).",
+   "bill_point": "Čl. I bod 4",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 135 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 135",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2024-08-27",
+     "docket": "6 Tdo 685/2024",
+     "ecli": "ECLI:CZ:NS:2024:6.TDO.685.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/23536/",
+     "cited_as": "§ 135 tr. zákoníku"
+    },
+    {
+     "date": "2019-12-12",
+     "docket": "5 Tdo 1069/2019",
+     "ecli": "ECLI:CZ:NS:2019:5.TDO.1069.2019.2",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/19672/",
+     "cited_as": "§ 135 odst. 2 tr. zákoníku"
+    },
+    {
+     "date": "2017-08-23",
+     "docket": "5 Tdo 1541/2016",
+     "ecli": "ECLI:CZ:NS:2017:5.TDO.1541.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/052974F07CB717D7C12581CD004CDD97?openDocument",
+     "cited_as": "§ 135 tr. zákoníku"
+    },
+    {
+     "date": "2017-04-12",
+     "docket": "4 Tdo 376/2017",
+     "ecli": "ECLI:CZ:NS:2017:4.TDO.376.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/76CAA388D745944CC125816E002618DB?openDocument",
+     "cited_as": "§ 135 tr. zákoníku"
+    },
+    {
+     "date": "2016-09-08",
+     "docket": "4 Tdo 1034/2016",
+     "ecli": "ECLI:CZ:NS:2016:4.TDO.1034.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/BFED5488C5834979C1258077001FBAE3?openDocument",
+     "cited_as": "§ 135 tr. zákoníku"
+    }
+   ],
+   "count": 16,
+   "id": "7d95f18bec5b"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "3 decisions of the constitutional court (J2) we hold cite this provision, newest 2018-03-06. The bill changes it (Čl. I bod 4).",
+   "bill_point": "Čl. I bod 4",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 135 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 135",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2018-03-06",
+     "docket": "II.ÚS 1611/17 #1",
+     "ecli": "ECLI:CZ:US:2018:3.US.1611.17.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-1611-17_1",
+     "cited_as": "§ 135 trestního zákoníku"
+    },
+    {
+     "date": "2018-02-27",
+     "docket": "IV.ÚS 2484/17 #1",
+     "ecli": "ECLI:CZ:US:2018:4.US.2484.17.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=4-2484-17_1",
+     "cited_as": "§ 135 trestního zákoníku"
+    },
+    {
+     "date": "2016-02-09",
+     "docket": "II.ÚS 3926/14 #1",
+     "ecli": "ECLI:CZ:US:2016:3.US.3926.14.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-3926-14_1",
+     "cited_as": "§ 135 trestního zákoníku"
+    }
+   ],
+   "count": 3,
+   "id": "5d7f0a364374"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "6 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2017-08-09. The bill changes it (Čl. I bod 5).",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 253 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 253",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2017-08-09",
+     "docket": "8 Tcu 16/2017",
+     "ecli": "ECLI:CZ:NS:2017:8.TCU.16.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/CF12C1B180DC6C64C12581C300310DD4?openDocument",
+     "cited_as": "§ 223, 249, 253, 255, § 22, § 23, § 52, § 53 trestního zákoníku"
+    },
+    {
+     "date": "2016-08-31",
+     "docket": "6 Tz 9/2016",
+     "ecli": "ECLI:CZ:NS:2016:6.TZ.9.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/376FDBB364B00179C125807A00360B5A?openDocument",
+     "cited_as": "§ 253 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2016-07-20",
+     "docket": "3 Tdo 771/2016",
+     "ecli": "ECLI:CZ:NS:2016:3.TDO.771.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/57244CA1D1FB882AC12580480025F83A?openDocument",
+     "cited_as": "§ 253 odst. 2 tr. zákoníku"
+    },
+    {
+     "date": "2014-09-03",
+     "docket": "7 Tdo 805/2014",
+     "ecli": "ECLI:CZ:NS:2014:7.TDO.805.2014.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/C82BC2BC45D2DF9FC1257D5B001EA5F9?openDocument",
+     "cited_as": "§ 253 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2014-08-26",
+     "docket": "29 Cdo 902/2012",
+     "ecli": "ECLI:CZ:NS:2014:29.CDO.902.2012.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/5342715EB15E016EC1257D55004ADC61?openDocument",
+     "cited_as": "§ 253 zákona č. 40/2009 Sb."
+    }
+   ],
+   "count": 6,
+   "id": "67ac2db96db0"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "4 decisions of the constitutional court (J2) we hold cite this provision, newest 2022-12-19. The bill changes it (Čl. I bod 5).",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 253 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 253",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2022-12-19",
+     "docket": "II.ÚS 3151/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.3151.22.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-3151-22_1",
+     "cited_as": "§ 253 trestního zákoníku"
+    },
+    {
+     "date": "2022-12-19",
+     "docket": "III.ÚS 3151/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.3151.22.1F",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3151-22_1",
+     "cited_as": "§ 253 trestního zákoníku"
+    },
+    {
+     "date": "2021-11-09",
+     "docket": "II.ÚS 2363/21 #1",
+     "ecli": "ECLI:CZ:US:2021:2.US.2363.21.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=2-2363-21_1",
+     "cited_as": "§ 253 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2017-04-25",
+     "docket": "II.ÚS 1591/16 #2",
+     "ecli": "ECLI:CZ:US:2017:2.US.1591.16.2",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=2-1591-16_2",
+     "cited_as": "§ 253 odst. 1 tr. zákoníku"
+    }
+   ],
+   "count": 4,
+   "id": "06a061dee666"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "364 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2025-05-28. The bill changes it (Čl. I bod 5).",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 274 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 274",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2025-05-28",
+     "docket": "3 Tz 17/2025",
+     "ecli": "ECLI:CZ:NS:2025:3.TZ.17.2025.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25170/",
+     "cited_as": "§ 274 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2024-07-30",
+     "docket": "6 Tdo 576/2024",
+     "ecli": "ECLI:CZ:NS:2024:6.TDO.576.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25298/",
+     "cited_as": "§ 274 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2024-04-25",
+     "docket": "5 Tdo 315/2024",
+     "ecli": "ECLI:CZ:NS:2024:5.TDO.315.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/23137/",
+     "cited_as": "§ 274 odst. 1, 2 písm. a) zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2022-11-23",
+     "docket": "8 Tdo 1033/2022",
+     "ecli": "ECLI:CZ:NS:2022:8.TDO.1033.2022.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/21834/",
+     "cited_as": "§ 274 odst. 1 a § 337 odst. 1 písm. a) tr. zákoníku"
+    },
+    {
+     "date": "2022-08-17",
+     "docket": "8 Tdo 722/2022",
+     "ecli": "ECLI:CZ:NS:2022:8.TDO.722.2022.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/21836/",
+     "cited_as": "§ 274 odst. 1 tr. zákoníku"
+    }
+   ],
+   "count": 364,
+   "id": "31c77bff33eb"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "195 decisions of the constitutional court (J2) we hold cite this provision, newest 2026-11-04. The bill changes it (Čl. I bod 5).",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 274 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 274",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2026-11-04",
+     "docket": "IV.ÚS 2930/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.2930.26.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2930-26_1",
+     "cited_as": "§ 274 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2026-08-05",
+     "docket": "II.ÚS 3202/25",
+     "ecli": "ECLI:CZ:US:2026:2.US.3202.25.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-3202-25_1",
+     "cited_as": "§ 274 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2026-07-29",
+     "docket": "IV.ÚS 1634/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.1634.26.1B",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1634-26_1",
+     "cited_as": "§ 274 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2026-07-22",
+     "docket": "IV.ÚS 1621/26 #1",
+     "ecli": "ECLI:CZ:US:2026:4.US.1621.26.1D",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1621-26_1",
+     "cited_as": "§ 274 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2026-06-03",
+     "docket": "III.ÚS 453/26 #1",
+     "ecli": "ECLI:CZ:US:2026:3.US.453.26.1H",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-453-26_1",
+     "cited_as": "§ 274 odst. 1 trestního zákoníku"
+    }
+   ],
+   "count": 195,
+   "id": "c0bca901a142"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "46 decisions of the highest specialist court (J3) we hold cite this provision, newest 2026-09-17. The bill changes it (Čl. I bod 5).",
+   "bill_point": "Čl. I bod 5",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 274 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 274",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2026-09-17",
+     "docket": "21 Azs 10/2026 - 28",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:21.Azs.10.2026.28",
+     "cited_as": "§ 274 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2026-09-15",
+     "docket": "2 Azs 119/2026 - 30",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:2.Azs.119.2026.30",
+     "cited_as": "§ 274 odst. 1 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2026-08-26",
+     "docket": "3 Azs 90/2026 - 51",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:3.Azs.90.2026.51",
+     "cited_as": "§ 274 odst. 1 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2026-08-12",
+     "docket": "2 Azs 102/2026 - 41",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:2.Azs.102.2026.41",
+     "cited_as": "§ 274 odst. 1 a odst. 2 písm. a) zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2026-07-16",
+     "docket": "2 Azs 83/2026 - 36",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2026:2.Azs.83.2026.36",
+     "cited_as": "§ 274 odst. 1 zákona č. 40/2009 Sb."
+    }
+   ],
+   "count": 46,
+   "id": "46074bfbe7e6"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "39 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2024-09-18. The bill changes it (Čl. I bod 6).",
+   "bill_point": "Čl. I bod 6",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 273 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 273",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2024-09-18",
+     "docket": "4 Tdo 621/2024",
+     "ecli": "ECLI:CZ:NS:2024:4.TDO.621.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/23545/",
+     "cited_as": "§ 273 odst. 3 písm. a) tr. zákoníku"
+    },
+    {
+     "date": "2024-02-28",
+     "docket": "8 Tdo 598/2024",
+     "ecli": "ECLI:CZ:NS:2024:8.TDO.598.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/23534/",
+     "cited_as": "§ 273 odst. 2 tr. zákoníku"
+    },
+    {
+     "date": "2022-10-19",
+     "docket": "5 Tdo 835/2022",
+     "ecli": "ECLI:CZ:NS:2022:5.TDO.835.2022.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/21676/",
+     "cited_as": "§ 273 odst. 1 tr. zákoníku"
+    },
+    {
+     "date": "2020-12-09",
+     "docket": "5 Tdo 1231/2020",
+     "ecli": "ECLI:CZ:NS:2020:5.TDO.1231.2020.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/14870/",
+     "cited_as": "§ 140 a § 143, § 145 a § 147 nebo § 272 a § 273 tr. zákoníku"
+    },
+    {
+     "date": "2018-06-20",
+     "docket": "5 Tdo 677/2018",
+     "ecli": "ECLI:CZ:NS:2018:5.TDO.677.2018.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/7635/",
+     "cited_as": "§ 273 tr. zákoníku"
+    }
+   ],
+   "count": 39,
+   "id": "95e8c022c44b"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "21 decisions of the constitutional court (J2) we hold cite this provision, newest 2024-08-21. The bill changes it (Čl. I bod 6).",
+   "bill_point": "Čl. I bod 6",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 273 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 273",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2024-08-21",
+     "docket": "I.ÚS 1991/24 #1",
+     "ecli": "ECLI:CZ:US:2024:1.US.1991.24.1L",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1991-24_1",
+     "cited_as": "§ 273 odst. 1, odst. 2 písm. c) zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2024-02-21",
+     "docket": "IV.ÚS 3102/23 #1",
+     "ecli": "ECLI:CZ:US:2024:4.US.3102.23.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3102-23_1",
+     "cited_as": "§ 273 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2023-10-11",
+     "docket": "II.ÚS 1799/23 #1",
+     "ecli": "ECLI:CZ:US:2023:2.US.1799.23.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=2-1799-23_1",
+     "cited_as": "§ 273 odst. 1, odst. 2 písm. b) zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2022-10-18",
+     "docket": "III.ÚS 2399/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.2399.22.1D",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2399-22_1",
+     "cited_as": "§ 273 odst. 1 a 2 písm. b) trestního zákoníku"
+    },
+    {
+     "date": "2022-10-18",
+     "docket": "II.ÚS 2399/22 #1",
+     "ecli": "ECLI:CZ:US:2022:3.US.2399.22.1",
+     "official_url": "https://nalus.usoud.cz:443/Search/GetText.aspx?sz=3-2399-22_1",
+     "cited_as": "§ 273 odst. 1 a 2 písm. b) trestního zákoníku"
+    }
+   ],
+   "count": 21,
+   "id": "74349f0879b1"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "5 decisions of the highest specialist court (J3) we hold cite this provision, newest 2025-10-08. The bill changes it (Čl. I bod 6).",
+   "bill_point": "Čl. I bod 6",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 273 40/2009 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2009/40",
+   "act_path": "sb/2009/40.md",
+   "section": "§ 273",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2025-10-08",
+     "docket": "12 Ksz 9/2024 - 178",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2025:12.Ksz.9.2024.178",
+     "cited_as": "§ 273 odst. 1 trestního zákoníku"
+    },
+    {
+     "date": "2025-04-10",
+     "docket": "5 As 263/2024 - 24",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2025:5.As.263.2024.24",
+     "cited_as": "§ 273 odst. 1, 2 písm. b), c) a odst. 4 zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2019-04-11",
+     "docket": "3 Ads 285/2017 - 48",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2019:3.Ads.285.2017.48",
+     "cited_as": "§ 273 odst. 1, odst. 2 písm. b), odst. 3 písm. b) zákona č. 40/2009 Sb."
+    },
+    {
+     "date": "2018-04-09",
+     "docket": "8 Ads 98/2016 - 37",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 273 odst. 1 a 2 písm. b) trestního zákoníku"
+    },
+    {
+     "date": "2015-11-19",
+     "docket": "Konf 20/2015 - 10",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2015:Konf.20.2015.10",
+     "cited_as": "§ 273 odst. 1, 2 písm. b), odst. 3 písm. b) zákona č. 40/2009 Sb."
+    }
+   ],
+   "count": 5,
+   "id": "85c75d3437ee"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "59 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2022-03-24. The bill changes it (Čl. II bod 1).",
+   "bill_point": "Čl. II bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2022-03-24",
+     "docket": "4 Tdo 73/2022",
+     "ecli": "ECLI:CZ:NS:2022:4.TDO.73.2022.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/21387/",
+     "cited_as": "§ 73 odst. 1 nebo § 73a tr. ř."
+    },
+    {
+     "date": "2017-10-26",
+     "docket": "11 Tvo 20/2017",
+     "ecli": "ECLI:CZ:NS:2017:11.TVO.20.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/67B9F769F49D54C7C125820F00368759?openDocument",
+     "cited_as": "§ 73a odst. 2 písm. b) tr. ř."
+    },
+    {
+     "date": "2017-08-31",
+     "docket": "11 Tvo 17/2017",
+     "ecli": "ECLI:CZ:NS:2017:11.TVO.17.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/3934EAEC1F1D7274C12581CD004CDD7F?openDocument",
+     "cited_as": "§ 73 a § 73a tr. ř."
+    },
+    {
+     "date": "2017-05-31",
+     "docket": "11 Tvo 11/2017",
+     "ecli": "ECLI:CZ:NS:2017:11.TVO.11.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/7EA9B26BC10BB68AC1258176003C29EC?openDocument",
+     "cited_as": "§ 73a odst. 2 písm. b) tr. ř."
+    },
+    {
+     "date": "2017-01-11",
+     "docket": "11 Tvo 39/2016",
+     "ecli": "ECLI:CZ:NS:2017:11.TVO.39.2016.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/281C5E1033ACD4B8C12580E2004CA7BE?openDocument",
+     "cited_as": "§ 73a odst. 2 písm. b) tr. ř."
+    }
+   ],
+   "count": 59,
+   "id": "cf908c7a0548"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "184 decisions of the constitutional court (J2) we hold cite this provision, newest 2026-10-13. The bill changes it (Čl. II bod 1).",
+   "bill_point": "Čl. II bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2026-10-13",
+     "docket": "I.ÚS 1983/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1983.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1983-26_1",
+     "cited_as": "§ 73a odst. 5 trestního řádu"
+    },
+    {
+     "date": "2026-09-23",
+     "docket": "I.ÚS 1542/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1542.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1542-26_1",
+     "cited_as": "§ 73a odst. 1 trestního řádu"
+    },
+    {
+     "date": "2026-08-12",
+     "docket": "I.ÚS 1214/26",
+     "ecli": "ECLI:CZ:US:2026:1.US.1214.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1214-26_1",
+     "cited_as": "§ 73a odst. 1, odst. 2 písm. a), odst. 3 trestního řádu"
+    },
+    {
+     "date": "2026-07-20",
+     "docket": "I.ÚS 1514/26 #1",
+     "ecli": "ECLI:CZ:US:2026:1.US.1514.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1514-26_1",
+     "cited_as": "§ 73a trestního řádu"
+    },
+    {
+     "date": "2026-07-01",
+     "docket": "III.ÚS 1480/26 #1",
+     "ecli": "ECLI:CZ:US:2026:3.US.1480.26.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1480-26_1",
+     "cited_as": "§ 73 a 73a trestního řádu"
+    }
+   ],
+   "count": 184,
+   "id": "eb63c5b8b6ee"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "1 decision of the highest specialist court (J3) we hold cites this provision, newest 2018-05-23. The bill changes it (Čl. II bod 1).",
+   "bill_point": "Čl. II bod 1",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 73a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 73a",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2018-05-23",
+     "docket": "13 Kss 1/2018 - 66",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 73a odst. 2 trestního řádu"
+    }
+   ],
+   "count": 1,
+   "id": "946a20de052f"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "65 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2025-09-18. The bill changes it (Čl. II bod 2).",
+   "bill_point": "Čl. II bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 88a",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2025-09-18",
+     "docket": "4 Tdo 666/2025",
+     "ecli": "ECLI:CZ:NS:2025:4.TDO.666.2025.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/25587/",
+     "cited_as": "§ 88a tr. ř."
+    },
+    {
+     "date": "2024-11-27",
+     "docket": "4 Tdo 970/2024",
+     "ecli": "ECLI:CZ:NS:2024:4.TDO.970.2024.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/24644/",
+     "cited_as": "§ 88 a § 88a tr. ř."
+    },
+    {
+     "date": "2020-09-23",
+     "docket": "8 Tdo 974/2020",
+     "ecli": "ECLI:CZ:NS:2020:8.TDO.974.2020.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/21076/",
+     "cited_as": "§ 88a tr. ř."
+    },
+    {
+     "date": "2019-05-07",
+     "docket": "4 Tdo 1591/2018",
+     "ecli": "ECLI:CZ:NS:2019:4.TDO.1591.2018.1",
+     "official_url": "https://sbirka.nsoud.cz/sbirka/5742/",
+     "cited_as": "§ 88a odst. 1 tr. ř."
+    },
+    {
+     "date": "2018-03-08",
+     "docket": "4 Pzo 5/2017",
+     "ecli": "ECLI:CZ:NS:2018:4.PZO.5.2017.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/E384A76521243D27C12582980026417C?openDocument",
+     "cited_as": "§ 88a odst. 1 tr. ř."
+    }
+   ],
+   "count": 65,
+   "id": "60370529f477"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "50 decisions of the constitutional court (J2) we hold cite this provision, newest 2026-10-29. The bill changes it (Čl. II bod 2).",
+   "bill_point": "Čl. II bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 88a",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2026-10-29",
+     "docket": "III.ÚS 1757/26",
+     "ecli": "ECLI:CZ:US:2026:3.US.1757.26.1",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1757-26_1",
+     "cited_as": "§ 88a trestního řádu"
+    },
+    {
+     "date": "2026-07-08",
+     "docket": "II.ÚS 1694/26 #1",
+     "ecli": "ECLI:CZ:US:2026:2.US.1694.26.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1694-26_1",
+     "cited_as": "§ 88a trestního řádu"
+    },
+    {
+     "date": "2025-12-18",
+     "docket": "III.ÚS 2794/25 #1",
+     "ecli": "ECLI:CZ:US:2025:3.US.2794.25.1K",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2794-25_1",
+     "cited_as": "§ 83, 83a, 88 a 88a trestního řádu"
+    },
+    {
+     "date": "2025-08-19",
+     "docket": "I.ÚS 404/25 #1",
+     "ecli": "ECLI:CZ:US:2025:1.US.404.25.1W",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-404-25_1",
+     "cited_as": "§ 88a trestního řádu"
+    },
+    {
+     "date": "2024-11-06",
+     "docket": "III.ÚS 1966/24 #1",
+     "ecli": "ECLI:CZ:US:2024:3.US.1966.24.1P",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1966-24_1",
+     "cited_as": "§ 88a trestního řádu"
+    }
+   ],
+   "count": 50,
+   "id": "adc0dd10983f"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "12 decisions of the highest specialist court (J3) we hold cite this provision, newest 2019-12-18. The bill changes it (Čl. II bod 2).",
+   "bill_point": "Čl. II bod 2",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 88a 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 88a",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2019-12-18",
+     "docket": "12 Ksz 6/2019 - 110",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2019:12.Ksz.6.2019.110",
+     "cited_as": "§ 88a odst. 1 trestního řádu"
+    },
+    {
+     "date": "2019-02-06",
+     "docket": "12 Ksz 8/2018 - 146",
+     "ecli": null,
+     "official_url": "https://vyhledavac.nssoud.cz/GetContent?ECLI=ECLI:CZ:NSS:2019:12.Ksz.8.2018.146",
+     "cited_as": "§ 88a odst. 1 tr. ř."
+    },
+    {
+     "date": "2018-05-30",
+     "docket": "16 Kss 1/2018 - 207",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 88a zákona č. 141/1961 Sb."
+    },
+    {
+     "date": "2017-09-26",
+     "docket": "12 Ksz 2/2017 - 42",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 88a trestního řádu"
+    },
+    {
+     "date": "2017-01-11",
+     "docket": "3 As 58/2016 - 45",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 88 a § 88a trestního řádu"
+    }
+   ],
+   "count": 12,
+   "id": "900396dfae31"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "1 decision of the constitutional court (J2) we hold cites this provision, newest 2004-01-14. The bill changes it (Čl. II bod 3).",
+   "bill_point": "Čl. II bod 3",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 362 141/1961 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1961/141",
+   "act_path": "sb/1961/141.md",
+   "section": "§ 362",
+   "court_level": "J2",
+   "decisions": [
+    {
+     "date": "2004-01-14",
+     "docket": "IV.ÚS 255/03",
+     "ecli": "ECLI:CZ:US:2004:4.US.255.03",
+     "official_url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-255-03",
+     "cited_as": "§ 315 až § 362 trestního řádu"
+    }
+   ],
+   "count": 1,
+   "id": "084bec1ec81c"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "2 decisions of the highest ordinary court (J1) we hold cite this provision, newest 2015-05-20. The bill changes it (Čl. III).",
+   "bill_point": "Čl. III",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 9 111/1994 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1994/111",
+   "act_path": "sb/1994/111.md",
+   "section": "§ 9",
+   "court_level": "J1",
+   "decisions": [
+    {
+     "date": "2015-05-20",
+     "docket": "4 Tdo 383/2015",
+     "ecli": "ECLI:CZ:NS:2015:4.TDO.383.2015.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/DF897FE0C8C18DF7C1257EE4001ACDA9?openDocument",
+     "cited_as": "§ 9 odst. 1, 2 písm. a) zákona č. 111/1994 Sb."
+    },
+    {
+     "date": "2011-06-29",
+     "docket": "6 Tdo 427/2011",
+     "ecli": "ECLI:CZ:NS:2011:6.TDO.427.2011.1",
+     "official_url": "https://rozhodnuti.nsoud.cz/judikatura/judikatura_ns.nsf/WebSearch/9E0B69B6A2541F39C1257A4E006AAF61?openDocument",
+     "cited_as": "§ 9 odst. 3 zákona č. 111/1994 Sb."
+    }
+   ],
+   "count": 2,
+   "id": "831630d4cb8e"
+  },
+  {
+   "check": "courts",
+   "kind": "courtCitations",
+   "severity": "note",
+   "explanation": "5 decisions of the highest specialist court (J3) we hold cite this provision, newest 2015-01-14. The bill changes it (Čl. III).",
+   "bill_point": "Čl. III",
+   "bill_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283392",
+   "provision": "§ 9 111/1994 Sb.",
+   "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1994/111",
+   "act_path": "sb/1994/111.md",
+   "section": "§ 9",
+   "court_level": "J3",
+   "decisions": [
+    {
+     "date": "2015-01-14",
+     "docket": "2 As 143/2014 - 44",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 9 odst. 3 písm. e) zákona č. 111/1994 Sb."
+    },
+    {
+     "date": "2014-09-29",
+     "docket": "1 As 113/2014 - 40",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 9 odst. 3 písm. e) zákona č. 111/1994 Sb."
+    },
+    {
+     "date": "2010-11-25",
+     "docket": "6 As 25/2010 - 66",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 9 odst. 2 písm. e) bod 4 zákona č. 111/1994 Sb."
+    },
+    {
+     "date": "2010-06-17",
+     "docket": "1 As 9/2008 - 156",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 9 odst. 1 zákona č. 111/1994 Sb."
+    },
+    {
+     "date": "2009-03-31",
+     "docket": "7 As 11/2009 - 66",
+     "ecli": null,
+     "official_url": "",
+     "cited_as": "§ 9 odst. 2 písm. b) zákona č. 111/1994 Sb."
+    }
+   ],
+   "count": 5,
+   "id": "cc873d068b0c"
+  }
+ ],
+ "not_checked": [
+  {
+   "what": "Čl. I: list of amending acts ('ve znění')",
+   "why": "needs the law repository's history; the clone is shallow"
+  },
+  {
+   "what": "Čl. II: list of amending acts ('ve znění')",
+   "why": "needs the law repository's history; the clone is shallow"
+  },
+  {
+   "what": "Čl. III: list of amending acts ('ve znění')",
+   "why": "needs the law repository's history; the clone is shallow"
+  },
+  {
+   "what": "detector module checks/modules/refs.py",
+   "why": "not loaded: its data file refs_keys.json.gz is held separately"
+  },
+  {
+   "what": "detector module checks/modules/cross.py",
+   "why": "not loaded: its data file cross_pt.json.gz is held separately"
+  },
+  {
+   "what": "J1 highest ordinary court: 118 decisions",
+   "why": "the repository holds their metadata only, not their texts, so their citations cannot be read"
+  },
+  {
+   "what": "J2 constitutional court: 383 decisions",
+   "why": "the repository holds their metadata only, not their texts, so their citations cannot be read"
+  },
+  {
+   "what": "J3 highest specialist court: 85567 decisions",
+   "why": "the repository holds their metadata only, not their texts, so their citations cannot be read"
+  },
+  {
+   "what": "texts on another date than the record's latest",
+   "why": "shallow clone: the record's latest text is used; fragments not yet in force are read from their '(účinnost od …)' marks"
+  }
+ ],
+ "notes": [
+  "Pending bills: 152 bills of term 2025 are not law in our record; 152 of them have a main text we hold and were read.",
+  "Consequential references: 65725 held files of the chosen levels read, 213 contain a citation of an amended act (39.7 s).",
+  "141/1961 Sb. transposes 35 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.",
+  "111/1994 Sb. transposes 24 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.",
+  "40/2009 Sb. transposes 55 EU acts in force (eu/transposition.csv, which links acts, not provisions); 0 share three or more distinctive words with the words the bill changes, so no EU lead is given for it.",
+  "Commencement: Čl. IV takes effect on 2028-01-01 (bill sent to members on 2026-11-26).",
+  "Courts: 397222 decision texts read (J1 203712, J2 128280, J3 65230).",
+  "The record ends on 2026-11-13; law published after that day is not seen."
+ ],
+ "timing": {
+  "slips": 0.36,
+  "amendments": 0.7,
+  "pending_bills": 8.23,
+  "references": 39.71,
+  "terms": 19.92,
+  "higher_law": 0.57,
+  "courts": 166.76,
+  "total": 236.29
+ }
+}

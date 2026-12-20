@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c032b89db5833f1bbfa397a1ae73",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2015/28",
+ "act_title": "DECRETO 28/2015",
+ "provision": "acts/decreto/2015/28#art:3",
+ "quoted_words": "II – 04 (cinco) Representantes do Conselho Municipal do Idoso:",
+ "reason": "'04 (cinco)': the words say 5, the figures 4",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/812e9267-71b8-43a8-ac94-b942d2b1aa21/resource/825d5fdf-e6fc-45b0-ac33-0c6eee6551ec/download/cigadados_publicacoes_2015_06_08.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008nx0bcf",
+ "proof_ids": []
+}

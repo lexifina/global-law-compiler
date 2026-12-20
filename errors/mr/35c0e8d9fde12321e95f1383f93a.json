@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "35c0e8d9fde12321e95f1383f93a",
+ "country": "mr",
+ "kind": "Punctuation",
+ "act": "arretes/2006/1059-relatif-aux-conditions-d-hygiene-et-aux-criteres",
+ "act_title": "Arrête n° 1059 du 17 novembre 2006 relatif aux conditions d'hygiène et aux critères de salubrité et de qualité applicables aux produits de la pêche",
+ "provision": "arretes/2006/1059-relatif-aux-conditions-d-hygiene-et-aux-criteres#art:25",
+ "quoted_words": "- la teneur moyenne de 9 échantillons ne doit pas dépasser 100 ppm ou 10mg/100g de chair);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://faolex.fao.org/docs/pdf/mau86908.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01kbjeke1",
+ "proof_ids": []
+}

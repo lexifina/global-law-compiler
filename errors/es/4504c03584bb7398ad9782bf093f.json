@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4504c03584bb7398ad9782bf093f",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16386",
+ "act_title": "Real Decreto 1643/2008, de 10 de octubre, por el que se establecen las bases reguladoras de las subvenciones estatales destinadas al sector equino.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16386#ar:7",
+ "quoted_words": "nitarias, nacionales o autonómicas o para las inversiones destinadas a la adaptación y mejora de las normas mínimas establecidas en el artículo 4 del Reglamento (CE) n.º 1857/2006 de la Comisión, de 15 de diciembre de 2006.\n\n2. El importe máximo de la ayuda concedida a una empresa determinada no deb",
+ "reason": "cites Reglamento (CE) n.º 1857/2006, which is repealed since 2014-06-30 (replaced by CELEX 32014R0702)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16386",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr940f5",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "f0477597fd7c362a18e049638a28",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/zlinsky/mesto-chropyne/2025/2",
+ "act_title": "o stanovení obecního systému odpadového hospodářství na území města Chropyně",
+ "provision": "local/zlinsky/mesto-chropyne/2025/2#art:3",
+ "quoted_words": "4) Do zvláštních sběrných nádob je zakázáno ukládat jiné složky komunálních odpadů, než pro které jsou určeny.",
+ "reason": "two subdivisions of one list are designated (4)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPBEKJ3AIBSVGBQ",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e4r5f3a",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_891e29a74f383582",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

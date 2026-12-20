@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c6a888cdd5865f219ec818b3c932",
+ "country": "us",
+ "kind": "Numbers and dates",
+ "act": "2018/2018-13441",
+ "act_title": "Regulated Navigation Area and Safety Zone, Harlem River and Hudson River, Manhattan, NY",
+ "provision": "2018/2018-13441#text",
+ "quoted_words": "This rule establishes a RNA and safety zone from noon on Monday, June 12, 2018, to 11:59 p.m. on Sunday, September 30, 2018.",
+ "reason": "'Monday, June 12, 2018': 2018-06-12 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:027x5gaf0",
+ "proof_ids": []
+}

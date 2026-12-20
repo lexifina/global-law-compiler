@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "928d182203ecd21b3ebfed755a8b",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/wphg",
+ "act_title": "Gesetz über den Wertpapierhandel",
+ "provision": "bund/gesetze/wphg#par:3",
+ "quoted_words": "e) das Unternehmen auf Anforderung der Bundesanstalt unverzüglich mitteilt, auf Grund welcher Tatsachen und Berechnungsverfahren gemäß der Delegierten Verordnung (EU) 2017/592 es die Ausnahme in Anspruch nimmt,",
+ "reason": "cites Verordnung (EU) 2017/592, which is repealed since 2021-11-08 (replaced by CELEX 32021R1833)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00ez7sp1e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08f735bb30acbe87ba47b24dca9a",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2021/arrete-2021-03-30-320329",
+ "act_title": "Arrêté du 30 mars 2021 portant approbation du cahier des clauses administratives générales des marchés publics de maîtrise d'œuvre",
+ "provision": "textes/arrete/2021/arrete-2021-03-30-320329#art:10",
+ "quoted_words": "La formule mise en œuvre est la suivante : Prix actualisé = prix initial x (indices à la date de début d'exécution des prestations - 3 mois) / indices de la date de fixation du prix dans l'offre).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5tae7f",
+ "proof_ids": []
+}

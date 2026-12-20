@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "de763e201d814403ae6067643ab3",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/weing_1994",
+ "act_title": "Weingesetz",
+ "provision": "bund/gesetze/weing_1994#par:8a",
+ "quoted_words": "1. bei der Schaffung regionaler Reserven nach der Verordnung (EG) Nr. 1493/1999 des Rates vom 17. Mai 1999 über die gemeinsame Marktorganisation für Wein (ABl. L 179 vom 14.7.1999, S. 1) bestimmt haben, dass ein Wiederbepflanzungsrecht bis zum Ende des achten auf das Jahr der Rodung folgenden Jahres",
+ "reason": "cites Verordnung (EG) Nr. 1493/1999, which is repealed since 2008-07-31 (replaced by CELEX 32008R0479)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f823haf",
+ "proof_ids": []
+}

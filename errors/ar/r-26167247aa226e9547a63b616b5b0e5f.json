@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:26167247aa226e9547a63b616b5b0e5f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2021/487-2021-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 487/2021 - ARTÍCULO 1º: AUTORIZAR LA EJECUCIÓN DE LA OBRA DENOMINADA “PROVISIÓN DE GAS NATURAL A INDUSTRIA VG S.A. – LOCALIDAD DE LOS MISTOLES – PROVINCIA DE CÓRDOBA – PROYECTO DC 05419/777 REV. 1” EN LOS TÉRMINOS DEL ARTÍCULO 16 DE LA LEY N° 24.076 SU REGLAMENTACIÓN Y DE LA RESOLUCIÓN ENARGAS N° I-910/09 PUDI",
+ "provision": "acts/resolucion/2021/487-2021-t9-r9#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=487&Ano=2021&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dbds55",
+ "proof_ids": []
+}

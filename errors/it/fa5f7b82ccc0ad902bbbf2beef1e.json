@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fa5f7b82ccc0ad902bbbf2beef1e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1052",
+ "act_title": "Norme sul trattamento economico e normativo per i lavoratori addetti alle imprese delle budella e della trippa.",
+ "provision": "normativa/dpr/1960/1052#ccnl-addetti-industrie-budella-e-trippa-parte:iii/art:32",
+ "quoted_words": "isposta in qualsiasi altro trattamento vigente al 1 luglio 1937 anche se in forma previdenziale, quando questa comprenda l'indennita' di licenziamento) portata da usi, consuetudini o contratti individuali piu' favorevoli, anche se derivanti da regolamenti o accordi stipulati precedentemente alla leg",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cdfb751",
+ "proof_ids": []
+}

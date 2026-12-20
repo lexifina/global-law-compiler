@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "402eadc4ce3d75d5bfe014d63bb0",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "acts/seadus/2004/129062014094",
+ "act_title": "Välisõhu kaitse seadus",
+ "provision": "acts/seadus/2004/129062014094#par:114",
+ "quoted_words": "Osoonikihti kahandavaid aineid sisaldavad või nendel ainetel põhinevad tooted, seadmed ja mahutid märgistatakse kemikaaliseaduses sätestatud korras ning arvestades Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 1005/2009 esitatud nõudeid.",
+ "reason": "cites määruses (EÜ) nr 1005/2009, which is repealed since 2025-03-02 (replaced by CELEX 32024R0590)",
+ "official_url": "https://www.riigiteataja.ee/akt/129062014094",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gr7s587",
+ "proof_ids": []
+}

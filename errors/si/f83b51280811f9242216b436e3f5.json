@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f83b51280811f9242216b436e3f5",
+ "country": "si",
+ "kind": "Outdated name",
+ "act": "zakon/1995/zako361",
+ "act_title": "Zakon o izumih iz delovnega razmerja (ZPILDR)",
+ "provision": "zakon/1995/zako361#art:35",
+ "quoted_words": "Z denarno kaznijo najmanj 50.000 tolarjev se za prekršek kaznuje oseba, ki je izvedela za izum in je svoje znanje o njem izkoristila in ga tudi objavila (tretji odstavek 7. člena).",
+ "reason": "states an amount in Slovenian tolar, which ceased on 2007-01-15, in text in force from 2007-02-20",
+ "official_url": "https://pisrs.si/pregledPredpisa?id=ZAKO361",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sl",
+ "provision_key": "p:021m0eg10",
+ "proof_ids": []
+}

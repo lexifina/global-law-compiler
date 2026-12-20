@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "37cb2336a4fde1fa69b54967aa52",
+ "country": "br",
+ "kind": "Contradictions",
+ "act": "br/federal/decretos-leis/1969/decreto-lei-768-de-1969",
+ "act_title": "Art. 8 §2(b) sets the administration charge \"no valor de 20% (dois por cento)\": the figure and the words give two different r",
+ "provision": "federal/decretos-leis/1969/decreto-lei-768-de-1969#art:8",
+ "quoted_words": "b) taxa de administração do contrato, no valor de 20% (dois por cento) sôbre as cotas de amortização e juros.",
+ "reason": "Art. 8 §2(b) sets the administration charge \"no valor de 20% (dois por cento)\": the figure and the words give two different rates for one charge on the same base. Nothing in the text shown reconciles them. The same wording appears on Planalto, so this is not an artefact of the copy we read. The cheque-law priority of words over figures is a special rule and does not cure this statute's own text.",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto.lei:1969-08-18;768",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:009xjqh81",
+ "proof_ids": [
+  "pf-cd8fe135f29d"
+ ]
+}

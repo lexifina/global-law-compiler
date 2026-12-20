@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "99aa44ace68f41d2f3de0bd16777",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/betrpr_mdurchfg",
+ "act_title": "Gesetz zur Durchführung der einheitlichen Betriebsprämie",
+ "provision": "bund/gesetze/betrpr_mdurchfg#par:1",
+ "quoted_words": "2. der Vorschriften über die einheitliche Betriebsprämie nach Titel III der Verordnung (EG) Nr. 73/2009 des Rates vom 19. Januar 2009 mit gemeinsamen Regeln für Direktzahlungen im Rahmen der gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und",
+ "reason": "cites Verordnung (EG) Nr. 73/2009, which is repealed since 2013-12-31 (replaced by CELEX 32013R1307)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f18dre0",
+ "proof_ids": []
+}

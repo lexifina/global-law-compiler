@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42fdc53d50b56205d46719314fa9",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/arrete/2020/arrete-2020-08-05-226163",
+ "act_title": "Arrêté du 5 août 2020 relatif aux matériaux et objets en caoutchouc destinés à entrer en contact avec des denrées alimentaires et aux sucettes pour nourrissons et enfants en bas-âge",
+ "provision": "textes/arrete/2020/arrete-2020-08-05-226163#art:8",
+ "quoted_words": "1° 0,01 mg du total des N-nitrosamines libérées par kilogramme de parties de tétines ou sucettes en élastomère ou en caoutchouc) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kc15896",
+ "proof_ids": []
+}

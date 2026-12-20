@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aafc4e111fba251f6d9cf13bf64aca98",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/C2022A00096",
+ "act_title": "Treasury Laws Amendment (Energy Price Relief Plan) Act 2022",
+ "provision": "acts/C2022A00096#sch:1~12",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2022A00096',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0034ktwf0",
+ "proof_ids": []
+}

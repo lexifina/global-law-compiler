@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "363d30224917cb921ff17100b79b",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2009/arrete-2009-07-02-850601",
+ "act_title": "Arrêté du 2 juillet 2009 fixant les mesures de police sanitaire relatives aux encéphalopathies spongiformes transmissibles caprines",
+ "provision": "textes/arrete/2009/arrete-2009-07-02-850601#art:12",
+ "quoted_words": "4. Euthanasie dans un délai d'un mois de tous les caprins de l'exploitation et destruction de leurs cadavres conformément au règlement (CE) n° 1774/2002 ;",
+ "reason": "cites règlement (CE) n° 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mw4p861",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bdf0ecce69e4e0da83bf028aa159",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-la-consommation",
+ "act_title": "Code de la consommation",
+ "provision": "codes/code-de-la-consommation#art:l232-2",
+ "quoted_words": "nsommateur ne peut être privé de la protection que lui assurent les dispositions prises par un Etat membre de l'Union européenne en application de la directive 1999/44/CE du Parlement européen et du Conseil du 25 mai 1999 sur certains aspects de la vente et des garanties des biens de consommation et",
+ "reason": "cites directive 1999/44/CE, which is repealed since 2021-12-31 (replaced by CELEX 32019L0771)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mzzemca",
+ "proof_ids": []
+}

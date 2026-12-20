@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "d8e5b5fb89d0cbacce238bf61cde",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/12/arrete-2024-11-29-690981",
+ "act_title": "Arrêté du 29 novembre 2024 autorisant au titre de l'année 2025 l'ouverture des concours externe et interne pour le recrutement de secrétaire d'administration et de contrôle du développement durable de classe supérieure - spécialité contrôle des transports terrestres",
+ "provision": "2024/12/arrete-2024-11-29-690981#text",
+ "quoted_words": "Le dossier de reconnaissance des acquis de l'expérience professionnelle (RAEP) établi en cas d'admissibilité au concours interne est à remettre pour le mercredi 5 juin 2025 à 23 h 59 (heure de Paris), terme de rigueur.",
+ "reason": "'mercredi 5 juin 2025': 2025-06-05 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00keknr80",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_ba3017da0307a949",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

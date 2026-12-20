@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "75007475794bafaa24ff40faacbf",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2008/BOE-A-2008-16090",
+ "act_title": "Real Decreto 1614/2008, de 3 de octubre, relativo a los requisitos zoosanitarios de los animales y de los productos de la acuicultura, así como a la prevención y el control de determinadas enfermedades de los animales acuáticos.",
+ "provision": "estatal/real-decreto/2008/BOE-A-2008-16090#art:32",
+ "quoted_words": "l y no presenten signos clínicos de la enfermedad se extraerán y se eliminarán bajo la supervisión de de dichas autoridades, aplicándose al efecto el Reglamento (CE) n.º 1774/2002, del Parlamento Europeo y del Consejo, de 3 de octubre de 2002, y el Real Decreto 1429/2003, de 21 de noviembre, de conf",
+ "reason": "cites Reglamento (CE) n.º 1774/2002, which is repealed since 2011-03-04 (replaced by CELEX 32009R1069)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-16090",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hr8wp76",
+ "proof_ids": []
+}

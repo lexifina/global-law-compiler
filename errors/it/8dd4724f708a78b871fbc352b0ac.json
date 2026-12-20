@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8dd4724f708a78b871fbc352b0ac",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/legge-regionale/2016/31",
+ "act_title": "Modifiche alla legge regionale 30 dicembre 2015, n. 29 (Prime disposizioni per la semplificazione e la crescita relative allo sviluppo economico, alla formazione e lavoro, al trasporto pubblico locale, alla materia ordinamentale, alla cultura, spettacolo, turismo, sanita', programmi regionali di intervento strategico (P.R.I.S.), edilizia, protezione della fauna omeoterma e prelievo venatorio (Collegato alla Legge di stabilita' 2016)).",
+ "provision": "acts/legge-regionale/2016/31#art:1",
+ "quoted_words": "n. 29 (Prime disposizioni per la semplificazione e la crescita",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2017/06/03/17R00023/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01bm26g95",
+ "proof_ids": []
+}

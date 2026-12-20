@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "49c388f751f01de18ccfdbbcd392",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dlgslgt/1945/340",
+ "act_title": "Nuovo statuto dell'Associazione nazionale fra le famiglie caduti dell'Aeronautica e fra i mutilati del volo. (045U0340)",
+ "provision": "normativa/dlgslgt/1945/340#statuto-associazione-nazionale-famiglie-caduti-aeronautica:ei/art:20",
+ "quoted_words": "da 200 a 400 soci: 5 membri (compresi il presidente e il vice presidente;",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01ch4xd68",
+ "proof_ids": []
+}

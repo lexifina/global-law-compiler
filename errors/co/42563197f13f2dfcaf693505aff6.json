@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "42563197f13f2dfcaf693505aff6",
+ "country": "co",
+ "kind": "Repeated word",
+ "act": "acts/resolución/2011/icbf-resolucion-2434-2011",
+ "act_title": "RESOLUCIÓN 2434 2011 Por la cual se modifican parcialmente los Lineamientos de Programación y Ejecución de Metas Sociales y Financieras - vigencia 2011 del Instituto Colombiano de Bienestar Familiar - Cecilia De la Fuente de Lleras",
+ "provision": "acts/resolución/2011/icbf-resolucion-2434-2011#text",
+ "quoted_words": "Número de niños y niñas que reingresan durante seis meses/ Número de de egresos en el mismo periodo",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.icbf.gov.co/normograma/resolucion-2434-de-2011",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00cyszt31",
+ "proof_ids": []
+}

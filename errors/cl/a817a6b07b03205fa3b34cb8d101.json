@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a817a6b07b03205fa3b34cb8d101",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "codigo-procedimiento-penal",
+ "act_title": "Código de Procedimiento Penal",
+ "provision": "codigo-procedimiento-penal#art:291",
+ "quoted_words": "decretada por un Intendente o Gobernador, el el inculpado será puesto a disposición del juez, con todos los antecedentes relativos a la detención, en el el menor plazo posible; el cual nunca podrá exceder de cuarenta y ocho horas.\nEl individuo detenido o preso por orden judicial, queda por el mismo",
+ "reason": "'el el': the word is printed twice",
+ "official_url": "https://www.bcn.cl/leychile/navegar?idNorma=22960",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "(no level)",
+ "language": "es",
+ "provision_key": "p:00bm8wh5c",
+ "proof_ids": []
+}

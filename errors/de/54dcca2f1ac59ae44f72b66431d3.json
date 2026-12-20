@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54dcca2f1ac59ae44f72b66431d3",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/direktzahldurchfg",
+ "act_title": "Gesetz zur Durchführung der Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik",
+ "provision": "bund/gesetze/direktzahldurchfg#par:20",
+ "quoted_words": "z 2 der Verordnung (EU) Nr. 1307/2013 verwendet. Die Verwendung nach Satz 1 hat Vorrang vor einer Verwendung nach Artikel 30 Absatz 7 Buchstabe e der Verordnung (EU) Nr. 1307/2013 und ist nachrangig zu allen anderen Verwendungen.\n(4)\nReicht bei Vorliegen der Voraussetzungen des Artikels 51 Absatz 2",
+ "reason": "cites Verordnung (EU) Nr. 1307/2013, which is repealed since 2022-12-31 (replaced by CELEX 32021R2115)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f0sste4",
+ "proof_ids": []
+}

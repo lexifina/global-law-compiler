@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "714bb75705af98040dfab82fe1ad",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "codigo/1974/codigo-civil",
+ "act_title": "CODIGO CIVIL PARA EL ESTADO DE BAJA CALIFORNIA",
+ "provision": "codigo/1974/codigo-civil#art:2803",
+ "quoted_words": "II.- En el caso de bienes que administren los tutores, por los herederos legítimos y por el curador de la persona persona menor de dieciocho años de edad o persona que no tenga la capacidad para comprender el significado del hecho;",
+ "reason": "'persona persona': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=uLebNPA84yWZXE+65Q+9uYHDQf0UhN4z+2pyWMEysFjBpZdmHI1vV7yC94h8IB5E",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01kj2g1d7",
+ "proof_ids": []
+}

@@ -1,0 +1,88 @@
+{
+ "case": "renumbered",
+ "what": "Article 2 becomes article 2a and is reworded in the same amendment. A confirmed lineage event carries the provision key to the new number.",
+ "generation": "g1",
+ "mint": [
+  [
+   "work",
+   "w"
+  ],
+  [
+   "expression",
+   "v1"
+  ],
+  [
+   "expression",
+   "v2"
+  ]
+ ],
+ "steps": [
+  {
+   "op": "build",
+   "generation": "g1",
+   "tree": "tree-g1",
+   "work": "w",
+   "version": "v1",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2",
+     "two",
+     "2"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ]
+  },
+  {
+   "op": "event",
+   "work": "w",
+   "from_version": "v1",
+   "version": "v2",
+   "relation": "renumbered",
+   "before": [
+    "art:2"
+   ],
+   "after": [
+    "art:2a"
+   ],
+   "on": "2021-07-01",
+   "basis": "reader_confirmed",
+   "evidence": {
+    "review": "fixture"
+   }
+  },
+  {
+   "op": "build",
+   "generation": "g2",
+   "tree": "tree-g2",
+   "work": "w",
+   "version": "v2",
+   "items": [
+    [
+     "art:1",
+     "one",
+     "1"
+    ],
+    [
+     "art:2a",
+     "two, reworded",
+     "2a"
+    ],
+    [
+     "art:3",
+     "three",
+     "3"
+    ]
+   ],
+   "from_version": "v1"
+  }
+ ]
+}

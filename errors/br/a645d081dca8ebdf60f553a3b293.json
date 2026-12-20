@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a645d081dca8ebdf60f553a3b293",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "decreto/1874/decreto-5570-de-1874",
+ "act_title": "Decreto nº 5.570, de 14/03/1874",
+ "provision": "decreto/1874/decreto-5570-de-1874#text",
+ "quoted_words": "ltura, Commercio e Obras Publicas, e de accôrdo, quanto ás cargas, com a disposição contida na clausula 15ª das que baixaram com o Decreto nº 4698 de 29 de Fevereiro de 1871.\n\nFica entendido que, sem que o referido plano e as tabellas de fretes tenham sido approvados, não poderão as indicadas linhas",
+ "reason": "'29 de Fevereiro de 1871': no such date",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009rjjqfd",
+ "proof_ids": [
+  "pf-03009a8d5955#cal_44b7a601a2a8d624",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

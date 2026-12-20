@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "2609629914553d0c15cf719c2e59",
+ "country": "mk",
+ "kind": "List numbering",
+ "act": "pravilnik/2025/sv266-72544",
+ "act_title": "Правилник за давање на ATM/ANS услугите",
+ "provision": "pravilnik/2025/sv266-72544#art:5",
+ "quoted_words": "(2) Агенцијата го објавува во AIP описот на вертикалниот референтен систем од став (1) на овој член, вклучувајќи ги и параметрите потребни за трансформација на висината помеѓу овој референтен систем и вертикалниот референтен систем EGM-96.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=72544",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "mk",
+ "provision_key": "p:01k3vaka7",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_f256d15a47832fce",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

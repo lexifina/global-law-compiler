@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "69875fc8747ec4491ed79964d91c",
+ "country": "nl",
+ "kind": "Contradictions",
+ "act": "nl/grondwet/1815",
+ "act_title": "With 151 lists of 150 votes, the kiesdeler under P5 is 22650/150 = 151, so P6 gives no seats. P7(1) then requires all 150 res",
+ "provision": "grondwet/1815#art:51",
+ "quoted_words": "1. De Staten-Generaal bestaan uit de Tweede Kamer en de Eerste Kamer.\n2. De Tweede Kamer bestaat uit honderdvijftig leden.\n3. De Eerste Kamer bestaat uit vijfenzeventig leden.\n4. Bij een verenigde vergadering worden de kamers als één beschouwd.",
+ "reason": "With 151 lists of 150 votes, the kiesdeler under P5 is 22650/150 = 151, so P6 gives no seats. P7(1) then requires all 150 restzetels to be awarded, but P7(2) excludes every list \"waarvan het stemcijfer lager is dan de kiesdeler\". No seat can lawfully be awarded, against Grondwet 51(2) \"honderdvijftig leden\", and no provision shown resolves this.",
+ "official_url": "https://wetten.overheid.nl/BWBR0001840",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01nqg6f53",
+ "proof_ids": [
+  "pf-b3779acbc66e"
+ ]
+}

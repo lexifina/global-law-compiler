@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3e05e7a32cc22dc6727b16671649",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "ustawa/2004/2507",
+ "act_title": "Ustawa z dnia 22 października 2004 r. o jednostkach doradztwa rolniczego",
+ "provision": "ustawa/2004/2507#art:4",
+ "quoted_words": "jskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich, w tym usługi w zakresie, o którym mowa w art. 24 ust. 1 rozporządzenia Rady (WE) nr 1698/2005 z dnia 20 września 2005 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz",
+ "reason": "cites rozporządzenia Rady (WE) nr 1698/2005, which is repealed since 2013-12-31 (replaced by CELEX 32013R1305)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2004/2507",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pl",
+ "provision_key": "p:01xkbara9",
+ "proof_ids": []
+}

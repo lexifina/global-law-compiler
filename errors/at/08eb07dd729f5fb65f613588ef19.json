@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "08eb07dd729f5fb65f613588ef19",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2010/aweg-2010",
+ "act_title": "",
+ "provision": "bundesgesetze/2010/aweg-2010#par:22",
+ "quoted_words": "§ 22. Zuständige Behörde gemäß Art. 1 Abs. 2 lit. c der Verordnung (EG) Nr. 953/2003 zur Vermeidung von Handelsumlenkungen bei bestimmten grundlegenden Arzneimitteln in die Europäische Union, ABl. Nr. L 135 vom 03.06.2003, S.5, ist das Bundesamt für Sicherheit im Gesundheitswesen.",
+ "reason": "cites Verordnung (EG) Nr. 953/2003, which is repealed since 2016-06-12 (replaced by CELEX 32016R0793)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gc3w5b",
+ "proof_ids": []
+}

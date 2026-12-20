@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "852f368b2698e1dd1f51f7e1cffe",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2014/BOE-A-2014-6085",
+ "act_title": "Real Decreto 379/2014, de 30 de mayo, por el que se regulan las condiciones de aplicación de la normativa comunitaria en materia de autorización de establecimientos, higiene y trazabilidad, en el sector de los brotes y de las semillas destinadas a la producción de brotes.",
+ "provision": "estatal/real-decreto/2014/BOE-A-2014-6085#art:9",
+ "quoted_words": "ión de brotes importadas a la Unión Europea deberán ir acompañadas de un certificado establecido de conformidad con lo dispuesto en el artículo 3 del Reglamento (UE) n.º 211/2013, de la Comisión, de 11 de marzo de 2013, relativo a los requisitos de certificación aplicables a las importaciones en la",
+ "reason": "cites Reglamento (UE) n.º 211/2013, which is repealed since 2019-12-13 (replaced by CELEX 32019R0628)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6085",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hsst48d",
+ "proof_ids": []
+}

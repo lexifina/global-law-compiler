@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2975766f284ee2588876e3afb88a",
+ "country": "pl",
+ "kind": "Dead references",
+ "act": "rozporzadzenie/2012/1096",
+ "act_title": "Rozporządzenie Ministra Zdrowia z dnia 25 września 2012 r. w sprawie określenia maksymalnych poziomów substancji zanieczyszczających, które mogą znajdować się w tłuszczach stosowanych do smażenia, oraz kryteriów dla metod analitycznych stosowanych do ich oznaczania",
+ "provision": "rozporzadzenie/2012/1096#par:1",
+ "quoted_words": "- 1) maksymalne poziomy substancji zanieczyszczających innych niż określone w rozporządzeniu Komisji (WE) nr 1881/2006 z dnia 19 grudnia 2006 r. ustalającym najwyższe dopuszczalne poziomy niektórych zanieczyszczeń w środkach spożywczych (Dz. Urz. UE L 364 z 20.12.2006, str. 5, z późn. zm.), które mo",
+ "reason": "cites rozporządzeniu Komisji (WE) nr 1881/2006, which is repealed since 2023-05-24 (replaced by CELEX 32023R0915)",
+ "official_url": "https://api.sejm.gov.pl/eli/acts/DU/2012/1096",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pl",
+ "provision_key": "p:01xkj2eda",
+ "proof_ids": []
+}

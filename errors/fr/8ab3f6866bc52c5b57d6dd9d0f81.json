@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ab3f6866bc52c5b57d6dd9d0f81",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d344-23",
+ "quoted_words": "'année civile considérée et également pour l'année qui suit de toutes les mesures de développement rural prises au titre du chapitre correspondant du règlement (CE) n° 1257/1999 du Conseil du 17 mai 1999. En outre, le plan d'investissements pourra être clôturé.\n\nV.-Le bénéficiaire est avisé des fait",
+ "reason": "cites règlement (CE) n° 1257/1999, which is repealed since 2009-12-31 (replaced by CELEX 32005R1698)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7a69d4",
+ "proof_ids": []
+}

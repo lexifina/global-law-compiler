@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2078ef50bdbb9fbbdec3bd07f610",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2018/arrete-2018-06-27-127341",
+ "act_title": "Arrêté du 27 juin 2018 relatif à la préparation et à la mise en œuvre d'un programme national d'éradication et de surveillance de la septicémie hémorragique virale et la nécrose hématopoïétique infectieuse",
+ "provision": "textes/arrete/2018/arrete-2018-06-27-127341#art:4",
+ "quoted_words": "pour ces analyses. Les méthodes d'échantillonnage et de diagnostic utilisées sont celles décrites au paragraphe II de la partie I de l'annexe I de la décision (UE) 2015/1554 du 11 septembre 2015 susvisée. Le laboratoire transmet les résultats sous forme informatisée dans le système d'information de",
+ "reason": "cites décision (UE) 2015/1554, which is repealed since 2021-04-20 (replaced by CELEX 32020R0689)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m4ts3a8",
+ "proof_ids": []
+}

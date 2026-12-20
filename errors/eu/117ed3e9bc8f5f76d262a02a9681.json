@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "117ed3e9bc8f5f76d262a02a9681",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "acts/32024D1467",
+ "act_title": "Commission Implementing Decision (EU) 2024/1467 of 27 May 2024 amending Implementing Decision (EU) 2019/785 on the harmonisation of radio spectrum for equipment using ultra-wideband technology in the Union (notified under document C(2024) 3377)",
+ "provision": "acts/32024D1467#art:1",
+ "quoted_words": "alues measured with a resolution of 15 degrees over a sphere around the UWB device (generic or vehicular use) or around the use case-related scenario (as indirect emissions for UWB devices determining materials;’;\n\n(2)\n\nArticle 3 is replaced by the following:\n\n‘Article 3\n\nWithin 6 months after this",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://publications.europa.eu/resource/cellar/bd6a824f-1ee6-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00hymar64",
+ "proof_ids": []
+}

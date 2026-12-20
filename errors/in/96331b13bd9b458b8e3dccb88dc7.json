@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "96331b13bd9b458b8e3dccb88dc7",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/jharkhand/gazette/2018/11/02",
+ "act_title": "",
+ "provision": "states/jharkhand/gazette/2018/11/02#jharkhand:1003",
+ "quoted_words": "Jharkhand Gazette (Extraordinary), Thursday, 2nd November, 2018",
+ "reason": "'Thursday, 2nd November, 2018': 2018-11-02 is not a Thursday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:016248sf4",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_fec4bfdb3ab6b03b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3037a183390e17ae7bbb629cecbf",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2012/arrete-2012-10-22-590827",
+ "act_title": "Arrêté du 22 octobre 2012 fixant les modalités de certification des entités mentionnées à l'article 27-2 du décret n° 2006-1279 du 19 octobre 2006 relatif à la sécurité des circulations ferroviaires et à l'interopérabilité du système ferroviaire",
+ "provision": "textes/arrete/2012/arrete-2012-10-22-590827#art:9",
+ "quoted_words": "CM peut externaliser tout ou partie des fonctions listées ci-dessus. Le cas échéant, l'ECM est garante du respect des principes posés à l'annexe I du règlement (UE) n° 445/2011 et en tout état de cause responsable de la bonne exécution de l'entretien du véhicule.\n\nLa certification des ECFM ou des at",
+ "reason": "cites règlement (UE) n° 445/2011, which is repealed since 2020-10-30 (replaced by CELEX 32019R0779)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kfhrt73",
+ "proof_ids": []
+}

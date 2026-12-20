@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4edf63f2fed83fcc0b574577575f366c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-073-2012-mps",
+ "act_title": "Acuerdo de Concejo N.° 073-2012/MPS",
+ "provision": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-073-2012-mps#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2387948/ACUERDO%20DE%20CONCEJO%20N%C2%B0%20073-2012/MPS.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pr10eb0",
+ "proof_ids": []
+}

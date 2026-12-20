@@ -1,0 +1,139 @@
+## 17. Expression (`expression`): one row per language version of a text at one date
+> Truth. Added after the adversarial review: one instrument or decision can be held in several languages and at several dates, and each is a tree of its own. The fields that used to sit on the instrument and the decision (title, kind of history, root key) are here, because they differ by language and date. Measured: the Swiss Federal Supreme Court rows are 99,098 German, 54,852 French and 9,063 Italian; EU consolidated files carry the date and the language in the file name.
+expression_id|opaque id|R|Row key, given once by a register of versions and never worked out from the other fields: two versions with the same language and date (a same-day correction, a second feed of the same text) stay two rows.|`x:7be2…`
+of|instrument or decision id|R|The text this is a version of.|`leg:eu/31958R0001`
+lang|language tag|R|Language (and script, where needed) of this version.|`fr` for the file `01958R0001(01)-20130701-fr-…xhtml`
+as_at|date|C|The date the text stands at, for a consolidated version; empty for the text as enacted.|`2013-07-01` in that file name
+revision|text|O|The publisher's own mark for this state of the text: a release name, a version number, a commit of the holding.|`cef0007f8c4a`, the commit of the Estonian holding
+variant|text|O|Tells apart two versions with the same language and date. Empty in the usual case.|no case read yet; the field is there so that such a pair is never merged
+history_kind|choice|R|`as_enacted`, `consolidated_by_publisher`, `official_republication`, `amending_text_only`, `unknown`.|`consolidated_by_publisher`
+authentic|choice|R|Standing of this language version: `authentic`, `official_translation`, `unofficial_translation`, `unknown`. Never guessed: `unknown` unless the publisher or the text says.|`authentic` for each of the EU language versions; `unofficial_translation` for an English courtesy text
+title_span|span|O|The title as printed in this language.|the bytes of "Tulumaksuseadus"
+
+## 18. Event (`event`): one row per dated fact about a text
+> Truth. Replaces the single dates that sat on the instrument and the decision: a text has several dates (made, signed, published, in force; heard, delivered, filed) and publishers print different ones. Each date keeps its evidence.
+subject|instrument, decision or expression id|R|What the date is about.|`leg:pl/dz-urz-podl/2009/2917`
+kind|choice|R|`enacted`, `signed`, `published`, `delivered`, `filed`, `heard`, `registered`, `other`.|`enacted` for "z dnia 29 września 2009 r."
+date|date|C|The day, in the calendar of the source, converted only by a stated rule. Empty only when `condition_raw` is filled.|`2009-09-29`
+precision|choice|R|`day`, `month`, `year`, `unknown`: how exact the printed date is. A month or a year is never padded out to a day.|`day` for "z dnia 29 września 2009 r."
+condition_raw|span|C|The words that make the date depend on something else (a later order, another act entering into force) when no day is printed. Required when `date` is empty.|the words of the `awaiting_appointed_day` example in table 6
+evidence|span or metadata field|R|The words or the publisher's field the date was read from.|the bytes of "z dnia 29 września 2009 r."
+basis|choice|R|`text`, `publisher_metadata`, `file_name`, `reader_confirmed`.|`text`
+
+## 19. Publication (`publication`): one row per appearance in an official journal
+> Truth. Journal references were mixed into the list of official identifiers; they are a structure of their own, and one journal file often holds many instruments.
+subject|instrument id|R|The instrument published.|the Zbójna resolution
+journal|text|R|The journal, by its registered short name in the source table.|`Dz. Urz. Woj. Podl.`
+year|integer|R|Journal year.|`2009`
+issue|text|O|Issue number as printed.|`237`
+position|text|O|Position or item number inside the issue.|`2917`
+page_from|integer|O|First page, where printed.|not printed in this journal
+page_to|integer|O|Last page, where printed.|not printed in this journal
+date|date|O|Date of the issue.|the issue date printed in the journal's header
+document|document id|O|The held file that carries the whole issue, where one file holds several instruments.|one file of 579,919 bytes holding positions 2901 onwards
+kind|choice|R|`original`, `corrigendum`, `republication`.|`original`
+
+## 20. Extent (`extent`): one row per territory a text or a part applies to
+> Truth. Taken out of the in-force table (table 6), where territory and time were mixed. Most systems never need a row: an instrument without rows applies in the whole jurisdiction of its source.
+subject|node or instrument|R|The part the extent is stated for.|`leg:gb/ukpga/2000/25#sec:6`
+territory|territory code|R|The territory, by the same codes as the source table.|`gb-sct`
+basis|choice|R|`stated` (the text says so), `follows_target` (an amending provision has the extent of what it amends), `publisher_metadata`.|`publisher_metadata`
+evidence|span or metadata field|O|The words or field relied on.|the publisher's extent field for that section
+
+## 21. Docket (`docket`): one row per case number of a decision
+> Truth. Replaces the list of case numbers on the decision. Joined cases, appeal suffixes and procedure marks are common: of 46 rows sampled from the EU Court of Justice, 21 carry a suffix (P, REC, RENV, REV).
+decision|decision id|R|The decision.|`jud:eu-cj/ecli-eu-c-2022-1045`
+number_raw|span|R|The number as printed.|the bytes of "C-313/21 P and C-314/21 P" give two rows
+number_norm|text|C|The number in the court's canonical form, where the court has a grammar.|`C-313/21`
+suffix_raw|text|O|Procedure mark printed with the number.|`P` (appeal)
+role|choice|R|`lead` or `joined`.|`lead` for C-313/21 P
+
+## 22. Decision relation (`decision_relation`): one row per stated link between two decisions
+> Truth for what the publisher or the text states; nothing is inferred from citations. Kept apart from citations (tables 7 and 16) because these links say what happened to a decision. A procedure letter or suffix in a case number states the kind of procedure, never the outcome; no outcome is read from it.
+from|decision id|R|The later or acting decision.|`jud:eu-gc/ecli-eu-t-2025-1029`
+to|decision id or docket text|R|The decision acted on; the docket text where we do not hold it.|the judgment in case T-239/23
+relation|choice|R|`rectifies`, `appeal_from`, `remitted_after`, `revises`, `interprets`, `sets_aside`, `affirms`, `joined_with`.|`rectifies` for "T-239/23 REC"; `remitted_after` for `ecli-eu-t-2026-534`, "T-126/21 RENV"
+evidence|span or metadata field|R|The words or field that state the link.|the suffix REC in the case number
+basis|choice|R|`docket_suffix`, `text`, `publisher_metadata`, `reader_confirmed`.|`docket_suffix`
+
+## 23. Anchor (`anchor`): one row per place a note is called from
+> Truth. A footnote or publisher's note is a node of kind `note`; this row ties it to the exact place in the host text that calls it, so the note can be shown, or left out, without touching the host's words. Rare in most holdings: in the German index 7 of 109,350 rows carry the `+++` mark.
+note|hash|R|The `note` node.|a publisher's note under a German section
+host|span|R|The place in the host text that calls the note (a mark, or a zero-length place).|the bytes of the mark
+mark_raw|text|O|The call mark as printed.|`+++`; `1)`; `*`
+
+## 24. Instrument relation (`instrument_relation`): one row per stated link between two instruments
+> Truth for what the text or the publisher states. Links between whole instruments that are not changes of text (those are effects, table 9).
+from|instrument id|R|The instrument that states the link.|a ministerial regulation
+to|instrument id or raw text|R|The instrument linked to; the raw words where we do not hold it.|the act it is made under
+relation|choice|R|`made_under`, `implements`, `ratifies`, `consolidates`, `corrects`.|`made_under` for a regulation citing its enabling section; `implements` for a national act transposing a directive
+evidence|span or metadata field|R|The words or field that state it.|"Na podstawie art. 18 ust. 2 pkt 15 ustawy…"
+basis|choice|R|`text`, `publisher_metadata`, `reader_confirmed`.|`text`
+
+## 25. Alias (`alias`): one row per name a text goes by
+> Truth. Short titles, abbreviations and popular names, with the period they were in use where the text says so. Citation grammars resolve names through this table.
+instrument|instrument id|R|The instrument named.|`leg:ee/seadused/tums`
+alias|text|R|The name.|`TuMS`
+lang|language tag|R|Language of the name.|`et`
+kind|choice|R|`short_title`, `abbreviation`, `popular_name`, `former_title`, `translated_title`.|`abbreviation`, from the publisher's "Tulumaksuseadus (TuMS)"
+from|date|O|First day the name applies, where stated.|empty
+to|date|O|Last day, where stated.|empty
+evidence|span or metadata field|O|Where the name was read.|the publisher's title line
+
+## 26. Outcome (`outcome`): one row per disposition in a decision
+> Truth for the words; the classification is optional and filled only by a per-court list. A decision with several orders has several rows.
+decision|decision id|R|The decision.|`jud:gb-ukpc/2026/46`
+node|hash|R|The node (usually inside `operative_part`) that holds the disposition.|the final paragraph of the judgment
+raw|span|R|The operative words.|the bytes of "the appeal should be dismissed"
+kind|choice|O|`allowed`, `dismissed`, `partly_allowed`, `remitted`, `inadmissible`, `struck_out`, `answered` (a reference for a ruling), `other`.|`dismissed`
+docket|docket row|O|In joined cases: the case the disposition concerns.|C-314/21 P
+
+## 27. Judge as published (`judge_as_published`): one row per name on the bench
+> Truth, and only what is printed. Names are not linked to a register of persons and not completed.
+decision|decision id|R|The decision.|`jud:gb-ukpc/2026/46`
+node|hash|R|The node that holds the line.|the header
+name_span|span|R|The name as printed.|the bytes of "Lord Doherty"
+role_raw|span|O|The role as printed.|"President"; "Rapporteur"; "ACJ"
+
+## 28. Binding (`binding`): one row per outside object attached to a place in the text
+> Truth. Faults, diagnostics, tax-tree nodes and formal statements live outside this layer and point into it. A binding records the address and the words it was made against, so that when the words change the object is flagged for review and never silently carried over.
+object|text|R|The outside object, by its own stable name.|a fault id; a formal statement's name
+object_kind|choice|R|`fault`, `diagnostic`, `tax_node`, `formal_statement`, `note`.|`fault`
+address|address|R|The place it is about.|`leg:gb/ukpga/2007/3#sec:19/sub:3`
+content_key|hash|R|The content key (table 3) of that place when the binding was made.|`c:91aa…`
+source_commit|text|O|The commit of the source repository at that time.|`cef0007f8c4a`
+
+## 29. Rendition (`rendition`): one row per form in which a version is held
+> Truth. Added by decision S1 (Decisions tab). One version of a text can be held in several forms (the publisher's structured file, a print file, a page image read by character recognition), and one form can be made of several files in order. A tree is always read from exactly one rendition, so two trees of the same version can be compared without confusing what each was read from.
+rendition_id|hash|R|Row key: hash of `expression`, `format` and the ordered `components`.|`n:51ab…`
+expression|expression id|R|The version this is a form of (table 17).|`x:7be2…`
+format|choice|R|`publisher_structured`, `web_page`, `print_text_layer`, `print_read_from_image`, `marked_text`, `plain_text`.|`marked_text` for the Estonian holding
+components|ordered list of text hashes|R|The extracted texts (table 2) that make up this form, in reading order: one entry for a single file, many where the holding keeps one file per provision.|the provision files of the Estonian Income Tax Act, in order
+recipe|text|R|Name and version of the extraction that produced the texts; table 2 holds the detail per text.|no names fixed yet
+
+## 30. Tree (`tree`): one row per tree built
+> Truth. Added by decisions S1 and E (Decisions tab). The tree key is worked out from what the tree was built from and by which rules, never from when: the same rendition read by the same rules gives the same key on any machine and any day, so a rebuild that changes nothing adds nothing. One version can have several trees (two renditions, two rule versions, or one built here and one taken over from the tax effort); which one is served is a rule in the views (section 6), never a stored mark.
+tree_id|hash|R|Row key: hash over a length-prefixed list of the instrument or decision key, the expression key, the rendition key and the digests in `build_spec`. No time stamp, run key or hash of the output enters it.|`t:9d40…`
+rendition|rendition id|R|What the tree was read from (table 29).|`n:51ab…`
+build_spec|record|R|Digests of the schema version, the adapter and the rule and label tables used.|schema 1, the adapter for marked text, the Estonian label table
+root_key|node key|R|The root node (table 3). One root per tree, with every node reachable from it.|the root of the French tree of `leg:eu/31958R0001`
+origin|choice|R|`built` (by our adapters) or `imported` (taken over as built by another effort; today the tax trees).|`imported` for a tree taken from the tax effort
+import_ref|record|C|Required when `origin` is `imported`: the upstream file, its hash, the upstream format and the upstream node count.|a file of the tax effort in its format `taxast/1`
+first_run|run id|R|The run that first produced this tree (table 12). A later run that arrives at the same tree adds no row.|`r:3c1f…`
+
+## 31. Acquisition (`acquisition`): one row per time and place a file was obtained
+> Truth. Added by decision S1 (Decisions tab): the bytes of a file and the way we came by them are two things. The same bytes can reach us from two places, at two times and under two sets of terms, so the origin fields that sat in table 1 are rows here. Whether something may be used is decided from the acquisition: every file a tree was built from must allow the use, and unknown rights count as closed.
+acquisition_id|hash|R|Row key: hash of `source_sha256`, `holding`, `path` and the commit, release or retrieval time.|`q:0c9e…`
+source_sha256|hash|R|The bytes obtained (table 1).|the hash of the file
+media_type|choice|R|What the bytes are: text, Markdown, HTML, XML, JSON, PDF, image, word-processor file.|`text/markdown`
+holding|text|R|The collection or repository that holds the file.|`estonia-law`
+path|text|R|Path inside the holding. A label only: identifiers are never built from it (one Estonian commit moved 11,783 files without changing a byte).|`seadused/tums/para-001.md`
+commit|hash|C|For repositories: the commit that holds these bytes.|`cef0007f8c4a…` (11 Dec 2026)
+release|text|C|For bulk releases: the release file, with its own hash and size.|`Freemium_jade_global_20261108-140000.tar.gz`, 1,321,670,142 bytes, `87ab671358a3…`
+retrieved_from|address|C|Where the bytes came from, as exactly as known (document address, not a site root).|`https://www.riigiteataja.ee/akt/121112026044`
+retrieved_at|time (UTC)|C|When they were fetched.|`2026-12-15T05:49:26Z` (crawl of the Podlaskie journal site, 29 requests)
+robots_state|choice|R|`allowed`, `bulk_release` (no crawl), `not_recorded`. A disallowed address is never fetched, so it never has a row.|`bulk_release` (French administrative courts)
+licence|text|R|Licence or legal basis for holding and re-publishing, as the publisher states it. Unknown rights count as closed: nothing built on the file may leave the server.|"non-commercial share-alike" (the research data set behind our Strasbourg court copy)
+terms_clause|text|O|The clause of the site terms that the licence rests on, quoted.|not recorded in any unit today
+authority|choice|R|`official` (publisher of record), `official_copy` (republished by another body), `third_party`.|`third_party` (Strasbourg court copy); `official` (Estonian State Gazette)
+licence_per_document|list of (document id, licence)|O|Only where one source file holds many documents under different terms (bulk releases, journal issues); otherwise the licence of the file holds for every document in it.|form only: not needed in any unit surveyed

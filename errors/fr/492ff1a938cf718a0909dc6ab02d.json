@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "492ff1a938cf718a0909dc6ab02d",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-de-l-environnement",
+ "act_title": "Code de l'environnement",
+ "provision": "codes/code-de-l-environnement#art:r162-1",
+ "quoted_words": "4° Les rejets dans les eaux soumis à autorisation préalable en application de la directive 2006/11/CE du Parlement européen et du Conseil du 15 février 2006 concernant la pollution causée par certaines substances dangereuses déversées dans le milieu aquatique de la Communauté et de la directive 80/6",
+ "reason": "cites directive 2006/11/CE, which is repealed since 2013-12-21",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n60wa60",
+ "proof_ids": []
+}

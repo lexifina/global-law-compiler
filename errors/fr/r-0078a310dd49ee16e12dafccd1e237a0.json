@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0078a310dd49ee16e12dafccd1e237a0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/13092_PLU_20250901",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Chamas",
+ "provision": "acts/reglement/2025/13092_PLU_20250901#chap:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_13092/5734aaf7f826656e70b0917a46fbc62a/13092_reglement_20250901.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fnt79",
+ "proof_ids": []
+}

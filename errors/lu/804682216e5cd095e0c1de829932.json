@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "804682216e5cd095e0c1de829932",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rmin/1990/1990-03-09-n1",
+ "act_title": "Règlement ministériel du 9 mars 1990 relatif à certaines modalités d'application des dispositions relatives au classement des carcasses de porcs applicable au Grand-Duché de Luxembourg.",
+ "provision": "acts/rmin/1990/1990-03-09-n1#art:1",
+ "quoted_words": "L'utilisation de l'appareil appelé «Hennessy Grading Probe (HGP)» et de la méthode d'estimation y afférente, dont les détails sont décrits à l'annexe, est reconnue comme seule méthode pour le classement des carcasses de porcs conformément au règlement (CEE) no 3220/84.",
+ "reason": "cites règlement (CEE) no 3220/84, which is repealed since 2008-12-31 (replaced by CELEX 32007R1234)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rmin/1990/03/09/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hzcxb3e",
+ "proof_ids": []
+}

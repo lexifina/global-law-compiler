@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f004df9b3e1a4fb2cb052cba2e9d",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "kommunen/051110000000/ortsrecht/satzung-ueber-die-reinigung-der-oeffentlichen-strassen-in-der-landeshauptstadt-duesseldorf",
+ "act_title": "Satzung über die Reinigung der öffentlichen Straßen in der Landeshauptstadt Düsseldorf",
+ "provision": "kommunen/051110000000/ortsrecht/satzung-ueber-die-reinigung-der-oeffentlichen-strassen-in-der-landeshauptstadt-duesseldorf#par:1",
+ "quoted_words": "traßen (niveaugleich hergestellte Straßen, die vornehmlich dem Fußgängerverkehr bestimmt sind) und verkehrsberuhigte Bereiche gemäß § 42 Abs. 4 a StVO).\n\nZur Fahrbahn gehören auch Radwege, Sicherheitsstreifen, Parkstreifen und Haltestellenbuchten; Gehwege sind selbständige Gehwege sowie alle Straßen",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00f0n8b04",
+ "proof_ids": []
+}

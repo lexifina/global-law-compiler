@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fe87ff557af36b54b048f768dc1b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "amvb/2008/499",
+ "act_title": "Kaderbesluit nationale EZK- en LNV-subsidies",
+ "provision": "amvb/2008/499#art:1",
+ "quoted_words": "schulden van de vennootschap kan worden aangesproken en op grond van haar nationale wetgeving onderworpen is aan garantievoorwaarden zoals bedoeld in Richtlijn 68/151/EEG van de Raad om de belangen van zowel deelgerechtigden als derden te beschermen;\n– kostendrager: een product of een in economisch",
+ "reason": "cites Richtlijn 68/151/EEG, which is repealed since 2009-10-20 (replaced by CELEX 32009L0101)",
+ "official_url": "https://wetten.overheid.nl/BWBR0024796",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nt3k033",
+ "proof_ids": []
+}

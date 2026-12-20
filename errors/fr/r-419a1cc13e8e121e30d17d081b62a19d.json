@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:419a1cc13e8e121e30d17d081b62a19d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/69122_PLU_20250602",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lucenay",
+ "provision": "acts/reglement/2025/69122_PLU_20250602#art:1au~16",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69122/1f9bfe85f21c6da7dbd6170389b5a516/69122_reglement_20250602.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz3379d",
+ "proof_ids": []
+}

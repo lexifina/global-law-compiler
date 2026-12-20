@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6c322e243a1e547dbc9b356e3af6e27c",
+ "country": "ch",
+ "kind": "Repeated word",
+ "act": "acts/planungsvorschriften/2006/rccz-vou-2006-5f503d",
+ "act_title": "Règlement communal des constructions et des zones Vouvry",
+ "provision": "acts/planungsvorschriften/2006/rccz-vou-2006-5f503d#art:137",
+ "quoted_words": "et Et",
+ "reason": "same token",
+ "official_url": "https://oereblex.vs.ch/api/geolinks/1130.json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00bb1d9a6",
+ "proof_ids": []
+}

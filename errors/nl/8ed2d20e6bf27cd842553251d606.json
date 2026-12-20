@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "8ed2d20e6bf27cd842553251d606",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2018/31257",
+ "act_title": "Warenwetregeling veterinaire controles derde landen 2018",
+ "provision": "ministeriele-regeling/2018/31257#art:1",
+ "quoted_words": "f. verordening (EG) 119/2009: Verordening (EG) nr. 119/2009 van de Commissie van 9 februari 2009 tot vaststelling van een lijst van derde landen of delen daarvan voor de invoer in of de doorvoer door de Gemeenschap van vlees van wilde leporidae, bepaalde niet-gedomesticeerde landzoogdieren en gekwee",
+ "reason": "cites Verordening (EG) nr. 119/2009, which is repealed since 2021-04-20 (replaced by CELEX 32020R0692)",
+ "official_url": "https://wetten.overheid.nl/BWBR0040985",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nwh6mfe",
+ "proof_ids": []
+}

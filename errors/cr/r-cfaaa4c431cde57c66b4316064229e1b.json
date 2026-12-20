@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:cfaaa4c431cde57c66b4316064229e1b",
+ "country": "cr",
+ "kind": "Numbers and dates",
+ "act": "municipal/san-rafael-de-heredia/2006/se-instruye-al-alcalde-para-que-cada-vez-que-un-administrado",
+ "act_title": "Acuerdo municipal (2006-10-02)",
+ "provision": "municipal/san-rafael-de-heredia/2006/se-instruye-al-alcalde-para-que-cada-vez-que-un-administrado#art:1",
+ "quoted_words": "jueves 7 de abril de 1997",
+ "reason": "weekday",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=58329&param2=64557&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00dcbb5fb",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_34718042d2aa1c11",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

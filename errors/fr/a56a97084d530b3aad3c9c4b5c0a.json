@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "a56a97084d530b3aad3c9c4b5c0a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2024/10/arrete-2024-10-21-395313",
+ "act_title": "Arrêté du 21 octobre 2024 autorisant au titre de l'année 2025 l'ouverture d'un concours externe pour le recrutement d'ingénieurs-élèves des ponts, des eaux et des forêts",
+ "provision": "2024/10/arrete-2024-10-21-395313#text",
+ "quoted_words": "Les épreuves orales d'admission se dérouleront à compter du lundi 19 mai 2024.",
+ "reason": "'lundi 19 mai 2024': 2024-05-19 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kb226c0",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_ca643944d5755850",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

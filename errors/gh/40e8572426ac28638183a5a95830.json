@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "40e8572426ac28638183a5a95830",
+ "country": "gh",
+ "kind": "Outdated name",
+ "act": "acts/1961/83-diseases-animals",
+ "act_title": "Diseases of Animals Act, 1961 (Act 83)",
+ "provision": "acts/1961/83-diseases-animals#sec:18",
+ "quoted_words": "(3) If any person contravenes the provisions of subsection (2) he shall be liable on conviction to a fine not exceeding ten pounds and in default of payment to imprisonment for a term not exceeding two months.",
+ "reason": "states an amount in Ghana pound, which ceased on 1965-07-19, in text in force from 1961-11-01",
+ "official_url": "https://repository.parliament.gh/handle/123456789/1804",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qtxbpd5",
+ "proof_ids": []
+}

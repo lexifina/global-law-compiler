@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:586afb1575bf072b3349381b7848",
+ "country": "cz",
+ "kind": "Gaps in coverage",
+ "act": "sb/2013/441",
+ "act_title": "Vyhláška k provedení zákona o oceňování majetku (oceňovací vyhláška)",
+ "provision": "sb/2013/441#ann:32",
+ "quoted_words": "| 141-149 | 0,945 | 0,914 | 0,884 | 0,870 | 0,870 | 0,877 | 0,885 | 0,872 | - |\n| 151-159 | 0,985 | 0,973 | 0,961 | 0,956 | 0,956 | 0,959 | 0,962 | 0,954 | - |",
+ "reason": "Do neighboring bands leave any feasible case unallocated? Is there another rule that covers it?",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2013/441",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dybm691",
+ "proof_ids": []
+}

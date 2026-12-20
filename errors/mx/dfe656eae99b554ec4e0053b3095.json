@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dfe656eae99b554ec4e0053b3095",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "ley/2020/ley-de-educacion",
+ "act_title": "LEY DE EDUCACION DEL ESTADO DE BAJA CALIFORNIA",
+ "provision": "ley/2020/ley-de-educacion#transitorios:2026-6-22",
+ "quoted_words": "PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del del (sic) Estado de Baja California.",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=/HNedHfTnA2nOeiqjv6hySVaEc5aGSUCHFzOSWpNIEg97tVefIquZc3ahjzPJs6H",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "es",
+ "provision_key": "p:01khmfxf0",
+ "proof_ids": []
+}

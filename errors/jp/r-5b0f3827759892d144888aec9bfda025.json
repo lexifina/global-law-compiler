@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5b0f3827759892d144888aec9bfda025",
+ "country": "jp",
+ "kind": "Punctuation",
+ "act": "acts/ordinance/1990/law-1990-c2607-133078-02678705",
+ "act_title": "檜原村職員互助会に関する条例",
+ "provision": "acts/ordinance/1990/law-1990-c2607-133078-02678705#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://jorei.slis.doshisha.ac.jp/api/reiki/select?q=id%3Ac2607-133078-02678705&all=true&wt=json",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "ja",
+ "provision_key": "p:01d3hmab3",
+ "proof_ids": []
+}

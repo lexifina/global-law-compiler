@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "x:e81de576210ff861034dafd13a84",
+ "country": "lt",
+ "kind": "Wrong references",
+ "act": "istatymai/civilini-procesa-reglamentuojanciu-europos-sajungos-ir-tarpt-x-1809",
+ "act_title": "Civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymas",
+ "provision": "istatymai/civilini-procesa-reglamentuojanciu-europos-sajungos-ir-tarpt-x-1809#priedas",
+ "quoted_words": "(EB) Nr. 1215/2012",
+ "reason": "1215/2012: 7/7 European mentions use EU, consistent with 2012 numbering. Held title: Regulation (EU) No 1215/2012 of the European Parliament and of the Counci. Is this really the same act and an incorrect label, not a different instrument?",
+ "official_url": "https://github.com/Yiin/lt-teises-aktai/blob/b349de6061506b3d9caa34c33073b9fa3096fc72/istatymai/TAR.68CC8934A031.md",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "lt",
+ "provision_key": "p:01hm9jp90",
+ "proof_ids": []
+}

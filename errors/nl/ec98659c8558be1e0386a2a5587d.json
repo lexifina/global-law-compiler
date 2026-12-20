@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ec98659c8558be1e0386a2a5587d",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2007/188-BWBR0022543",
+ "act_title": "Landbouwkwaliteitsregeling 2007",
+ "provision": "ministeriele-regeling/2007/188-BWBR0022543#art:12",
+ "quoted_words": "c. het verlenen van vrijstellingen en de afgifte van vrijstellingscertificaten, bedoeld in artikel 7, eerste lid, van verordening (EG) 2898/95.",
+ "reason": "cites verordening (EG) 2898/95, which is repealed since 2012-01-08 (replaced by CELEX 32011R1333)",
+ "official_url": "https://wetten.overheid.nl/BWBR0022543",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nsxp8f6",
+ "proof_ids": []
+}

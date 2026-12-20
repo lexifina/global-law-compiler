@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "r:e2509721157b3539b515ce9f111a0933",
+ "country": "mx",
+ "kind": "Numbers and dates",
+ "act": "acts/reglamento/1996",
+ "act_title": "",
+ "provision": "acts/reglamento/1996#scjn:10529",
+ "quoted_words": "miércoles 22 de noviembre de 1996",
+ "reason": "weekday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01kvvqrdb",
+ "proof_ids": [
+  "pf-67641c5fa1c3#wd_eaf2b51b09967f0d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

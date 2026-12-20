@@ -1,0 +1,17 @@
+Private research • 17 Dec 2026 • no distribution. Keep with ../NOTICE,
+../LICENSE (Apache License 2.0) and the pinned parent. No new passages
+from external software. Reuses ../src/Audit.lean unchanged: parent adaptation
+of spec-framework/Audit.lean, AxiomMath/lean-openssl revision
+a539d749c64cc7b23d894fa443c4c766e073c321, modified as in ../NOTICE.
+
+Private originals: ../prior/Juris.lean and ../prior/Juris/*.lean from
+method-theory, ../prior/Replay.lean from formal-bulk; pins ../PRIOR.sha256.
+The old sources and the rearrangements in ../generated/ are used without
+modifying either owner's files. MigrationReview.lean extends the parent's
+Review.lean via review.py; setup.py reuses our ../bound/prep.py kit hash.
+AllPackets.lean and Extra.lean restate the pinned calculator's tests and
+shape constraints as relations, including those in Replay.vote and route.
+BridgeTheorems.lean, AllTheorems.lean, PathTheorems.lean, ExtraTheorems.lean,
+DomainTheorems.lean and WitnessTheorems.lean state/prove additional claims
+or supply examples about these two sources and the local rules. Receipts
+record names and dependencies. No new corpus, legal text or copied edition.

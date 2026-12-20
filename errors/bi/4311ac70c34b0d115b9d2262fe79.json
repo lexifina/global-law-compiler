@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "4311ac70c34b0d115b9d2262fe79",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "ordonnances/2014/610/610-588-annulation-des-sanctions-prevues-par-l-ordonnance",
+ "act_title": "",
+ "provision": "ordonnances/2014/610/610-588-annulation-des-sanctions-prevues-par-l-ordonnance#art:1",
+ "quoted_words": "ques prises à l’endroit des étudiants de l’Université du Burundi (UB) et de l’École Normale Supérieure (E.N.S) en mouvement de grève déclenché dès le mercredi 12 mars 2013.",
+ "reason": "'mercredi 12 mars 2013': 2013-03-12 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005pm0ef4",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_44c8e4708b526676",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

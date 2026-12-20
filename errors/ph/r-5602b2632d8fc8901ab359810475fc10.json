@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5602b2632d8fc8901ab359810475fc10",
+ "country": "ph",
+ "kind": "Repeated word",
+ "act": "acts/exact-pcc-mc-20-002",
+ "act_title": "Process For Exemption From Compulsory Notification Of Unsolicited Public-Private Partnership (Ppp) Projects",
+ "provision": "acts/exact-pcc-mc-20-002#sec:4",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.phcc.gov.ph/storage/pdf-resources/1677121375_PCC-MC-2020-02_Unsolicited-PPP-Exemption-From-Compulsory-Notification%20(1).pdf",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01q6rqxf4",
+ "proof_ids": []
+}

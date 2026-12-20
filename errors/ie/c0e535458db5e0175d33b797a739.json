@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c0e535458db5e0175d33b797a739",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2018/7-data-protection-act-2018",
+ "act_title": "Data Protection Act 2018",
+ "provision": "acts/2018/7-data-protection-act-2018#sec:12",
+ "quoted_words": "(b) Regulation (EU) No 604/2013 of the European Parliament and of the Council of 26 June 2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection lodged in one of the Member States by a third-country national",
+ "reason": "cites Regulation (EU) No 604/2013, which is repealed since 2026-06-11 (replaced by CELEX 32024R1351)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vw8zx04",
+ "proof_ids": []
+}

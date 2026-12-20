@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2050e5a307ec5907b4baf5e48fd",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2021/12988",
+ "act_title": "Reglamento de funcionamiento del Centro Municipal de Protección Animal del Ayuntamiento de Zaragoza y del Voluntariado con Animales.",
+ "provision": "acts/reglamento/2021/12988#art:7",
+ "quoted_words": "2. El servicio se realizará siempre previo aviso de de las Fuerzas y Cuerpos de Seguridad, que notifique la necesidad urgente debidamente motivada de recoger un animal abandonado o perdido, sea de oficio o comunicación ciudadana que lo haya encontrado en la vía pública.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://www.zaragoza.es/sede/servicio/normativa/eli/es-ar-01502973/reg/2021/09/13/(1)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00hkwpg8c",
+ "proof_ids": []
+}

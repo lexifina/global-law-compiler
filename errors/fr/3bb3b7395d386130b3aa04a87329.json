@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3bb3b7395d386130b3aa04a87329",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "codes/code-rural",
+ "act_title": "Code rural (nouveau)",
+ "provision": "codes/code-rural#art:d932-8",
+ "quoted_words": "4° Assurent l'enregistrement et la transmission des informations relatives aux produits proposés à la vente conformément aux exigences des règlements (CE) n° 2065/2001 de la Commission du 22 octobre 2001 et (CE) n° 1224/2009 du Conseil du 20 novembre 2009 ;",
+ "reason": "cites règlements (CE) n° 2065/2001, which is repealed since 2014-12-12 (replaced by CELEX 32013R1420)",
+ "official_url": "",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n7cdacb",
+ "proof_ids": []
+}

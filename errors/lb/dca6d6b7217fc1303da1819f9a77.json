@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dca6d6b7217fc1303da1819f9a77",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القوانين/1998/673",
+ "act_title": "قانون المخدرات والمؤثرات العقلية والسلائف",
+ "provision": "القوانين/1998/673#art:81",
+ "quoted_words": "لمزاولة طب الاسنان) او مدير مختبر للتحليلات الاحيائية الطبية (للوصفات التي تتصل مباشرة بممارسة نشاطات علم الاحياء) او طبيب بيطري للاستخدامات البيطرية) .",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=243942&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "ar",
+ "provision_key": "p:01h4znx85",
+ "proof_ids": []
+}

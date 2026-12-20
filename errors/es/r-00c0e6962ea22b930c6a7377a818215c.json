@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:00c0e6962ea22b930c6a7377a818215c",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2020/BOE-A-2020-13494",
+ "act_title": "Real Decreto 956/2020, de 3 de noviembre, por el que se prorroga el estado de alarma declarado por el Real Decreto 926/2020, de 25 de octubre, por el que se declara el estado de alarma para contener la propagación de infecciones causadas por el SARS-CoV-2.",
+ "provision": "estatal/real-decreto/2020/BOE-A-2020-13494#pr",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-13494",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hv0j446",
+ "proof_ids": []
+}

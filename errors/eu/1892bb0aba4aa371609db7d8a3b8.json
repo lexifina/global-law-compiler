@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1892bb0aba4aa371609db7d8a3b8",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2024/397",
+ "act_title": "Commission Delegated Regulation (EU) 2024/397 of 20 October 2023 supplementing Regulation (EU) No 575/2013 of the European Parliament and of the Council with regard to regulatory technical standards on the calculation of the stress scenario risk measure",
+ "provision": "regulation/2024/397#art:17",
+ "quoted_words": "- loss0 is the loss that occurs when the the upward shock CS up determined in accordance with Article 3(1), point (b) is applied to the non-modellable risk factor;",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0397",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j680452",
+ "proof_ids": []
+}

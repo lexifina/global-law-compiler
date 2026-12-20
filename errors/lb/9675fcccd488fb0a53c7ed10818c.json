@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9675fcccd488fb0a53c7ed10818c",
+ "country": "lb",
+ "kind": "Punctuation",
+ "act": "القرارات/2020/01/35-285175",
+ "act_title": "نظام المستخدمين المعدل لدى الصندوق التعاوني للمختارين في لبنان",
+ "provision": "القرارات/2020/01/35-285175#art:59",
+ "quoted_words": "- والمادة 28 (المتعلقة بالاجازات الصحية) على ان لا تزيد مدة الاجازات الصحية بتعويض كامل عن شهر واحد خلال سنة التعاقد وأن لا تزيد مدة التغيب لأسباب صحية عن شهرين إضافيين بدون تعويض).",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://legallaw.ul.edu.lb/Law.aspx?lawId=285175&language=ar",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "ar",
+ "provision_key": "p:01h78t707",
+ "proof_ids": []
+}

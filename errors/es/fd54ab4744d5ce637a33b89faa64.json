@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fd54ab4744d5ce637a33b89faa64",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/1994/BOE-A-1994-13633",
+ "act_title": "Orden de 20 de mayo de 1994 por la que se dictan normas de desarrollo del Real Decreto 323/1994, de 25 de febrero, sobre los documentos que acompañan el transporte de productos vitivinícolas y los registros que se deben llevar en el sector vitivinícola.",
+ "provision": "estatal/orden/1994/BOE-A-1994-13633#art:1",
+ "quoted_words": "1. De conformidad con el Reglamento (CEE) 2238/93, los productos vitivinícolas circularán amparados por alguno de los documentos de acompañamiento previstos en el artículo 3 del citado Reglamento.",
+ "reason": "cites Reglamento (CEE) 2238/93, which is repealed since 2001-04-24 (replaced by CELEX 32001R0884)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-13633",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnzjzae",
+ "proof_ids": []
+}

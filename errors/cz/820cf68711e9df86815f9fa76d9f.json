@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "820cf68711e9df86815f9fa76d9f",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "local/kralovehradecky/obec-batnovice/2024/4",
+ "act_title": "o nočním klidu",
+ "provision": "local/kralovehradecky/obec-batnovice/2024/4#art:3",
+ "quoted_words": "(2) Pořadatel veřejně přístupných akcí uvedených v odst. 2 je povinen oznámit termín a místo jejich konání nejméně 15 dní před datem jejich konání Obecnímu úřadu Batňovice.",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPEOYDLFM3THJTI",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e5wc38b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_1e222fb5bff9c4a9",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

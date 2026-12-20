@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5bbeb4dc4f70b9e9f1a584aa8c42c581",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/95500_PLU_20250725",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pontoise",
+ "provision": "acts/reglement/2025/95500_PLU_20250725#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95500/6c3a123be2c36e37ba5a375ceb22e239/95500_reglement_20250725.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0wgfbe",
+ "proof_ids": []
+}

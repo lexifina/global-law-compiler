@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "acc9ebe402f1d6109e9dd3cd735f",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009",
+ "act_title": "",
+ "provision": "bundesgesetze/2009/fluorierte-treibhausgase-gesetz-2009#par:7",
+ "quoted_words": "- m) entgegen den Bestimmungen des Art. 17 Verordnung (EU) Nr. 517/2014 nicht dem Registrierungserfordernis in der festgelegten Art und Weise nachkommt oder",
+ "reason": "cites Verordnung (EU) Nr. 517/2014, which is repealed since 2024-12-31 (replaced by CELEX 32024R0573)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002jmtf9a",
+ "proof_ids": []
+}

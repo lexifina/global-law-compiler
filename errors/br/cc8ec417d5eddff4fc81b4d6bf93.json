@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cc8ec417d5eddff4fc81b4d6bf93",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/1721",
+ "act_title": "DECRETO Nº 1.721, DE 07 DE NOVEMBRO DE 2025.",
+ "provision": "acts/decreto/2025/1721#art:15",
+ "quoted_words": "§ 3 - Os órgãos e as entidades da Administração Pública Estadual deverão deverão empenhar as obrigações, com a respectiva baixa patrimonial, no elemento de despesas 92 - Despesas de Exercícios Anteriores, com a respectiva baixa patrimonial, conforme Manual de procedimento para registro de passivo se",
+ "reason": "'deverão deverão': the word is printed twice",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/c63aa03bf64e993903258d3e004cfd1d?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081sbh42",
+ "proof_ids": []
+}

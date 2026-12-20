@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9a59cc096cbcce14909c303a12da",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-17-630580",
+ "act_title": "Arrêté du 17 janvier 2001 relatif aux contrôles des émissions de gaz polluants et de particules polluantes provenant des moteurs destinés à la propulsion des tracteurs agricoles et forestiers",
+ "provision": "textes/arrete/2001/arrete-2001-01-17-630580#art:3",
+ "quoted_words": "- à dater de la publication du présent arrêté pour les moteurs des catégories D et E, correspondant aux plages de puissance telles que définies à l'article 9, paragraphe 3, de la directive 97/68/CEE susvisée (phase II) ;",
+ "reason": "cites directive 97/68/CEE, which is repealed since 2016-12-31 (replaced by CELEX 32016R1628)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mxsg708",
+ "proof_ids": []
+}

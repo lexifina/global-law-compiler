@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "58ac8eba2ff88d74cb48849b39e6",
+ "country": "ch",
+ "kind": "Punctuation",
+ "act": "742-1-stromreglement",
+ "act_title": "Reglement über die allgemeinen Bedingungen für den Netzanschluss, die Netznutzung und die Lieferung elektrischer Energie",
+ "provision": "742-1-stromreglement#art:5",
+ "quoted_words": "4 Kundinnen und Kunden mit Grundversorgung nach Stromversorgungsgesetz (StromVG: Als Kundinnen und Kunden mit Anspruch auf Grundversorgung mit elektrischer Energie im Rahmen des StromVG gelten Endverbraucherinnen und Endverbraucher im EVN-Versorgungsgebiet mit einem Jahresverbrauch von kleiner 100 M",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://nidau.tlex.ch/app/de/texts_of_law/742.1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "de",
+ "provision_key": "p:00b5cdc20",
+ "proof_ids": []
+}

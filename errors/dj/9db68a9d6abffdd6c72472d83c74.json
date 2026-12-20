@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9db68a9d6abffdd6c72472d83c74",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decisions/1986/86-1247-pr-enjs-periodes-dinterruption-des-classes-pour-lannee-1",
+ "act_title": "Décision n° 86-1247/PR/ENJS fixant les périodes d’interruption des classes pour l’année 1986/1987 et la rentrée 1987/1988.",
+ "provision": "decisions/1986/86-1247-pr-enjs-periodes-dinterruption-des-classes-pour-lannee-1#art:4",
+ "quoted_words": "Les Chefs d’Établissements Secondaires et Technique seront présents à leur poste le samedi 12 septembre 1987 et les professeurs le dimanche 20 septembre 1988.",
+ "reason": "'dimanche 20 septembre 1988': 1988-09-20 is not a dimanche",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decision-n86-1247-pr-enjs-fixant-les-periodes-dinterruption-des-classes-pour-lannee-1986-1987-et-la-rentree-1987-1988/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00f9fbhd5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_9bb9ceb7dff78f62",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

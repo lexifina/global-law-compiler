@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f161d6f0f73db2d7d4b5e5394acb",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/51836",
+ "act_title": "DECRETO Nº 51.836, DE 24 DE NOVEMBRO DE 2021.",
+ "provision": "acts/decreto/2021/51836#art:12",
+ "quoted_words": "Art. 12. Os casos omissos no presente Regulamento serão dirimidos pelo pelo Chefe da Casa Militar, respeitada a legislação estadual aplicável.",
+ "reason": "'pelo pelo': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=60718&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008e7mk32",
+ "proof_ids": []
+}

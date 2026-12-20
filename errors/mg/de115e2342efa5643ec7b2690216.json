@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "de115e2342efa5643ec7b2690216",
+ "country": "mg",
+ "kind": "Numbers and dates",
+ "act": "decrets/2007/2007-881-fixant-les-conditions-d-application-de-l",
+ "act_title": "Décret n° 2007-881 du 8 octobre 2007 fixant les conditions d'application de l'ordonnance n° 2007-001 du 8 octobre 2007 relative aux élections communales",
+ "provision": "decrets/2007/2007-881-fixant-les-conditions-d-application-de-l#art:46",
+ "quoted_words": "A cet effet, il doit déposer une demande écrite à partir de l'arrêtage définitif des listes électorales jusqu'à la veille du scrutin, soit le mardi 12 décembre 2007 à douze heures (12h).",
+ "reason": "'mardi 12 décembre 2007': 2007-12-12 is not a mardi",
+ "official_url": "https://cnlegis.gov.mg/page_num_find_direct/?txt_recherche=2007-881#id=39231",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01jw3ede6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_889f31ffe7624f4b",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

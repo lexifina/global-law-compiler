@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9d86eddda59593af203ce3f70ad6",
+ "country": "in",
+ "kind": "Numbers and dates",
+ "act": "states/punjab/gazette/2026/01/10",
+ "act_title": "",
+ "provision": "states/punjab/gazette/2026/01/10#punjabdsa:90088",
+ "quoted_words": "CHANDIGARH, FRIDAY, JANUARY 10, 2026 (PAUSA 20, 1947 SAKA)",
+ "reason": "'FRIDAY, JANUARY 10, 2026': 2026-01-10 is not a FRIDAY",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00yp0em88",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_97b7ae0085d1c0a0",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "577095816bea987ed5044ed9030c",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1960/1312",
+ "act_title": "Norme sul trattamento economico e normativo dei lavoratori dipendenti dalle imprese produttrici di articoli dattilografici, inchiostri e colle per cancelleria.",
+ "provision": "normativa/dpr/1960/1312#ccnl-del:23/ottobre:1958/art:4",
+ "quoted_words": "Per gli istituti non previsti nella presente regolamentazione si intendono richiamate le norme contenute nella parte (distinta della regolamentazione per gli operai, ad eccezione delle norme relative agli art. 7, 19.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cfffhaa",
+ "proof_ids": []
+}

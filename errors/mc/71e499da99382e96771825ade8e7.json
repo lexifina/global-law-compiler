@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "71e499da99382e96771825ade8e7",
+ "country": "mc",
+ "kind": "Dead references",
+ "act": "ordonnances-souveraines/2003/16.043-portant-application-de-reglements-communautaires",
+ "act_title": "Ordonnance Souveraine n° 16.043 du 5 novembre 2003 portant application de règlements communautaires",
+ "provision": "ordonnances-souveraines/2003/16.043-portant-application-de-reglements-communautaires#art:1",
+ "quoted_words": "- Règlement (CEE) n° 2377/90 du Conseil du 26 juin 1990 établissant une procédure communautaire pour la fixation des limites maximales de résidus de médicaments vétérinaires dans les aliments d'origine animale (JO L 224 du 18/08/1990, p. 1), modifié par :",
+ "reason": "cites Règlement (CEE) n° 2377/90, which is repealed since 2009-07-05 (replaced by CELEX 32009R0470)",
+ "official_url": "https://legimonaco.mc/tnc/ordonnance/2003/11-05-16.043@2003.11.15/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01jfde62e",
+ "proof_ids": []
+}

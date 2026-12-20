@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "80d2fed10464acc5440096b79a85",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1990/BOE-A-1990-14814",
+ "act_title": "Real Decreto 820/1990, de 22 de junio, por el que se prohibe la fabricación y comercialización de los productos de apariencia engañosa que pongan en peligro la salud o seguridad de los consumidores.",
+ "provision": "estatal/real-decreto/1990/BOE-A-1990-14814#art:2",
+ "quoted_words": "La comunicación a la que se refiere el punto anterior no será necesaria cuando ya se exija una información sobre el producto, en virtud de la Decisión del Consejo 89/45/CEE, de 21 de diciembre de 1988.",
+ "reason": "cites Decisión del Consejo 89/45/CEE, which is repealed since 1994-06-29 (replaced by CELEX 31992L0059)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-14814",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnns533",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "300a25bf95d985e16948191afa7c",
+ "country": "be",
+ "kind": "Outdated name",
+ "act": "loi/justel/1965/1965030511",
+ "act_title": "5 MARS 1965. - Loi sur l'enseignement par correspondance. (NOTE 1 : Abrogé pour la Communauté flamande par DCFL 1999-03-02/50, art. 96, 1°; En vigueur : 01-09-1999). (NOTE 2 : Abrogé pour la Communauté française par DCFR 2016-07-13/12, art. 8; En vigueur : 2016-10-02)",
+ "provision": "loi/justel/1965/1965030511#art:27",
+ "quoted_words": "Les infractions aux dispositions des articles 23 à 26 seront punies d'un emprisonnement de huit jours à trois mois et d'une amende de 26 à 1 000 francs ou d'une de ces peines seulement.",
+ "reason": "states an amount in Belgian franc, which ceased on 2002-02-28, in text in force from 2016-10-02",
+ "official_url": "https://www.ejustice.just.fgov.be/eli/loi/1965/03/05/1965030511/justel",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:0040jhc11",
+ "proof_ids": []
+}

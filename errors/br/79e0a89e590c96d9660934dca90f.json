@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "79e0a89e590c96d9660934dca90f",
+ "country": "br",
+ "kind": "Outdated name",
+ "act": "lei-1949-00369",
+ "act_title": "Lei nº 369, de 15 de dezembro de 1949",
+ "provision": "lei-1949-00369#art:53",
+ "quoted_words": "Art. 53. Ao contribuinte obrigatório será concedido o auxílio na natalidade com o empréstimo de Cr$ 1.000,00 (mil cruzeiros), mediante a apresentação de certidão de nascimento que lhe deu origem.",
+ "reason": "states an amount in cruzeiro (Brazil, before the real), which ceased on 1994-07-01, in text in force from 2019-01-28",
+ "official_url": "http://leis.alesc.sc.gov.br/html/1949/369_1949_Lei.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0095yyze6",
+ "proof_ids": []
+}

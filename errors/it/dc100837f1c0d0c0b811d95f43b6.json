@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "dc100837f1c0d0c0b811d95f43b6",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/provvedimento/2019/27781",
+ "act_title": "AGCM, provvedimento n. 27781: PS11076 - BLUE PANORAMA-SISTEMA DI PRENOTAZIONE CHECK-IN E ALTRI PROFILI",
+ "provision": "acts/provvedimento/2019/27781#text",
+ "quoted_words": "38. E’ risultato, poi, che il pagamento della fee costituiva alternativa utile al al diniego di salita a bordo unicamente per",
+ "reason": "'al al': the word is printed twice",
+ "official_url": "https://www.agcm.it/dotcmsCustom/tc/2024/6/getDominoAttach?urlStr=81.126.91.44:8080/C12560D000291394/0/C2E562FAD3AB4B4BC125840E0049ED6C/$File/p27781.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cn5pc8e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9d40b5f4199be5da62d8df910060",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/dpr/1960/1272",
+ "act_title": "Norme sul trattamento economico e normativo del lavoratori dipendenti dalle Imprese esercenti l'estrazione, la compressione, il trasporto e la distribuzione del metano.",
+ "provision": "normativa/dpr/1960/1272#ccnl-del:20/novembre:1956/art:15",
+ "quoted_words": "a) assenze ingiustificate prolungate oltre cinque giorni consecutivi o le assenze ripetute per cinque volte in in anno nei giorni seguenti ai festivi o seguenti alle ferie:",
+ "reason": "'in in': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01ced2me3",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "28d490f26d323601e8f7deeb90bc",
+ "country": "rs",
+ "kind": "List numbering",
+ "act": "pravilnik/2024/83-22",
+ "act_title": "Правилник о захтевима за утврђивање заштитних зона електронских комуникационих мрежа и припадајућих средстава, одређених радио-центара и радио-станица, као и радио-коридора и обавезама инвеститора радова при изградњи или реконструкцији објеката",
+ "provision": "pravilnik/2024/83-22#art:13",
+ "quoted_words": "(2) за фреквенцијски опсег преко 30 MHz 2000 m,",
+ "reason": "two subdivisions of one list are designated (2)",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/050ddfe2-fad2-4124-99a9-28274148ae46",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020jxzva8",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_92d23f8c6a1c5374",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

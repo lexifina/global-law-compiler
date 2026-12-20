@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "72bf9ff72a65c7670bf25889cfda",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/segnalazione/1996/065",
+ "act_title": "AGCM, segnalazione/parere AS065: ATTIVITA' DI TRASFORMAZIONE DEL PLASMA",
+ "provision": "acts/segnalazione/1996/065#text",
+ "quoted_words": "37. In base all'analisi esposta in precedenza, l'Autorità segnala l'opportunità di di eliminare il vincolo",
+ "reason": "'di di': the word is printed twice",
+ "official_url": "https://www.agcm.it/dotcmsCustom/getDominoAttach?urlStr=81.126.91.44:8080/C12563290035806C/0/1EC61005C7FA0D27C125645600527B6B/$File/AS65.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "und",
+ "provision_key": "p:01cmw4z57",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "93a0a6112ed3e87afc255f618332",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2020/02/arrete-2020-02-27-661637",
+ "act_title": "Arrêté du 27 février 2020 autorisant au titre de l'année 2020 l'ouverture de l'examen professionnel d'accès au grade de contrôleur du travail hors classe",
+ "provision": "2020/02/arrete-2020-02-27-661637#text",
+ "quoted_words": "Leur demande devra être adressée au plus tard le lundi 14 avril 2020 par courriel au service organisateur des concours à l'adresse électronique suivante : [email address removed].",
+ "reason": "'lundi 14 avril 2020': 2020-04-14 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00kzkjt78",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_676b77c90f3db07d",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

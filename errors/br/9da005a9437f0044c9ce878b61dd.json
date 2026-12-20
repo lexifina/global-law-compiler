@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "9da005a9437f0044c9ce878b61dd",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "federal/leis/1859/lei-1042-de-1859",
+ "act_title": "FIXA AS FORÇAS DE TERRA PARA O ANO FINANCEIRO DE 1860 A 1861 (Lei nº 1.042, de 14/09/1859)",
+ "provision": "federal/leis/1859/lei-1042-de-1859#art:8",
+ "quoted_words": "Registrada nesta Secretaria de Estado em 17 de de Setembro de 1859.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1859-09-14;1042",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:009xrkr9e",
+ "proof_ids": []
+}

@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "398a0caaf8c12e4365228fe04f9f",
+ "country": "bj",
+ "kind": "Numbers and dates",
+ "act": "decrets/2007/2007-245-chargeant-monsieur-albert-agossou-ministre",
+ "act_title": "Décret n° 2007-245 du 1er juin 2007 Chargeant Monsieur Albert AGOSSOU, Ministre Délégué chargé de l’Intégration Africaine et des Béninois de l'Extérieur auprès du Ministre des Affaires Etrangères, de l'intérim de Madame Mariam ALADJI BONI D|ALLO, Ministre des Affaires Etrangères, pour compter du lundi 06 au Mercredi 14 mars 2007",
+ "provision": "decrets/2007/2007-245-chargeant-monsieur-albert-agossou-ministre#art:1",
+ "quoted_words": ",: Pour compter du lundi 06 mars 2007, Monsieur Albert AGOSSOU, Ministre Délégué chargé de l'lntégration Africaine et des Béninois de l'Extérieur auprès du Ministre des Affaires Etrangères est chargé de l'intérim de Madame Mariam ALADJI BONI DIALLO pendant son absence.",
+ "reason": "'lundi 06 mars 2007': 2007-03-06 is not a lundi",
+ "official_url": "https://sgg.gouv.bj/doc/decret-2007-245/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005rs6z0e",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_eb114387803b6e77",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

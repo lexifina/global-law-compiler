@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "e053c17a11272b90a4e7b442576e",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/securite-sociale/2013/2013022550",
+ "act_title": "18 octobre 2013. - Arrêté royal modifiant l'article 35 de l'annexe de l'arrêté royal du 14 septembre 1984 établissant la nomenclature des prestations de santé en matière d'assurance obligatoire soins de santé et indemnités",
+ "provision": "arrete/securite-sociale/2013/2013022550#pre",
+ "quoted_words": "Vu l'avis de l'Inspecteur des Finances, donné le 29 février 2013;",
+ "reason": "'29 février 2013': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2013022550.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:0050w40dc",
+ "proof_ids": [
+  "pf-1402003c310f#date_2013_2_29",
+  "pf-8b831bd403dd#cal_751d867c1e75954c",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:16abbd717fc0955bba4f64a709bdc899",
+ "country": "au",
+ "kind": "Repeated word",
+ "act": "acts/instrument/2017/F2017L01141",
+ "act_title": "ASIC Credit (Flexible Credit Cost Arrangements) Instrument 2017/780",
+ "provision": "acts/instrument/2017/F2017L01141#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='F2017L01141',asAtSpecification='Latest',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0035mp31d",
+ "proof_ids": []
+}

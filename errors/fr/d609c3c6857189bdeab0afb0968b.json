@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d609c3c6857189bdeab0afb0968b",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "codes/code-de-l-action-sociale-et-des-familles",
+ "act_title": "Code de l'action sociale et des familles",
+ "provision": "codes/code-de-l-action-sociale-et-des-familles#art:d311",
+ "quoted_words": "FR ROW 1: d'une durée prévisionnelle supérieure à deux mois || FR ROW 2: dans le cas d'un séjour inférieur à deux mois",
+ "reason": "Gap at 2: rows: 1 = contrat de séjour concluded; 2 = document individuel de prise en charge established",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

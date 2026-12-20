@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2eae182f811b77ca47d7281f6a0a",
+ "country": "je",
+ "kind": "Dead references",
+ "act": "regulations-and-orders/2002/126-european-communities-legislation-implementation-cattle-ident",
+ "act_title": "European Communities Legislation (Implementation) (Cattle Identification) (Jersey) Regulations 2002",
+ "provision": "regulations-and-orders/2002/126-european-communities-legislation-implementation-cattle-ident#reg:12",
+ "quoted_words": "(5) It must contain the information specified in Article 8 of Commission Regulation (EC) No. 911/2004.",
+ "reason": "cites Regulation (EC) No. 911/2004, which is repealed since 2021-04-20 (replaced by CELEX 32019R2035)",
+ "official_url": "https://www.jerseylaw.je/laws/current/ro_126_2002",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:01cw2vg1b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "12d3588dd4fe90b58aac20f0b9ea",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "ministeriele-regeling/2014/7964",
+ "act_title": "Remigratieregeling",
+ "provision": "ministeriele-regeling/2014/7964#art:4",
+ "quoted_words": "i. verblijf als houder van de Europese blauwe kaart in de zin van richtlijn 2009/50/EG van de Raad van 25 mei 2009 betreffende de voorwaarden voor toegang en verblijf van onderdanen van derde landen met het oog op een hooggekwalificeerde baan (PbEU L 155);",
+ "reason": "cites richtlijn 2009/50/EG, which is repealed since 2023-11-18 (replaced by CELEX 32021L1883)",
+ "official_url": "https://wetten.overheid.nl/BWBR0034951",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "nl",
+ "provision_key": "p:01nvhdd71",
+ "proof_ids": []
+}

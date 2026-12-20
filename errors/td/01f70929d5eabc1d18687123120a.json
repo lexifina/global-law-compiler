@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "01f70929d5eabc1d18687123120a",
+ "country": "td",
+ "kind": "Punctuation",
+ "act": "arretes/1961/61-254-portant-recrutement-de-jeunes-gens-de-la",
+ "act_title": "Arrêté n° 61-254 du 4 février 1961",
+ "provision": "arretes/1961/61-254-portant-recrutement-de-jeunes-gens-de-la#art:5",
+ "quoted_words": "Les candidats retenus par les commissions itinérantes le sont à titre provisoire. Le contrat définitif n’interviendra qu’après une,(Sélection psychotechnique et dans un délai de trois mois suivante la date de signature du contrat provisoire.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://legitchad.org/textes/arretes/arrete-61-254-1961-02-04-pgdn/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:022780154",
+ "proof_ids": []
+}

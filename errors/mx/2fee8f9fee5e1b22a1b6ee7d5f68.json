@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2fee8f9fee5e1b22a1b6ee7d5f68",
+ "country": "mx",
+ "kind": "Repeated word",
+ "act": "acts/reglamento/2021/scjn-152701",
+ "act_title": "REGLAMENTO DE LA LEY PARA LA INTEGRACION AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MEXICO",
+ "provision": "acts/reglamento/2021/scjn-152701#art:9",
+ "quoted_words": "IV. Atención en casos de de (sic) violaciones, abusos sexuales y la privación del derecho a la maternidad o paternidad elegida;",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?IdOrd=152701&Vig=1&TPub=6",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01m14xn01",
+ "proof_ids": []
+}

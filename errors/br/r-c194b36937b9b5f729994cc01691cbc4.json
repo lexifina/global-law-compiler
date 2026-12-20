@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c194b36937b9b5f729994cc01691cbc4",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/313",
+ "act_title": "DECRETO Nº 313/2020 DISPÕE SOBRE A CRIAÇÃO DE COMISSÃO DE TRANSIÇÃO E DÁ OUTRAS PROVIDÊNCIAS",
+ "provision": "acts/decreto/2020/313#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/cba969db-bcdb-499d-9c2b-1c2d97edb83a/resource/4377f7c7-5b05-45d7-ac51-91ebcfb83a17/download/cigadados_publicacoes_2020_12_08.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0082x2re5",
+ "proof_ids": []
+}

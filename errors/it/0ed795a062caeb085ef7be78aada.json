@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0ed795a062caeb085ef7be78aada",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/decreto-del-presidente-della-provincia/2010/3",
+ "act_title": "Regolamento concernente l'organizzazione ed il funzionamento dei parchi naturali provinciali, nonche' la procedura per l'approvazione del piano del parco (articoli 42, 43 e 44 della legge provinciale 23 maggio 2007, n. 11).",
+ "provision": "acts/decreto-del-presidente-della-provincia/2010/3#art:18",
+ "quoted_words": "stenuti. A tal fine si applica, in quanto compatibile, la disciplina prevista dal decreto del Presidente della Provincia 4 luglio 2008, n. 24-131/Leg (Regolamento avente ad oggetto «Sistema dei controlli interni sull'attivita' amministrativa della Provincia autonoma di Trento».\n4. Per il raggiungime",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "https://www.gazzettaufficiale.it/eli/id/2011/01/15/010R1287/s3",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "it",
+ "provision_key": "p:01c0mx2c4",
+ "proof_ids": []
+}

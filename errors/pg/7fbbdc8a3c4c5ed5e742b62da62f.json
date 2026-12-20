@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "7fbbdc8a3c4c5ed5e742b62da62f",
+ "country": "pg",
+ "kind": "List numbering",
+ "act": "constitution",
+ "act_title": "Constitution of the Independent State of Papua New Guinea",
+ "provision": "constitution#sec:86",
+ "quoted_words": "(3) The question, what (if any) advice was given to the Head of State, or by whom, is non-justiciable.",
+ "reason": "two subdivisions of one list are designated (3)",
+ "official_url": "https://www.paclii.org/pg/legis/consol_act/cotisopng534.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "constitution",
+ "language": "en",
+ "provision_key": "p:01pz63f17",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_13390baadfb09927",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

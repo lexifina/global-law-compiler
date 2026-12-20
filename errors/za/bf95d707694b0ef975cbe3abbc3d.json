@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "bf95d707694b0ef975cbe3abbc3d",
+ "country": "za",
+ "kind": "Language differences",
+ "act": "Constitution of the Republic of South Africa, 1996",
+ "act_title": "A court drops out of the exception",
+ "provision": "Section 170",
+ "quoted_words": "English: All courts other than those referred to in sections 167, 168 and 169 | Sepedi: Dikgorotshekelo ka moka ntle le tše hlalošitšwego go dikarolo 168 le 169",
+ "reason": "English names all three sections; Sepedi has only the last two. Sections 168 and 169 describe other courts.",
+ "official_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-sep.pdf p.98; English https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf p.89",
+ "status": "confirmed_official",
+ "confirmation_route": "",
+ "level": "",
+ "language": "en/nso",
+ "provision_key": "",
+ "proof_ids": []
+}

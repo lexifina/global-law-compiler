@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "daa7dc7cc5c531649eda5521f96e",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2001/arrete-2001-01-24-630637",
+ "act_title": "Arrêté du 24 janvier 2001 relatif à la réception communautaire (CE) des dispositifs de protection contre l'encastrement à l'avant des véhicules à moteur en ce qui concerne l'installation d'un dispositif de protection contre l'encastrement à l'avant et des véhicules à moteur en ce qui concerne leur protection contre l'encastrement à l'avant.",
+ "provision": "textes/arrete/2001/arrete-2001-01-24-630637#art:1",
+ "quoted_words": "Au sens du présent arrêté, on entend par \"véhicule\" tout véhicule à moteur des catégories N 2 et N 3, tel que défini à l'annexe II, partie A, de la directive 70/156/CEE du Conseil du 6 février 1970 susvisée.",
+ "reason": "cites directive 70/156/CEE, which is repealed since 2009-04-28 (replaced by CELEX 32007L0046)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00n40p2a7",
+ "proof_ids": []
+}

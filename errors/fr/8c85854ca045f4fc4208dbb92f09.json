@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8c85854ca045f4fc4208dbb92f09",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2022/07/arrete-2022-07-22-082755",
+ "act_title": "Arrêté du 22 juillet 2022 relatif aux modalités d'organisation du vote électronique par internet des personnels relevant du Conseil d'Etat pour l'élection des représentants des personnels aux comités sociaux d'administration, aux commissions administratives paritaires et à la commission consultative paritaire pour les élections professionnelles fixées du 1er décembre 2022 au 8 décembre 2022",
+ "provision": "2022/07/arrete-2022-07-22-082755#art:14",
+ "quoted_words": "Cet affichage est assuré dans les locaux facilement accessibles aux agents et auxquels le public n'a pas normalement accès, au plus tard le mercredi 1er novembre 2022.",
+ "reason": "'mercredi 1er novembre 2022': 2022-11-01 is not a mercredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ket7sa5",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_10cd7ac0881662f8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

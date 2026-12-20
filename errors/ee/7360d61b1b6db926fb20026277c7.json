@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "7360d61b1b6db926fb20026277c7",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/mgs",
+ "act_title": "Maagaasiseadus (MGS)",
+ "provision": "seadused/mgs#para:37",
+ "quoted_words": "- 15) täidab muid temale käesoleva seaduse ja Euroopa Parlamendi ja nõukogu määruses (EÜ) nr 715/2009 pandud kohustusi;",
+ "reason": "cites määruses (EÜ) nr 715/2009, which is repealed since 2025-02-04 (replaced by CELEX 32024R1789)",
+ "official_url": "https://www.riigiteataja.ee/akt/130062026095",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00grfw9df",
+ "proof_ids": []
+}

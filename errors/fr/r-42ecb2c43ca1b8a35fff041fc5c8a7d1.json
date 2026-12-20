@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:42ecb2c43ca1b8a35fff041fc5c8a7d1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/loi/1954/loi-54-782",
+ "act_title": "Loi n° 54-782 du 2 août 1954 modifiant certaines dispositions de la loi n° 46-994 du 11 mai 1946 portant transfert et dévolution de biens et d'éléments d'actif d'entreprises de presse et d'information (1).",
+ "provision": "textes/loi/1954/loi-54-782#art:9",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00ndkqs16",
+ "proof_ids": []
+}

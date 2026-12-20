@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "36fe27d583602de403246413e8d0",
+ "country": "cr",
+ "kind": "Repeated word",
+ "act": "decretos-ejecutivos/2013/37858",
+ "act_title": "Decreto Ejecutivo 37858",
+ "provision": "decretos-ejecutivos/2013/37858#art:1",
+ "quoted_words": "17. Inciso Arancelario de de la mercancía:",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=75613&param2=93924&param3=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00dgh88e9",
+ "proof_ids": []
+}

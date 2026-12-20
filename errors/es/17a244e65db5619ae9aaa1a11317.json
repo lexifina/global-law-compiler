@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "17a244e65db5619ae9aaa1a11317",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2022/BOE-A-2022-4201",
+ "act_title": "Orden TMA/201/2022, de 14 de marzo, por la que se regula el procedimiento de resolución alternativa de litigios de los usuarios de transporte aéreo sobre los derechos reconocidos en el ámbito de la Unión Europea en materia de compensación y asistencia en caso de denegación de embarque, cancelación o gran retraso, así como en relación con los derechos de las personas con discapacidad o movilidad reducida.",
+ "provision": "estatal/orden/2022/BOE-A-2022-4201#art:8",
+ "quoted_words": "3. Cuando se trate de litigios incluidos en el ámbito de aplicación del Reglamento (UE) n.º 524/2013, del Parlamento Europeo y del Consejo, de 21 de mayo de 2013, se entenderá, en todo caso, que su transmisión entre la plataforma europea de resolución de litigios en línea y la Agencia satisface los",
+ "reason": "cites Reglamento (UE) n.º 524/2013, which is repealed since 2025-07-19 (replaced by CELEX 32024R3228)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4201",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hvw2kb2",
+ "proof_ids": []
+}

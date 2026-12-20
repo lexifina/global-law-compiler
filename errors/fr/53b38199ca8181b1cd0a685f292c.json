@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "53b38199ca8181b1cd0a685f292c",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-10-30-689681",
+ "act_title": "Arrêté du 30 octobre 2003 relatif aux aides accordées aux titulaires de contrats d'agriculture durable",
+ "provision": "textes/arrete/2003/arrete-2003-10-30-689681#art:15",
+ "quoted_words": "Les contrôles sont administratifs et sur place conformément aux dispositions des articles 58 à 64 du règlement (CE) n° 445/2002 susvisé.",
+ "reason": "cites règlement (CE) n° 445/2002, which is repealed since 2004-05-06 (replaced by CELEX 32004R0817)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00m5h21a6",
+ "proof_ids": []
+}

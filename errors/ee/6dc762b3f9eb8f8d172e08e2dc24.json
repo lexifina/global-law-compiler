@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6dc762b3f9eb8f8d172e08e2dc24",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "seadused/kultvs",
+ "act_title": "Kultuuriväärtuste väljaveo, ekspordi ja sisseveo seadus (KultVS)",
+ "provision": "seadused/kultvs#para:3",
+ "quoted_words": "(3) Lisaks käesolevas seaduses sätestatud nõuetele järgitakse kultuuriväärtuse eksportimisel nõudeid, mis on sätestatud nõukogu määruses (EMÜ) nr 3911/92 kultuuriväärtuste ekspordi kohta (EÜT L 395, 31.12.1992, lk 1–5) (edaspidi ühenduse määrus), komisjoni määruses (EMÜ) nr 752/93, millega kehtestat",
+ "reason": "cites määruses (EMÜ) nr 3911/92, which is repealed since 2009-03-02 (replaced by CELEX 32009R0116)",
+ "official_url": "https://www.riigiteataja.ee/akt/113032019009",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gq045bf",
+ "proof_ids": []
+}

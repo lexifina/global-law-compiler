@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2e269551d56f5f5cb7f201e5dff413b0",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/boletines/2022/boletin-2022-891",
+ "act_title": "Boletin Oficial 891",
+ "provision": "acts/boletines/2022/boletin-2022-891#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=13265",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g1jxca8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "96fec8ec1f7b1c7e27b34a08d1c5",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-14252",
+ "act_title": "Real Decreto 1205/2011, de 26 de agosto, sobre la seguridad de los juguetes.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-14252#art:38",
+ "quoted_words": "2. El Instituto Nacional de Consumo, planteará el asunto ante el Comité creado con arreglo al artículo 5 de la Directiva 98/34/CE, a través del cauce establecido, exponiendo sus motivos, a fin de que la Comisión Europea, a tenor del dictamen de dicho Comité, tome la decisión –según el caso– de publi",
+ "reason": "cites Directiva 98/34/CE, which is repealed since 2015-10-06 (replaced by CELEX 32015L1535)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-14252",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrzfj4f",
+ "proof_ids": []
+}

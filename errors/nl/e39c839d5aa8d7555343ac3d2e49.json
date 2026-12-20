@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "e39c839d5aa8d7555343ac3d2e49",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "acts/regeling/undated/regeling-2026-CVDR719097",
+ "act_title": "Subsidieregeling Energiefonds Overijssel 2024",
+ "provision": "acts/regeling/undated/regeling-2026-CVDR719097#art:2.2.5",
+ "quoted_words": "deze ten opzichte van de afzonderlijke productie van warmte en elektriciteit, een totale besparing van primaire energie oplevert zoals bepaald door Richtlijn 2012/27/EU of diens opvolger.",
+ "reason": "cites Richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://lokaleregelgeving.overheid.nl/CVDR719097/4",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "nl",
+ "provision_key": "p:01nnx9gf2",
+ "proof_ids": []
+}

@@ -1,0 +1,23 @@
+{
+ "record": "error",
+ "key": "r:4ec6fac1194327655c9b446ac9151894",
+ "country": "pt",
+ "kind": "Numbers and dates",
+ "act": "legislacao/decreto-lei/1980/460",
+ "act_title": "Decreto-Lei n.º 460/80",
+ "provision": "legislacao/decreto-lei/1980/460#pre",
+ "quoted_words": "31 de Junho de 1926",
+ "reason": "invalid date",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1980-462250",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01z0z3qc2",
+ "proof_ids": [
+  "pf-67641c5fa1c3#cal_0c469006769fbc0c",
+  "pf-ba3abca734e9#calendar_spec",
+  "pf-e9821e2835ef#calendar",
+  "pf-f4759f7dd271#date_1926_6_31"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f9550f562a92e300c99753691c76",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2016/054",
+ "act_title": "DECRETO Nº 054/2016",
+ "provision": "acts/decreto/2016/054#art:2",
+ "quoted_words": "I – Diretor Escolar Nível 1 – nomeação obrigatória para unidades escolares municipais que possuam até 60(setenta) alunos matriculados, inclusive;",
+ "reason": "'60(setenta)': the words say 70, the figures 60",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/1fe2dd8a-964f-4d72-bc07-3904c4da7032/resource/2d409bf9-3a8e-4f16-9bd0-813649ccf5e3/download/cigadados_publicacoes_2016_03_10.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0079020ed",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3622fd62909bca26e02d23a8d343",
+ "country": "de",
+ "kind": "Punctuation",
+ "act": "sachslplg",
+ "act_title": "Landesplanungsgesetz",
+ "provision": "sachslplg#par:12",
+ "quoted_words": "r Sächsischen Gemeindeordnung gelten für die Wirtschaftsführung der Verbände die §§ 72 bis 88, 88c, 89 und 103 bis 109 der Sächsischen Gemeindeordnung) entsprechend. Die Verpflichtung des § 72 Absatz 3 Satz 1 der Sächsischen Gemeindeordnung ist auch dann erfüllt, wenn die Fehlbeträge, die im Haushal",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://www.revosax.sachsen.de/vorschrift/17907",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "de",
+ "provision_key": "p:00es9ff92",
+ "proof_ids": []
+}

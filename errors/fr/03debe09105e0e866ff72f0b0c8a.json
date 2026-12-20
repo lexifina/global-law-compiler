@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "03debe09105e0e866ff72f0b0c8a",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2015/12/arrete-2015-12-10-632490",
+ "act_title": "Arrêté du 10 décembre 2015 autorisant au titre de l'année 2016 l'ouverture et fixant la date des épreuves écrites du concours pour le recrutement d'officiers de port adjoints (lieutenants de port)",
+ "provision": "2015/12/arrete-2015-12-10-632490#text",
+ "quoted_words": "Tout dossier papier parvenant au bureau des recrutements par concours (RM1) dans une enveloppe portant un cachet de la poste postérieur au lundi 22 janvier 2016 ou parvenant après cette date dans une enveloppe ne portant aucun cachet de la poste sera refusé.",
+ "reason": "'lundi 22 janvier 2016': 2016-01-22 is not a lundi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mpgdcb6",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_1f129092f13602c7",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "be66d4052d5cd8a3151a622385aa",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/1999/1594",
+ "act_title": "Commission Regulation (EC) No 1594/1999 of 20 July 1999 amending the conditions for the authorisation of an additive in feedingstuffs",
+ "provision": "regulation/1999/1594#art:1",
+ "quoted_words": "The conditions for the authorisation of the additive E236 formic acid), which is classed as a preservative, are hereby replaced by those set out in the Annex hereto in accordance with the provisions of Directive 70/524/EEC.",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31999R1594",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j1p3y74",
+ "proof_ids": []
+}

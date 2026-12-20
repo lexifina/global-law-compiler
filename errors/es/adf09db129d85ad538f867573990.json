@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "adf09db129d85ad538f867573990",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2015/BOE-A-2015-12051",
+ "act_title": "Real Decreto 1009/2015, de 6 de noviembre, por el que se establecen las bases reguladoras para la concesión de subvenciones destinadas al fomento de la integración de entidades asociativas agroalimentarias de ámbito supraautonómico.",
+ "provision": "estatal/real-decreto/2015/BOE-A-2015-12051#art:7",
+ "quoted_words": "ropeas, nacionales o regionales, siempre que no superen los límites y cumplan las condiciones establecidos respectivamente en los artículos 3 y 5 del Reglamento (UE) n.º 1407/2013 de la Comisión de 18 de diciembre de 2013.\n\n2. El importe de las subvenciones, en ningún caso, podrá ser de tal cuantía",
+ "reason": "cites Reglamento (UE) n.º 1407/2013, which is expired since 2023-12-31",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12051",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00ht17d4a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "1b0790efdf7d9041723a38fa1437",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "acts/rgd/2004/2004-10-25-n4",
+ "act_title": "Règlement grand-ducal du 25 octobre 2004 établissant des mesures de lutte contre la fièvre aphteuse.",
+ "provision": "acts/rgd/2004/2004-10-25-n4#art:58",
+ "quoted_words": "n vaccinés de femelles reproductrices vaccinées abattues pendant la période visée au paragraphe 1 sont munies de la marque de salubrité prévue par la directive 2002/99/CE et sont transportées et stockées séparément des viandes qui ne sont pas munies de cette marque. Elles sont ensuite transportées d",
+ "reason": "cites directive 2002/99/CE, which is repealed since 2021-04-20 (replaced by CELEX 32016R0429)",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rgd/2004/10/25/n4/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hxwxxca",
+ "proof_ids": []
+}

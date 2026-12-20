@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d2b874637be544587615d30feb71",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "normativa/decreto-legislativo/2006/140",
+ "act_title": "Attuazione della direttiva 2004/48/CE sul rispetto dei diritti di proprieta' intellettuale.",
+ "provision": "normativa/decreto-legislativo/2006/140#art:1",
+ "quoted_words": "3. All'art. 7, comma 8, del del decreto legislativo 29 ottobre 1999, n. 419, dopo le parole: «il Ministro per i beni e le attivita' culturali esercita» sono inserite le seguenti: «congiuntamente con il Presidente del Consiglio dei Ministri».",
+ "reason": "'del del': the word is printed twice",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "it",
+ "provision_key": "p:01c9mg98b",
+ "proof_ids": []
+}

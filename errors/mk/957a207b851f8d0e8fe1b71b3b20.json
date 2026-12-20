@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "957a207b851f8d0e8fe1b71b3b20",
+ "country": "mk",
+ "kind": "Repeated word",
+ "act": "zakon/2014/sv144-33826",
+ "act_title": "Закон за задолжителни нафтени резерви",
+ "provision": "zakon/2014/sv144-33826#art:43",
+ "quoted_words": "и привремена забрана за вршење на дејност во траење од три до шест месеци, а на одговорното лице во правното лице да му изрече привремена забрана за вршење вршење на одделна професија, дејност или должност во траење до шест месеци.\n(10) Покрај глобата за прекршокот од ставот (3) алинеја 5 на овој ч",
+ "reason": "'вршење вршење': the word is printed twice",
+ "official_url": "https://ldbis.pravda.gov.mk/PregledNaZakon.aspx?id=33826",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "mk",
+ "provision_key": "p:01k1xxvd6",
+ "proof_ids": []
+}

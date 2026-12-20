@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6cce70c1a7f02325f8c0ee717a56",
+ "country": "ie",
+ "kind": "Dead references",
+ "act": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010",
+ "act_title": "Criminal Justice (Money Laundering and Terrorist Financing) Act 2010",
+ "provision": "acts/2010/6-criminal-justice-money-laundering-and-terrorist-financing-act-2010#sec:24",
+ "quoted_words": "(ii) disclosure obligations consistent with Articles 3, 5, 7, 8, 10, 14 and 16 of Directive 2003/71/EC of the European Parliament and of the Council of 4 November 2003 on the prospectuses to be published when securities are offered to the public or admitted to trading and amending Directive 2001/34/",
+ "reason": "cites Directive 2003/71/EC, which is repealed since 2019-07-20 (replaced by CELEX 32017R1129)",
+ "official_url": "https://www.irishstatutebook.ie/eli/2010/act/6/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vvmkq08",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:abad3848fe23beea05fa0e6e76cde52e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/34290_PLU_20260309",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Vincent-de-Barbeyrargues",
+ "provision": "acts/reglement/2026/34290_PLU_20260309#doc:7/art:11",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34290/e3839b9453402be890b99d3f5a1b43fa/34290_reglement_20260309.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2db38a",
+ "proof_ids": []
+}

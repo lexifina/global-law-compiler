@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6fb366d718781008a9379433bda",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2011/arrete-2011-04-29-978754",
+ "act_title": "Arrêté du 29 avril 2011 relatif au contrôle de la pêcherie d'anchois (Engraulis encrasicolus) dans les zones CIEM VIII, VII e et h",
+ "provision": "textes/arrete/2011/arrete-2011-04-29-978754#art:2",
+ "quoted_words": "2. Les capitaines des navires de pêche titulaires d'une licence de pêche de l'anchois définie par l'arrêté du 10 octobre 2007 susvisé enregistrent et transmettent sous forme électronique les obligations déclaratives conformément au règlement (CE) n° 1077/2008 susvisé.",
+ "reason": "cites règlement (CE) n° 1077/2008, which is repealed since 2011-05-06 (replaced by CELEX 32011R0404)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ke9y792",
+ "proof_ids": []
+}

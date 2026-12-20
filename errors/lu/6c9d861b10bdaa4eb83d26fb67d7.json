@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6c9d861b10bdaa4eb83d26fb67d7",
+ "country": "lu",
+ "kind": "Dead references",
+ "act": "loi/2012/05/23/n1",
+ "act_title": "",
+ "provision": "loi/2012/05/23/n1#art:1/er",
+ "quoted_words": "La présente loi ne s'applique ni aux redevances perçues pour la rétribution des services de navigation aérienne en route et terminaux conformément au règlement (CE) n° 1794/2006, ni aux redevances perçues pour la rétribution des services d'assistance en escale visés à l'annexe de la loi du 19 mai 19",
+ "reason": "cites règlement (CE) n° 1794/2006, which is repealed since 2014-12-31 (replaced by CELEX 32013R0391)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01j001k71",
+ "proof_ids": []
+}

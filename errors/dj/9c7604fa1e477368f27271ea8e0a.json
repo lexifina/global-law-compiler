@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "9c7604fa1e477368f27271ea8e0a",
+ "country": "dj",
+ "kind": "Numbers and dates",
+ "act": "decrets/1984/84-023-pre-convocation-de-lassemblee-nationale-en-session-e",
+ "act_title": "Décret n° 84-023/PRE portant convocation de l’Assemblée nationale en session extraordinaire.",
+ "provision": "decrets/1984/84-023-pre-convocation-de-lassemblee-nationale-en-session-e#art:1",
+ "quoted_words": "L’Assemblée nationale est convoquée en session extraordinaire, le lundi 3 avril 1984.",
+ "reason": "'lundi 3 avril 1984': 1984-04-03 is not a lundi",
+ "official_url": "https://www.journalofficiel.dj/texte-juridique/decret-n84-023-pre-portant-convocation-de-lassemblee-nationale-en-session-extraordinaire/",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00fa87ce1",
+ "proof_ids": [
+  "pf-8b831bd403dd#wd_4c251f510fa0bc23",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

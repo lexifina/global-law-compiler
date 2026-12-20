@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "c67674ab924e6ad6b17eddb038ee",
+ "country": "bi",
+ "kind": "Numbers and dates",
+ "act": "decrets/2021/100-240-nomination-de-l-administrateur-communal-elu-de",
+ "act_title": "",
+ "provision": "decrets/2021/100-240-nomination-de-l-administrateur-communal-elu-de#art:3-14",
+ "quoted_words": "nniversaire des massacres des étudiants de l’Université du Burundi Lundi 21 juin 2022 Début des inscriptions des étudiants aux examens du semestre II Mardi 22 juin 2022 3ème Session du Conseil d’Administration Jeudi 30 juin 2022 Fin des enseignements du second semestre 2021-2022 Vendredi 1er Juillet",
+ "reason": "'Mardi 22 juin 2022': 2022-06-22 is not a Mardi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:005pf9d6e",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_7b6f49bba05ee3b8",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

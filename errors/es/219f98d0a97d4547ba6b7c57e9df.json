@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "219f98d0a97d4547ba6b7c57e9df",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/ley/2015/BOE-A-2015-8563",
+ "act_title": "Ley 28/2015, de 30 de julio, para la defensa de la calidad alimentaria.",
+ "provision": "estatal/ley/2015/BOE-A-2015-8563#art:1",
+ "quoted_words": "ria de defensa de la calidad alimentaria, incluyendo el régimen sancionador, para dar cumplimiento a la obligación establecida por el artículo 55 del Reglamento (CE) n.º 882/2004 del Parlamento Europeo y del Consejo, de 29 de abril de 2004, sobre los controles oficiales efectuados para garantizar la",
+ "reason": "cites Reglamento (CE) n.º 882/2004, which is repealed since 2019-12-13 (replaced by CELEX 32017R0625)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8563",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00ht9zqa2",
+ "proof_ids": []
+}

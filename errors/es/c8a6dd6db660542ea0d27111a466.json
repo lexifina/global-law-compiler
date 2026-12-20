@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c8a6dd6db660542ea0d27111a466",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/2011/BOE-A-2011-14783",
+ "act_title": "Real Decreto 1149/2011, de 29 de julio, por el que se establece y regula el registro español de ayudas \"de minimis\" en el sector pesquero.",
+ "provision": "estatal/real-decreto/2011/BOE-A-2011-14783#art:2",
+ "quoted_words": "b) Productos de la pesca y de la acuicultura: Los productos definidos en el artículo 1 del Reglamento (CE) n.º 104/2000 del Consejo de 17 de diciembre de 1999, por el que se establece la organización común de mercados en el sector de los productos de la pesca y de la acuicultura.",
+ "reason": "cites Reglamento (CE) n.º 104/2000, which is repealed since 2013-12-31 (replaced by CELEX 32013R1379)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-14783",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrzkm9d",
+ "proof_ids": []
+}

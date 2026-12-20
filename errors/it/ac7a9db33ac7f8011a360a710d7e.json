@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ac7a9db33ac7f8011a360a710d7e",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "acts/statuto/2020/6",
+ "act_title": "STATUTO",
+ "provision": "acts/statuto/2020/6#art:33",
+ "quoted_words": "civile e sociale, in particolare delle fasce in costante rischio di emarginazione)",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://burc.regione.calabria.it/visualizzatore-ws/download?attachedID=404189&documentiID=339179",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01byq0f08",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5043a4bc391261d4373969617541cbdd",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2014/acuerdo-de-concejo-103-2014-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 103-2014-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2014/acuerdo-de-concejo-103-2014-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2132730/am103-2014.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqd9gd0",
+ "proof_ids": []
+}

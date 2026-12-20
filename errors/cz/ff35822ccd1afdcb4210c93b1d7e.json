@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ff35822ccd1afdcb4210c93b1d7e",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/jihocesky/obec-libnic/2019/1",
+ "act_title": "OZV obce Libníč, kterou se vydává požární řád obce",
+ "provision": "local/jihocesky/obec-libnic/2019/1#art:11",
+ "quoted_words": "z požárního poplachového plánu Jihočeského kraje kraje (1) Seznam sil a prostředků jednotek požární ochrany pro první stupeň poplachu obdrží ohlašovny požárů obce a právnické osoby a podnikající fyzické osoby, které zřizují jednotku požární ochrany. (2) V případě vzniku požáru nebo jiné mimořádné ud",
+ "reason": "'kraje kraje': the word is printed twice",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPX3NLQTW64OHJU",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00ebc01f5",
+ "proof_ids": []
+}

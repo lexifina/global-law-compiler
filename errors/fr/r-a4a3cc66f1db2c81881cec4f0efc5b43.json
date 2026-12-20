@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a4a3cc66f1db2c81881cec4f0efc5b43",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/74024_PLU_20251208",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Ayse",
+ "provision": "acts/reglement/2025/74024_PLU_20251208#doc:8/title:l~5",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74024/586360464fce4ebd01f7e3ff74da5fe9/74024_reglement_20251208.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02aatf8f6",
+ "proof_ids": []
+}

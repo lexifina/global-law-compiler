@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "632c673c5b7c0856412cc9c1ca38",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "arrete/french-community/2001/2001029310",
+ "act_title": "3 juillet 2001. - Arrêté du Gouvernement de la Communauté française instituant le congé politique pour les membres du personnel des Services du Gouvernement de la Communauté française, de l'Office de la Naissance et de l'Enfance, du Commissariat général aux Relations internationales et du Service de Perception de la Redevance Radio et Télévision de la Communauté française.",
+ "provision": "arrete/french-community/2001/2001029310#pre",
+ "quoted_words": "Vu l'accord du Ministre du Budget, donné le 29 février 2001;",
+ "reason": "'29 février 2001': no such date",
+ "official_url": "https://etaamb.openjustice.be/fr/2001029310.html",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:004pgj281",
+ "proof_ids": [
+  "pf-1402003c310f#date_2001_2_29",
+  "pf-ba3abca734e9#calendar_spec"
+ ]
+}

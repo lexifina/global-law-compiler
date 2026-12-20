@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0107cc8f8e0914163e6ac1ab7363",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/orden/2005/BOE-A-2005-7137",
+ "act_title": "Orden FOM/1190/2005, de 25 de abril, por la que se regula la implantación del tacógrafo digital.",
+ "provision": "estatal/orden/2005/BOE-A-2005-7137#art:11",
+ "quoted_words": "El contenido y características de las tarjetas de empresa, cuya validez será de cinco años, es el que al efecto se encuentra establecido en el apartado IV del anexo I B del Reglamento (CEE) número 3821/85.",
+ "reason": "cites Reglamento (CEE) número 3821/85, which is repealed since 2014-02-28 (replaced by CELEX 32014R0165)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-7137",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hqq1g03",
+ "proof_ids": []
+}

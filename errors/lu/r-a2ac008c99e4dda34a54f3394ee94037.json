@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a2ac008c99e4dda34a54f3394ee94037",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/loi/1986/1986-12-22-n2",
+ "act_title": "Loi du 22 décembre 1986 concernant le budget des recettes et des dépenses de l'Etat pour l'exercice 1987.",
+ "provision": "acts/loi/1986/1986-12-22-n2#pre",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/loi/1986/12/22/n2/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:01hren11c",
+ "proof_ids": []
+}

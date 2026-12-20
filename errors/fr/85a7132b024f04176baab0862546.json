@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "85a7132b024f04176baab0862546",
+ "country": "fr",
+ "kind": "Contradictions",
+ "act": "textes/arrete/1989/arrete-1989-04-01-058913",
+ "act_title": "Arrêté du 1 avril 1989 pris en application de l'article R. 241-25 du code du travail et relatif aux indications afférentes à la médecine du travail devant figurer dans le document signé par l'employeur et le président du service médical du travail interentreprises",
+ "provision": "textes/arrete/1989/arrete-1989-04-01-058913#art:4",
+ "quoted_words": "FR ROW 1: avant le 31 décembre 1989 pour les entreprises de plus de 300 salariés || FR ROW 2: un an à compter de la date de la publication du présent arrêté pour les entreprises de moins de 300 salariés",
+ "reason": "Gap at 300: rows: 1 = document must be signed before 31 December 1989; 2 = document must be signed within one year of publication",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "",
+ "proof_ids": []
+}

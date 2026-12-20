@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3725ca6717e32704b786322d1c1b",
+ "country": "nl",
+ "kind": "Dead references",
+ "act": "wet/2013/325",
+ "act_title": "Warmtewet",
+ "provision": "wet/2013/325#art:8a",
+ "quoted_words": "12. In dit artikel wordt onder een verbruiker mede verstaan een eindgebruiker als bedoeld in artikel 10bis, eerste lid, eerste alinea van richtlijn 2012/27/EU het Europees Parlement en de Raad van 25 oktober 2012 betreffende energie-efficiëntie, tot wijziging van Richtlijnen 2009/125/EG en 2010/30/E",
+ "reason": "cites richtlijn 2012/27/EU, which is repealed since 2025-10-11 (replaced by CELEX 32023L1791)",
+ "official_url": "https://wetten.overheid.nl/BWBR0033729",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:01nvdk0ad",
+ "proof_ids": []
+}

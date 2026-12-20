@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ffbebaf1e45222fc235be14e88b7d42d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/26038_PLU_20210901",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Beaumont-Monteux",
+ "provision": "acts/reglement/2021/26038_PLU_20210901#doc:2/art:15",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26038/6f802d6d5425350a38b6c43111e9c2af/26038_reglement_20210901.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv8v06b",
+ "proof_ids": []
+}

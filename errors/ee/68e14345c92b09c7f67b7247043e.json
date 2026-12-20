@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "68e14345c92b09c7f67b7247043e",
+ "country": "ee",
+ "kind": "List numbering",
+ "act": "riigikogu/seadused/1999/8-897-se",
+ "act_title": "Eelnõu",
+ "provision": "riigikogu/seadused/1999/8-897-se#par:13",
+ "quoted_words": "5) korraldab audiitorite täiendõpet;",
+ "reason": "two subdivisions of one list are designated (5)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gn7d74b",
+ "proof_ids": [
+  "pf-4ef6f9685fd6#dup_4a14ae73e19d3f3a",
+  "pf-ba3abca734e9#duplicate_spec"
+ ]
+}

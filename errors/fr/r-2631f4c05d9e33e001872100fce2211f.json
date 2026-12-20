@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2631f4c05d9e33e001872100fce2211f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/243400017_PLUi_20260602",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — Montpellier Méditerranée Métropole",
+ "provision": "acts/reglement/2026/243400017_PLUi_20260602#doc:73/title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_243400017/61844df9ca09e5e15ae475c0ce872d19/243400017_reglement_20260602.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029n2nrdb",
+ "proof_ids": []
+}

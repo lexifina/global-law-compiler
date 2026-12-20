@@ -1,0 +1,24 @@
+# source_sha256	source id	policy
+# Tax or customs instruments by title: out of scope.
+47614d3f6ae9b631c02317100793bcc6c37642608abbf3413754e28b3ca2f0fa	2:am-egov-gov-decrees-2026-08 47063	policy:no-tax-acts-content
+0e21b4e3e16c52ca92596fb41b19c02fa26a1d7436c3ec82e79857df05617606	2:am-egov-gov-decrees-2026-10 47374	policy:no-tax-acts-content
+38f919eefd668ca46d1de45e4a1628d285aa423edb5fe014251cebb0ef9057bc	2:am-egov-gov-decrees-2026-10 47315	policy:no-tax-acts-content
+674e0582455c5cd7be04d446de76a403ec17c7ab0bc5f7f4d368f7bbb3f8c7b8	2:am-egov-gov-decrees-2026-10 47333	policy:no-tax-acts-content
+c754e1a1a4dfdac255b7fa77411d7aca6766e4078dbb047b15928885c0ebce74	2:am-egov-gov-decrees-2026-10 47351	policy:no-tax-acts-content
+# Keyword screen, decided before any reading (V3 01:37Z asked to classify by operative object): every AM decree whose heading
+# or first 1,200 bytes of point 1 holds a tax, customs, duty, excise, VAT or income-tax stem (հարկ- but not հարկավոր/հարկադ-,
+# մաքս-, տուրք, ակցիզ, ավելացված արժեքի, եկամտային) is out of scope; terms matched only, text not read.
+1acfa551cc4b1107cefc841f374b3210cf54c778cbc3de7ef16fd00b16723db8	2:am-egov-gov-decrees-2026-08 47050	policy:no-tax-acts-content (keyword screen: tax+vat)
+2c0e2785c5b676bbc49a684e14e901f99eb50e87aad997c984bcdde69bf286b5	2:am-egov-gov-decrees-2026-08 47025	policy:no-tax-acts-content (keyword screen: customs+duty)
+c17232999744cc1e2a1a9ab0271a0085a487990e3d899adedb539d8bd99cd3d2	2:am-egov-gov-decrees-2026-08 47052	policy:no-tax-acts-content (keyword screen: tax)
+46b216288a37e6ed358a683ca0b06fba8abdab7712086b775b89a4801ac2f068	2:am-egov-gov-decrees-2026-10 47273	policy:no-tax-acts-content (keyword screen: income+tax)
+48727c8c25a24c32aca66785104a2de35f8ea4aa25339cc919d39f9c4d1e6d43	2:am-egov-gov-decrees-2026-10 47270	policy:no-tax-acts-content (keyword screen: customs)
+4c44b7a311d04092aef386d02fd59cb1e7d0b853cd33f3103712e4718e2e7b8b	2:am-egov-gov-decrees-2026-10 47348	policy:no-tax-acts-content (keyword screen: tax+vat)
+617c498b14431c27b222406686451f4ad16d8db09a74a133e696597f1a141b4a	2:am-egov-gov-decrees-2026-10 47435	policy:no-tax-acts-content (keyword screen: duty)
+71c52848ce977d2de9b1f2545d45a65bf2da48c46d680025afcb1413d4b1ce91	2:am-egov-gov-decrees-2026-10 47346	policy:no-tax-acts-content (keyword screen: customs)
+74813f3e7dd8b974a9b61fff7da6864ad6c94faf9c5cc7295a030663ed7f339b	2:am-egov-gov-decrees-2026-10 47396	policy:no-tax-acts-content (keyword screen: customs)
+7d4b1b454bb4aa7bf31c0a83d875f3b59cad24d44f79ae91d846f657361a9a8f	2:am-egov-gov-decrees-2026-10 47347	policy:no-tax-acts-content (keyword screen: customs+duty+tax)
+aebec6e0de5377e6b6121e4672101ea0955abeec3394c693dac0e3078e4eae51	2:am-egov-gov-decrees-2026-10 47288	policy:no-tax-acts-content (keyword screen: duty)
+c04cab50163d854a7e5d004a75aa5bb5b4df9b002de9869a19d6756b0620b71a	2:am-egov-gov-decrees-2026-10 47305	policy:no-tax-acts-content (keyword screen: tax)
+cf2f0829d608f7b5cb41e9c10402f9ed88a34a9e6707394f40114f92d4783ffc	2:am-egov-gov-decrees-2026-10 47425	policy:no-tax-acts-content (keyword screen: tax)
+fe32fbb4f21d33ae786bbb0c2f420c578dfd1352dd2d35a1f5687ef7f35cbf95	2:am-egov-gov-decrees-2026-10 47339	policy:no-tax-acts-content (keyword screen: tax)

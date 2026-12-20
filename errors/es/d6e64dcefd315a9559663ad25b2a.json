@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d6e64dcefd315a9559663ad25b2a",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/1998/BOE-A-1998-12816",
+ "act_title": "Real Decreto 928/1998, de 14 de mayo, por el que se aprueba el Reglamento general sobre procedimientos para la imposición de sanciones por infracciones de orden social y para los expedientes liquidatorios de cuotas de la Seguridad Social.",
+ "provision": "estatal/real-decreto/1998/BOE-A-1998-12816#dtunica",
+ "quoted_words": "Seguridad Social en la Dirección Provincial de la Tesorería General de la Seguridad Social o, en su caso, por el correspondiente órgano inspector de la la Autoridad Central.\n\n4. Las facultades de resolución del recurso ordinario derivado de expedientes originados por actas de liquidación a que se r",
+ "reason": "'la la': the word is printed twice",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-12816",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hpf1q22",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "f7a074ea8455f1c7258bce521d0d",
+ "country": "fr",
+ "kind": "Punctuation",
+ "act": "textes/decret/2016/decret-2016-685",
+ "act_title": "Décret n° 2016-685 du 27 mai 2016 autorisant les téléservices tendant à la mise en œuvre du droit des usagers de saisir l'administration par voie électronique",
+ "provision": "textes/decret/2016/decret-2016-685#art:2",
+ "quoted_words": "5° Information sur l'auteur de la saisine agissant au nom de l'association : état civil (civilité, nom de naissance, nom d'usage, prénoms, date et lieu de naissance), nationalité, qualité au sein de l'association, adresse électronique, numéro de téléphone fixe et/ou de portable) ;",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00ksbn1d9",
+ "proof_ids": []
+}

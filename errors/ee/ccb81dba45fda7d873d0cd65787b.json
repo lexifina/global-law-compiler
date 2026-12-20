@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ccb81dba45fda7d873d0cd65787b",
+ "country": "ee",
+ "kind": "Dead references",
+ "act": "riigikogu/seadused/2008/11-275-se",
+ "act_title": "MAAELU JA PÕLLUMAJANDUSTURU KORRALDAMISE SEADUS",
+ "provision": "riigikogu/seadused/2008/11-275-se#par:44",
+ "quoted_words": "(2) Ebaseaduslikuks riigiabiks loetakse nõukogu määruse (EÜ) nr 659/1999 artikli 1 punktis f nimetatud abi.",
+ "reason": "cites määruse (EÜ) nr 659/1999, which is repealed since 2015-10-13 (replaced by CELEX 32015R1589)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "et",
+ "provision_key": "p:00gn911d7",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ad078b0e45737ccd34bc066073a2e154",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "acts/decreto/2018/146",
+ "act_title": "DECRETO Nº 146/2018",
+ "provision": "acts/decreto/2018/146#par:3~2",
+ "quoted_words": "dois (3)",
+ "reason": "values disagree",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/acc5eec5-8f47-4d8b-aa06-80ab1a8c42ab/resource/375a9ae4-d581-4984-98ed-381a8d5e421d/download/cigadados_publicacoes_2018_10_03.zip",
+ "status": "confirmed_official",
+ "confirmation_route": "confirmed_official_machine",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080wkab6",
+ "proof_ids": []
+}

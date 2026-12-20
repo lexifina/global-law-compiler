@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:60700fa8aaa258b7ef7c8cd3534d0abb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2023/becb8632-7ed7-49f7-9142-64443ae25e53",
+ "act_title": "DP N15\\nCREDIT AGRICOLE\\n21 AVENUE DE VERDUN",
+ "provision": "acts/arrete/2023/becb8632-7ed7-49f7-9142-64443ae25e53#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "http://data.saintefoylagrande.fr/OpenData/2_Urbanisme/2023/dp_n15_favorable_avec_prescriptions_tampon_20230425133000986394.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2f9f51",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "6dc6b8475bc206011832e93ce4c0",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "decretos/2024/009-el-congreso-nacional",
+ "act_title": "Decreto 9-2024",
+ "provision": "decretos/2024/009-el-congreso-nacional#art:17",
+ "quoted_words": "Copia de documento que contenga las medidas para para la Gestión y Protección de Suelo y Aguas Superficiales y subterráneas.",
+ "reason": "'para para': the word is printed twice",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital/20240307-36479/download",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00re0at25",
+ "proof_ids": []
+}

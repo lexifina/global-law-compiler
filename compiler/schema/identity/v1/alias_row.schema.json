@@ -1,0 +1,18 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Alias row",
+ "description": "One line of the crosswalk's alias log: an official identifier, a legacy identifier or a legacy address that leads to a registered key. The value is kept exactly as published, even when malformed (then well_formed is false). An identifier is recorded only with the place where it was printed. Checked by compiler/ids/crosswalk.py and not here: issuer and scheme are in NFC, the days are days of the calendar, the period does not end before it starts, the target is registered.",
+ "type": "object", "additionalProperties": false,
+ "required": ["issuer", "scheme", "value", "target", "valid_from", "valid_to", "well_formed", "evidence", "shared"],
+ "properties": {
+  "issuer": {"$ref": "defs.schema.json#/$defs/text"},
+  "scheme": {"$ref": "defs.schema.json#/$defs/text"},
+  "value": {"$ref": "defs.schema.json#/$defs/text"},
+  "target": {"$ref": "defs.schema.json#/$defs/minted_key"},
+  "valid_from": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/date"}]},
+  "valid_to": {"oneOf": [{"type": "null"}, {"$ref": "defs.schema.json#/$defs/date"}]},
+  "well_formed": {"type": "boolean"},
+  "evidence": {"oneOf": [{"$ref": "defs.schema.json#/$defs/span_evidence"}, {"$ref": "defs.schema.json#/$defs/identifier_evidence"}]},
+  "shared": {"description": "True for an identifier its issuers use for more than one thing: a lookup then gives every target and the outcome ambiguous.", "type": "boolean"}
+ }
+}

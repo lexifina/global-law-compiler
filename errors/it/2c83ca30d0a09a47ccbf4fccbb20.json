@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2c83ca30d0a09a47ccbf4fccbb20",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1951/581",
+ "act_title": "legislativo 14 aprile 1948, n. ((496)), sulla disciplina delle attivita'",
+ "provision": "normativa/dpr/1951/581#art:28",
+ "quoted_words": "Le speciali contabilita' di cui sopra si riferiscono alle schede od ai contrassegni ricevuti, a quelli consegnati agli incaricati della vendita e a quelli impiegati da questi ultimi, alla riscossione delle poste di partecipazione ed al loro versamento nel c/c (postale di cui al comma seguente.",
+ "reason": "a parenthesis is opened and never closed",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cj4gx47",
+ "proof_ids": []
+}

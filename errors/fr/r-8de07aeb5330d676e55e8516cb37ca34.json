@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8de07aeb5330d676e55e8516cb37ca34",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "textes/ordonnance/1835/ordonnance-1835-07-10-074271",
+ "act_title": "Ordonnance du 10 juillet 1835 relative à la pêche fluviale",
+ "provision": "textes/ordonnance/1835/ordonnance-1835-07-10-074271#tableau-suite:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00n899a21",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:76d87bef1fac1807f77fca527027d0aa",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/07076_PLU_20241127",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cruas",
+ "provision": "acts/reglement/2024/07076_PLU_20241127#doc:2/art:1.1~5",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07076/0943bf068999ce4aa01d4502bab82570/07076_reglement_20241127.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jx5m7c3",
+ "proof_ids": []
+}

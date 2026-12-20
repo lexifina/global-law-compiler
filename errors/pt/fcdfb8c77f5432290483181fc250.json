@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "fcdfb8c77f5432290483181fc250",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/resolucao-conselho-ministros/1995/158",
+ "act_title": "Resolução do Conselho de Ministros n.º 158/95",
+ "provision": "legislacao/resolucao-conselho-ministros/1995/158#art:56",
+ "quoted_words": "A Reserva Agrícola do Concelho de Caminha foi aprovada por despacho do Secretário de Estado e publicada na Portaria n.º 435-I/91, de de 25 de Maio, no Diário da República, 1.ª série-B, n.º 121.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/158-1995-627201",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:01zk3knd4",
+ "proof_ids": []
+}

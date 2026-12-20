@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "23499913e4dfbd793e76eca41e47",
+ "country": "it",
+ "kind": "Punctuation",
+ "act": "normativa/dpr/1949/657",
+ "act_title": "Riconoscimento, agli effetti civili, della erezione della parrocchia di Santa Caterina, nel comune di Chiusa Sclafani (Palermo).",
+ "provision": "normativa/dpr/1949/657#art:1",
+ "quoted_words": "agli effetti civili, il decreto dell'Arcivescovo di Monreale in data 18 ottobre 1948, integrato con postilla, relativo alla erezione della parrocchia) di Santa Caterina, nel comune di Chiusa Sclafani (Palermo).\n\nVisto, il Guardasigilli: GRASSI\n\nRegistrato alla Corte dei conti, addi' 5 settembre 194",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "it",
+ "provision_key": "p:01cgs1cd3",
+ "proof_ids": []
+}

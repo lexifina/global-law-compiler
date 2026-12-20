@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "a9fdaf8e03387082ccf3dc0fce0c",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-lei/2012/206-a",
+ "act_title": "Decreto-Lei n.º 206-A/2012",
+ "provision": "legislacao/decreto-lei/2012/206-a#ann:i",
+ "quoted_words": "8.2.1.6 Todos os certificados de formação em conformidade com os requisitos desta secção e emitidos em conformidade com o 8.2.2.8 pela autoridade competente de de uma Parte contratante serão aceites durante o período de validade pelas autoridades competentes das outras Partes contratantes.",
+ "reason": "'de de': the word is printed twice",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-a-2012-138983",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "pt",
+ "provision_key": "p:01yw8t68e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2a6871abb7a10eaf95aa74c42213",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/m_g_2021",
+ "act_title": "Gesetz zur Marktüberwachung und zur Sicherstellung der Konformität von Produkten",
+ "provision": "bund/gesetze/m_g_2021#par:18",
+ "quoted_words": "ieses Gesetzes hinausreichen. Für die Meldungen wird das gemeinschaftliche System zum raschen Austausch von Informationen (RAPEX) nach Artikel 12 der Richtlinie 2001/95/EG des Europäischen Parlaments und des Rates vom 3. Dezember 2001 über die allgemeine Produktsicherheit (ABl. L 11 vom 15.1.2002, S",
+ "reason": "cites Richtlinie 2001/95/EG, which is repealed since 2024-12-12 (replaced by CELEX 32023R0988)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00evcgjba",
+ "proof_ids": []
+}

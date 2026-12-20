@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "8d1f306ad5e169036aa9db364500",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "2003/05/arrete-2003-05-26-787724",
+ "act_title": "Arrêté du 26 mai 2003 autorisant au titre de l'année 2004 l'ouverture de concours pour le recrutement d'attachés d'administration scolaire et universitaire",
+ "provision": "2003/05/arrete-2003-05-26-787724#text",
+ "quoted_words": "- soit déposés avant le vendredi 10 juillet 2003, à 17 heures au plus tard ;",
+ "reason": "'vendredi 10 juillet 2003': 2003-07-10 is not a vendredi",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00mbx5s8a",
+ "proof_ids": [
+  "pf-03009a8d5955#wd_33e8df2d39b73cba",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

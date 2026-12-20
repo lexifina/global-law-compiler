@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:86cd94dfd2dbf1972ff4adaf7c29cf2d",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-038-2012-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 038-2012-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-038-2012-c-cpp#text",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2133154/am038-2012.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a80q4cc",
+ "proof_ids": []
+}

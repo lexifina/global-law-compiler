@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b57512f78e9296e97d3b6e1d6fd3",
+ "country": "fr",
+ "kind": "Dead references",
+ "act": "textes/arrete/2003/arrete-2003-06-05-634686",
+ "act_title": "Arrêté du 5 juin 2003 relatif aux substances qui peuvent être ajoutées dans un but nutritionnel spécifique aux denrées alimentaires destinées à une alimentation particulière.",
+ "provision": "textes/arrete/2003/arrete-2003-06-05-634686#art:8",
+ "quoted_words": "Sans préjudice du règlement (CE) n° 258/97 du Parlement européen et du Conseil, les substances ajoutées dans un but nutritionnel, qui n'appartiennent pas à l'une des catégories énumérées à l'article 6 et à l'annexe III, peuvent être utilisées dans la fabrication des denrées alimentaires destinées à",
+ "reason": "cites règlement (CE) n° 258/97, which is repealed since 2017-12-31 (replaced by CELEX 32015R2283)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:00na6d534",
+ "proof_ids": []
+}

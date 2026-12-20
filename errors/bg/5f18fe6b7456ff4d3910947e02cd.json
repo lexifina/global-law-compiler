@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "5f18fe6b7456ff4d3910947e02cd",
+ "country": "bg",
+ "kind": "Repeated word",
+ "act": "naredba/2025/dv109-239825",
+ "act_title": "Наредба № 5 от 9 декември 2025 г. за реда и условията за придобиване, регистриране, изплащане и търговия с държавни ценни книжа",
+ "provision": "naredba/2025/dv109-239825#art:15",
+ "quoted_words": "д) прехвърляне на ДЦК по сметка по чл. 8, ал. 1, т. 4 от от Наредба № 31 от 2007 г. за сетълмент на държавни ценни книжа;",
+ "reason": "'от от': the word is printed twice",
+ "official_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=239825",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "bg",
+ "provision_key": "p:005dsg2d6",
+ "proof_ids": []
+}

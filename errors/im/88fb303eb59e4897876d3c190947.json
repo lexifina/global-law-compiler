@@ -1,0 +1,21 @@
+{
+ "record": "error",
+ "key": "88fb303eb59e4897876d3c190947",
+ "country": "im",
+ "kind": "Numbers and dates",
+ "act": "statutory-documents/2007/sd-0203-borough-of-douglas-ridgeway-street-disc-zone-temporary-amendment-order-2007",
+ "act_title": "Borough of Douglas (Ridgeway Street) (Disc Zone) (Temporary Amendment) Order 2007",
+ "provision": "statutory-documents/2007/sd-0203-borough-of-douglas-ridgeway-street-disc-zone-temporary-amendment-order-2007#text",
+ "quoted_words": "Amendment) Order 2007 and shall come into operation on Monday 3 March 2007.",
+ "reason": "'Monday 3 March 2007': 2007-03-03 is not a Monday",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "",
+ "proof_ids": [
+  "pf-7460665ea9f2#wd_3bdaf066591e8b20",
+  "pf-e9821e2835ef#weekday"
+ ]
+}

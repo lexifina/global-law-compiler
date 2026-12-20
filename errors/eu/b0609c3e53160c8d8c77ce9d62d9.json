@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b0609c3e53160c8d8c77ce9d62d9",
+ "country": "eu",
+ "kind": "Punctuation",
+ "act": "regulation/2016/429",
+ "act_title": "REGULATION (EU) 2016/429 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+ "provision": "regulation/2016/429#art:131",
+ "quoted_words": "(c) supplementary requirements to ensure that kept ungulates and poultry do not pose a significant risk for the spread of listed diseases as referred to in point (d) of Article 9(1), as provided for in point (d) of Article 130);",
+ "reason": "a parenthesis is closed that was never opened",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0429",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4cpq3a",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "ef6c5ddecc8ff082d76e05c68c90",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2013/717",
+ "act_title": "COMMISSION REGULATION (EU) No 717/2013",
+ "provision": "regulation/2013/717#art:3",
+ "quoted_words": "This Regulation shall enter into force on the the twentieth day following that of its publication in the Official Journal of the European Union.",
+ "reason": "'the the': the word is printed twice",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R0717",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j3pa339",
+ "proof_ids": []
+}

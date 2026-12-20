@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "54b71f2fdce66f6747dca2a705fc",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "odluka/2008/23-23",
+ "act_title": "Одлука о промени границе кастарских општина Босилеград I и Рајчиловци",
+ "provision": "odluka/2008/23-23#text",
+ "quoted_words": "границе катастарских општина Босилеград и и Рајчиловци одштампана је уз ову одлуку и чини њен саставни де",
+ "reason": "doubled conjunction \"и и\" between two place names",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/2f510287-271d-41e4-81e1-27d39e59078f",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "sr",
+ "provision_key": "p:020kp4kb6",
+ "proof_ids": []
+}

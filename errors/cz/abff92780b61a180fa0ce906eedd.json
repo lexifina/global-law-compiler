@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "abff92780b61a180fa0ce906eedd",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "sb/1991/431",
+ "act_title": "Vyhláška Ministerstva spravodlivosti Slovenskej republiky o zrážkach z pracovnej odmeny osôb, ktoré sú vo výkone trestu odňatia slobody, a o výkone rozhodnutia zrážkami z pracovnej odmeny týchto osôb",
+ "provision": "sb/1991/431#par:10",
+ "quoted_words": "(1) Rozhodnutie o povinnosti na náhradu nákladov výkonu trestu podľa § 65 ods. 1 zákona zákona vydá riaditeľ ústavu.",
+ "reason": "'zákona zákona': the word is printed twice",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/1991/431",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "cs",
+ "provision_key": "p:00dv5ye1e",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "d381aa75d856a2751d86f95aebc3",
+ "country": "es",
+ "kind": "Dead references",
+ "act": "estatal/real-decreto/1994/BOE-A-1994-10419",
+ "act_title": "Real Decreto 323/1994, de 28 de febrero, sobre los documentos que acompañan el transporte de productos vitivinícolas y los registros que se deben llevar en el sector vitivinícola.",
+ "provision": "estatal/real-decreto/1994/BOE-A-1994-10419#art:1-2",
+ "quoted_words": "Las cuentas de los registros se cerrarán, al menos una vez al año, el 31 de agosto, coincidiendo con el inventario anual de existencias, de conformidad con el artículo 13, apartado 2, del Reglamento (CEE) 2238/93.",
+ "reason": "cites Reglamento (CEE) 2238/93, which is repealed since 2001-04-24 (replaced by CELEX 32001R0884)",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-10419",
+ "status": "register_attested",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hnz36a6",
+ "proof_ids": []
+}

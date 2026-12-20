@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "3b443f4e69a8ef6f661b9a8d6978",
+ "country": "rs",
+ "kind": "Repeated word",
+ "act": "zakon/2019/17-50",
+ "act_title": "Закон о туризму",
+ "provision": "zakon/2019/17-50#art:108",
+ "quoted_words": "Потврда, односно уговор из из члана 107. став 1. тачка 8) овог закона садржи податке о пружаоцу услуге, броју и датуму потврде, врсти услуге, кориснику услуге (име и презиме и контакт податке), броју моторног возила, типу, односно моделу, са регистарским бројем, периоду изнајмљивања, цени и др.",
+ "reason": "'из из': the word is printed twice",
+ "official_url": "https://www.pravno-informacioni-sistem.rs/reg/viewAct/b87887d1-f150-406a-a55f-3444283931da",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "sr",
+ "provision_key": "p:020p4d8ec",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c2bdd808619dda6d696bf50ff3fa",
+ "country": "de",
+ "kind": "Dead references",
+ "act": "bund/gesetze/pbefg",
+ "act_title": "Personenbeförderungsgesetz",
+ "provision": "bund/gesetze/pbefg#par:42b",
+ "quoted_words": "a) Anhang VII zu der Richtlinie 2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 2001 über besondere Vorschriften für Fahrzeuge zur Personenbeförderung mit mehr als acht Sitzplätzen außer dem Fahrersitz und zur Änderung der Richtlinien 70/156/EWG und 97/27/EG (ABl. L 42 vom 13",
+ "reason": "cites Richtlinie 2001/85/EG, which is repealed since 2014-10-31 (replaced by CELEX 32009R0661)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:00f4t5ga5",
+ "proof_ids": []
+}

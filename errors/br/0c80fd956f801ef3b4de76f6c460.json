@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "0c80fd956f801ef3b4de76f6c460",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2005/28433",
+ "act_title": "DECRETO Nº 28.433, DE 03 DE OUTUBRO DE 2005.",
+ "provision": "acts/decreto/2005/28433#art:1",
+ "quoted_words": "Art. 1º Fica aberto ao Orçamento Fiscal do Estado, relativo ao exercício de 2005, em favor da Universidade de Pernambuco - UPE, crédito suplementar no valor de R$ 2.000.000,00 (dois milhões de reais reais), destinado ao reforço das dotações orçamentárias a seguir discriminadas:",
+ "reason": "'reais reais': the word is printed twice",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=46648&tipo=TEXTOORIGINAL",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008crx0bd",
+ "proof_ids": []
+}

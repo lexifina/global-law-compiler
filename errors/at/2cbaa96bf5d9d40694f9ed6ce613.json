@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "2cbaa96bf5d9d40694f9ed6ce613",
+ "country": "at",
+ "kind": "Dead references",
+ "act": "bundesgesetze/2023/tamg",
+ "act_title": "",
+ "provision": "bundesgesetze/2023/tamg#par:90",
+ "quoted_words": "inne des Abs. 1 in Österreich, so kann der Anspruch auch von jeder der im Amtsblatt der Europäischen Union von der Kommission gemäß Art. 4 Abs. 3 der Richtlinie 2009/22/EG vom 23. April 2009 über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 110 vom 1. Mai 2009 S. 30, veröffen",
+ "reason": "cites Richtlinie 2009/22/EG, which is repealed since 2023-06-24 (replaced by CELEX 32020L1828)",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "de",
+ "provision_key": "p:002gcqb3d",
+ "proof_ids": []
+}
