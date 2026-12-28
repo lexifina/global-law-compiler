@@ -1,50 +1,29 @@
 # proof-id: pf-1976c432b69e
-# Separate labelled-justice enumeration. No symbolic solver, no imports from proof.
-from itertools import product
-from fractions import Fraction as F
-from math import ceil
+"""Taiwan, Constitutional Court Procedure Act article 30 as amended in 2024: how many judges can strike down a statute, among them article 30 itself?
+Text: 30(1) two thirds of the judges in office take part and more than half agree; 30(2) "不得低於十人" (at least ten take part) and "不得低於九人" (at least nine
+agree to a declaration of unconstitutionality); 30(5), (6) a separate count where more than seven are recused
+("超過七人以上", read as eight or more; the other reading, seven, is asked too).
+Encoded: judges in office, recused, otherwise excluded, taking part and in favour, as whole numbers. Assumed: no more than 15 seats (Additional Articles,
+article 5). Decided: judgment 114-Hsien-Pan-1 of 2025; the court left article 30(2) aside on constitutional grounds, which this count does not contain.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def test(name,actual,expected):
-    if actual!=expected: raise RuntimeError('FAIL %s: %s'%(name,actual))
-    print('PASS',name,actual)
-# each justice recused, absent, voting no, voting yes
-moves=set(); total=0
-for row in product('RANY',repeat=8):
-    total+=1
-    electorate=[v for v in row if v!='R']
-    votes=[v for v in electorate if v!='A']
-    yes=votes.count('Y'); n=len(electorate)
-    moves.add('wait')
-    if row.count('R')>=7: # even on more permissive trigger
-        if n>=7 and len(votes)==n and yes>=ceil(F(3*n,4)):
-            moves.add('invalidate')
-    else:
-        if len(votes)<10 and yes>n//2: moves.add('decline')
-        if len(votes)>=max(10,ceil(F(2*n,3))) and yes>n//2:
-            moves.add('interim')
-            if yes>=9: moves.add('invalidate')
-test('labelled arrangements',total,65536)
-test('from operative floor, available move types in abstraction',sorted(moves),['decline','wait'])
-# Count actual voting coalitions with three persistent nonparticipants.
-for omit in (False,True):
-    n=5 if omit else 8
-    winners=[row for row in product('NY',repeat=5)
-             if F(len(row),n)>=F(2,3) and F(row.count('Y'),n)>F(1,2)]
-    test('winning coalitions without floors, denominator '+str(n),len(winners),16 if omit else 0)
-# No shared counts or Z3 code. A person may be unseated, recused or available.
-# Four physical roles above cover the actual eight. Here finite sets enumerate
-# the denominators that could even reach the exceptional vote at any strength.
-pairs={(filled,excused) for filled in range(1,16) for excused in range(filled+1)
-       if excused>=8 and len(range(excused,filled))>=7}
-test('exceptional strength and recusal pairs',sorted(pairs),[(15,8)])
-# Independently take closure under prerequisites: either other petition can
-# supply prior relief; only an effective judgment can be extended.
-for seed in (False,True):
-    facts={'independent'} if seed else set()
-    edges={'A':{'B','independent'},'B':{'A','independent'},'extension':{'A','B'}}
-    while True:
-        more={out for out,inputs in edges.items() if inputs & facts}-facts
-        if not more:break
-        facts.update(more)
-    test('grounded results, independent source '+str(seed),sorted(facts),
-         ['A','B','extension','independent'] if seed else [])
+S, R, E, P, Y = Ints('seated recused excluded taking_part in_favour'); N = S - R - E
+counts = [S >= 0, S <= 15, R >= 0, E >= 0, N >= 0, P >= 0, P <= N, Y >= 0, Y <= P]
+share = And(3 * P >= 2 * N, 2 * Y > N)                      # 30(1): two thirds take part, more than half agree
+few = And(N >= 7, P == N, 4 * Y >= 3 * N)                   # 30(5), (6): more than seven recused, at least seven left, all take part, three quarters agree
+strike = If(R > 7, few, And(share, P >= 10, Y >= 9))         # 30(2): ten take part, nine agree
+
+always('a declaration is possible exactly with ten judges who can vote, or with 15 in office of whom eight are recused', Exists([P, Y], And(*counts, strike)) == Or(And(N >= 10, R <= 7), And(S == 15, R == 8, E == 0)), S >= 0, S <= 15, R >= 0, E >= 0, N >= 0)
+check('with eight in office no vote strikes anything down', 'unsat', counts, S == 8, strike)
+few7 = And(N >= 7, P == N, 4 * Y >= 3 * N)
+check('nor if "超過七人以上" in 30(5) already means seven recused', 'unsat', counts, S == 8, If(R >= 7, few7, And(share, P >= 10, Y >= 9)))
+check('nine in office do not help', 'unsat', counts, S == 9, strike)
+check('ten who all take part, nine in favour, do', 'sat', counts, S == 10, R == 0, E == 0, P == 10, Y == 9, strike)
+control('without 30(2) five of eight are enough', 'sat', counts, S == 8, R == 0, E == 0, share, P == 6, Y == 5)
+control('with 30(2) kept and only the count of those in office lowered to five, still nothing', 'unsat', counts, S == 8, E == 3, strike)
+done()

@@ -1,4 +1,5 @@
 # proof-id: pf-f91a2353fb84
+# not-a-proof: collects the quoted provisions; no claim about a law
 from compiler.provenance.store import StoreSource
 from compiler.provenance.produce import place_for,record,canonical_json
 import json

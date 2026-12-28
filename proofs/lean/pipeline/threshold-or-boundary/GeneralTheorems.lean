@@ -1,4 +1,6 @@
 -- proof-id: pf-bb52f9ffff17
+/- No law is encoded here. The exact specifications of the general checks collected in one file over `Library`: truth tables, readings,
+chains, time limits, calendars and intervals. `Table`, `Reading`, `Paths` and `Checks` prove the same results over the split modules. -/
 import Library
 import Std
 namespace Juris
@@ -251,6 +253,16 @@ theorem ring (ss : List Bool) :
     (follow ss false = false ∧ ∀ b, follow ss b = b) := by
   have e := complements ss
   cases h : follow ss false <;> simp [h] at e <;> simp [e,h]
+/-- A constant at the start of a chain of any length: exactly one assignment to all its members satisfies every rule. -/
+theorem anchor_chain (s : Nat → Bool) (fixed : Bool) :
+    ∃ x : Nat → Bool, (x 0 = fixed ∧ ∀ n, x (n+1) = if s n then !x n else x n) ∧
+      ∀ y : Nat → Bool, (y 0 = fixed ∧ ∀ n, y (n+1) = if s n then !y n else y n) → y = x := by
+  let x : Nat → Bool := fun n => Nat.rec fixed (fun n b => if s n then !b else b) n
+  refine ⟨x,⟨rfl,fun _ => rfl⟩,fun y ⟨h,k⟩ => funext fun n => ?_⟩
+  induction n with
+  | zero => exact h
+  | succ n ih => rw [k n,ih]
+/-- The value at the end of the chain. This is true of every function; the content is in `anchor_chain`. -/
 theorem anchor (ss : List Bool) (fixed : Bool) :
     ∃ b, follow ss fixed = b ∧ ∀ c, follow ss fixed = c → c = b := by
   exact ⟨_,rfl,fun _ h => h.symm⟩
@@ -566,3 +578,11 @@ theorem time_yes (es : List Edge) (x : Times)
     (p : (es.all (fun e => decide (x e.1 - x e.2.1 ≤ e.2.2))) = true) : possible es :=
   ⟨x,by simpa [onTime] using p⟩
 end Juris
+
+/-! Controls: each decision procedure refuses a neighbouring input. -/
+example : Juris.unsat [[(0,true)],[(0,false)]] = true ∧ Juris.unsat [[(0,true)],[(1,false)]] = false := by decide
+example : Juris.conn [(1,2),(2,3)] 1 3 = true ∧ Juris.conn [(1,2),(2,3)] 3 1 = false := by decide
+example : Juris.jumps [1,3] = true ∧ Juris.jumps [1,2,3] = false := by decide
+example : Juris.badDate 1900 2 29 = true ∧ Juris.badDate 2000 2 29 = false := by decide
+example : Juris.balanced 0 [1,-1] = true ∧ Juris.balanced 0 [-1,1] = false := by decide
+example : Juris.touch (1,3) (3,4) = true ∧ Juris.touch (1,2) (3,4) = false := by decide

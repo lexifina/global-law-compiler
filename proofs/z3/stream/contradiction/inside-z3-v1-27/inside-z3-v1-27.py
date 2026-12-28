@@ -1,12 +1,11 @@
 # proof-id: pf-55a6617a6143
-"""inside-z3-v1-27 (supersedes inside-v1-27): date 2005-02-07, stated weekday 4 (0=Monday), computed 0. Claim check weekday_claim(2005,2,7,4) must be unsat; mutation weekday_claim(2005,2,7,0) must be sat.
+"""Isle of Man, Temporary Suspension of Parking Places Order 2005 (SD 43/05), article 3.
+Text: "until 6.00 p.m. on Friday 7th February 2005".
+Encoded: the printed date in the Gregorian calendar, in force there since 1752. Assumed: nothing else.
 """
-import sys, os
-pass  # a local setup line (host or path) is not published
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
 import inside_z3 as Q
-def ev(e):
-    out = eval("Q." + e); return (out[0], (out[1],)) if isinstance(out, tuple) else (out, ())
-r1 = Q.run(*ev('weekday_claim(2005,2,7,4)')[:1], show=ev('weekday_claim(2005,2,7,4)')[1], memo=False)[0]
-r2 = Q.run(*ev('weekday_claim(2005,2,7,0)')[:1], show=ev('weekday_claim(2005,2,7,0)')[1], memo=False)[0]
-assert (r1, r2) == ('unsat', 'sat'), (r1, r2)
-print("OK", r1, r2)
+
+Q.weekday_is_wrong(2005, 2, 7, 'Friday')

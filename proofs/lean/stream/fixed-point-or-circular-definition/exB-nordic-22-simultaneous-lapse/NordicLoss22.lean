@@ -133,6 +133,67 @@ theorem no_uniform_reading (post : α → Bool) (a b c : α)
   · have h := pair_post_post post a b hab pa pb
     exact ⟨a, b, hab, Or.inl ⟨_, _, h.1, h.2.1, h.2.2⟩⟩
 
+/-- Exact, any set of states, holdings and profile of readings: the consistent outcomes are these and no others. One held
+nationality survives alone, if its state reads its test POST or it is the only one held; or nothing survives, when every
+state whose nationality is held reads PRE and sees another one. -/
+theorem fix_iff (post H x : α → Bool) : Fix post H x ↔
+    (∃ a, H a = true ∧ (post a = true ∨ ∀ j, j ≠ a → H j = false) ∧ x = single a) ∨
+    ((∀ a, H a = true → post a = false ∧ ∃ j, j ≠ a ∧ H j = true) ∧ ∀ i, x i = false) := by
+  constructor
+  · rintro ⟨sub, h⟩
+    by_cases e : ∃ a, x a = true
+    · obtain ⟨a, ha⟩ := e
+      have hH := sub a ha
+      have r := (h a hH).1 ha
+      have others : ∀ j, j ≠ a → x j = false := by
+        intro j hj
+        have := r j hj
+        cases pa : post a
+        · rw [pa] at this
+          cases xj : x j
+          · rfl
+          · rw [sub j xj] at this; simp at this
+        · rw [pa] at this; simpa using this
+      refine .inl ⟨a, hH, ?_, ?_⟩
+      · cases pa : post a
+        · exact .inr fun j hj => by have := r j hj; rw [pa] at this; simpa using this
+        · exact .inl rfl
+      · funext i
+        by_cases hi : i = a
+        · subst hi; simp [single, ha]
+        · simp [single, hi, others i hi]
+    · have none : ∀ i, x i = false := fun i => by
+        cases xi : x i
+        · rfl
+        · exact absurd ⟨i, xi⟩ e
+      refine .inr ⟨fun a ha => ?_, none⟩
+      have r : ¬ ∀ j, j ≠ a → (if post a then x j else H j) = false := fun q => by
+        have := (h a ha).2 q
+        rw [none a] at this; exact Bool.false_ne_true this
+      cases pa : post a
+      · refine ⟨rfl, Classical.byContradiction fun q => r fun j hj => ?_⟩
+        rw [pa]
+        cases Hj : H j
+        · simp [Hj]
+        · exact absurd ⟨j, hj, Hj⟩ q
+      · exact absurd (fun j _ => by rw [pa]; simp [none j]) r
+  · rintro (⟨a, ha, c, rfl⟩ | ⟨h, none⟩)
+    · refine ⟨fun i hi => by have e : i = a := of_decide_eq_true hi; subst e; exact ha, fun i hi => ⟨fun q j hj => ?_, fun q => ?_⟩⟩
+      · have e : i = a := of_decide_eq_true q
+        subst e
+        rcases c with c | c
+        · simp [c, single, hj]
+        · cases post i <;> simp [single, hj, c j hj]
+      · by_cases e : i = a
+        · simp [single, e]
+        · have := q a (fun z => e z.symm)
+          cases pi : post i <;> rw [pi] at this <;> simp [single, ha] at this
+    · refine ⟨fun i hi => by rw [none i] at hi; exact absurd hi Bool.false_ne_true, fun i hi => ⟨fun q => ?_, fun q => ?_⟩⟩
+      · rw [none i] at q; exact absurd q Bool.false_ne_true
+      · obtain ⟨pi, j, hj, Hj⟩ := h i hi
+        have := q j hj
+        rw [pi] at this; simp [Hj] at this
+
 end General
 
 /-! ## Part 2. The five laws as enacted: exhaustive census (bit i: 0 DK, 1 NO, 2 SE, 3 IS, 4 FI). -/
@@ -208,5 +269,6 @@ theorem order_decides : ((List.range 32).all fun H => H == 0 ||
 end Nordic
 
 #print axioms no_uniform_reading
+#print axioms fix_iff
 #print axioms Nordic.census
 #print axioms Nordic.order_decides

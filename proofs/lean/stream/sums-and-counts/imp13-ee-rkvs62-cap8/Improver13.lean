@@ -1,4 +1,6 @@
 -- proof-id: pf-8cd618c48778
+import WllLemmas.CappedFill
+import WllLemmas.QuotaFloor
 /-!
 IMPROVER #13 (19 Dec 2026). Estonia, Riigikogu valimise seadus § 62(2)-(8) (held text, version
 RT I 24.05.2024, 10; amendment history 2002-2026 checked by the lead). Lead
@@ -40,48 +42,27 @@ def completes (T : Nat) : List Party → List Nat → Nat → Prop
   | p :: ps, x :: xs, R => x ≤ cap T p ∧ x ≤ R ∧ completes T ps xs (R - x)
   | _, _, _ => False
 
-theorem complete_iff (T : Nat) : ∀ (ps : List Party) (R : Nat),
+/-- The Estonian completion is the shared "fill up to each cap" problem on the parties' caps. -/
+theorem completes_iff_fills (T : Nat) : ∀ (ps : List Party) (xs : List Nat) (R : Nat),
+    completes T ps xs R ↔ WllLemmas.CappedFill.fills (ps.map (cap T)) xs R
+  | [], [], _ | [], _ :: _, _ | _ :: _, [], _ => Iff.rfl
+  | _ :: ps, x :: _, R => and_congr_right fun _ => and_congr_right fun _ => completes_iff_fills T ps _ (R - x)
+
+theorem spare_eq (T : Nat) : ∀ ps : List Party, spare T ps = (ps.map (cap T)).sum
+  | [] => rfl
+  | p :: ps => by rw [spare, spare_eq T ps, List.map_cons, List.sum_cons]
+
+theorem complete_iff (T : Nat) (ps : List Party) (R : Nat) :
     (∃ xs, completes T ps xs R) ↔ R ≤ spare T ps := by
-  intro ps
-  induction ps with
-  | nil =>
-    intro R
-    constructor
-    · rintro ⟨xs, h⟩
-      cases xs with
-      | nil => simp [completes] at h; simp [spare, h]
-      | cons x xs => simp [completes] at h
-    · intro h
-      exact ⟨[], by simp [completes, spare] at h ⊢; omega⟩
-  | cons p ps ih =>
-    intro R
-    constructor
-    · rintro ⟨xs, h⟩
-      cases xs with
-      | nil => simp [completes] at h
-      | cons x xs =>
-        simp only [completes] at h
-        obtain ⟨h1, h2, h3⟩ := h
-        have := (ih (R - x)).1 ⟨xs, h3⟩
-        simp only [spare]; omega
-    · intro h
-      simp only [spare] at h
-      refine ⟨min R (cap T p) :: Classical.choose ((ih (R - min R (cap T p))).2 (by omega)), ?_⟩
-      simp only [completes]
-      refine ⟨by omega, by omega, ?_⟩
-      exact Classical.choose_spec ((ih (R - min R (cap T p))).2 (by omega))
+  simp only [completes_iff_fills, WllLemmas.CappedFill.fills_iff, spare_eq]
 
 /-- Face 1 (the lead): no party at the gate, so no completion for any R > 0. -/
 theorem empty_class (T : Nat) (ps : List Party) (none : ∀ p ∈ ps, gate T p.votes = false)
     (R : Nat) (hR : 0 < R) : ¬ ∃ xs, completes T ps xs R := by
-  rw [complete_iff]
-  have : spare T ps = 0 := by
-    induction ps with
-    | nil => rfl
-    | cons p ps ih =>
-      simp only [spare, cap, none p (List.mem_cons_self ..)]
-      simpa using ih (fun q hq => none q (List.mem_cons_of_mem _ hq))
-  omega
+  simp only [completes_iff_fills]
+  refine WllLemmas.CappedFill.empty_class _ (fun c hc => ?_) R hR
+  obtain ⟨p, hp, rfl⟩ := List.mem_map.1 hc
+  simp [cap, none p hp]
 
 /-- Face 2 (sibling (8)): a party passes the gate but its list is short. 1000 valid votes;
 A has 100 (10 %), 12 candidates, 2 district mandates; B has 30 (3 %), 125 candidates.
@@ -116,36 +97,32 @@ theorem lead_poll_full_list : ∃ xs, completes 30600 (poll 125) xs 89 := by
   rw [complete_iff]; decide
 
 /-- Pigeonhole helper: all below the gate gives 20·sum + n ≤ n·T. -/
-theorem below_sum (T : Nat) : ∀ vs : List Nat, (∀ v ∈ vs, gate T v = false) →
+theorem below_sum (T : Nat) (vs : List Nat) (h : ∀ v ∈ vs, gate T v = false) :
     20 * vs.sum + vs.length ≤ vs.length * T := by
-  intro vs
-  induction vs with
-  | nil => intro _; simp
-  | cons v vs ih =>
-    intro h
-    have hv := h v (List.mem_cons_self ..)
-    have hs := ih (fun w hw => h w (List.mem_cons_of_mem _ hw))
-    simp [gate] at hv
-    simp only [List.sum_cons, List.length_cons, Nat.succ_mul]
-    omega
+  have := WllLemmas.QuotaFloor.sum_bound 20 T vs (fun v hv => by have := h v hv; simp [gate] at this; omega)
+  omega
 
-/-- Party-votes reading (T = the parties' own total, T > 0): with at most 20 parties some
-party passes the gate. -/
+theorem gate_false_iff (vs : List Nat) :
+    (∀ v ∈ vs, gate vs.sum v = false) ↔ WllLemmas.QuotaFloor.allBelow 20 vs := by
+  unfold WllLemmas.QuotaFloor.allBelow
+  refine forall_congr' fun v => forall_congr' fun _ => ?_
+  simp [gate]; omega
+
+/-- Party-votes reading (T = the parties' own total, T > 0), exact: n parties can all stay below the gate iff n ≥ 21. -/
+theorem party_only_iff (n : Nat) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, gate vs.sum v = false) ↔ 21 ≤ n := by
+  simp only [gate_false_iff]
+  exact WllLemmas.QuotaFloor.all_below_iff 20 n
+
+/-- With at most 20 parties some party passes the gate. -/
 theorem party_only_needs_21 (vs : List Nat) (hn : vs.length ≤ 20) (hT : 0 < vs.sum) :
     ∃ v ∈ vs, gate vs.sum v = true := by
   apply Classical.byContradiction
   intro hno
-  have hall : ∀ v ∈ vs, gate vs.sum v = false := by
-    intro v hv
+  have := (party_only_iff vs.length).1 ⟨vs, rfl, hT, fun v hv => by
     cases hg : gate vs.sum v
     · rfl
-    · exact absurd ⟨v, hv, hg⟩ hno
-  have h := below_sum vs.sum vs hall
-  have hne : 0 < vs.length := by
-    cases vs with
-    | nil => simp at hT
-    | cons _ _ => simp
-  have : vs.length * vs.sum ≤ 20 * vs.sum := Nat.mul_le_mul_right _ hn
+    · exact absurd ⟨v, hv, hg⟩ hno⟩
   omega
 
 /-- ... and 21 equal parties are all below it, for any positive vote: 21 is the minimum. -/
@@ -163,6 +140,7 @@ theorem boundary : gate 2000 100 = true ∧ gate 2000 99 = false := by decide
 #print axioms empty_class
 #print axioms short_list
 #print axioms party_only_needs_21
+#print axioms party_only_iff
 #print axioms boundary
 #print axioms lead_poll_face2
 #print axioms lead_poll_full_list

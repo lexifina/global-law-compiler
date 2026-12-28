@@ -66,3 +66,7 @@ REQUIRED = {
 # Fields with a closed list, checked when present (table.field -> ENUMS key)
 ENUM_FIELDS = {(k.split(".")[0], k.split(".")[1]): k for k in ENUMS if not k.startswith("segment.")}
 UNKNOWN_LICENCE = {"", "unknown", "not_recorded", None}
+# Table 31: holdings whose records state the retrieval as a calendar day only. A row of these holdings
+# may give retrieved_on (YYYY-MM-DD) with retrieved_precision "day" in place of retrieved_at. Closed list:
+# in every other holding a row with no commit and no release needs a retrieval time (UTC).
+DAY_PRECISION_HOLDINGS = frozenset({"/data/lint/intl/corpora/un-treaties"})

@@ -1,14 +1,27 @@
 # proof-id: pf-850b545f50c1
+"""Australia, Personal Property Securities Act 2009 sections 62, 63 and 64: a seller, a purchase lender and an accounts financier each rank ahead of the next.
+Text (held act): 62(2) a purchase money interest in inventory "or its proceeds", registered when the goods arrive, has priority over other interests; 63 the
+seller's purchase money interest over any other one; 64(1), "despite subsection 62(2)", an interest in an account for new value over the purchase money
+interest in it as proceeds, if registered before the latter was perfected and registered; 140 distribution by priority.
+Encoded: registration, delivery, sale and advance as ordered moments; each priority as a condition on them; the payment of one fund of 110 on debts of 60, 40
+and 80 (thousands). Assumed: valid agreements, one account, no control, no chattel paper, no notice under 64(1)(b) unless stated.
+The other readings of sections 55, 59, 61, 63 and 64 and what they lead to are asked one by one; which one a court would take is not decided here.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+import re
 import z3 as z
+from z3 import *
+import claim
+from claim import always, control, done, equal
+
+CONTROL = re.compile(r'''^omit |notice also|no new value|repaired order|completely paid elsewhere|^s55 reset''')
+def ask(label, want, *facts): return claim.check(label, str(want), *facts, control=bool(CONTROL.search(label)))
 from itertools import permutations
 
-def test(label,condition,expected=z.unsat,show=()):
-    s=z.Solver(); s.add(condition); result=s.check()
-    if result!=expected: print("FAIL",label,result,expected); raise RuntimeError(label)
-    print('PASS',label,result,*([str(x)+'='+str(s.model().eval(x)) for x in show] if show else []))
+def test(label, condition, expected=z.unsat, show=()): ask(label, expected, condition)
 
-if z.get_version_string()!='4.13.3': raise RuntimeError(z.get_version_string())
-print('PASS Z3',z.get_version_string())
 # S seller; L acquisition loan; F accounts loan. Event coordinates, not days.
 S,L,F=range(3); parties='SLF'
 r=z.Ints('regS regL regF'); delivery,sale,advance=z.Ints('delivery sale advance')
@@ -112,8 +125,7 @@ for name,pred,expected in [
         result=solver.check()
         if result==z.unknown:raise RuntimeError(name)
         if result==z.sat:possible.append(''.join(parties[i] for i in q))
-    if possible!=([expected] if expected else []):raise RuntimeError((name,possible))
-    print('PASS derived queues',name,possible)
+    equal('queues left: '+name,possible,[expected] if expected else [])
 # s3 highest priority as existence condition; even allowing all possible
 # additional edges, no direct defeat may remain for a highest creditor.
 test('s3 unbeaten required with arbitrary extra edges',z.And(*(p[e] for e in pairs),
@@ -129,12 +141,11 @@ test('s64 seller completely paid elsewhere',z.And(allocation,rec==6000000),z.sat
 # After earlier effective replies suppose a blocked party can no longer
 # reply. Each party tries once in sequence; a reply bars its junior.
 for seq in permutations(range(3)):
-    active=[z.BoolVal(True)]*3
+    active=[True]*3                                      # worked out step by step, nothing is unknown
     for i in seq:
         j=(i+1)%3
-        active[j]=z.And(active[j],z.Not(active[i]))
-    test('live replies '+' '.join(parties[i] for i in seq)+' leave other than one',
-         z.Sum([z.If(a,1,0) for a in active])!=1)
+        active[j]=active[j] and not active[i]
+    equal('live replies '+' '.join(parties[i] for i in seq)+': parties left',sum(active),1)
 # Prove edge minimality and independently derive the tiers from the
 # operative predicates, without stipulating a queue in the payout query.
 win={(S,L):sl,(L,F):lf,(F,S):fs,(L,S):z.BoolVal(False),
@@ -159,3 +170,4 @@ for collector,expected in [(S,[30,0,80]),(L,[60,40,10]),(F,[0,40,70])]:
     test(label,candidate,z.sat,x)
     test(label+' other payout',z.And(candidate,z.Or(*(a!=b for a,b in zip(x,expected)))))
     test(label+' exclusive tiers after broad s59',z.And(closure,local(p)))
+done()

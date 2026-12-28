@@ -1,6 +1,20 @@
 # proof-id: pf-990fef4e0cc9
-"""First-claim chain, including infeasible uncovered rows and automatic changes."""
+"""Australia, Social Security Act 1991 sections 23(2), 44(1), 1064, 1070L, 1070W and Administration Act 1999 section 98: the first day of two rent-paying partners.
+Text: the rows of section 1070L (full cap where the partner is not receiving an increased pension, half where he is), 1070W (when a pension is "increased").
+Encoded: rent R, threshold T, whether the couple's rent is halved, base B, cap F, income Y at the figure H + 2B + F; 1070W is used in one direction only.
+Assumed: first claims of one day, no earlier payment, notice, veteran or work case. The same two answers as in proof.py follow from the raw rent figures.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+import re
+import z3 as z
 from z3 import *
+import claim
+from claim import always, control, done, equal
+
+CONTROL = re.compile(r'''uncovered row''')
+def ask(label, want, *facts): return claim.check(label, str(want), *facts, control=bool(CONTROL.search(label)))
 F,B,H,T,R,Y=Reals('F B H threshold household income')
 share=Bool('halve_expense')
 facts=[F>0,B>0,H>=0,T>=0,R/2>=T+2*F/26,Y==H+2*B+F]
@@ -35,10 +49,7 @@ for i in range(2):
                  And(rec[i],starts,bank[i]), # 98(2)
                  notice[i],prior[i],cash[i],veteran[i], # other routes in report
                  And(prior[i],Or(work[i],work[j]))]
-def test(msg,extra,want=unsat,complete=True):
-    s=Solver(); s.add(*(facts+rules+(rows if complete else [])+extra))
-    result=s.check();print(msg,result)
-    if result!=want: raise RuntimeError(msg)
+def test(msg,extra,want=unsat,complete=True): ask(msg, want, *(facts+rules+(rows if complete else [])+extra))
 for mode in (True,False):
     for who in (0,1):
         test('raw rent, halve='+str(mode)+' winner='+str(who),
@@ -50,3 +61,4 @@ test('unexpected award, rate or card from raw inputs',
 # The fallback half calculation is then hypothetical, not a statutory row.
 test('uncovered row if raised without receipt permitted',
      [Not(And(*rows)),Not(rec[0]),Not(rec[1])],sat,False)
+done()

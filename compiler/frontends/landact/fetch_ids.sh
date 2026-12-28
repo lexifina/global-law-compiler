@@ -1,9 +1,4 @@
 #!/bin/bash
-# Fetch the identity core (compiler/ids) at the pinned commit into this clone as an UNTRACKED copy
-# (not on main yet; nothing of it is committed on this branch). Usage: fetch_ids.sh [commit]
-set -eu
-ref=${1:-97e42aad3cd9de74dd704ed90738f0651e7b2425}
-git fetch -q origin glc-core-id
-rm -rf compiler/ids
-git archive "$ref" compiler/ids | tar -x
-echo "identity core at $(git rev-parse --short=12 "$ref") in compiler/ids (untracked)"
+# Make the identity core (compiler/ids) available at this family's pinned commit, without deleting anything:
+# does nothing when compiler/ids is tracked (it has been on main since the core landed). Usage: fetch_ids.sh [commit]
+exec bash "$(dirname "$0")/../repo_prov/fetch_ids.sh" "${1:-97e42aad3cd9de74dd704ed90738f0651e7b2425}"

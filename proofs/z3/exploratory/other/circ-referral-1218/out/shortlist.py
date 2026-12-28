@@ -1,4 +1,5 @@
 # proof-id: pf-2695204d57f4
+# not-a-proof: lists pairs of provisions that cite each other, to choose what to read; no claim about a law
 # Optional, reads only directed identifier pairs. Not needed to verify the proof.
 from pathlib import Path
 import duckdb

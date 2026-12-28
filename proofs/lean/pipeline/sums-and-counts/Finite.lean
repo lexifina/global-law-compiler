@@ -87,3 +87,8 @@ theorem neither_spec (a b : Nat) : decide (a+b = 0) = true ↔ a = 0 ∧ b = 0 :
 theorem both_spec (a b : Nat) : decide ([a,b].all (· == 1) = true) = true ↔ a = 1 ∧ b = 1 := by
   simp
 end Juris
+
+/-! Controls: a limit is not exceeded by an equal value: the check with `≤` in place of `<` fails the specification. -/
+example : ¬ (decide ((5:Int) ≤ 5) = true ↔ ∃ x : Int, x ≤ 5 ∧ 5 < x) := by
+  intro h; obtain ⟨x, a, b⟩ := h.1 rfl; omega
+example : Juris.omitted [1,2] [1,3] = true ∧ Juris.omitted [1,2,3] [1,3] = false := by decide

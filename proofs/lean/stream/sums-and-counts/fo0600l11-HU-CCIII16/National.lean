@@ -55,7 +55,6 @@ def Cast (p : Poll) : Prop := 0 < p.party ∧ 0 < p.single ∧ p.turnout ≤ 600
   179*p.single+100 < 179*p.winner ∧ 180*p.single+100 < 180*p.winner
 def Base (p : Poll) := MapOK ∧ Dates p ∧ Field p ∧ Cast p
 def poll : Poll := ⟨21,500,93,80,68,50,45,36,34,6,19,525,25,15,210,0,0⟩
-set_option maxRecDepth 4096 in
 theorem reachable : Base poll := by unfold Base Dates Field Cast MapOK; decide
 -- §§14,15,16a 'összes érvényes szavazat', 'mandátumszerzésre jogosult párt':
 -- losing fragments added only AFTER qualification; independent surplus has no party.
@@ -69,18 +68,46 @@ example : raw poll = 477000 ∧ total poll = 10017000 ∧ counted poll = 0 := by
 def Full (p : Poll) (a : List (Fin p.k)) : Prop := a.length = 93
 -- §16fa 'a 14. § (1) és (2) bekezdése alapján'; §14(1) 'legalább öt százalékát'.
 def Gate (p : Poll) (a : List (Fin p.k)) : Prop := ∀ _i ∈ a, 5*total p ≤ 100*raw p
-theorem conflict (p : Poll) (ok : Base p) (many : 20 < p.k) (a : List (Fin p.k))
+/-- Only one vote for each party is used, no date, signature or name. -/
+theorem conflict_any (p : Poll) (votes : 0 < p.party) (many : 20 < p.k) (a : List (Fin p.k))
     (full : Full p a) (gate : Gate p a) : False := by
-  have pos : 0 < raw p := Nat.mul_pos (by decide) ok.2.2.2.1
+  have pos : 0 < raw p := Nat.mul_pos (by decide) votes
   have low := Nat.mul_lt_mul_of_pos_right many pos
   unfold Full at full
   apply WllLemmas.NoRecipient.impossible (fun _ => raw p) (total p) 100 5 (raw p)
     (fun _ => Nat.le_refl _) _ a (by omega) gate
   unfold total
   omega
+theorem conflict (p : Poll) (ok : Base p) (many : 20 < p.k) (a : List (Fin p.k))
+    (full : Full p a) (gate : Gate p a) : False := conflict_any p ok.2.2.2.1 many a full gate
 theorem noResult (a : List (Fin poll.k)) : ¬ (Full poll a ∧ Gate poll a) :=
   fun h => conflict poll reachable (by decide) a h.1 h.2
 #print axioms reachable
 #print axioms conflict
 #print axioms noResult
+/-- Exact, every poll of this kind, lawful or not: the 93 seats can be given iff there is a party and either there are at
+most 20 or none has a vote. -/
+theorem full_any_iff (p : Poll) : (∃ a, Full p a ∧ Gate p a) ↔ 0 < p.k ∧ (p.k ≤ 20 ∨ p.party = 0) := by
+  constructor
+  · rintro ⟨a, f, g⟩
+    refine ⟨?_, ?_⟩
+    · cases a with
+      | nil => cases f
+      | cons x _ => exact Nat.lt_of_le_of_lt (Nat.zero_le _) x.isLt
+    · by_cases z : p.party = 0
+      · exact .inr z
+      · exact .inl (Nat.le_of_not_lt fun many => conflict_any p (Nat.pos_of_ne_zero z) many a f g)
+  · rintro ⟨k, h⟩
+    refine ⟨List.replicate 93 ⟨0, k⟩, List.length_replicate, fun _ _ => ?_⟩
+    unfold total
+    rcases h with few | z
+    · have := Nat.mul_le_mul_right (raw p) few
+      omega
+    · simp [raw, z]
+/-- Exact, every lawful poll of this kind: the 93 seats can be given iff there are at most 20 parties. The planted fault
+is one party fewer than in `poll`. -/
+theorem full_iff (p : Poll) (ok : Base p) : (∃ a, Full p a ∧ Gate p a) ↔ p.k ≤ 20 := by
+  have h1 := ok.2.2.2.1; have h2 := ok.2.2.1.1
+  rw [full_any_iff]; omega
 end National
+#print axioms National.full_iff

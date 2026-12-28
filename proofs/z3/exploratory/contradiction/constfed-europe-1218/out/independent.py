@@ -1,63 +1,48 @@
 # proof-id: pf-26adae302d3c
-from itertools import product
-from sys import exit
-# Independent enumeration by disposition, with expected counterexamples specified as bit strings.
-def cases(n,judge,expected,label):
-    delta=[]
-    for row in product((0,1),repeat=n):
-        if judge(*row): delta.append(''.join(map(str,row)))
-    ok=delta==expected
-    print(('PASS' if ok else 'FAIL'),label,2**n,'rows; conflicts:',','.join(delta))
-    if not ok: exit(1)
+"""Five constitutional clauses of Belgium, Germany, Austria and Switzerland against the rule a court applied: where exactly do the two answers part?
+Text (constitutions in the held texts): Belgium article 159 "ne ... appliqueront ... qu'autant qu'ils seront conformes aux lois"; Germany articles 5(2) and
+19(3); Switzerland article 121(3)-(5); Austria article 141(1) "auf das Verfahrensergebnis von Einfluss war". Courts: Belgian Constitutional
+Court 18/2012; BVerfG 1 BvR 2150/08 and 1 BvR 1916/09; Federal Supreme Court 6B_209/2018; Austrian Constitutional Court W I 6/2016.
+Encoded: for each clause the answer of its words alone and the answer of the court's rule, over the facts that either one uses.
+Assumed: the words are read as a complete answer. Each court gave reasons for reading them otherwise; a difference here is not a finding of error.
+The vote figures are those of W I 6/2016, paragraphs 509 and 510.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def hospitals(valid,protected,carveout):
-    if valid: return False
-    # invalidity requires refusal. Can the claimant still get it?
-    if carveout: return False
-    return protected
+def part(name, words, court, where, near):
+    """The two answers differ exactly in the case `where`; `near` is that case with one fact changed."""
+    check(f'{name}: the answers can differ', 'sat', words != court)
+    always(f'{name}: they differ exactly in one kind of case', (words != court) == where)
+    control(f'{name}: with one fact changed they agree', 'unsat', near, words != court)
 
-def rally(g,y,h,special,material):
-    if not material: return False # neither approves
-    if any([g,y,h]): return False # ordinary permission on both sides
-    return special
+lawful, kept, criminal = Bools('lawful effects_kept criminal_charge')
+part('Belgium, an annulled decree whose effects are kept', Not(lawful), And(Not(lawful), Or(Not(kept), criminal)), And(Not(lawful), kept, Not(criminal)), And(Not(lawful), kept, criminal))
+general, youth, honour, history, safeguards = Bools('general_law youth honour nazi_glorification other_safeguards')
+part('Germany, a law on opinions that is not general', And(Or(general, youth, honour), safeguards), And(Or(general, youth, honour, history), safeguards),
+     And(Not(Or(general, youth, honour)), history, safeguards), And(history, safeguards, honour))
+foreign, robbery, hardship, public = Bools('foreign listed_conviction severe_hardship public_interest_prevails')
+part('Switzerland, expulsion after a listed conviction', And(foreign, robbery), And(foreign, robbery, Or(Not(hardship), public)), And(foreign, robbery, hardship, Not(public)), And(foreign, robbery, hardship, public))
+domestic, suitable, eu, link = Bools('domestic suitable_right eu_seat link_to_germany')
+part('Germany, rights of a company from another EU state', And(domestic, suitable), And(suitable, Or(domestic, And(eu, link))), And(Not(domestic), suitable, eu, link), And(Not(domestic), suitable, eu, Not(link)))
+breach, changed, possible = Bools('breach changed_result could_change_result')
+coherent = Implies(changed, possible)
+check('Austria: the answers can differ', 'sat', coherent, And(breach, changed) != And(breach, possible))
+always('Austria: they differ exactly when the breach could have changed the result and did not', (And(breach, changed) != And(breach, possible)) == And(breach, possible, Not(changed)), coherent)
+control('Austria: a breach that did change it', 'unsat', coherent, breach, changed, And(breach, changed) != And(breach, possible))
 
-def removal(foreign,conviction,severe,public):
-    if not all([foreign,conviction]): return False
-    if public: return False
-    return severe
-
-def rights(local,suitable,eu,link):
-    if local or not suitable: return False
-    return all([eu,link])
-cases(3,hospitals,['010'],'BE')
-cases(5,rally,['00011'],'DE speech')
-cases(4,removal,['1110'],'CH')
-cases(4,rights,['0111'],'DE company')
-
-def vote(breach,changed,possible):
-    if changed and not possible: return False # incoherent
-    if not breach or changed: return False
-    return possible
-cases(3,vote,['101'],'AT (incl. two incoherent rows skipped)')
-# Independent disposition intersection, with a nearby control for each core reading.
-def clash(direct,same,loss):
-    choices={'waive','order'}
-    if all((direct,same,loss)): choices.remove('waive')
-    return not choices.intersection({'waive'})
-cases(3,clash,['111'],'CH no common disposition')
-for label,f,w,t in [('BE exception',hospitals,'010','011'),('DE honour',rally,'00011','00111'),
- ('CH public interest',removal,'1110','1111'),('DE connection',rights,'0111','0110'),
- ('AT actual change',vote,'101','111')]:
-    good=f(*map(int,w)) and not f(*map(int,t))
-    print('PASS' if good else 'FAIL',label,w,'->',t)
-    if not good: exit(1)
-# Independent arithmetic: reconstruct the exposed totals district by district.
-rows = [(5208,8341,265),(4201,3193,204),(1305,2138,55),(1955,2258,119),
-        (2217,2637,103),(3757,6119,266),(686,890,51),(1457,1375,89),
-        (2312,3626,247),(7596,7903,402),(3785,2831,178)]
-a,b,i=map(sum,zip(*rows))
-margin=2251517-2220654
-wins=[k for k in range(b+1) if margin-2*k<0]
-if (a,b,i,margin,min(wins),2*b+i-margin)!=(34479,41311,1979,30863,15432,53738):
-    raise SystemExit('FAIL election table')
-print('PASS election table 11 districts; first reversal 15432; extreme lead 53738')
+# Switzerland once more: no order satisfies both at that point
+order = Bool('expel')
+check('Switzerland: an order fits both rules', 'unsat', foreign, robbery, hardship, Not(public), order == And(foreign, robbery), order == And(foreign, robbery, Or(Not(hardship), public)))
+# Austria: how many votes had to move
+ROWS = [(5208,8341,265),(4201,3193,204),(1305,2138,55),(1955,2258,119),(2217,2637,103),(3757,6119,266),(686,890,51),(1457,1375,89),(2312,3626,247),(7596,7903,402),(3785,2831,178)]
+loser, winner, void, moved, lead = Ints('loser winner void moved lead')
+table = [loser == Sum([r[0] for r in ROWS]), winner == Sum([r[1] for r in ROWS]), void == Sum([r[2] for r in ROWS]), lead == 2251517 - 2220654]
+always('the eleven districts give 34,479, 41,311 and 1,979 votes, 77,769 together', And(loser == 34479, winner == 41311, void == 1979, loser + winner + void == 77769), table)
+always('moving votes of the winner reverses the result exactly from 15,432 on', (lead - 2 * moved < 0) == (moved >= 15432), table, moved >= 0)
+check('that many were in the exposed pool', 'sat', table, moved == 15432, moved <= winner)
+control('one vote fewer leaves it', 'unsat', table, moved == 15431, lead - 2 * moved < 0)
+done()

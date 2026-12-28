@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 import time
 from multiprocessing import get_context
 
@@ -32,7 +33,7 @@ def shards(paths, size=SHARD):
 
 def tree_stats(b, stats, stated_rows):
     """Brief fields per tree from the bundle's own tables (not from the parse's counters)."""
-    nodes, unparsed, root_file = {}, {}, {}
+    nodes, unparsed = {}, {}
     for n in b.rows("node"):
         t = n["tree_id"]
         nodes[t] = nodes.get(t, 0) + 1
@@ -79,7 +80,8 @@ def one_shard(arg):
                            "eligible_n": g["elig_n"], "size": SHARD}
     b.manifest["ids"] = b1.IDS
     tmp = d + ".tmp"
-    os.makedirs(tmp, exist_ok=True)
+    if os.path.exists(tmp):          # left by a stopped run; Bundle.save never removes files
+        shutil.rmtree(tmp)
     b.save(tmp)
     st = tree_stats(b, stats, rows)
     b1._jl(os.path.join(tmp, "stats.jsonl"), st)

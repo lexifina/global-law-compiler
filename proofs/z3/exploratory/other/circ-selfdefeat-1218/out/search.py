@@ -1,4 +1,5 @@
 # proof-id: pf-c3f673b838e8
+# not-a-proof: a random search for a counterexample to a separate conjecture about shareholdings; it found none and claims nothing
 from random import Random
 r=Random(23)
 def closure(x,n):

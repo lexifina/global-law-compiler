@@ -64,3 +64,6 @@ theorem cut_spec (es : Links) (i j : Int) : ¬Walk es i j ↔
     | stay => exact u
     | more h _ ih => exact ih (m _ _ h u)
 end Juris
+
+/-! Controls: links are followed in their direction only. -/
+example : Juris.conn [(1,2),(2,3)] 1 3 = true ∧ Juris.conn [(1,2),(2,3)] 3 1 = false := by decide

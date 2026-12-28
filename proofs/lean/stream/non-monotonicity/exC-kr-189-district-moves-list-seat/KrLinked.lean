@@ -71,3 +71,6 @@ theorem base_trigger : linkedAll 3 districts2024 = [43, 60, 39, 5, 0, 0] := by d
 -- the reverse direction is inert: the actual X winners turned into DP or PPP winners (I = 1 or 0) change nothing
 theorem inert_I1 : adjust (linkedAll 1 [0, 0, 0, 1, 162, 90]) = [14, 18, 12, 2, 0, 0] := by decide +kernel
 theorem inert_I0 : adjust (linkedAll 0 [0, 0, 0, 1, 162, 91]) = [14, 18, 12, 2, 0, 0] := by decide +kernel
+#print axioms ppp_bloc_whole_du_pays
+#print axioms base_trigger
+#print axioms inert_I0

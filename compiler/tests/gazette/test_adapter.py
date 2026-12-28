@@ -414,3 +414,34 @@ def test_bare_article_and_terminal_gap():
     labels = [n.get('label_raw') for n in b.rows('node') if n['kind'] == 'provision']
     assert labels == [None] + [f'Article {i}' for i in (*range(2, 9), 10)]
     all_pass(b)
+
+
+def test_failed_blob_hash_reaches_the_manifest(tmp_path, monkeypatch):
+    """The shard is saved, then one saved blob no longer hashes to its name."""
+    import gzip
+    import json as _j
+    from compiler.frontends.gazette import run as R
+    save = R.Bundle.save
+
+    def spoiled(self, path):
+        save(self, path)
+        blobs = os.path.join(path, "blobs")
+        with open(os.path.join(blobs, min(n for n in os.listdir(blobs) if len(n) == 64)), "ab") as f:
+            f.write(b"x")
+    root, scope = tmp_path / "corpus", tmp_path / "gen1"
+    root.mkdir()
+    scope.mkdir()
+    (root / "k.md").write_bytes(KEYLIST)
+    (root / "y.md").write_bytes(YAML)
+    (scope / "UNITS.json").write_text(_j.dumps({"units": [dict(unit="2:test", root=str(root), licence="CC-BY-4.0",
+                                                                corpus_commit="c1", print_derived=False)]}))
+    with gzip.open(scope / "FILES.tsv.gz", "wt") as f:
+        f.write("0\t2:test\tk\tk.md\t2\t\n0\t2:test\ty\ty.md\t3\t\n")
+    monkeypatch.setattr(R, "TAX", str(tmp_path / "none.tsv"))
+    monkeypatch.setattr(R.Bundle, "save", spoiled)
+    R.build_shard(str(scope), 0, "t")
+    d = scope / "s00"
+    em = [s for s in map(_j.loads, open(d / "stats.jsonl")) if s["route"] == "emit"]
+    assert len(em) == 2 and all(s["sha_ok"] is False for s in em)
+    man = _j.load(open(d / "manifest.json"))
+    assert man["verdicts"]["sha_ok"] == {"true": 0, "false": 2}      # the manifest agrees with the stats

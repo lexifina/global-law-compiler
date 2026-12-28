@@ -1,4 +1,5 @@
 # proof-id: pf-a90f53858d57
+# not-a-proof: counts provisions in the collection; no claim about a law
 import csv,json,collections
 from pathlib import Path
 C=collections.Counter

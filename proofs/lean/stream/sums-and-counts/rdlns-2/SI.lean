@@ -1,5 +1,5 @@
 -- proof-id: pf-0ffa8114ddf2
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 
 /-!
 RDLN-S (19 Dec 2026). Slovenia, Zakon o volitvah v državni zbor (ZVDZ), arts. 20, 89a, 90, 92
@@ -11,7 +11,7 @@ are not considered. Model: any final distribution of all the mandates (both stag
 (list, mandates) pairs whose mandates sum to the total and are positive only for lists with at least 4%.
 -/
 
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 
 namespace RDLNS.SI
 
@@ -45,18 +45,17 @@ theorem no_distribution (p : Poll) (hS : 0 < p.S) (none : ∀ i < p.n, ¬ meets 
   exact no_award (meets p) ps p.S hS (fun e he => none e.1 (hlt e he)) haw
 
 /-- Every list can stay under 4% exactly when 26 or more lists stand. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 4 100 vs.sum v) ↔ 26 ≤ n := by
-  rw [allFail_reachable_iff 4 100 n hn]; omega
+  rw [allFail_iff 4 100 n]; omega
 
-theorem getD_rep (m : Nat) : ∀ (n i : Nat), i < n → (List.replicate n m).getD i 0 = m
-  | 0, _, h => absurd h (Nat.not_lt_zero _)
-  | _ + 1, 0, _ => rfl
-  | n + 1, i + 1, h => getD_rep m n i (Nat.lt_of_succ_lt_succ h)
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 4 100 vs.sum v) ↔ 26 ≤ n := all_below_exact n
 
-theorem rep_sum (m : Nat) : ∀ n : Nat, (List.replicate n m).sum = n * m
-  | 0 => by simp
-  | n + 1 => by rw [List.replicate_succ, List.sum_cons, rep_sum m n, Nat.succ_mul]; omega
+theorem getD_rep (m : Nat) : ∀ (n i : Nat), i < n → (List.replicate n m).getD i 0 = m :=
+  WllLemmas.AwardExact.getD_rep m
+
+theorem rep_sum (m : Nat) : ∀ n : Nat, (List.replicate n m).sum = n * m := fun n => sum_rep n m
 
 /-- Equal poll: `n` lists, each with `m` votes in a unit given as `(seats, m)`. -/
 def eqUnit (n : Nat) (sm : Nat × Nat) : Unit := ⟨sm.1, List.replicate n sm.2⟩
@@ -78,14 +77,25 @@ theorem eq_natl (n i : Nat) (hi : i < n) : ∀ ls : List (Nat × Nat),
       rw [show vote (eqUnit n sm) i = sm.2 from getD_rep sm.2 n i hi, eq_natl n i hi ls]
 
 /-- With 26 or more lists sharing the votes equally, no list reaches 4%. -/
-theorem equal_none (n : Nat) (hn : 26 ≤ n) (ls : List (Nat × Nat)) (hM : 0 < (ls.map Prod.snd).sum) :
-    ∀ i < n, ¬ meets (eqPoll n ls) i := by
-  intro i hi h
+theorem natl_le (n i : Nat) : ∀ ls : List (Nat × Nat),
+    ((ls.map (eqUnit n)).map (fun u => vote u i)).sum ≤ (ls.map Prod.snd).sum
+  | [] => by simp
+  | sm :: ls => by
+      simp only [List.map_cons, List.sum_cons]
+      exact Nat.add_le_add (getD_rep_le sm.2 n i) (natl_le n i ls)
+
+theorem equal_none_any (n : Nat) (hn : 26 ≤ n) (ls : List (Nat × Nat)) (hM : 0 < (ls.map Prod.snd).sum) (i : Nat) :
+    ¬ meets (eqPoll n ls) i := by
+  intro h
   simp only [meets, passes, eqPoll, Poll.V, natl] at h
-  rw [eq_V, eq_natl n i hi] at h
+  rw [eq_V] at h
+  have := natl_le n i ls
   have hk : 4 * 26 * (ls.map Prod.snd).sum ≤ 4 * (n * (ls.map Prod.snd).sum) := by
     rw [Nat.mul_assoc]; exact Nat.mul_le_mul_left 4 (Nat.mul_le_mul_right _ hn)
   omega
+
+theorem equal_none (n : Nat) (hn : 26 ≤ n) (ls : List (Nat × Nat)) (hM : 0 < (ls.map Prod.snd).sum) :
+    ∀ i < n, ¬ meets (eqPoll n ls) i := fun i _ => equal_none_any n hn ls hM i
 
 theorem seats_pos (n : Nat) : ∀ ls : List (Nat × Nat), ls ≠ [] → (∀ sm ∈ ls, 0 < sm.1) →
     0 < ((ls.map (eqUnit n)).map Unit.seats).sum
@@ -114,6 +124,41 @@ example : (exLs.map Prod.fst).sum = 88 := by decide
 example : ¬ ∃ ps, Razdelitev (eqPoll 26 exLs) ps :=
   cannot_distribute 26 (by decide) exLs (by decide) (by decide) (by decide)
 
+/-- Exact, every poll: the mandates can be distributed iff there are none or some list has at least 4%. -/
+theorem razdelitev_iff (p : Poll) : (∃ ps, Razdelitev p ps) ↔ p.S = 0 ∨ ∃ i, i < p.n ∧ meets p i :=
+  award_index_iff (meets p) p.n p.S
+
+/-- Exact on equal polls: possible iff n ≤ 25. The planted fault is the poll one list short of the threshold: the
+mandates can be distributed. -/
+theorem equal_iff (n : Nat) (hn : 0 < n) (ls : List (Nat × Nat)) (hne : ls ≠ [])
+    (hs : ∀ sm ∈ ls, 0 < sm.1) (hM : 0 < (ls.map Prod.snd).sum) :
+    (∃ ps, Razdelitev (eqPoll n ls) ps) ↔ n ≤ 25 := by
+  rw [razdelitev_iff, or_iff_right (show (eqPoll n ls).S ≠ 0 from Nat.ne_of_gt (seats_pos n ls hne hs))]
+  constructor
+  · rintro ⟨i, hi, h⟩
+    exact Nat.le_of_not_lt fun hlt => equal_none n hlt ls hM i hi h
+  · intro h
+    refine ⟨0, hn, ?_⟩
+    unfold meets
+    rw [show (eqPoll n ls).V = n * (ls.map Prod.snd).sum from eq_V n ls,
+      show natl (eqPoll n ls) 0 = (ls.map Prod.snd).sum from eq_natl n 0 hn ls]
+    exact (equal_passes_iff 4 100 n _ hM).2 (by omega)
+
+/-- Exact on every equal poll, with no condition on units, seats or votes: possible iff there are no mandates, or there
+is a list and either there are at most 25 or nobody votes. -/
+theorem equal_exact (n : Nat) (ls : List (Nat × Nat)) : (∃ ps, Razdelitev (eqPoll n ls) ps) ↔
+    (eqPoll n ls).S = 0 ∨ (0 < n ∧ (n ≤ 25 ∨ (ls.map Prod.snd).sum = 0)) := by
+  have key (i : Nat) (hi : i < n) : meets (eqPoll n ls) i ↔ (ls.map Prod.snd).sum = 0 ∨ 4 * n ≤ 100 := by
+    unfold meets
+    rw [show (eqPoll n ls).V = n * (ls.map Prod.snd).sum from eq_V n ls,
+      show natl (eqPoll n ls) i = (ls.map Prod.snd).sum from eq_natl n i hi ls]
+    exact equal_passes_exact 4 100 n _
+  rw [razdelitev_iff]
+  refine or_congr_right ⟨?_, fun ⟨hn, h⟩ => ⟨0, hn, (key 0 hn).2 (by omega)⟩⟩
+  rintro ⟨i, hi, h⟩
+  have := (key i hi).1 h
+  exact ⟨Nat.lt_of_le_of_lt (Nat.zero_le _) hi, by omega⟩
+
 end RDLNS.SI
 
 #print axioms RDLNS.SI.no_distribution
@@ -121,3 +166,5 @@ end RDLNS.SI
 #print axioms RDLNS.SI.equal_none
 #print axioms RDLNS.SI.cannot_distribute
 #print axioms RDLNS.SI.base
+#print axioms RDLNS.SI.razdelitev_iff
+#print axioms RDLNS.SI.equal_iff

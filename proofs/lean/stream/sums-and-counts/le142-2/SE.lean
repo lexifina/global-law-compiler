@@ -1,5 +1,6 @@
 -- proof-id: pf-057f7bb60858
 import Init
+import WllLemmas.AwardExact
 namespace Riksdag
 -- RF 3:7 “partier som anmält sitt deltagande i valet”
 -- Witness: exactly 26 such parties; each has 100 valid votes in each district.
@@ -52,4 +53,25 @@ theorem blocked : ¬ fixedPossible ∧ ¬ adjustmentPossible := by
     exact no (h ⟨0, by decide⟩)
 #print axioms tally
 #print axioms blocked
+open WllLemmas.ShareGate in
+/-- Exact, any national result: some poll leaves every one of n parties under four per cent iff n ≥ 26. -/
+theorem all_below_exact (n : Nat) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 4 100 vs.sum v) ↔ parties ≤ n := by
+  rw [allFail_iff 4 100 n]
+  unfold parties; omega
+
+open WllLemmas.ShareGate in
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 4 100 vs.sum v) ↔ parties ≤ n := all_below_exact n
+
+open WllLemmas.ShareGate in
+/-- Exact for n equal parties with e > 0 votes in every district: a party may take fixed seats (four per cent
+nationally or twelve per cent locally) iff n ≤ 25. The planted fault is 25 parties: the seats can be given. -/
+theorem equal_iff (n e : Nat) (he : 0 < e) :
+    (passes 4 100 (n * (districts * e)) (districts * e) ∨ passes 12 100 (n * e) e) ↔ n ≤ 25 := by
+  rw [WllLemmas.AwardExact.equal_passes_iff 4 100 n _ (Nat.mul_pos (by decide) he),
+    WllLemmas.AwardExact.equal_passes_iff 12 100 n e he]
+  omega
 end Riksdag
+#print axioms Riksdag.all_below_iff
+#print axioms Riksdag.equal_iff

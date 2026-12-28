@@ -1,4 +1,5 @@
 -- proof-id: pf-fc1b576c21b2
+import WllLemmas.Distinct
 -- Peru Ley 16076, promulgated 1966-03-04, art 14, p:01pxpg500.
 -- Person identifiers are illustrative; offices in both organs are not counted twice.
 namespace Ayacucho
@@ -37,4 +38,14 @@ theorem overlapControl : compliant { separate with professional := 0 } := by
   unfold compliant sizeRule
   decide
 #print axioms overlapControl
+/-! The later proof le421-1r states the same for any type of persons and any assignment; both rest on
+`WllLemmas.Distinct`. -/
+/-- General: with seven different people in the seven offices, whoever they are, the board has seven members, not six. -/
+theorem separate_never (r : Appointments)
+    (d : [r.chair, r.executive, r.planner, r.professional, r.labour, r.industry, r.trade].Nodup) :
+    ¬ sizeRule (WllLemmas.Distinct.distinct
+      [r.chair, r.executive, r.planner, r.professional, r.labour, r.industry, r.trade]).length := by
+  rw [WllLemmas.Distinct.length_distinct_of_pairwise _ d]
+  simp [sizeRule]
 end Ayacucho
+#print axioms Ayacucho.separate_never

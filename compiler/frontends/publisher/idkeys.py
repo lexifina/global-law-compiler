@@ -16,8 +16,6 @@ does not date is written "undated".
 """
 from __future__ import annotations
 
-import functools
-import hashlib
 import os
 import sys
 
@@ -26,7 +24,8 @@ _ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.
 if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 from compiler.ids import CONTRACT_VERSION          # noqa: E402  (tracked from main at IDS_PIN)
-from compiler.ids import canon as _c, keys as _k   # noqa: E402
+from compiler.ids import keys as _k                # noqa: E402
+from compiler.frontends.common import contract_keys as _ck, spec_digests as _sd   # noqa: E402
 
 REF_SPEC = CONTRACT_VERSION + "@" + IDS_PIN        # manifest key_spec (not the reference profile)
 FMT = "publisher_structured"
@@ -34,28 +33,11 @@ UNDATED = "undated"
 CORE = True
 
 
-def _sha(b: bytes) -> str:
-    return hashlib.sha256(b).hexdigest()
-
-
-def _files(paths) -> str:
-    h = hashlib.sha256()
-    for p in paths:
-        with open(p, "rb") as f:
-            h.update(os.path.basename(p).encode() + b"\0" + f.read() + b"\0")
-    return h.hexdigest()
-
-
-@functools.lru_cache(maxsize=8)
 def build_spec_digests(adapter_impl: str, parser: str, label_spec: str) -> dict:
     """The four digests of table 30. schema: the core schema text files of this commit;
     adapter: the family's code digest (adapter.IMPL); rules: the parser name with its profile;
     labels: the family's label grammar."""
-    sdir = os.path.join(_ROOT, "schema", "core")
-    sch = _files(sorted(os.path.join(sdir, f) for f in os.listdir(sdir))) if os.path.isdir(sdir) \
-        else _sha(b"schema:absent")
-    return dict(schema=sch, adapter=adapter_impl, rules=_sha(parser.encode("utf-8")),
-                labels=_sha(label_spec.encode("utf-8")))
+    return _sd.build_spec_digests(_ROOT, adapter_impl, parser=parser, label_spec=label_spec)
 
 
 def recipe(parser: str) -> str:
@@ -69,6 +51,10 @@ def recipe(parser: str) -> str:
     return name + "@" + ver
 
 
+_F = _ck.Family(FMT, recipe=recipe)
+node_key, content_key, subtree_key, check_runtime = _F.node_key, _F.content_key, _F.subtree_key, _F.check_runtime
+
+
 def expression(e) -> str:
     return e if isinstance(e, str) and e.strip() else UNDATED
 
@@ -78,28 +64,11 @@ def rendition_id(expr: str, text_sha256: str, parser: str, work: str = None) -> 
     in two holdings (two works) are two renditions. Gap (marked): a registry-minted expression key, which is
     work-scoped by construction, replaces this once the expression registry runs."""
     e = expression(expr)
-    return _k.rendition_key(e if work is None else work + "@" + e, FMT, [(text_sha256, recipe(parser))])
+    return _F.rendition_id(e if work is None else work + "@" + e, text_sha256, parser)
 
 
 def tree_id(work: str, expr: str, rendition: str, digests: dict) -> str:
-    return _k.tree_key(work, expression(expr), rendition, {f: digests[f] for f in _k.BUILD_SPEC_FIELDS})
-
-
-def node_key(tree: str, path) -> str:
-    """path as the adapter builds it: [1] for the root, [1, ord, ...] below; the contract's root is []."""
-    p = list(path)
-    if not p or p[0] != 1:
-        raise ValueError("adapter paths start at the root ord 1")
-    return _k.node_key(tree, p[1:])
-
-
-def content_key(own_words: str) -> str:
-    return _k.content_key(own_words)
-
-
-def subtree_key(ckey: str, unread: bool, children, kind: str) -> str:
-    """children: (kind, ord, subtree key) in ord order; the contract hashes (kind, subtree key)."""
-    return _k.subtree_key(ckey, kind, [(k, s) for k, _o, s in children], not_read=bool(unread))
+    return _F.tree_id(work, expression(expr), rendition, digests)
 
 
 def acquisition_id(source_sha256: str, holding: str, path: str, revision: str | None,
@@ -108,7 +77,3 @@ def acquisition_id(source_sha256: str, holding: str, path: str, revision: str | 
     if revision:
         return _k.acquisition_key(source_sha256, holding, path, "commit", revision)
     return _k.acquisition_key(source_sha256, holding, path, "release", manifest_sha256 or "unreleased")
-
-
-def check_runtime() -> None:
-    _c.check_runtime()

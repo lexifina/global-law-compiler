@@ -1,36 +1,35 @@
 # proof-id: pf-daf4024b7d82
-# IMPROVER #21: NO Grunnloven 59(3)-(4) / valgloven 11-7, 11-8: compensatory seats, exact condition + pairs.
-import sys, os, z3
-pass  # a local setup line (host or path) is not published
-from wll_z3 import check_sat, overhang_conservation
-memo = '--replay' not in sys.argv
-JOB = 'IMPROVER-21'
-out = []
-c = overhang_conservation(n=6, job=JOB, use_memo=memo)
-out.append(('conservation: kept parties always take exactly 169-150 = 19; some party always kept', c['conserved'] and c['nonempty']))
+"""Norway, constitution article 59 and election act sections 11-7 and 11-8: exactly when the 19 levelling seats can be given (extends z3281).
+Text: the seats go "mellom de registrerte politiske partiene som har stilt liste i alle valgdistriktene og har fått minst fire prosent"; 11-7(5): a party with more
+district seats than its share is set aside with its votes and seats, and the count is done again.
+Encoded: any number of parties, each registered or not, with lists everywhere or not, and its votes. 169 seats, 150 of them given in the districts.
+Assumed: a party that qualifies has a list in every district, so a seat can be placed in each.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def poll(parties, blanks=0, constitution=False):
-    """parties: (registered, lists_in_all_19, votes). Gate: 4 % of party-distributed votes (Act) or of approved
-    votes incl. blanks (Constitution). Completion: C_i >= 0, C_i = 0 unless gated, sum 19 (a gated party has a
-    list in every district, so one seat per district is always placeable)."""
-    T = sum(v for _, _, v in parties) + (blanks if constitution else 0)
-    C = [z3.Int('C%d' % i) for i in range(len(parties))]
-    A = [x >= 0 for x in C] + [z3.Sum(C) == 19]
-    for i, (reg, alld, v) in enumerate(parties):
-        if not (reg and alld and 25 * v >= T): A.append(C[i] == 0)
-    return check_sat(A, show=C, job=JOB, tag='no59-pair', use_memo=memo)[0]
-
-pairs = [
- ('P1 lead: only an unregistered group, lists in all 19', poll([(False, True, 1900)]), 'unsat'),
- ('P2 same group registered', poll([(True, True, 1900)]), 'sat'),
- ('P3a registered Y in all 19 at exactly 4 % (400 of 10000)', poll([(False, True, 9600), (True, True, 400)]), 'sat'),
- ('P3b Y one vote below (399 of 10000)', poll([(False, True, 9601), (True, True, 399)]), 'unsat'),
- ('P4 registered Z with 100 % but lists in 18 districts', poll([(True, False, 10000)]), 'unsat'),
- ('P4b registered parties only, none in all 19 at 4 %: Z 18 lists 9700, Y all 19 at 300', poll([(True, False, 9700), (True, True, 300)]), 'unsat'),
- ('P5 Act denominator (party votes): Y 400 of 10000 + 10 blanks', poll([(False, True, 9600), (True, True, 400)], blanks=10), 'sat'),
- ('P5 Constitution denominator (approved incl. blanks): same poll', poll([(False, True, 9600), (True, True, 400)], blanks=10, constitution=True), 'unsat'),
-]
-for name, got, exp in pairs: out.append((f'{name}: {got} (expected {exp})', got == exp))
-ok = all(x for _, x in out)
-for line, x in out: print('OK ' if x else 'BAD', line)
-print('ALL OK' if ok else 'FAIL')
+Party = DeclareSort('Party'); u, v = Consts('u v', Party); registered, everywhere, kept = (Function(n, Party, BoolSort()) for n in ('registered', 'everywhere', 'kept'))
+votes = Function('votes', Party, IntSort()); T = Int('T'); gate = lambda u: And(registered(u), everywhere(u), 25 * votes(u) >= T)
+winner = Function('winner', IntSort(), Party); d = Int('d'); given = ForAll([d], Implies(And(d >= 1, d <= 19), gate(winner(d))))
+check('nobody qualifies: not one seat can be given', 'unsat', ForAll([u], Not(gate(u))), given)
+check('somebody qualifies: giving that party all 19 fits the rule on who may have them', 'unsat', gate(v), ForAll([d], winner(d) == v), Not(given))
+# 11-7(5): after the last recount every party still in the count has a share of at least its district seats. Sums over parties.
+share, inside, aside, others = Ints('share_of_kept seats_of_kept seats_of_those_set_aside seats_of_the_rest')
+count = [inside >= 0, aside >= 0, others >= 0, inside + aside + others == 150, share == 169 - aside - others]
+always('for any number of parties: those kept in the count always get exactly 19 more than their district seats', share - inside == 19, count)
+check('and someone is always kept: the parties set aside cannot all have more seats than their shares', 'unsat', count, inside == 0, aside > 169 - others)
+def poll(*parties, blank=0):
+    total = sum(p[2] for p in parties) + blank
+    return any(r and all_ and 25 * n >= total for r, all_, n in parties)
+from claim import equal
+equal('exactly 4% (400 of 10,000) is enough', poll((False, True, 9600), (True, True, 400)), True)
+equal('one vote less is not', poll((False, True, 9601), (True, True, 399)), False)
+equal('all votes but lists in 18 districts is not', poll((True, False, 10000)), False)
+equal('ten blank votes counted in, 400 of 10,010 is not', poll((False, True, 9600), (True, True, 400), blank=10), False)
+control('the rule without "registered": an unregistered group could have them', 'sat', Not(registered(v)), everywhere(v), 25 * votes(v) >= T, ForAll([d], winner(d) == v),
+        ForAll([d], And(everywhere(winner(d)), 25 * votes(winner(d)) >= T)))
+control('without the recount of 11-7(5) the extra seats need not be 19', 'sat', inside >= 0, aside >= 0, inside + aside == 150, share == 169, share - inside != 19)
+done()

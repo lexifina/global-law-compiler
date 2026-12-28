@@ -1,38 +1,29 @@
 # proof-id: pf-6bc0ca9e5736
-# Python 3; z3-solver 5.5.0, cvc5 1.5.0. See prereg/1.md for exact premises.
-import json,re,sys,hashlib,z3,cvc5
+"""Türkiye, regulation 18830 (Plato vocational school), article 24: the row "85-80 | BA | 3,5" holds no mark or doubles another.
+Text: the table gives 90-100 AA 4, 85-80 BA 3,5, 80-84 BB 3, 70-79 CB 2,5, 60-69 CC 2, 55-59 DC 1,5, 50-54 DD 1, 35-49 FD 0,5, 0-34 FF 0.
+Encoded: the mark as a real number from 0 to 100; a mark in a row has that row's grade and one coefficient. Two readings of "85-80": as printed
+(85 up to 80), and from 80 to 85.
+Assumed: the held text is the version of February 2016; a later table may differ.
+"""
+import sys
 from pathlib import Path
-seed=int(sys.argv[1]); P=json.loads(Path('places.json').read_text());assert P['status']=='RESOLVED'
-for a,p in zip(P['files'],P['record']['places'],strict=True):
- assert hashlib.sha256(a['quoted'].encode()).hexdigest()==p['quote_sha256'] and a['key']==p['provision_key']
-q,w,method,fallback=[a['quoted'] for a in P['files']]
-assert '100 puan' in q and 'katsayıları aşağıdaki tabloda' in q
-weights=list(map(int,re.findall(r'%(\d+)',w)));assert weights==[40,60]
-rows={g:(int(x),int(y),int(float(v.replace(',','.'))*2)) for x,y,g,v in re.findall(r'(?m)^(\d+)-(\d+) \| (\w+) \| ([\d,]+)$',q)}
-assert len(rows)==9
-print(seed,z3.get_version_string(),cvc5.__version__)
-def check(mode,change):
- R=rows.copy()
- if change=='delete':del R['BA']
- if change=='repair':R['BA']=(85,89,R['BA'][2]) # counterfactual only
- # Each row has a mark. At every interior mark 81..83 one doubled coefficient
- # must serve every applicable row. No assumption of global coverage.
- f=[]
- for g,(l,h,d) in R.items():
-  if mode=='descending':l,h=sorted((l,h))
-  m=z3.Int('witness_'+g);f.extend([0<=m,m<=100,l<=m,m<=h])
-  for i in range(81,84):
-   mark=z3.Int('score_'+str(i)); coef=z3.Int('twice_'+str(i))
-   f.extend([100*mark==sum(b*i for b in weights),z3.Implies(z3.And(l<=mark,mark<=h),coef==d)])
- s=z3.Solver();s.set(timeout=3000,random_seed=seed);s.add(*f)
- smt='(set-logic QF_LIA)\n'+s.sexpr()+'\n(check-sat)'
- t=cvc5.Solver(cvc5.TermManager());t.setOption('tlimit-per','3000');parser=cvc5.InputParser(t)
- parser.setStringInput(cvc5.InputLanguage.SMT_LIB_2_6,smt,'test');output=''
- while True:
-  cmd=parser.nextCommand()
-  if cmd.isNull():break
-  output+=cmd.invoke(t,parser.getSymbolManager())
- a=str(s.check());b=output.strip();print(mode,change,a,b)
- assert a==b==('unsat' if change=='held' else 'sat')
-for mode in ['ordered','descending']:
- for change in ['held','delete','repair']:check(mode,change)
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+x, c = Reals('mark coefficient'); domain = [x >= 0, x <= 100]
+rows = dict(AA=(90, 100, 4), BA=(85, 80, 3.5), BB=(80, 84, 3), CB=(70, 79, 2.5), CC=(60, 69, 2), DC=(55, 59, 1.5), DD=(50, 54, 1), FD=(35, 49, .5), FF=(0, 34, 0))
+def inside(r): return And(x >= r[0], x <= r[1])
+def two(rows): return Or(*[And(inside(a), inside(b)) for i, a in enumerate(rows.values()) for b in list(rows.values())[:i] if a[2] != b[2]])
+turned = {**rows, 'BA': (80, 85, 3.5)}; mended = {**rows, 'BA': (85, 89, 3.5)}
+check('as printed: no mark gives BA', 'unsat', domain, inside(rows['BA']))
+for g, r in rows.items():
+    if g != 'BA': check(f'as printed: some mark gives {g}', 'sat', domain, inside(r))
+always('as printed: the whole marks without a grade are 85 to 89', Not(Or(*[inside(r) for r in rows.values()])) == And(x >= 85, x <= 89), domain, IsInt(x))
+always('turned round: a mark has two coefficients exactly from 80 to 84', two(turned) == And(x >= 80, x <= 84), domain)
+check('turned round: no single coefficient at 82', 'unsat', domain, x == 82, [Implies(inside(r), c == r[2]) for r in turned.values()])
+always('turned round: the whole marks without a grade are 86 to 89', Not(Or(*[inside(r) for r in turned.values()])) == And(x >= 86, x <= 89), domain, IsInt(x))
+control('with 85-89 for BA, no mark has two coefficients', 'unsat', domain, two(mended))
+control('with 85-89 for BA, every whole mark has a grade', 'unsat', domain, IsInt(x), Not(Or(*[inside(r) for r in mended.values()])))
+control('with 85-89 for BA, some mark gives BA', 'sat', domain, inside(mended['BA']))
+done()

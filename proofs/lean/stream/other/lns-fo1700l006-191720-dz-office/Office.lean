@@ -76,4 +76,21 @@ theorem published (u : MapOfUnits) (s : Stock) : ¬ plan u s := by
 #print axioms base
 #print axioms sensitive
 #print axioms published
+/-- Exact, any numbers of directorates and residences: the four posts can be spread as art 2 says iff the workshop
+heads equal the residences, the fleet heads the directorates, and each mixed row has a post for every unit. -/
+theorem allocation_iff (u : MapOfUnits) (s : Stock) : allocation u s ↔
+    s.shop = u.homes.length ∧ s.fleet = u.dirs.length ∧
+      u.dirs.length + u.homes.length ≤ s.store ∧ u.dirs.length + u.homes.length ≤ s.inside := by
+  have c : ∀ n, covers u n ↔ u.dirs.length + u.homes.length ≤ n := by
+    intro n
+    unfold covers eachOne
+    simp only [fixedMass, both, List.length_append, List.length_map, Nat.mul_one]
+    exact ⟨fun ⟨k, h, t⟩ => h ▸ t, fun h => ⟨_, rfl, h⟩⟩
+  unfold allocation eachOne
+  rw [c, c, fixedMass, fixedMass, Nat.mul_one, Nat.mul_one]
+/-- Control: with 447 posts in each mixed row (59 + 388) the published workshop and fleet figures can be spread. -/
+theorem repaired : allocation ⟨List.range 59, List.range 388⟩ ⟨751,447,447,388,59⟩ := by
+  rw [allocation_iff]; simp
 end Office
+#print axioms Office.allocation_iff
+#print axioms Office.repaired

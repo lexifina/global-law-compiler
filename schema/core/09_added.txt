@@ -132,6 +132,8 @@ commit|hash|C|For repositories: the commit that holds these bytes.|`cef0007f8c4a
 release|text|C|For bulk releases: the release file, with its own hash and size.|`Freemium_jade_global_20261108-140000.tar.gz`, 1,321,670,142 bytes, `87ab671358a3…`
 retrieved_from|address|C|Where the bytes came from, as exactly as known (document address, not a site root).|`https://www.riigiteataja.ee/akt/121112026044`
 retrieved_at|time (UTC)|C|When they were fetched.|`2026-12-15T05:49:26Z` (crawl of the Podlaskie journal site, 29 requests)
+retrieved_on|date|C|The day they were fetched, where the holding recorded a day and no time. Given in place of `retrieved_at`, never beside it and never widened to a time; accepted only for the holdings listed in the harness (`DAY_PRECISION_HOLDINGS`; today the UN treaty files).|`2026-12-14`
+retrieved_precision|choice|C|Stated with `retrieved_on`: `day`.|`day`
 robots_state|choice|R|`allowed`, `bulk_release` (no crawl), `not_recorded`. A disallowed address is never fetched, so it never has a row.|`bulk_release` (French administrative courts)
 licence|text|R|Licence or legal basis for holding and re-publishing, as the publisher states it. Unknown rights count as closed: nothing built on the file may leave the server.|"non-commercial share-alike" (the research data set behind our Strasbourg court copy)
 terms_clause|text|O|The clause of the site terms that the licence rests on, quoted.|not recorded in any unit today

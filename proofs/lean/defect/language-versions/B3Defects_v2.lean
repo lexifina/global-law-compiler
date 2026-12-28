@@ -6,8 +6,14 @@
   `∃ v, Separates s a b v` and the least such input follow from Versions.check_correct; `_at` states both
   versions' answers at a realistic case, proved from the meaning (eval) by decide, not through the checker.
   Band tables: `Overlap` / `Gap` from B3Bands.overlap_of_check / gap_of_check.
+  Compared with the official text on 23 December 2026, both versions of all 14 leads: the Official Journal text and the latest consolidated text,
+  as published by the Publications Office of the European Union, with the corrigenda in each language quoted.
+  Every quote is in the provision named. Two leads are withdrawn as differences in the law in force: a corrigendum
+  has since corrected one version (see their docstrings). The passages of two leads have been replaced since; those statements hold of
+  the text as first published.
 -/
 import VProof
+import Exact
 import B3Bands
 namespace B3.Defects_v2
 open Versions B3
@@ -25,6 +31,9 @@ theorem eu_31994l0033_3_c_en_ro_differ : ∃ v, Separates eu_31994l0033_3_c_en_r
 theorem eu_31994l0033_3_c_en_ro_differ_least : ∀ v, Separates eu_31994l0033_3_c_en_ro_differ_s eu_31994l0033_3_c_en_ro_differ_a eu_31994l0033_3_c_en_ro_differ_b v → LexLe [18] v :=
   ((check_correct _ _ _).2 _ eu_31994l0033_3_c_en_ro_differ_check).2
 theorem eu_31994l0033_3_c_en_ro_differ_at : eval [18] eu_31994l0033_3_c_en_ro_differ_a = false ∧ eval [18] eu_31994l0033_3_c_en_ro_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_31994l0033_3_c_en_ro_differ_exact : ∀ v, Valid eu_31994l0033_3_c_en_ro_differ_s v → (eval v eu_31994l0033_3_c_en_ro_differ_a ≠ eval v eu_31994l0033_3_c_en_ro_differ_b ↔
+    eval v (.cmp 0 .eq 18) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EC) No 261/2004 (air passenger rights), Art. 14(1) (notice text) (authentic versions: boundary). Facts: 0: delay in minutes. condition = the notice addresses the passenger (DE FR IT NL RO: at least two hours; ES Art. 14(2) also "al menos dos horas").
     en: «If you are denied boarding or if your flight is cancelled or delayed for at least two hours»
@@ -39,11 +48,15 @@ theorem eu_32004r0261_14_1_en_es_differ : ∃ v, Separates eu_32004r0261_14_1_en
 theorem eu_32004r0261_14_1_en_es_differ_least : ∀ v, Separates eu_32004r0261_14_1_en_es_differ_s eu_32004r0261_14_1_en_es_differ_a eu_32004r0261_14_1_en_es_differ_b v → LexLe [120] v :=
   ((check_correct _ _ _).2 _ eu_32004r0261_14_1_en_es_differ_check).2
 theorem eu_32004r0261_14_1_en_es_differ_at : eval [120] eu_32004r0261_14_1_en_es_differ_a = true ∧ eval [120] eu_32004r0261_14_1_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32004r0261_14_1_en_es_differ_exact : ∀ v, Valid eu_32004r0261_14_1_en_es_differ_s v → (eval v eu_32004r0261_14_1_en_es_differ_a ≠ eval v eu_32004r0261_14_1_en_es_differ_b ↔
+    eval v (.cmp 0 .eq 120) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2006/126/EC (driving licences), Annex I, harmonised Union code 76 (authentic versions: opposite direction). Facts: 0: maximum authorised mass of the trailer in kg. condition = the code 76 restriction covers the combination (DE FR ES NL RO read as EN: mehr als / dépasse / exceda de / meer dan / depășește 750 kg).
     en: «Restricted to category C vehicles the maximum authorised mass of which does not exceed 7 500 kg (C1), attached to a trailer the maximum authorised mass of which exceeds 750 kg»
     it: «Limitata ai veicoli della categoria C con massa limite non superiore a 7 500 kg (C1) con rimorchio di massa limite non superiore a 750 kg»
-    Least separating input [1]; realistic case [1000]: en true, it false. -/
+    Least separating input [1]; realistic case [1000]: en true, it false.
+    Since replaced: the list of codes in the consolidated text of 1 November 2020 no longer has code 76. The statement holds of the Official Journal text as first published. -/
 def eu_32006l0126_annex_i_code76_en_it_differ_s : Schema := [⟨1, none⟩]
 def eu_32006l0126_annex_i_code76_en_it_differ_a : Cond := (.cmp 0 .gt 750)
 def eu_32006l0126_annex_i_code76_en_it_differ_b : Cond := (.cmp 0 .le 750)
@@ -53,11 +66,15 @@ theorem eu_32006l0126_annex_i_code76_en_it_differ : ∃ v, Separates eu_32006l01
 theorem eu_32006l0126_annex_i_code76_en_it_differ_least : ∀ v, Separates eu_32006l0126_annex_i_code76_en_it_differ_s eu_32006l0126_annex_i_code76_en_it_differ_a eu_32006l0126_annex_i_code76_en_it_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ eu_32006l0126_annex_i_code76_en_it_differ_check).2
 theorem eu_32006l0126_annex_i_code76_en_it_differ_at : eval [1000] eu_32006l0126_annex_i_code76_en_it_differ_a = true ∧ eval [1000] eu_32006l0126_annex_i_code76_en_it_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32006l0126_annex_i_code76_en_it_differ_exact : ∀ v, Valid eu_32006l0126_annex_i_code76_en_it_differ_s v → (eval v eu_32006l0126_annex_i_code76_en_it_differ_a ≠ eval v eu_32006l0126_annex_i_code76_en_it_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2006/126/EC (driving licences), Annex I, harmonised Union code 77 (authentic versions: opposite direction). Facts: 0: maximum authorised mass of the trailer in kg. condition = the code 77 restriction covers the combination (DE FR ES NL RO read as EN: mehr als / dépasse / exceda de / meer dan / depășește 750 kg).
     en: «category D vehicles with not more than 16 passenger seats, excluding the driver's seat (D1), attached to a trailer the maximum authorised mass of which exceeds 750 kg»
     it: «Limitata a veicoli di categoria D con non più di 16 posti a sedere, oltre a quello del conducente (D1) con rimorchio di massa limite non superiore a 750 kg»
-    Least separating input [1]; realistic case [1000]: en true, it false. -/
+    Least separating input [1]; realistic case [1000]: en true, it false.
+    Since replaced: the list of codes in the consolidated text of 1 November 2020 no longer has code 77. The statement holds of the Official Journal text as first published. -/
 def eu_32006l0126_annex_i_code77_en_it_differ_s : Schema := [⟨1, none⟩]
 def eu_32006l0126_annex_i_code77_en_it_differ_a : Cond := (.cmp 0 .gt 750)
 def eu_32006l0126_annex_i_code77_en_it_differ_b : Cond := (.cmp 0 .le 750)
@@ -67,6 +84,9 @@ theorem eu_32006l0126_annex_i_code77_en_it_differ : ∃ v, Separates eu_32006l01
 theorem eu_32006l0126_annex_i_code77_en_it_differ_least : ∀ v, Separates eu_32006l0126_annex_i_code77_en_it_differ_s eu_32006l0126_annex_i_code77_en_it_differ_a eu_32006l0126_annex_i_code77_en_it_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ eu_32006l0126_annex_i_code77_en_it_differ_check).2
 theorem eu_32006l0126_annex_i_code77_en_it_differ_at : eval [1000] eu_32006l0126_annex_i_code77_en_it_differ_a = true ∧ eval [1000] eu_32006l0126_annex_i_code77_en_it_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32006l0126_annex_i_code77_en_it_differ_exact : ∀ v, Valid eu_32006l0126_annex_i_code77_en_it_differ_s v → (eval v eu_32006l0126_annex_i_code77_en_it_differ_a ≠ eval v eu_32006l0126_annex_i_code77_en_it_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EC) No 561/2006 (drivers’ hours), Art. 8(2) (authentic versions: boundary). Facts: 0: hours of the daily rest falling within the 24-hour period. condition = the daily rest is a reduced daily rest period (DE FR IT RO ES read as EN); 11 hours is the regular daily rest.
     en: «If the portion of the daily rest period which falls within that 24 hour period is at least nine hours but less than 11 hours»
@@ -81,6 +101,9 @@ theorem eu_32006r0561_8_2_en_nl_differ : ∃ v, Separates eu_32006r0561_8_2_en_n
 theorem eu_32006r0561_8_2_en_nl_differ_least : ∀ v, Separates eu_32006r0561_8_2_en_nl_differ_s eu_32006r0561_8_2_en_nl_differ_a eu_32006r0561_8_2_en_nl_differ_b v → LexLe [11] v :=
   ((check_correct _ _ _).2 _ eu_32006r0561_8_2_en_nl_differ_check).2
 theorem eu_32006r0561_8_2_en_nl_differ_at : eval [11] eu_32006r0561_8_2_en_nl_differ_a = false ∧ eval [11] eu_32006r0561_8_2_en_nl_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32006r0561_8_2_en_nl_differ_exact : ∀ v, Valid eu_32006r0561_8_2_en_nl_differ_s v → (eval v eu_32006r0561_8_2_en_nl_differ_a ≠ eval v eu_32006r0561_8_2_en_nl_differ_b ↔
+    eval v (.cmp 0 .eq 11) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 1177/2010 (sea and inland waterway passengers), Art. 11, point (i) (authentic versions: opposite direction). Facts: 0: minutes before the published embarkation time of the time stipulated by the carrier. condition = the stipulated time is allowed (DE FR IT ES RO read as EN: höchstens / ne doit pas précéder de plus de / non preceda di oltre / no más de / nu ... cu mai mult de).
     en: «(i) at a time stipulated in writing by the carrier which shall not be more than 60 minutes before the published embarkation time»
@@ -95,11 +118,16 @@ theorem eu_32010r1177_11_i_en_nl_differ : ∃ v, Separates eu_32010r1177_11_i_en
 theorem eu_32010r1177_11_i_en_nl_differ_least : ∀ v, Separates eu_32010r1177_11_i_en_nl_differ_s eu_32010r1177_11_i_en_nl_differ_a eu_32010r1177_11_i_en_nl_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32010r1177_11_i_en_nl_differ_check).2
 theorem eu_32010r1177_11_i_en_nl_differ_at : eval [30] eu_32010r1177_11_i_en_nl_differ_a = true ∧ eval [30] eu_32010r1177_11_i_en_nl_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32010r1177_11_i_en_nl_differ_exact : ∀ v, Valid eu_32010r1177_11_i_en_nl_differ_s v → (eval v eu_32010r1177_11_i_en_nl_differ_a ≠ eval v eu_32010r1177_11_i_en_nl_differ_b ↔
+    eval v (.or (.cmp 0 .le 59) (.cmp 0 .ge 61)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 1177/2010 (sea and inland waterway passengers), Art. 19(1)(b) (authentic versions: boundary). Facts: 0: scheduled journey in hours. condition = point (b) applies (DE FR IT ES RO read as EN).
     en: «(b) 2 hours in the case of a scheduled journey of more than 4 hours, but not exceeding 8 hours»
     nl: «b) twee uur in geval van een geregelde dienst van meer dan vier, maar minder dan acht uur»
-    Least separating input [8]; realistic case [8]: en true, nl false. -/
+    Least separating input [8]; realistic case [8]: en true, nl false.
+    WITHDRAWN as a difference in the law in force: the Dutch version was corrected by corrigendum 32010R1177R(03)
+    ("maar ten hoogste acht uur"). The statement holds of the Official Journal text as first published. -/
 def eu_32010r1177_19_1_b_en_nl_differ_s : Schema := [⟨0, none⟩]
 def eu_32010r1177_19_1_b_en_nl_differ_a : Cond := (.and (.cmp 0 .gt 4) (.cmp 0 .le 8))
 def eu_32010r1177_19_1_b_en_nl_differ_b : Cond := (.and (.cmp 0 .gt 4) (.cmp 0 .lt 8))
@@ -109,6 +137,9 @@ theorem eu_32010r1177_19_1_b_en_nl_differ : ∃ v, Separates eu_32010r1177_19_1_
 theorem eu_32010r1177_19_1_b_en_nl_differ_least : ∀ v, Separates eu_32010r1177_19_1_b_en_nl_differ_s eu_32010r1177_19_1_b_en_nl_differ_a eu_32010r1177_19_1_b_en_nl_differ_b v → LexLe [8] v :=
   ((check_correct _ _ _).2 _ eu_32010r1177_19_1_b_en_nl_differ_check).2
 theorem eu_32010r1177_19_1_b_en_nl_differ_at : eval [8] eu_32010r1177_19_1_b_en_nl_differ_a = true ∧ eval [8] eu_32010r1177_19_1_b_en_nl_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32010r1177_19_1_b_en_nl_differ_exact : ∀ v, Valid eu_32010r1177_19_1_b_en_nl_differ_s v → (eval v eu_32010r1177_19_1_b_en_nl_differ_a ≠ eval v eu_32010r1177_19_1_b_en_nl_differ_b ↔
+    eval v (.cmp 0 .eq 8) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 181/2011 (bus and coach passengers), Art. 14(1)(b)(ii) (authentic versions: opposite direction). Facts: 0: minutes before the published departure time at which the person presents himself. condition = presenting oneself then meets the condition (EN "no later than 30 minutes before", DE "spätestens", IT "almeno", ES "como mínimo", NL "uiterlijk" read as FR).
     fr: «ii) si aucune heure n’a été fixée, au moins trente minutes avant l’heure de départ annoncée»
@@ -123,6 +154,9 @@ theorem eu_32011r0181_14_1_b_ii_fr_ro_differ : ∃ v, Separates eu_32011r0181_14
 theorem eu_32011r0181_14_1_b_ii_fr_ro_differ_least : ∀ v, Separates eu_32011r0181_14_1_b_ii_fr_ro_differ_s eu_32011r0181_14_1_b_ii_fr_ro_differ_a eu_32011r0181_14_1_b_ii_fr_ro_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32011r0181_14_1_b_ii_fr_ro_differ_check).2
 theorem eu_32011r0181_14_1_b_ii_fr_ro_differ_at : eval [45] eu_32011r0181_14_1_b_ii_fr_ro_differ_a = true ∧ eval [45] eu_32011r0181_14_1_b_ii_fr_ro_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32011r0181_14_1_b_ii_fr_ro_differ_exact : ∀ v, Valid eu_32011r0181_14_1_b_ii_fr_ro_differ_s v → (eval v eu_32011r0181_14_1_b_ii_fr_ro_differ_a ≠ eval v eu_32011r0181_14_1_b_ii_fr_ro_differ_b ↔
+    eval v (.or (.cmp 0 .le 29) (.cmp 0 .ge 31)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2014/36/EU (seasonal workers), Art. 6 (Member States may require: point (a)) (authentic versions: opposite direction). Facts: 0: months by which the validity of the travel document exceeds the intended stay. condition = the requirement a Member State may impose is met (DE FR NL read as EN: höchstens / au maximum / ten hoogste).
     en: «(a) the period of validity to exceed the intended duration of stay by a maximum of three months»
@@ -137,6 +171,9 @@ theorem eu_32014l0036_6_a_en_ro_differ : ∃ v, Separates eu_32014l0036_6_a_en_r
 theorem eu_32014l0036_6_a_en_ro_differ_least : ∀ v, Separates eu_32014l0036_6_a_en_ro_differ_s eu_32014l0036_6_a_en_ro_differ_a eu_32014l0036_6_a_en_ro_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32014l0036_6_a_en_ro_differ_check).2
 theorem eu_32014l0036_6_a_en_ro_differ_at : eval [6] eu_32014l0036_6_a_en_ro_differ_a = false ∧ eval [6] eu_32014l0036_6_a_en_ro_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32014l0036_6_a_en_ro_differ_exact : ∀ v, Valid eu_32014l0036_6_a_en_ro_differ_s v → (eval v eu_32014l0036_6_a_en_ro_differ_a ≠ eval v eu_32014l0036_6_a_en_ro_differ_b ↔
+    eval v (.or (.cmp 0 .le 2) (.cmp 0 .ge 4)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2014/66/EU (intra-corporate transferees), Art. 18(3) (authentic versions: boundary). Facts: 0: months of the authorisation to reside and work. condition = Member States may exclude family benefits (DE FR IT NL read as EN: höchstens / n’excédant pas / non superiore / niet langer dan).
     en: «who have been authorised to reside and work in the territory of a Member State for a period not exceeding nine months»
@@ -151,6 +188,9 @@ theorem eu_32014l0066_18_3_en_es_differ : ∃ v, Separates eu_32014l0066_18_3_en
 theorem eu_32014l0066_18_3_en_es_differ_least : ∀ v, Separates eu_32014l0066_18_3_en_es_differ_s eu_32014l0066_18_3_en_es_differ_a eu_32014l0066_18_3_en_es_differ_b v → LexLe [9] v :=
   ((check_correct _ _ _).2 _ eu_32014l0066_18_3_en_es_differ_check).2
 theorem eu_32014l0066_18_3_en_es_differ_at : eval [9] eu_32014l0066_18_3_en_es_differ_a = true ∧ eval [9] eu_32014l0066_18_3_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32014l0066_18_3_en_es_differ_exact : ∀ v, Valid eu_32014l0066_18_3_en_es_differ_s v → (eval v eu_32014l0066_18_3_en_es_differ_a ≠ eval v eu_32014l0066_18_3_en_es_differ_b ↔
+    eval v (.cmp 0 .eq 9) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2014/66/EU (intra-corporate transferees), Art. 18(3) (authentic versions: boundary). Facts: 0: months of the authorisation to reside and work. condition = Member States may exclude family benefits (DE FR IT NL read as EN: höchstens / n’excédant pas / non superiore / niet langer dan).
     en: «who have been authorised to reside and work in the territory of a Member State for a period not exceeding nine months»
@@ -165,6 +205,9 @@ theorem eu_32014l0066_18_3_en_ro_differ : ∃ v, Separates eu_32014l0066_18_3_en
 theorem eu_32014l0066_18_3_en_ro_differ_least : ∀ v, Separates eu_32014l0066_18_3_en_ro_differ_s eu_32014l0066_18_3_en_ro_differ_a eu_32014l0066_18_3_en_ro_differ_b v → LexLe [9] v :=
   ((check_correct _ _ _).2 _ eu_32014l0066_18_3_en_ro_differ_check).2
 theorem eu_32014l0066_18_3_en_ro_differ_at : eval [9] eu_32014l0066_18_3_en_ro_differ_a = true ∧ eval [9] eu_32014l0066_18_3_en_ro_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32014l0066_18_3_en_ro_differ_exact : ∀ v, Valid eu_32014l0066_18_3_en_ro_differ_s v → (eval v eu_32014l0066_18_3_en_ro_differ_a ≠ eval v eu_32014l0066_18_3_en_ro_differ_b ↔
+    eval v (.cmp 0 .eq 9) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2016/801 (students, researchers, trainees), Art. 18(6) (authentic versions: different number). Facts: 0: months of validity of a trainee authorisation (training agreement of six months). condition = the validity is allowed (ES IT read as EN: seis meses como máximo / di massimo sei mesi).
     en: «shall be for the duration of the training agreement where this is shorter than six months, or for a maximum of six months»
@@ -179,6 +222,9 @@ theorem eu_32016l0801_18_6_en_nl_differ : ∃ v, Separates eu_32016l0801_18_6_en
 theorem eu_32016l0801_18_6_en_nl_differ_least : ∀ v, Separates eu_32016l0801_18_6_en_nl_differ_s eu_32016l0801_18_6_en_nl_differ_a eu_32016l0801_18_6_en_nl_differ_b v → LexLe [7] v :=
   ((check_correct _ _ _).2 _ eu_32016l0801_18_6_en_nl_differ_check).2
 theorem eu_32016l0801_18_6_en_nl_differ_at : eval [9] eu_32016l0801_18_6_en_nl_differ_a = false ∧ eval [9] eu_32016l0801_18_6_en_nl_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32016l0801_18_6_en_nl_differ_exact : ∀ v, Valid eu_32016l0801_18_6_en_nl_differ_s v → (eval v eu_32016l0801_18_6_en_nl_differ_a ≠ eval v eu_32016l0801_18_6_en_nl_differ_b ↔
+    eval v (.between 0 7 true 12 true) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2021/782 (rail passengers), Art. 28(2) (authentic versions: boundary). Facts: 0: months of the announced reply period. condition = the announced period is allowed (ES FR IT NL read as EN: menos de / moins de / inferiore a / minder dan).
     en: «inform the passenger that he or she will receive a reply within a period of less than three months from the date of receipt of the complaint»
@@ -193,14 +239,26 @@ theorem eu_32021r0782_28_2_en_de_differ : ∃ v, Separates eu_32021r0782_28_2_en
 theorem eu_32021r0782_28_2_en_de_differ_least : ∀ v, Separates eu_32021r0782_28_2_en_de_differ_s eu_32021r0782_28_2_en_de_differ_a eu_32021r0782_28_2_en_de_differ_b v → LexLe [3] v :=
   ((check_correct _ _ _).2 _ eu_32021r0782_28_2_en_de_differ_check).2
 theorem eu_32021r0782_28_2_en_de_differ_at : eval [3] eu_32021r0782_28_2_en_de_differ_a = false ∧ eval [3] eu_32021r0782_28_2_en_de_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32021r0782_28_2_en_de_differ_exact : ∀ v, Valid eu_32021r0782_28_2_en_de_differ_s v → (eval v eu_32021r0782_28_2_en_de_differ_a ≠ eval v eu_32021r0782_28_2_en_de_differ_b ↔
+    eval v (.cmp 0 .eq 3) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 1177/2010 (sea and inland waterway passengers), Art. 19(1) (Dutch version) (band table: gap). rows = the delay that gives compensation for (a) to (d); the NL version leaves a scheduled journey of exactly 8 hours in no row (EN (b) "not exceeding 8 hours").
-    nl: «a) één uur in geval van een geregelde dienst met een duur van hooguit vier uur; b) twee uur in geval van een geregelde dienst van meer dan vier, maar minder dan acht uur; c) drie uur in geval van een geregelde dienst van meer dan acht, maar ten hoogste vierentwintig uur; of d) zes uur in geval van een geregelde dienst van meer dan vierentwintig uur.» -/
+    nl: «a) één uur in geval van een geregelde dienst met een duur van hooguit vier uur; b) twee uur in geval van een geregelde dienst van meer dan vier, maar minder dan acht uur; c) drie uur in geval van een geregelde dienst van meer dan acht, maar ten hoogste vierentwintig uur; of d) zes uur in geval van een geregelde dienst van meer dan vierentwintig uur.»
+    WITHDRAWN as a difference in the law in force: the Dutch version was corrected by corrigendum 32010R1177R(03)
+    ("maar ten hoogste acht uur": the gap is closed). The statement holds of the Official Journal text as first published. -/
 def eu_32010r1177_19_1_nl_gap_s : Schema := [⟨0, none⟩]
 def eu_32010r1177_19_1_nl_gap_dom : Cond := (.cmp 0 .ge 0)
 def eu_32010r1177_19_1_nl_gap_rows : List Row := [((.cmp 0 .le 4), 1), ((.and (.cmp 0 .gt 4) (.cmp 0 .lt 8)), 2), ((.and (.cmp 0 .gt 8) (.cmp 0 .le 24)), 3), ((.cmp 0 .gt 24), 6)]
 theorem eu_32010r1177_19_1_nl_gap_check : check eu_32010r1177_19_1_nl_gap_s eu_32010r1177_19_1_nl_gap_dom (.and eu_32010r1177_19_1_nl_gap_dom (anyRow eu_32010r1177_19_1_nl_gap_rows)) = some [8] := by decide
 theorem eu_32010r1177_19_1_nl_gap : Gap eu_32010r1177_19_1_nl_gap_s eu_32010r1177_19_1_nl_gap_dom eu_32010r1177_19_1_nl_gap_rows :=
   gap_of_check _ _ _ _ eu_32010r1177_19_1_nl_gap_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem eu_32010r1177_19_1_nl_gap_exact : ∀ v, Valid eu_32010r1177_19_1_nl_gap_s v → (eval v eu_32010r1177_19_1_nl_gap_dom = true ∧ (∀ r ∈ eu_32010r1177_19_1_nl_gap_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 8) = true) := gap_exact (by decide +kernel)
+
+/-! Controls: that there is no fault, or that it is everywhere, is refused (one case). -/
+example : check eu_31994l0033_3_c_en_ro_differ_s (xor eu_31994l0033_3_c_en_ro_differ_a eu_31994l0033_3_c_en_ro_differ_b) .ff ≠ none := by decide
+example : check eu_31994l0033_3_c_en_ro_differ_s (xor eu_31994l0033_3_c_en_ro_differ_a eu_31994l0033_3_c_en_ro_differ_b) .tt ≠ none := by decide
 
 end B3.Defects_v2

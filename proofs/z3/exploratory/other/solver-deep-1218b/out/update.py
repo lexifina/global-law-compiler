@@ -1,4 +1,5 @@
 # proof-id: pf-9a9b2c397c68
+# not-a-proof: rewrites a status note; no claim about a law
 import json,hashlib
 st=json.load(open('state.json'))
 quote='\n'.join('> '+l for l in st['p']['F1']['text'].splitlines() if l)

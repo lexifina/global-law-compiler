@@ -14,8 +14,8 @@ names several keys is AMBIGUOUS, and a key held in two holdings needs the level/
 from compiler.ids.canon import IdentityError
 from compiler.ids.spans import chars_to_bytes
 
-from .model import (AMBIGUOUS, COPIES, INVALID, MISSING, RESOLVED, STALE, expression_key, form_errors, kind_of, quote_key,
-                    record_errors, reference_of, result, sha256_hex, worst)
+from .model import (AMBIGUOUS, COPIES, INVALID, MISSING, RESOLVED, STALE, artefact_of, expression_key, form_errors, kind_of,
+                    quote_key, record_errors, reference_of, result, sha256_hex, worst)
 from .urls import url_class
 
 NODE_FIELDS = ("provision_key", "address", "level", "unit", "prov_id", "act_id", "file", "line_start", "line_end",
@@ -159,12 +159,12 @@ def resolve_record(rec, src, _chain=()):
     for r in rs:
         counts[r["status"]] = counts.get(r["status"], 0) + 1
     return result(st, reasons=bad + ["%d places: %s" % (len(rs), ", ".join("%s %d" % kv for kv in sorted(counts.items())))],
-                  places=rs, artefact=(rec.get("artefact") or {}).get("id"))
+                  places=rs, artefact=artefact_of(rec).get("id"))
 
 
 def _resolve_reference(rec, ref, bad, src, chain):
     """places_by_reference: the record passes only if every registered record of the target passes (transitively)."""
-    me = (rec.get("artefact") or {}).get("id")
+    me = artefact_of(rec).get("id")
     if bad:
         return result(INVALID, reasons=bad, reference=ref, artefact=me)
     if ref in chain or len(chain) >= MAX_REF_DEPTH:

@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 import unittest
 
+from glcv.checks import day_retrieval
+
 
 def rows(folder, table):
     d = Path(os.environ.get('GLC_TEST_STORE', '/data/lint/ast-store')) / folder / 'tables'
@@ -98,8 +100,11 @@ class LegislativeSamples(unittest.TestCase):
             with self.subTest(folder=folder):
                 acquisitions = list(rows(os.getenv('GLC_' + env + '_SAMPLE', folder), 'acquisition'))
                 self.assertTrue(acquisitions)
+                # UN treaty files whose fetch was recorded as a day state that day (day_retrieval: a real
+                # day, marked as a day, in that holding only)
                 missing = [a['acquisition_id'] for a in acquisitions
-                           if not any(a.get(k) for k in ('commit', 'release', 'retrieved_at'))]
+                           if not any(a.get(k) for k in ('commit', 'release', 'retrieved_at'))
+                           and not day_retrieval(a)]
                 self.assertEqual(len(missing), 0, missing[:2])
 
     def test_gazette_annex_siblings(self):

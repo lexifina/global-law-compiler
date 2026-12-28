@@ -8,7 +8,7 @@ Contents: [core record types](#core-record-types-schemacore), [identity rows](#i
 
 ## Core record types (`schema/core`)
 
-31 record types, 246 fields. Required: R in the files; conditional (C): required when the condition in its description holds; optional (O). "Links to" lists the record types a field points at, from its type and the tables its description names.
+31 record types, 248 fields. Required: R in the files; conditional (C): required when the condition in its description holds; optional (O). "Links to" lists the record types a field points at, from its type and the tables its description names.
 
 | No. | Record type | One row per | Key fields | Links to |
 |---:|---|---|---|---|
@@ -563,6 +563,8 @@ Table `acquisition`, [09_added.txt](../schema/core/09_added.txt): one row per ti
 | `release` | text | conditional | - | For bulk releases: the release file, with its own hash and size. |
 | `retrieved_from` | address | conditional | - | Where the bytes came from, as exactly as known (document address, not a site root). |
 | `retrieved_at` | time (UTC) | conditional | - | When they were fetched. |
+| `retrieved_on` | date | conditional | - | The day they were fetched, where the holding recorded a day and no time. |
+| `retrieved_precision` | choice | conditional | - | Stated with `retrieved_on`: `day`. |
 | `robots_state` | choice | required | - | `allowed`, `bulk_release`, `not_recorded`. |
 | `licence` | text | required | - | Licence or legal basis for holding and re-publishing, as the publisher states it. |
 | `terms_clause` | text | optional | - | The clause of the site terms that the licence rests on, quoted. |
@@ -812,7 +814,7 @@ Fields of one place (required: `PLACE_REQUIRED` in `model.py`, code):
 | `expression_key` | `e:` + 64 lower-case hex: `compiler/ids/keys.pexpr_key(text)` | required | the words of the version cited |
 | `text_sha256` | 64 lower-case hex | required | SHA-256 of the node text (UTF-8), the index column |
 | `snapshot` | `s:` + 64 lower-case hex | required | the index state read: must be the snapshot of the tree actually read |
-| `level` | one of `national`, `nat2`, `sub`, `local`, `intl`, `idx-fix`, `idx-fix2` (code) | required | which holding |
+| `level` | one of `national`, `nat2`, `sub`, `local`, `intl`, `idx-fix`, `idx-fix2`, `jud` (code) | required | which holding |
 | `unit` | text | required | the unit within the level |
 | `span` | `{text_sha256, start, end}`, UTF-8 bytes, 0-based, end exclusive | required | `span.text_sha256` equals the place's `text_sha256` |
 | `quote_sha256` | 64 lower-case hex | required | SHA-256 of the exact bytes `text[start:end]` |

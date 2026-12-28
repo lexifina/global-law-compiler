@@ -1,58 +1,45 @@
 # proof-id: pf-e63c8a80e1ac
-# Independently assign institutional permissions as sets; no proof-file inputs.
-from itertools import product
+"""Eight constitutional clauses of India, Canada and Argentina against the rule a court applied: where exactly do the two answers part?
+Text and courts: India article 368(4) (no amendment "shall be called in question in any court on any ground") and the judgment on the 99th Amendment; article
+323A(2)(d) and L. Chandra Kumar; article 124(2) and 124A; article 31B and I.R. Coelho; Canada Constitution Act 1982 section 52(1) ("of no force or effect")
+and 2020 SCC 38; Argentina article 99(4) (new appointment at 75) and Fallos 322:1616, reversed by 340:257.
+Encoded: the answer of the words and the answer of the court's rule over the facts either uses; dates as numbers year*10000 + month*100 + day.
+Assumed: the words are read as a complete answer. A difference shows what the court's rule adds, not that the court was wrong.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def test(label, claim):
-    print('PASS' if claim else 'FAIL', label)
-    if not claim: raise SystemExit(1)
+def part(name, words, court, where, near, *domain):
+    check(f'{name}: the answers can differ', 'sat', domain, words != court)
+    always(f'{name}: they differ exactly in one kind of case', (words != court) == where, domain)
+    control(f'{name}: with one fact changed they agree', 'unsat', domain, near, words != court)
 
-# One event = (object, forum, ground, time); full Cartesian bar vs observed rulings.
-objects = {'shield','appointment','tribunal','listed insertion','ordinary executive action'}
-events = set(product(objects, ['SC','HC'], ['structure','procedure'], ['before','after']))
-observed = {('appointment','SC','structure','after'),('tribunal','SC','structure','after')}
-blocked = {e for e in events if e[0] != 'ordinary executive action'}
-test('both adjudications forbidden by printed shield', observed <= blocked)
-test('no shared yes/no assignment', not any(observed <= allowed and not blocked & allowed
-    for allowed in (set(combo) for combo in [[],list(observed)[:1],list(observed)[1:],observed])))
-remainingBars = blocked - {e for e in events if e[0] in objects - {"ordinary executive action"}}
-test("disable shield: both possible", observed.isdisjoint(remainingBars))
-forums = {'SC136','HC226','HC227','SC32'}
-remaining = forums - {'HC226','HC227','SC32'}
-test('special leave does not retain local review', remaining == {'SC136'} and 'HC226' not in remaining)
-test('preserve core jurisdiction', {'HC226','HC227'} <= (remaining | {'HC226','HC227','SC32'}))
-files = [set(),{'commission'},{'panel'},{'panel','commission'}]
-test('recommendation disagreements', [i for i,x in enumerate(files) if
-     ('commission' in x) != ('panel' in x)] == [1,2])
-# domain: newly challenged listed rights violations or already upheld listed violations
-from datetime import date
-dates = [date(1973,4,23),date(1973,4,24),date(2001,1,1)]
-entries = set(product(dates,['core','ordinary'],['upheld','fresh']))
-removed = {e for e in entries if e[0] >= dates[1]} - {e for e in entries if 'ordinary' in e or 'upheld' in e}
-test('exact lost entries among twelve', removed == {(d,'core','fresh') for d in dates[1:]})
-# Argentina. Of all 16 files only three lack a complete pair after both triggers.
-bench=set(product(['waiting','elapsed'],[74,75],['none','new'],['no','yes']))
-expired={x for x in bench if x[:2]==('elapsed',75)}
-renewed={x for x in bench if x[2:]==('new','yes')}
-test('three files split by competence',expired-renewed=={
- ('elapsed',75,'none','yes'),('elapsed',75,'none','no'),('elapsed',75,'new','no')})
-# Ontario: start with all due, subtract released files. 3 legal states,
-# 4 suspension states and 2 choices each of class and personal remedy.
-ca=set(product(['in','out'],['breach','saved','override'],
-    ['pending','denied','expired','unsupported'],['released','bound']))
-bound={f for f in ca if f[-1]=='bound'}
-struck={f for f in ca if f[:2]==('in','breach')}
-now=bound-struck
-later=bound-{f for f in struck if f[2]!='pending'}
-test('Ontario precise additional obligation',later-now=={('in','breach','pending','bound')})
-test('Ontario domain and containment',len(ca)==48 and len(now)==20 and now<later)
-# Sets of possible statutory mandates supporting the delayed rule.
-grants=set(product([0,1],repeat=5)) # appoint, tenure, connection, prohibition, transition
-eligible={g for g in grants if g[3:]==(0,1)}
-strict={g for g in eligible if g[1]}
-defer=eligible-{g for g in eligible if not g[1] and 0 in (g[0],g[2])}
-test('sole added mandate',defer-strict=={(1,0,1,0,1)} and strict<defer)
-allForums=forums|{'industrial','ordinary'}
-saved={'industrial','SC136','SC32'}
-test('statute versus constitutional minimum', saved-remaining=={'industrial','SC32'} and
-     (allForums-saved)=={'HC226','HC227','ordinary'})
-test('statute after partial invalidity',allForums-(saved|{'HC226','HC227'})=={'ordinary'})
+amendment, core = Bools('purported_amendment destroys_basic_structure')
+part('India 368(4), may a court examine an amendment', Not(amendment), Or(Not(amendment), core), And(amendment, core), And(amendment, Not(core)))
+bar = Function('barred', IntSort(), BoolSort()); a, t = Ints('appointments tribunals')
+check('India 368(4): if every amendment is barred, no ruling on one is possible', 'unsat', ForAll([a], bar(a)), Not(bar(t)))
+control('India 368(4): without the clause two rulings are', 'sat', Not(bar(a)), Not(bar(t)), a != t)
+
+SC136, HC, SC32, LABOUR, OTHER = range(5); f = Int('forum'); forum = [f >= 0, f <= 4]
+words, act, ruling = f == SC136, Or(f == SC136, f == LABOUR, f == SC32), lambda open_: Or(open_, f == HC, f == SC32)
+part('India 323A(2)(d), which court may hear a service dispute', words, ruling(words), Or(f == HC, f == SC32), f == SC136, *forum)
+part('India, section 28 of the Tribunals Act 1985', act, ruling(act), f == HC, f == LABOUR, *forum)
+
+commission, collegium = Bools('commission_recommends collegium_recommends')
+part('India 124(2), whose recommendation is needed', commission, collegium, Xor(commission, collegium), And(commission, collegium))
+day = Int('day_listed'); listed, violates, structural, upheld = Bools('listed violates_rights damages_core upheld_before')
+CUT = 19730424
+part('India 31B, is a listed law immune', listed, And(listed, Not(And(day >= CUT, violates, structural, Not(upheld)))), And(listed, day >= CUT, violates, structural, Not(upheld)), And(listed, day == CUT - 1), Implies(structural, violates))
+
+in_class, breach, running, personal = Bools('in_class breach suspension_running personal_relief')
+now = Not(Or(personal, And(in_class, breach))); later = Not(Or(personal, And(in_class, breach, Not(running))))
+part('Canada 52(1), does the duty to report bind during a suspended declaration', now, later, And(in_class, breach, running, Not(personal)), And(in_class, breach, Not(running)))
+always('Canada: the suspension only adds duties', Implies(now, later))
+
+age = Int('age'); renewed, in_mandate, delay_over = Bools('reappointed_with_consent convention_had_power five_years_over')
+part('Argentina 99(4), may a judge stay at 75 without a new appointment', Not(And(age >= 75, delay_over, Not(renewed))), Not(And(in_mandate, age >= 75, delay_over, Not(renewed))),
+     And(Not(in_mandate), age >= 75, delay_over, Not(renewed)), And(age == 74, Not(in_mandate)), age >= 0)
+done()

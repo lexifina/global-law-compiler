@@ -45,11 +45,21 @@ theorem empty_possible_iff (ks : List Kind) :
 theorem needs_seven (ks : List Kind) (h : ks.length ≤ 6) : ¬ 20 < (ks.map units).sum := by
   have := units_le ks; omega
 
-/-- With every list below its bar, R = 93 - pref > 0 seats remain (pref <= 13: one
-preferential mandate per nationality list, one list per national self-government, 13
-nationalities in Annex 1 of Act CLXXIX of 2011): no completion of 16 gb). -/
+/-- Exact: some choice of n lists can leave the class empty iff n ≥ 7 (seven joint lists of more than two parties). -/
+theorem needs_seven_iff (n : Nat) : (∃ ks : List Kind, ks.length = n ∧ 20 < (ks.map units).sum) ↔ 7 ≤ n := by
+  constructor
+  · rintro ⟨ks, rfl, h⟩
+    have := units_le ks; omega
+  · intro h
+    refine ⟨List.replicate n .joint3, by simp, ?_⟩
+    simp only [List.map_replicate, units]
+    rw [List.sum_replicate_nat]; omega
+
+/-- With every list below its bar and any national-list seat left after the preferential mandates
+(pref < 93; the law can fill at most 13: one per nationality list, one list per national
+self-government, 13 nationalities in Annex 1 of Act CLXXIX of 2011): no completion of 16 gb). -/
 theorem no_completion (xs : List (Nat × Nat)) (h : ∀ p ∈ xs, fails (votes xs) p)
-    (pref : Nat) (hp : pref ≤ 13) :
+    (pref : Nat) (hp : pref < 93) :
     ¬ ∃ a, WllLemmas.CappedFill.fills
       (xs.map fun p => if fails (votes xs) p then 0 else 279) a (93 - pref) := by
   apply WllLemmas.CappedFill.empty_class
@@ -77,16 +87,12 @@ def j3 := List.replicate 7 ((1431000 : Nat), 15)
 def j2 := List.replicate 7 ((1431000 : Nat), 10)
 def mixed := List.replicate 8 ((477000 : Nat), 5) ++ List.replicate 13 ((477000 : Nat), 5)
 
-set_option maxRecDepth 8192 in
 example : votes lead = 10017000 ∧ (∀ p ∈ lead, fails (votes lead) p) := by decide
-set_option maxRecDepth 8192 in
 example : votes lead20 = 10017000 ∧ (∀ p ∈ lead20, ¬ fails (votes lead20) p) := by decide
-set_option maxRecDepth 8192 in
 example : votes j3 = 10017000 ∧ (∀ p ∈ j3, fails (votes j3) p) ∧
     (∀ p ∈ j2, ¬ fails (votes j2) p) := by decide
 -- 8 party lists + 13 nationality lists: all below 5 %, each nationality list reaches the
 -- preferential quota (26927), so 13 preferential seats and 80 seats with no recipient.
-set_option maxRecDepth 8192 in
 example : (∀ p ∈ mixed, fails (votes mixed) p) ∧ quota (votes mixed) = 26927 ∧
     ((List.replicate 13 (477000 : Nat)).filter (fun v => decide (quota (votes mixed) ≤ v))).length = 13 ∧
     93 - 13 = 80 := by decide
@@ -98,5 +104,6 @@ theorem mixed_stuck : ¬ ∃ a, WllLemmas.CappedFill.fills
 end Improver19
 #print axioms Improver19.empty_possible_iff
 #print axioms Improver19.needs_seven
+#print axioms Improver19.needs_seven_iff
 #print axioms Improver19.no_completion
 #print axioms Improver19.mixed_stuck

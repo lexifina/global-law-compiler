@@ -1,8 +1,7 @@
 -- proof-id: pf-d29a7eea3f3e
+-- The text behind each theorem is in formal/admission/repair/README.md, table 2. The 31 whose answer is `true` are about copies altered on purpose: the law has no such fault.
 import Juris
 open Juris
-set_option maxRecDepth 4096
-set_option maxHeartbeats 1000000
 -- Extract the proposition to the RIGHT of a proved equivalence from a Boolean program.
 def verifiedClaim {b : Bool} {P : Prop} (_ : b = true ↔ P) (sign : Bool) := if sign then P else ¬ P
 theorem checked {b : Bool} {P : Prop} {cert : b = true ↔ P} {sign : Bool} (h : b = sign) :

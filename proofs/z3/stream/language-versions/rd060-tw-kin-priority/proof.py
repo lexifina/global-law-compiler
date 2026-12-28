@@ -1,58 +1,34 @@
 # proof-id: pf-d7b4ec655718
-# Taiwan: satisfaction of written family limb, NOT permission for treatment.
-import sys,z3 as z
-from wll_z3 import rank_conflict,check_sat
-seed=int(sys.argv[1]);z.set_param('smt.random_seed',seed)
-A,O,N,X,I=z.And,z.Or,z.Not,z.Xor,z.If
-# §8-1(1): spouse, descendants, parents, siblings, grandparents,
-# great-grandparents or collateral degree 3, direct affinity degree 1.
-# Every person in a class contributes once or not at all. Record counts
-# by delivery window; not-yet-delivered letters do not enter the decision.
-def counts(k):return z.Ints(' '.join(k+str(i+1) for i in range(7)))
-y,n,l,m=map(counts,['yes','no','futureY','futureN'])
-raw=y+n+l+m;pop=[sum(r) for r in zip(y,n,l,m)]
-d=[a>=0 for a in raw]+[pop[0]<=1,pop[2]<=2]
-# Timing standardized: death declaration at 0, decision t before planned R.
-# y,n delivered (0,t], l,m after R. No mid-decision changes. All sincere.
-t,R,year,declaring,other,price=z.Ints('decision planned year declaring operator consideration')
-b=z.Bools('natural ordinaryDeath byTreating hospitalApproved categoryApproved physicianApproved will form card clinical oral')
-natural,ordinary,treat,hosp,category,phys,will,form,card,clinical,oral=b
-d += [year>=2023,declaring>0,other>0,price>=0,z.Implies(card,form)]
-base=[natural,ordinary,treat,hosp,category,phys,declaring!=other,price==0,t>0,t<R]
-silent=[N(x) for x in [will,form,card,clinical,oral]]
-# No donor expression at all; never conclude a donor's own consent invalid.
-g=A(*base,*silent);v=raw+[t,R,year,declaring,other,price]+b
-s,lax,mix=rank_conflict(y,n);S=A(g,s);L=A(g,lax)
-size=sum(pop);active=sum(I(k>0,1,0) for k in pop);weight=sum((i+1)*k for i,k in enumerate(pop))
-# Minimal: number of persons with letters (even future), classes, sum of ranks.
-example=[size==2,y[1]==1,n[1]==1,year==2026,t==1,R==2,declaring==1,other==2]
-def test(tag,p,want='unsat'):
- a,h=check_sat(d+[p],v,seed=seed,job='z3s-rd060-190550',tag='tw8-1:'+tag,use_memo=seed==17)
- print(tag,a,h if tag=='point' else '');assert a==want
-# fixed, lawful case independently of either rule
-test('base',A(g,*example),'sat')
-test('unopposed',A(S,L,size==1),'sat')
-test('region',X(X(S,L),A(g,mix)))
-test('reverse',A(S,N(L)))
-test('point',A(*example,L,N(S)),'sat')
-test('smaller',A(X(S,L),O(size<2,A(size==2,active<1),A(size==2,active==1,weight<4))))
-# Delete sentence requiring priority on inconsistent expressions. Retain
-# explicit earlier-rank objection to an existing lower writing where applicable.
-# Test both contemporaneous letters (one signer) and residual earlier override.
-anyone=A(g,sum(y)>0)
-prior=A(g,O(*[A(a>0,sum(n[:i])==0) for i,a in enumerate(y)]))
-test('deleteConflict',X(prior,L));test('restored',A(*example,prior,N(S)),'sat')
-test('deleteAllPriority',X(anyone,A(g,O(*[a>0 for a in y]))))
-test('equalBlocks',X(S,A(L,N(mix))))
-test('equalAllows',X(O(S,A(g,mix)),L))
-test('earlier',A(g,n[0]==1,y[1]==1,N(L),anyone),'sat')
-test('late',A(g,m[0]==1,y[1]==1,S),'sat')
-# Explicit mutation: remove inconsistency direction. A remaining signed
-# override by a higher class still beats a lower signing class, not its peer.
-noConflictStrict=A(g,N(z.And(*[O(a==0,sum(n[:i])>0) for i,a in enumerate(y)])))
-test('prioritySentenceDeleted',X(noConflictStrict,prior))
-# Independently negate each external gate against otherwise attainable case.
-for k,q in enumerate(base+silent):
- rest=(base+silent)[:k]+(base+silent)[k+1:]
- test('failedGate'+str(k),A(N(q),*rest,size==1,y[1]==1,N(L)),
-      'unsat' if q.eq(N(card)) else 'sat') # card without form impossible
+"""Taiwan, human organ transplantation act, article 8-1: relatives of one rank who disagree about a donation after death.
+Text: "最近親屬得以一人行之；最近親屬意思表示不一致時，依第一項各款先後定其順序": one relative may consent; where relatives disagree the order of the list
+decides (1 spouse, 2 descendants, 3 parents, 4 siblings, 5 grandparents, 6 great-grandparents or third degree, 7 in-laws of the first degree).
+Encoded: seven ranks; y[i] and n[i] relatives of rank i have consented or objected in time (an objection of a higher rank to a written consent: in writing and before the removal), any number of them (rank 1 at most one, rank 3 at most two).
+Two readings: strict, a consent counts only if nobody of a higher or the same rank objects; loose, only objections of a higher rank block it.
+Assumed: the dead person left no wish and the other conditions of the act are met; the article does not say what happens within one rank; what follows is about the family's part only.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+y, n = IntVector('yes', 7), IntVector('no', 7); family = [v >= 0 for v in y + n] + [y[0] + n[0] <= 1, y[2] + n[2] <= 2]
+def carried(ns, own): return Or(*[And(v > 0, *[m == 0 for m in ns[:i + own]]) for i, v in enumerate(y)])
+strict, loose = carried(n, 1), carried(n, 0)
+def leading(f):                                   # f holds for the highest rank from which anyone has spoken
+    out = BoolVal(False)
+    for a, b in reversed(list(zip(y, n))): out = If(a + b > 0, f(a, b), out)
+    return out
+split = leading(lambda a, b: And(a > 0, b > 0))
+always('the strict reading is never the wider one', Implies(strict, loose), family)
+always('strict: the highest rank that has spoken consents without dissent', strict == leading(lambda a, b: And(a > 0, b == 0)), family)
+always('loose: someone in the highest rank that has spoken consents', loose == leading(lambda a, b: a > 0), family)
+always('the readings part exactly when that rank is split', (strict != loose) == split, family)
+size = Sum(y + n)
+check('two descendants, one for and one against, are such a case', 'sat', family, size == 2, y[1] == 1, n[1] == 1, loose, Not(strict))
+check('no family with fewer voices shows it', 'unsat', family, size < 2, strict != loose)
+check('a spouse cannot be split, so the first rank never shows it', 'unsat', family, y[0] + n[0] > 0, strict != loose)
+control('a higher rank objects: both readings refuse', 'unsat', family, n[0] == 1, y[1] == 1, Or(strict, loose))
+control('nobody objects: both readings allow', 'unsat', family, Sum(n) == 0, y[1] >= 1, Not(And(strict, loose)))
+control('with no rule on order at all, a consent under a higher objection would pass', 'sat', family, n[0] == 1, Sum(y) > 0, Not(loose))
+done()

@@ -1,12 +1,12 @@
 -- proof-id: pf-9fc9853556d9
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-P lead 1 (19 Dec 2026). Spain, Ley Orgánica 5/1985 (LOREG), arts 162-163: Congress seats of a
 provincial circunscripción. Held keys p:00hn6z190 (art 163), p:00hn6yw00 (art 162), p:00hn6yxb5 (art 169).
-Publisher: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672 (consolidated 02/07/2026; arts 162-164
+Publisher: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672 (consolidated 02/07/2026; arts 162-164).
 
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 
 namespace RDLNP.ES
 
@@ -50,10 +50,13 @@ theorem no_attribution (p : Poll) (low : ∀ v ∈ p.votes, ¬ remains p v) :
   exact List.mem_map.2 ⟨e, he, rfl⟩
 
 /-- Reachability, sharp: with no blank votes, n ≥ 1 candidaturas can all fall below 3 % iff n ≥ 34. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 3 100 vs.sum v) ↔ 34 ≤ n := by
-  rw [allFail_reachable_iff 3 100 n hn]
+  rw [allFail_iff 3 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 3 100 vs.sum v) ↔ 34 ≤ n := all_below_exact n
 
 /-- The equal poll: n candidaturas with c votes each, no blank votes, S seats. -/
 def equalPoll (S n c : Nat) (hS : 2 ≤ S) : Poll := ⟨List.replicate n c, 0, S, hS⟩
@@ -90,8 +93,31 @@ example : ∃ ps, Attribution ⟨4 :: List.replicate 33 1, 0, 2, by decide⟩ ps
 example : ¬ ∃ ps, Attribution (equalPoll 2 34 10000 (by decide)) ps := cannot_fill 2 34 10000 _ (by decide) (by decide)
 example : ¬ ∃ ps, Attribution (equalPoll 37 34 10000 (by decide)) ps := cannot_fill 37 34 10000 _ (by decide) (by decide)
 
+/-- Exact, every poll: the seats can be attributed iff at least one candidatura remains in the table. -/
+theorem attribution_iff (p : Poll) : (∃ ps, Attribution p ps) ↔ ∃ v ∈ p.votes, remains p v :=
+  (award_map_iff (remains p) p.votes p.seats).trans (or_iff_right (by have := p.province; omega))
+
+/-- Exact on equal polls: with n ≥ 1 recipients of c > 0 votes each, it is possible iff n ≤ 33. The planted fault is
+the poll one recipient short of the threshold: the seats can be given. -/
+theorem equal_iff (S n c : Nat) (hS : 2 ≤ S) (hn : 0 < n) (hc : 0 < c) :
+    (∃ ps, Attribution (equalPoll S n c hS) ps) ↔ n ≤ 33 := by
+  have e : (equalPoll S n c hS).valid = n * c := by simp [Poll.valid, equalPoll]
+  rw [attribution_iff]
+  constructor
+  · rintro ⟨v, hv, h⟩
+    obtain rfl : v = c := List.eq_of_mem_replicate hv
+    have := (equal_passes_iff 3 100 n v hc).1 (e ▸ h)
+    omega
+  · intro h
+    refine ⟨c, List.mem_replicate.2 ⟨by omega, rfl⟩, ?_⟩
+    unfold remains
+    rw [e]
+    exact (equal_passes_iff 3 100 n c hc).2 (by omega)
+
 end RDLNP.ES
 #print axioms RDLNP.ES.no_attribution
 #print axioms RDLNP.ES.all_below_iff
 #print axioms RDLNP.ES.cannot_fill
 #print axioms RDLNP.ES.base
+#print axioms RDLNP.ES.attribution_iff
+#print axioms RDLNP.ES.equal_iff

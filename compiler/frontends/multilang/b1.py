@@ -98,9 +98,14 @@ def stated_counts(jur, b, rows_of, pin_paths, act_of):
         rows.append({"tree_id": tid, "kind": "provision", "count": 1,
                      "basis": "readme_row:%s/README.md" % a})
         acts.setdefault(a, None)
+    held_of = {a: set() for a in acts}
+    for p in pin_paths:
+        a = act_of.get(p)
+        if a in held_of and C.kind(jur, p) == "art":
+            held_of[a].add(p[len(a) + 1:])
     for a in sorted(acts):
         listed = set(rows_of.get(a) or {})
-        held = {p[len(a) + 1:] for p in pin_paths if act_of.get(p) == a and C.kind(jur, p) == "art"}
+        held = held_of[a]
         acts[a] = {"readme_rows": len(listed), "files": len(held), "equal": listed == held,
                    "only_readme": sorted(listed - held)[:5], "only_files": sorted(held - listed)[:5]}
     return rows, {"trees": len(path_of), "stated": len(rows), "unlisted": unlisted[:50],

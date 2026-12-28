@@ -71,21 +71,50 @@ def total (p : Poll) := p.k * fragments p
 def Full (p : Poll) (a : List (Fin p.k)) : Prop := a.length = 3
 -- §16(3)a 'Nem kap mandátumot ... öt százalékát nem érték el'; (5) 'nemzetiségi' absent.
 def Floor (p : Poll) (a : List (Fin p.k)) : Prop := ∀ _i ∈ a, 5*total p ≤ 100*fragments p
-theorem conflict (p : Poll) (ok : Base p) (many : 20 < p.k) (a : List (Fin p.k))
+/-- Only fragments for each party are used, no date, signature or name. -/
+theorem conflict_any (p : Poll) (f : 0 < fragments p) (many : 20 < p.k) (a : List (Fin p.k))
     (full : Full p a) (gate : Floor p a) : False := by
-  obtain ⟨pos,_,⟨win,_⟩,_⟩ := ok.2.2
-  have f : 0 < fragments p := by
-    unfold fragments
-    rw [if_pos (show p.each < p.outsider by omega)]
-    omega
   have low := Nat.mul_lt_mul_of_pos_right many f
   unfold Full at full
   apply WllLemmas.NoRecipient.impossible (fun _ => fragments p) (total p) 100 5 (fragments p)
     (fun _ => Nat.le_refl _) _ a (by omega) gate
   unfold total
   omega
+theorem fragments_pos (p : Poll) (ok : Base p) : 0 < fragments p := by
+  obtain ⟨pos,_,⟨win,_⟩,_⟩ := ok.2.2
+  unfold fragments
+  rw [if_pos (show p.each < p.outsider by omega)]
+  omega
+theorem conflict (p : Poll) (ok : Base p) (many : 20 < p.k) (a : List (Fin p.k))
+    (full : Full p a) (gate : Floor p a) : False := conflict_any p (fragments_pos p ok) many a full gate
 theorem noResult (a : List (Fin town.k)) : ¬ (Full town a ∧ Floor town a) :=
   fun h => conflict town reachable (by decide) a h.1 h.2
 #print axioms reachable
 #print axioms noResult
+/-- Exact, every poll of this kind, lawful or not: the three seats can be given iff there is a party and either there
+are at most 20 or none has fragments. -/
+theorem full_any_iff (p : Poll) : (∃ a, Full p a ∧ Floor p a) ↔ 0 < p.k ∧ (p.k ≤ 20 ∨ fragments p = 0) := by
+  constructor
+  · rintro ⟨a, f, g⟩
+    refine ⟨?_, ?_⟩
+    · cases a with
+      | nil => cases f
+      | cons x _ => exact Nat.lt_of_le_of_lt (Nat.zero_le _) x.isLt
+    · by_cases z : fragments p = 0
+      · exact .inr z
+      · exact .inl (Nat.le_of_not_lt fun many => conflict_any p (Nat.pos_of_ne_zero z) many a f g)
+  · rintro ⟨k, h⟩
+    refine ⟨List.replicate 3 ⟨0, k⟩, List.length_replicate, fun _ _ => ?_⟩
+    unfold total
+    rcases h with few | z
+    · have := Nat.mul_le_mul_right (fragments p) few
+      omega
+    · simp [z]
+/-- Exact, every lawful poll of this kind: the three list seats can be given iff there are at most 20 parties. The
+planted fault is one party fewer than in `town`. -/
+theorem full_iff (p : Poll) (ok : Base p) : (∃ a, Full p a ∧ Floor p a) ↔ p.k ≤ 20 := by
+  have h1 := fragments_pos p ok; have h2 := ok.2.1.2.2.2.1
+  rw [full_any_iff]; omega
+#print axioms conflict
 end Town
+#print axioms Town.full_iff

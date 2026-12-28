@@ -115,6 +115,18 @@ def forged : C := ⟨Kind.auto, false, false, false, true, true, true⟩
 theorem forged_case : (cases.contains forged && unresolved forged
     && (app forged).contains 1 && (app forged).contains 5) = true := by decide +kernel
 
-#eval cases.length
-#eval (cases.filter unresolved).length
-#eval (cases.filter unresolved).map fun c => (c.P, c.I, c.BF, c.On, c.Sub)
+/-- 112 cases in all, 7 of them unresolved. -/
+theorem sizes : cases.length = 112 ∧ (cases.filter unresolved).length = 7 := by decide +kernel
+
+/-- Conflicts left by lex specialis when norm `n` is taken out of the system. -/
+def unresolvedWithout (n : Nat) (c : C) : Bool :=
+  let a := (app c).filter (· != n)
+  a.any (fun i => sol i) && a.any (fun i => !sol i) &&
+    !a.any fun i => a.all fun j => sol j == sol i || (subT i j && !subT j i)
+/-- Control: without norm 1 (art 2254(1), DL 6582/58 art 2) no case stays unresolved, so that norm is the source of all 7. -/
+theorem without_2254 : cases.all (fun c => !unresolvedWithout 1 c) = true := by decide +kernel
+
+#print axioms complete
+#print axioms unresolved_iff
+#print axioms sizes
+#print axioms without_2254

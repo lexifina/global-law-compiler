@@ -6,8 +6,12 @@
   `∃ v, Separates s a b v` and the least such input follow from Versions.check_correct; `_at` states both
   versions' answers at a realistic case, proved from the meaning (eval) by decide, not through the checker.
   Band tables: `Overlap` / `Gap` from B3Bands.overlap_of_check / gap_of_check.
+  Compared with the official text on 23 December 2026, both versions of all 9 leads: the Official Journal text and the latest consolidated text,
+  as published by the Publications Office of the European Union, with the corrigenda in each language quoted.
+  Every quote is in the provision named. The passage of one lead has been replaced since; that statement holds of the text as first published.
 -/
 import VProof
+import Exact
 import B3Bands
 namespace B3.Defects_v5
 open Versions B3
@@ -25,6 +29,9 @@ theorem eu_32016l2341_41_2_en_fr_differ : ∃ v, Separates eu_32016l2341_41_2_en
 theorem eu_32016l2341_41_2_en_fr_differ_least : ∀ v, Separates eu_32016l2341_41_2_en_fr_differ_s eu_32016l2341_41_2_en_fr_differ_a eu_32016l2341_41_2_en_fr_differ_b v → LexLe [0, 1] v :=
   ((check_correct _ _ _).2 _ eu_32016l2341_41_2_en_fr_differ_check).2
 theorem eu_32016l2341_41_2_en_fr_differ_at : eval [1, 0] eu_32016l2341_41_2_en_fr_differ_a = true ∧ eval [1, 0] eu_32016l2341_41_2_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32016l2341_41_2_en_fr_differ_exact : ∀ v, Valid eu_32016l2341_41_2_en_fr_differ_s v → (eval v eu_32016l2341_41_2_en_fr_differ_a ≠ eval v eu_32016l2341_41_2_en_fr_differ_b ↔
+    eval v (.or (.and (.cmp 0 .eq 0) (.cmp 1 .eq 1)) (.and (.cmp 0 .eq 1) (.cmp 1 .eq 0))) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2017/1132 (company law), Art. 108(2) (authentic versions: opposite direction). Facts: 0: months after the relevant date at which nullification proceedings are initiated (administrative authority). condition = the proceedings may be initiated (ES "no podrá ser iniciado hasta seis meses después": not before six months).
     en: «may not be initiated more than six months after the date on which the merger takes effect»
@@ -39,6 +46,9 @@ theorem eu_32017l1132_108_2_en_es_differ : ∃ v, Separates eu_32017l1132_108_2_
 theorem eu_32017l1132_108_2_en_es_differ_least : ∀ v, Separates eu_32017l1132_108_2_en_es_differ_s eu_32017l1132_108_2_en_es_differ_a eu_32017l1132_108_2_en_es_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32017l1132_108_2_en_es_differ_check).2
 theorem eu_32017l1132_108_2_en_es_differ_at : eval [3] eu_32017l1132_108_2_en_es_differ_a = true ∧ eval [3] eu_32017l1132_108_2_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32017l1132_108_2_en_es_differ_exact : ∀ v, Valid eu_32017l1132_108_2_en_es_differ_s v → (eval v eu_32017l1132_108_2_en_es_differ_a ≠ eval v eu_32017l1132_108_2_en_es_differ_b ↔
+    eval v (.or (.cmp 0 .le 5) (.cmp 0 .ge 7)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2017/1132 (company law), Art. 153(2) (authentic versions: opposite direction). Facts: 0: months after the relevant date at which nullification proceedings are initiated (administrative authority). condition = the proceedings may be initiated (ES "no podrá ser iniciado hasta seis meses después": not before six months).
     en: «may not be initiated more than six months after the date referred to in Article 149»
@@ -53,11 +63,15 @@ theorem eu_32017l1132_153_2_en_es_differ : ∃ v, Separates eu_32017l1132_153_2_
 theorem eu_32017l1132_153_2_en_es_differ_least : ∀ v, Separates eu_32017l1132_153_2_en_es_differ_s eu_32017l1132_153_2_en_es_differ_a eu_32017l1132_153_2_en_es_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32017l1132_153_2_en_es_differ_check).2
 theorem eu_32017l1132_153_2_en_es_differ_at : eval [3] eu_32017l1132_153_2_en_es_differ_a = true ∧ eval [3] eu_32017l1132_153_2_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32017l1132_153_2_en_es_differ_exact : ∀ v, Valid eu_32017l1132_153_2_en_es_differ_s v → (eval v eu_32017l1132_153_2_en_es_differ_a ≠ eval v eu_32017l1132_153_2_en_es_differ_b ↔
+    eval v (.or (.cmp 0 .le 5) (.cmp 0 .ge 7)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2017/1129 (prospectus), Art. 3(2)(b) (authentic versions: boundary). Facts: 0: total consideration of the offer in the Union over 12 months, EUR (Member State threshold at the maximum). condition = the offer may be exempted (EN and FR: less than an amount that shall not exceed EUR 8 000 000, read as ES).
     de: «der Gesamtgegenwert eines solchen Angebots in der Union über einen Zeitraum von 12 Monaten 8 000 000 EUR nicht überschreitet»
     es: «el importe total de cada una de esas ofertas en la Unión sea inferior a 8 000 000 EUR»
-    Least separating input [8000000]; realistic case [8000000]: de true, es false. -/
+    Least separating input [8000000]; realistic case [8000000]: de true, es false.
+    Since replaced: the consolidated text of 5 June 2026 has "less than 12 000 000" in both versions. The statement holds of the Official Journal text as first published. -/
 def eu_32017r1129_3_2_b_de_es_differ_s : Schema := [⟨0, none⟩]
 def eu_32017r1129_3_2_b_de_es_differ_a : Cond := (.cmp 0 .le 8000000)
 def eu_32017r1129_3_2_b_de_es_differ_b : Cond := (.cmp 0 .lt 8000000)
@@ -67,6 +81,9 @@ theorem eu_32017r1129_3_2_b_de_es_differ : ∃ v, Separates eu_32017r1129_3_2_b_
 theorem eu_32017r1129_3_2_b_de_es_differ_least : ∀ v, Separates eu_32017r1129_3_2_b_de_es_differ_s eu_32017r1129_3_2_b_de_es_differ_a eu_32017r1129_3_2_b_de_es_differ_b v → LexLe [8000000] v :=
   ((check_correct _ _ _).2 _ eu_32017r1129_3_2_b_de_es_differ_check).2
 theorem eu_32017r1129_3_2_b_de_es_differ_at : eval [8000000] eu_32017r1129_3_2_b_de_es_differ_a = true ∧ eval [8000000] eu_32017r1129_3_2_b_de_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32017r1129_3_2_b_de_es_differ_exact : ∀ v, Valid eu_32017r1129_3_2_b_de_es_differ_s v → (eval v eu_32017r1129_3_2_b_de_es_differ_a ≠ eval v eu_32017r1129_3_2_b_de_es_differ_b ↔
+    eval v (.cmp 0 .eq 8000000) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2018/1673 (money laundering by criminal law), Art. 2(1), maximum threshold (authentic versions: boundary). Facts: 0: maximum penalty (deprivation of liberty) in months. condition = the offence is "criminal activity" (DE FR IT ES NL read as EN); offences with a one-year maximum are common.
     en: «by deprivation of liberty or a detention order for a maximum of more than one year»
@@ -81,6 +98,9 @@ theorem eu_32018l1673_2_1_max_en_ro_differ : ∃ v, Separates eu_32018l1673_2_1_
 theorem eu_32018l1673_2_1_max_en_ro_differ_least : ∀ v, Separates eu_32018l1673_2_1_max_en_ro_differ_s eu_32018l1673_2_1_max_en_ro_differ_a eu_32018l1673_2_1_max_en_ro_differ_b v → LexLe [12] v :=
   ((check_correct _ _ _).2 _ eu_32018l1673_2_1_max_en_ro_differ_check).2
 theorem eu_32018l1673_2_1_max_en_ro_differ_at : eval [12] eu_32018l1673_2_1_max_en_ro_differ_a = false ∧ eval [12] eu_32018l1673_2_1_max_en_ro_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32018l1673_2_1_max_en_ro_differ_exact : ∀ v, Valid eu_32018l1673_2_1_max_en_ro_differ_s v → (eval v eu_32018l1673_2_1_max_en_ro_differ_a ≠ eval v eu_32018l1673_2_1_max_en_ro_differ_b ↔
+    eval v (.cmp 0 .eq 12) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2018/1673 (money laundering by criminal law), Art. 2(1), minimum threshold (authentic versions: boundary). Facts: 0: minimum penalty (deprivation of liberty) in months. condition = the offence is "criminal activity" in a Member State with minimum thresholds (ES "superior a seis meses", IT "superiore a sei mesi" read as EN).
     en: «any offence punishable by deprivation of liberty or a detention order for a minimum of more than six months»
@@ -95,6 +115,9 @@ theorem eu_32018l1673_2_1_min_en_ro_differ : ∃ v, Separates eu_32018l1673_2_1_
 theorem eu_32018l1673_2_1_min_en_ro_differ_least : ∀ v, Separates eu_32018l1673_2_1_min_en_ro_differ_s eu_32018l1673_2_1_min_en_ro_differ_a eu_32018l1673_2_1_min_en_ro_differ_b v → LexLe [6] v :=
   ((check_correct _ _ _).2 _ eu_32018l1673_2_1_min_en_ro_differ_check).2
 theorem eu_32018l1673_2_1_min_en_ro_differ_at : eval [6] eu_32018l1673_2_1_min_en_ro_differ_a = false ∧ eval [6] eu_32018l1673_2_1_min_en_ro_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32018l1673_2_1_min_en_ro_differ_exact : ∀ v, Valid eu_32018l1673_2_1_min_en_ro_differ_s v → (eval v eu_32018l1673_2_1_min_en_ro_differ_a ≠ eval v eu_32018l1673_2_1_min_en_ro_differ_b ↔
+    eval v (.cmp 0 .eq 6) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2018/1861 (SIS, border checks), Art. 41(3) (authentic versions: boundary). Facts: 0: hours an offline technical copy is retained. condition = the retention is allowed (DE "höchstens 48 Stunden", IT "non superiore a 48 ore", NL "maximaal 48 uur", ES "48 horas como máximo" read as EN).
     en: «which result in offline databases may be retained for a period not exceeding 48 hours»
@@ -109,6 +132,9 @@ theorem eu_32018r1861_41_3_en_fr_differ : ∃ v, Separates eu_32018r1861_41_3_en
 theorem eu_32018r1861_41_3_en_fr_differ_least : ∀ v, Separates eu_32018r1861_41_3_en_fr_differ_s eu_32018r1861_41_3_en_fr_differ_a eu_32018r1861_41_3_en_fr_differ_b v → LexLe [48] v :=
   ((check_correct _ _ _).2 _ eu_32018r1861_41_3_en_fr_differ_check).2
 theorem eu_32018r1861_41_3_en_fr_differ_at : eval [48] eu_32018r1861_41_3_en_fr_differ_a = true ∧ eval [48] eu_32018r1861_41_3_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32018r1861_41_3_en_fr_differ_exact : ∀ v, Valid eu_32018r1861_41_3_en_fr_differ_s v → (eval v eu_32018r1861_41_3_en_fr_differ_a ≠ eval v eu_32018r1861_41_3_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 48) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2018/1862 (SIS, police and judicial cooperation), Art. 56(3) (authentic versions: boundary). Facts: 0: hours an offline technical copy is retained. condition = the retention is allowed (DE "höchstens 48 Stunden", IT "non superiore a 48 ore", NL "maximaal 48 uur", ES "48 horas como máximo" read as EN).
     en: «which result in offline databases may be retained for a period not exceeding 48 hours»
@@ -123,6 +149,9 @@ theorem eu_32018r1862_56_3_en_fr_differ : ∃ v, Separates eu_32018r1862_56_3_en
 theorem eu_32018r1862_56_3_en_fr_differ_least : ∀ v, Separates eu_32018r1862_56_3_en_fr_differ_s eu_32018r1862_56_3_en_fr_differ_a eu_32018r1862_56_3_en_fr_differ_b v → LexLe [48] v :=
   ((check_correct _ _ _).2 _ eu_32018r1862_56_3_en_fr_differ_check).2
 theorem eu_32018r1862_56_3_en_fr_differ_at : eval [48] eu_32018r1862_56_3_en_fr_differ_a = true ∧ eval [48] eu_32018r1862_56_3_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32018r1862_56_3_en_fr_differ_exact : ∀ v, Valid eu_32018r1862_56_3_en_fr_differ_s v → (eval v eu_32018r1862_56_3_en_fr_differ_a ≠ eval v eu_32018r1862_56_3_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 48) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2019/771 (sale of goods), Art. 12 (authentic versions: opposite direction). Facts: 0: length in months of the period a Member State gives the consumer to notify a lack of conformity. condition = the national notification period is allowed (ES "un plazo mínimo de dos meses", FR "un délai d’au moins deux mois" read as EN).
     en: «the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity»
@@ -137,5 +166,12 @@ theorem eu_32019l0771_12_en_nl_differ : ∃ v, Separates eu_32019l0771_12_en_nl_
 theorem eu_32019l0771_12_en_nl_differ_least : ∀ v, Separates eu_32019l0771_12_en_nl_differ_s eu_32019l0771_12_en_nl_differ_a eu_32019l0771_12_en_nl_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32019l0771_12_en_nl_differ_check).2
 theorem eu_32019l0771_12_en_nl_differ_at : eval [1] eu_32019l0771_12_en_nl_differ_a = false ∧ eval [1] eu_32019l0771_12_en_nl_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32019l0771_12_en_nl_differ_exact : ∀ v, Valid eu_32019l0771_12_en_nl_differ_s v → (eval v eu_32019l0771_12_en_nl_differ_a ≠ eval v eu_32019l0771_12_en_nl_differ_b ↔
+    eval v (.or (.cmp 0 .le 1) (.cmp 0 .ge 3)) = true) := differ_exact (by decide +kernel)
+
+/-! Controls: that there is no fault, or that it is everywhere, is refused (one case). -/
+example : check eu_32016l2341_41_2_en_fr_differ_s (xor eu_32016l2341_41_2_en_fr_differ_a eu_32016l2341_41_2_en_fr_differ_b) .ff ≠ none := by decide
+example : check eu_32016l2341_41_2_en_fr_differ_s (xor eu_32016l2341_41_2_en_fr_differ_a eu_32016l2341_41_2_en_fr_differ_b) .tt ≠ none := by decide
 
 end B3.Defects_v5

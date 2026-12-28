@@ -57,5 +57,10 @@ theorem return_checked : regions.length = 9 ∧ regions.sum = capacity ∧
 -- cannot fit the statutory half. Check subtraction and no further deficit.
 theorem over_capacity : grossQ + deducted = assembly ∧ qReg ≤ grossQ ∧
     finalQ ≤ qNames ∧ fixedP + finalQ > capacity := by decide
+/-- Exact: the excess over the statutory half is the number of regional seats of the party that forfeited, the seats
+item 7(4)(b) does not deduct. -/
+theorem excess : fixedP + finalQ = capacity + pReg := by decide
+/-- Control: deducting those seats too, the recalculated awards fill the half and no more. -/
+example : fixedP + (q / quota (p+q-p) (assembly - (fixedP + pReg)) - qReg) = capacity := by decide
 #print axioms return_checked
 #print axioms over_capacity

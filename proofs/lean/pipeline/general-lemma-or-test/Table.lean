@@ -1,5 +1,10 @@
 -- proof-id: pf-b4ec3b303aa2
+/- No law is encoded here. The truth-table checks are exact: a set of clauses is reported unsatisfiable iff no assignment satisfies it,
+and a set of rules is reported to have no single stable outcome iff that is so. -/
 import Std
+/-! Not merged with `GeneralTheorems.lean`: the same definitions stand twice in the formal packages, under the same names, once in
+`formal/lean/lawspec/Library.lean` and once in `formal/lean/juris/Juris/Table.lean`. Lean refuses to load both ("environment already
+contains 'Juris.right' from Library"), and the packages are kept as published, so neither file can import the other. -/
 namespace Juris
 abbrev State := Nat → Bool
 
@@ -84,3 +89,9 @@ theorem fixed_spec (rs : List Rule) : (!uniqueModel rs) = true ↔
   · rintro ⟨v,s,p⟩; obtain ⟨w,m,e⟩ := representative rs v s; refine ⟨w,m,?_⟩
     intro t ht i k; exact (e i k).trans (p t (sound t ht) i k)
 end Juris
+
+/-! Controls: one changed variable makes the clauses satisfiable, and a rule that denies itself has no stable outcome. -/
+example : Juris.unsat [[(0,true)],[(0,false)]] = true := by decide
+example : Juris.unsat [[(0,true)],[(1,false)]] = false := by decide
+example : Juris.uniqueModel [(0,.inl true)] = true := by decide
+example : Juris.uniqueModel [(0,.inr (0,false))] = false ∧ Juris.uniqueModel [(0,.inr (0,true))] = false := by decide

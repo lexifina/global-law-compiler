@@ -103,11 +103,29 @@ def form_errors(place):
         bad.append("form:span_basis is recorded | reader_position (a searched span is not a basis)")
     if "role" in place and place["role"] not in ROLES:
         bad.append("form:role not in " + "|".join(ROLES))
-    if "unit" in sp or "offset_unit" in sp:
+    if isinstance(sp, dict) and ("unit" in sp or "offset_unit" in sp):
         u = sp.get("unit", sp.get("offset_unit"))
         if u not in ("utf8-bytes",):
             bad.append("span unit must be utf8-bytes (characters are converted with compiler/ids/spans.chars_to_bytes)")
     return bad
+
+
+def artefact_of(rec):
+    """The record's artefact object; {} when the record or its artefact is not an object (record_errors says so)."""
+    a = rec.get("artefact") if isinstance(rec, dict) else None
+    return a if isinstance(a, dict) else {}
+
+
+def artefact_text(rec, field):
+    """A text field of the record's artefact (id, file); "" when absent or not a text."""
+    v = artefact_of(rec).get(field)
+    return v if isinstance(v, str) else ""
+
+
+def places_of(rec):
+    """The places of a record that are objects; [] when the record or its place list is malformed."""
+    ps = rec.get("places") if isinstance(rec, dict) else None
+    return [p for p in ps if isinstance(p, dict)] if isinstance(ps, list) else []
 
 
 def reference_of(rec):

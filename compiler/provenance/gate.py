@@ -40,7 +40,7 @@ import json
 import os
 import re
 
-from .model import INVALID, RESOLVED, SCHEMA, form_errors, record_digest, record_errors
+from .model import INVALID, RESOLVED, SCHEMA, artefact_of, artefact_text, form_errors, places_of, record_digest, record_errors
 from .resolver import resolve_record
 
 MODE_FILE = os.environ.get("PROV_GATE_MODE_FILE", "/data/lint/work/provenance-fix/gate-mode.json")
@@ -236,9 +236,10 @@ def file_identities(path, decl=None):
 
 
 def record_identities(rec):
-    a = (rec.get("artefact") or {}) if isinstance(rec, dict) else {}
-    k = RECORD_KIND.get(a.get("kind"))
-    return [(k, a["id"])] if k and isinstance(a.get("id"), str) and a["id"] else []
+    kind = artefact_of(rec).get("kind")
+    k = RECORD_KIND.get(kind) if isinstance(kind, str) else None
+    aid = artefact_text(rec, "id")
+    return [(k, aid)] if k and aid else []
 
 
 def prefetch_records(src, recs):
@@ -246,8 +247,7 @@ def prefetch_records(src, recs):
     a file with thousands of theorems is not resolved with one store scan per place."""
     if not hasattr(src, "prefetch"):
         return
-    pl = [p for r in recs if isinstance(r, dict) for p in (r.get("places") or []) if isinstance(p, dict)
-          and isinstance(p.get("provision_key"), str)]
+    pl = [p for r in recs for p in places_of(r) if isinstance(p.get("provision_key"), str)]
     src.prefetch(sorted({p["provision_key"] for p in pl}))
     if hasattr(src, "prefetch_texts"):
         src.prefetch_texts(sorted({(p.get("level"), o["unit"], o["prov_id"]) for p in pl
@@ -272,7 +272,7 @@ def check_record(rec, src):
 def missing_keys(rec):
     """Store-free check: which required fields a record or its places lack (for cheap pre-screens)."""
     out = set(x for x in record_errors(rec) if not x.startswith("places"))
-    for p in (rec.get("places") or []) if isinstance(rec, dict) else []:
+    for p in rec["places"] if isinstance(rec, dict) and isinstance(rec.get("places"), list) else []:
         out.update(x for x in form_errors(p) if x.startswith("missing:"))
     if isinstance(rec, dict) and not rec.get("places"):
         out.add("missing:places")
@@ -340,12 +340,12 @@ def records_for(path, registries=()):
     ap = os.path.abspath(path)
     for reg in registries:          # a list of records, or an index {file basename: [records]} (see index_registry)
         for row in (reg.get(os.path.basename(ap), []) if hasattr(reg, "get") else reg):
-            f = ((row.get("artefact") or {}).get("file") or "") if isinstance(row, dict) else ""
+            f = artefact_text(row, "file")
             f = f.split(":", 1)[-1] if "@" in f.split(":", 1)[0] else f       # <repo>@<commit>:<path>
             if f and (ap == f or ap.endswith("/" + f.lstrip("/"))):
                 recs.append(row)
     if path.endswith(".lean") and not method:
-        named = {((r.get("artefact") or {}).get("id") or "").rsplit(".", 1)[-1] for r in recs if isinstance(r, dict)}
+        named = {artefact_text(r, "id").rsplit(".", 1)[-1] for r in recs}
         for d in declarations(text):
             if d.rsplit(".", 1)[-1] not in named:
                 problems.append("theorem %s has no glc-prov record" % d)
@@ -356,7 +356,7 @@ def index_registry(records):
     """{basename of artefact.file: [records]}: what scans over thousands of files pass as one registry."""
     idx = {}
     for r in records:
-        f = ((r.get("artefact") or {}).get("file") or "") if isinstance(r, dict) else ""
+        f = artefact_text(r, "file")
         if f:
             idx.setdefault(os.path.basename(f.split(":", 1)[-1]), []).append(r)
     return idx
@@ -384,7 +384,7 @@ def check_declaration(path, decl, src, registries=()):
     recs, problems, method = records_for(path, registries)
     short = decl.rsplit(".", 1)[-1]
     mine = [r for r in recs if isinstance(r, dict) and "_error" not in r
-            and ((r.get("artefact") or {}).get("id") or "").rsplit(".", 1)[-1].split("#", 1)[0] == short]
+            and artefact_text(r, "id").rsplit(".", 1)[-1].split("#", 1)[0] == short]
     if not mine:
         if method:
             return dict(ok=False, status=METHOD, reasons=["method label: no provision claim"], records=[])

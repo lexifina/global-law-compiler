@@ -60,8 +60,12 @@ theorem entry : applies 2014 13 ∧ core (plan 2600 800) ∧ purposes (plan 2600
 theorem newOnly : core (plan 2500 900) ∧ breakdown (plan 2500 900) ∧
     qty (plan 2500 900) Block.service = 900 ∧ qty (plan 2500 900) Block.serviceProject = 250 := by
   simp [core, breakdown, linked, plan, qty, wt]
-theorem conflict (year day : Nat) (xs : List Block) (_ : applies year day)
-    (h : core xs) (p : purposes xs) (q : breakdown xs) : False := by
+/-- `breakdown` with another figure n for the first employment row. -/
+def breakdownWith (n : Nat) (xs : List Block) :=
+  (∀ b ∈ xs, linked b) ∧ qty xs Block.ordinary ≤ n ∧
+  qty xs Block.seasonal ≤ 11500 ∧ qty xs Block.empProject ≤ 250
+theorem needs (n : Nat) (xs : List Block)
+    (h : core xs) (p : purposes xs) (q : breakdownWith n xs) : 2600 ≤ n := by
   obtain ⟨_,_,_,_,total⟩ := h
   obtain ⟨_,pool,_,_,_,_⟩ := p
   obtain ⟨link,ordinary,seasonal,project⟩ := q
@@ -82,12 +86,21 @@ theorem conflict (year day : Nat) (xs : List Block) (_ : applies year day)
       · rw [ite_eq_right hf]; omega)
   unfold qty at total pool ordinary seasonal project
   omega
+theorem conflict (xs : List Block)
+    (h : core xs) (p : purposes xs) (q : breakdown xs) : False :=
+  absurd (needs 2500 xs h p q) (by decide)
+/-- Exact: the figures of arts 2 to 4 can be met together iff the row for employment is at least 2,600. The published
+2,500 is one hundred short; 2,600 is the smallest figure that works. -/
+theorem fits_iff (n : Nat) : (∃ xs, core xs ∧ purposes xs ∧ breakdownWith n xs) ↔ 2600 ≤ n := by
+  refine ⟨fun ⟨xs, h, p, q⟩ => needs n xs h p q, fun h => ⟨plan 2600 800, entry.2.1, entry.2.2, ?_⟩⟩
+  simpa [breakdownWith, linked, plan, qty, wt] using h
 theorem witness : applies 2014 13 ∧ ¬ ∃ xs, core xs ∧ purposes xs ∧ breakdown xs := by
   refine ⟨entry.1, ?_⟩
   rintro ⟨xs,h,p,q⟩
-  exact conflict 2014 13 xs entry.1 h p q
+  exact conflict xs h p q
 #print axioms entry
 #print axioms newOnly
 #print axioms conflict
 #print axioms witness
+#print axioms fits_iff
 end ME2014

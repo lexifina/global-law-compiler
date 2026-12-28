@@ -57,4 +57,8 @@ theorem published : ¬ ∃ f, plan (month 2022 9) (month 2022 10) 1 f := by
 #print axioms excess
 #print axioms conflict
 #print axioms published
+/-- Exact: the four printed rows fit a total iff it is 13. The printed 12 is the planted fault. -/
+theorem total_iff (t : Nat) : (∃ f, split rows f ∧ (rows.map fun r => f r.1).sum = t) ↔ t = 13 :=
+  WllLemmas.FixedRows.total_iff rows (by decide) t
+#print axioms total_iff
 end Awex

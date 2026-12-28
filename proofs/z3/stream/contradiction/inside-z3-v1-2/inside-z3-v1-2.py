@@ -1,12 +1,11 @@
 # proof-id: pf-4a1949c915bc
-"""inside-z3-v1-2 (supersedes inside-v1-2): row 'below 1.0' (strict) and row 'above 1.0' (strict). Claim check gap_witness(1.0) must be sat; mutation gap_witness(1.0, above_strict=False) must be unsat.
+"""Delaware, Administrative Code, title 24, chapter 1700, rule 12.2 (first renewal of a medical registration).
+Text: "for more than 1 year" ... "for less than 1 year" (time licensed in Delaware).
+Encoded: the two rows as printed. Assumed: no other row of the provision takes in the value.
 """
-import sys, os
-pass  # a local setup line (host or path) is not published
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
 import inside_z3 as Q
-def ev(e):
-    out = eval("Q." + e); return (out[0], (out[1],)) if isinstance(out, tuple) else (out, ())
-r1 = Q.run(*ev('gap_witness(1.0)')[:1], show=ev('gap_witness(1.0)')[1], memo=False)[0]
-r2 = Q.run(*ev('gap_witness(1.0, above_strict=False)')[:1], show=ev('gap_witness(1.0, above_strict=False)')[1], memo=False)[0]
-assert (r1, r2) == ('sat', 'unsat'), (r1, r2)
-print("OK", r1, r2)
+
+Q.gap(1, 'year')

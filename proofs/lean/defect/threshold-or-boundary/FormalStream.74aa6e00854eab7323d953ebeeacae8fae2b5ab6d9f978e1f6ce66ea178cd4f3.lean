@@ -8,6 +8,8 @@ namespace Moncton
 Fixed new stable, horses only. Check the listed building conditions only:
 “if the building:” / “si le bâtiment réunit les conditions suivantes :”
 not the classification of the use, a variance, or a final permission.
+The conditions are in subsection 36(2); both languages were compared with the city's consolidation (to Z-222.47,
+April 2025) on 23 December 2026. The later amendments were not read.
 Whole-metre sites; nearest property line is used for setbacks. -/
 structure Site where
   area : Nat -- m²
@@ -40,6 +42,13 @@ def exampleSite : Site := ⟨60, 4, 1, 6, 30, false, false⟩
 theorem incompatible (m : Nat) : ¬ (enLine m ∧ frLine m) := by
   intro h
   exact Nat.not_lt_of_ge h.1 h.2
+
+/-- No site at all satisfies the conditions in both languages. -/
+theorem never_both (s : Site) : ¬ (english s ∧ french s) := fun h => incompatible s.nearest ⟨h.1.2.1, h.2.2.1⟩
+
+/-- Control: with the French distance read the English way round ("at least 3 m"), the example meets both versions. -/
+example : english exampleSite ∧ common exampleSite ∧ ¬ frLine exampleSite.nearest ∧ 30 ≤ exampleSite.stream := by
+  unfold english common enLine frLine exampleSite; decide
 
 theorem witness : english exampleSite ∧
     (common exampleSite ∧ enLine exampleSite.nearest ∧ 30 ≤ exampleSite.stream) ∧

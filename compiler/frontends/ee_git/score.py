@@ -8,7 +8,7 @@ heading with the file name as fallback (with paths). Tax acts are reported
 apart and kept out of the non-tax score.
 """
 import json, re, sys, collections
-from . import versions as V, labels as L
+from . import versions as V, labels as L, lineage
 
 ROW = re.compile(r"^\|\s*\[(?P<lab>[^\]]+)\]\((?P<file>[^)]+\.md)\)\s*\|")
 
@@ -21,7 +21,8 @@ def gold(history: str, pin: str = V.PIN) -> tuple[list[dict], list[str], list[st
     for n in names:
         if V.is_provision(n) and V.map_path(n, {}) is not None:
             acts[n.rsplit("/", 1)[0]].add(n)
-    readmes = [d for d in acts if f"{d}/README.md" in set(names)]
+    present = set(names)
+    readmes = {d for d in acts if f"{d}/README.md" in present}
     no_readme = sorted(d for d in acts if d not in readmes)
     specs = [f"{pin}:{d}/README.md" for d in sorted(readmes)]
     txt = _cat(history, specs)
@@ -42,23 +43,7 @@ def gold(history: str, pin: str = V.PIN) -> tuple[list[dict], list[str], list[st
 
 
 def _cat(history, specs):
-    import os, subprocess
-    env = dict(os.environ, GIT_NO_LAZY_FETCH="1")
-    p = subprocess.run(["git", "-C", history, "-c", "gc.auto=0", "cat-file", "--batch"],
-                       input="\n".join(specs).encode() + b"\n", env=env,
-                       capture_output=True, check=True, timeout=1800)
-    data, pos, res = p.stdout, 0, {}
-    for spec in specs:
-        nl = data.index(b"\n", pos)
-        head = data[pos:nl].split()
-        pos = nl + 1
-        if len(head) < 3 or head[1] != b"blob":
-            res[spec] = None
-            continue
-        size = int(head[2])
-        res[spec] = data[pos:pos + size].decode("utf-8")
-        pos += size + 1
-    return res
+    return {spec: got and got[1].decode("utf-8") for spec, got in lineage.cat(history, specs).items()}
 
 
 def score(history: str, pin: str = V.PIN) -> dict:

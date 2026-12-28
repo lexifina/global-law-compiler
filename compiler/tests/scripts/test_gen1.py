@@ -70,6 +70,22 @@ def test_one_shard_writes_and_resumes(tmp_path, monkeypatch):
     assert r2["digest"] == r["digest"]
 
 
+def test_files_of_an_interrupted_run_do_not_enter_the_shard(tmp_path, monkeypatch):
+    monkeypatch.setattr(b1, "claimed", lambda *a, **k: ({}, {}))
+    monkeypatch.setattr(b1, "tax_shas", lambda *a, **k: set())
+    monkeypatch.setattr(b1, "unit_meta", lambda idx, rec: dict(commit="c", licence="l", print_derived=False))
+    paths, _, _ = gen1.prepare(None, "deadbeef", units=_unit(tmp_path))
+    out = str(tmp_path / "out")
+    for rel in ("tables/stale.jsonl", "blobs/" + "0" * 64):
+        p = os.path.join(out, "s00.tmp", rel)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w") as f:
+            f.write("left over")
+    gen1.one_shard((0, paths, out))
+    assert not os.path.exists(os.path.join(out, "s00", "tables", "stale.jsonl"))
+    assert "0" * 64 not in os.listdir(os.path.join(out, "s00", "blobs"))
+
+
 def test_main_limit(tmp_path, monkeypatch):
     us = _unit(tmp_path)
     monkeypatch.setattr(b1, "claimed", lambda *a, **k: ({}, {}))

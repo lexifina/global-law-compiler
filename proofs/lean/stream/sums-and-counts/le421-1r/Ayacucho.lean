@@ -51,11 +51,16 @@ theorem separate_not_compliant {Person : Type} [DecidableEq Person] (holder : Po
   rw [members_of_separate listed listed_distinct holder sep]
   decide
 
+/-- Fewer than seven members, for whatever reason, already means a dual holding. -/
+theorem fewer_needs_dual {Person : Type} [DecidableEq Person] (holder : Post → Person)
+    (h : (members listed holder).length < 7) : ∃ p ∈ listed, ∃ q ∈ listed, p ≠ q ∧ holder p = holder q :=
+  shared_of_fewer listed listed_distinct holder h
+
 /-- Every compliant board, for every assignment, has one person in two different listed posts,
 a dual holding art 14 neither provides for nor regulates. -/
 theorem compliant_needs_dual {Person : Type} [DecidableEq Person] (holder : Post → Person)
     (h : compliant holder) : ∃ p ∈ listed, ∃ q ∈ listed, p ≠ q ∧ holder p = holder q :=
-  shared_of_fewer listed listed_distinct holder (by
+  fewer_needs_dual holder (by
     unfold compliant size at h
     rw [h]
     decide)
@@ -73,3 +78,15 @@ theorem separate_exists : ∃ holder : Post → Nat, (∀ p q, p ≠ q → holde
 #print axioms separate_not_compliant
 #print axioms compliant_needs_dual
 #print axioms separate_exists
+
+/-- Exact: over every assignment of people to the seven posts, a board can have n members iff n is from 1 to 7. Six is
+possible only with one person in two posts (`compliant_needs_dual`); eight is the control and is impossible. -/
+theorem size_iff (n : Nat) : (∃ holder : Post → Nat, (members listed holder).length = n) ↔ 1 ≤ n ∧ n ≤ 7 := by
+  constructor
+  · rintro ⟨holder, rfl⟩
+    refine ⟨List.length_pos_of_mem ((mem_distinct _ (holder .president)).2 (List.mem_map_of_mem (by decide))), ?_⟩
+    exact Nat.le_trans (length_distinct_le _) (by simp [listed])
+  · rintro ⟨h1, h7⟩
+    have key : ∀ k : Fin 7, (members listed (fun p => min (listed.idxOf p) k.val)).length = k.val + 1 := by decide
+    exact ⟨_, (key ⟨n - 1, by omega⟩).trans (by simp only; omega)⟩
+#print axioms size_iff

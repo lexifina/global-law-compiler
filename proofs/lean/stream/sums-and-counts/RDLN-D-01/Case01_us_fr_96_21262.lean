@@ -27,7 +27,10 @@ theorem gap_900 : gap statedTotal writtenAddends = 900 := by decide
 theorem own_items_make_total : [item1, item2, item3].sum = statedTotal ∧ [item1, item2, item3] = [600, 50, 1100] := by decide
 theorem conflict : writtenAddends.sum ≠ statedTotal ∧ [item1, item2, item3].sum = statedTotal ∧ [item1, item2, item3] ≠ writtenAddends :=
   ⟨written_sum_wrong, own_items_make_total.1, by decide⟩
+/-- Exact: a stated total agrees with the written addends iff it is 850 (the control figure). -/
+theorem total_iff (T : Nat) : writtenAddends.sum = T ↔ T = 850 := eq_comm
 end RDLND.Case01
 #print axioms RDLND.Case01.conflict
 #print axioms WllLemmas.Sums.total_ne_sum
 #print axioms WllLemmas.Sums.overflow_of_minimums
+#print axioms RDLND.Case01.total_iff

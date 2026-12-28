@@ -82,6 +82,40 @@ theorem exact_criterion (nd : roster.Nodup) :
   obtain ⟨z, via, notin⟩ := (ok X small D le x mx nx y my ny ne).resolve_left d
   exact notin ((mem z).mpr via)
 
+/-- `Robust` is sufficient but not necessary: three countries, each pair joined in one chapter of its own. Deleting any one
+chapter leaves a link or a relay, but no pair is joined in two chapters. -/
+theorem robust_not_needed : ∃ S : Fin 3 → Fin 3 → Fin 3 → Prop,
+    Criterion (List.finRange 3) S 1 0 ∧ ¬ Robust (List.finRange 3) S 1 0 := by
+  refine ⟨fun x y c => c ≠ x ∧ c ≠ y, ?_, ?_⟩
+  · intro X small x _ y _ ne
+    obtain ⟨c, hx, hy⟩ : ∃ c : Fin 3, c ≠ x ∧ c ≠ y := by
+      revert x y; decide
+    by_cases m : c ∈ X
+    · have one : ∀ d ∈ X, d = c := by
+        match X, small, m with
+        | [_], _, m => intro d hd; rw [List.mem_singleton.1 hd, List.mem_singleton.1 m]
+      refine .inr ⟨[c], by simp, by simp, fun z hz => ?_⟩
+      rw [List.mem_singleton.1 hz]
+      exact ⟨List.mem_finRange c, ⟨hx.symm, y, ⟨ne.symm, hy.symm⟩, fun q => hy (one y q).symm⟩,
+        ⟨hy, x, ⟨hx.symm, ne⟩, fun q => hx (one x q).symm⟩⟩
+    · exact .inl ⟨ne, c, ⟨hx, hy⟩, m⟩
+  · intro h
+    have no : ∀ x y : Fin 3, ¬ Stable (fun x y c : Fin 3 => c ≠ x ∧ c ≠ y) 1 x y := by
+      rintro x y ⟨ne, l, nd, gt, ok⟩
+      match l, nd, gt with
+      | a :: b :: _, nd, _ =>
+        have ab : a ≠ b := fun e => by simp [e] at nd
+        have pa := ok a (by simp)
+        have pb := ok b (by simp)
+        clear ok gt nd
+        simp only [ne_eq, Fin.ext_iff] at *
+        omega
+    rcases h 0 (List.mem_finRange 0) 1 (List.mem_finRange 1) (by decide) with s | ⟨l, _, gt, ok⟩
+    · exact no 0 1 s
+    · match l, gt with
+      | z :: _, _ => exact no 0 z (ok z (by simp)).2.1
+
+#print axioms robust_not_needed
 #print axioms relay_bound
 #print axioms exact_criterion
 end Macro

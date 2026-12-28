@@ -59,3 +59,13 @@ theorem over_capacity : grossQ + deducted = assembly ∧ qReg ≤ grossQ ∧
     finalQ ≤ qNames ∧ fixedP + finalQ > capacity := by decide
 #print axioms return_checked
 #print axioms over_capacity
+
+/-- General: C seats in each half, regional seats pR + qR = C, a party whose final compensatory allocation is f after a
+forfeit, and the other party's gross allocation g + f = 2 C. The compensatory half then holds C + pR seats, so it is
+over capacity iff the forfeiting party won any regional seat (the planted fault is pR = 0). -/
+theorem excess_iff (C pR qR f g : Nat) (reg : pR + qR = C) (all : g + f = 2 * C) (cover : qR ≤ g) :
+    f + (g - qR) = C + pR ∧ (C < f + (g - qR) ↔ 0 < pR) := by omega
+theorem excess_here : fixedP + finalQ = capacity + pReg :=
+  (excess_iff capacity pReg qReg fixedP grossQ (by decide) (by decide) (by decide)).1
+#print axioms excess_iff
+#print axioms excess_here

@@ -195,3 +195,8 @@ theorem overOthers (v t : Nat) (s : Bool) (h : v ≤ t) :
  majority v t s = true ↔ (if s then v > t-v else v ≥ t-v) := by
  cases s <;> simp [majority] <;> omega
 #print axioms overOthers
+
+/-! Controls: rows that overlap or leave a gap are refused, the century rule is applied, and half is no strict majority. -/
+example : check [⟨0,some 2⟩,⟨2,none⟩] = true ∧ check [⟨0,some 2⟩,⟨1,none⟩] = false ∧ check [⟨0,some 2⟩,⟨3,none⟩] = false := by decide
+example : valid 1900 2 29 = false ∧ valid 2000 2 29 = true := by decide
+example : majority 5 10 true = false ∧ majority 5 10 false = true := by decide

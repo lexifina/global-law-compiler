@@ -2,6 +2,8 @@
 No PDF tool is needed: extract.split() takes the bytes pdftotext would write."""
 import hashlib
 
+import pytest
+
 from glcv import keys
 from glcv.bundle import Bundle
 from glcv import checks
@@ -60,8 +62,9 @@ def test_decode_error_counted_not_lossless():
     assert ex["text_sha256"] != hashlib.sha256(raw.replace(b"\f", b"")).hexdigest()
 
 
-def _build(texts, instant=True):
-    """texts: list of (id, path, raw) -> (bundle, stats). instant=False gives a day-only receipt."""
+def _build(texts, instant=True, held=None):
+    """texts: list of (id, path, raw) -> (bundle, stats). instant=False gives a day-only receipt; held
+    replaces the retrieval fields of the source record."""
     out, stats = {}, []
     for i, path, raw, data in texts:
         rec = {"id": i, "path": path, "identifiers": {"registered_on": "1960-01-01"},
@@ -69,6 +72,8 @@ def _build(texts, instant=True):
                                    "retrieved_at_utc": "2026-12-01T09:00:00Z"}}
         if not instant:
             del rec["document_source"]["retrieved_at_utc"]
+        if held is not None:
+            rec["document_source"] = {"url": "https://example.invalid/" + i, **held}
         tid, st = adapter.emit(out, rec, data, keys, "run-test", ex=X.split(raw))
         st["tree_id"] = tid
         stats.append(st)
@@ -169,10 +174,54 @@ def test_shallow_page_with_lone_heading_marked():
     _checks_ok(b)
 
 
-def test_day_only_receipt_fails_only_c01():
-    """The corpus holds retrieval days, not instants: that gap must stay visible in C01 and nowhere else."""
+def test_day_only_receipt_is_a_day():
+    """Where the corpus holds only the day of retrieval, the row states that day and its precision; no
+    time is made from it, and every check passes."""
     raw = page("ARTICLE 1", BODY) + b"\f" + page("ARTICLE 2", BODY) + b"\f"
     b, _ = _build([("t9", "a/t9.pdf", raw, b"%PDF-t9")], instant=False)
+    a = b.rows("acquisition")[0]
+    assert (a["retrieved_on"], a["retrieved_precision"]) == ("2026-12-01", "day") and "retrieved_at" not in a
     res, _ = checks.run_all(b)
-    bad = sorted({r["check"] for r in res if not r["ok"]})
-    assert bad == ["C01_acquisition"], bad
+    assert not sorted({r["check"] for r in res if not r["ok"]})
+
+
+NO_DAY = [{}, {"retrieved_date_utc": ""}, {"retrieved_date_utc": "2026-12"}, {"retrieved_date_utc": "2026-02-30"},
+          {"retrieved_date_utc": "14 December 2026"}, {"retrieved_date_utc": "2026-12-14T00:00"},
+          {"retrieved_date_utc": "2026-12-14", "retrieved_at_utc": "2026-12-14T10:00"}]
+
+
+@pytest.mark.parametrize("held", NO_DAY)
+def test_missing_or_malformed_day_still_fails_c01(held):
+    raw = page("ARTICLE 1", BODY) + b"\f" + page("ARTICLE 2", BODY) + b"\f"
+    b, _ = _build([("t9", "a/t9.pdf", raw, b"%PDF-t9")], held=held)
+    a = b.rows("acquisition")[0]
+    assert not {"retrieved_on", "retrieved_precision", "retrieved_at"} & set(a)
+    res, _ = checks.run_all(b)
+    assert sorted({r["check"] for r in res if not r["ok"]}) == ["C01_acquisition"]
+
+
+DAY = {"retrieved_on": "2026-12-14", "retrieved_precision": "day"}
+
+
+@pytest.mark.parametrize("change", [
+    {"holding": "/data/lint/intl/corpora/other"}, {"retrieved_precision": None}, {"retrieved_precision": "month"},
+    {"retrieved_on": None}, {"retrieved_on": "2026-02-30"}, {"retrieved_on": "2026-12-14T00:00:00Z"},
+    {"retrieved_on": "\u0662026-12-14"}, {"retrieved_at": "2026-12-14T00:00:00Z"}, {"retrieved_at": "2026-12-14"}])
+def test_day_rule_is_narrow(change):
+    """The day is accepted for the UN treaty holding only, as a real day marked as a day, and never beside a time."""
+    raw = page("ARTICLE 1", BODY) + b"\f" + page("ARTICLE 2", BODY) + b"\f"
+    b, _ = _build([("t9", "a/t9.pdf", raw, b"%PDF-t9")], instant=False)
+    c01 = lambda: next(r for r in checks.run_all(b)[0] if r["check"] == "C01_acquisition")
+    a = b.rows("acquisition")[0]
+    assert {k: a[k] for k in DAY} == DAY | {"retrieved_on": "2026-12-01"} and c01()["ok"]
+    a.update(change)
+    assert not c01()["ok"]
+
+
+def test_refetch_time_states_its_basis():
+    raw = page("ARTICLE 1", BODY) + b"\f" + page("ARTICLE 2", BODY) + b"\f"
+    b, _ = _build([("t9", "a/t9.pdf", raw, b"%PDF-t9")],
+                  held={"retrieved_at_utc": "2026-12-26T21:02:00Z", "retrieval_basis": "re-fetch"})
+    a = b.rows("acquisition")[0]
+    assert a["retrieved_at"] == "2026-12-26T21:02:00Z" and a["ext"]["retrieval_basis"] == "re-fetch"
+    assert "retrieved_on" not in a and all(r["ok"] for r in checks.run_all(b)[0])

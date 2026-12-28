@@ -58,6 +58,19 @@ theorem brHole : ∀ k, count (br k 8000002) 8000000 = 0 := by
   intro k
   simp [count, br, covers]
 
+/-- Exact, with class II starting at 100,001: every population is in one class except 8,000,001 residents, which is in none. -/
+theorem brExact : ∀ x, count (br 100001 8000002) x = if x = 8000000 then 0 else 1 := by
+  intro x
+  simp only [count, br, covers, List.filter_cons, List.filter_nil, Bool.and_eq_true, Bool.and_true, decide_eq_true_eq]
+  repeat' split
+  all_goals first | rfl | (simp only [List.length_cons, List.length_nil]; omega)
+/-- Exact, with class II starting at 100,000: that number of residents is in two classes as well. -/
+theorem brExact' : ∀ x, count (br 100000 8000002) x = if x = 99999 then 2 else if x = 8000000 then 0 else 1 := by
+  intro x
+  simp only [count, br, covers, List.filter_cons, List.filter_nil, Bool.and_eq_true, Bool.and_true, decide_eq_true_eq]
+  repeat' split
+  all_goals first | rfl | (simp only [List.length_cons, List.length_nil]; omega)
+
 theorem brFails (k : Nat) : check (br k 8000002) ≠ true := by
   intro ok
   have bad := (exactCover _).mp ok 8000000

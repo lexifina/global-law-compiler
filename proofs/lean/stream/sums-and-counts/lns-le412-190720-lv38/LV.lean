@@ -55,6 +55,16 @@ theorem blockCount (f : Facts) (p q : Party) :
   rw [eq]; by_cases h : p=q
   · subst q; simp [List.filter_eq_self.mpr]
   · simp [h]
+/-- Exact, any facts with a seat to give: a distribution exists iff some list reaches five per cent nationally. -/
+theorem distribution_iff (f : Facts) (seats : 0 < quota f) : (∃ r, distribution f r) ↔ ∃ p, admitted f p := by
+  constructor
+  · rintro ⟨r, h⟩
+    obtain ⟨len, all⟩ := h 0
+    match e : r 0, len, all with
+    | [], len, _ => simp at len; omega
+    | p :: _, _, all => exact ⟨p, all p (by simp)⟩
+  · rintro ⟨p, hp⟩
+    exact ⟨fun _ => List.replicate (quota f) p, fun _ => ⟨by simp, fun q hq => by rw [List.eq_of_mem_replicate hq]; exact hp⟩⟩
 end LV
 #print axioms LV.blockCount
 #print axioms LV.ungated
@@ -63,3 +73,4 @@ end LV
 #print axioms LV.reachable
 #print axioms LV.obstruction
 #print axioms LV.conflict
+#print axioms LV.distribution_iff

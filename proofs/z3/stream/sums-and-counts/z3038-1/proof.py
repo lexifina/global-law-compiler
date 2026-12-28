@@ -1,50 +1,28 @@
 # proof-id: pf-57d36d3912f9
-"""HR EP 2024, list allocation only. See prereg/1.md, quotes in p.json in order."""
-import sys,json,hashlib,math
+"""Croatia, European Parliament elections (law 92/2010 as amended by 23/2013, decision 32/2024): no list may reach the 5% needed for a seat.
+Text: seats go to lists "ako ... dobiju najmanje 5% danih glasova birača"; "bira se 12 članova iz Republike Hrvatske"; seats go to the largest quotients
+of the votes by 1 to the number of members.
+Encoded: k lists and their shares of the votes as real numbers. Example: the 25 lists of 2024 with an invented result of 750,000 votes.
+Assumed: every ballot is valid for one list; no rule lowers the 5% or repeats the vote, and none was found in the held law.
+"""
+import sys
 from pathlib import Path
-P=Path(__file__).resolve().parent
-quotes=json.loads((P/'p.json').read_bytes()); assert len(quotes)==8
-for p in quotes:
- assert hashlib.sha256(p['quoted'].encode()).hexdigest()==p['sha256']
- assert p['quoted'] in (P/'prereg/1.md').read_text()
-engine,seed=sys.argv[1:];seed=int(seed)
-if engine=='z3':
- import z3 as z
- z.set_param('smt.random_seed',seed)
-else:
- assert engine=='cvc5'
- import cvc5.pythonic as z
-print(engine,seed)
-def check(label,want,*constraints):
- s=z.Solver();s.add(*constraints);r=str(s.check());print(label,r);assert r==want
- if want=='sat':return s.model()
-# Quotes 1,2,6: one district, one valid list vote each, actual 25 lists.
-# 750000 hypothetical voters of 3524179 enrolled (1275 I); no preferences.
-# Quote 3: inclusive threshold; quote 7 confirms application by commission.
-T=750000;N=25;K=12 # quote 5
-v=[z.Int('v%d'%i) for i in range(N)]
-def gate(x,total):return 100*x>=5*total
-# Control: all-valid dispersal cannot exhaust the gate with <=20 lists
-# (pad with zeros). Symbolic positive total.
-t=z.Int('t')
-check('up_to_20','unsat',t>0,sum(v[:20])==t,*[z.And(x>=0,z.Not(gate(x,t))) for x in v[:20]])
-# Search a strict order with equal steps to isolate threshold from ties.
-m=check('field','sat',sum(v)==T,*[x>0 for x in v],*[v[i]==v[i+1]+1 for i in range(N-1)])
-w=[m.eval(x).as_long() for x in v];print(w);assert sum(w)==T
-# Even granting arbitrary ranking, no complete award on this field.
-a=[z.Int('a%d'%i) for i in range(N)]
-check('relaxed','unsat',sum(a)==K,*[z.And(x>=0,z.Implies(x>0,gate(y,T))) for x,y in zip(a,w)])
-# Quote 4: exact quotient order. Pick an integer scaled cutoff, count
-# every qualifying quotient >= cutoff. No cutoff tie in the mutation.
-scale=math.lcm(*range(1,K+1));cut=z.Int('cut')
-for active in (True,False):
- rules=[cut>0,sum(a)==K]
- for x,y in zip(a,w):
-  eligible=gate(y,T) if active else True
-  rules.append(x==sum(z.If(z.And(eligible,cut<=y*(scale//d)),1,0) for d in range(1,K+1)))
- if active:check('statute','unsat',*rules)
- else:
-  m=check('delete_25','sat',*rules)
-  result=[m.eval(x).as_long() for x in a];print(result)
-  assert result==[1]*K+[0]*(N-K) and 2*w[K-1]>max(w) and w[K-1]>w[K]
-print('PASS')
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done, equal
+from seats import dhondt
+
+k, j = Ints('k j'); share, total = Reals('share total'); gate = Q(5, 100)
+always('any number of lists: if j lists are all under 5% they have under j times 5% (first step)', total + share < 1 * gate, j == 0, total == 0, share < gate, share >= 0)
+always('any number of lists: and one more adds under 5% (next step)', total + share < (j + 1) * gate, j >= 1, total < j * gate, share < gate, share >= 0)
+always('so all lists can miss the 5% only if there are 21 or more', k >= 21, total == 1, total < k * gate)
+always('and with 21 or more an even result does it', And(share < gate, k * share == 1), k >= 21, share == 1 / ToReal(k))
+votes = [30012 - i for i in range(25)]; T = 750000
+equal('the example: 25 lists, all different, every vote used, best list', (sum(votes), len(set(votes)), max(votes) * 100 < 5 * T), (T, 25, True))
+seats = IntVector('seats', 25); allowed = [Implies(s > 0, 100 * v >= 5 * T) for s, v in zip(seats, votes)]
+check('no seat can be given, let alone twelve', 'unsat', [s >= 0 for s in seats], Sum(seats) > 0, allowed)
+result = [1] * 12 + [0] * 13
+control('without the 5%: the twelve best lists get one seat each', 'sat', dhondt(votes, seats, 12), [a == b for a, b in zip(seats, result)])
+control('and nothing else', 'unsat', dhondt(votes, seats, 12), Or(*[a != b for a, b in zip(seats, result)]))
+control('with 20 lists at least one reaches the 5%', 'unsat', k == 20, total == 1, total < k * gate)
+done()

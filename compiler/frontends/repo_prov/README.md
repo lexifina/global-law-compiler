@@ -8,12 +8,13 @@ Built by `docs/families/repo-prov-units.py` from `<part>/index/<unit>/META.json`
 `n:jp` (P5 pilot), `n:ee` (P2 pilot).
 
 ## Interface (milestone 1)
-- `adapter.act_files(repo, rel, payload) -> list[(file_rel, bytes)]`: the source files of one act
-  folder in path order, as walked by the lint engine (read only).
-- `adapter.emit(out, unit, rel, files, provisions, source) -> (tree_id, stats)`: rows of one act
+- `run.act_files(e, cp) -> list[path]`: the source files of one act folder in path order, as
+  the lint engine lists them (read only).
+- `folder.emit_act(out, rec, keys, run, cfg, act) -> (tree_id, stats)`: rows of one act folder
   (one tree per act folder; its root covers every file's text) in the core row shapes
-  (source, acquisition, text, rendition, tree, node, index_act) plus `_blobs`.
-  `provisions` are the engine's chunks (path, label_raw, heading, line_start, line_end, file);
+  (source, acquisition, text, rendition, tree, node) plus `_blobs`; `adapter.emit(out, rec, data,
+  keys, run)` does the same for an act held as one file.
+  Provisions are the engine's chunks (path, label_raw, heading, line_start, line_end, file);
   line spans become utf-8 byte offsets in the file's normalised text (NFC, LF).
 - Labels: `ext.label_key` is the engine's path-assisted key; `ext.blind_label` is read from the
   node's own words only. `label_raw` is set only when the bytes stand in the node's text
@@ -22,7 +23,7 @@ Built by `docs/families/repo-prov-units.py` from `<part>/index/<unit>/META.json`
   expression withholds the key from every row of the group (`ext.identity_pending = address_collision`).
 - Acquisition is bound at the tree (one per act folder and file set), not at the text, so the same
   bytes under two paths give two acquisitions and two trees.
-- `run.py --unit U --out DIR [--shard-size 2000] [--check]`: writes `sNN/{manifest.json, tables/,
+- `run.py scope --out DIR`, then `run.py build --scope DIR --shards A-B [--workers N]`: writes `sNN/{manifest.json, tables/,
   blobs/, stats.jsonl}` as the UK pilot does; one stats line per tree with id, nodes, provisions,
   stated, sha_ok, unparsed, references, tree_id, path_labels, blind_labels, errors.
 

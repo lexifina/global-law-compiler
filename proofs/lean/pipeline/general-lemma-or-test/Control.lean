@@ -1,8 +1,7 @@
 -- proof-id: pf-118c3d2a61ad
+-- Test inputs made from the question types, with no law behind them: formal/admission/repair/README.md.
 import Juris
 open Juris
-set_option maxRecDepth 4096
-set_option maxHeartbeats 1000000
 -- Extract the proposition to the RIGHT of a proved equivalence from a Boolean program.
 def verifiedClaim {b : Bool} {P : Prop} (_ : b = true ↔ P) (sign : Bool) := if sign then P else ¬ P
 theorem checked {b : Bool} {P : Prop} {cert : b = true ↔ P} {sign : Bool} (h : b = sign) :

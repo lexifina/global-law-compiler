@@ -108,6 +108,19 @@ theorem exactGap {f : Nat → Nat} {lo hi t : Nat} (h : lo ≤ hi)
     (∀ z, lo ≤ z → z ≤ hi → f z ≠ t) ↔ ∃ q, gap f lo hi t q := by
   exact ⟨certExists h, fun ⟨_,w⟩ => absent m w⟩
 
+/-- Without the hypothesis `lo ≤ hi`: a certificate exists iff the interval is not malformed (at worst empty) and no value in it
+is the target. -/
+theorem gap_iff {f : Nat → Nat} {lo hi t : Nat}
+    (m : ∀ i j, lo ≤ i → i ≤ j → j ≤ hi → f i ≤ f j) :
+    (∃ q, gap f lo hi t q) ↔ lo ≤ hi + 1 ∧ ∀ z, lo ≤ z → z ≤ hi → f z ≠ t := by
+  constructor
+  · rintro ⟨q,w⟩; exact ⟨Nat.le_trans w.1 w.2.1,absent m w⟩
+  · rintro ⟨h,n⟩
+    rcases Nat.lt_or_ge hi lo with e | e
+    · have : lo = hi + 1 := by omega
+      exact ⟨lo,Nat.le_refl _,h,.inl rfl,.inl this⟩
+    · exact certExists e n
+
 /-- The fixed-class condition is substantive. Both endpoint conditions
     can even be satisfied at a drop inside a nonmonotone vector. -/
 theorem nonMonotone : ∃ f : Nat → Nat, gap f 0 2 3 1 ∧ f 2 = 3 := by
@@ -120,5 +133,6 @@ theorem cross : fee pair 1 0 < fee pair 0 0 := by decide
 end Schedule
 #print axioms Schedule.certExists
 #print axioms Schedule.exactGap
+#print axioms Schedule.gap_iff
 #print axioms Schedule.nonMonotone
 #print axioms Schedule.cross

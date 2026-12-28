@@ -14,7 +14,7 @@ Question: does a change in a canton's status that leaves the number of cantons u
 cantonal vote under Art. 142(4)/150(2) becoming a full one) need the approval of the voters and the
 cantons concerned?  FR: yes, even at its narrowest reading.  IT: no, even at its widest.  DE: either.
 -/
-import WllLemmas.Versions
+import WllLemmas.VersionsExact
 
 namespace RDLNC.CH101Art53
 open WllLemmas.Versions
@@ -83,6 +83,21 @@ theorem de_it_overlap : ∃ R, Faithful deLo deHi R ∧ Faithful itLo itHi R := 
 theorem witness_unique : ∀ c, frLo c = true → itHi c = false → c = statusOnly := by
   intro c h1 h2; cases c with | mk n s => cases n <;> cases s <;> simp_all [frLo, itHi, statusOnly]
 
+/-- Exact, every case and every pair of readings: French and Italian always answer differently exactly on a change of
+status without a change of number. On every other case some pair of readings agrees. -/
+theorem fr_it_forced_iff (c : Change) :
+    (∀ R S, Faithful frLo frHi R → Faithful itLo itHi S → R c ≠ S c) ↔ c = statusOnly := by
+  refine (forced_apart_iff frLo frHi itLo itHi (lo_le_hi .fr) (lo_le_hi .it) c).trans ?_
+  revert c
+  intro ⟨n, s⟩
+  cases n <;> cases s <;> decide
+/-- Control: had the Italian text also named status, one reading would serve all three versions. -/
+theorem amended_control : ∃ R, Faithful frLo frHi R ∧ Faithful (fun c => c.number || c.status) (fun c => c.number || c.status) R ∧
+    Faithful deLo deHi R := by
+  refine ⟨frLo, fun _ => ⟨id, id⟩, fun _ => ⟨id, id⟩, fun c => ⟨fun h => ?_, id⟩⟩
+  have h : c.number = true := h
+  show (c.number || c.status) = true
+  rw [h]; rfl
 end RDLNC.CH101Art53
 
 #print axioms RDLNC.CH101Art53.no_common_reading
@@ -91,3 +106,5 @@ end RDLNC.CH101Art53
 #print axioms RDLNC.CH101Art53.de_it_overlap
 #print axioms RDLNC.CH101Art53.witness_unique
 #print axioms RDLNC.CH101Art53.answers
+#print axioms RDLNC.CH101Art53.fr_it_forced_iff
+#print axioms RDLNC.CH101Art53.amended_control

@@ -1,7 +1,12 @@
 -- proof-id: pf-ccb8af089c82
+/- No law is encoded here. Exact specifications of the small checks: balanced brackets, weekday of a date, order of priority, intervals
+that touch, share a day, or have none in common. -/
 import Juris.Literal
 import Juris.Reading
 import Juris.Intervals
+/-! Not merged with `GeneralTheorems.lean`: the same definitions stand twice in the formal packages, under the same names, once in
+`formal/lean/lawspec/Library.lean` and once in `formal/lean/juris/Juris/Checks.lean`. Lean refuses to load both ("environment already
+contains 'Juris.right' from Library"), and the packages are kept as published, so neither file can import the other. -/
 namespace Juris
 
 def balanced (n : Int) : List Int → Bool
@@ -69,3 +74,8 @@ theorem overlap_spec (xs : List Band) : intersect xs = true ↔
   | nil => simp [intersect]
   | cons p ps ih => simp only [List.pairwise_cons,intersect,Bool.or_eq_true,List.any_eq_true,ih,touch_spec]; grind
 end Juris
+
+/-! Controls: a closing bracket before its opening one is refused although the total is right; intervals that only follow each other share no day. -/
+example : Juris.balanced 0 [1,-1] = true ∧ Juris.balanced 0 [-1,1] = false := by decide
+example : Juris.touch (1,3) (3,4) = true ∧ Juris.touch (1,2) (3,4) = false := by decide
+example : Juris.intersect [(1,2),(3,4),(4,5)] = true ∧ Juris.intersect [(1,2),(3,4),(5,6)] = false := by decide

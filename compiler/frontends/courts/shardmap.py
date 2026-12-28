@@ -36,5 +36,5 @@ if __name__ == "__main__":
     json.dump(dict(generation=gen, courts=m), open(tmp, "w"), indent=1, sort_keys=True)
     os.replace(tmp, os.path.join(gen, "SHARDS.json"))
     for c, v in m.items():
-        print(c, len(v["shards"]), " ".join("%s:%s×%d" % (p["commit"][:7], (p["implementation"] or "")[7:15], p["shards"])
+        print(c, len(v["shards"]), " ".join("%s:%s×%d" % ((p["commit"] or "none")[:7], (p["implementation"] or "")[7:15], p["shards"])
                                            for p in v["pins"]))

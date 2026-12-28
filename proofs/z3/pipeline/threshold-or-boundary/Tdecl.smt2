@@ -1,151 +1,40 @@
 ; proof-id: pf-84edc7afecbe
-; min 16 age None local
-(reset)
-(declare-const age Int)
-(assert (and true (>= age 16)))
+; ILO Convention 138 article 2(1) and (3): the minimum a state declares, against the minimum in its own act.
+; Encoded: declared and own, two least ages; a hire that passes the act and not the declaration breaks the declaration. Assumed: ordinary work.
+(set-logic ALL)
+(declare-const age Int) (declare-const declared Int) (declare-const own Int)
+
+; no hire breaks the declaration exactly when the act sets at least the declared age
+; expect: unsat
+(push 1)
+(assert (not (= (forall ((y Int)) (=> (>= y own) (>= y declared))) (>= own declared))))
 (check-sat)
-; min 16 age None declared
-(reset)
-(declare-const age Int)
-(assert (and true (>= age 16)))
+(pop 1)
+
+; declared 16, act 16: none (trivial control: a figure against itself)
+; expect: unsat
+(push 1)
+(assert (and (>= age 16) (< age 16)))
 (check-sat)
-; min 16 age None difference
-(reset)
-(declare-const age Int)
-(assert (and true (and (>= age 16) (< age 16))))
+(pop 1)
+
+; declared 15, act 15: none (trivial control: a figure against itself)
+; expect: unsat
+(push 1)
+(assert (and (>= age 15) (< age 15)))
 (check-sat)
-; min 16 age 14 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 14) (>= age 16)))
+(pop 1)
+
+; a stricter act is no breach
+; expect: unsat
+(push 1)
+(assert (and (= declared 15) (= own 16) (>= age own) (< age declared)))
 (check-sat)
-; min 16 age 14 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 14) (>= age 16)))
+(pop 1)
+
+; control: declared 16, act 15
+; expect: sat
+(push 1)
+(assert (and (= declared 16) (= own 15) (>= age own) (< age declared)))
 (check-sat)
-; min 16 age 14 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 14) (and (>= age 16) (< age 16))))
-(check-sat)
-; min 16 age 15 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 15) (>= age 16)))
-(check-sat)
-; min 16 age 15 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 15) (>= age 16)))
-(check-sat)
-; min 16 age 15 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 15) (and (>= age 16) (< age 16))))
-(check-sat)
-; min 16 age 16 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 16) (>= age 16)))
-(check-sat)
-; min 16 age 16 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 16) (>= age 16)))
-(check-sat)
-; min 16 age 16 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 16) (and (>= age 16) (< age 16))))
-(check-sat)
-; min 16 age 17 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 17) (>= age 16)))
-(check-sat)
-; min 16 age 17 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 17) (>= age 16)))
-(check-sat)
-; min 16 age 17 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 17) (and (>= age 16) (< age 16))))
-(check-sat)
-; min 15 age None local
-(reset)
-(declare-const age Int)
-(assert (and true (>= age 15)))
-(check-sat)
-; min 15 age None declared
-(reset)
-(declare-const age Int)
-(assert (and true (>= age 16)))
-(check-sat)
-; min 15 age None difference
-(reset)
-(declare-const age Int)
-(assert (and true (and (>= age 15) (< age 16))))
-(check-sat)
-; min 15 age 14 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 14) (>= age 15)))
-(check-sat)
-; min 15 age 14 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 14) (>= age 16)))
-(check-sat)
-; min 15 age 14 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 14) (and (>= age 15) (< age 16))))
-(check-sat)
-; min 15 age 15 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 15) (>= age 15)))
-(check-sat)
-; min 15 age 15 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 15) (>= age 16)))
-(check-sat)
-; min 15 age 15 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 15) (and (>= age 15) (< age 16))))
-(check-sat)
-; min 15 age 16 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 16) (>= age 15)))
-(check-sat)
-; min 15 age 16 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 16) (>= age 16)))
-(check-sat)
-; min 15 age 16 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 16) (and (>= age 15) (< age 16))))
-(check-sat)
-; min 15 age 17 local
-(reset)
-(declare-const age Int)
-(assert (and (= age 17) (>= age 15)))
-(check-sat)
-; min 15 age 17 declared
-(reset)
-(declare-const age Int)
-(assert (and (= age 17) (>= age 16)))
-(check-sat)
-; min 15 age 17 difference
-(reset)
-(declare-const age Int)
-(assert (and (= age 17) (and (>= age 15) (< age 16))))
-(check-sat)
+(pop 1)

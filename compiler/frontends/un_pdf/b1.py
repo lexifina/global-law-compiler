@@ -75,6 +75,17 @@ def draw(ids, n=N, seed=SEED):
     return sorted(random.Random(seed).sample(ids, n) if len(ids) > n else ids)
 
 
+def stated_sample(path, frozen):
+    """The ids of an earlier sample, one per line, to rebuild the same documents. Every id must be in
+    the frozen list and stand once; the list is used as it is, never topped up or redrawn."""
+    with open(path, encoding="utf-8") as f:
+        ids = f.read().split()
+    known = {r[0] for r in frozen}
+    if not ids or len(set(ids)) != len(ids) or not set(ids) <= known:
+        raise ValueError("stated sample: empty, repeated or unknown id")
+    return sorted(ids)
+
+
 def _check_frozen(frozen, man):
     seen = set()
     for i, path, digest in frozen:
@@ -358,11 +369,14 @@ def main():
     ap.add_argument("--ids", default=os.environ.get("GLC_IDS", ""), help="extra compiler/ids root (default: the one in this tree)")
     ap.add_argument("--receipt-baseline", action="store_true",
                     help="strict receipt cohort and baseline schema; supply full --harness and fresh --out")
+    ap.add_argument("--sample", help="file with the ids of an earlier sample: rebuild those documents instead of a new draw")
     ap.add_argument("--harness")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--run", default="run-p8-un-b1")
     ap.add_argument("--store-out", default=None, help="path the bundle will have in the store (written into bundle.json)")
     a = ap.parse_args()
+    if a.sample and a.receipt_baseline:
+        ap.error("--sample rebuilds an earlier sample; --receipt-baseline draws a new one")
     if a.receipt_baseline:
         if not a.out or not a.harness or len(a.harness) != 40 or set(a.harness) - set("0123456789abcdef"):
             ap.error("receipt baseline requires explicit --out and full --harness")
@@ -392,7 +406,7 @@ def main():
     else:
         eligible, excluded = layer_pool(fz["ids"], man, a.workers)
         S._jsonl(os.path.join(a.out, "exclusions.jsonl"), excluded)
-        sample = draw(eligible)
+        sample = stated_sample(a.sample, fz["ids"]) if a.sample else draw(eligible)
     trees, rerun = os.path.join(a.out, "trees"), os.path.join(a.out, "_rerun", "trees")
     for d in (trees, rerun):
         if os.path.exists(d):
@@ -466,7 +480,8 @@ def main():
         "exclusions": {"path": os.path.join(so, "exclusions.jsonl"), "n": len(excluded),
                        "reasons": {r: sum(1 for x in excluded if x["reason"] == r) for r in sorted({x["reason"] for x in excluded})}},
         "sample_info": {"seed": SEED, "n": len(sample), "path": os.path.join(so, "sample.txt"),
-                   "sha256": list_hash(sample), "rule": "random.Random(seed).sample(eligible, %d) over eligible in bundle order, or all when fewer; listed in id order" % N},
+                   "sha256": list_hash(sample), "rule": ("the ids of an earlier sample, rebuilt; not a new draw (%s)" % os.path.abspath(a.sample) if a.sample else
+                            "random.Random(seed).sample(eligible, %d) over eligible in bundle order, or all when fewer; listed in id order" % N)},
         "absent": {"n": len(absent), "ids": absent, "note": "drawn, attempted, no tree; see attempts.jsonl"},
         "rerun": {"path": os.path.join(so, "_rerun", "trees"), "digest": d2},
         "trees": {"path": os.path.join(so, "trees"), "digest": d1,

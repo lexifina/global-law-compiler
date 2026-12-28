@@ -1,165 +1,99 @@
 ; proof-id: pf-4defa4f5656c
+; Spain: Ley Orgánica 5/1985 article 187.3, signatures a group of voters needs for a municipal list.
+; Text: "menos de 5.000 habitantes"; "entre 5.001 y 10.000"; ...; "g) En los demás casos al menos 8.000 firmas".
+; Encoded: p residents in whole numbers, one row per printed band a) to f). 
+; The table by itself, value by value; the signatures are in ../other/Z5.smt2.
 (set-logic ALL)
-(declare-const v Int)
-; premises only
-(push)
-(assert (and (>= v 4000) (<= v 1000000)))
+(declare-const p Int)
+(define-fun rows () Int (+ (ite (< p 5000) 1 0) (ite (<= 5001 p 10000) 1 0) (ite (<= 10001 p 50000) 1 0) (ite (<= 50001 p 150000) 1 0) (ite (<= 150001 p 300000) 1 0) (ite (<= 300001 p 1000000) 1 0)))
+
+; a town of exactly 5,000 is in no printed band
+; expect: sat
+(push 1)
+(assert (and (<= 0 p 1000000) (= rows 0)))
 (check-sat)
-(get-value (v))
-(pop)
-; 4000 -> [0]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 4000) (and (>= v 4000) (<= v 4999)) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; and only there: 0 row(s) exactly in that case, one row otherwise
+; expect: unsat
+(push 1)
+(assert (and (<= 0 p 1000000) (not (= rows (ite (= p 5000) 0 1)))))
 (check-sat)
-(get-value (v))
-(pop)
-; 4001 -> [0]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 4001) (and (>= v 4000) (<= v 4999)) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 4000 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 4000) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 4998 -> [0]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 4998) (and (>= v 4000) (<= v 4999)) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 4999 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 4999) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 4999 -> [0]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 4999) (and (>= v 4000) (<= v 4999)) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 5000 has 0 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 5000) (distinct rows 0)))
 (check-sat)
-(get-value (v))
-(pop)
-; 5000 -> []
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 5000) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 5001 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 5001) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 5001 -> [1]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 5001) (not (and (>= v 4000) (<= v 4999))) (and (>= v 5001) (<= v 10000)) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 10000 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 10000) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 5002 -> [1]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 5002) (not (and (>= v 4000) (<= v 4999))) (and (>= v 5001) (<= v 10000)) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 10001 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 10001) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 9999 -> [1]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 9999) (not (and (>= v 4000) (<= v 4999))) (and (>= v 5001) (<= v 10000)) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 50001 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 50001) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 10000 -> [1]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 10000) (not (and (>= v 4000) (<= v 4999))) (and (>= v 5001) (<= v 10000)) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 150001 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 150001) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 10001 -> [2]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 10001) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (and (>= v 10001) (<= v 50000)) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 300001 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 300001) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 10002 -> [2]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 10002) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (and (>= v 10001) (<= v 50000)) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; 1000000 has 1 row(s)
+; expect: unsat
+(push 1)
+(assert (and (= p 1000000) (distinct rows 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 49999 -> [2]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 49999) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (and (>= v 10001) (<= v 50000)) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
+(pop 1)
+
+; control: b) from 5,002
+; expect: sat
+(push 1)
+(assert (and (<= 0 p 1000000) (not (= p 5000)) (distinct (+ (ite (< p 5000) 1 0) (ite (<= 5002 p 10000) 1 0) (ite (<= 10001 p 50000) 1 0) (ite (<= 50001 p 150000) 1 0) (ite (<= 150001 p 300000) 1 0) (ite (<= 300001 p 1000000) 1 0)) 1)))
 (check-sat)
-(get-value (v))
-(pop)
-; 50000 -> [2]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 50000) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (and (>= v 10001) (<= v 50000)) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 50001 -> [3]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 50001) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (and (>= v 50001) (<= v 150000)) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 50002 -> [3]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 50002) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (and (>= v 50001) (<= v 150000)) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 149999 -> [3]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 149999) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (and (>= v 50001) (<= v 150000)) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 150000 -> [3]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 150000) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (and (>= v 50001) (<= v 150000)) (not (and (>= v 150001) (<= v 300000))) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 150001 -> [4]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 150001) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (and (>= v 150001) (<= v 300000)) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 150002 -> [4]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 150002) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (and (>= v 150001) (<= v 300000)) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 299999 -> [4]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 299999) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (and (>= v 150001) (<= v 300000)) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 300000 -> [4]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 300000) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (and (>= v 150001) (<= v 300000)) (not (and (>= v 300001) (<= v 1000000)))))
-(check-sat)
-(get-value (v))
-(pop)
-; 300001 -> [5]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 300001) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (and (>= v 300001) (<= v 1000000))))
-(check-sat)
-(get-value (v))
-(pop)
-; 300002 -> [5]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 300002) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (and (>= v 300001) (<= v 1000000))))
-(check-sat)
-(get-value (v))
-(pop)
-; 999999 -> [5]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 999999) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (and (>= v 300001) (<= v 1000000))))
-(check-sat)
-(get-value (v))
-(pop)
-; 1000000 -> [5]
-(push)
-(assert (and (and (>= v 4000) (<= v 1000000)) (= v 1000000) (not (and (>= v 4000) (<= v 4999))) (not (and (>= v 5001) (<= v 10000))) (not (and (>= v 10001) (<= v 50000))) (not (and (>= v 50001) (<= v 150000))) (not (and (>= v 150001) (<= v 300000))) (and (>= v 300001) (<= v 1000000))))
-(check-sat)
-(get-value (v))
-(pop)
-; limit removed
-(push)
-(assert (and (= v 8000) (>= v 0) (>= v 8000)))
-(check-sat)
-(get-value (v))
-(pop)
+(pop 1)

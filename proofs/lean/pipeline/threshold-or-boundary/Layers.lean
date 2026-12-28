@@ -104,12 +104,25 @@ theorem exact (h : Direct g) {x : Val V} (p : Agrees g x) : x = killed g := by
 
 /-- A top-ranked attacker of *each* lower rank qualifies. A merely adjacent
 order is not enough. -/
-theorem ranks {score : V → Int} (top : V) (hi : ∀ v, score v ≤ score top)
-    (covers : ∀ u v, u ∈ g v ↔ score v < score u) : Direct g := by
-  intro v e; obtain ⟨u,m⟩ := List.exists_mem_of_ne_nil _ e
-  refine ⟨top,(covers top v).mpr (Int.lt_of_lt_of_le ((covers u v).mp m) (hi u)),?_⟩
+theorem highest (score : V → Int) : ∀ l : List V, l ≠ [] → ∃ u ∈ l, ∀ w ∈ l, score w ≤ score u
+  | [a], _ => ⟨a, by simp, by simp⟩
+  | a :: b :: l, _ => by
+    obtain ⟨u,m,h⟩ := highest score (b :: l) (by simp)
+    by_cases k : score a ≤ score u
+    · exact ⟨u, List.mem_cons_of_mem _ m, fun w e => (List.mem_cons.1 e).elim (fun e => e ▸ k) (h w)⟩
+    · exact ⟨a, List.mem_cons_self, fun w e => (List.mem_cons.1 e).elim (fun e => e ▸ Int.le_refl _)
+        fun e => Int.le_trans (h w e) (by omega)⟩
+
+/-- No single highest rank is needed: the list of attackers is finite, so one of them ranks highest. -/
+theorem ranks_any {score : V → Int} (covers : ∀ u v, u ∈ g v ↔ score v < score u) : Direct g := by
+  intro v e; obtain ⟨u,m,h⟩ := highest score (g v) e
+  refine ⟨u,m,?_⟩
   apply Classical.byContradiction; intro ne; obtain ⟨w,k⟩ := List.exists_mem_of_ne_nil _ ne
-  exact (Int.not_lt_of_ge (hi w)) ((covers w top).mp k)
+  have a := (covers w u).mp k; have b := (covers u v).mp m
+  have := h w ((covers w v).mpr (by omega)); omega
+
+theorem ranks {score : V → Int} (top : V) (_hi : ∀ v, score v ≤ score top)
+    (covers : ∀ u v, u ∈ g v ↔ score v < score u) : Direct g := ranks_any covers
 
 /-- Neither reinstatement nor transitivity may be silently presumed. -/
 def three : Graph (Fin 3) := fun v => if v.val = 0 then [] else if v.val = 1 then [0] else [1]

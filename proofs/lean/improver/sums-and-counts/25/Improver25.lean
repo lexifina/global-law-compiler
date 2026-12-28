@@ -1,5 +1,6 @@
 -- proof-id: pf-352ee328e5ee
 import WllLemmas.PooledGate
+import WllLemmas.Quotients
 /-!
 IMPROVER #25 (19 Dec 2026). Lead rdlnp-1: Spain, LOREG (LO 5/1985) art 163.1(a)-(c) with art 162,
 Congress seats of a provincial circunscripción. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672
@@ -176,6 +177,36 @@ theorem single_table (p : Poll) (i0 : Nat) (h0 : i0 < p.votes.length) (r0 : rema
     congr 1
     omega
 
+/-- Exact, every poll: the seats can be given to the largest quotients of the cuadro iff some candidatura reaches 3 %.
+Several remaining candidaturas and ties included. -/
+theorem table_iff (p : Poll) : (∃ cs, TableAttribution p cs) ↔ ∃ v ∈ p.votes, remains p v := by
+  constructor
+  · intro h
+    exact Classical.byContradiction fun hne => no_table p (fun v hv hr => hne ⟨v, hv, hr⟩) h
+  · rintro ⟨v, hv, hr⟩
+    classical
+    obtain ⟨i0, h0, rfl⟩ := List.getElem_of_mem hv
+    let L := ((List.range p.votes.length).flatMap fun i => (List.range p.seats).map fun d => (i, d + 1)).filter
+      fun c => decide (InCuadro p c)
+    have mem : ∀ c, c ∈ L ↔ InCuadro p c := by
+      intro ⟨i, d⟩
+      simp only [L, List.mem_filter, decide_eq_true_eq]
+      refine ⟨fun h => h.2, fun h => ⟨?_, h⟩⟩
+      obtain ⟨hi, _, h1, h2⟩ := h
+      simp only at hi h1 h2
+      refine List.mem_flatMap.2 ⟨i, List.mem_range.2 hi, List.mem_map.2 ⟨d - 1, List.mem_range.2 (by omega), ?_⟩⟩
+      congr 1; omega
+    obtain ⟨cs, hl, hnd, hin, htop⟩ := WllLemmas.Quotients.top_exists (qle p) p.seats L
+      ((List.range p.seats).map fun d => (i0, d + 1)) (fun _ _ _ _ => Nat.le_total ..)
+      (fun a _ b hb c _ h1 h2 => WllLemmas.Quotients.ratio_trans (by obtain ⟨_, _, h, _⟩ := (mem b).1 hb; exact h) h1 h2)
+      (List.Pairwise.map _ (fun a b hab h => hab (by simpa using h)) (List.nodup_range ..))
+      (fun c hc => by
+        obtain ⟨d, hd, rfl⟩ := List.mem_map.1 hc
+        have hd' := List.mem_range.1 hd
+        exact (mem _).2 ⟨h0, hr, by simp only; omega, by simp only; omega⟩)
+      (by simp)
+    exact ⟨cs, hl, hnd, fun c hc => (mem c).1 (hin c hc), fun c hc c' hc' hn => htop c hc c' ((mem c').2 hc') hn⟩
+
 /-- Lead's face in the faithful model: 34 equal lists, no blank ballots, any S ≥ 2. -/
 theorem cannot_fill_table (S n c : Nat) (hS : 2 ≤ S) (hn : 34 ≤ n) (hc : 0 < c) :
     ¬ ∃ cs, TableAttribution ⟨List.replicate n c, 0, S, hS⟩ cs :=
@@ -194,4 +225,5 @@ end Improver25
 #print axioms Improver25.blank_route
 #print axioms Improver25.no_table
 #print axioms Improver25.single_table
+#print axioms Improver25.table_iff
 #print axioms Improver25.cannot_fill_table

@@ -70,3 +70,11 @@ theorem noReturn : ¬ ∃ p, Reach mustTransfer p ∧ filled p := by
 #print axioms conservation
 #print axioms relaxed
 #print axioms noReturn
+
+/-- Exact: 27 seats can be filled from lists of a and b names, with nothing left over, iff a + b ≥ 27. The lists above
+have fourteen names together. -/
+theorem names_iff (a b : Nat) : (∃ p : Counts, p.1 + p.2 = 27 ∧ p.1 ≤ a ∧ p.2 ≤ b) ↔ 27 ≤ a + b := by
+  constructor
+  · rintro ⟨p, h⟩; omega
+  · intro h; exact ⟨(min a 27, 27 - min a 27), by simp only; omega⟩
+#print axioms names_iff

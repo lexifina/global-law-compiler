@@ -1,4 +1,5 @@
 # proof-id: pf-86b143c6300f
+# not-a-proof: searches a few acts for cross-references; no claim about a law
 import duckdb as d,re,json
 d.execute('set threads=1')
 g={'tt':{'chapters/82-80':'14 8 9','chapters/82-37':'4 9'},'mu':{'acts/2001/15-companies-act':'143 153 146','acts/2004/35-banking-act':'78 79','acts/1974/4-sugar-insurance-fund-act':'26 27 28'},'sz':{'acts/2009/008-companies':'170 173 172'},'bs':{'acts/1996/004-evidence':'100 107'}}

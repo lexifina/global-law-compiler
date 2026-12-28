@@ -1,47 +1,57 @@
 # proof-id: pf-3b7666a5f790
-from z3 import *
-from fractions import Fraction
-from datetime import datetime,timezone
-print(datetime.now(timezone.utc),get_version_string())
-# one-based list positions, A1..14 and B101..114. Independently evaluate fixed facts
-people=list(range(1,15))+list(range(101,115))
-def quotients(values):
- return sorted(((Fraction(v,j),i,j) for i,v in enumerate(values) for j in range(1,8)),reverse=True)[:7]
-def run(name,votes,minor,refusals):
- s=Solver()
- # B9
- assert 101<=101<=200;size=7
- # W5
- q=quotients([88,13]);need=sum(i for v,i,j in q);assert need==1
- # B15
- assert size>=3
- # W15
- seats=quotients(votes);base=[100*i+j for v,i,j in seats];print(name,q,seats,base)
- assert set(base).isdisjoint(minor)
- displaced=base.pop();same=[p for p in minor if p//100==displaced//100];assert same
- base.append(min(same));print('corrected',base)
- # W17 relational minimum of allowed positions. 0 denotes no successor
- def path(pair,prefix):
-  current={p:BoolVal(p in base) for p in people}
-  for step,leaving in enumerate(pair):
-   s.add(current[leaving]);choice=Int(prefix+str(step))
-   remaining=[p for p in people if p not in pair[:step+1]]
-   deficit=Not(Or(*[current[p] for p in remaining if p in minor]))
-   protect=And(leaving in minor,deficit,bool(set(remaining)&minor))
-   local=[p for p in remaining if p>leaving and p//100==leaving//100]
-   target=[p for p in local if p in minor] or [p for p in remaining if p in minor and p//100!=leaving//100]
-   possible={p:And(Not(current[p]),If(protect,p in target,p in local)) for p in remaining}
-   s.add(Or(choice==0,*[And(choice==p,possible[p]) for p in remaining]))
-   for p in remaining:s.add(Implies(possible[p],And(choice>0,choice<=p)))
-   current={p:Or(choice==p,And(p!=leaving,current[p])) for p in people}
-   yield current
- one,two=path(refusals,'forward');_,other=path(refusals[::-1],'reverse')
- bad=Sum([If(v,1,0) for v in one.values()])!=size if name=='integrity' else Or(*[two[p]!=other[p] for p in people])
- for expr in (bad,Not(bad)):
-  s.push();s.add(expr);result=s.check();print(name,'diagnostic' if expr is bad else 'negation',result)
-  if result==sat:print(s.model())
-  s.pop()
-run('integrity',[2,15],{114},[114,103])
-run('order',[7,9],{4,12,14,110,114},[1,110])
-# glc-prov: {"artefact":{"file":"model/replay.py","file_sha256":"9e4e226a37e3f2f2781218228d9a29016652151a539fe346b034c8a52caf2d2c","id":"9e4e226a37e3f2f2781218228d9a29016652151a539fe346b034c8a52caf2d2c#integrity","kind":"z3_check"},"places":[{"address":"leg:de/h:d4d09a52b9c995a6c76b6e7b#par:9","expression_key":"e:f5a9eb11ecc7c508d9398c786eeab6213ba0fa42a46291eac8a78b301a309314","level":"national","official_scope":"none","provision_key":"p:00f3mr0cd","quote":"Der Betriebsrat besteht in Betrieben mit in der Regel\n5 bis 20 wahlberechtigten Arbeitnehmern aus einer Person,\n21 bis 50 wahlberechtigten Arbeitnehmern aus 3 Mitgliedern,\n51 wahlberechtigten Arbeitn…","quote_key":"k:c5b3b9035ea011e85adf385a383a7d89bbf777155448055fc12fd11bf467bf6f","quote_sha256":"570c5853a551ed5b5edf15fd455bc7e3b14c51a66184b39f70406f90a2b9c54e","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":1153,"start":0,"text_sha256":"570c5853a551ed5b5edf15fd455bc7e3b14c51a66184b39f70406f90a2b9c54e"},"span_basis":"reader_position","text_sha256":"570c5853a551ed5b5edf15fd455bc7e3b14c51a66184b39f70406f90a2b9c54e","unit":"de"},{"address":"leg:de/h:5fb9d4792fc2b4eeb14a6980#par:5","expression_key":"e:057b0b56324c524a5e73263aaeeb682dc71dd6ec1dadfdb983d09cb088d37b0c","level":"national","official_scope":"none","provision_key":"p:00eywcnfa","quote":"(1)\nDer Wahlvorstand stellt fest, welches Geschlecht von seinem zahlenmäßigen Verhältnis im Betrieb in der Minderheit ist. Sodann errechnet der Wahlvorstand den Mindestanteil der Betriebsratssitze fü…","quote_key":"k:9b4b15e6bb27218d65c680fdc13be1dee9674089469c9534d275c543eb56687b","quote_sha256":"c495250dd518d709e71271e068279f9f3e727bc80d77929f484cff95da233835","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":1157,"start":0,"text_sha256":"c495250dd518d709e71271e068279f9f3e727bc80d77929f484cff95da233835"},"span_basis":"reader_position","text_sha256":"c495250dd518d709e71271e068279f9f3e727bc80d77929f484cff95da233835","unit":"de"},{"address":"leg:de/h:d4d09a52b9c995a6c76b6e7b#par:15","expression_key":"e:7a47c9d6122564556b89e7c320d2d62fe961381a1b142c6613397e7de73fd756","level":"national","official_scope":"none","provision_key":"p:00f3mn2b4","quote":"(1)\nDer Betriebsrat soll sich möglichst aus Arbeitnehmern der einzelnen Organisationsbereiche und der verschiedenen Beschäftigungsarten der im Betrieb tätigen Arbeitnehmer zusammensetzen.\n(2)\nDas Ges…","quote_key":"k:c5dfc304bd67d3764cd993f6e3babcbc2d9729609311cff5f1cd356b0e9242d4","quote_sha256":"6004e0ac1d38c07bb710d1b15e2914cc4d253c0ce2ed4436f666a393b856d3f3","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":413,"start":0,"text_sha256":"6004e0ac1d38c07bb710d1b15e2914cc4d253c0ce2ed4436f666a393b856d3f3"},"span_basis":"reader_position","text_sha256":"6004e0ac1d38c07bb710d1b15e2914cc4d253c0ce2ed4436f666a393b856d3f3","unit":"de"},{"address":"leg:de/h:5fb9d4792fc2b4eeb14a6980#par:15","expression_key":"e:62fd6a2a933e5009305f2baf8f4fa6bc0b74dc14ce3a1eee293bb304eb323f39","level":"national","official_scope":"none","provision_key":"p:00eywbn70","quote":"(1)\nDie Betriebsratssitze werden auf die Vorschlagslisten verteilt. Dazu werden die den einzelnen Vorschlagslisten zugefallenen Stimmenzahlen in einer Reihe nebeneinander gestellt und sämtlich durch …","quote_key":"k:a4e1813faef33e4d4f4434c52a868a4cd5e36998a045981fb9fe8113762eb680","quote_sha256":"d1353bfd36503537ddc7201a08c600904d50e2bbcfaa9b398df553447a047751","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":2771,"start":0,"text_sha256":"d1353bfd36503537ddc7201a08c600904d50e2bbcfaa9b398df553447a047751"},"span_basis":"reader_position","text_sha256":"d1353bfd36503537ddc7201a08c600904d50e2bbcfaa9b398df553447a047751","unit":"de"},{"address":"leg:de/h:5fb9d4792fc2b4eeb14a6980#par:17","expression_key":"e:4d97a316b746445d5ff6657db08402dc745d2462e58d2781abb7bc7e08579ab1","level":"national","official_scope":"none","provision_key":"p:00eywbqac","quote":"(1)\nDer Wahlvorstand hat die als Betriebsratsmitglieder gewählten Arbeitnehmerinnen und Arbeitnehmer unverzüglich schriftlich von ihrer Wahl zu benachrichtigen. Erklärt die gewählte Person nicht binn…","quote_key":"k:ce2b2ed30287f6ce377f499b766037330d4fc35aea69cb25a5cb2b5db53108c0","quote_sha256":"37120b2b12900df992df335c951ceb4267ff5de3245b9f6b3eaa6dfeafb835a1","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":876,"start":0,"text_sha256":"37120b2b12900df992df335c951ceb4267ff5de3245b9f6b3eaa6dfeafb835a1"},"span_basis":"reader_position","text_sha256":"37120b2b12900df992df335c951ceb4267ff5de3245b9f6b3eaa6dfeafb835a1","unit":"de"}],"schema":"glc-prov/1","store":"g:27da0257edba36b25b821d5c3b687775431344dbc33bb7384951589f8a065369"}
-# glc-prov: {"artefact":{"file":"model/replay.py","file_sha256":"9e4e226a37e3f2f2781218228d9a29016652151a539fe346b034c8a52caf2d2c","id":"9e4e226a37e3f2f2781218228d9a29016652151a539fe346b034c8a52caf2d2c#order","kind":"z3_check"},"places":[{"address":"leg:de/h:d4d09a52b9c995a6c76b6e7b#par:9","expression_key":"e:f5a9eb11ecc7c508d9398c786eeab6213ba0fa42a46291eac8a78b301a309314","level":"national","official_scope":"none","provision_key":"p:00f3mr0cd","quote":"Der Betriebsrat besteht in Betrieben mit in der Regel\n5 bis 20 wahlberechtigten Arbeitnehmern aus einer Person,\n21 bis 50 wahlberechtigten Arbeitnehmern aus 3 Mitgliedern,\n51 wahlberechtigten Arbeitn…","quote_key":"k:c5b3b9035ea011e85adf385a383a7d89bbf777155448055fc12fd11bf467bf6f","quote_sha256":"570c5853a551ed5b5edf15fd455bc7e3b14c51a66184b39f70406f90a2b9c54e","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":1153,"start":0,"text_sha256":"570c5853a551ed5b5edf15fd455bc7e3b14c51a66184b39f70406f90a2b9c54e"},"span_basis":"reader_position","text_sha256":"570c5853a551ed5b5edf15fd455bc7e3b14c51a66184b39f70406f90a2b9c54e","unit":"de"},{"address":"leg:de/h:5fb9d4792fc2b4eeb14a6980#par:5","expression_key":"e:057b0b56324c524a5e73263aaeeb682dc71dd6ec1dadfdb983d09cb088d37b0c","level":"national","official_scope":"none","provision_key":"p:00eywcnfa","quote":"(1)\nDer Wahlvorstand stellt fest, welches Geschlecht von seinem zahlenmäßigen Verhältnis im Betrieb in der Minderheit ist. Sodann errechnet der Wahlvorstand den Mindestanteil der Betriebsratssitze fü…","quote_key":"k:9b4b15e6bb27218d65c680fdc13be1dee9674089469c9534d275c543eb56687b","quote_sha256":"c495250dd518d709e71271e068279f9f3e727bc80d77929f484cff95da233835","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":1157,"start":0,"text_sha256":"c495250dd518d709e71271e068279f9f3e727bc80d77929f484cff95da233835"},"span_basis":"reader_position","text_sha256":"c495250dd518d709e71271e068279f9f3e727bc80d77929f484cff95da233835","unit":"de"},{"address":"leg:de/h:d4d09a52b9c995a6c76b6e7b#par:15","expression_key":"e:7a47c9d6122564556b89e7c320d2d62fe961381a1b142c6613397e7de73fd756","level":"national","official_scope":"none","provision_key":"p:00f3mn2b4","quote":"(1)\nDer Betriebsrat soll sich möglichst aus Arbeitnehmern der einzelnen Organisationsbereiche und der verschiedenen Beschäftigungsarten der im Betrieb tätigen Arbeitnehmer zusammensetzen.\n(2)\nDas Ges…","quote_key":"k:c5dfc304bd67d3764cd993f6e3babcbc2d9729609311cff5f1cd356b0e9242d4","quote_sha256":"6004e0ac1d38c07bb710d1b15e2914cc4d253c0ce2ed4436f666a393b856d3f3","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":413,"start":0,"text_sha256":"6004e0ac1d38c07bb710d1b15e2914cc4d253c0ce2ed4436f666a393b856d3f3"},"span_basis":"reader_position","text_sha256":"6004e0ac1d38c07bb710d1b15e2914cc4d253c0ce2ed4436f666a393b856d3f3","unit":"de"},{"address":"leg:de/h:5fb9d4792fc2b4eeb14a6980#par:15","expression_key":"e:62fd6a2a933e5009305f2baf8f4fa6bc0b74dc14ce3a1eee293bb304eb323f39","level":"national","official_scope":"none","provision_key":"p:00eywbn70","quote":"(1)\nDie Betriebsratssitze werden auf die Vorschlagslisten verteilt. Dazu werden die den einzelnen Vorschlagslisten zugefallenen Stimmenzahlen in einer Reihe nebeneinander gestellt und sämtlich durch …","quote_key":"k:a4e1813faef33e4d4f4434c52a868a4cd5e36998a045981fb9fe8113762eb680","quote_sha256":"d1353bfd36503537ddc7201a08c600904d50e2bbcfaa9b398df553447a047751","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":2771,"start":0,"text_sha256":"d1353bfd36503537ddc7201a08c600904d50e2bbcfaa9b398df553447a047751"},"span_basis":"reader_position","text_sha256":"d1353bfd36503537ddc7201a08c600904d50e2bbcfaa9b398df553447a047751","unit":"de"},{"address":"leg:de/h:5fb9d4792fc2b4eeb14a6980#par:17","expression_key":"e:4d97a316b746445d5ff6657db08402dc745d2462e58d2781abb7bc7e08579ab1","level":"national","official_scope":"none","provision_key":"p:00eywbqac","quote":"(1)\nDer Wahlvorstand hat die als Betriebsratsmitglieder gewählten Arbeitnehmerinnen und Arbeitnehmer unverzüglich schriftlich von ihrer Wahl zu benachrichtigen. Erklärt die gewählte Person nicht binn…","quote_key":"k:ce2b2ed30287f6ce377f499b766037330d4fc35aea69cb25a5cb2b5db53108c0","quote_sha256":"37120b2b12900df992df335c951ceb4267ff5de3245b9f6b3eaa6dfeafb835a1","role":"witness","snapshot":"s:c8017950468b18ce0199b34610fc7f6ebb3d90d80c81f717d4c8c1dfaa050029","span":{"end":876,"start":0,"text_sha256":"37120b2b12900df992df335c951ceb4267ff5de3245b9f6b3eaa6dfeafb835a1"},"span_basis":"reader_position","text_sha256":"37120b2b12900df992df335c951ceb4267ff5de3245b9f6b3eaa6dfeafb835a1","unit":"de"}],"schema":"glc-prov/1","store":"g:27da0257edba36b25b821d5c3b687775431344dbc33bb7384951589f8a065369"}
+"""Germany, works council elected by lists: the two cases found by list.py, worked out step by step without its formulas.
+Text: Works Constitution Act 15(2) and Election Regulation 5: seats reserved for the sex in the minority; 15(1)-(5): lists share the seats by votes / 1, 2, 3 ...; if the
+reserved seats are missing, the last winner gives way to the next person of that sex on the same list; 17(2): who declines is followed by the person named
+"in der Reihenfolge nach ihr", of the same sex if the reserved seat would otherwise be lost, with 15(5) nos. 2 to 5 applied correspondingly.
+Assumed: "nach ihr" means further down the list only. This is not certain: 15(4) and 15(5) no. 5 may send the seat back to the first name passed over.
+Encoded: 101 electors, 13 of them of the minority sex, seven seats, lists A1-A14 and B1-B14; exact fractions; plain loops down the lists.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[5] / 'lib'))
+from fractions import Fraction as F
+from claim import done, equal
+
+NAMES = [(l, i) for l in 'AB' for i in range(1, 15)]
+
+
+def highest(values, seats=7):
+    """The seats in the order of votes / 1, 2, 3 ..."""
+    q = sorted(((F(v, j), l, j) for l, v in values.items() for j in range(1, seats + 1)), reverse=True)[:seats + 1]; assert q[seats - 1][0] != q[seats][0]
+    return [(l, j) for _, l, j in q[:seats]]
+
+
+def elected(votes, minority):
+    seats = highest(votes)
+    if not set(seats) & minority:
+        l, i = seats.pop(); seats.append(min(p for p in minority if p[0] == l and p[1] > i))
+    return seats
+
+
+def decline(seats, who, gone, minority, again=False):
+    rest = [p for p in seats if p != who]; free = [p for p in NAMES if p not in rest and p not in gone and p != who]
+    keep = who in minority and not set(rest) & minority and set(free) & minority
+    same = [p for p in free if p[0] == who[0] and (p[1] > who[1] or again)]; pool = same if not keep else [p for p in same if p in minority] or [p for p in free if p in minority and p[0] != who[0]]
+    return sorted(rest + pool[:1])
+
+
+def after(seats, order, minority, again=False):
+    out = [sorted(seats)]
+    for k, who in enumerate(order): out.append(decline(out[-1], who, order[:k], minority, again))
+    return out
+
+
+if __name__ == '__main__':
+    equal('one seat is reserved: of the seven highest workforce quotients one is the minority\'s', [l for l, _ in highest({'majority': 88, 'minority': 13})].count('minority'), 1)
+    minority = {('B', 14)}; seats = elected({'A': 2, 'B': 15}, minority)
+    equal('A 2, B 15 votes: B7 gives way to B14', sorted(seats), [('B', 1), ('B', 2), ('B', 3), ('B', 4), ('B', 5), ('B', 6), ('B', 14)])
+    equal('B14 declines, then B3: seats filled', [len(s) for s in after(seats, [('B', 14), ('B', 3)], minority)], [7, 6, 6])
+    equal('the other way round', [len(s) for s in after(seats, [('B', 3), ('B', 14)], minority)], [7, 7, 6])
+    equal('free names of list B passed over when B14 declines', [i for i in range(1, 15) if ('B', i) not in seats and i < 14], [7, 8, 9, 10, 11, 12, 13])
+    equal('if the search starts again at the top of the list, B7 takes the seat', after(seats, [('B', 14)], minority, again=True)[-1], [('B', i) for i in range(1, 8)], control=True)
+    minority = {('A', 4), ('A', 12), ('A', 14), ('B', 10), ('B', 14)}; seats = elected({'A': 7, 'B': 9}, minority)
+    equal('A 7, B 9 votes: B10 replaces B4', sorted(seats), [('A', 1), ('A', 2), ('A', 3), ('B', 1), ('B', 2), ('B', 3), ('B', 10)])
+    one, two = after(seats, [('A', 1), ('B', 10)], minority)[-1], after(seats, [('B', 10), ('A', 1)], minority)[-1]
+    equal('A1 then B10, or B10 then A1: who differs', (sorted(set(one) - set(two)), sorted(set(two) - set(one))), ([('B', 11)], [('B', 14)]))
+    equal('without the reserved seat the order would not matter', after(highest({'A': 7, 'B': 9}), [('A', 1), ('B', 3)], set())[-1] == after(highest({'A': 7, 'B': 9}), [('B', 3), ('A', 1)], set())[-1], True, control=True)
+    done()

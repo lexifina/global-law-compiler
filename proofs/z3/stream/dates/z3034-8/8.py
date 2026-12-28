@@ -1,50 +1,30 @@
 # proof-id: pf-e1316fa5abd8
-"""RO OUG 57/2019; after 2020, ordinary first ceremony, not a rerun.
-Exact full quotations, keys and byte ranges in prereg/8{,-context,-chair}.md.
-Search for absence of express progress predicates, NOT a ban on discretion.
+"""Romania, emergency ordinance 57/2019 (administrative code), articles 116 and 118: the council is neither formed nor called again.
+Text: 116(6) a second sitting is called if the number sworn "este mai mic decât primul număr natural strict mai mare decât jumătate";
+118(1) the council is formed if it "este mai mare decât primul număr natural strict mai mare decât jumătate" of the members.
+116(1) calls the first sitting only if more than t mandates are validated, so with o = t somebody stayed away. 118(4): the prefect then records that the council
+is not formed; article 120 has only seats declared vacant filled.
+Encoded: n seats (article 112), t = the first whole number above n/2, o = the number sworn at the first sitting.
+Assumed: every mandate is valid and nobody refuses the oath, so no seat is vacant and article 120 has nothing to fill;
+116(8) and (10) need a first sitting of the council itself, and 116(9) a second ceremony: neither takes place.
 """
-import sys,z3 as z
-seed=int(sys.argv[1]); print(z.get_version_string(),seed)
-s=z.Solver(); s.set(random_seed=seed)
-n,v,o,t=z.Ints('members validated sworn threshold')
-# 112(1) '1. până la 1.500, inclusiv 9'; facts: all validated, all called.
-s.add(n==9,v==n)
-# 116(1) 'numărul mandatelor de consilier local, validate, este mai mare decât
-# primul număr natural strict mai mare decât jumătate din numărul membrilor'
-s.add(t==n/2+1,v>t)
-# 113(2) 'o ședință privind ceremonia de constituire'; 116(4) chair and two
-# assistants present. Restrict to at least three attendees, all take valid oaths
-# per 116(5) 'depun jurământul prevăzut la art. 117'. Others merely absent:
-# 116(7) 'consilierii locali validați care au absentat de la prima ședință'.
-s.add(o>=3,o<=v)
-# 116(6) 'este mai mic decât primul număr natural strict mai mare decât jumătate'
-recall=o<t
-# 118(1) 'este mai mare decât primul număr natural strict mai mare decât jumătate'
-formed=o>t
-# No refusal, no later sitting yet and no (8) 'absenței pentru motive temeinice'.
-# 116(9) 'nu depune jurământul nici în cea de a doua ședință ... ori în
-# condițiile prevăzute la alin. (8) sau care refuză să depună jurământul'
-refused,miss2,miss8=z.Ints('refused missedSecond missedException')
-s.add(refused==0,miss2==0,miss8==0)
-# Generous upper bound including all potential alternates AND vacancies:
-# 119(1) 'nu este validat' or 'este considerat demisionat de drept'; 116(10)
-# 'nu au fost validate sau care sunt considerați demisionați de drept'.
-# Even grant an 118(4) failure order and waive timing and lack-of-alternates
-# barriers. 120(1) still says 'pentru locurile consilierilor locali declarate
-# vacante potrivit art. 116 alin. (10)'. No independent losses in this case.
-potential=n-v+refused+miss2+miss8
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def check(label,condition,expected):
-    s.push();s.add(condition);r=s.check(); print(label,r,end=' ')
-    if r==z.sat:
-        m=s.model();print([str(m.eval(x)) for x in (n,v,t,o,recall,formed,potential)])
-    else: print()
-    s.pop();assert r==expected
-
-gap=z.And(z.Not(recall),z.Not(formed),potential==0)
-check('gap',gap,z.sat)
-check('different_count',z.And(gap,o!=5),z.unsat)
-for i in [4,6]:check('control',o==i,z.sat)
-# Delete 'primul număr natural strict mai mare decât' ONLY from 118(1),
-# leaving 'este mai mare decât jumătate'. Use doubled integers, not rounding.
-check('deletion_gap',z.And(z.Not(recall),z.Not(2*o>n),potential==0),z.unsat)
+n, o, t = Ints('members sworn t'); first = [n >= 1, t > n - t, 2 * (t - 1) <= n, o >= 0, o <= n]
+always('t is the first whole number above half', And(2 * t > n, 2 * (t - 1) <= n, t == n / 2 + 1), first)
+recall, formed = o < t, o > t
+always('for every council, exactly one count is left out: o = t', And(Not(recall), Not(formed)) == (o == t), first)
+always('and that count can occur in every council', And(t >= 1, t <= n), first)
+always('it can occur when more than t mandates are validated, as 116(1) asks: at least one person stayed away', And(o < n, t + 1 <= n), first, n >= 3, o == t)
+always('no count triggers both rules', Not(And(recall, formed)), first)
+check('nine members: five sworn', 'sat', first, n == 9, o == 5, Not(recall), Not(formed))
+check('nine members: no other number', 'unsat', first, n == 9, o != 5, Not(recall), Not(formed))
+control('four sworn: a second sitting', 'sat', first, n == 9, o == 4, recall)
+control('six sworn: formed', 'sat', first, n == 9, o == 6, formed)
+control('118(1) read as "more than half": nothing is left out', 'unsat', first, Not(recall), Not(2 * o > n))
+control('118(1) read as "at least": nothing is left out', 'unsat', first, Not(recall), Not(o >= t))
+done()

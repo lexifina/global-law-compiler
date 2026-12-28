@@ -80,3 +80,20 @@ theorem all_readings :
 #print axioms total_is_reading
 #print axioms exactly_two_proper_readings
 #print axioms all_readings
+/-- Exact: the total relation is a reading whatever the first limb says iff the number of companies is not two. With two
+companies there is no intermediate one, and a first limb that is never met refuses it. -/
+theorem total_is_reading_iff (n : Nat) :
+    (∀ limb : (Fin n → Fin n → Prop) → Fin n → Fin n → Prop, ∀ x y : Fin n, x ≠ y →
+      ((fun a b : Fin n => a ≠ b) x y ↔ stat n limb (fun a b => a ≠ b) x y)) ↔ n ≠ 2 := by
+  constructor
+  · rintro h rfl
+    rcases (h (fun _ _ _ => False) 0 1 (by decide)).1 (by decide) with q | ⟨k, a, b, _⟩
+    · exact q
+    · have := k.isLt
+      exact b (Fin.ext (by have : k.val ≠ 0 := fun e => a (Fin.ext e); show k.val = 1; omega))
+  · intro h limb x y hxy
+    refine total_is_reading n ?_ limb x y hxy
+    have := x.isLt; have := y.isLt
+    have : x.val ≠ y.val := fun e => hxy (Fin.ext e)
+    omega
+#print axioms total_is_reading_iff

@@ -1,4 +1,5 @@
 # proof-id: pf-0b13a0e4a216
+# not-a-proof: prints stored provisions; no claim about a law
 # Semantic candidate graph. No conclusion about priority, exceptions or timing.
 import json,re
 nodes={}

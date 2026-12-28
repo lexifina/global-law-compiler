@@ -1,12 +1,12 @@
 # proof-id: pf-b0786d144aa3
-"""inside-z3-v2-15 (supersedes inside-v2-15): row 'up to 20.0' (inclusive) and row 'from 20.0' (inclusive). Claim check overlap_witness(20.0) must be sat; mutation overlap_witness(20.0, from_incl=False) must be unsat.
+"""Tennessee Code, section 57-4-301 (2020 release), yearly tax of a limited service restaurant.
+Text: "(i) At least 30% of gross sales $2,000 (ii) At least 20% but not more than 30% of gross sales $3,000".
+Held text: united-states-tennessee-law/code/title-57-chapter-004/sec-057-004-301.md, (b)(1)(W), with these words; row (iii) starts again at "not more than 20%".
+Encoded: the upper end of row (ii) and the lower end of row (i). At exactly 30% both sums are due.
 """
-import sys, os
-pass  # a local setup line (host or path) is not published
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
 import inside_z3 as Q
-def ev(e):
-    out = eval("Q." + e); return (out[0], (out[1],)) if isinstance(out, tuple) else (out, ())
-r1 = Q.run(*ev('overlap_witness(20.0)')[:1], show=ev('overlap_witness(20.0)')[1], memo=False)[0]
-r2 = Q.run(*ev('overlap_witness(20.0, from_incl=False)')[:1], show=ev('overlap_witness(20.0, from_incl=False)')[1], memo=False)[0]
-assert (r1, r2) == ('sat', 'unsat'), (r1, r2)
-print("OK", r1, r2)
+
+Q.overlap(30, 'percent')

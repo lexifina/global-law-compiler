@@ -1,4 +1,5 @@
 # proof-id: pf-baaaf109bd70
+# not-a-proof: records file digests; no claim about a law
 import hashlib,json,re
 s=json.load(open('source.json')); p=s['p']
 f='model/Lead.lean';body=open('Lead.in').read();sha=lambda x:hashlib.sha256(x.encode()).hexdigest()

@@ -23,6 +23,9 @@ REGISTRY = os.path.join('pipeline', 'checks', 'REGISTRY.json')
 DECL = re.compile(r'^(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable)\s+)*(?:theorem|lemma)\s+([^\s:({\[]+)', re.M)
 
 
+ROLES = {}  # what each recorded solver question can show; these are not counted as proofs
+
+
 def blob_id(b):
     return hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()
 
@@ -60,9 +63,9 @@ def scan(root):
             elif ext == '.jsonl':
                 for i, line in enumerate(b.decode('utf-8', 'replace').split('\n'), 1):
                     if '"proof_id"' not in line: continue
-                    try: pid = json.loads(line).get('proof_id')
+                    try: row = json.loads(line)
                     except ValueError: continue
-                    if pid: put(proofs, pid, {'path': rel, 'blob': blob, 'line': i})
+                    if pid := row.get('proof_id'): put(proofs, pid, {'path': rel, 'blob': blob, 'line': i}); ROLES[pid] = row.get('role', 'other')
             elif b'"record": "error"' in b[:200] or b'"record":"error"' in b[:200]:
                 try: d = json.loads(b)
                 except ValueError: continue
@@ -77,10 +80,15 @@ def scan(root):
     return proofs, errors, dups, detectors
 
 
+def counts(proofs, errors, detectors):
+    q = [ROLES[k] for k in proofs if k in ROLES]
+    return {'proof files': len(proofs) - len(q), 'solver questions': {r: q.count(r) for r in sorted(set(q))}, 'errors': len(errors), 'detectors': len(detectors)}
+
+
 def render(proofs, errors, detectors):
     lines = ['{"format": 1,',
              ' "about": "Where each proof (by proof id), each error record (by key) and the code of each detector (by detector id) is. Rebuilt by tools/rebuild_manifest.py.",',
-             f' "counts": {{"proofs": {len(proofs)}, "errors": {len(errors)}, "detectors": {len(detectors)}}},', ' "proofs": {']
+             f' "counts": {json.dumps(counts(proofs, errors, detectors))},', ' "proofs": {']
     lines += [f'  {json.dumps(k)}: {json.dumps(proofs[k], ensure_ascii=False, sort_keys=True)}' + (',' if i < len(proofs) - 1 else '') for i, k in enumerate(sorted(proofs))]
     lines += [' },', ' "errors": {']
     lines += [f'  {json.dumps(k)}: {json.dumps(errors[k], ensure_ascii=False)}' + (',' if i < len(errors) - 1 else '') for i, k in enumerate(sorted(errors))]
@@ -106,7 +114,8 @@ def main(argv):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out + '.tmp', 'wb') as f: f.write(body)
     os.replace(out + '.tmp', out)
-    print(f'{OUT}: {len(proofs)} proofs, {len(errors)} error records, {len(detectors)} detectors')
+    n = counts(proofs, errors, detectors); q = n['solver questions']; t = q.get('trivial control', 0)
+    print(f"{OUT}: {n['proof files']} proof files, {sum(q.values()) - t} recorded solver questions and {t} trivial controls, {len(errors)} error records, {len(detectors)} detectors")
     return 0
 
 

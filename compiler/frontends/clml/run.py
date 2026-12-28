@@ -1,6 +1,6 @@
 """Build bundles from the held UK publisher files.
-usage: python -m compiler.frontends.clml.run --ids FILE --out DIR [--shard N] [--run RUN]
-Reads the corpus manifest, parses each listed file, writes one bundle per shard of ids and a stats file."""
+usage: python -m compiler.frontends.clml.run --ids FILE --out DIR [--run RUN]
+Reads the corpus manifest, parses each file listed in --ids, writes one bundle and a stats file."""
 import argparse, csv, gzip, json, os, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.join(ROOT, "compiler", "tests"))

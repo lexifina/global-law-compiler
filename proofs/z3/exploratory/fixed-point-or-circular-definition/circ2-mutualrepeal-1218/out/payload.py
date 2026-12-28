@@ -1,30 +1,22 @@
 # proof-id: pf-54bd028fdaf2
-# Content model. Do not assume r -> d or pre-set the conflict flag.
+"""India, POCSO Act 2012 section 19 and Mental Healthcare Act 2017 section 23: must a psychiatrist who learns of an offence against a patient tell the police?
+Text: 19(1) any person who "has knowledge that such an offence has been committed, he shall provide such information"; 23(2) health professionals "shall have a
+duty to keep all such information confidential which has been obtained during care or treatment", with exceptions (a) to (g).
+Encoded: what a report contains (general allegation, identity, treatment detail, independent lead) and whether it discloses protected information.
+Assumed: no exception of 23(2) applies; "such information" is read as identifying the episode. Under the wider reading a general report is enough.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
 from z3 import *
-# Stipulated knowledge: no independent lead, only clinical instructions
-# or a patient identifier would individualise the episode.
-local,unit,general,identity,instruction,lead = Bools('local unit general identity clinical_instruction independent_lead')
-written,number,readback,book,cwc,court,need = Bools('written numbered readback book CWC court care_details')
-police=Or(local,unit)
-content=Or(general,identity,instruction,lead)
-received=And(police,content)
-# Section 19(2),(6) downstream, assuming no immediate (5) emergency.
-follow=Implies(received,And(written,number,readback,book,cwc,court,need))
-# Identification here links this child to this treatment episode by assumption.
-disclosed=And(police,Or(identity,instruction))
-def query(label,expected,*terms):
- s=Solver();s.add(*terms);ans=s.check()
- assert ans==expected,(label,ans,expected)
- print('PASS',label,':',ans)
-episode=And(police,Or(identity,instruction,lead))
-query('strict 19(6) cannot skip committee',unsat,received,follow,Not(cwc))
-query('strict 19(6) cannot skip court',unsat,received,follow,Not(court))
-query('strict 19(6) cannot skip care details',unsat,received,follow,Not(need))
-query('strict 19(6) alone does not demand identity',sat,received,follow,Not(identity),Not(instruction),Not(lead))
-query('episode report possible with follow-up',sat,episode,follow,Not(lead))
-query('no safe episode payload even before follow-up',unsat,episode,Not(lead),Not(disclosed))
-query('no safe episode payload with follow-up',unsat,episode,follow,Not(lead),Not(disclosed))
-query('anonymous clinical instruction still protected',unsat,episode,follow,Not(identity),Not(lead),Not(disclosed))
-query('general allegation accepted permits joint compliance',sat,received,follow,general,Not(lead),Not(disclosed))
-query('new independent safe lead permits joint compliance',sat,episode,follow,lead,Not(disclosed))
-query('identity not protected on narrower reading',sat,episode,general,identity,follow,Not(lead),Not(instruction))
+from claim import always, check, control, done
+
+told, general, identity, treatment, lead = Bools('police_told general identity treatment_detail independent_lead')
+episode = And(told, Or(identity, treatment, lead)); anyone = And(told, Or(general, identity, treatment, lead)); disclosed = And(told, Or(identity, treatment))
+both = Exists([told, general, identity, treatment], And(episode, Not(disclosed)))
+always('a report of this episode that discloses nothing protected exists exactly when there is an independent lead', both == lead)
+check('without a lead no report satisfies both acts', 'unsat', episode, Not(lead), Not(disclosed))
+check('treatment detail alone, with no name, is still protected', 'unsat', episode, Not(lead), Not(identity), Not(disclosed))
+control('if a general allegation counts as "such information", both can be met', 'sat', anyone, Not(lead), Not(disclosed))
+control('if identity is not health information, both can be met', 'sat', episode, Not(lead), Not(And(told, treatment)))
+done()

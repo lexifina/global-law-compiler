@@ -1,9 +1,8 @@
 -- proof-id: pf-41ee69685fca
+-- Held sentences as printed, altered on purpose and changed harmlessly, as tests of a reader; not statements of law: formal/admission/repair/README.md, table 5.
 import substance.Transitions
 open Transition
 open Juris
-set_option maxRecDepth 4096
-set_option maxHeartbeats 1000000
 -- Extract the proposition to the RIGHT of a proved equivalence from a Boolean program.
 def verifiedClaim {b : Bool} {P : Prop} (_ : b = true ↔ P) (sign : Bool) := if sign then P else ¬ P
 theorem checked {b : Bool} {P : Prop} {cert : b = true ↔ P} {sign : Bool} (h : b = sign) :

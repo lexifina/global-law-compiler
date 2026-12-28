@@ -45,8 +45,6 @@ def mass (y : Year) (f : Nat → Nat) := ((rows y).map (fun r => f r.1)).sum
 abbrev margin (y : Year) (f : Nat → Nat) := mass y f = total[y.val]!
 abbrev consistent (y : Year) (f : Nat → Nat) := detail y f ∧ margin y f
 def printed (y : Year) (i : Nat) := (grid[i]?.getD [])[y.val]?.getD 0
-set_option maxRecDepth 8000
-set_option maxHeartbeats 2000000
 -- independent admissible detail, then an alternative meeting only the aggregate
 example : grid.length = 29 ∧ grid.all (fun r => r.length == 5) = true ∧
     ((rows 0).map Prod.fst).Nodup := by decide
@@ -56,14 +54,21 @@ example : margin 0 shifted ∧ ¬detail 0 shifted := by decide +kernel
 example : consistent 1 (printed 1) := by decide +kernel
 example : mass 0 (printed 0) = 44 := by decide
 -- arbitrary lawful detail assignment, not just the example
+/-- A printed total above or below the sum of the rows is enough. -/
+theorem incompatible_ne (y : Year) (gap : ((rows y).map Prod.snd).sum ≠ total[y.val]!)
+    (f : Nat → Nat) (h : consistent y f) : False :=
+  gap ((congrArg List.sum (List.map_congr_left h.1)).symm.trans h.2)
+
 theorem incompatible (y : Year) (gap : ((rows y).map Prod.snd).sum < total[y.val]!)
-    (f : Nat → Nat) (h : consistent y f) : False := by
-  have upper := (WllLemmas.FixedRows.bound (rows y) f h.1 0
-    ((rows y).map Prod.snd).sum).mpr (by simp)
-  change mass y f + 0 ≤ _ at upper
-  rw [Nat.add_zero, h.2] at upper
-  exact Nat.not_le_of_lt gap upper
+    (f : Nat → Nat) (h : consistent y f) : False := incompatible_ne y (Nat.ne_of_lt gap) f h
 theorem published : ∀ f, ¬consistent 0 f := incompatible 0 (by decide)
+/-- Exact, every year: the printed rows fit a total iff it is their sum. Year I sums to 44 against a printed 45 (the planted
+fault); `years` gives the sum of every year. -/
+theorem margin_iff (y : Year) (t : Nat) : (∃ f, detail y f ∧ mass y f = t) ↔ t = ((rows y).map Prod.snd).sum :=
+  WllLemmas.FixedRows.total_iff (rows y) (by revert y; decide +kernel) t
+theorem years : (List.finRange 5).map (fun y => ((rows y).map Prod.snd).sum) = [44,46,48,48,48] := by decide +kernel
+#print axioms margin_iff
+#print axioms years
 #print axioms base
 #print axioms published
 end Segou

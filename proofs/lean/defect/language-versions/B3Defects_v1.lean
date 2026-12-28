@@ -6,8 +6,13 @@
   `∃ v, Separates s a b v` and the least such input follow from Versions.check_correct; `_at` states both
   versions' answers at a realistic case, proved from the meaning (eval) by decide, not through the checker.
   Band tables: `Overlap` / `Gap` from B3Bands.overlap_of_check / gap_of_check.
+  Compared with the official text on 23 December 2026, both versions of all 33 leads: the Canadian ones in the Department of
+  Justice's published XML of the consolidated acts and regulations (consolidated to dates between 24 July 2025 and
+  29 October 2026), the Belgian ones
+  in the held text. Every quote is in the provision named.
 -/
 import VProof
+import Exact
 import B3Bands
 namespace B3.Defects_v1
 open Versions B3
@@ -25,8 +30,11 @@ theorem ca_sor_91_444_s16_en_fr_differ : ∃ v, Separates ca_sor_91_444_s16_en_f
 theorem ca_sor_91_444_s16_en_fr_differ_least : ∀ v, Separates ca_sor_91_444_s16_en_fr_differ_s ca_sor_91_444_s16_en_fr_differ_a ca_sor_91_444_s16_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_sor_91_444_s16_en_fr_differ_check).2
 theorem ca_sor_91_444_s16_en_fr_differ_at : eval [8] ca_sor_91_444_s16_en_fr_differ_a = true ∧ eval [8] ca_sor_91_444_s16_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_91_444_s16_en_fr_differ_exact : ∀ v, Valid ca_sor_91_444_s16_en_fr_differ_s v → (eval v ca_sor_91_444_s16_en_fr_differ_a ≠ eval v ca_sor_91_444_s16_en_fr_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
-/-- CA SOR/2025-60, Schedule, s. 11(d) (authentic versions: opposite direction). Facts: 0: widening of the trail in cm. condition = the project is excluded from the classes of projects in ss. 13 and 14 (chapeau: "do not include any project that involves" / "Sont exclus ... les projets qui").
+/-- CA SOR/2025-60, Schedule, s. 11(d) (authentic versions: opposite direction). Facts: 0: widening of the trail in cm. condition = the project is outside the class of item 11 (chapeau: "any trail that does not involve" / "tout sentier qui ne comporte pas").
     en: «the widening of the trail by more than 50 cm on either side;»
     fr: «l’élargissement du sentier d’au plus 50 cm d’un côté ou de l’autre ou des deux côtés;»
     Least separating input [1]; realistic case [25]: en false, fr true. -/
@@ -39,8 +47,11 @@ theorem ca_sor_2025_60_sch_11_d_en_fr_differ : ∃ v, Separates ca_sor_2025_60_s
 theorem ca_sor_2025_60_sch_11_d_en_fr_differ_least : ∀ v, Separates ca_sor_2025_60_sch_11_d_en_fr_differ_s ca_sor_2025_60_sch_11_d_en_fr_differ_a ca_sor_2025_60_sch_11_d_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_sor_2025_60_sch_11_d_en_fr_differ_check).2
 theorem ca_sor_2025_60_sch_11_d_en_fr_differ_at : eval [25] ca_sor_2025_60_sch_11_d_en_fr_differ_a = false ∧ eval [25] ca_sor_2025_60_sch_11_d_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2025_60_sch_11_d_en_fr_differ_exact : ∀ v, Valid ca_sor_2025_60_sch_11_d_en_fr_differ_s v → (eval v ca_sor_2025_60_sch_11_d_en_fr_differ_a ≠ eval v ca_sor_2025_60_sch_11_d_en_fr_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
-/-- CA SOR/2025-60, Schedule, s. 11(e) (authentic versions: opposite direction). Facts: 0: extension of the trail in m. condition = the project is excluded from the classes of projects in ss. 13 and 14 (chapeau: "do not include any project that involves" / "Sont exclus ... les projets qui").
+/-- CA SOR/2025-60, Schedule, s. 11(e) (authentic versions: opposite direction). Facts: 0: extension of the trail in m. condition = the project is outside the class of item 11 (chapeau: "any trail that does not involve" / "tout sentier qui ne comporte pas").
     en: «the extension of the trail’s length by more than 500 m; or»
     fr: «de prolongement d’au plus 500 m;»
     Least separating input [1]; realistic case [250]: en false, fr true. -/
@@ -53,8 +64,11 @@ theorem ca_sor_2025_60_sch_11_e_en_fr_differ : ∃ v, Separates ca_sor_2025_60_s
 theorem ca_sor_2025_60_sch_11_e_en_fr_differ_least : ∀ v, Separates ca_sor_2025_60_sch_11_e_en_fr_differ_s ca_sor_2025_60_sch_11_e_en_fr_differ_a ca_sor_2025_60_sch_11_e_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_sor_2025_60_sch_11_e_en_fr_differ_check).2
 theorem ca_sor_2025_60_sch_11_e_en_fr_differ_at : eval [250] ca_sor_2025_60_sch_11_e_en_fr_differ_a = false ∧ eval [250] ca_sor_2025_60_sch_11_e_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2025_60_sch_11_e_en_fr_differ_exact : ∀ v, Valid ca_sor_2025_60_sch_11_e_en_fr_differ_s v → (eval v ca_sor_2025_60_sch_11_e_en_fr_differ_a ≠ eval v ca_sor_2025_60_sch_11_e_en_fr_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
-/-- CA SOR/2025-60, Schedule, s. 11(f) (authentic versions: opposite direction). Facts: 0: distance of the new route from the former route in m; 1: extension of the trail in m. condition = the project is excluded from the classes of projects in ss. 13 and 14.
+/-- CA SOR/2025-60, Schedule, s. 11(f) (authentic versions: opposite direction). Facts: 0: distance of the new route from the former route in m; 1: extension of the trail in m. condition = the project is outside the class of item 11 (chapeau: "any trail that does not involve" / "tout sentier qui ne comporte pas").
     en: «the rerouting of the trail such that its route is more than 50 m from its former route or its length is extended by more than 500 m»
     fr: «de déplacement à plus de 50 m de sa trace initiale ou de façon à le prolonger d’au plus 500 m»
     Least separating input [0, 0]; realistic case [10, 200]: en false, fr true. -/
@@ -67,6 +81,9 @@ theorem ca_sor_2025_60_sch_11_f_en_fr_differ : ∃ v, Separates ca_sor_2025_60_s
 theorem ca_sor_2025_60_sch_11_f_en_fr_differ_least : ∀ v, Separates ca_sor_2025_60_sch_11_f_en_fr_differ_s ca_sor_2025_60_sch_11_f_en_fr_differ_a ca_sor_2025_60_sch_11_f_en_fr_differ_b v → LexLe [0, 0] v :=
   ((check_correct _ _ _).2 _ ca_sor_2025_60_sch_11_f_en_fr_differ_check).2
 theorem ca_sor_2025_60_sch_11_f_en_fr_differ_at : eval [10, 200] ca_sor_2025_60_sch_11_f_en_fr_differ_a = false ∧ eval [10, 200] ca_sor_2025_60_sch_11_f_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2025_60_sch_11_f_en_fr_differ_exact : ∀ v, Valid ca_sor_2025_60_sch_11_f_en_fr_differ_s v → (eval v ca_sor_2025_60_sch_11_f_en_fr_differ_a ≠ eval v ca_sor_2025_60_sch_11_f_en_fr_differ_b ↔
+    eval v (.cmp 0 .le 50) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2021-247, s. 99(c)(ii) (authentic versions: opposite direction). Facts: 0: width of the temporary stairs in cm. condition = hand rails are required on both sides (subparagraph (ii)); the FR text repeats the (i) condition.
     en: «(c) a hand rail ... (i) on at least one side, and on every open side, if the stairs are not more than 1.12 m wide, or (ii) on both sides, if the stairs are more than 1.12 m wide.»
@@ -81,6 +98,9 @@ theorem ca_sor_2021_247_s99_c_ii_en_fr_differ : ∃ v, Separates ca_sor_2021_247
 theorem ca_sor_2021_247_s99_c_ii_en_fr_differ_least : ∀ v, Separates ca_sor_2021_247_s99_c_ii_en_fr_differ_s ca_sor_2021_247_s99_c_ii_en_fr_differ_a ca_sor_2021_247_s99_c_ii_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_sor_2021_247_s99_c_ii_en_fr_differ_check).2
 theorem ca_sor_2021_247_s99_c_ii_en_fr_differ_at : eval [150] ca_sor_2021_247_s99_c_ii_en_fr_differ_a = true ∧ eval [150] ca_sor_2021_247_s99_c_ii_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2021_247_s99_c_ii_en_fr_differ_exact : ∀ v, Valid ca_sor_2021_247_s99_c_ii_en_fr_differ_s v → (eval v ca_sor_2021_247_s99_c_ii_en_fr_differ_a ≠ eval v ca_sor_2021_247_s99_c_ii_en_fr_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2021-248, s. 99(c)(ii) (authentic versions: opposite direction). Facts: 0: width of the temporary stairs in cm. condition = hand rails are required on both sides (subparagraph (ii)); the FR text repeats the (i) condition.
     en: «(c) a hand rail ... (i) on at least one side, and on every open side, if the stairs are not more than 1.12 m wide, or (ii) on both sides, if the stairs are more than 1.12 m wide.»
@@ -95,6 +115,9 @@ theorem ca_sor_2021_248_s99_c_ii_en_fr_differ : ∃ v, Separates ca_sor_2021_248
 theorem ca_sor_2021_248_s99_c_ii_en_fr_differ_least : ∀ v, Separates ca_sor_2021_248_s99_c_ii_en_fr_differ_s ca_sor_2021_248_s99_c_ii_en_fr_differ_a ca_sor_2021_248_s99_c_ii_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_sor_2021_248_s99_c_ii_en_fr_differ_check).2
 theorem ca_sor_2021_248_s99_c_ii_en_fr_differ_at : eval [150] ca_sor_2021_248_s99_c_ii_en_fr_differ_a = true ∧ eval [150] ca_sor_2021_248_s99_c_ii_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2021_248_s99_c_ii_en_fr_differ_exact : ∀ v, Valid ca_sor_2021_248_s99_c_ii_en_fr_differ_s v → (eval v ca_sor_2021_248_s99_c_ii_en_fr_differ_a ≠ eval v ca_sor_2021_248_s99_c_ii_en_fr_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 417, s. 6(4) (authentic versions: opposite direction). Facts: 0: per cent of residents whose mother tongue is the first official language; 1: per cent of residents whose mother tongue is the other official language. condition = subsection (3) does not apply.
     en: «Where one of the official languages is the mother tongue of less than 10 per cent of the total number of persons residing in a local government unit and the other official language is the mother tongue of less than 10 per cent of the total number of persons residing in the same local government unit, subsection (3) does not apply.»
@@ -109,6 +132,9 @@ theorem ca_crc_c417_s6_4_en_fr_differ : ∃ v, Separates ca_crc_c417_s6_4_en_fr_
 theorem ca_crc_c417_s6_4_en_fr_differ_least : ∀ v, Separates ca_crc_c417_s6_4_en_fr_differ_s ca_crc_c417_s6_4_en_fr_differ_a ca_crc_c417_s6_4_en_fr_differ_b v → LexLe [0, 0] v :=
   ((check_correct _ _ _).2 _ ca_crc_c417_s6_4_en_fr_differ_check).2
 theorem ca_crc_c417_s6_4_en_fr_differ_at : eval [5, 90] ca_crc_c417_s6_4_en_fr_differ_a = false ∧ eval [5, 90] ca_crc_c417_s6_4_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c417_s6_4_en_fr_differ_exact : ∀ v, Valid ca_crc_c417_s6_4_en_fr_differ_s v → (eval v ca_crc_c417_s6_4_en_fr_differ_a ≠ eval v ca_crc_c417_s6_4_en_fr_differ_b ↔
+    eval v (.cmp 0 .le 9) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2007-128, s. 240(2) (authentic versions: boundary). Facts: 0: passengers carried (vessel of 75 m or less, so 25 is the greater limb). condition = the cargo transport unit may be stowed below deck.
     en: «if the vessel carries not more than 25 passengers or 1 passenger for every 3 m of the vessel’s overall length, whichever is greater.»
@@ -123,6 +149,9 @@ theorem ca_sor_2007_128_s240_2_en_fr_differ : ∃ v, Separates ca_sor_2007_128_s
 theorem ca_sor_2007_128_s240_2_en_fr_differ_least : ∀ v, Separates ca_sor_2007_128_s240_2_en_fr_differ_s ca_sor_2007_128_s240_2_en_fr_differ_a ca_sor_2007_128_s240_2_en_fr_differ_b v → LexLe [25] v :=
   ((check_correct _ _ _).2 _ ca_sor_2007_128_s240_2_en_fr_differ_check).2
 theorem ca_sor_2007_128_s240_2_en_fr_differ_at : eval [25] ca_sor_2007_128_s240_2_en_fr_differ_a = true ∧ eval [25] ca_sor_2007_128_s240_2_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2007_128_s240_2_en_fr_differ_exact : ∀ v, Valid ca_sor_2007_128_s240_2_en_fr_differ_s v → (eval v ca_sor_2007_128_s240_2_en_fr_differ_a ≠ eval v ca_sor_2007_128_s240_2_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 25) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2003-196, s. 69 (authentic versions: opposite direction). Facts: 0: days between the notice and the event. condition = the notice is in time.
     en: «notify the Minister ... at least 15 days before the date of that sale or importation.»
@@ -137,6 +166,9 @@ theorem ca_sor_2003_196_69_en_fr_differ : ∃ v, Separates ca_sor_2003_196_69_en
 theorem ca_sor_2003_196_69_en_fr_differ_least : ∀ v, Separates ca_sor_2003_196_69_en_fr_differ_s ca_sor_2003_196_69_en_fr_differ_a ca_sor_2003_196_69_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_sor_2003_196_69_en_fr_differ_check).2
 theorem ca_sor_2003_196_69_en_fr_differ_at : eval [20] ca_sor_2003_196_69_en_fr_differ_a = true ∧ eval [20] ca_sor_2003_196_69_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2003_196_69_en_fr_differ_exact : ∀ v, Valid ca_sor_2003_196_69_en_fr_differ_s v → (eval v ca_sor_2003_196_69_en_fr_differ_a ≠ eval v ca_sor_2003_196_69_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 14) (.cmp 0 .ge 16)) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2002-359, s. 87.2 (authentic versions: opposite direction). Facts: 0: days between the notice and the event. condition = the notice is in time.
     en: «the dealer shall, at least 30 days before the closure or removal, notify the Minister in writing»
@@ -151,6 +183,9 @@ theorem ca_sor_2002_359_87_2_en_fr_differ : ∃ v, Separates ca_sor_2002_359_87_
 theorem ca_sor_2002_359_87_2_en_fr_differ_least : ∀ v, Separates ca_sor_2002_359_87_2_en_fr_differ_s ca_sor_2002_359_87_2_en_fr_differ_a ca_sor_2002_359_87_2_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_sor_2002_359_87_2_en_fr_differ_check).2
 theorem ca_sor_2002_359_87_2_en_fr_differ_at : eval [35] ca_sor_2002_359_87_2_en_fr_differ_a = true ∧ eval [35] ca_sor_2002_359_87_2_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2002_359_87_2_en_fr_differ_exact : ∀ v, Valid ca_sor_2002_359_87_2_en_fr_differ_s v → (eval v ca_sor_2002_359_87_2_en_fr_differ_a ≠ eval v ca_sor_2002_359_87_2_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 29) (.cmp 0 .ge 31)) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 1400, s. 61.1(2) (authentic versions: opposite direction). Facts: 0: container size in kg. condition = the container is permitted.
     en: «The movement of Breeder’s Selection seed potatoes shall be in containers of 20 kg or less»
@@ -165,6 +200,9 @@ theorem ca_crc_c1400_s61_1_2_en_fr_differ : ∃ v, Separates ca_crc_c1400_s61_1_
 theorem ca_crc_c1400_s61_1_2_en_fr_differ_least : ∀ v, Separates ca_crc_c1400_s61_1_2_en_fr_differ_s ca_crc_c1400_s61_1_2_en_fr_differ_a ca_crc_c1400_s61_1_2_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_crc_c1400_s61_1_2_en_fr_differ_check).2
 theorem ca_crc_c1400_s61_1_2_en_fr_differ_at : eval [10] ca_crc_c1400_s61_1_2_en_fr_differ_a = true ∧ eval [10] ca_crc_c1400_s61_1_2_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c1400_s61_1_2_en_fr_differ_exact : ∀ v, Valid ca_crc_c1400_s61_1_2_en_fr_differ_s v → (eval v ca_crc_c1400_s61_1_2_en_fr_differ_a ≠ eval v ca_crc_c1400_s61_1_2_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 19) (.cmp 0 .ge 21)) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 1171, Schedule, s. 112.3(2) (authentic versions: different number). Facts: 0: height of the brake shaft above the end platform tread, inches. condition = the location is permitted (FR "à moins 26" read as "au moins 26", as the EN).
     en: «not less than 26 nor more than 40 inches above top of end platform tread.»
@@ -179,6 +217,9 @@ theorem ca_crc_c1171_sch_112_3_2_en_fr_differ : ∃ v, Separates ca_crc_c1171_sc
 theorem ca_crc_c1171_sch_112_3_2_en_fr_differ_least : ∀ v, Separates ca_crc_c1171_sch_112_3_2_en_fr_differ_s ca_crc_c1171_sch_112_3_2_en_fr_differ_a ca_crc_c1171_sch_112_3_2_en_fr_differ_b v → LexLe [37] v :=
   ((check_correct _ _ _).2 _ ca_crc_c1171_sch_112_3_2_en_fr_differ_check).2
 theorem ca_crc_c1171_sch_112_3_2_en_fr_differ_at : eval [38] ca_crc_c1171_sch_112_3_2_en_fr_differ_a = true ∧ eval [38] ca_crc_c1171_sch_112_3_2_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c1171_sch_112_3_2_en_fr_differ_exact : ∀ v, Valid ca_crc_c1171_sch_112_3_2_en_fr_differ_s v → (eval v ca_crc_c1171_sch_112_3_2_en_fr_differ_a ≠ eval v ca_crc_c1171_sch_112_3_2_en_fr_differ_b ↔
+    eval v (.between 0 37 true 40 true) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 1171, Schedule, s. 270 (authentic versions: opposite direction). Facts: 0: clearance of the outer end of the handhold from the side of the car, inches. condition = the clearance is permitted.
     en: «Clearance of outer end of handhold shall be not more than 16 inches from side of car.»
@@ -193,6 +234,9 @@ theorem ca_crc_c1171_sch_270_en_fr_differ : ∃ v, Separates ca_crc_c1171_sch_27
 theorem ca_crc_c1171_sch_270_en_fr_differ_least : ∀ v, Separates ca_crc_c1171_sch_270_en_fr_differ_s ca_crc_c1171_sch_270_en_fr_differ_a ca_crc_c1171_sch_270_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_crc_c1171_sch_270_en_fr_differ_check).2
 theorem ca_crc_c1171_sch_270_en_fr_differ_at : eval [12] ca_crc_c1171_sch_270_en_fr_differ_a = true ∧ eval [12] ca_crc_c1171_sch_270_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c1171_sch_270_en_fr_differ_exact : ∀ v, Valid ca_crc_c1171_sch_270_en_fr_differ_s v → (eval v ca_crc_c1171_sch_270_en_fr_differ_a ≠ eval v ca_crc_c1171_sch_270_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 15) (.cmp 0 .ge 17)) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 1171, Schedule, s. 442(2) (authentic versions: opposite direction). Facts: 0: clearance of the outer end of the handhold from the side of the car, inches. condition = the clearance is permitted.
     en: «Clearance of outer end of handhold shall be not more than 16 inches from side of car.»
@@ -207,6 +251,9 @@ theorem ca_crc_c1171_sch_442_en_fr_differ : ∃ v, Separates ca_crc_c1171_sch_44
 theorem ca_crc_c1171_sch_442_en_fr_differ_least : ∀ v, Separates ca_crc_c1171_sch_442_en_fr_differ_s ca_crc_c1171_sch_442_en_fr_differ_a ca_crc_c1171_sch_442_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_crc_c1171_sch_442_en_fr_differ_check).2
 theorem ca_crc_c1171_sch_442_en_fr_differ_at : eval [12] ca_crc_c1171_sch_442_en_fr_differ_a = true ∧ eval [12] ca_crc_c1171_sch_442_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c1171_sch_442_en_fr_differ_exact : ∀ v, Valid ca_crc_c1171_sch_442_en_fr_differ_s v → (eval v ca_crc_c1171_sch_442_en_fr_differ_a ≠ eval v ca_crc_c1171_sch_442_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 15) (.cmp 0 .ge 17)) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/84-431, s. 37(2) (authentic versions: opposite direction). Facts: 0: per cent of the aggregated value of the fund held for persons who would qualify for a 100% Canadian ownership rate (as the insurer believes it). condition = the fund is deemed to have a 100% rate (insurer whose belief matches the fact).
     en: «shall be considered to have a Canadian ownership rate of 100% if the insurer has no knowledge or reason to believe that less than 90% of the aggregated value of all interests in the fund is held for the benefit of persons who would qualify»
@@ -221,6 +268,9 @@ theorem ca_sor_84_431_s37_2_en_fr_differ : ∃ v, Separates ca_sor_84_431_s37_2_
 theorem ca_sor_84_431_s37_2_en_fr_differ_least : ∀ v, Separates ca_sor_84_431_s37_2_en_fr_differ_s ca_sor_84_431_s37_2_en_fr_differ_a ca_sor_84_431_s37_2_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_sor_84_431_s37_2_en_fr_differ_check).2
 theorem ca_sor_84_431_s37_2_en_fr_differ_at : eval [95] ca_sor_84_431_s37_2_en_fr_differ_a = true ∧ eval [95] ca_sor_84_431_s37_2_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_84_431_s37_2_en_fr_differ_exact : ∀ v, Valid ca_sor_84_431_s37_2_en_fr_differ_s v → (eval v ca_sor_84_431_s37_2_en_fr_differ_a ≠ eval v ca_sor_84_431_s37_2_en_fr_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2024-25, s. 15(2)(b) (authentic versions: opposite direction). Facts: 0: years between the start of the period and the forecast start of decommissioning. condition = the period as described.
     en: «beginning no less than five years before the day on which the decommissioning and abandonment is forecasted to begin, at least once a year.»
@@ -235,6 +285,9 @@ theorem ca_sor_2024_25_s15_2_b_en_fr_differ : ∃ v, Separates ca_sor_2024_25_s1
 theorem ca_sor_2024_25_s15_2_b_en_fr_differ_least : ∀ v, Separates ca_sor_2024_25_s15_2_b_en_fr_differ_s ca_sor_2024_25_s15_2_b_en_fr_differ_a ca_sor_2024_25_s15_2_b_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_sor_2024_25_s15_2_b_en_fr_differ_check).2
 theorem ca_sor_2024_25_s15_2_b_en_fr_differ_at : eval [7] ca_sor_2024_25_s15_2_b_en_fr_differ_a = true ∧ eval [7] ca_sor_2024_25_s15_2_b_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2024_25_s15_2_b_en_fr_differ_exact : ∀ v, Valid ca_sor_2024_25_s15_2_b_en_fr_differ_s v → (eval v ca_sor_2024_25_s15_2_b_en_fr_differ_a ≠ eval v ca_sor_2024_25_s15_2_b_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 4) (.cmp 0 .ge 6)) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2024-26, s. 15(2)(b) (authentic versions: opposite direction). Facts: 0: years between the start of the period and the forecast start of decommissioning. condition = the period as described.
     en: «beginning no less than five years before the day on which the decommissioning and abandonment is forecasted to begin, at least once a year.»
@@ -249,6 +302,9 @@ theorem ca_sor_2024_26_s15_2_b_en_fr_differ : ∃ v, Separates ca_sor_2024_26_s1
 theorem ca_sor_2024_26_s15_2_b_en_fr_differ_least : ∀ v, Separates ca_sor_2024_26_s15_2_b_en_fr_differ_s ca_sor_2024_26_s15_2_b_en_fr_differ_a ca_sor_2024_26_s15_2_b_en_fr_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ ca_sor_2024_26_s15_2_b_en_fr_differ_check).2
 theorem ca_sor_2024_26_s15_2_b_en_fr_differ_at : eval [7] ca_sor_2024_26_s15_2_b_en_fr_differ_a = true ∧ eval [7] ca_sor_2024_26_s15_2_b_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2024_26_s15_2_b_en_fr_differ_exact : ∀ v, Valid ca_sor_2024_26_s15_2_b_en_fr_differ_s v → (eval v ca_sor_2024_26_s15_2_b_en_fr_differ_a ≠ eval v ca_sor_2024_26_s15_2_b_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .le 4) (.cmp 0 .ge 6)) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 594, s. 6(3)(a)(i) (authentic versions: boundary). Facts: 0: months covered by the return. condition = the return may cover the period.
     en: «in respect of any period longer than one month but not longer than six consecutive months commencing on January 1st or on July 1st»
@@ -263,6 +319,9 @@ theorem ca_crc_c594_s6_3_a_i_en_fr_differ : ∃ v, Separates ca_crc_c594_s6_3_a_
 theorem ca_crc_c594_s6_3_a_i_en_fr_differ_least : ∀ v, Separates ca_crc_c594_s6_3_a_i_en_fr_differ_s ca_crc_c594_s6_3_a_i_en_fr_differ_a ca_crc_c594_s6_3_a_i_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_crc_c594_s6_3_a_i_en_fr_differ_check).2
 theorem ca_crc_c594_s6_3_a_i_en_fr_differ_at : eval [1] ca_crc_c594_s6_3_a_i_en_fr_differ_a = false ∧ eval [1] ca_crc_c594_s6_3_a_i_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c594_s6_3_a_i_en_fr_differ_exact : ∀ v, Valid ca_crc_c594_s6_3_a_i_en_fr_differ_s v → (eval v ca_crc_c594_s6_3_a_i_en_fr_differ_a ≠ eval v ca_crc_c594_s6_3_a_i_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 1) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 594, s. 6(3)(a)(ii) (authentic versions: opposite direction). Facts: 0: months covered by the return. condition = the return may cover the period.
     en: «in respect of any period longer than one month but not longer than three consecutive months commencing on January 1st, April 1st, July 1st or October 1st»
@@ -277,6 +336,9 @@ theorem ca_crc_c594_s6_3_a_ii_en_fr_differ : ∃ v, Separates ca_crc_c594_s6_3_a
 theorem ca_crc_c594_s6_3_a_ii_en_fr_differ_least : ∀ v, Separates ca_crc_c594_s6_3_a_ii_en_fr_differ_s ca_crc_c594_s6_3_a_ii_en_fr_differ_a ca_crc_c594_s6_3_a_ii_en_fr_differ_b v → LexLe [2] v :=
   ((check_correct _ _ _).2 _ ca_crc_c594_s6_3_a_ii_en_fr_differ_check).2
 theorem ca_crc_c594_s6_3_a_ii_en_fr_differ_at : eval [2] ca_crc_c594_s6_3_a_ii_en_fr_differ_a = true ∧ eval [2] ca_crc_c594_s6_3_a_ii_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c594_s6_3_a_ii_en_fr_differ_exact : ∀ v, Valid ca_crc_c594_s6_3_a_ii_en_fr_differ_s v → (eval v ca_crc_c594_s6_3_a_ii_en_fr_differ_a ≠ eval v ca_crc_c594_s6_3_a_ii_en_fr_differ_b ↔
+    eval v (.or (.cmp 0 .eq 2) (.cmp 0 .ge 4)) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 594, s. 6(3)(b)(i) (authentic versions: boundary). Facts: 0: months covered by the return. condition = the return may cover the period.
     en: «in respect of any period longer than one month but not longer than six consecutive months»
@@ -291,6 +353,9 @@ theorem ca_crc_c594_s6_3_b_i_en_fr_differ : ∃ v, Separates ca_crc_c594_s6_3_b_
 theorem ca_crc_c594_s6_3_b_i_en_fr_differ_least : ∀ v, Separates ca_crc_c594_s6_3_b_i_en_fr_differ_s ca_crc_c594_s6_3_b_i_en_fr_differ_a ca_crc_c594_s6_3_b_i_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_crc_c594_s6_3_b_i_en_fr_differ_check).2
 theorem ca_crc_c594_s6_3_b_i_en_fr_differ_at : eval [1] ca_crc_c594_s6_3_b_i_en_fr_differ_a = false ∧ eval [1] ca_crc_c594_s6_3_b_i_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c594_s6_3_b_i_en_fr_differ_exact : ∀ v, Valid ca_crc_c594_s6_3_b_i_en_fr_differ_s v → (eval v ca_crc_c594_s6_3_b_i_en_fr_differ_a ≠ eval v ca_crc_c594_s6_3_b_i_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 1) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 594, s. 6(3)(b)(ii) (authentic versions: boundary). Facts: 0: months covered by the return. condition = the return may cover the period.
     en: «in respect of any period longer than one month but not longer than three consecutive months»
@@ -305,6 +370,9 @@ theorem ca_crc_c594_s6_3_b_ii_en_fr_differ : ∃ v, Separates ca_crc_c594_s6_3_b
 theorem ca_crc_c594_s6_3_b_ii_en_fr_differ_least : ∀ v, Separates ca_crc_c594_s6_3_b_ii_en_fr_differ_s ca_crc_c594_s6_3_b_ii_en_fr_differ_a ca_crc_c594_s6_3_b_ii_en_fr_differ_b v → LexLe [1] v :=
   ((check_correct _ _ _).2 _ ca_crc_c594_s6_3_b_ii_en_fr_differ_check).2
 theorem ca_crc_c594_s6_3_b_ii_en_fr_differ_at : eval [1] ca_crc_c594_s6_3_b_ii_en_fr_differ_a = false ∧ eval [1] ca_crc_c594_s6_3_b_ii_en_fr_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c594_s6_3_b_ii_en_fr_differ_exact : ∀ v, Valid ca_crc_c594_s6_3_b_ii_en_fr_differ_s v → (eval v ca_crc_c594_s6_3_b_ii_en_fr_differ_a ≠ eval v ca_crc_c594_s6_3_b_ii_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 1) = true) := differ_exact (by decide +kernel)
 
 /-- CA C.R.C., c. 986, s. 30(1)(f) (authentic versions: boundary). Facts: 0: term of the lay-off in months. condition = paragraph (f) applies.
     en: «the term of the lay-off is more than three months but not more than 12 months»
@@ -319,6 +387,9 @@ theorem ca_crc_c986_s30_1_f_en_fr_differ : ∃ v, Separates ca_crc_c986_s30_1_f_
 theorem ca_crc_c986_s30_1_f_en_fr_differ_least : ∀ v, Separates ca_crc_c986_s30_1_f_en_fr_differ_s ca_crc_c986_s30_1_f_en_fr_differ_a ca_crc_c986_s30_1_f_en_fr_differ_b v → LexLe [12] v :=
   ((check_correct _ _ _).2 _ ca_crc_c986_s30_1_f_en_fr_differ_check).2
 theorem ca_crc_c986_s30_1_f_en_fr_differ_at : eval [12] ca_crc_c986_s30_1_f_en_fr_differ_a = true ∧ eval [12] ca_crc_c986_s30_1_f_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_crc_c986_s30_1_f_en_fr_differ_exact : ∀ v, Valid ca_crc_c986_s30_1_f_en_fr_differ_s v → (eval v ca_crc_c986_s30_1_f_en_fr_differ_a ≠ eval v ca_crc_c986_s30_1_f_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 12) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/87-49, s. 14(5)(a)(iv) (authentic versions: boundary). Facts: 0: per cent of the voting interests the persons would together control. condition = the subparagraph applies.
     en: «having control of 40 per cent or more but less than 50 per cent of those interests»
@@ -333,6 +404,9 @@ theorem ca_sor_87_49_14_5_a_iv_en_fr_differ : ∃ v, Separates ca_sor_87_49_14_5
 theorem ca_sor_87_49_14_5_a_iv_en_fr_differ_least : ∀ v, Separates ca_sor_87_49_14_5_a_iv_en_fr_differ_s ca_sor_87_49_14_5_a_iv_en_fr_differ_a ca_sor_87_49_14_5_a_iv_en_fr_differ_b v → LexLe [40] v :=
   ((check_correct _ _ _).2 _ ca_sor_87_49_14_5_a_iv_en_fr_differ_check).2
 theorem ca_sor_87_49_14_5_a_iv_en_fr_differ_at : eval [40] ca_sor_87_49_14_5_a_iv_en_fr_differ_a = true ∧ eval [40] ca_sor_87_49_14_5_a_iv_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_87_49_14_5_a_iv_en_fr_differ_exact : ∀ v, Valid ca_sor_87_49_14_5_a_iv_en_fr_differ_s v → (eval v ca_sor_87_49_14_5_a_iv_en_fr_differ_a ≠ eval v ca_sor_87_49_14_5_a_iv_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 40) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/87-49, s. 14(5)(b)(iv) (authentic versions: boundary). Facts: 0: per cent of the voting interests the persons would together control. condition = the subparagraph applies.
     en: «having control of 40 per cent or more but less than 50 per cent of those interests»
@@ -347,6 +421,9 @@ theorem ca_sor_87_49_14_5_b_iv_en_fr_differ : ∃ v, Separates ca_sor_87_49_14_5
 theorem ca_sor_87_49_14_5_b_iv_en_fr_differ_least : ∀ v, Separates ca_sor_87_49_14_5_b_iv_en_fr_differ_s ca_sor_87_49_14_5_b_iv_en_fr_differ_a ca_sor_87_49_14_5_b_iv_en_fr_differ_b v → LexLe [40] v :=
   ((check_correct _ _ _).2 _ ca_sor_87_49_14_5_b_iv_en_fr_differ_check).2
 theorem ca_sor_87_49_14_5_b_iv_en_fr_differ_at : eval [40] ca_sor_87_49_14_5_b_iv_en_fr_differ_a = true ∧ eval [40] ca_sor_87_49_14_5_b_iv_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_87_49_14_5_b_iv_en_fr_differ_exact : ∀ v, Valid ca_sor_87_49_14_5_b_iv_en_fr_differ_s v → (eval v ca_sor_87_49_14_5_b_iv_en_fr_differ_a ≠ eval v ca_sor_87_49_14_5_b_iv_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 40) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/86-982, s. 11(5)(a)(iv) (authentic versions: boundary). Facts: 0: per cent of the voting interests the persons would together control. condition = the subparagraph applies.
     en: «having control of 40 per cent or more but less than 50 per cent of those interests»
@@ -361,6 +438,9 @@ theorem ca_sor_86_982_11_5_a_iv_en_fr_differ : ∃ v, Separates ca_sor_86_982_11
 theorem ca_sor_86_982_11_5_a_iv_en_fr_differ_least : ∀ v, Separates ca_sor_86_982_11_5_a_iv_en_fr_differ_s ca_sor_86_982_11_5_a_iv_en_fr_differ_a ca_sor_86_982_11_5_a_iv_en_fr_differ_b v → LexLe [40] v :=
   ((check_correct _ _ _).2 _ ca_sor_86_982_11_5_a_iv_en_fr_differ_check).2
 theorem ca_sor_86_982_11_5_a_iv_en_fr_differ_at : eval [40] ca_sor_86_982_11_5_a_iv_en_fr_differ_a = true ∧ eval [40] ca_sor_86_982_11_5_a_iv_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_86_982_11_5_a_iv_en_fr_differ_exact : ∀ v, Valid ca_sor_86_982_11_5_a_iv_en_fr_differ_s v → (eval v ca_sor_86_982_11_5_a_iv_en_fr_differ_a ≠ eval v ca_sor_86_982_11_5_a_iv_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 40) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/86-982, s. 11(5)(b)(iv) (authentic versions: boundary). Facts: 0: per cent of the voting interests the persons would together control. condition = the subparagraph applies.
     en: «having control of 40 per cent or more but less than 50 per cent of those interests»
@@ -375,6 +455,9 @@ theorem ca_sor_86_982_11_5_b_iv_en_fr_differ : ∃ v, Separates ca_sor_86_982_11
 theorem ca_sor_86_982_11_5_b_iv_en_fr_differ_least : ∀ v, Separates ca_sor_86_982_11_5_b_iv_en_fr_differ_s ca_sor_86_982_11_5_b_iv_en_fr_differ_a ca_sor_86_982_11_5_b_iv_en_fr_differ_b v → LexLe [40] v :=
   ((check_correct _ _ _).2 _ ca_sor_86_982_11_5_b_iv_en_fr_differ_check).2
 theorem ca_sor_86_982_11_5_b_iv_en_fr_differ_at : eval [40] ca_sor_86_982_11_5_b_iv_en_fr_differ_a = true ∧ eval [40] ca_sor_86_982_11_5_b_iv_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_86_982_11_5_b_iv_en_fr_differ_exact : ∀ v, Valid ca_sor_86_982_11_5_b_iv_en_fr_differ_s v → (eval v ca_sor_86_982_11_5_b_iv_en_fr_differ_a ≠ eval v ca_sor_86_982_11_5_b_iv_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 40) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2017-159, s. 10(5)(a)(iv) (authentic versions: boundary). Facts: 0: per cent of the voting interests the persons would together control. condition = the subparagraph applies.
     en: «having control of 40% or more but less than 50% of those interests»
@@ -389,6 +472,9 @@ theorem ca_sor_2017_159_10_5_a_iv_en_fr_differ : ∃ v, Separates ca_sor_2017_15
 theorem ca_sor_2017_159_10_5_a_iv_en_fr_differ_least : ∀ v, Separates ca_sor_2017_159_10_5_a_iv_en_fr_differ_s ca_sor_2017_159_10_5_a_iv_en_fr_differ_a ca_sor_2017_159_10_5_a_iv_en_fr_differ_b v → LexLe [40] v :=
   ((check_correct _ _ _).2 _ ca_sor_2017_159_10_5_a_iv_en_fr_differ_check).2
 theorem ca_sor_2017_159_10_5_a_iv_en_fr_differ_at : eval [40] ca_sor_2017_159_10_5_a_iv_en_fr_differ_a = true ∧ eval [40] ca_sor_2017_159_10_5_a_iv_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2017_159_10_5_a_iv_en_fr_differ_exact : ∀ v, Valid ca_sor_2017_159_10_5_a_iv_en_fr_differ_s v → (eval v ca_sor_2017_159_10_5_a_iv_en_fr_differ_a ≠ eval v ca_sor_2017_159_10_5_a_iv_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 40) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2017-159, s. 10(5)(b)(iv) (authentic versions: boundary). Facts: 0: per cent of the voting interests the persons would together control. condition = the subparagraph applies.
     en: «having control of 40% or more but less than 50% of those interests»
@@ -403,6 +489,9 @@ theorem ca_sor_2017_159_10_5_b_iv_en_fr_differ : ∃ v, Separates ca_sor_2017_15
 theorem ca_sor_2017_159_10_5_b_iv_en_fr_differ_least : ∀ v, Separates ca_sor_2017_159_10_5_b_iv_en_fr_differ_s ca_sor_2017_159_10_5_b_iv_en_fr_differ_a ca_sor_2017_159_10_5_b_iv_en_fr_differ_b v → LexLe [40] v :=
   ((check_correct _ _ _).2 _ ca_sor_2017_159_10_5_b_iv_en_fr_differ_check).2
 theorem ca_sor_2017_159_10_5_b_iv_en_fr_differ_at : eval [40] ca_sor_2017_159_10_5_b_iv_en_fr_differ_a = true ∧ eval [40] ca_sor_2017_159_10_5_b_iv_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2017_159_10_5_b_iv_en_fr_differ_exact : ∀ v, Valid ca_sor_2017_159_10_5_b_iv_en_fr_differ_s v → (eval v ca_sor_2017_159_10_5_b_iv_en_fr_differ_a ≠ eval v ca_sor_2017_159_10_5_b_iv_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 40) = true) := differ_exact (by decide +kernel)
 
 /-- CA SOR/2019-183, s. 2.01(c) (authentic versions: boundary). Facts: 0: months between the application and the expiry of the clearance. condition = paragraph (c) applies.
     en: «that clearance expires within 12 months after the date of application;»
@@ -417,6 +506,9 @@ theorem ca_sor_2019_183_s2_01_c_en_fr_differ : ∃ v, Separates ca_sor_2019_183_
 theorem ca_sor_2019_183_s2_01_c_en_fr_differ_least : ∀ v, Separates ca_sor_2019_183_s2_01_c_en_fr_differ_s ca_sor_2019_183_s2_01_c_en_fr_differ_a ca_sor_2019_183_s2_01_c_en_fr_differ_b v → LexLe [12] v :=
   ((check_correct _ _ _).2 _ ca_sor_2019_183_s2_01_c_en_fr_differ_check).2
 theorem ca_sor_2019_183_s2_01_c_en_fr_differ_at : eval [12] ca_sor_2019_183_s2_01_c_en_fr_differ_a = true ∧ eval [12] ca_sor_2019_183_s2_01_c_en_fr_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem ca_sor_2019_183_s2_01_c_en_fr_differ_exact : ∀ v, Valid ca_sor_2019_183_s2_01_c_en_fr_differ_s v → (eval v ca_sor_2019_183_s2_01_c_en_fr_differ_a ≠ eval v ca_sor_2019_183_s2_01_c_en_fr_differ_b ↔
+    eval v (.cmp 0 .eq 12) = true) := differ_exact (by decide +kernel)
 
 /-- BE Constitution (17 February 1994), art. 67 § 2, third sentence (authentic versions: opposite direction). Facts: 0: number of the ten senators of § 1, 2° domiciled in Brussels-Capital on the day of their election. condition = at least two senators of § 1, 4° must be domiciled in Brussels. FR "quatre au moins ... ne sont pas domiciliés": not domiciled = 10 - N >= 4, i.e. N <= 6 (§ 1, 2°: "dix sénateurs").
     fr: «Si quatre au moins des sénateurs visés au § 1er, 2°, ne sont pas domiciliés, le jour de leur élection, dans la région bilingue de Bruxelles-Capitale, au moins deux des sénateurs visés au § 1er, 4°, doivent être domiciliés, le jour de leur élection, dans la région bilingue de Bruxelles-Capitale.»
@@ -431,6 +523,9 @@ theorem be_const_67_2_fr_nl_differ : ∃ v, Separates be_const_67_2_fr_nl_differ
 theorem be_const_67_2_fr_nl_differ_least : ∀ v, Separates be_const_67_2_fr_nl_differ_s be_const_67_2_fr_nl_differ_a be_const_67_2_fr_nl_differ_b v → LexLe [4] v :=
   ((check_correct _ _ _).2 _ be_const_67_2_fr_nl_differ_check).2
 theorem be_const_67_2_fr_nl_differ_at : eval [5] be_const_67_2_fr_nl_differ_a = true ∧ eval [5] be_const_67_2_fr_nl_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem be_const_67_2_fr_nl_differ_exact : ∀ v, Valid be_const_67_2_fr_nl_differ_s v → (eval v be_const_67_2_fr_nl_differ_a ≠ eval v be_const_67_2_fr_nl_differ_b ↔
+    eval v (.between 0 4 true 6 true) = true) := differ_exact (by decide +kernel)
 
 /-- BE Constitution (17 February 1994), art. 67 § 2, third sentence (authentic versions: opposite direction). Facts: 0: number of the ten senators of § 1, 2° domiciled in Brussels-Capital on the day of their election. condition = at least two senators of § 1, 4° must be domiciled in Brussels. FR "quatre au moins ... ne sont pas domiciliés": not domiciled = 10 - N >= 4, i.e. N <= 6 (§ 1, 2°: "dix sénateurs").
     fr: «Si quatre au moins des sénateurs visés au § 1er, 2°, ne sont pas domiciliés, le jour de leur élection, dans la région bilingue de Bruxelles-Capitale, au moins deux des sénateurs visés au § 1er, 4°, doivent être domiciliés, le jour de leur élection, dans la région bilingue de Bruxelles-Capitale.»
@@ -445,6 +540,9 @@ theorem be_const_67_2_fr_de_differ : ∃ v, Separates be_const_67_2_fr_de_differ
 theorem be_const_67_2_fr_de_differ_least : ∀ v, Separates be_const_67_2_fr_de_differ_s be_const_67_2_fr_de_differ_a be_const_67_2_fr_de_differ_b v → LexLe [4] v :=
   ((check_correct _ _ _).2 _ be_const_67_2_fr_de_differ_check).2
 theorem be_const_67_2_fr_de_differ_at : eval [5] be_const_67_2_fr_de_differ_a = true ∧ eval [5] be_const_67_2_fr_de_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem be_const_67_2_fr_de_differ_exact : ∀ v, Valid be_const_67_2_fr_de_differ_s v → (eval v be_const_67_2_fr_de_differ_a ≠ eval v be_const_67_2_fr_de_differ_b ↔
+    eval v (.between 0 4 true 6 true) = true) := differ_exact (by decide +kernel)
 
 /-- BE Code pénal (8 June 1867), art. 504ter § 2 (authentic versions: different number). Facts: 0: fine in euros. condition = the fine is within the range the article sets.
     fr: «Sera puni d'un emprisonnement de six mois à trois ans et d' une amende de vingt-cinq euros à cent mille euros ou d'une de ces peines seulement»
@@ -459,6 +557,9 @@ theorem be_cp_504ter_2_fr_nl_differ : ∃ v, Separates be_cp_504ter_2_fr_nl_diff
 theorem be_cp_504ter_2_fr_nl_differ_least : ∀ v, Separates be_cp_504ter_2_fr_nl_differ_s be_cp_504ter_2_fr_nl_differ_a be_cp_504ter_2_fr_nl_differ_b v → LexLe [25] v :=
   ((check_correct _ _ _).2 _ be_cp_504ter_2_fr_nl_differ_check).2
 theorem be_cp_504ter_2_fr_nl_differ_at : eval [25] be_cp_504ter_2_fr_nl_differ_a = true ∧ eval [25] be_cp_504ter_2_fr_nl_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem be_cp_504ter_2_fr_nl_differ_exact : ∀ v, Valid be_cp_504ter_2_fr_nl_differ_s v → (eval v be_cp_504ter_2_fr_nl_differ_a ≠ eval v be_cp_504ter_2_fr_nl_differ_b ↔
+    eval v (.cmp 0 .eq 25) = true) := differ_exact (by decide +kernel)
 
 /-- BE Code pénal (8 June 1867), art. 37octies § 2 (band table: overlap). row 1 = police penalty ("douze mois ou inférieure à douze mois" / "twaalf maanden of minder"); row 2 = correctional penalty ("d'un an ou supérieure à un an" / "een jaar of meer"; one year = 12 months). The 2024 Code pénal (in force 1 Sept 2026) art. 44 § 2 sets level 2 at "supérieure à douze mois".
     fr: «Une peine de probation autonome de douze mois ou inférieure à douze mois constitue une peine de police. Une peine de probation autonome d'un an ou supérieure à un an constitue une peine correctionnelle.»
@@ -470,5 +571,12 @@ theorem be_cp_37octies_2_overlap_check : check be_cp_37octies_2_overlap_s (.and 
 theorem be_cp_37octies_2_overlap : Overlap be_cp_37octies_2_overlap_s be_cp_37octies_2_overlap_r1 be_cp_37octies_2_overlap_r2 :=
   ⟨by decide, [12], overlap_of_check _ _ _ _ (by decide) be_cp_37octies_2_overlap_check⟩
 theorem be_cp_37octies_2_overlap_at : eval [12] be_cp_37octies_2_overlap_r1.1 = true ∧ eval [12] be_cp_37octies_2_overlap_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_cp_37octies_2_overlap_exact : ∀ v, Valid be_cp_37octies_2_overlap_s v → (eval v be_cp_37octies_2_overlap_r1.1 = true ∧ eval v be_cp_37octies_2_overlap_r2.1 = true ↔
+    eval v (.cmp 0 .eq 12) = true) := overlap_exact (by decide +kernel)
+
+/-! Controls: that there is no fault, or that it is everywhere, is refused (one case). -/
+example : check ca_sor_2025_60_sch_11_f_en_fr_differ_s (xor ca_sor_2025_60_sch_11_f_en_fr_differ_a ca_sor_2025_60_sch_11_f_en_fr_differ_b) .ff ≠ none := by decide
+example : check ca_sor_2025_60_sch_11_f_en_fr_differ_s (xor ca_sor_2025_60_sch_11_f_en_fr_differ_a ca_sor_2025_60_sch_11_f_en_fr_differ_b) .tt ≠ none := by decide
 
 end B3.Defects_v1

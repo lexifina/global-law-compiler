@@ -1,72 +1,25 @@
 # proof-id: pf-25acc80f1abc
-# Independent explicit-state simulation. No solver or solver model imports.
-from itertools import product
+"""United States, 28 U.S.C. section 1631: two courts of appeals that each send the same appeal to the other (Christianson v. Colt, 486 U.S. 800).
+Text: a court that "finds that there is a want of jurisdiction ... shall, if it is in the interest of justice, transfer such action or appeal to any other such
+court ... in which the action or appeal could have been brought". Sections 1294, 1295(a)(1) give patent cases to the Federal Circuit, others to the region.
+Encoded: view_F, view_R = the court each of the two thinks competent; keeps(c) = court c lets an earlier transfer stand. Assumed: two courts, one appeal, no
+mandate from above. The full rules, with the exceptions the Court named, are in transfer.py.
+"""
+import sys
 from pathlib import Path
-import re
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def expect(label,ok):
-    print('PASS' if ok else 'FAIL',label)
-    if not ok: raise ValueError(label)
-
-def read(name):
-    out={}
-    for chunk in Path('sources/'+name+'.txt').read_text().split('@@')[1:]:
-        key,text=chunk.split('\n',1)
-        out[key]=' '.join(text.replace('\u2060','').split())
-    return out
-held=read('held28'); house=read('house28')
-for n,words in {
- '41':['thirteen judicial circuits'], '610':['includes the courts of appeals'],
- '1291':['all final decisions','shall be limited to the jurisdiction'],
- '1292':['Interlocutory orders','jurisdiction of an appeal under section 1295'],
- '1294':['Except as provided in sections 1292(c), 1292(d), and 1295','circuit embracing the district'],
- '1295':['shall have exclusive jurisdiction','a compulsory counterclaim arising under','relating to patents'],
- '1631':['finds that there is a want of jurisdiction','if it is in the interest of justice','any other such court','could have been brought','shall proceed as if it had been filed'],
- '1254':['before or after rendition','may give binding instructions'],
- '2106':['vacate','may remand the cause']}.items():
-    expect(n+' held and House text',all(w in held[n] and w in house[n] for w in words))
-expect('official circuit table','Seventh Illinois, Indiana, Wisconsin.' in house['41'])
-op=Path('sources/opinion.txt').read_text()
-expect('recorded return and limiting rule', all(s in op for s in ['transferred the case back','transfer decision plausible','remand with instructions']))
-# Local destination evaluations: self, other or neither. Lack of an available
-# transferee has its own outcome here. Repeated states carry incoming status.
-def run(views,plausible,justice,exception,oracle):
-    current='F'; incoming=False; states=[]
-    while (current,incoming) not in states:
-        states.append((current,incoming)); i='FR'.index(current)
-        if incoming and (plausible[i] or not exception[i]): return 'defer'
-        candidate=views[i]
-        if candidate==current: return 'accept'
-        if candidate=='-' or not justice[i]: return 'stop'
-        if oracle and candidate!=oracle: return 'invalid'
-        current=candidate; incoming=True
-    return ''.join(x for x,_ in states)+current
-pairs=list(product([False,True],repeat=2))
-found=[]; count=0
-for args in product(product('FR-',repeat=2),pairs,pairs,pairs,[None,'F','R']):
-    result=run(*args);count+=1
-    if result.startswith('F'):found.append((args,result))
-print('enumerated',count,'assignments; cyclic traces',found)
-expect('unique cyclic setting in independent enumeration',found==[((('R','F'),(False,False),(True,True),(True,True),None),'FRFR')])
-expect('no cycle survives objective destination filter',not any(x[-1] for x,_ in found))
-expect('earliest decision, choice on finding want, concurrence',all(s in op for s in [
-    'Seventh Circuit, not the Federal Circuit','a single decision upon concluding',
-    'claim that was actually litigated did not arise under the patent laws']))
-# Distinct derivation by sets of support paths, not solver predicates.
-expect('historical hinge: district-court patent text',all('original jurisdiction of any civil action arising under any Act of Congress relating to patents' in t['1338'] for t in (held,house)))
-expect('opinion: all theories, no new claim by consent',all(s in op for s in ['essential to each of those theories','no evidence of any consent','only one of several']))
-def classify(paths):
-    for claim in paths:
-        if all('patent' in theory for theory in claim): return 'F'
-    return 'R'
-def claims(include_permission,qualifies):
-    m=[{'patent'} if qualifies else {'ordinary'}]
-    if include_permission: m.append({'permission'})
-    return [m,[{'patent'},{'permission'}]]
-traces=[]
-for readF,readR,necessary in product([False,True],repeat=3):
-    courts=tuple(classify(claims(read,necessary)) for read in (readF,readR))
-    result=run(courts,(False,False),(True,True),(True,True),None)
-    if result=='FRFR': traces.append((readF,readR,necessary))
-expect('support-set reconstruction: unique isolated M split among eight',traces==[(True,False,True)])
-expect('support-set reconstruction: full record selects Seventh',all(classify(claims(True,q))=='R' for q in (True,False)))
+Court, (F, R) = EnumSort('Court', ['Federal', 'Regional']); view = Function('view', Court, Court); keeps = Function('keeps', Court, BoolSort()); c, d = Consts('c d', Court)
+at = Function('holder', IntSort(), Court); k = Int('k')
+moves = lambda c, first=BoolVal(False): And(view(c) != c, Or(first, Not(keeps(c))))
+endless = ForAll([c], moves(c))
+always('the appeal can move for ever exactly when each court thinks the other competent and neither lets the transfer stand', endless == And(view(F) == R, view(R) == F, Not(keeps(F)), Not(keeps(R))))
+always('if both hold the same view, one of them keeps the appeal', Exists([c], view(c) == c), view(F) == view(R))
+true = Const('competent_court', Court)
+always('two opposite transfers are never both right', Not(And(true == R, true == F)))
+control('if a court must respect the first transfer, one move is the last', 'unsat', view(F) == R, view(R) == F, keeps(R), moves(F, BoolVal(True)), moves(R))
+control('with a mandate naming the court the views no longer matter', 'unsat', ForAll([c], view(c) == true), endless)
+always('and at every step k the holder is the other court', And(at(k + 1) != at(k), Implies(at(k + 2) != at(k + 1), at(k + 2) == at(k))), at(k + 1) == view(at(k)), endless)
+done()

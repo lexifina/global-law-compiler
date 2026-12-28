@@ -132,6 +132,19 @@ def allBelow : Nat → Bool
 /-- For every d ≤ 105 no lot is needed and F keeps both seats in Suðvesturkjördæmi. -/
 theorem minimal_line : allBelow 106 = true := by decide +kernel
 
+/-- The same for each number of votes: the seat is lost at 107, a lot decides at 106, and below that nothing moves. -/
+theorem below (n : Nat) (h : allBelow n = true) (d : Nat) (hd : d < n) : okAt d = true := by
+  induction n with
+  | zero => omega
+  | succ n ih =>
+    simp only [allBelow, Bool.and_eq_true] at h
+    by_cases e : d = n
+    · exact e ▸ h.2
+    · exact ih h.1 (by omega)
+theorem minimal_exact (d : Nat) (hd : d ≤ 105) : okAt d = true := below 106 minimal_line d (by omega)
+/-- Controls: 106 and 107 fail the same test. -/
+example : okAt 106 = false ∧ okAt 107 = false := by decide +kernel
+
 /-- No-show: if 160 voters of Samfylkingin (S) in Suðvesturkjördæmi stay home, S gains a seat there. -/
 theorem no_show_160 :
     ((allocate votes2024).seats.getD 3 []).getD 8 0 = 3 ∧

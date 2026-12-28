@@ -1,4 +1,6 @@
 -- proof-id: pf-d3c02ec88c2d
+/- No law is encoded here. Limits of the calendar and control-flow specifications: which tempting simpler statements are false.
+`badDate`, `badWeek` and `polarity` are counterexamples (30 February; a weekday numbered 7 where the days run from 0 to 6; a program whose fixed result is the wrong value). -/
 import substance.Transitions
 namespace Bound
 open Juris Transition

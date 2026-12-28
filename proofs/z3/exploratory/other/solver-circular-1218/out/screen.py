@@ -1,4 +1,5 @@
 # proof-id: pf-5187befe8c97
+# not-a-proof: prints stored provisions; no claim about a law
 ids=['acts/1954/9-criminal-appeal-act#sec:19a', 'acts/1995/14-national-savings-fund-act#sec:5b', 'acts/1998/19-protection-of-human-rights-act#sec:4a', 'acts/2001/15-companies-act#sec:346a', 'acts/2003/35-mutual-assistance-in-criminal-and-related-matters-act#sec:6', 'acts/2004/34-bank-of-mauritius-act#sec:26', 'acts/2004/35-banking-act#sec:32a', 'acts/2008/33-employment-rights-act#sec:47']
 import duckdb as d
 d.execute('set threads=1');

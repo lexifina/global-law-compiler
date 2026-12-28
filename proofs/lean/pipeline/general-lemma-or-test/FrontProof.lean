@@ -1,4 +1,6 @@
 -- proof-id: pf-889d493a1ce8
+/- No law is encoded here. Properties F01 ... of the table of best results per budget built from a list of text spans:
+the table is ascending, complete, and no other table of the same results is shorter. The statements are in `PacketF`. -/
 import MaskProof
 import PacketF
 namespace RuleSpan
@@ -285,3 +287,8 @@ end RuleSpan
 #print axioms RuleSpan.front08
 #print axioms RuleSpan.front09
 #print axioms RuleSpan.front10
+
+/-! Controls: "more than half" and "at least half" give different tables at exactly half. -/
+example : RuleSpan.weight ⟨1,2,.strict⟩ 10 20 = 6 ∧ RuleSpan.weight ⟨1,2,.inclusive⟩ 10 20 = 5 := by decide
+example : ¬ RuleSpan.sameReport [⟨"1/2",some ⟨1,2,.strict⟩⟩] 10 20 (RuleSpan.frontier [⟨"1/2",some ⟨1,2,.inclusive⟩⟩] 10 20) :=
+  fun h => absurd (h 5) (by decide +kernel)

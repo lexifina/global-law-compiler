@@ -1,0 +1,17 @@
+name = "prooflib"
+version = "0.1.0"
+defaultTargets = ["ProofLib"]
+moreLeanArgs = ["-j1"]
+
+[[require]]
+name = "proofjuris"
+path = "../../../formal/lean/juris"
+
+[[lean_lib]]
+name = "ProofLib"
+globs = ["SeqFaults", "DateFaults", "NatCore", "NatData", "NatFast", "VLang", "VClaim", "VCheck", "VProof", "B3Bands", "DefSpec", "DefProof", "Precedent", "QuestionRows", "Deadlines.+", "Nationality.+", "WllLemmas.+"]
+
+[[lean_lib]]
+name = "Week"
+srcDir = "../pipeline/dates"
+roots = ["Week"]

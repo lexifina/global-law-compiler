@@ -113,11 +113,14 @@ def K3.le : K3 → K3 → Prop
 /-- the joint operator of ES 17.1(c) and IT 3-bis in the main fact pattern -/
 def step (p : K3 × K3) : K3 × K3 := (K3.neg p.2, K3.neg p.1)
 
+/-- With a third value "undetermined" there are exactly three fixed points: undetermined for both, or one nationality only;
+the least of them leaves both undetermined. -/
 theorem grounded_is_undetermined :
     step (.u, .u) = (.u, .u) ∧
+    (∀ p : K3 × K3, step p = p ↔ p = (.u, .u) ∨ p = (.t, .f) ∨ p = (.f, .t)) ∧
     ∀ p : K3 × K3, step p = p → K3.le K3.u p.1 ∧ K3.le K3.u p.2 := by
-  refine ⟨rfl, ?_⟩
-  intro p _; exact ⟨trivial, trivial⟩
+  refine ⟨rfl, fun p => ?_, fun p _ => ⟨trivial, trivial⟩⟩
+  rcases p with ⟨a, b⟩; cases a <;> cases b <;> simp [step, K3.neg]
 
 /-! ## Any number of residual rules ("grant iff no other nationality"): the consistent
 assignments are exactly those with ONE nationality. So with k ≥ 2 such rules the statutes

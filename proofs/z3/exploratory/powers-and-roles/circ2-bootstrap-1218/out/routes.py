@@ -1,45 +1,24 @@
 # proof-id: pf-dcf38e2890cc
-"""Separate authority, available people, and power to decide in the eight-seat state."""
+"""California, constitution article XXI section 2(c)(5) and Government Code section 8252.5(b)(1): a redistricting commission with eight members left.
+Text: "Nine members of the commission shall constitute a quorum. Nine or more affirmative votes shall be required for any official action"; a vacancy "shall be
+filled by the commission within the 30 days".
+Also: Government Code section 1772 and constitution article V section 5 (the Governor appoints where "no mode is provided by law").
+Encoded: who can make one valid appointment in a commission of eight: the commission, the Governor, or an earlier decision.
+Assumed: the constitution's words as given; each reading that would open a way is one flag, all false on the ordinary reading.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
 from z3 import *
-mode,operative,defaultPower,governor,commission,drawn,early,extension,necessary,official,prior,expiry,hold,delegates,newPool,mandate,discussion,nextBody,appointment = Bools('specifiedMode operativeMode defaultPower governor commission originalEight formationStage extendFounders necessity official preapproved termExpired holdover proxies freshPool courtCommand discussion successorCommission appointment')
-ready,people,votes,participating,proxyCount,direct,other=Ints('ready incumbents yes present proxiesUsed directVotes successorSeats')
-# The applicant pool supplies candidates only. 'ready' counts otherwise eligible people
-# for a chosen vacant seat. No support shortfall is imposed. A deputy replaces one voter.
-def case(functional=False, pool=True, compelled=False, analogy=False, exception=False,
-         optional=False, refusal=False, priorApproval=False, isOfficial=True):
-    return And(mode, Not(drawn),Not(early),extension==analogy,necessary==exception,
-        prior==priorApproval,official==isOfficial, Not(expiry),Implies(hold,expiry),
-        people==8+If(hold,1,0),direct>=0,proxyCount>=0,
-        Implies(Not(delegates),proxyCount==0),participating==direct+proxyCount,
-        participating<=people,votes>=0,votes<=participating,
-        mandate==compelled,Implies(mandate,And(participating==people,votes==people)),
-        newPool==(not pool),ready>=1, # give even the empty-pool branch successful replenishment
-        other==If(nextBody,14,0), # decision is for original commission only
-        operative==And(mode,Or(people>=9,And(drawn,early),extension,necessary,Not(official))),
-        defaultPower==Not(operative if functional else mode),
-        Implies(governor,defaultPower), # one valid appointment; no expiration during the test
-        Implies(commission,And(ready>0,Or(And(participating>=9,votes>=9),
-            And(Or(extension,And(drawn,early)),votes==8), # sufficient unanimous 3/3/2
-            And(Or(necessary,Not(official)),votes==8)))),
-        appointment==Or(governor,commission,prior),
-        True if optional else appointment, Not(appointment) if refusal else True)
+from claim import always, check, control, done
 
-def run(name,expected,*args):
-    s=Solver();s.add(*args); got=s.check();print('PASS' if got==expected else 'FAIL',name,':',got)
-    if got!=expected: raise SystemExit(1)
-    if got==sat:
-        m=s.model();print('  '+', '.join(f'{x}={m.eval(x)}' for x in [defaultPower,governor,commission,prior,appointment]))
-run('mandatory performance with specified mode',unsat,case())
-run('functional mode: Governor can seed',sat,case(functional=True),governor)
-run('functional mode: internal acts alone still fail',unsat,case(functional=True),Not(governor))
-run('unavailability of original candidates, Auditor fully replenishes',unsat,case(pool=False),newPool)
-run('delegation plus mandatory attendance and unanimous yes',unsat,case(compelled=True),delegates,proxyCount==8)
-run('recommendations without binding action',unsat,case(),discussion)
-run('expired-term holdover cannot follow resignation',unsat,case(optional=True),hold)
-run('next commission does not fill a former vacancy',unsat,case(),nextBody,other==14)
-run('optional period or excused duty without performance',sat,case(optional=True,refusal=True))
-run('optional period does not enable internal performance',unsat,case(optional=True),commission)
-run('earlier binding appointment changes case',sat,case(priorApproval=True))
-run('judicial necessity permitting unanimous eight',sat,case(exception=True))
-run('selection outside both official-action gates',sat,case(isOfficial=False))
-run('read later eight as selectors by analogy',sat,case(analogy=True))
+unusable, necessity, not_official, founders, earlier = Bools('unusable_mode_is_no_mode necessity_exception hiring_is_not_official_action rule_of_first_eight_extended approved_earlier')
+n, y = Ints('members votes'); commission, governor, filled = Bools('commission governor filled')
+rules = [n >= 0, n <= 14, y >= 0, y <= n, Implies(commission, Or(y >= 9, And(Or(necessity, not_official, founders), y >= 8))), Implies(governor, And(unusable, n < 9)), filled == Or(commission, governor, earlier)]
+ways = Or(unusable, necessity, not_official, founders, earlier)
+always('with eight members the seat can be filled exactly if one of five readings or facts is accepted', Exists([y, commission, governor, filled], And(*rules, filled)) == ways, n == 8)
+check('on the ordinary reading it cannot', 'unsat', rules, n == 8, Not(ways), filled)
+for name, flag in [('the Governor may appoint where the mode cannot be used', unusable), ('necessity lets eight act', necessity), ('hiring is no official action', not_official), ('the rule for the first eight is extended', founders), ('approved before the resignations', earlier)]:
+    control(f'accepting one is enough: {name}', 'sat', rules, n == 8, flag, *[Not(f) for f in (unusable, necessity, not_official, founders, earlier) if f is not flag], filled)
+always('with nine or more members none is needed', Exists([y, commission, governor, filled], And(*rules, filled)), n >= 9, n <= 14)
+done()

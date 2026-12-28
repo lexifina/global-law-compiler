@@ -1,4 +1,5 @@
 # proof-id: pf-c7a20e556f83
+# not-a-proof: adds source notes to files; no claim about a law
 import json,hashlib,re,sys
 src=json.load(open('source.json'));p=src['p']
 for base in sys.argv[1:]:

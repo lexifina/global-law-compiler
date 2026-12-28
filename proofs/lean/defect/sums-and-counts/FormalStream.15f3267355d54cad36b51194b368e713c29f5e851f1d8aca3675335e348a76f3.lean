@@ -1,6 +1,7 @@
 -- proof-id: pf-1c8b52d11f44
 import Init
 -- 鹿沼市職員定数条例 p:01df6vv24, effective 2026-04-01.
+-- Arts 1 to 4 compared with the city's own collection of ordinances (as at 2026-09-30) on 23 December 2026.
 -- Count only Art 1 「常時勤務する職員（副市長及び臨時に雇用される者を除く。）」.
 -- Art 3 「次に掲げる職員は、前条の定数に含まないものとする。」 including
 -- 「(７)　職を兼務し、又は併任されている職員」; no concurrent credit.
@@ -59,6 +60,16 @@ theorem cannotFill (p : Posts) (h : within p listed) (cap : total p ≤ printed)
   unfold printed at cap
   have b := witness
   omega
+
+/-- Exact: within the listed numbers, the printed total holds exactly when at least one listed post is left empty. -/
+theorem fits_iff (p : Posts) (h : within p listed) : total p ≤ printed ↔ 0 < vacant p listed := by
+  have a := accounting p listed h
+  have b := witness
+  unfold printed
+  omega
+
+/-- Control: with the printed total one higher, the full roster fits. -/
+example : total listed ≤ printed + 1 ∧ vacant listed listed = 0 := by decide
 
 -- No claim that ordinary partial staffing is impossible.
 def partialRoster : Posts := { listed with mayor := 617 }

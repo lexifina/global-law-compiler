@@ -1,5 +1,5 @@
 -- proof-id: pf-21252c54c2f7
-import WllLemmas.Versions
+import WllLemmas.VersionsExact
 /-!
 RDLN-N (19 Dec 2026). Regulation (EC) No 261/2004, Article 5(1)(c): compensation for a cancelled flight.
 Versions compared over one shared model:
@@ -164,6 +164,35 @@ theorem published_vs_corrected :
   fun h => WllLemmas.Versions.no_common_two_of_witness csLo csHi csCorrLo csCorrHi w (by decide) (by decide)
     (match h with | ⟨R, a, b⟩ => ⟨R, b, a⟩)
 
+/-- Exact, every case and every pair of faithful readings: the English text and the Czech text as published always
+answer differently exactly where the passenger was told more than a day short of two weeks before and the English
+exception applies even at its narrowest. (`corrected_common` holds because the corrected Czech words are taken to have
+the English readings; its content is that reading of the corrigendum, not a theorem about it.) -/
+theorem forced_iff (c : Case) :
+    (∀ R S, WllLemmas.Versions.Faithful csLo csHi R → WllLemmas.Versions.Faithful enLo enHi S → R c ≠ S c) ↔
+      c.notice + 1440 < wk ∧ exNarrow c = true := by
+  refine (WllLemmas.Versions.forced_apart_iff csLo csHi enLo enHi (fun _ _ => rfl) en_lo_le_hi c).trans ?_
+  simp [csLo, csHi, enHi]
+
+/-! The corrected Czech in its own words, over the same open words as `csWords`: "ledaže" for "jestliže", and the three
+negations gone. -/
+def csCorrWords (two win2 : Case → Bool) (r2 r3 : Case → Bool) (c : Case) : Bool :=
+  !(two c || (win2 c && (c.offered && r2 c)) || (decide (c.notice < sd) && c.offered && r3 c))
+/-- Read with the times it states ("nejdříve dvě hodiny před", "méně než čtyři hodiny po", "nejdříve jednu hodinu před",
+"méně než dvě hodiny po") and both ends of the notice window in or out, the corrected text is the English one. -/
+theorem corrected_is_en (win : Nat → Bool) (c : Case) :
+    csCorrWords (fun c => decide (wk ≤ c.notice)) (fun c => win c.notice)
+      (fun c => decide (c.early ≤ 120) && decide (c.late < 240))
+      (fun c => decide (c.early ≤ 60) && decide (c.late < 120)) c = !exWith win c := by
+  simp only [csCorrWords, exWith, Bool.and_assoc]
+/-- Control, every reading of the open words that counts the witness's re-route as meeting clause (iii): the published
+frame grants the compensation and the corrected frame refuses it. The conjunction and the negations decide, not the times. -/
+theorem frame_control (two win2 r2 r3 : Case → Bool) (h2 : TwoWeeks two) (h3 : r3 w = true) :
+    csWords two win2 r2 r3 w = true ∧ csCorrWords two win2 r2 r3 w = false := by
+  refine ⟨cs_lo_sound two win2 r2 r3 h2 w (by decide), ?_⟩
+  have a : decide (w.notice < sd) = true := by decide
+  have b : w.offered = true := rfl
+  simp [csCorrWords, a, b, h3]
 end RDLNN.EU261Art5
 
 #print axioms RDLNN.EU261Art5.cs_lo_sound
@@ -177,3 +206,6 @@ end RDLNN.EU261Art5
 #print axioms RDLNN.EU261Art5.corrected_common
 #print axioms RDLNN.EU261Art5.corrected_answer
 #print axioms RDLNN.EU261Art5.published_vs_corrected
+#print axioms RDLNN.EU261Art5.forced_iff
+#print axioms RDLNN.EU261Art5.corrected_is_en
+#print axioms RDLNN.EU261Art5.frame_control

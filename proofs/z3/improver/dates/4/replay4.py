@@ -1,49 +1,34 @@
 # proof-id: pf-44a7f727922e
-# IMPROVER #4 (Z3): Greece, π.δ. 80/2022 art. 341 (= ν. 1387/1983 art. 1 as replaced by ν. 3863/2010 art. 74)
-# against Directive 98/59/EC art. 1(1)(a). Reuses lib wll_z3.check_sat (memoised).
-import sys, json
-pass  # a local setup line (host or path) is not published
-import wll_z3 as W
-from z3 import Int, Real, And, Or, Not, If, RealVal, ToReal, Q
-J = 'IMPROVER-4'
-N = Int('N'); p = Real('p')
+"""Greece, labour code (decree 80/2022) article 341, and directive 98/59/EC article 1(1)(a): dismissals spread over calendar months.
+Text: collective are dismissals that "υπερβαίνουν κάθε ημερολογιακό μήνα τα όρια" (exceed the limits in a calendar month): "έξι (6)" for up to 150 workers,
+"πέντε τοις εκατό (5%) ... και μέχρι τριάντα (30)" above; only employers with more than twenty workers. Directive: (i) over 30 days at least 10 for
+21 to 99 workers, 10% for 100 to 299, 30 from 300; or (ii) over 90 days at least 20, whatever the number of workers.
+Encoded: n workers, any number; counts per calendar month. Thirty days can touch three calendar months (31 January to 1 March of a common year), ninety
+days four or five (31 January to 30 April touch four).
+In force: decree 62/2025 replaced decree 80/2022 (its article 587) and repeats the rule with the same limits in article 352, so the result holds for it as well.
+Assumed: the workforce does not change; the printed 5% applies except where another percentage p is named (a minister may reset it every half-year).
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def limit(N, p):            # art. 341(2): limit fixed by staff at the start of the month
-    return If(N <= 150, RealVal(6), If(p * ToReal(N) < 30, p * ToReal(N), RealVal(30)))
-def greek(N, months, p):    # art. 341(1): > 20 staff and some calendar month EXCEEDS the limit
-    return And(N > 20, Or(*[RealVal(c) > limit(N, p) for c in months]))
-def dir_i(N, c):            # Dir. art 1(1)(a)(i): over 30 days
-    return Or(And(N > 20, N < 100, c >= 10), And(N >= 100, N < 300, 10 * c >= N), And(N >= 300, c >= 30))
-def dir_ii(c):              # Dir. art 1(1)(a)(ii): over 90 days, at least 20, any size
-    return c >= 20
-pct = And(p > 0, p <= 1)    # art. 341(2)(b): the percentage may be reset each semester by ministerial decision
-res = {}
-def prove(name, hyp, concl):   # valid iff hyp ∧ ¬concl is UNSAT
-    r, w = W.check_sat([hyp, Not(concl)], show=[N, p], job=J, tag=name)
-    res[name] = r
-def sat(name, *a):
-    r, w = W.check_sat(list(a), show=[N, p], job=J, tag=name)
-    res[name] = (r, w)
-
-# T1: every staff size 21..99, ANY percentage: 5 dismissals on the last day of a month + 5 on the next day
-prove('T1_option_i_not_contained_21_99', And(N > 20, N < 100, pct), And(dir_i(N, 10), Not(greek(N, [5, 5], p))))
-# T2: every staff size 21..150, ANY percentage: 6/6/6/2 on 31 Jan, Feb, Mar, by 30 Apr (90 days, 4 months)
-prove('T2_option_ii_not_contained_21_150', And(N > 20, N <= 150, pct), And(dir_ii(20), Not(greek(N, [6, 6, 6, 2], p))))
-# T3: threshold edge, no calendar effect: 30 dismissals on ONE day, staff >= 600, printed 5%
-prove('T3_option_i_edge_30_N600', And(N >= 600, p == Q(1, 20)), And(dir_i(N, 30), Not(greek(N, [30], p))))
-# T4: 20 dismissals on ONE day, staff >= 400, printed 5%
-prove('T4_option_ii_one_day_N400', And(N >= 400, p == Q(1, 20)), And(dir_ii(20), Not(greek(N, [20], p))))
-# original witnesses
-sat('orig_case1_N41_5_5', N == 41, pct, dir_i(N, 10), Not(greek(N, [5, 5], p)))
-sat('orig_case2_N241_7_7_6_p5', N == 241, p == Q(1, 20), dir_ii(20), Not(greek(N, [7, 7, 6], p)))
-sat('orig_case2_N241_7_7_6_p2', N == 241, p == Q(1, 50), Not(greek(N, [7, 7, 6], p)))   # minister sets 2%: unsat expected
-sat('orig_case1_option_ii', N == 41, dir_ii(10))                                       # case 1 under option (ii): unsat expected
-sat('orig_case2_option_i', N == 241, dir_i(N, 7))                                      # case 2 under option (i) (max 30-day count 7 when 7/7/6 a month apart): unsat expected
-# minimal pairs
-sat('pair_same_month_10_N41_greek', N == 41, pct, greek(N, [10], p))                    # sat expected (collective)
-sat('pair_9_in_30_days_N41_dir_i', N == 41, dir_i(N, 9))                               # unsat expected
-sat('pair_31_one_day_N600_greek', N == 600, p == Q(1, 20), greek(N, [31], p))           # sat expected
-sat('pair_6_6_6_3_N100_greek', N == 100, pct, greek(N, [6, 6, 6, 3], p))               # unsat expected (21 still not collective)
-# mutant: rolling 30-day window instead of calendar month (limit unchanged): 5+5 within 2 days counts as 10
-prove('M1_rolling_closes_T1', And(N > 20, N < 100, pct), greek(N, [10], p))
-print(json.dumps(res, default=str))
+n, a, b, c, d, L = Ints('n a b c d L'); p = Real('p')
+top = lambda p: If(n <= 150, RealVal(6), If(p * ToReal(n) < 30, p * ToReal(n), RealVal(30)))
+limit = [L <= top(p), L > top(p) - 1]                        # the largest whole number that does not exceed the limit
+i = lambda k: Or(And(n > 20, n < 100, k >= 10), And(n >= 100, n < 300, 10 * k >= n), And(n >= 300, k >= 30))
+ii = lambda k: k >= 20; five = p == Q(1, 20)
+always('option (i): for every employer above twenty workers a mass dismissal within 30 days can stay under every monthly limit', i(3 * L), n > 20, five, limit)
+always('option (ii): the same within 90 days over four months', ii(4 * L), n > 20, five, limit)
+always('two months are enough for option (i) except for some sizes between 121 and 299', Implies(Not(i(2 * L)), And(n >= 121, n <= 299)), n > 20, five, limit)
+check('121 workers: two months are not enough', 'sat', n == 121, five, limit, Not(i(2 * L)))
+always('up to 150 workers this holds whatever percentage is set', And(i(3 * L), ii(4 * L)), n > 20, n <= 150, p > 0, p <= 1, limit)
+always('on a single day: 30 dismissals are never above the limit from 600 workers on, though (i) asks for 30', And(i(IntVal(30)), Not(30 > top(p))), n >= 600, five)
+always('on a single day: 20 dismissals are not above the limit from 400 workers on, though (ii) asks for 20', And(ii(IntVal(20)), Not(20 > top(p))), n >= 400, five)
+always('with twenty workers or fewer the Greek article never applies, while (ii) can', ii(n), n == 20)
+control('41 workers, ten dismissals in one calendar month: above the limit', 'unsat', n == 41, five, Not(10 > top(p)))
+control('41 workers, nine in 30 days: not a case of option (i)', 'unsat', n == 41, i(IntVal(9)))
+control('600 workers, 31 on one day: above the limit', 'unsat', n == 600, five, Not(31 > top(p)))
+control('a rolling period of 30 days instead of the calendar month catches it up to 299 workers', 'unsat', n > 20, n < 300, five, limit, a >= 0, i(a), Not(a > top(p)))
+done()

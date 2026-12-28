@@ -2,14 +2,12 @@
 import WllLemmas.StaleThreshold
 /-
 IMPROVER #8 (19 Dec 2026). Senegal, Code de la famille (loi n° 72-61 du 12 juin 1972), art. 335 al. 2 with art. 276.
-Original: FY.SN.art335_al2_never_applies (formal-yield/dates/lean/Cand.lean): minor age := age < 18,
-voluntaryEmancipationOpen age := minor age ∧ 18 ≤ age, closed by omega; record key 379746758a7e8c5f0ecf6c405a3a.
-The original spec has one hidden premise: that art. 335 al. 2 is law in force alongside the 1999 art. 276.
+The first version said only: a minor is under 18, the route is open to a minor of at least 18, so to no one.
+That has one hidden premise: that art. 335 al. 2 is law in force alongside the 1999 art. 276.
 Here the code is modelled in its two texts and the status is a parameter.
   v1973: loi 72-61 as in force 1 Jan 1973 to 2 Sept 1999 (majority 21: arts 276, 340).
   v1999: after loi n° 99-82 du 3 septembre 1999 (JO n° 5883, 25 Sept 1999): arts 276 al. 1 and 340 read 18.
-
-same words in the Ministry of Justice consolidation justice.sec.gouv.sn/wp-content/uploads/2021/01/CODE-DE-LA-FAMILLE.pdf.
+Text: the same words in the Ministry of Justice consolidation justice.sec.gouv.sn/wp-content/uploads/2021/01/CODE-DE-LA-FAMILLE.pdf.
 -/
 namespace Improver8
 open WllLemmas.StaleThreshold
@@ -51,6 +49,12 @@ theorem dead_1999 : ∀ a, ¬ route335 .v1999 a := (dead_iff 18 18).2 (Nat.le_re
 /-- the 1999 lowering is exactly what killed it -/
 theorem killed_1999 : (∃ a, route335 .v1973 a) ∧ ∀ a, ¬ route335 .v1999 a :=
   killed_by_lowering 21 18 18 (by decide) (Nat.le_refl 18)
+
+/-- exact, any two majority ages: the change kills the route open from 18 iff the new age is at most 18 and the old one
+above it -/
+theorem killed_iff_lowered (M M' : Nat) :
+    ((∃ a, openAt M 18 a) ∧ ∀ a, ¬ openAt M' 18 a) ↔ M' ≤ 18 ∧ 18 < M := killed_iff M M' 18
+#print axioms killed_iff_lowered
 
 /-- sibling art. 337 has the same open set in both texts -/
 theorem sibling_337 (v : Ver) (a : Nat) : route337 v a ↔ route335 v a := Iff.rfl

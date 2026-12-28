@@ -1,4 +1,4 @@
-"""K1 phase A, column-store form: the same rows as k1_unit.py (derivation pf-addr/2), with the
+"""K1 phase A, column-store form: the same rows as k1_unit.py (the same derivation), with the
 per-provision work in DuckDB and only the per-act identities and the snapshot hash in Python.
 usage: k1_unit_sql.py <out_root> <level> <unit> <unit_dir> [label]"""
 import json
@@ -12,7 +12,7 @@ import duckdb  # noqa: E402
 import pyarrow as pa  # noqa: E402
 
 import k1_unit  # noqa: E402
-from k1_unit import ACT_SCHEMA, DERIVATION, acts_meta, file_sha256, pk  # noqa: E402
+from k1_unit import DERIVATION, acts_meta, index_state, pk, snapshot, write_acts  # noqa: E402
 
 HEX64 = "^[0-9a-f]{64}$"
 
@@ -98,39 +98,16 @@ def main(out, level, unit, d, label=None):
         FROM p JOIN idents i ON i.act_id IS NOT DISTINCT FROM p.act_id)
         TO '{occ_path}.tmp' (FORMAT parquet, COMPRESSION zstd)""")
     os.replace(f"{occ_path}.tmp", occ_path)
-    # acts table, with dup_in_unit
-    same = Counter(v[0] for v in final.values())
-    acts_out = {k: [] for k in ACT_SCHEMA.names}
-    for aid in sorted(final, key=str):
-        ident, basis, fl, cnt = final[aid]
-        if same[ident] > 1:
-            fl = fl + ["dup_in_unit"]
-        m = meta_by.get(aid) or {}
-        for k, v in (("level", level), ("unit", unit), ("jurisdiction", j), ("act_id", aid), ("act_ident", ident),
-                     ("act_basis", basis), ("flags", ",".join(fl)), ("official_url", m.get("official_url")),
-                     ("title", m.get("title")), ("provisions", cnt)):
-            acts_out[k].append(v)
-    import pyarrow.parquet as pq
-    pq.write_table(pa.table(acts_out, schema=ACT_SCHEMA), f"{out}/acts/{level}/{label}.parquet", compression="zstd")
+    write_acts(out, level, unit, label, j, d, final)
     # snapshot (SPEC 7), streamed in byte order
     cur = con.execute("SELECT label_path || chr(31) || text_sha256 AS it FROM p ORDER BY it")
-
-    def items():
-        while True:
-            rows = cur.fetchmany(200000)
-            if not rows:
-                return
-            for (it,) in rows:
-                yield it.encode("utf-8", "surrogatepass")
-    snap = pk.snapshot_key_sorted(level, unit, n, items())
+    snap = snapshot(level, unit, n, cur)
     con.close()
     import shutil
     shutil.rmtree(f"{out}/duck/{level}/{label}", ignore_errors=True)
     summary = {"derivation": DERIVATION, "builder": "k1_unit_sql", "level": level, "unit": unit, "label": label,
                "jurisdiction": j, "country": country, "rows": n, "acts": len(final), "snapshot": snap,
-               "index_file_sha256": file_sha256(prov_path),
-               "index_path": prov_path[len(os.environ.get("K1_ROOT", "")):] if prov_path.startswith(os.environ.get("K1_ROOT", "")) else prov_path,
-               "index_bytes": os.path.getsize(prov_path), "index_mtime": int(os.path.getmtime(prov_path)),
+               **index_state(prov_path),
                "corpus_repo": meta.get("corpus_repo"), "corpus_commit": meta.get("corpus_commit"),
                "built_at": meta.get("built_at"), "text_sha256_filled": filled, "text_sha256_mismatch": 0,
                "bases": dict(Counter(v[1] for v in final.values())),

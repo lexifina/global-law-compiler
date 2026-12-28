@@ -120,16 +120,32 @@ theorem turn (y m : Nat) (pos : 1 ≤ m) :
     List.map_nil,List.sum_append,List.sum_cons,List.sum_nil]
   omega
 
+/-- The non-leap branch is what is expensive as one `omega` call: it must split on three remainders at once. Here each quotient
+is stepped by itself first, and the last step has no division left. -/
 theorem annual (y : Nat) (hy : 0 < y) :
     ordinal (y+1) 1 1 = ordinal y 12 (monthDays y 12) + 1 := by
-  have e : ((List.range (12-1)).map (fun i => monthDays y (i+1))).sum =
-      (if leap y then 335 else 334) := by
-    by_cases h : leap y <;> simp [show List.range (12-1) = [0,1,2,3,4,5,6,7,8,9,10] by rfl,monthDays,h]
-  have md : monthDays y 12 = 31 := rfl
-  simp only [ordinal,Nat.add_sub_cancel,e,md]
-  simp only [show List.range (1-1) = [] by rfl,List.map_nil,List.sum_nil]
-  unfold leap
-  split <;> omega
+  have e : ((List.range (12-1)).map (fun i => monthDays y (i+1))).sum = 306 + monthDays y 2 := by
+    change 31+(monthDays y 2+(31+(30+(31+(30+(31+(31+(30+(31+(30+0)))))))))) = _; omega
+  have a : ordinal (y+1) 1 1 = 365*y+(y/4-y/100+y/400) := rfl
+  have b : ordinal y 12 (monthDays y 12) = 365*(y-1)+((y-1)/4-(y-1)/100+(y-1)/400)+(306+monthDays y 2)+30 := by
+    rw [← e]; rfl
+  have h4 : y%4 = 0 ∧ y/4 = (y-1)/4+1 ∨ y%4 ≠ 0 ∧ y/4 = (y-1)/4 := by omega
+  have h100 : y%100 = 0 ∧ y/100 = (y-1)/100+1 ∨ y%100 ≠ 0 ∧ y/100 = (y-1)/100 := by omega
+  have h400 : y%400 = 0 ∧ y/400 = (y-1)/400+1 ∨ y%400 ≠ 0 ∧ y/400 = (y-1)/400 := by omega
+  have k1 : y%100 = 0 → y%4 = 0 := by omega
+  have k2 : y%400 = 0 → y%100 = 0 := by omega
+  have l1 : (y-1)/100 ≤ (y-1)/4 := by omega
+  have m : leap y ∧ monthDays y 2 = 29 ∨ ¬ leap y ∧ monthDays y 2 = 28 := by
+    by_cases h : leap y
+    · exact .inl ⟨h,ite_eq_left h⟩
+    · exact .inr ⟨h,ite_eq_right h⟩
+  rw [a,b]; unfold leap at m
+  generalize monthDays y 2 = f at *
+  generalize y%4 = r4 at *; generalize y%100 = r100 at *; generalize y%400 = r400 at *
+  generalize y/4 = q4 at *; generalize y/100 = q100 at *; generalize y/400 = q400 at *
+  generalize (y-1)/4 = p4 at *; generalize (y-1)/100 = p100 at *; generalize (y-1)/400 = p400 at *
+  clear a b e
+  omega
 
 theorem elapsedOrdinal {y m d n : Nat} (p : Elapsed y m d n) :
     1 ≤ y ∧ 1 ≤ m ∧ 1 ≤ d ∧ ordinal y m d = n := by
@@ -175,16 +191,36 @@ theorem yearStart (y : Nat) (p : 0 < y) : ∃ n, Elapsed y 1 1 n := by
     · obtain ⟨n,h⟩ := inMonth (firstOf (ih (by omega)) 12 (by decide) (by decide)) _ (daysPos y 12) (by omega)
       exact ⟨_,.year h⟩
 
-theorem dayProof {y m d : Nat} (ok : greg y m d) (n : Nat) :
-    Elapsed y m d n ↔ ordinal y m d = n := by
-  obtain ⟨a,_,b,c,e,f⟩ := ok
-  obtain ⟨r,p⟩ := inMonth (firstOf (yearStart y a) m b c) d e f
+/-- A date that exists in the calendar, of any year from 1 on. -/
+def Real (y m d : Nat) : Prop := 0 < y ∧ 1 ≤ m ∧ m ≤ 12 ∧ 1 ≤ d ∧ d ≤ monthDays y m
+
+/-- Exact, every four numbers: the count of days reaches a date after n steps iff the date exists and has number n.
+`greg` also asks for a year up to 9999, which is not needed. -/
+theorem elapsed_iff (y m d n : Nat) : Elapsed y m d n ↔ Real y m d ∧ ordinal y m d = n := by
   constructor
-  · intro h; exact (elapsedOrdinal h).2.2.2
-  · intro h; rw [← h,(elapsedOrdinal p).2.2.2]; exact p
+  · intro h
+    have r : m ≤ 12 ∧ d ≤ monthDays y m := by
+      induction h with
+      | epoch => decide
+      | day _ h ih => exact ⟨ih.1,h⟩
+      | month _ h ih => exact ⟨h,daysPos _ _⟩
+      | year _ ih => exact ⟨by decide,daysPos _ _⟩
+    obtain ⟨a,b,c,e⟩ := elapsedOrdinal h
+    exact ⟨⟨a,b,r.1,c,r.2⟩,e⟩
+  · rintro ⟨⟨a,b,c,e,f⟩,h⟩
+    obtain ⟨r,p⟩ := inMonth (firstOf (yearStart y a) m b c) d e f
+    rw [← h,(elapsedOrdinal p).2.2.2]; exact p
+
+theorem week_any {y m d w : Nat} (ok : Real y m d) (idx : w < 7) :
+    decide (ordinal y m d % 7 ≠ w) = true ↔ ¬ ∃ k, Elapsed y m d (7*k+w) := by
+  simp only [elapsed_iff, ok, true_and, weekday_spec y m d w idx]
+
+theorem dayProof {y m d : Nat} (ok : greg y m d) (n : Nat) :
+    Elapsed y m d n ↔ ordinal y m d = n :=
+  (elapsed_iff y m d n).trans (and_iff_right ⟨ok.1,ok.2.2⟩)
 
 theorem week {y m d w : Nat} (ok : greg y m d) (idx : w < 7) :
-    decide (ordinal y m d % 7 ≠ w) = true ↔ ¬ ∃ k, Elapsed y m d (7*k+w) := by
-  simp only [dayProof ok, weekday_spec y m d w idx]
+    decide (ordinal y m d % 7 ≠ w) = true ↔ ¬ ∃ k, Elapsed y m d (7*k+w) :=
+  week_any ⟨ok.1,ok.2.2⟩ idx
 
 end Transition

@@ -20,7 +20,7 @@ import json
 import os
 import sys
 
-from .model import AMBIGUOUS, INVALID, MISSING, RESOLVED, STALE, expression_key, quote_key, sha256_hex
+from .model import AMBIGUOUS, INVALID, MISSING, RESOLVED, STALE, artefact_of, expression_key, quote_key, sha256_hex
 
 CODES = {RESOLVED: 0, INVALID: 2, STALE: 3, AMBIGUOUS: 4, MISSING: 5, "METHOD_ONLY": 0}
 
@@ -119,7 +119,7 @@ def main(argv=None):
         prefetch_records(src, recs)
         for rec in recs:
             v = check_record(rec, src)
-            _out({"artefact": (rec.get("artefact") or {}).get("id") if isinstance(rec, dict) else None,
+            _out({"artefact": artefact_of(rec).get("id"),
                   "ok": v["ok"], "status": v["status"], "reasons": v["reasons"],
                   "places": [{k: p.get(k) for k in ("status", "node", "span", "quote", "url_class", "reasons")}
                              for p in (v["resolution"] or {}).get("places", [])]}, args.pretty)

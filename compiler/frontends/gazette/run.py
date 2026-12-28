@@ -353,6 +353,11 @@ def build_shard(scope, shard, run):
             if not ok:
                 for s in stats:
                     s["sha_ok"] = False if s.get("sha_ok") else s.get("sha_ok")
+    counted = {str(v).lower(): sum(1 for x in em if x.get("sha_ok") is v) for v in (True, False)}
+    if counted != b.manifest["verdicts"]["sha_ok"]:       # a saved blob failed: the manifest says so too
+        b.manifest["verdicts"]["sha_ok"] = counted
+        with open(os.path.join(part, "manifest.json"), "w") as f:
+            json.dump(b.manifest, f, sort_keys=True, indent=1)
     from .b1 import stated_of
     with open(os.path.join(part, "stats.jsonl"), "w") as f:
         for s in stats:

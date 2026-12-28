@@ -1,4 +1,11 @@
 -- proof-id: pf-4597479eae61
+/-! United States, Social Security Act s. 202(h), 42 U.S.C. 402(h), parent's insurance benefits. (h)(1)(D): a parent with an old-age benefit of
+his or her own is entitled only if it is less than 82 1/2 percent of the worker's primary insurance amount, "or 75 percent ... in any other case";
+(h)(2)(A), (B): the 75 percent rate applies for a month "for which more than one parent is entitled".
+`p` is the primary insurance amount, `r` the second parent's own old-age benefit; 33/40 is 82 1/2 percent and 30/40 is 75 percent.
+Proved (`gap`): counting the parents who are in fact entitled, there is no consistent answer exactly when 75 percent <= r/p < 82 1/2 percent.
+`solved` is the control: testing each applicant as if admitted gives one answer.
+Assumed: every other condition is met by both parents and the first parent has no old-age benefit. -/
 -- Monetary units arbitrary. Cross-multiply rather than round 3/4 and 33/40.
 -- Joint first-month applications; all nonfinancial conditions true;
 -- A has no old-age benefit. B has one of amount r.
@@ -17,8 +24,13 @@ theorem gap (p r : Nat) :
 def prospective (p r : Nat) (a b : Bool) : Prop :=
   a = true ∧ (b = true ↔ 40*r < threshold p a)
 
-theorem solved (a b : Bool) : prospective 1080 864 a b ↔ a = true ∧ b = false := by
-  unfold prospective; cases a <;> cases b <;> decide
+/-- General: for all amounts the provisional test has exactly one answer, entitled iff the benefit is below 75 percent. -/
+theorem prospective_iff (p r : Nat) (a b : Bool) :
+    prospective p r a b ↔ a = true ∧ b = decide (40*r < 30*p) := by
+  cases a <;> cases b <;> simp [prospective, threshold]
+
+theorem solved (a b : Bool) : prospective 1080 864 a b ↔ a = true ∧ b = false :=
+  prospective_iff 1080 864 a b
 
 -- Keep payment separate. A has no offset. B retains retirement.
 def supplement (p r : Nat) (a b : Bool) :=
@@ -68,3 +80,15 @@ theorem one_direction :
 #check asymmetry
 #check no_uniform
 #check one_direction
+/-- Two applicants with the same own benefit r, any amounts. -/
+def bothClaimsAt (p r : Nat) (a b : Bool) : Prop :=
+  (a = true ↔ 40*r < threshold p b) ∧ (b = true ↔ 40*r < threshold p a)
+
+/-- Exact: the outcome "one of the two, but not which" arises on the same band as `gap` and nowhere else. -/
+theorem asymmetry_iff (p r : Nat) :
+    (∀ a b, bothClaimsAt p r a b ↔ a ≠ b) ↔ 30*p ≤ 40*r ∧ 40*r < 33*p := by
+  simp only [bothClaimsAt, Bool.forall_bool, threshold]
+  simp
+  omega
+#print axioms prospective_iff
+#print axioms asymmetry_iff

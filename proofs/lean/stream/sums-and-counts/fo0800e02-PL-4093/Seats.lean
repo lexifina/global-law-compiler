@@ -34,3 +34,14 @@ theorem instanceConflict (s o n : Nat) : distribution venues s o n → statutory
 #print axioms alone
 #print axioms incompatible
 #print axioms instanceConflict
+
+/-- Exact, any schools: the allotments give 2 · (number of schools) + 2 seats and nothing else, so the total is always
+even and never 13. The planted fault is the figure 14 (`possible`, six schools). -/
+theorem total_iff (u : List Poll) (n : Nat) : (∃ s o, distribution u s o n) ↔ n = 2 * u.length + 2 := by
+  constructor
+  · rintro ⟨s, o, a, b, c⟩
+    have mass := (fixedMass 2 u s).mp a
+    omega
+  · rintro rfl
+    exact ⟨u.length * 2, 2, (fixedMass 2 u _).mpr rfl, rfl, by omega⟩
+#print axioms total_iff

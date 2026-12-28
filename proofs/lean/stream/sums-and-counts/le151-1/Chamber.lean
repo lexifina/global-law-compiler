@@ -1,4 +1,5 @@
 -- proof-id: pf-e5be01b208ea
+import WllLemmas.FloorQuota
 -- Law 208/2015 ordinary Camera Deputaților, separate candidacies:
 -- 52(5) “Nu se admit nici liste de candidați independenți.”
 -- Family: n+1 independent persons, two votes apiece. No alliances.
@@ -42,3 +43,14 @@ theorem witness :
     required 4 included > 4 ∧ required 4 2 ≤ 4 := by decide
 #print axioms everyCapacity
 #print axioms witness
+
+/-- Exact, every capacity n ≥ 1 and every number L of qualifying list votes: more independents must be seated than
+there are seats iff L + 2 < n. The planted fault is one list vote more at n = 4 (`witness`, last part). -/
+theorem required_iff (n L : Nat) (hn : 0 < n) : n < required n L ↔ L + 2 < n := by
+  have key := WllLemmas.FloorQuota.one_too_many_iff n 2 L hn
+  unfold required ratio base
+  simp only [Nat.mul_one]
+  split
+  · rename_i h; have := key.1 h; omega
+  · rename_i h; have := mt key.2 h; omega
+#print axioms required_iff

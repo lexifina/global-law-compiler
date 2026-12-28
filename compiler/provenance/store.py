@@ -12,6 +12,8 @@ import json
 import os
 import re
 
+from .model import places_of
+
 LINT = os.environ.get("PROV_LINT_ROOT", "/data/lint")      # a mirror of the lint tree (same relative paths) on another machine
 ROOT = os.environ.get("PROV_STORE", LINT + "/work/provenance-fix/store")
 REGISTRIES = os.environ.get("PROV_REGISTRIES", LINT + "/work/provenance-fix/registries.txt")
@@ -215,8 +217,8 @@ class StoreSource:
         if self._quotes is None:
             self._quotes = {}
             for rec in iter_registry_records():
-                for p in rec.get("places") or []:
-                    if isinstance(p, dict) and p.get("quote_key"):
+                for p in places_of(rec):
+                    if p.get("quote_key"):
                         self._quotes.setdefault(p["quote_key"], []).append(p)
         return self._quotes.get(quote_key, [])
 
@@ -281,9 +283,7 @@ def _parquet_records(path):
             yield {"schema": "glc-prov/1", "artefact": {"kind": "counted_error", "id": row.get("key")}, "places": []}
 
 
-_ID = re.compile(rb'"artefact":\{[^{}]*?"id":"((?:[^"\\]|\\.)*)"')
-
-
+_ID = re.compile(rb'"artefact":\s*\{[^{}]*?"id":\s*"((?:[^"\\]|\\.)*)"')
 _FILE = re.compile(rb'"artefact":\s*\{[^{}]*?"file":\s*"((?:[^"\\]|\\.)*)"')
 
 
@@ -316,14 +316,15 @@ INDEX_CACHE = os.environ.get("PROV_INDEX_CACHE", LINT + "/work/provenance-fix/k2
 
 
 def _file_offsets(f, rx, key):
-    """{key: [byte offsets]} of one registry file, cached on disk by (path, size, mtime) so a 700 MB registry is
-    scanned once per change, not once per refresh."""
+    """{key: [byte offsets]} of one registry file, cached on disk by (path, size, mtime, pattern) so a 700 MB registry is
+    scanned once per change, not once per refresh, and offsets another pattern found are never served."""
     import hashlib
     st = os.stat(f)
     cf = os.path.join(INDEX_CACHE, "offsets-%s-%s.json" % (key, hashlib.sha1(f.encode()).hexdigest()[:16]))
     try:
         c = json.load(open(cf))
-        if c.get("size") == st.st_size and c.get("mtime") == st.st_mtime and c.get("path") == f:
+        if c.get("size") == st.st_size and c.get("mtime") == st.st_mtime and c.get("path") == f \
+                and c.get("pattern") == rx.pattern.decode():
             return c["at"]
     except (OSError, ValueError):
         pass
@@ -341,7 +342,7 @@ def _file_offsets(f, rx, key):
     try:
         os.makedirs(INDEX_CACHE, exist_ok=True)
         with open(cf + ".tmp", "w") as w:
-            json.dump({"path": f, "size": st.st_size, "mtime": st.st_mtime, "at": at}, w)
+            json.dump({"path": f, "size": st.st_size, "mtime": st.st_mtime, "pattern": rx.pattern.decode(), "at": at}, w)
         os.replace(cf + ".tmp", cf)
     except OSError:
         pass
@@ -350,7 +351,7 @@ def _file_offsets(f, rx, key):
 
 class RecordIndex:
     """artefact id -> (file, byte offset) over JSON-lines registries, built by one pass that reads only the artefact id
-    of each line (canonical JSON: the id sits in the artefact object); a lookup parses only the lines it needs."""
+    of each line (the id sits in the artefact object, compact or spaced JSON); a lookup parses only the lines it needs."""
 
     def __init__(self, globs):
         self.at = {}

@@ -98,3 +98,8 @@ def badDate (y m d : Nat) : Bool := decide (y = 0 ∨ y > 9999 ∨ m = 0 ∨ m >
 theorem calendar_spec (y m d : Nat) : badDate y m d = true ↔ ¬greg y m d := by
   simp only [badDate,decide_eq_true_eq,greg]; omega
 end Juris
+
+/-! Controls: a gap of one is no jump, the century rule is applied, and two missing members are not one. -/
+example : Juris.jumps [1,3] = true ∧ Juris.jumps [1,2,3] = false := by decide
+example : Juris.badDate 1900 2 29 = true ∧ Juris.badDate 2000 2 29 = false := by decide
+example : Juris.dropOne [1,3] [1,2,3] = true ∧ Juris.dropOne [1,4] [1,2,3,4] = false := by decide

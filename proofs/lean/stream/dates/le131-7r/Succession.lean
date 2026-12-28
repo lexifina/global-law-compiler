@@ -126,13 +126,33 @@ partner becomes the sole guardian of the child'. Under it every successor had a 
 def succeeds2006 (h : History) : Prop :=
   (∃ t, h.notice < t ∧ becomes (partnerSole h) t) ∧ h.threshold ∧ h.stops ∧ h.reasonableNotice
 
-theorem dated_2006 (h : History) (hs : succeeds2006 h) : ∃ d, successionDate h d := by
-  obtain ⟨⟨t, _, ht⟩, _⟩ := hs
-  exact ⟨_, t, Or.inr ht, rfl⟩
+/-- The event alone gives the date, whatever its day and whether or not the other conditions of the claim are met. -/
+theorem dated_of_sole (h : History) (hs : ∃ t, becomes (partnerSole h) t) : ∃ d, successionDate h d :=
+  let ⟨t, ht⟩ := hs
+  ⟨_, t, Or.inr ht, rfl⟩
+
+theorem dated_2006 (h : History) (hs : succeeds2006 h) : ∃ d, successionDate h d :=
+  let ⟨⟨t, _, ht⟩, _⟩ := hs
+  dated_of_sole h ⟨t, ht⟩
 
 /-- Had s79 of 2016 No 8 also replaced the s72C(1)(a) event with the s72B(1)(b) one, every
 successor on the care trigger would have a date. -/
 def limbA2016 (h : History) (a : Nat) : Prop := h.death = some a ∨ becomes h.ppr a
+
+/-- Exact: with that event there is a date iff the employee dies or the partner has the care on some day. -/
+theorem aligned_iff (h : History) :
+    (∃ d a, limbA2016 h a ∧ d = (match h.bereavementEnd with | some b => max a b | none => a)) ↔
+      (h.death ≠ none ∨ ∃ t, h.ppr t) := by
+  constructor
+  · rintro ⟨_, a, hd | hb, _⟩
+    · exact .inl (by simp [hd])
+    · exact .inr ⟨a, hb.1⟩
+  · rintro (hd | ⟨t, ht⟩)
+    · cases hx : h.death with
+      | none => exact absurd hx hd
+      | some x => exact ⟨_, x, .inl hx, rfl⟩
+    · obtain ⟨a, ha⟩ := exists_becomes_of h.ppr t ht
+      exact ⟨_, a, .inr ha, rfl⟩
 
 theorem dated_if_aligned (h : History) (hs : succeedsByCare h) :
     ∃ d a, limbA2016 h a ∧ d = (match h.bereavementEnd with | some b => max a b | none => a) := by

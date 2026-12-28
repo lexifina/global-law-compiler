@@ -53,3 +53,23 @@ example : limited graduate initial = true ∧
     permitted graduate ⟨true,false⟩ ⟨true,true⟩ = true := by decide
 #print axioms blocked
 #print axioms noPractice
+
+/-- Exact, every applicant whatever the degree, language or membership: only the starting status is ever reached. -/
+theorem reach_iff (a : Applicant) (t : Status) : Reach a t ↔ t = initial := by
+  have none : ∀ t, permitted a initial t = true → t = initial := by
+    intro ⟨r, l⟩ hp
+    cases r <;> cases l <;> simp [permitted, initial, conditions] at hp ⊢
+  refine ⟨fun h => ?_, fun h => h ▸ .start⟩
+  induction h with
+  | start => rfl
+  | step _ hp ih => rw [ih] at hp; exact none _ hp
+/-- Entry judged on the first three items only (the control). -/
+inductive ReachLimited (a : Applicant) : Status → Prop where
+ | start : ReachLimited a initial
+ | step {s t} : ReachLimited a s → ((!t.registered || s.registered || limited a s) &&
+     (!t.authorised || s.authorised || s.registered || t.registered)) = true → ReachLimited a t
+/-- Control: with the referral limited to the first three items the graduate reaches practice. -/
+theorem limited_control : ReachLimited graduate ⟨true, true⟩ :=
+  .step (.step .start (show _ = true by decide : _ = true) : ReachLimited graduate ⟨true, false⟩) (by decide)
+#print axioms reach_iff
+#print axioms limited_control

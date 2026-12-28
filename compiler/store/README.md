@@ -1,11 +1,11 @@
 # The build store (`compiler/store`)
 
 A content-addressed store for syntax trees and other generated output. Trees never go
-into git; they go here. Status: every result so far is the author's own run on synthetic
-fixtures. No independent verdict exists yet and no release has been staged or promoted.
+into git; they go here. Status: accepted by the independent verifier at `9cbbe028` on synthetic
+fixtures (ACCEPTANCE.md); releases have been promoted in the live root since 18 December 2026.
 
 ## Where
-- Live root: `/data/lint/ast-store/glc-core-store` (made with `Store.init`, empty). Its
+- Live root: `/data/lint/ast-store/glc-core-store` (made with `Store.init`). Its
   parent `/data/lint/ast-store` is shared with other jobs and is not a store: never
   initialise, sweep or collect there. `Store.init` refuses a folder that holds anything
   other than a store, and a root inside a tree named in `protected`.

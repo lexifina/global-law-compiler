@@ -83,3 +83,7 @@ theorem diff_spec (es : List Edge) :
   rw [Bool.not_eq_true',←Bool.not_eq_true,eliminate_all]
   intro p h; simp only [List.mem_flatMap]; exact ⟨⟨p,h,by simp⟩,p,h,by simp⟩
 end Juris
+
+/-! Controls: a loop of limits with total 0 can be met, with total -1 it cannot. -/
+example : Juris.solveTimes [1,2] [(1,2,3),(2,1,-3)] = true := by decide
+example : Juris.solveTimes [1,2] [(1,2,3),(2,1,-4)] = false := by decide

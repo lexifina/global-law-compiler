@@ -1,14 +1,14 @@
 -- proof-id: pf-ccc0c3b0819f
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-R lead 1 (19 Dec 2026). Mexico, Constitución Política de los Estados Unidos Mexicanos (CPEUM)
 arts 52 and 54, Cámara de Diputados: the 200 deputies of representación proporcional (RP).
 Held keys p:029en1p8d (art 54), p:029ep0d62 (art 52), p:01mn0pne5 (LGIPE art 16), art 63 (RP vacancies).
-Publisher: https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf (held mexico-law: art 54 text in force
+Publisher: https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf (held mexico-law: art 54 text in force).
 
 Core Lean 4.35.0, no Mathlib; shared lemma WllLemmas.ShareGate.
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 namespace RDLNR.MX
 
 /-- One federal election of deputies.
@@ -53,10 +53,13 @@ theorem no_assignment (p : Poll) (low : ∀ v ∈ p.lists, ¬ entitled p v) (S :
   exact List.mem_map.2 ⟨e, he, rfl⟩
 
 /-- Reachability, sharp: with no other valid votes, n ≥ 1 parties can all fall below 3 % iff n ≥ 34. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 3 100 vs.sum v) ↔ 34 ≤ n := by
-  rw [allFail_reachable_iff 3 100 n hn]
+  rw [allFail_iff 3 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 3 100 vs.sum v) ↔ 34 ≤ n := all_below_exact n
 
 /-- The equal election: n parties with c votes each, no other valid votes. -/
 def equalPoll (n c : Nat) : Poll := ⟨List.replicate n c, 0⟩
@@ -96,8 +99,31 @@ example : ∃ ps, Assignment ⟨4 :: List.replicate 33 1, 0⟩ rpSeats ps :=
 example : ¬ ∃ ps, Assignment (equalPoll 34 1000000) rpSeats ps :=
   cannot_fill_200 34 1000000 (by decide) (by decide)
 
+/-- Exact, every election and every k: k seats can be given out iff k = 0 or some list passes the gate. -/
+theorem assignment_iff (p : Poll) (k : Nat) : (∃ ps, Assignment p k ps) ↔ k = 0 ∨ ∃ v ∈ p.lists, entitled p v :=
+  award_map_iff (entitled p) p.lists k
+
+/-- Exact on equal polls: with n ≥ 1 recipients of c > 0 votes each, it is possible iff n ≤ 33. The planted fault is
+the poll one recipient short of the threshold: the seats can be given. -/
+theorem equal_iff (n c k : Nat) (hn : 0 < n) (hc : 0 < c) (hk : 0 < k) :
+    (∃ ps, Assignment (equalPoll n c) k ps) ↔ n ≤ 33 := by
+  have e : (equalPoll n c).valid = n * c := by simp [Poll.valid, equalPoll]
+  rw [assignment_iff, or_iff_right (Nat.ne_of_gt hk)]
+  constructor
+  · rintro ⟨v, hv, h⟩
+    obtain rfl : v = c := List.eq_of_mem_replicate hv
+    have := (equal_passes_iff 3 100 n v hc).1 (e ▸ h)
+    omega
+  · intro h
+    refine ⟨c, List.mem_replicate.2 ⟨by omega, rfl⟩, ?_⟩
+    unfold entitled
+    rw [e]
+    exact (equal_passes_iff 3 100 n c hc).2 (by omega)
+
 end RDLNR.MX
 #print axioms RDLNR.MX.no_assignment
 #print axioms RDLNR.MX.all_below_iff
 #print axioms RDLNR.MX.cannot_fill_200
 #print axioms RDLNR.MX.base
+#print axioms RDLNR.MX.assignment_iff
+#print axioms RDLNR.MX.equal_iff

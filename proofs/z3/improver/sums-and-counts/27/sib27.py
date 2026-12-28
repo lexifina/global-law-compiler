@@ -1,4 +1,5 @@
 # proof-id: pf-8c7e9b95d0d6
+# not-a-proof: a search of the held Turkish regulations for boards counted the same way; it needs the full collection of texts and claims nothing.
 import duckdb,re,collections
 c=duckdb.connect(config={'threads':2})
 N={w:i for i,w in enumerate('sıfır bir iki üç dört beş altı yedi sekiz dokuz on'.split())};N.update({'onbir':11,'oniki':12,'on bir':11,'on iki':12})

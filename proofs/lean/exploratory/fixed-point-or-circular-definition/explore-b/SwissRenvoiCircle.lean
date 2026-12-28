@@ -58,6 +58,10 @@ instance (s p dC dP) : Decidable (Consistent s p dC dP) := by
 def sols (s : Swiss) (p : Partner) : List (L × L) :=
   [(L.C, L.C), (L.C, L.P), (L.P, L.C), (L.P, L.P)].filter (fun q => decide (Consistent s p q.1 q.2))
 
+/-- `sols` misses nothing: it lists every pair of answers both sides agree on. -/
+theorem sols_complete (s : Swiss) (p : Partner) (dC dP : L) : Consistent s p dC dP ↔ (dC, dP) ∈ sols s p := by
+  cases s <;> cases p <;> cases dC <;> cases dP <;> decide
+
 def partners : List Partner := [.none, .synBack, .semBack, .court]
 
 /-- Former art. 91(1): one answer against `none`/`synBack` partners, two (Swiss law and the
@@ -69,9 +73,12 @@ theorem old_rule :
 
 /-- Art. 90(2) (2025), broad reading: exactly one answer against every partner type, and it
 is the answer the domicile authority also gives (decisional harmony). -/
+theorem new_broad_every (p : Partner) : (sols .new90broad p).length = 1 ∧ ∀ q ∈ sols .new90broad p, q.1 = q.2 := by
+  cases p <;> decide
+
 theorem new_broad_unique_and_harmonious :
     ∀ p ∈ partners, (sols .new90broad p).length = 1 ∧
-      ∀ q ∈ sols .new90broad p, q.1 = q.2 := by decide
+      ∀ q ∈ sols .new90broad p, q.1 = q.2 := fun p _ => new_broad_every p
 
 /-- Narrow reading: the circle survives exactly for `semBack` partners (JP art. 41, LI art. 5(1)). -/
 theorem new_narrow :
@@ -81,3 +88,4 @@ theorem new_narrow :
 #print axioms old_rule
 #print axioms new_broad_unique_and_harmonious
 #print axioms new_narrow
+#print axioms sols_complete

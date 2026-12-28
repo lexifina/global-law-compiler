@@ -15,7 +15,7 @@ Question: must a dispute between a canton and the Confederation be settled, as f
 negotiation and mediation under Art. 44(3)?  DE and FR: yes, even at their narrowest readings.
 IT: no, even at its widest (it names disputes between the communes and the Confederation instead).
 -/
-import WllLemmas.Versions
+import WllLemmas.VersionsExact
 
 namespace RDLNE.CH101Art44
 open WllLemmas.Versions
@@ -114,6 +114,23 @@ theorem commune_case :
     itLo { a := .commune, b := .confed } = true ∧ deLo { a := .commune, b := .confed } = false ∧
     deHi { a := .commune, b := .confed } = true := by decide
 
+/-- Exact, every dispute and every pair of readings: German and Italian always answer differently exactly on a dispute
+between a canton and the Confederation. -/
+theorem de_it_forced_iff (d : Dispute) :
+    (∀ R S, Faithful deLo deHi R → Faithful itLo itHi S → R d ≠ S d) ↔ between .canton .confed d = true := by
+  refine (forced_apart_iff deLo deHi itLo itHi (lo_le_hi .de) (lo_le_hi .it) d).trans ?_
+  revert d
+  intro ⟨a, b⟩
+  cases a <;> cases b <;> decide
+
+/-- Control: with "Cantoni" for "Comuni" in the Italian text the same method finds a reading faithful to all three. -/
+def itFixed (d : Dispute) : Bool := between .canton .canton d || between .canton .confed d
+theorem cantoni_control : ∃ R : Dispute → Bool, ∀ v, Faithful (if v = V.it then itFixed else lo v)
+    (if v = V.it then itFixed else hi v) R := by
+  refine (common_iff _ _).2 ?_
+  intro i j d
+  cases i <;> cases j <;> cases d with
+  | mk a b => cases a <;> cases b <;> decide
 end RDLNE.CH101Art44
 
 #print axioms RDLNE.CH101Art44.no_common_reading
@@ -125,3 +142,5 @@ end RDLNE.CH101Art44
 #print axioms RDLNE.CH101Art44.diverge_exactly
 #print axioms WllLemmas.Versions.common_iff
 #print axioms WllLemmas.Versions.diverge_iff_witness
+#print axioms RDLNE.CH101Art44.de_it_forced_iff
+#print axioms RDLNE.CH101Art44.cantoni_control

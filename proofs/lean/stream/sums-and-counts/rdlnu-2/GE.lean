@@ -1,5 +1,5 @@
 -- proof-id: pf-4d9b71c90827
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 
 /-!
 RDLN-U (19 Dec 2026). Switzerland, canton of Geneva, Constitution of 14 October 2012 (rs/GE A 2 00),
@@ -10,7 +10,7 @@ siège." Model: any distribution of the S seats (any quotient, divisor, remainde
 list of (list, seats) pairs summing to S, positive only for lists with at least 7%.
 -/
 
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 
 namespace RDLNU.GE
 
@@ -35,14 +35,15 @@ theorem no_repartition (p : Poll) (S : Nat) (hS : 0 < S) (none : ∀ i < p.n, ¬
   exact no_award (meets p) ps S hS (fun e he => none e.1 (hlt e he)) haw
 
 /-- Every list can stay under 7% exactly when 15 or more lists stand. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 7 100 vs.sum v) ↔ 15 ≤ n := by
-  rw [allFail_reachable_iff 7 100 n hn]; omega
+  rw [allFail_iff 7 100 n]; omega
 
-theorem getD_rep (m : Nat) : ∀ (n i : Nat), i < n → (List.replicate n m).getD i 0 = m
-  | 0, _, h => absurd h (Nat.not_lt_zero _)
-  | _ + 1, 0, _ => rfl
-  | n + 1, i + 1, h => getD_rep m n i (Nat.lt_of_succ_lt_succ h)
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 7 100 vs.sum v) ↔ 15 ≤ n := all_below_exact n
+
+theorem getD_rep (m : Nat) : ∀ (n i : Nat), i < n → (List.replicate n m).getD i 0 = m :=
+  WllLemmas.AwardExact.getD_rep m
 
 /-- Equal poll: n lists with m suffrages each. -/
 def eqPoll (n m : Nat) : Poll := ⟨List.replicate n m⟩
@@ -71,6 +72,24 @@ theorem base (p : Poll) (S i : Nat) (hi : i < p.n) (hg : meets p i) : ∃ ps, Re
 example : ¬ ∃ ps, Repartition (eqPoll 15 1000) 100 ps :=
   cannot_distribute 15 1000 100 (by decide) (by decide) (by decide)
 
+/-- Exact, every poll and every S: S seats can be distributed iff S = 0 or some list has at least 7%. -/
+theorem repartition_iff (p : Poll) (S : Nat) : (∃ ps, Repartition p S ps) ↔ S = 0 ∨ ∃ i, i < p.n ∧ meets p i :=
+  award_index_iff (meets p) p.n S
+
+/-- Exact on equal polls: possible iff n ≤ 14. The planted fault is the poll one list short of the threshold: the
+seats can be distributed. -/
+theorem equal_iff (n m S : Nat) (hn : 0 < n) (hm : 0 < m) (hS : 0 < S) :
+    (∃ ps, Repartition (eqPoll n m) S ps) ↔ n ≤ 14 := by
+  rw [repartition_iff, or_iff_right (Nat.ne_of_gt hS)]
+  constructor
+  · rintro ⟨i, hi, h⟩
+    exact Nat.le_of_not_lt fun hlt => equal_none n m hlt hm i hi h
+  · intro h
+    refine ⟨0, by simpa [Poll.n, eqPoll] using hn, ?_⟩
+    unfold meets
+    rw [show (eqPoll n m).V = n * m from sum_rep n m, show vote (eqPoll n m) 0 = m from getD_rep m n 0 hn]
+    exact (equal_passes_iff 7 100 n m hm).2 (by omega)
+
 end RDLNU.GE
 
 #print axioms RDLNU.GE.no_repartition
@@ -78,3 +97,5 @@ end RDLNU.GE
 #print axioms RDLNU.GE.equal_none
 #print axioms RDLNU.GE.cannot_distribute
 #print axioms RDLNU.GE.base
+#print axioms RDLNU.GE.repartition_iff
+#print axioms RDLNU.GE.equal_iff

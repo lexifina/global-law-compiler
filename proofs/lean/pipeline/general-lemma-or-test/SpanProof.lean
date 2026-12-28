@@ -1,4 +1,6 @@
 -- proof-id: pf-1462e7834106
+/- No law is encoded here. Properties S01 ... of cutting a text into numbered spans: every reported position returns exactly the quoted
+words, in order and without overlap. The statements are in `Packet`. -/
 import Packet
 namespace RuleSpan
 
@@ -243,3 +245,7 @@ theorem span10 (xs : List Piece) : S10 xs := by
   simp [emit,bad,←hi]
 
 end RuleSpan
+
+/-! Controls: after a letter of two bytes the byte position and the letter position differ, and a span that mixes them up is not one of the spans. -/
+example : (⟨⟨1,2⟩,⟨4,5⟩,⟨1,2,.strict⟩⟩ : RuleSpan.Hit) ∈ RuleSpan.emit RuleSpan.origin [⟨"é",none⟩,⟨"1/2",some ⟨1,2,.strict⟩⟩] := by decide +kernel
+example : (⟨⟨1,1⟩,⟨4,4⟩,⟨1,2,.strict⟩⟩ : RuleSpan.Hit) ∉ RuleSpan.emit RuleSpan.origin [⟨"é",none⟩,⟨"1/2",some ⟨1,2,.strict⟩⟩] := by decide +kernel

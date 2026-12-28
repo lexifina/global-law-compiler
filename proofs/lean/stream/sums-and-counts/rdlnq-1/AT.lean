@@ -1,5 +1,5 @@
 -- proof-id: pf-b8a70b12dad2
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-Q lead 1 (19 Dec 2026). Austria, Nationalrats-Wahlordnung 1992 (NRWO): third Ermittlungsverfahren.
 Held keys p:002gm1pb4 (§107), p:002gm5ddf (§96), p:002gm5e86 (§97), p:002gm1f2c (§100), p:002gm1gbd (§101),
@@ -7,7 +7,7 @@ p:002gm1da4 (§1). Publisher RIS: §107 NOR40250868 (in force 2024-01-01, wordin
 §96 NOR40250866, §97 NOR12013994, §100 NOR40177088, §101 NOR12013998, §1 NOR40166613.
 
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 
 namespace RDLNQ.AT
 
@@ -109,10 +109,13 @@ theorem no_distribution (p : Poll) (hsec : SecondOK p) (none : ∀ i < p.n, ¬ c
 
 /-- Reachability of the 4 % part, sharp: n ≥ 1 parties sharing positive votes can all fall below 4 %
 iff n ≥ 26. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ zs : List Nat, zs.length = n ∧ 0 < zs.sum ∧ ∀ z ∈ zs, ¬ passes 4 100 zs.sum z) ↔ 26 ≤ n := by
-  rw [allFail_reachable_iff 4 100 n hn]
+  rw [allFail_iff 4 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ zs : List Nat, zs.length = n ∧ 0 < zs.sum ∧ ∀ z ∈ zs, ¬ passes 4 100 zs.sum z) ↔ 26 ≤ n := all_below_exact n
 
 /-! The poll: 26 parties, each with m valid votes in every Regionalwahlkreis. -/
 
@@ -152,7 +155,7 @@ theorem natl_le (m i : Nat) : ∀ ls : List (Nat × Nat),
 
 /-- In a Landeswahlkreis with fewer than 26 mandates per Regionalwahlkreis, m votes never reach the
 Wahlzahl (which is at least 26·k·m / S). -/
-theorem no_regional (m : Nat) (hm : 0 < m) (sk : Nat × Nat) (hS : sk.1 < 26 * sk.2) (w : Nat)
+theorem no_regional_any (m : Nat) (sk : Nat × Nat) (hS : sk.1 < 26 * sk.2) (w : Nat)
     (hw : (eqLand m sk).total ≤ w * (eqLand m sk).seats) (i : Nat) :
     ∀ r ∈ (eqLand m sk).rwk, vote r i / w = 0 := by
   intro r hr
@@ -163,6 +166,8 @@ theorem no_regional (m : Nat) (hm : 0 < m) (sk : Nat × Nat) (hS : sk.1 < 26 * s
   rw [total_eq] at hw
   have hseat : (eqLand m sk).seats = sk.1 := rfl
   rw [hseat] at hw
+  rcases Nat.eq_zero_or_pos m with rfl | hm
+  · rw [Nat.le_zero.1 hv, Nat.zero_div]
   apply Nat.div_eq_of_lt
   apply Nat.lt_of_le_of_lt hv
   apply Nat.lt_of_not_le
@@ -173,14 +178,19 @@ theorem no_regional (m : Nat) (hm : 0 < m) (sk : Nat × Nat) (hS : sk.1 < 26 * s
     rw [Nat.mul_left_comm, Nat.mul_comm m]
   omega
 
+theorem no_regional (m : Nat) (_hm : 0 < m) (sk : Nat × Nat) (hS : sk.1 < 26 * sk.2) (w : Nat)
+    (hw : (eqLand m sk).total ≤ w * (eqLand m sk).seats) (i : Nat) :
+    ∀ r ∈ (eqLand m sk).rwk, vote r i / w = 0 :=
+  no_regional_any m sk hS w hw i
+
 def eqPoll (m : Nat) (ls : List (Nat × Nat)) (wz : Land → Nat)
     (hwz : ∀ L ∈ ls.map (eqLand m), L.total ≤ wz L * L.seats) (bwv : Nat → Bool) (sec : Nat → Nat) : Poll :=
   ⟨26, ls.map (eqLand m), wz, hwz, bwv, sec⟩
 
-theorem equal_none (m : Nat) (hm : 0 < m) (ls : List (Nat × Nat)) (hK : 0 < (ls.map Prod.snd).sum)
+theorem equal_none_any (m : Nat) (hm : 0 < m) (ls : List (Nat × Nat)) (hK : 0 < (ls.map Prod.snd).sum)
     (hls : ∀ sk ∈ ls, sk.1 < 26 * sk.2) (wz : Land → Nat) (hwz) (bwv sec) :
-    ∀ i < 26, ¬ considered (eqPoll m ls wz hwz bwv sec) i := by
-  intro i _ h
+    ∀ i, ¬ considered (eqPoll m ls wz hwz bwv sec) i := by
+  intro i h
   rcases h with ⟨L, hL, r, hr, hpos⟩ | hpass
   · obtain ⟨sk, hsk, rfl⟩ := List.mem_map.1 hL
     have := no_regional m hm sk (hls sk hsk) _ (hwz _ hL) i r hr
@@ -193,6 +203,12 @@ theorem equal_none (m : Nat) (hm : 0 < m) (ls : List (Nat × Nat)) (hK : 0 < (ls
     have ht : 0 < (ls.map Prod.snd).sum * m := Nat.mul_pos hK hm
     generalize (ls.map Prod.snd).sum * m = t at hpass hn ht
     omega
+
+/-- The same for the 26 lists of the poll. -/
+theorem equal_none (m : Nat) (hm : 0 < m) (ls : List (Nat × Nat)) (hK : 0 < (ls.map Prod.snd).sum)
+    (hls : ∀ sk ∈ ls, sk.1 < 26 * sk.2) (wz : Land → Nat) (hwz) (bwv sec) :
+    ∀ i < 26, ¬ considered (eqPoll m ls wz hwz bwv sec) i :=
+  fun i _ => equal_none_any m hm ls hK hls wz hwz bwv sec i
 
 /-- Main result: 26 parties with equal votes in every Regionalwahlkreis, in Landeswahlkreise with fewer
 than 26 mandates per Regionalwahlkreis: whatever the Wahlzahl reading, Bundeswahlvorschläge and
@@ -244,8 +260,13 @@ example : ¬ ∃ ps, Verteilung (eqPoll 1000 ex wzc ex_hwz (fun _ => true) (fun 
   cannot_distribute 1000 (by decide) ex (by decide) (by decide) wzc ex_hwz _ _
     (fun _ h => absurd h (Nat.lt_irrefl 0))
 
+/-- Exact, every poll: the remaining mandates can be distributed iff none remain or some party has a claim. -/
+theorem verteilung_iff (p : Poll) : (∃ ps, Verteilung p ps) ↔ available p = 0 ∨ ∃ i, i < p.n ∧ gate p i :=
+  award_index_iff (gate p) p.n (available p)
+
 end RDLNQ.AT
 #print axioms RDLNQ.AT.no_distribution
 #print axioms RDLNQ.AT.all_below_iff
 #print axioms RDLNQ.AT.cannot_distribute
 #print axioms RDLNQ.AT.base
+#print axioms RDLNQ.AT.verteilung_iff

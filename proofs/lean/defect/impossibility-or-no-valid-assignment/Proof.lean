@@ -1,4 +1,11 @@
 -- proof-id: pf-29a986e19d1b
+/-! A body that starts with no members can never appoint a chair. A step may lose members, make a recommendation (only when
+someone is in office) or appoint a batch. After an appointment the number in office must be odd (`odd`) and the council
+members must be half of the members other than the chair (`half`); a chair needs a recommendation first. With both rules the
+body stays empty for ever (`closed`, `noPanel`). Controls: with either rule alone, or with a recommendation already made,
+a full body is reached (`provisional`, `seats`, `earlier`).
+The record this came from does not name the provision, so the encoding has not been compared with a text, and no published
+error record cites it. -/
 -- A batch is its resulting roster. Allow even replacement of every incumbent.
 structure S where
   council : Nat

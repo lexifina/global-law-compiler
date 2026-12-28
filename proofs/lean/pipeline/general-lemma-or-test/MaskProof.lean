@@ -1,4 +1,6 @@
 -- proof-id: pf-36e99c531fed
+/- No law is encoded here. Properties M01 ... of masking: what is lost or kept when a text is cut at given places, with exact
+counts of the spans affected. The statements are in `PacketV`. -/
 import PacketV
 import SpanProof
 namespace RuleSpan
@@ -253,3 +255,6 @@ end RuleSpan
 #print axioms RuleSpan.mask08
 #print axioms RuleSpan.mask09
 #print axioms RuleSpan.mask10
+
+/-! Controls: a cut at the last byte of a span loses it, a cut one byte later does not. -/
+example : RuleSpan.lost [⟨"é",none⟩,⟨"1/2",some ⟨1,2,.strict⟩⟩] [4] = 1 ∧ RuleSpan.lost [⟨"é",none⟩,⟨"1/2",some ⟨1,2,.strict⟩⟩] [5] = 0 := by decide +kernel

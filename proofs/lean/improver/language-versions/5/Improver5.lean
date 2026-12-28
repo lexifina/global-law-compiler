@@ -2,8 +2,7 @@
 import WllLemmas.MisNegatedUnless
 /-
 IMPROVER #5 (19 Dec 2026). Regulation (EC) No 261/2004, art. 5(1)(c)(i)-(iii) with art. 7(1)-(2).
-
-sha256 3a7b5dae...): compares the words of clause (iii) only, as a positive condition, in each version.
+The first version compared the words of clause (iii) only, as a positive condition, in each language.
 This file compares the OUTCOME (compensation, and the least amount payable) built from the whole of art. 5(1)(c)
 in each version's own frame, over every case. Units: minutes for all three times. Core Lean only.
 -/
@@ -81,6 +80,24 @@ theorem p_sibling_ii_239 : ¬ compEN 14400 true 0 239 ∧ ¬ compDE 14400 true 0
 theorem cs_all_under_two_weeks : ∀ (R2 R3 : Nat → Nat → Prop) n o e l, n < wk → compCS R2 R3 n o e l := by
   intro R2 R3 n o e l h; exact Or.inl (Nat.not_le.mpr h)
 
+/-- Exact, every reading of the time words: the Czech frame pays everyone informed less than two weeks ahead, everyone
+without a clause (iii) offer, and everyone informed more than two weeks ahead without a clause (ii) offer. It refuses
+only what is left: informed at least two weeks ahead with an offer meeting the words of (iii), and of (ii) too unless
+exactly two weeks ahead. -/
+theorem cs_iff : ∀ (R2 R3 : Nat → Nat → Prop) n o e l, compCS R2 R3 n o e l ↔
+    n < wk ∨ ¬ (o = true ∧ R3 e l) ∨ (wk < n ∧ ¬ (o = true ∧ R2 e l)) := by
+  intro R2 R3 n o e l
+  have a : ¬ wk ≤ n ↔ n < wk := Nat.not_le
+  have b : n < wk ∨ (¬ (sd ≤ n ∧ n ≤ wk) ↔ wk < n) := by simp only [wk, sd]; omega
+  have c : n < wk ∨ ¬ n < sd := by simp only [wk, sd]; omega
+  simp only [compCS, a]
+  by_cases h : n < wk
+  · simp [h]
+  · have b' := b.resolve_left h
+    have c' := c.resolve_left h
+    simp only [h, b', c', false_or, not_false_eq_true, true_and]
+    exact Or.comm
+
 /-- At the original witness (informed < 7 days, re-route on time, 120 minutes late) Czech pays, like EN, so Czech
     does not belong in the "at most two hours (no compensation)" group, whatever "nejpozději" means. -/
 theorem cs_at_witness : ∀ R2 R3 : Nat → Nat → Prop,
@@ -143,3 +160,4 @@ end Improver5
 #print axioms Improver5.money_at_120
 #print axioms Improver5.p_sibling_ii_240
 #print axioms Improver5.cs_is_misnegated_unless
+#print axioms Improver5.cs_iff

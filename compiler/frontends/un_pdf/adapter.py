@@ -1699,6 +1699,18 @@ def utc_instant(v):
     return d.isoformat(timespec="microseconds" if d.microsecond else "seconds") + "Z"
 
 
+def calendar_day(v):
+    """The held value when it is a real calendar day (YYYY-MM-DD), else None."""
+    import datetime as dt
+    if not isinstance(v, str) or not v.isascii() or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+        return None
+    try:
+        dt.date.fromisoformat(v)
+    except ValueError:
+        return None
+    return v
+
+
 def _source(out, rec, data, add):
     """source + acquisition rows of one held file; the acquisition is bound to this path and
     retrieval, not to the bytes alone (two paths with the same bytes keep two acquisitions)."""
@@ -1725,8 +1737,13 @@ def _source(out, rec, data, add):
         # (Z), the held string kept beside it
         acq["retrieved_at"] = at
         ext["retrieved_at_as_held"] = str(held_at)
+        if ds.get("retrieval_basis"):
+            ext["retrieval_basis"] = ds["retrieval_basis"]   # e.g. the time is that of a later re-fetch
     elif held_at not in (None, ""):
         ext["retrieved_at_as_held"] = str(held_at)   # not a readable UTC instant: kept, not keyed
+    elif calendar_day(when):
+        # only the day of the fetch was recorded: stated as a day, with its precision, never as a time
+        acq["retrieved_on"], acq["retrieved_precision"] = when, "day"
     # FLAG-20161: a file cut from a parent volume keeps the parent's witness (digest, address, page
     # bounds, section map) as linked provenance; the parent digest is not this file's digest
     pw = {k: ds[k] for k in PARENT_KEYS if ds.get(k) not in (None, "", "None")}

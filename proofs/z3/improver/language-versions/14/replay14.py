@@ -1,61 +1,33 @@
 # proof-id: pf-05c1c5a31ab1
-"""IMPROVER #14-#18 (19 Dec 2026): five counted EU language differences vs published corrigenda.
-For each: reference reading (EN or DE), language version as first published, same version as corrected.
-Re-solves (use_memo=False) and also checks each minimal pair at its separating witness."""
-import sys, os, json
-pass  # a local setup line (host or path) is not published
-import z3
-from wll_z3 import corrigendum_cures
-R = z3.Real
-V = lambda x: z3.RealVal(str(x))
-out = {}
-def run(n, ref, pub, cor, dom, show, pairs):
-    r = corrigendum_cures(ref, pub, cor, dom, show, job='IMPROVER-%d' % n, tag='imp%d' % n, use_memo=False)
-    rows = []
-    for name, subst in pairs:
-        ev = lambda f: z3.is_true(z3.simplify(z3.substitute(f, *subst)))
-        rows.append(dict(case=name, ref=ev(ref), published=ev(pub), corrected=ev(cor)))
-    pc = r['published_cmp']; cc = r['corrected_cmp']
-    out[n] = dict(diverged=r['diverged'], cured=r['cured'],
-                  published_ref_only=pc['strict_only'], published_only=pc['loose_only'],
-                  corrected_ref_only=cc['strict_only'][0], corrected_only=cc['loose_only'][0], pairs=rows)
-    print(n, json.dumps(out[n], ensure_ascii=False))
+"""Five language versions of European acts that differed from the others, and the corrigenda that repaired them.
+1. Finnish, regulation 261/2004 article 5(1)(c)(iii): "or" for "and". 2. Romanian, same place: at least one hour early for at most one hour early.
+3. Romanian, directive 2016/680 article 30(1): reasons owed when the notice is made within 72 hours, for when it is not. 4. Spanish, directive 2009/110
+article 11(4)(c): more than a year before the end of the contract, for more than a year after it. 5. Dutch, directive 2011/65 article 3(5): cables of
+at least 250 volts, for less than 250.
+Encoded: each version as a condition on real numbers without limits; reference is the English or German text.
+Assumed: the corrigendum is taken as published; courts read all versions together, so the difference is one of wording, not of the rule in force.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-# 14 FI 261/2004 art 5(1)(c)(iii): no compensation if notified <7 days AND offered re-routing departing
-# no more than 1 h before AND arriving less than 2 h after. e = hours earlier than scheduled departure
-# (negative = later), l = hours later than scheduled arrival, notice = days.
-e, l, nd = R('early_h'), R('late_h'), R('notice_days')
-n_ = nd < 7; d_ = e <= 1; a_ = l < 2
-run(14, z3.And(n_, d_, a_), z3.And(n_, z3.Or(d_, a_)), z3.And(n_, d_, a_), [nd >= 0], [e, l, nd],
-    [('depart on time, arrive 3 h late, 3 days notice', [(e, V(0)), (l, V(3)), (nd, V(3))]),
-     ('depart 2 h early, arrive 1 h late', [(e, V(2)), (l, V(1)), (nd, V(3))]),
-     ('depart on time, arrive 1 h late', [(e, V(0)), (l, V(1)), (nd, V(3))])])
+def version(name, reference, first, corrected, difference, domain=()):
+    domain = list(domain)
+    always(f'{name}: the first version differs exactly when {difference[0]}', (reference != first) == difference[1], domain)
+    check(f'{name}: such a case exists', 'sat', domain, difference[1])
+    control(f'{name}: the corrected version differs nowhere' + (' (trivial: it has the words of the reference)' if reference.eq(corrected) else ''), 'unsat', domain, reference != corrected)
 
-# 15 RO 261/2004 art 5(1)(c)(iii): published 'sa plece cel tarziu cu o ora inainte' = departs at the
-# latest one hour before (e >= 1); corrected 'cu cel mult o ora inainte' = e <= 1 (EN).
-run(15, z3.And(n_, e <= 1, a_), z3.And(n_, e >= 1, a_), z3.And(n_, e <= 1, a_), [nd >= 0], [e, l, nd],
-    [('on-time departure, 1 h late arrival', [(e, V(0)), (l, V(1)), (nd, V(3))]),
-     ('exactly 1 h early', [(e, V(1)), (l, V(1)), (nd, V(3))]),
-     ('2 h early', [(e, V(2)), (l, V(1)), (nd, V(3))])])
-
-# 16 RO 2016/680 art 30(1) 2nd sentence: reasons for delay required iff notification NOT within 72 h
-# (t = hours after becoming aware). Published RO: required when made within 72 h.
-t = R('hours_after_aware')
-run(16, t > 72, t <= 72, z3.Not(t <= 72), [t >= 0], [t],
-    [('notified after 10 h', [(t, V(10))]), ('after exactly 72 h', [(t, V(72))]),
-     ('after 80 h', [(t, V(80))])])
-
-# 17 ES 2009/110 art 11(4)(c): redemption fee may be charged where redemption is requested more than
-# one year AFTER termination (r - end > 1 year). Published ES: more than a year BEFORE termination.
-rq, en = R('request_year'), R('end_year')
-run(17, rq - en > 1, en - rq > 1, rq - en > 1, [], [rq, en],
-    [('request 2 years after termination', [(rq, V(2)), (en, V(0))]),
-     ('request 2 years before termination', [(rq, V(0)), (en, V(2))]),
-     ('request 6 months after termination', [(rq, V(0.5)), (en, V(0))])])
-
-# 18 NL 2011/65 art 3(5): 'cables' are cables with a rated voltage of less than 250 V (EN, DE, RO).
-v = R('rated_volts')
-run(18, v < 250, v >= 250, v < 250, [v > 0], [v],
-    [('230 V mains extension cable', [(v, V(230))]), ('exactly 250 V', [(v, V(250))]),
-     ('400 V', [(v, V(400))])])
-json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'replay14.json'), 'w'), ensure_ascii=False, indent=1)
+early, late, notice = Reals('hours_early hours_late days_notice'); short = notice < 7; days = [notice >= 0]
+version('Finnish 261/2004', And(short, early <= 1, late < 2), And(short, Or(early <= 1, late < 2)), And(short, early <= 1, late < 2),
+        ('exactly one of the two times is kept', And(short, (early <= 1) != (late < 2))), days)
+version('Romanian 261/2004', And(short, early <= 1, late < 2), And(short, early >= 1, late < 2), And(short, early <= 1, late < 2),
+        ('departure is not exactly one hour early', And(short, late < 2, early != 1)), days)
+hours = Real('hours')
+version('Romanian 2016/680', hours > 72, hours <= 72, Not(hours <= 72), ('always: every notice', BoolVal(True)), [hours >= 0])
+asked, end = Reals('asked end')
+version('Spanish 2009/110', asked - end > 1, end - asked > 1, asked - end > 1, ('the request is more than a year away from the end', Or(asked - end > 1, end - asked > 1)))
+volts = Real('volts')
+version('Dutch 2011/65', volts < 250, volts >= 250, volts < 250, ('always: every cable', BoolVal(True)), [volts > 0])
+done()

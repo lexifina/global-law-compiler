@@ -23,6 +23,7 @@ import gzip
 import hashlib
 import json
 import os
+import shutil
 import time
 from multiprocessing import get_context
 
@@ -97,7 +98,9 @@ def one_shard(arg):
                            "eligible_n": g["elig_n"], "size": SHARD}
     b.manifest["ids"] = b1.IDS
     tmp = d + ".tmp"
-    os.makedirs(tmp, exist_ok=True)
+    if os.path.exists(tmp):  # an earlier run stopped while writing: none of its files may enter this shard
+        shutil.rmtree(tmp)
+    os.makedirs(tmp)
     b.save(tmp)
     st = tree_stats(b, stats)
     _jl(os.path.join(tmp, "stats.jsonl"), st)
@@ -116,7 +119,6 @@ def one_shard(arg):
     b1._w(os.path.join(tmp, "shard.json"), json.dumps(summ, sort_keys=True, default=str))
     if os.path.exists(d):  # an earlier run stopped before stats.jsonl: replace it whole
         os.replace(d, d + ".old")
-        import shutil
         shutil.rmtree(d + ".old")
     os.replace(tmp, d)
     return summ

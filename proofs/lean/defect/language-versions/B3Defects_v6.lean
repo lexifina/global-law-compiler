@@ -6,8 +6,14 @@
   `∃ v, Separates s a b v` and the least such input follow from Versions.check_correct; `_at` states both
   versions' answers at a realistic case, proved from the meaning (eval) by decide, not through the checker.
   Band tables: `Overlap` / `Gap` from B3Bands.overlap_of_check / gap_of_check.
+  Compared with the official text on 23 December 2026, both versions of all 11 leads: the Official Journal text and the latest consolidated text,
+  as published by the Publications Office of the European Union, with the corrigenda in each language quoted.
+  Every quote is in the provision named. Three leads are withdrawn as differences in the law in force: a corrigendum
+  has since corrected one version (see their docstrings). The passages of four leads have been replaced since; those statements hold of
+  the text as first published.
 -/
 import VProof
+import Exact
 import B3Bands
 namespace B3.Defects_v6
 open Versions B3
@@ -15,7 +21,9 @@ open Versions B3
 /-- EU Directive 2009/110/EC (electronic money), Art. 11(4)(c) (authentic versions: opposite direction). Facts: 0: months from the termination of the contract to the redemption request (negative = before termination). condition = a redemption fee may be charged (ES: more than a year BEFORE the termination date).
     en: «where redemption is requested more than one year after the date of termination of the contract»
     es: «cuando el reembolso se solicite con más de un año de antelación respecto de la fecha de finalización del contrato»
-    Least separating input [-60]; realistic case [18]: en true, es false. -/
+    Least separating input [-60]; realistic case [18]: en true, es false.
+    WITHDRAWN as a difference in the law in force: the Spanish version was corrected by corrigendum 32009L0110R(04)
+    ("más de un año después de la fecha de finalización"). The statement holds of the Official Journal text as first published. -/
 def eu_32009l0110_11_4_c_en_es_differ_s : Schema := [⟨-60, none⟩]
 def eu_32009l0110_11_4_c_en_es_differ_a : Cond := (.cmp 0 .gt 12)
 def eu_32009l0110_11_4_c_en_es_differ_b : Cond := (.cmp 0 .lt (-12))
@@ -25,11 +33,16 @@ theorem eu_32009l0110_11_4_c_en_es_differ : ∃ v, Separates eu_32009l0110_11_4_
 theorem eu_32009l0110_11_4_c_en_es_differ_least : ∀ v, Separates eu_32009l0110_11_4_c_en_es_differ_s eu_32009l0110_11_4_c_en_es_differ_a eu_32009l0110_11_4_c_en_es_differ_b v → LexLe [-60] v :=
   ((check_correct _ _ _).2 _ eu_32009l0110_11_4_c_en_es_differ_check).2
 theorem eu_32009l0110_11_4_c_en_es_differ_at : eval [18] eu_32009l0110_11_4_c_en_es_differ_a = true ∧ eval [18] eu_32009l0110_11_4_c_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32009l0110_11_4_c_en_es_differ_exact : ∀ v, Valid eu_32009l0110_11_4_c_en_es_differ_s v → (eval v eu_32009l0110_11_4_c_en_es_differ_a ≠ eval v eu_32009l0110_11_4_c_en_es_differ_b ↔
+    eval v (.or (.cmp 0 .le (-13)) (.cmp 0 .ge 13)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2011/65/EU (RoHS), Art. 3(5) (authentic versions: opposite direction). Facts: 0: rated voltage of the cable in volts. condition = the cable is a "cable" within the definition (DE "weniger als 250 Volt", RO "mai mică de 250 de volți" read as EN).
     en: «all cables with a rated voltage of less than 250 volts that serve as a connection or an extension»
     nl: «alle kabels voor een spanning van minimaal 250 volt die als verbindings- en verlengsnoer dienen»
-    Least separating input [0]; realistic case [230]: en true, nl false. -/
+    Least separating input [0]; realistic case [230]: en true, nl false.
+    WITHDRAWN as a difference in the law in force: the Dutch version was corrected by corrigendum 32011L0065R(01)
+    ("minder dan 250 volt"). The statement holds of the Official Journal text as first published. -/
 def eu_32011l0065_3_5_en_nl_differ_s : Schema := [⟨0, none⟩]
 def eu_32011l0065_3_5_en_nl_differ_a : Cond := (.cmp 0 .lt 250)
 def eu_32011l0065_3_5_en_nl_differ_b : Cond := (.cmp 0 .ge 250)
@@ -39,6 +52,9 @@ theorem eu_32011l0065_3_5_en_nl_differ : ∃ v, Separates eu_32011l0065_3_5_en_n
 theorem eu_32011l0065_3_5_en_nl_differ_least : ∀ v, Separates eu_32011l0065_3_5_en_nl_differ_s eu_32011l0065_3_5_en_nl_differ_a eu_32011l0065_3_5_en_nl_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32011l0065_3_5_en_nl_differ_check).2
 theorem eu_32011l0065_3_5_en_nl_differ_at : eval [230] eu_32011l0065_3_5_en_nl_differ_a = true ∧ eval [230] eu_32011l0065_3_5_en_nl_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32011l0065_3_5_en_nl_differ_exact : ∀ v, Valid eu_32011l0065_3_5_en_nl_differ_s v → (eval v eu_32011l0065_3_5_en_nl_differ_a ≠ eval v eu_32011l0065_3_5_en_nl_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2011/65/EU (RoHS), Art. 5(5) (authentic versions: opposite direction). Facts: 0: months before the exemption expires at which the renewal application is made. condition = the application is in time (EN "no later than 18 months before the exemption expires" read as RO).
     ro: «se depune cu cel puțin 18 de luni înainte de expirarea derogării»
@@ -53,6 +69,9 @@ theorem eu_32011l0065_5_5_ro_it_differ : ∃ v, Separates eu_32011l0065_5_5_ro_i
 theorem eu_32011l0065_5_5_ro_it_differ_least : ∀ v, Separates eu_32011l0065_5_5_ro_it_differ_s eu_32011l0065_5_5_ro_it_differ_a eu_32011l0065_5_5_ro_it_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32011l0065_5_5_ro_it_differ_check).2
 theorem eu_32011l0065_5_5_ro_it_differ_at : eval [24] eu_32011l0065_5_5_ro_it_differ_a = true ∧ eval [24] eu_32011l0065_5_5_ro_it_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32011l0065_5_5_ro_it_differ_exact : ∀ v, Valid eu_32011l0065_5_5_ro_it_differ_s v → (eval v eu_32011l0065_5_5_ro_it_differ_a ≠ eval v eu_32011l0065_5_5_ro_it_differ_b ↔
+    eval v (.or (.cmp 0 .le 17) (.cmp 0 .ge 19)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2013/34/EU (accounting), Art. 12(11), second subparagraph (authentic versions: opposite direction). Facts: 0: maximum write-off period set by the Member State, years. condition = the national maximum period is allowed (the Spanish lacks the negation before "será inferior").
     en: «That maximum period shall not be shorter than five years and shall not exceed 10 years.»
@@ -67,11 +86,15 @@ theorem eu_32013l0034_12_11_en_es_differ : ∃ v, Separates eu_32013l0034_12_11_
 theorem eu_32013l0034_12_11_en_es_differ_least : ∀ v, Separates eu_32013l0034_12_11_en_es_differ_s eu_32013l0034_12_11_en_es_differ_a eu_32013l0034_12_11_en_es_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32013l0034_12_11_en_es_differ_check).2
 theorem eu_32013l0034_12_11_en_es_differ_at : eval [7] eu_32013l0034_12_11_en_es_differ_a = true ∧ eval [7] eu_32013l0034_12_11_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32013l0034_12_11_en_es_differ_exact : ∀ v, Valid eu_32013l0034_12_11_en_es_differ_s v → (eval v eu_32013l0034_12_11_en_es_differ_a ≠ eval v eu_32013l0034_12_11_en_es_differ_b ↔
+    eval v (.cmp 0 .le 10) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 575/2013 (CRR), Art. 274(2), table (residual maturity) (authentic versions: boundary). Facts: 0: residual maturity of the contract in years. condition = the middle row applies (DE "höchstens fünf Jahre", NL "niet langer dan vijf jaar" read as EN); the Spanish next row is "Más de cinco años", so a five-year contract is in no row.
     en: «Over one year, not exceeding five years»
     es: «Más de un año pero menos de cinco»
-    Least separating input [5]; realistic case [5]: en true, es false. -/
+    Least separating input [5]; realistic case [5]: en true, es false.
+    Since replaced: Article 274 of the consolidated text of 26 June 2026 is another rule, without this table. The statement holds of the Official Journal text as first published. -/
 def eu_32013r0575_274_2_en_es_differ_s : Schema := [⟨0, none⟩]
 def eu_32013r0575_274_2_en_es_differ_a : Cond := (.and (.cmp 0 .gt 1) (.cmp 0 .le 5))
 def eu_32013r0575_274_2_en_es_differ_b : Cond := (.and (.cmp 0 .gt 1) (.cmp 0 .lt 5))
@@ -81,6 +104,9 @@ theorem eu_32013r0575_274_2_en_es_differ : ∃ v, Separates eu_32013r0575_274_2_
 theorem eu_32013r0575_274_2_en_es_differ_least : ∀ v, Separates eu_32013r0575_274_2_en_es_differ_s eu_32013r0575_274_2_en_es_differ_a eu_32013r0575_274_2_en_es_differ_b v → LexLe [5] v :=
   ((check_correct _ _ _).2 _ eu_32013r0575_274_2_en_es_differ_check).2
 theorem eu_32013r0575_274_2_en_es_differ_at : eval [5] eu_32013r0575_274_2_en_es_differ_a = true ∧ eval [5] eu_32013r0575_274_2_en_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32013r0575_274_2_en_es_differ_exact : ∀ v, Valid eu_32013r0575_274_2_en_es_differ_s v → (eval v eu_32013r0575_274_2_en_es_differ_a ≠ eval v eu_32013r0575_274_2_en_es_differ_b ↔
+    eval v (.cmp 0 .eq 5) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 596/2014 (market abuse), Art. 30(2)(h) (authentic versions: opposite direction). Facts: 0: maximum administrative pecuniary sanction under national law, as a multiple of the profit gained. condition = the national maximum meets the provision (FR "d’au moins trois fois" read as EN).
     en: «maximum administrative pecuniary sanctions of at least three times the amount of the profits gained or losses avoided because of the infringement»
@@ -95,11 +121,15 @@ theorem eu_32014r0596_30_2_h_en_ro_differ : ∃ v, Separates eu_32014r0596_30_2_
 theorem eu_32014r0596_30_2_h_en_ro_differ_least : ∀ v, Separates eu_32014r0596_30_2_h_en_ro_differ_s eu_32014r0596_30_2_h_en_ro_differ_a eu_32014r0596_30_2_h_en_ro_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32014r0596_30_2_h_en_ro_differ_check).2
 theorem eu_32014r0596_30_2_h_en_ro_differ_at : eval [5] eu_32014r0596_30_2_h_en_ro_differ_a = true ∧ eval [5] eu_32014r0596_30_2_h_en_ro_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32014r0596_30_2_h_en_ro_differ_exact : ∀ v, Valid eu_32014r0596_30_2_h_en_ro_differ_s v → (eval v eu_32014r0596_30_2_h_en_ro_differ_a ≠ eval v eu_32014r0596_30_2_h_en_ro_differ_b ↔
+    eval v (.or (.cmp 0 .le 2) (.cmp 0 .ge 4)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) No 651/2014 (GBER), Art. 2(18)(a) (authentic versions: opposite direction). Facts: 0: years the SME has been in existence. condition = the SME is carved out of the "undertaking in difficulty" test (FR, IT "moins de trois ans" / "meno di tre anni" read as EN).
     en: «(other than an SME that has been in existence for less than three years»
     ro: «(alta decât un IMM care există de cel puțin trei ani»
-    Least separating input [0]; realistic case [1]: en true, ro false. -/
+    Least separating input [0]; realistic case [1]: en true, ro false.
+    Since replaced: the consolidated text of 1 July 2023 has "less than 3 years" in both versions. The statement holds of the Official Journal text as first published. -/
 def eu_32014r0651_2_18_a_en_ro_differ_s : Schema := [⟨0, none⟩]
 def eu_32014r0651_2_18_a_en_ro_differ_a : Cond := (.cmp 0 .lt 3)
 def eu_32014r0651_2_18_a_en_ro_differ_b : Cond := (.cmp 0 .ge 3)
@@ -109,11 +139,16 @@ theorem eu_32014r0651_2_18_a_en_ro_differ : ∃ v, Separates eu_32014r0651_2_18_
 theorem eu_32014r0651_2_18_a_en_ro_differ_least : ∀ v, Separates eu_32014r0651_2_18_a_en_ro_differ_s eu_32014r0651_2_18_a_en_ro_differ_a eu_32014r0651_2_18_a_en_ro_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32014r0651_2_18_a_en_ro_differ_check).2
 theorem eu_32014r0651_2_18_a_en_ro_differ_at : eval [1] eu_32014r0651_2_18_a_en_ro_differ_a = true ∧ eval [1] eu_32014r0651_2_18_a_en_ro_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32014r0651_2_18_a_en_ro_differ_exact : ∀ v, Valid eu_32014r0651_2_18_a_en_ro_differ_s v → (eval v eu_32014r0651_2_18_a_en_ro_differ_a ≠ eval v eu_32014r0651_2_18_a_en_ro_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive (EU) 2016/680 (law enforcement data protection), Art. 30(1), second sentence (authentic versions: opposite direction). Facts: 0: hours from awareness of the breach to the notification. condition = reasons for the delay must accompany the notification (NL "niet binnen 72 uur" read as DE; the Romanian lacks the negation).
     de: «Erfolgt die Meldung an die Aufsichtsbehörde nicht binnen 72 Stunden, so ist ihr eine Begründung»
     ro: «În cazul notificarea se efectuează în termen de 72 de ore, aceasta va fi însoțită de o justificare a întârzierii.»
-    Least separating input [0]; realistic case [24]: de false, ro true. -/
+    Least separating input [0]; realistic case [24]: de false, ro true.
+    WITHDRAWN as a difference in the law in force: the Romanian version was corrected by corrigendum 32016L0680R(01)
+    (the reasons are due where the notification is not made within 72 hours). The statement holds of the Official Journal text as first published. -/
 def eu_32016l0680_30_1_de_ro_differ_s : Schema := [⟨0, none⟩]
 def eu_32016l0680_30_1_de_ro_differ_a : Cond := (.cmp 0 .gt 72)
 def eu_32016l0680_30_1_de_ro_differ_b : Cond := (.cmp 0 .le 72)
@@ -123,11 +158,15 @@ theorem eu_32016l0680_30_1_de_ro_differ : ∃ v, Separates eu_32016l0680_30_1_de
 theorem eu_32016l0680_30_1_de_ro_differ_least : ∀ v, Separates eu_32016l0680_30_1_de_ro_differ_s eu_32016l0680_30_1_de_ro_differ_a eu_32016l0680_30_1_de_ro_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32016l0680_30_1_de_ro_differ_check).2
 theorem eu_32016l0680_30_1_de_ro_differ_at : eval [24] eu_32016l0680_30_1_de_ro_differ_a = false ∧ eval [24] eu_32016l0680_30_1_de_ro_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32016l0680_30_1_de_ro_differ_exact : ∀ v, Valid eu_32016l0680_30_1_de_ro_differ_s v → (eval v eu_32016l0680_30_1_de_ro_differ_a ≠ eval v eu_32016l0680_30_1_de_ro_differ_b ↔
+    eval v .tt = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EC) No 1272/2008 (CLP), Annex I, 1.2.1, Table 1.3 (label dimensions) (authentic versions: boundary). Facts: 0: capacity of the package in litres. condition = the 74 × 105 mm row applies (DE "bis höchstens 50 l", FR "jusqu’à 50 litres" read as EN).
     en: «Greater than 3 litres but, not exceeding 50 litres: At least 74 × 105»
     it: «Oltre i 3 litri, ma sotto i 50 litri: Almeno 74 × 105»
-    Least separating input [50]; realistic case [50]: en true, it false. -/
+    Least separating input [50]; realistic case [50]: en true, it false.
+    Since replaced: the Italian table in the consolidated text of 1 July 2026 has "non superiore a" 3, 50 and 500 litres. The statement holds of the Official Journal text as first published. -/
 def eu_32008r1272_annex_i_t1_3_en_it_differ_s : Schema := [⟨0, none⟩]
 def eu_32008r1272_annex_i_t1_3_en_it_differ_a : Cond := (.and (.cmp 0 .gt 3) (.cmp 0 .le 50))
 def eu_32008r1272_annex_i_t1_3_en_it_differ_b : Cond := (.and (.cmp 0 .gt 3) (.cmp 0 .lt 50))
@@ -137,6 +176,9 @@ theorem eu_32008r1272_annex_i_t1_3_en_it_differ : ∃ v, Separates eu_32008r1272
 theorem eu_32008r1272_annex_i_t1_3_en_it_differ_least : ∀ v, Separates eu_32008r1272_annex_i_t1_3_en_it_differ_s eu_32008r1272_annex_i_t1_3_en_it_differ_a eu_32008r1272_annex_i_t1_3_en_it_differ_b v → LexLe [50] v :=
   ((check_correct _ _ _).2 _ eu_32008r1272_annex_i_t1_3_en_it_differ_check).2
 theorem eu_32008r1272_annex_i_t1_3_en_it_differ_at : eval [50] eu_32008r1272_annex_i_t1_3_en_it_differ_a = true ∧ eval [50] eu_32008r1272_annex_i_t1_3_en_it_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32008r1272_annex_i_t1_3_en_it_differ_exact : ∀ v, Valid eu_32008r1272_annex_i_t1_3_en_it_differ_s v → (eval v eu_32008r1272_annex_i_t1_3_en_it_differ_a ≠ eval v eu_32008r1272_annex_i_t1_3_en_it_differ_b ↔
+    eval v (.cmp 0 .eq 50) = true) := differ_exact (by decide +kernel)
 
 /-- EU Directive 2014/92/EU (payment accounts), Art. 29, point (c) (transposition of the fee information document) (authentic versions: opposite direction). Facts: 0: months after entry into force of the delegated act at which the common format is integrated. condition = the Member State keeps to the period (NL "uiterlijk 18 maanden na" read as IT).
     it: «possono scegliere di integrare il formato comune e il relativo simbolo comune entro 18 mesi dal»
@@ -151,14 +193,25 @@ theorem eu_32014l0092_29_c_it_es_differ : ∃ v, Separates eu_32014l0092_29_c_it
 theorem eu_32014l0092_29_c_it_es_differ_least : ∀ v, Separates eu_32014l0092_29_c_it_es_differ_s eu_32014l0092_29_c_it_es_differ_a eu_32014l0092_29_c_it_es_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32014l0092_29_c_it_es_differ_check).2
 theorem eu_32014l0092_29_c_it_es_differ_at : eval [12] eu_32014l0092_29_c_it_es_differ_a = true ∧ eval [12] eu_32014l0092_29_c_it_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32014l0092_29_c_it_es_differ_exact : ∀ v, Valid eu_32014l0092_29_c_it_es_differ_s v → (eval v eu_32014l0092_29_c_it_es_differ_a ≠ eval v eu_32014l0092_29_c_it_es_differ_b ↔
+    eval v (.or (.cmp 0 .le 17) (.cmp 0 .ge 19)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EC) No 1272/2008 (CLP), Annex I, 1.2.1, Table 1.3 (Italian version) (band table: gap). rows = label dimensions 52 × 74, 74 × 105, 105 × 148, 148 × 210 mm; the Italian rows leave packages of exactly 3, 50 and 500 litres in no row (EN: "not exceeding").
-    it: «Sotto i 3 litri: Possibilmente almeno 52 × 74 Oltre i 3 litri, ma sotto i 50 litri: Almeno 74 × 105 Oltre i 50 litri, ma sotto i 500 litri: Almeno 105 × 148 Oltre i 500 litri: Almeno 148 × 210» -/
+    it: «Sotto i 3 litri: Possibilmente almeno 52 × 74 Oltre i 3 litri, ma sotto i 50 litri: Almeno 74 × 105 Oltre i 50 litri, ma sotto i 500 litri: Almeno 105 × 148 Oltre i 500 litri: Almeno 148 × 210»
+    Since replaced: the Italian table in the consolidated text of 1 July 2026 has "non superiore a" 3, 50 and 500 litres. The statement holds of the Official Journal text as first published. -/
 def eu_32008r1272_annex_i_t1_3_it_gap_s : Schema := [⟨0, none⟩]
 def eu_32008r1272_annex_i_t1_3_it_gap_dom : Cond := (.cmp 0 .ge 0)
 def eu_32008r1272_annex_i_t1_3_it_gap_rows : List Row := [((.cmp 0 .lt 3), 1), ((.and (.cmp 0 .gt 3) (.cmp 0 .lt 50)), 2), ((.and (.cmp 0 .gt 50) (.cmp 0 .lt 500)), 3), ((.cmp 0 .gt 500), 4)]
 theorem eu_32008r1272_annex_i_t1_3_it_gap_check : check eu_32008r1272_annex_i_t1_3_it_gap_s eu_32008r1272_annex_i_t1_3_it_gap_dom (.and eu_32008r1272_annex_i_t1_3_it_gap_dom (anyRow eu_32008r1272_annex_i_t1_3_it_gap_rows)) = some [3] := by decide
 theorem eu_32008r1272_annex_i_t1_3_it_gap : Gap eu_32008r1272_annex_i_t1_3_it_gap_s eu_32008r1272_annex_i_t1_3_it_gap_dom eu_32008r1272_annex_i_t1_3_it_gap_rows :=
   gap_of_check _ _ _ _ eu_32008r1272_annex_i_t1_3_it_gap_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem eu_32008r1272_annex_i_t1_3_it_gap_exact : ∀ v, Valid eu_32008r1272_annex_i_t1_3_it_gap_s v → (eval v eu_32008r1272_annex_i_t1_3_it_gap_dom = true ∧ (∀ r ∈ eu_32008r1272_annex_i_t1_3_it_gap_rows, eval v r.1 = false) ↔
+    eval v (.or (.cmp 0 .eq 3) (.or (.cmp 0 .eq 50) (.cmp 0 .eq 500))) = true) := gap_exact (by decide +kernel)
+
+/-! Controls: that there is no fault, or that it is everywhere, is refused (one case). -/
+example : check eu_32009l0110_11_4_c_en_es_differ_s (xor eu_32009l0110_11_4_c_en_es_differ_a eu_32009l0110_11_4_c_en_es_differ_b) .ff ≠ none := by decide
+example : check eu_32009l0110_11_4_c_en_es_differ_s (xor eu_32009l0110_11_4_c_en_es_differ_a eu_32009l0110_11_4_c_en_es_differ_b) .tt ≠ none := by decide
 
 end B3.Defects_v6

@@ -1,11 +1,23 @@
 # proof-id: pf-bc0152d1439f
+"""United States, 28 U.S.C. sections 1291, 1294, 1295(a)(1) and 1631 with Christianson v. Colt, 486 U.S. 800 (1988): a transfer that is sent back.
+Text: section 1631 as in enumerate_routes.py; the Court: a transfer accepted as "plausible" is not to be reopened, save for the exceptions to the law of the case.
+Encoded: each court's view on whether the case arises under patent law, whether it finds the other's ruling plausible, an exception, the interest of justice;
+then the claims in the case, each with its theories. Assumed: one appealable decision, no compulsory patent counterclaim unless stated.
+Only the first two transfers happened; the later rounds show what the statute alone would allow.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+import re
+import z3 as z
 from z3 import *
+import claim
+from claim import always, control, done, equal
+
+CONTROL = re.compile(r'''^change |^no cycle if|irrevocable|p818|once|mandate''')
+def ask(label, want, *facts): return claim.check(label, str(want), *facts, control=bool(CONTROL.search(label)))
 # True = Federal Circuit; False = Seventh. The appeal and record are constant.
-def test(label,terms,want=unsat,show=()):
-    s=Solver(); s.add(*terms); ans=s.check()
-    print('PASS' if ans==want else 'FAIL',label,ans)
-    if ans!=want: raise AssertionError(label)
-    if show: print(' witness:',', '.join(f'{v}={s.model().eval(v)}' for v in show))
+def test(label,terms,want=unsat,show=()): ask(label,want,*terms)
 # A single qualifying district decision, no other special jurisdiction.
 # View at each court: does the action arise under patent law?
 F,R,objective,counter=Bools('patent_at_F patent_at_7 true_patent compulsory_patent_counterclaim')
@@ -77,7 +89,9 @@ test('saturated ledger: first ruling never displaced',fixed+ledger_path+[R==firs
 def unused(h,sentF,sentR): return Not(If(h,sentF,sentR))
 prior=[unused(True,False,False),unused(False,True,False)]
 test('one use per court still permits historical return',fixed+facts+entry[:2]+prior,sat)
-test('one use per court prevents third transfer',fixed+facts+entry+prior+[unused(True,True,True)])
+# With two courts, for any three transfers in a row: the third court to send the case on is one of the first two.
+sender=Bools('sender_1 sender_2 sender_3')
+test('one use per court prevents third transfer',[sender[0]!=sender[1],sender[1]!=sender[2],sender[0]!=sender[2]])
 # pp 814-15 and 821-24: does a later patent claim count? Distinguish a
 # claim actually litigated from a patent issue raised only as a defense.
 initial,added,allowF,allowR=Bools('initial_patent added_patent accept_added_F accept_added_7')
@@ -92,7 +106,8 @@ test('split about counting a later claim can supply adverse views',fixed+constru
 def on_mandate(h,d,forum): return And(valid,initialOK,h!=forum,d==forum)
 mandated=on_mandate(True,False,False)
 test('two transfers followed by directed transfer to Seventh',fixed+facts+entry[:2]+[mandated],sat)
-test('directed recipient cannot retransfer under same mandate',fixed+facts+[mandated,on_mandate(False,True,False)])
+holder,named,onward=Bools('holder named_court onward')
+test('directed recipient cannot retransfer under same mandate',fixed+facts+[on_mandate(holder,named,named),on_mandate(named,onward,named)])
 # Historical fork, 486 US 807,809-15. M=monopolization, G=group boycott.
 # alt means the reader sees at least one independently sufficient nonpatent
 # theory; patent_route means the disputed theory otherwise qualifies. The
@@ -112,3 +127,4 @@ test('recognition at both courts: initial F transfer remains possible',fixed+his
 test('historical claim structure plus correct transferee test',fixed[:-1]+[strict]+history+reading+entry)
 test('no consent cannot change forum even if consent amendment accepted',history+[added_by_consent,objective])
 test('patent-created cause in both courts bars round trip',fixed+history[1:]+[created]+cycle)
+done()

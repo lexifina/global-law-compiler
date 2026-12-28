@@ -1,8 +1,7 @@
 -- proof-id: pf-e28a7f8ac438
+-- The text behind each theorem is in formal/admission/repair/README.md, table 2.
 import Juris
 open Juris
-set_option maxRecDepth 4096
-set_option maxHeartbeats 1000000
 -- Extract the proposition to the RIGHT of a proved equivalence from a Boolean program.
 def verifiedClaim {b : Bool} {P : Prop} (_ : b = true ↔ P) (sign : Bool) := if sign then P else ¬ P
 theorem checked {b : Bool} {P : Prop} {cert : b = true ↔ P} {sign : Bool} (h : b = sign) :
@@ -42,3 +41,9 @@ theorem q_cb523a41ae0cfb6c59c76996456698b56a52893c8f4a899375a93a4bec6dfae3 : ver
 theorem q_3e79e9fb7d98df2ceb8036f1e8b35e9c3ab9395b4ee5a3e27c3efc9881877697 : verifiedClaim (limit_spec (50000000) (50000000)) false := by
   apply checked; decide +kernel
 #print axioms q_3e79e9fb7d98df2ceb8036f1e8b35e9c3ab9395b4ee5a3e27c3efc9881877697
+
+/-! Controls: all recorded answers above are negative, so these show that the same step does find a planted fault. -/
+example : verifiedClaim (ages_spec 18 21) true := by
+  apply checked; decide +kernel
+example : verifiedClaim (limit_spec 50000001 50000000) true := by
+  apply checked; decide +kernel

@@ -4,7 +4,7 @@ import WllLemmas.Sums
 RDLN-D case 01 (verify-sums). United States, Federal Register 61 FR 43160 (21 Aug 1996), FCC,
 "Open Video Systems", doc. 96-21262, paperwork burden statement (preamble).
 Held: p:027v9pq21 (nat2/us-fr-r1 1996/96-21262#pre), text sha256 0df913e4616e9ec9d34fd9b3f7d69ad4590bf35ce079baaeb5715f416c08751c.
-Official: https://www.govinfo.gov/content/pkg/FR-1996-08-21/html/96-21262.htm (same words; no FR correction listed).
+Official: https://www.govinfo.gov/content/pkg/FR-1996-08-21/html/96-21262.htm (same words, compared again on 23 December 2026; no FR correction listed).
 -/
 namespace RDLND.Case01
 open WllLemmas.Sums

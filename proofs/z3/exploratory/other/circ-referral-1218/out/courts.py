@@ -1,4 +1,5 @@
 # proof-id: pf-564ad1fcf9e8
+# not-a-proof: counts court decisions that cite certain articles; a search over a collection, no claim about a law
 # Run in scratch. Only aggregate counts, no decision text or parties retained.
 import subprocess,csv,io,tarfile,re,collections
 pass  # a local setup line (host or path) is not published

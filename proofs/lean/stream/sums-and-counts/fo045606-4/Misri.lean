@@ -1,4 +1,5 @@
 -- proof-id: pf-a69352bf8699
+import WllLemmas.BoardSize
 -- İnönü, Niyazî-i Mısrî Centre, regulation 15766. IDs denote people.
 namespace Misri
 -- Art 8(1) “Üniversitede tam zamanlı görev yapan ve Merkezin faaliyet alanlarıyla
@@ -33,4 +34,12 @@ theorem conflict (countRector : Bool) :
   unfold sizeDuty at exactSize
   omega
 #print axioms conflict
+/-- Exact: a board of n different people seating everyone art 10(1) names exists iff n ≥ 8 (n ≥ 9 with the rector
+counted). The planted fault is the size eight: with it the board exists. -/
+theorem size_iff (countRector : Bool) (n : Nat) :
+    (∃ board : List Nat, board.Nodup ∧ required countRector ⊆ board ∧ board.length = n) ↔
+      (if countRector then 9 else 8) ≤ n := by
+  rw [WllLemmas.BoardSize.board_iff _ (conflict countRector).1]
+  cases countRector <;> exact Iff.rfl
 end Misri
+#print axioms Misri.size_iff

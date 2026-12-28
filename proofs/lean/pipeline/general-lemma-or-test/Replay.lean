@@ -1,9 +1,8 @@
 -- proof-id: pf-6a24c8bdf9ef
+-- Of these only the 12 weekday theorems hold anything from a text. The rest repeat two statements about a stipulated rule and compare no texts: formal/admission/repair/README.md, table 3.
 import substance.Transitions
 open Transition
 open Juris
-set_option maxRecDepth 4096
-set_option maxHeartbeats 1000000
 -- Extract the proposition to the RIGHT of a proved equivalence from a Boolean program.
 def verifiedClaim {b : Bool} {P : Prop} (_ : b = true ↔ P) (sign : Bool) := if sign then P else ¬ P
 theorem checked {b : Bool} {P : Prop} {cert : b = true ↔ P} {sign : Bool} (h : b = sign) :
@@ -880,3 +879,7 @@ theorem q_3a8585ed61fe27e3c171f1cf50f0ac32416a260d66b7d3c35a7970c84335d994 : cod
   refine ⟨e, (exactTrace _ _).mp ?_⟩
   rw [e]; rfl
 #print axioms q_3a8585ed61fe27e3c171f1cf50f0ac32416a260d66b7d3c35a7970c84335d994
+
+/-! Controls: all recorded answers above are negative; the first date with the day before in the week is found wrong. -/
+example : verifiedClaim (week (y:=1929) (m:=6) (d:=23) (w:=5) (by unfold greg; decide +kernel) (by decide)) true := by
+  apply checked; decide +kernel

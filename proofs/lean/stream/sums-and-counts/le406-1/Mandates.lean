@@ -1,4 +1,5 @@
 -- proof-id: pf-9fc1328ec8d4
+import WllLemmas.FloorQuota
 -- Romania, ordinary commune election. All candidacies admitted and voters valid.
 -- OUG 57/2019 art.112(1): «Numărul membrilor fiecărui consiliu local se stabilește
 -- prin ordin al prefectului»; «1. până la 1.500, inclusiv 9». Only row one.
@@ -37,3 +38,21 @@ theorem excess : supported ∧ total = 34 ∧ base = total ∧
   unfold supported
   decide
 #print axioms excess
+
+/-- Exact, every number s ≥ 1 of seats: s + 1 independents with v votes each next to a list with w votes all reach the
+whole-number coefficient iff v + w < s. Here 3 + 4 < 9. The planted fault is w = 6: the coefficient is then 4. -/
+theorem excess_iff (s v w : Nat) (hs : 0 < s) :
+    (∀ x ∈ List.replicate (s + 1) v, qualifies (coefficient ((s + 1) * v + w) s) x = true) ↔ v + w < s := by
+  have key := WllLemmas.FloorQuota.one_too_many_iff s v w hs
+  constructor
+  · intro h
+    have := h v (List.mem_replicate.2 ⟨by omega, rfl⟩)
+    simp only [qualifies, coefficient, Nat.mul_one, ge_iff_le, decide_eq_true_eq] at this
+    exact key.1 this
+  · intro h x hx
+    rw [List.eq_of_mem_replicate hx]
+    simp only [qualifies, coefficient, Nat.mul_one, ge_iff_le, decide_eq_true_eq]
+    exact key.2 h
+theorem oneVoteMore : qualifies (coefficient (10 * 3 + 6) 9) 3 = false := by decide
+#print axioms excess_iff
+#print axioms oneVoteMore

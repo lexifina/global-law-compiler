@@ -1,4 +1,6 @@
 -- proof-id: pf-e9fe9aabc106
+/- No law is encoded here. Two certificates about definitions that refer to each other: if a height falls along every reference the
+meaning is unique (`down_ok`); a nonempty set of references that never leaves itself shows that it is not (`region_ok`). -/
 import roots.End
 
 namespace Dependency
@@ -51,3 +53,8 @@ theorem region_ok {r : Fin n → Bool} (h : region b r = true) : ¬ unique b := 
 #print axioms down_ok
 #print axioms region_ok
 end Dependency
+
+/-! Controls: a definition that refers to itself has no falling height, and a region is refused as soon as one member is a constant. -/
+example : Dependency.down (fun _ : Fin 1 => .inr (0, false)) (fun _ => 0) = false := by decide
+example : Dependency.region (fun _ : Fin 1 => .inr (0, false)) (fun _ => true) = true := by decide
+example : Dependency.region (fun _ : Fin 1 => .inl true) (fun _ => true) = false := by decide

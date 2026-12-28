@@ -1,4 +1,5 @@
 # proof-id: pf-f09747ad2888
+# not-a-proof: records file digests; no claim about a law
 import hashlib,json,re
 s=json.load(open('source.json')); p=s['p']
 p.update(json.load(open("state.json"))["p"])

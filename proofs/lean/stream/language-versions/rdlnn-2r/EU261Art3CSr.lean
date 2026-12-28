@@ -1,5 +1,5 @@
 -- proof-id: pf-ec904fc7ecd8
-import WllLemmas.Versions
+import WllLemmas.VersionsExact
 import WllLemmas.DeMorganSlip
 /-!
 RDLN-O (19 Dec 2026), repair of rdlnn-2 (RDLN-N), narrowed as the proof check asked: EN and CS ONLY, stated through
@@ -128,6 +128,17 @@ theorem cs_is_demorgan_slip : ∀ c : Case,
     en1 c = (c.route && WllLemmas.DeMorganSlip.unlessBoth (c.ben || c.comp) c.asst) := by
   intro ⟨r, b, k, a⟩; revert r b k a; decide
 
+/-- Exact, every passenger and every pair of faithful readings: the English and Czech texts always answer differently
+exactly for a covered route with assistance and neither benefits nor compensation. -/
+theorem forced_iff (c : Case) :
+    (∀ R S, WllLemmas.Versions.Faithful enLo enHi R → WllLemmas.Versions.Faithful csLo csHi S → R c ≠ S c) ↔
+      (c.route = true ∧ c.asst = true ∧ c.ben = false ∧ c.comp = false) := by
+  rw [WllLemmas.Versions.forced_apart_iff _ _ _ _ en_lo_le_hi cs_lo_le_hi]
+  obtain ⟨r, b, k, a⟩ := c
+  revert r b k a; decide
+/-- Control: with "nebo" for "a" before the assistance clause the Czech rule is the English one in its natural parse. -/
+theorem or_control : ∀ c : Case, (c.route && ((!c.ben && !c.comp) || !c.asst)) = en1 c := by
+  intro ⟨r, b, k, a⟩; revert r b k a; decide
 end RDLNO.EU261Art3r
 
 #print axioms RDLNO.EU261Art3r.en_lo_le_hi
@@ -147,3 +158,5 @@ end RDLNO.EU261Art3r
 #print axioms RDLNO.EU261Art3r.cs_is_demorgan_slip
 #print axioms WllLemmas.DeMorganSlip.slipped_le
 #print axioms WllLemmas.DeMorganSlip.lost_exactly
+#print axioms RDLNO.EU261Art3r.forced_iff
+#print axioms RDLNO.EU261Art3r.or_control

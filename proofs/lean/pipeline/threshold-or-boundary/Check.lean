@@ -137,3 +137,7 @@ end Schedule
 #print axioms Schedule.cutOk_spec
 #print axioms Schedule.range_sound
 #print axioms Schedule.range_complete
+
+/-! Controls: a fixed amount added in the first row only makes the fee fall at the change of row, and the table is refused. -/
+example : Schedule.checkSeams ⟨0,[⟨1,0,0,1,1,7⟩]⟩ [⟨1,[]⟩] 3 0 = false := by decide
+example : Schedule.checkSeams ⟨0,[]⟩ [⟨1,[]⟩] 3 0 = true := by decide

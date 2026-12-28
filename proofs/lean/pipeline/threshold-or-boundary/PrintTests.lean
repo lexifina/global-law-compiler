@@ -1,4 +1,6 @@
 -- proof-id: pf-58af9a23a5ab
+/- No law is encoded here. Tests of the print-order evaluator on an invented provision ("1. +3", "1. x2"): it answers only for the
+printed order. `swapped`, `proposed` and `incomplete` are the controls and must give no answer. -/
 import Page
 open Page
 namespace Fixture

@@ -1,36 +1,21 @@
 # proof-id: pf-84f0640d77b4
-"""Explicit employer graph; a second consequence not dependent on inquiry law."""
-from z3 import And, Bool, Bools, If, Or, Solver, Sum, sat, unsat
+"""United States, Americans with Disabilities Act, 42 U.S.C. section 12111(4) and (5)(A): an employee is one "employed by an employer"; an employer has 15 employees.
+Text: "The term \"employee\" means an individual employed by an employer"; "The term \"employer\" means a person ... who has 15 or more employees for each working
+day in each of 20 or more calendar weeks in the current or preceding calendar year".
+Encoded: the firm, its manager as its agent ("and any agent of such person"), 15 workers; the refusal of an applicant under section 12112(a).
+Assumed: nobody works for the manager himself; the applicant is qualified and was refused for a disability. The circle reaches both.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def graph(count, independent, ground):
-    # Persons: company, its manager (worker zero), remaining workers.
-    # Only the company employs anyone. Its manager is also its agent.
-    s=Solver()
-    principal, agent, covered, inquiry, rejected=Bools('company manager covered inquiry rejection')
-    roster=[Bool('member%d'%i) for i in range(count)]
-    # Optional different facts: worker zero has a second, independently
-    # qualifying employer. Nobody works for the manager personally.
-    for i,e in enumerate(roster):
-        s.add(e==Or(principal,And(False,agent),i==0 and independent))
-    s.add(principal==((count if ground else Sum([If(e,1,0) for e in roster]))>=15))
-    s.add(agent==principal,covered==principal)
-    applicant,impairment,essential,reason,adverse,asked=Bools('applicant disability functions reason adverse asked')
-    s.add(applicant,impairment,essential,reason,adverse,asked)
-    # Two distinct fact patterns. Neither requires applicant employee status.
-    s.add(inquiry==And(covered,applicant,asked))
-    s.add(rejected==And(covered,applicant,essential,impairment,reason,adverse))
-    vs=[principal,agent,inquiry,rejected]; result=[]
-    for a in [False,True]:
-        verdict=s.check(principal==a)
-        assert verdict in (sat,unsat)
-        if verdict==sat:
-            m=s.model(); result.append(''.join(str(int(bool(m.eval(v)))) for v in vs))
-            assert s.check(principal==a,Or([v!=m.eval(v) for v in vs+roster]))==unsat
-    return result
-print('Company, manager as agent, inquiry barred, discriminatory rejection barred')
-for n,second,ground,expected in [(15,False,False,['0000','1111']),
-                                (15,True,False,['0000','1111']),
-                                (15,False,True,['1111']),
-                                (14,False,True,['0000'])]:
-    rows=graph(n,second,ground); assert rows==expected
-    print(n,'second job',second,'relationship count',ground,rows)
+firm, agent, refused_barred, in_fact = Bools('firm manager_is_employer refusal_barred count_in_fact'); r = Int('workers')
+law = [firm == (If(Or(in_fact, firm), r, 0) >= 15), agent == firm, refused_barred == firm]
+always('manager and refusal follow the status of the firm', And(agent == firm, refused_barred == firm), law)
+check('fifteen workers: the refusal is unlawful', 'sat', law, r == 15, Not(in_fact), refused_barred)
+check('and, on the same facts, it is not', 'sat', law, r == 15, Not(in_fact), Not(refused_barred))
+always('counting in fact, it is unlawful exactly from 15 workers on', refused_barred == (r >= 15), law, in_fact)
+control('fourteen workers: never, on either count', 'unsat', law, r == 14, refused_barred)
+done()

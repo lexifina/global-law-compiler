@@ -1,6 +1,7 @@
 -- proof-id: pf-61178bd7e8ec
 import Voting
 import WllLemmas.NoRecipient
+import WllLemmas.AwardExact
 namespace AL
 -- 162(2-4) “përkrah tyre subjektin, të cilit i përket herësi përkatës”,
 -- “Renditja vazhdon derisa të renditen aq herës sa është numri i mandateve”.
@@ -42,4 +43,30 @@ theorem collision : admissible election ∧
     (by rw [base.2.1]; decide)⟩
 #print axioms noRoute
 #print axioms collision
+/-- Exact, every poll without a ground for a re-run: a county's seats can be awarded iff some party has one per cent. -/
+theorem route_iff (x : Poll) (safe : ¬ risk x) (d : County) :
+    (∃ owners won, route x d owners won) ↔ ∃ p, validVotes x ≤ 100 * support x p := by
+  have pos : 0 < seats d := by have := (exactDistricts.2.2.2 d).2.1; omega
+  constructor
+  · rintro ⟨owners, won, r⟩
+    obtain ⟨len, counts, gate⟩ := r.resolve_left safe
+    unfold full at len
+    match owners, len with
+    | [], len => simp at len; omega
+    | p :: rest, _ =>
+      refine ⟨p, Nat.le_of_not_lt fun low => ?_⟩
+      have a := gate p low
+      have b := counts p
+      rw [a, List.count_cons_self] at b; omega
+  · rintro ⟨p, hp⟩
+    refine ⟨List.replicate (seats d) p, fun q => (List.replicate (seats d) p).count q, .inr ⟨by simp [full], fun _ => rfl, ?_⟩⟩
+    intro q low
+    refine List.count_eq_zero.2 fun m => ?_
+    rw [List.eq_of_mem_replicate m] at low; omega
+/-- Exact for parties with the same number of votes: they reach one per cent iff there are at most 100 of them. The
+planted fault is one party fewer than in `election`. -/
+theorem equal_iff (n v : Nat) (hv : 0 < v) : WllLemmas.ShareGate.passes 1 100 (n * v) v ↔ n ≤ 100 := by
+  rw [WllLemmas.AwardExact.equal_passes_iff 1 100 n v hv, Nat.one_mul]
 end AL
+#print axioms AL.equal_iff
+#print axioms AL.route_iff

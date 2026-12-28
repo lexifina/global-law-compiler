@@ -43,3 +43,14 @@ def test_ee_chain_duplicate():
 def test_ee_chain_consumed():
     rows=_ee_pair([('a','1','x')],[('a','1','y'),('b','2','x')])
     assert sum(r['from_path']=='a' for r in rows)==1
+
+
+def test_ee_unreadable_blob_keeps_the_earlier_date():
+    """The unknown row of an unreadable version says since when the version before it was in effect;
+    a second unreadable version, and one at a path whose text was deleted, have no such date."""
+    rows = _ee_events([('A','x'), ('M',None), ('M',None)], ['2026-01-01','2026-02-01','2026-03-01'])
+    assert [(r['relation'],r['from_date'],r['to_date'],r['note']) for r in rows[1:]] == [
+        ('unknown','2026-01-01','2026-02-01','blob not readable'),
+        ('unknown',None,'2026-03-01','blob not readable')]
+    rows = _ee_events([('A','x'), ('D',None), ('A',None)], ['2026-01-01','2026-02-01','2026-03-01'])
+    assert rows[-1]['note'] == 'blob not readable' and rows[-1]['from_date'] is None

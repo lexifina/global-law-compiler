@@ -1,4 +1,5 @@
 # proof-id: pf-c5806c0b9bdd
+# not-a-proof: adds source notes to files; no claim about a law
 import json,hashlib,re,sys
 src=json.load(open('source.json'));p=src['p']
 st=json.load(open("state.json"));assert st["store"]==src["store"];p.update(st["p"])

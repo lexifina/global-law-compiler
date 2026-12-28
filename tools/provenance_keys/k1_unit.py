@@ -6,6 +6,7 @@ import json
 import os
 import sys
 import time
+from collections import Counter
 
 sys.path.insert(0, os.environ.get("K1_GLC", "/data/lint/work/provenance-fix/glc"))
 import duckdb  # noqa: E402
@@ -36,6 +37,15 @@ def file_sha256(path):
         for b in iter(lambda: f.read(1 << 22), b""):
             h.update(b)
     return h.hexdigest()
+
+
+def index_state(prov_path):
+    """The index file a done marker describes: its path below K1_ROOT, SHA-256, size and mtime (k1_global and
+    keys_drop refuse a marker without them)."""
+    root = os.environ.get("K1_ROOT", "")
+    return {"index_file_sha256": file_sha256(prov_path),
+            "index_path": prov_path[len(root):] if prov_path.startswith(root) else prov_path,
+            "index_bytes": os.path.getsize(prov_path), "index_mtime": int(os.path.getmtime(prov_path))}
 
 
 DERIVATION = "pf-addr/3"   # SPEC v1.5: t: identity over the sorted text hashes (no order, no title); no text read
@@ -160,6 +170,35 @@ def phase2(out, level, unit, d, label, bucket, nb):
     return final
 
 
+def write_acts(out, level, unit, label, j, d, final):
+    """The unit's acts table; dup_in_unit: one identity given to two acts of the unit (an act held twice)."""
+    meta_by = acts_meta(d)
+    same = Counter(v[0] for v in final.values())
+    acts_out = {k: [] for k in ACT_SCHEMA.names}
+    for aid in sorted(final, key=str):
+        ident, basis, fl, cnt = final[aid]
+        if same[ident] > 1:
+            fl = fl + ["dup_in_unit"]
+        m = meta_by.get(aid) or {}
+        for k, v in (("level", level), ("unit", unit), ("jurisdiction", j), ("act_id", aid), ("act_ident", ident),
+                     ("act_basis", basis), ("flags", ",".join(fl)), ("official_url", m.get("official_url")),
+                     ("title", m.get("title")), ("provisions", cnt)):
+            acts_out[k].append(v)
+    pq.write_table(pa.table(acts_out, schema=ACT_SCHEMA), f"{out}/acts/{level}/{label}.parquet", compression="zstd")
+
+
+def snapshot(level, unit, n, cur):
+    """The snapshot key (SPEC 7) of a cursor over label path + unit separator + text hash, streamed in byte order."""
+    def items():
+        while True:
+            rows = cur.fetchmany(200000)
+            if not rows:
+                return
+            for (it,) in rows:
+                yield it.encode("utf-8", "surrogatepass")
+    return pk.snapshot_key_sorted(level, unit, n, items())
+
+
 def main(out, level, unit, d, label=None):
     label = label or unit
     done = f"{out}/done/{level}/{label}.json"
@@ -212,41 +251,18 @@ def main(out, level, unit, d, label=None):
         for b in range(nb):
             final.update(json.load(open(f"{out}/acts/{level}/{label}.b{b:03d}.json")))
             os.remove(f"{out}/acts/{level}/{label}.b{b:03d}.json")
-    meta_by = acts_meta(d)
-    # dup_in_unit: one identity given to two acts of the unit (an act held twice)
-    from collections import Counter
-    same = Counter(v[0] for v in final.values())
-    acts_out = {k: [] for k in ACT_SCHEMA.names}
-    for aid in sorted(final, key=str):
-        ident, basis, fl, cnt = final[aid]
-        if same[ident] > 1:
-            fl = fl + ["dup_in_unit"]
-        m = meta_by.get(aid) or {}
-        for k, v in (("level", level), ("unit", unit), ("jurisdiction", j), ("act_id", aid), ("act_ident", ident),
-                     ("act_basis", basis), ("flags", ",".join(fl)), ("official_url", m.get("official_url")),
-                     ("title", m.get("title")), ("provisions", cnt)):
-            acts_out[k].append(v)
-    pq.write_table(pa.table(acts_out, schema=ACT_SCHEMA), f"{out}/acts/{level}/{label}.parquet", compression="zstd")
+    write_acts(out, level, unit, label, j, d, final)
     con = duckdb.connect()
     con.execute(f"SET memory_limit='{os.environ.get('K1_MEM', '1500MB')}'; SET threads={min(nb, 4)}; "
                 f"SET temp_directory='{out}/duck/{level}__{label}'; SET preserve_insertion_order=false")
     # snapshot (SPEC 7), streamed in byte order
     cur = con.execute(f"select label_path || chr(31) || text_sha256 as it from read_parquet('{tmp}') order by it")
-
-    def items():
-        while True:
-            rows = cur.fetchmany(200000)
-            if not rows:
-                return
-            for (it,) in rows:
-                yield it.encode("utf-8", "surrogatepass")
-    snap = pk.snapshot_key_sorted(level, unit, n, items())
+    snap = snapshot(level, unit, n, cur)
     con.close()
     import shutil
     shutil.rmtree(tmpdir, ignore_errors=True)
     summary = {"derivation": DERIVATION, "level": level, "unit": unit, "label": label, "jurisdiction": j, "country": country, "rows": n,
-               "acts": len(final), "snapshot": snap, "index_file_sha256": file_sha256(prov_path),
-               "index_path": prov_path, "corpus_repo": meta.get("corpus_repo"),
+               "acts": len(final), "snapshot": snap, **index_state(prov_path), "corpus_repo": meta.get("corpus_repo"),
                "corpus_commit": meta.get("corpus_commit"), "built_at": meta.get("built_at"),
                "text_sha256_filled": filled, "text_sha256_mismatch": mism,
                "bases": dict(Counter(v[1] for v in final.values())),

@@ -1,4 +1,5 @@
 # proof-id: pf-78ca4d4d3830
+# not-a-proof: packs stored evidence; no claim about a law
 import json,hashlib
 r=open('logs/k').readlines()[-2:];assert all('nationality-' in l for l in r)
 for fn,name,start,end in [('extra','tests',0,14),('held','evidence',10,14)]:

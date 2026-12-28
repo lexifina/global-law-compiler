@@ -1,5 +1,5 @@
 -- proof-id: pf-f6f58420e283
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-T lead 2 (19 Dec 2026). Republic of Korea, 공직선거법 (Public Official Election Act) art 189(1)-(3),
 with art 21(1). Version in force 2026-10-23 (법률 제21577호).
@@ -7,7 +7,7 @@ Held: south-korea-law 법률/1994/공직선거법#art:189, #art:21.
 Publisher: https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285629&efYd=20261023&ancYnChk=0
 
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 namespace RDLNT.KR
 
 /-- One party at a general election: `pr` its national valid votes in the PR election, `districts` the
@@ -57,10 +57,13 @@ theorem filled_zero (e : Election) (none : ∀ q ∈ e.parties, ¬ seatParty e q
   exact ⟨rfl, by decide, by decide⟩
 
 /-- Reachability of the vote condition, sharp: n ≥ 1 parties can all fall below 3 % iff n ≥ 34. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 3 100 vs.sum v) ↔ 34 ≤ n := by
-  rw [allFail_reachable_iff 3 100 n hn]
+  rw [allFail_iff 3 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 3 100 vs.sum v) ↔ 34 ≤ n := all_below_exact n
 
 /-- The equal election: n parties with c PR votes each and no district seat (every district won by a
 non-party candidate). -/
@@ -113,9 +116,29 @@ example : ∃ ps, Allocation ⟨⟨1, 5⟩ :: List.replicate 34 ⟨1, 0⟩⟩ pr
 example : ¬ ∃ ps, Allocation (equalElection 34 800000) prSeats ps :=
   cannot_fill_46 34 800000 (by decide) (by decide)
 
+/-- Exact, every election and every k: k seats can be allocated iff k = 0 or some party is a 의석할당정당. -/
+theorem allocation_iff (e : Election) (k : Nat) :
+    (∃ ps, Allocation e k ps) ↔ k = 0 ∨ ∃ q ∈ e.parties, seatParty e q :=
+  award_map_iff (seatParty e) e.parties k
+
+/-- Exact on equal elections without party district seats: possible iff n ≤ 33. The planted fault is the election one
+party short of the threshold: the seats can be given. -/
+theorem equal_iff (n c k : Nat) (hn : 0 < n) (hc : 0 < c) (hk : 0 < k) :
+    (∃ ps, Allocation (equalElection n c) k ps) ↔ n ≤ 33 := by
+  rw [allocation_iff, or_iff_right (Nat.ne_of_gt hk)]
+  constructor
+  · rintro ⟨q, hq, h⟩
+    exact Nat.le_of_not_lt fun hlt => equal_none n c hlt hc q hq h
+  · intro h
+    refine ⟨⟨c, 0⟩, List.mem_replicate.2 ⟨by omega, rfl⟩, Or.inl ?_⟩
+    rw [equal_base]
+    exact (equal_passes_iff 3 100 n c hc).2 (by omega)
+
 end RDLNT.KR
 #print axioms RDLNT.KR.no_allocation
 #print axioms RDLNT.KR.filled_zero
 #print axioms RDLNT.KR.all_below_iff
 #print axioms RDLNT.KR.cannot_fill_46
 #print axioms RDLNT.KR.base
+#print axioms RDLNT.KR.allocation_iff
+#print axioms RDLNT.KR.equal_iff

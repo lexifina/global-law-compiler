@@ -1,47 +1,23 @@
 # proof-id: pf-a2ce7cc5de5e
-# Independent first-event test: enumerate ordered appointment slates by basis.
-from itertools import product
-slates = [''.join(word)+head for k in range(11)
-          for word in product('CG', repeat=k) for head in ('','H') if k or head]
-assert len(slates)==4093
+"""Canada, Yukon Surface Rights Board Act sections 8 and 9: who can appoint the first member once every seat of the board is empty?
+Text: 8(1) a Chairperson and two to ten other members; 8(2) "such appointments as are necessary to ensure that an odd number of members holds office at any
+time"; 9(1) "The Chairperson shall be appointed on the recommendation of the Board"; 9(2) half of the others on the nomination of the Council.
+11(2.1) lets a member whose term is over finish a hearing, nothing else; 12 fills a vacancy "on the conditions under section 9".
+Encoded: c members on nomination of the Council, g others, h = a Chairperson. Assumed: 8(2) and 9(2) bind after each appointment, "half" is exact, no
+recommendation was made before the seats fell empty. If 8(2) is only a duty to reach the result, four members can start: see the controls.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def test(label, expected, *, odd=True, half='exact', prior=False, act=3,
-         need_head=False, require_full=False, effective=True):
-    def legal(w, ready):
-        if 'H' in w and not ready: return False
-        if require_full and ('H' not in w or len(w)<3): return False
-        if odd and len(w) not in (1,3,5,7,9,11): return False
-        gap=w.count('C')-w.count('G')
-        return {'exact':gap==0,'seats':abs(gap)<=1,'floor':gap>=0}[half]
-    first=[w for w in slates if legal(w,prior)]
-    # All seated members attend and support one candidate. End at strict roster.
-    path=None
-    for w in first:
-        if not effective: continue
-        if 'H' not in w and (need_head or len(w)<act): continue
-        n=max(w.count('C'),w.count('G'),1)
-        if n>5: continue
-        last=w+'C'*(n-w.count('C'))+'G'*(n-w.count('G'))+('' if 'H' in w else 'H')
-        assert legal(last,True) and len(last)>=3 and 'C' in last
-        path=w if w==last else w+' -> recommend -> '+last
-        break
-    print(f'{label}: {len(first)} first slates; full={path or "none"}')
-    assert bool(path)==expected
-    if odd and half=='exact' and not prior: assert not first
-
-test('ordinary',False)
-test('one member may act; single adjudicator consent',False,act=1)
-test('require whole board',False,require_full=True)
-test('mandamus or fresh nominations only',False)
-test('stored recommendation',True,prior=True,require_full=True)
-test('external substitute / effective waiver',True,prior=True,require_full=True)
-test('recommendation by prospective members deemed valid',True,prior=True,require_full=True)
-test('odd as completed composition',True,odd=False)
-test('necessary powers permit even interim slate',True,odd=False)
-test('agreement overrides interim parity',True,odd=False)
-test('court validates even intake',True,odd=False)
-test('conditional papers but no incumbency',False,odd=False,effective=False)
-test('interim even but presiding Chair essential',False,odd=False,need_head=True)
-test('reserved seats',True,half='seats')
-test('at least half',True,half='floor')
-test('both composition rules deferred',True,odd=False,half='seats')
+c, g, h, k = Ints('council others chair k'); seats = [c >= 0, g >= 0, h >= 0, h <= 1]; odd = (c + g + h) % 2 == 1; half = c == g; recommended = Bool('recommended')
+always('an odd board with half of the others from the Council has a Chairperson, whatever its size', h == 1, seats, odd, half)
+first = [*seats, c + g + h >= 1, Implies(h == 1, recommended), Implies(recommended, False)]
+check('so no first appointment, alone or as a batch, is possible on an empty board', 'unsat', first, odd, half)
+always('with h = 1 every size 1 + 2k is allowed: the rules can be kept once a Chairperson exists', Exists([c, g, h], And(*seats, odd, half, h == 1, c + g == 2 * k)), k >= 0)
+control('if the odd number need only hold in the end, two and two can start', 'sat', first, half, c == 2)
+control('if "half" may be one off, one or three members can start', 'sat', first, odd, Or(c - g == 1, g - c == 1))
+control('with a recommendation saved from before, the whole board can be named at once', 'sat', seats, odd, half, h == 1, c == 2, recommended, Implies(h == 1, recommended))
+done()

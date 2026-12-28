@@ -71,9 +71,8 @@ cty = {}
 for (cc, lv), n in held.items():
     z = cty.setdefault(cc, {'held': 0, 'newer': 0}); z['held'] += n; z['newer'] += new[(cc, lv)]
 try:
-    for cc, f, r, c in q.execute("select f.cc, count(*), count(distinct v.id), count(*) filter (where f.confirmed) from v_faults f left join (select distinct id from verdicts) v on v.id = f.id where f.part <> 'jud' group by 1").fetchall():
-        k = str(cc or '').lower()[:2]
-        if k in cty: z = cty[k]; z['flags'] = z.get('flags', 0) + f; z['read'] = z.get('read', 0) + r; z['confirmed'] = z.get('confirmed', 0) + c
+    for cc, f, r, c in q.execute("select case when f.part = 'intl' then 'intl' else lower(f.cc[:2]) end, count(*), count(distinct v.id), count(*) filter (where f.confirmed) from v_faults f left join (select distinct id from verdicts) v on v.id = f.id where f.part <> 'jud' group by 1").fetchall():   # an international collection's cc is its name (brazil-treaty-series, african-union), not a country
+        if cc in cty: z = cty[cc]; z['flags'] = z.get('flags', 0) + f; z['read'] = z.get('read', 0) + r; z['confirmed'] = z.get('confirmed', 0) + c
 except Exception as x: print('country counts', type(x).__name__, str(x)[:200])
 try: out['kinds'] = [list(r) for r in q.execute("select f.kind, count(*), count(distinct v.id), count(*) filter (where f.confirmed) from v_faults f left join (select distinct id from verdicts) v on v.id = f.id where f.part <> 'jud' group by 1 order by 2 desc").fetchall()]
 except Exception as x: print('kinds', type(x).__name__)

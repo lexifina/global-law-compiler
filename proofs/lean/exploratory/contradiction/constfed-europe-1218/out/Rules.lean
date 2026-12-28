@@ -1,4 +1,13 @@
 -- proof-id: pf-879539fb59cc
+/-! Five European constitutions: a clause read by its words beside the reading of the constitutional court, on fixed facts.
+Belgium: Constitution art. 159 (courts apply decrees only so far as they agree with the statutes) beside the power to keep the effects of an annulled
+decree. Germany: Basic Law art. 5(2) (limits of free speech by "general laws", youth protection and honour) beside the exception for one law that is
+not general; art. 9(3) (measures against the freedom to associate); art. 19(3) (basic rights of "inländische juristische Personen") beside their
+extension to companies of other Union states. Austria: annulment of an election if the breach "was of influence" beside "could have been of
+influence". Switzerland: Federal Constitution art. 121(3) (loss of the right to stay) beside proportionality.
+Each constant is a condition of the clause (true = met). The theorems over all truth values (`preservation`, `historyNeeded`, `proportional`,
+`electionDelta`, `integration`, `conditionsBE`) give the exact cases in which the two readings differ; the others are single cases that change one fact.
+This compares readings; it does not say which is right. -/
 -- True = barred from applying the instrument (not: claimant wins money).
 def ban (lawful : Bool) := !lawful
 def be (lawful preserved excluded : Bool) := !lawful && (!preserved || excluded)

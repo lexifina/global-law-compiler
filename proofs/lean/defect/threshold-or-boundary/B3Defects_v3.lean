@@ -6,8 +6,12 @@
   `∃ v, Separates s a b v` and the least such input follow from Versions.check_correct; `_at` states both
   versions' answers at a realistic case, proved from the meaning (eval) by decide, not through the checker.
   Band tables: `Overlap` / `Gap` from B3Bands.overlap_of_check / gap_of_check.
+  The passage behind each of the 137 band tables was read in the held text on 23 December 2026, the Canadian one
+  in the Department of Justice's published XML of the Act (consolidated to 21 July 2026), in both languages. Nine are withdrawn as defects of the law; the reason is with each. Where the value is
+  an age or a length of time it is exact, so a gap or overlap at 25 years is the birthday itself.
 -/
 import VProof
+import Exact
 import B3Bands
 namespace B3.Defects_v3
 open Versions B3
@@ -22,6 +26,9 @@ theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_check : che
 theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50 : Overlap be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_s be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r1 be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r2 :=
   ⟨by decide, [50], overlap_of_check _ _ _ _ (by decide) be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_check⟩
 theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_at : eval [50] be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r1.1 = true ∧ eval [50] be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_exact : ∀ v, Valid be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_s v → (eval v be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r1.1 = true ∧ eval v be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r2.1 = true ↔
+    eval v (.cmp 0 .eq 50) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/communaute-flamande/2004/2004036043, arrete/communaute-flamande/2004/2004036043#art:5~34 (band table: overlap). row 1 = emission limits of § 1; row 2 = emission limits of § 2.
     fr row 1: «la somme des périodes alimentées avec un carburant liquide est de 360 heures ou plus par année»
@@ -33,6 +40,9 @@ theorem be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_che
 theorem be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360 : Overlap be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_s be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_r1 be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_r2 :=
   ⟨by decide, [360], overlap_of_check _ _ _ _ (by decide) be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_check⟩
 theorem be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_at : eval [360] be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_r1.1 = true ∧ eval [360] be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_exact : ∀ v, Valid be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_s v → (eval v be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_r1.1 = true ∧ eval v be_arrete_communaute_flamande_2004_2004036043_art_9a5b25_overlap_360_r2.1 = true ↔
+    eval v (.cmp 0 .eq 360) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:20 (band table: overlap). row 1 = salary scale I/B; row 2 = salary scale I/B/1.
     fr row 1: «une ancienneté pécuniaire d'un an au moins et de deux ans au plus»
@@ -44,6 +54,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_check
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2 : Overlap be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_s be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_r1 be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_r2 :=
   ⟨by decide, [2], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_at : eval [2] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_r1.1 = true ∧ eval [2] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_2_r2.1 = true ↔
+    eval v (.cmp 0 .eq 2) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/wallonia-service/2010/2010027051, arrete/wallonia-service/2010/2010027051#ann:5 (band table: overlap). row 1 = indoors maximum 13 animals/m2; row 2 = indoors maximum 10 animals/m2, outdoors minimum 1 m2/animal.
     fr row 1: «6 à 12 semaines
@@ -61,6 +74,9 @@ theorem be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_check
 theorem be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12 : Overlap be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_s be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_r1 be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_r2 :=
   ⟨by decide, [12], overlap_of_check _ _ _ _ (by decide) be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_check⟩
 theorem be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_at : eval [12] be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_r1.1 = true ∧ eval [12] be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_exact : ∀ v, Valid be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_s v → (eval v be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_r1.1 = true ∧ eval v be_arrete_wallonia_service_2010_2010027051_ann_5_2e841d_overlap_12_r2.1 = true ↔
+    eval v (.cmp 0 .eq 12) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:20 (band table: overlap). row 1 = salary scale II/B/2; row 2 = salary scale II/D.
     fr row 1: «une ancienneté pécuniaire de trois ans au moins et de cinq ans au plus»
@@ -72,6 +88,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_check
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5 : Overlap be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_s be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_r1 be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_r2 :=
   ⟨by decide, [5], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_at : eval [5] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_r1.1 = true ∧ eval [5] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_5_r2.1 = true ↔
+    eval v (.cmp 0 .eq 5) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2004/2004201149, arrete/emploi-travail-concertation-sociale/2004/2004201149#art:3 (band table: overlap). row 1 = 0,5664 EUR per hour worked; row 2 = 0,6185 EUR per hour worked.
     fr row 1: «Pour les entreprises occupant jusqu'à 50 travailleurs»
@@ -83,6 +102,9 @@ theorem be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_che
 theorem be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50 : Overlap be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_s be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_r1 be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_r2 :=
   ⟨by decide, [50], overlap_of_check _ _ _ _ (by decide) be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_check⟩
 theorem be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_at : eval [50] be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_r1.1 = true ∧ eval [50] be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_r1.1 = true ∧ eval v be_arrete_emploi_travail_concertation_sociale_2004_d1c8af_overlap_50_r2.1 = true ↔
+    eval v (.cmp 0 .eq 50) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:21 (band table: overlap). row 1 = salary scale III/C/2; row 2 = salary scale III/D.
     fr row 1: «une ancienneté pécuniaire de trois ans au moins et de cinq ans au plus sont rémunérés selon l'échelle de traitement III/C/2»
@@ -94,6 +116,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_check
 theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5 : Overlap be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_s be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_r1 be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_r2 :=
   ⟨by decide, [5], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_at : eval [5] be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_r1.1 = true ∧ eval [5] be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_5_r2.1 = true ↔
+    eval v (.cmp 0 .eq 5) = true) := overlap_exact (by decide +kernel)
 
 /-- BE reglement/securite-sociale/2024/2024A02532, reglement/securite-sociale/2024/2024A02532#art:24 (band table: overlap). row 1 = award and conclusion by the delegate alone; row 2 = award jointly with the administrateur général and the board president.
     fr row 1: «attribuer et conclure le marché jusqu'à un montant de 30.000 euros (hors T.V.A.)»
@@ -105,6 +130,9 @@ theorem be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_c
 theorem be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000 : Overlap be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_s be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_r1 be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_r2 :=
   ⟨by decide, [30000], overlap_of_check _ _ _ _ (by decide) be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_check⟩
 theorem be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_at : eval [30000] be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_r1.1 = true ∧ eval [30000] be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_exact : ∀ v, Valid be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_s v → (eval v be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_r1.1 = true ∧ eval v be_reglement_securite_sociale_2024_2024a02532_art_ba302e_overlap_30000_r2.1 = true ↔
+    eval v (.cmp 0 .eq 30000) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:20 (band table: overlap). row 1 = salary scale III/B/2; row 2 = salary scale III/D.
     fr row 1: «une ancienneté pécuniaire de cinq ans au moins et de sept ans au plus»
@@ -116,6 +144,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_check
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7 : Overlap be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_s be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_r1 be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_r2 :=
   ⟨by decide, [7], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_at : eval [7] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_r1.1 = true ∧ eval [7] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_7_r2.1 = true ↔
+    eval v (.cmp 0 .eq 7) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2012/arrete-2012-01-17-269388, textes/arrete/2012/arrete-2012-01-17-269388#ann:i (band table: overlap). row 1 = standard tariff applies without surcharge; row 2 = 25% surcharge on the applicable tariff.
     fr row 1: «Les tarifs indiqués sont applicables à des équipes techniques de 20 personnes minimum et jusqu'à 50 personnes.»
@@ -127,6 +158,9 @@ theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_che
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50 : Overlap fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_s fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_r1 fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_r2 :=
   ⟨by decide, [50], overlap_of_check _ _ _ _ (by decide) fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_check⟩
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_at : eval [50] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_r1.1 = true ∧ eval [50] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_exact : ∀ v, Valid fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_s v → (eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_r1.1 = true ∧ eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_c0efba_overlap_50_r2.1 = true ↔
+    eval v (.cmp 0 .eq 50) = true) := overlap_exact (by decide +kernel)
 
 /-- BE loi/chancellerie-premier-ministre/2012/2012021063, loi/chancellerie-premier-ministre/2012/2012021063#art:111 (band table: overlap). row 1 = not required to draw up an employment plan for older workers; row 2 = plan obligations may be different (derogations).
     fr row 1: «Les entreprises occupant pas plus de vingt travailleurs ne sont pas tenues à rédiger un plan»
@@ -138,6 +172,9 @@ theorem be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_che
 theorem be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20 : Overlap be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_s be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_r1 be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_r2 :=
   ⟨by decide, [20], overlap_of_check _ _ _ _ (by decide) be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_check⟩
 theorem be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_at : eval [20] be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_r1.1 = true ∧ eval [20] be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_exact : ∀ v, Valid be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_s v → (eval v be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_r1.1 = true ∧ eval v be_loi_chancellerie_premier_ministre_2012_20120210_161942_overlap_20_r2.1 = true ↔
+    eval v (.cmp 0 .eq 20) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2004/2004201352, arrete/emploi-travail-concertation-sociale/2004/2004201352#art:3 (band table: overlap). row 1 = lower end-of-year bonus rate (21,95 / 22,40 BEF per hour); row 2 = higher end-of-year bonus rate (23,95 / 24,45 BEF per hour).
     fr row 1: «Pour les entreprises occupant jusqu'à 50 travailleurs»
@@ -149,6 +186,9 @@ theorem be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_che
 theorem be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50 : Overlap be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_s be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_r1 be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_r2 :=
   ⟨by decide, [50], overlap_of_check _ _ _ _ (by decide) be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_check⟩
 theorem be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_at : eval [50] be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_r1.1 = true ∧ eval [50] be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_r1.1 = true ∧ eval v be_arrete_emploi_travail_concertation_sociale_2004_fd1fb1_overlap_50_r2.1 = true ↔
+    eval v (.cmp 0 .eq 50) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/securite-sociale/2024/2024002532, arrete/securite-sociale/2024/2024002532#art:24 (band table: overlap). row 1 = general administrator alone awards and concludes the contract; row 2 = general administrator and board chair award the contract jointly.
     fr row 1: «attribuer et conclure le marché jusqu'à un montant de 30.000 euros (hors T.V.A.)»
@@ -160,6 +200,9 @@ theorem be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_c
 theorem be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000 : Overlap be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_s be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_r1 be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_r2 :=
   ⟨by decide, [30000], overlap_of_check _ _ _ _ (by decide) be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_check⟩
 theorem be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_at : eval [30000] be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_r1.1 = true ∧ eval [30000] be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_exact : ∀ v, Valid be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_s v → (eval v be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_r1.1 = true ∧ eval v be_arrete_securite_sociale_2024_2024002532_art_24_3bfea1_overlap_30000_r2.1 = true ↔
+    eval v (.cmp 0 .eq 30000) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:21 (band table: overlap). row 1 = salary scale III/C/1; row 2 = salary scale III/C/2.
     fr row 1: «une ancienneté pécuniaire d'un an au moins et de trois ans au plus sont rémunérés selon l'échelle de traitement III/C/1»
@@ -171,6 +214,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_check
 theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3 : Overlap be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_s be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_r1 be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_r2 :=
   ⟨by decide, [3], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_at : eval [3] be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_r1.1 = true ∧ eval [3] be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_3_r2.1 = true ↔
+    eval v (.cmp 0 .eq 3) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2012/arrete-2012-01-17-269388, textes/arrete/2012/arrete-2012-01-17-269388#ann:ii (band table: overlap). row 1 = 20% reduction; row 2 = 40% reduction.
     fr row 1: «20 % sur le tarif applicable est consenti à des équipes techniques de 10 personnes minimum et jusqu'à 20 personnes»
@@ -182,8 +228,12 @@ theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_che
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10 : Overlap fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_s fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_r1 fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_r2 :=
   ⟨by decide, [10], overlap_of_check _ _ _ _ (by decide) fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_check⟩
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_at : eval [10] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_r1.1 = true ∧ eval [10] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_exact : ∀ v, Valid fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_s v → (eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_r1.1 = true ∧ eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_10_r2.1 = true ↔
+    eval v (.cmp 0 .eq 10) = true) := overlap_exact (by decide +kernel)
 
-/-- FR textes/decret/1993/decret-93-135, textes/decret/1993/decret-93-135#art:14 (band table: overlap). row 1 = access route 1, requiring 10 years of service as an officer; row 2 = access route 2, requiring 8 years of service as lieutenant.
+/-- FR textes/decret/1993/decret-93-135, textes/decret/1993/decret-93-135#art:14 (band table: overlap). WITHDRAWN as a defect of the law (23 December 2026): Two separate ways into the competition; a candidate aged exactly 45 may use either. No conflict. The statement still holds of the bands as written.
+    row 1 = access route 1, requiring 10 years of service as an officer; row 2 = access route 2, requiring 8 years of service as lieutenant.
     fr row 1: «âgés de quarante-cinq ans au plus au 26 septembre 1990, et justifiant, à cette date, de dix ans de services effectifs au moins»
     fr row 2: «âgés de quarante-cinq ans au moins au 26 septembre 1990, et justifiant, à cette date, de huit ans de services effectifs au moins» -/
 def fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_s : Schema := [⟨0, none⟩]
@@ -193,6 +243,9 @@ theorem fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_check : che
 theorem fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45 : Overlap fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_s fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_r1 fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_r2 :=
   ⟨by decide, [45], overlap_of_check _ _ _ _ (by decide) fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_check⟩
 theorem fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_at : eval [45] fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_r1.1 = true ∧ eval [45] fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_exact : ∀ v, Valid fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_s v → (eval v fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_r1.1 = true ∧ eval v fr_textes_decret_1993_decret_93_135_art_14_129b47_overlap_45_r2.1 = true ↔
+    eval v (.cmp 0 .eq 45) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/justice/2012/2013009035, arrete/justice/2012/2013009035#art:25~2 (band table: overlap). row 1 = account 413 class (one year or more); row 2 = account 483 class (one year at most).
     fr row 1: «Créances et dettes à un an ou plus»
@@ -204,10 +257,14 @@ theorem be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_check : chec
 theorem be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1 : Overlap be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_s be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_r1 be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_r2 :=
   ⟨by decide, [1], overlap_of_check _ _ _ _ (by decide) be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_check⟩
 theorem be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_at : eval [1] be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_r1.1 = true ∧ eval [1] be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_exact : ∀ v, Valid be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_s v → (eval v be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_r1.1 = true ∧ eval v be_arrete_justice_2012_2013009035_art_25_2_b8a205_overlap_1_r2.1 = true ↔
+    eval v (.cmp 0 .eq 1) = true) := overlap_exact (by decide +kernel)
 
 /-- CA C-44.6, C-44.6#sec:130 (band table: overlap). row 1 = Board shall review the order; row 2 = order is cancelled.
     en row 1: «the statutory release date has already passed or is within nine months after the day on which the offender received the additional sentence»
-    en row 2: «the statutory release date is nine months or more after the day on which the offender received the additional sentence» -/
+    en row 2: «the statutory release date is nine months or more after the day on which the offender received the additional sentence»
+    The French version has the same two rows: at exactly nine months both apply. -/
 def ca_c_44_6_sec_130_9499c7_overlap_9_s : Schema := [⟨0, none⟩]
 def ca_c_44_6_sec_130_9499c7_overlap_9_r1 : Row := ((.cmp 0 .le 9), 1)
 def ca_c_44_6_sec_130_9499c7_overlap_9_r2 : Row := ((.cmp 0 .ge 9), 2)
@@ -215,6 +272,9 @@ theorem ca_c_44_6_sec_130_9499c7_overlap_9_check : check ca_c_44_6_sec_130_9499c
 theorem ca_c_44_6_sec_130_9499c7_overlap_9 : Overlap ca_c_44_6_sec_130_9499c7_overlap_9_s ca_c_44_6_sec_130_9499c7_overlap_9_r1 ca_c_44_6_sec_130_9499c7_overlap_9_r2 :=
   ⟨by decide, [9], overlap_of_check _ _ _ _ (by decide) ca_c_44_6_sec_130_9499c7_overlap_9_check⟩
 theorem ca_c_44_6_sec_130_9499c7_overlap_9_at : eval [9] ca_c_44_6_sec_130_9499c7_overlap_9_r1.1 = true ∧ eval [9] ca_c_44_6_sec_130_9499c7_overlap_9_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem ca_c_44_6_sec_130_9499c7_overlap_9_exact : ∀ v, Valid ca_c_44_6_sec_130_9499c7_overlap_9_s v → (eval v ca_c_44_6_sec_130_9499c7_overlap_9_r1.1 = true ∧ eval v ca_c_44_6_sec_130_9499c7_overlap_9_r2.1 = true ↔
+    eval v (.cmp 0 .eq 9) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/personnel-organisation/2007/2007002103, arrete/personnel-organisation/2007/2007002103#art:5bis (band table: overlap). row 1 = 70,49 euros per percent; row 2 = 93,91 euros per percent.
     fr row 1: «70,49 euros par pour cent d'incapacité permanente, lorsque celle-ci est fixée à 10 pour cent au moins jusqu'à 35 pour cent au plus»
@@ -226,6 +286,9 @@ theorem be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_che
 theorem be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35 : Overlap be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_s be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_r1 be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_r2 :=
   ⟨by decide, [35], overlap_of_check _ _ _ _ (by decide) be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_check⟩
 theorem be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_at : eval [35] be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_r1.1 = true ∧ eval [35] be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_exact : ∀ v, Valid be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_s v → (eval v be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_r1.1 = true ∧ eval v be_arrete_personnel_organisation_2007_2007002103_a_0b87ba_overlap_35_r2.1 = true ↔
+    eval v (.cmp 0 .eq 35) = true) := overlap_exact (by decide +kernel)
 
 /-- IE statutory-instruments/1979/217-land-commissioners-pension-scheme-1979, statutory-instruments/1979/217-land-commissioners-pension-scheme-1979#para:5 (band table: overlap). row 1 = pension increase computed with B = lesser of years of service or years to age 67; row 2 = pension increase computed with B = greater of (20 minus years of service) or alternative.
     en row 1: «if his length of service as a Land Commissioner was at least five years but does not exceed ten years»
@@ -237,6 +300,9 @@ theorem ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_che
 theorem ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10 : Overlap ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_s ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_r1 ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_r2 :=
   ⟨by decide, [10], overlap_of_check _ _ _ _ (by decide) ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_check⟩
 theorem ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_at : eval [10] ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_r1.1 = true ∧ eval [10] ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_exact : ∀ v, Valid ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_s v → (eval v ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_r1.1 = true ∧ eval v ie_statutory_instruments_1979_217_land_commissione_50eead_overlap_10_r2.1 = true ↔
+    eval v (.cmp 0 .eq 10) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/2000/2000012413, arrete/emploi-travail/2000/2000012413#art:7 (band table: overlap). row 1 = counted as six months of seniority; row 2 = counted as one year of seniority.
     fr row 1: «ont une durée de trois mois minimum à six mois maximum, sont considérés comme des contrats de travail de six mois»
@@ -248,6 +314,9 @@ theorem be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_check : 
 theorem be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6 : Overlap be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_s be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_r1 be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_r2 :=
   ⟨by decide, [6], overlap_of_check _ _ _ _ (by decide) be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_check⟩
 theorem be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_at : eval [6] be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_r1.1 = true ∧ eval [6] be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_exact : ∀ v, Valid be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_s v → (eval v be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_r1.1 = true ∧ eval v be_arrete_emploi_travail_2000_2000012413_art_7_d804bd_overlap_6_r2.1 = true ↔
+    eval v (.cmp 0 .eq 6) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2012/arrete-2012-01-17-269388, textes/arrete/2012/arrete-2012-01-17-269388#ann:ii (band table: overlap). row 1 = full listed tariff; row 2 = 20% reduction on tariff.
     fr row 1: «Les tarifs indiqués sont applicables à des équipes techniques de 20 personnes minimum et jusqu'à 50 personnes»
@@ -259,6 +328,9 @@ theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_che
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20 : Overlap fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_s fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_r1 fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_r2 :=
   ⟨by decide, [20], overlap_of_check _ _ _ _ (by decide) fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_check⟩
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_at : eval [20] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_r1.1 = true ∧ eval [20] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_exact : ∀ v, Valid fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_s v → (eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_r1.1 = true ∧ eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_20_r2.1 = true ↔
+    eval v (.cmp 0 .eq 20) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/interieur/2022/2022030950, arrete/interieur/2022/2022030950#art:13 (band table: overlap). row 1 = ordinary public event, allowed without prior local authorisation; row 2 = mass event, needs prior local authorisation and the cooperation agreement rules.
     fr row 1: «Les événements accessibles au public qui se déroulent à l'extérieur sont autorisés pour un maximum de 100 personnes»
@@ -270,6 +342,9 @@ theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_check : ch
 theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100 : Overlap be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_s be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_r1 be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_r2 :=
   ⟨by decide, [100], overlap_of_check _ _ _ _ (by decide) be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_check⟩
 theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_at : eval [100] be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_r1.1 = true ∧ eval [100] be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_exact : ∀ v, Valid be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_s v → (eval v be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_r1.1 = true ∧ eval v be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_100_r2.1 = true ↔
+    eval v (.cmp 0 .eq 100) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:20 (band table: overlap). row 1 = salary scale I/B/1; row 2 = salary scale I/D.
     fr row 1: «une ancienneté pécuniaire de deux ans au moins et de trois ans au plus»
@@ -281,6 +356,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_check
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3 : Overlap be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_s be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_r1 be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_r2 :=
   ⟨by decide, [3], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_at : eval [3] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_r1.1 = true ∧ eval [3] be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_b79121_overlap_3_r2.1 = true ↔
+    eval v (.cmp 0 .eq 3) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2012/2012204417, decret/communaute-germanophone/2012/2012204417#art:9 (band table: overlap). row 1 = salary scale of amended alinéa 4; row 2 = salary scale III/B/3.
     fr row 1: «de trois ans au moins et de quatre ans au plus»
@@ -292,6 +370,9 @@ theorem be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_check
 theorem be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4 : Overlap be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_s be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_r1 be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_r2 :=
   ⟨by decide, [4], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_check⟩
 theorem be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_at : eval [4] be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_r1.1 = true ∧ eval [4] be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_exact : ∀ v, Valid be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_s v → (eval v be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2012_2012204417_e9b8be_overlap_4_r2.1 = true ↔
+    eval v (.cmp 0 .eq 4) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/communaute-germanophone/2024/2025200432, arrete/communaute-germanophone/2024/2025200432#art:1 (band table: overlap). row 1 = flat 10.75 euros; row 2 = amount computed by effective hours under 1° and 2°.
     fr row 1: «pour un séjour de plus de cinq heures et jusqu'à un maximum de douze heures par jour : 10,75 euros»
@@ -303,6 +384,9 @@ theorem be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_chec
 theorem be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12 : Overlap be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_s be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_r1 be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_r2 :=
   ⟨by decide, [12], overlap_of_check _ _ _ _ (by decide) be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_check⟩
 theorem be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_at : eval [12] be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_r1.1 = true ∧ eval [12] be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_exact : ∀ v, Valid be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_s v → (eval v be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_r1.1 = true ∧ eval v be_arrete_communaute_germanophone_2024_2025200432_39c9a8_overlap_12_r2.1 = true ↔
+    eval v (.cmp 0 .eq 12) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/personnel-organisation/2006/2006002156, arrete/personnel-organisation/2006/2006002156#art:63 (band table: overlap). row 1 = scale BT2, may present competence measure 2; row 2 = scale BT2, may present competence measure 3.
     fr row 1: «une ancienneté de grade de huit ans au moins et de seize ans au plus sont rémunérés dans l'échelle de traitement BT2»
@@ -314,6 +398,9 @@ theorem be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_che
 theorem be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16 : Overlap be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_s be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_r1 be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_r2 :=
   ⟨by decide, [16], overlap_of_check _ _ _ _ (by decide) be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_check⟩
 theorem be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_at : eval [16] be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_r1.1 = true ∧ eval [16] be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_exact : ∀ v, Valid be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_s v → (eval v be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_r1.1 = true ∧ eval v be_arrete_personnel_organisation_2006_2006002156_a_5a115c_overlap_16_r2.1 = true ↔
+    eval v (.cmp 0 .eq 16) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/french-community/2023/2023048623, decret/french-community/2023/2023048623#art:60 (band table: overlap). row 1 = exempt from the contribution; row 2 = minimum contribution of 2% of turnover.
     fr row 1: «aux éditeurs de services dont le chiffre d'affaires ne dépasse pas 700.000 euros»
@@ -325,6 +412,9 @@ theorem be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_
 theorem be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000 : Overlap be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_s be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_r1 be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_r2 :=
   ⟨by decide, [700000], overlap_of_check _ _ _ _ (by decide) be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_check⟩
 theorem be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_at : eval [700000] be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_r1.1 = true ∧ eval [700000] be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_exact : ∀ v, Valid be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_s v → (eval v be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_r1.1 = true ∧ eval v be_decret_french_community_2023_2023048623_art_60_9e0fa8_overlap_700000_r2.1 = true ↔
+    eval v (.cmp 0 .eq 700000) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2019/arrete-2019-12-17-704268, textes/arrete/2019/arrete-2019-12-17-704268#art:1 (band table: overlap). row 1 = all types of donation allowed (except granulocytes); row 2 = only whole blood, each donation authorised by a physician.
     fr row 1: «Dès 18 ans et jusqu'à 65 ans révolus, tout type de don est possible»
@@ -336,6 +426,9 @@ theorem fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_che
 theorem fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65 : Overlap fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_s fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_r1 fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_r2 :=
   ⟨by decide, [65], overlap_of_check _ _ _ _ (by decide) fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_check⟩
 theorem fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_at : eval [65] fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_r1.1 = true ∧ eval [65] fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_exact : ∀ v, Valid fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_s v → (eval v fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_r1.1 = true ∧ eval v fr_textes_arrete_2019_arrete_2019_12_17_704268_art_40a142_overlap_65_r2.1 = true ↔
+    eval v (.cmp 0 .eq 65) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/decret/2003/decret-2003-1148, textes/decret/2003/decret-2003-1148#ann:i (band table: overlap). row 1 = lait concentré partiellement écrémé; row 2 = lait concentré écrémé.
     fr row 1: «au moins 1 % et moins de 7,5 % de matières grasses»
@@ -347,6 +440,9 @@ theorem fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_check : ch
 theorem fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1 : Overlap fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_s fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_r1 fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_r2 :=
   ⟨by decide, [1], overlap_of_check _ _ _ _ (by decide) fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_check⟩
 theorem fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_at : eval [1] fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_r1.1 = true ∧ eval [1] fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_exact : ∀ v, Valid fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_s v → (eval v fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_r1.1 = true ∧ eval v fr_textes_decret_2003_decret_2003_1148_ann_i_19f2b6_overlap_1_r2.1 = true ↔
+    eval v (.cmp 0 .eq 1) = true) := overlap_exact (by decide +kernel)
 
 /-- BE decret/communaute-germanophone/2010/2010202453, decret/communaute-germanophone/2010/2010202453#art:21 (band table: overlap). row 1 = paid on salary scale I/C/1; row 2 = paid on salary scale I/D.
     fr row 1: «comptent une ancienneté pécuniaire d'un an au moins et de deux ans au plus sont rémunérés selon l'échelle de traitement I/C/1»
@@ -358,6 +454,9 @@ theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_check
 theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2 : Overlap be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_s be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_r1 be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_r2 :=
   ⟨by decide, [2], overlap_of_check _ _ _ _ (by decide) be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_check⟩
 theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_at : eval [2] be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_r1.1 = true ∧ eval [2] be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_exact : ∀ v, Valid be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_s v → (eval v be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_r1.1 = true ∧ eval v be_decret_communaute_germanophone_2010_2010202453_ab59c0_overlap_2_r2.1 = true ↔
+    eval v (.cmp 0 .eq 2) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/communaute-flamande/2000/2000035677, arrete/communaute-flamande/2000/2000035677#art:48 (band table: overlap). row 1 = allowance of 44 F per hour; row 2 = allowance of 48 F per hour.
     fr row 1: «44 F l'heure (100 %), lorsque un fonctionnaire a effectué, pendant un mois, durant 6 heures au maximum»
@@ -369,6 +468,9 @@ theorem be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_check
 theorem be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6 : Overlap be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_s be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_r1 be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_r2 :=
   ⟨by decide, [6], overlap_of_check _ _ _ _ (by decide) be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_check⟩
 theorem be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_at : eval [6] be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_r1.1 = true ∧ eval [6] be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_exact : ∀ v, Valid be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_s v → (eval v be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_r1.1 = true ∧ eval v be_arrete_communaute_flamande_2000_2000035677_art_10bb1d_overlap_6_r2.1 = true ↔
+    eval v (.cmp 0 .eq 6) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/cocof/1996/1997031228, arrete/cocof/1996/1997031228#art:8 (band table: overlap). row 1 = category A operator; row 2 = category B operator.
     fr row 1: «une moyenne annuelle entre 9 600 heures minimum et 24 000 heures maximum prestées»
@@ -380,6 +482,9 @@ theorem be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_check : check
 theorem be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000 : Overlap be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_s be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_r1 be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_r2 :=
   ⟨by decide, [24000], overlap_of_check _ _ _ _ (by decide) be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_check⟩
 theorem be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_at : eval [24000] be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_r1.1 = true ∧ eval [24000] be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_exact : ∀ v, Valid be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_s v → (eval v be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_r1.1 = true ∧ eval v be_arrete_cocof_1996_1997031228_art_8_5d16e1_overlap_24000_r2.1 = true ↔
+    eval v (.cmp 0 .eq 24000) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/communaute-flamande/1995/1995036043, arrete/communaute-flamande/1995/1995036043#art:89 (band table: overlap). row 1 = 44 F per hour; row 2 = 48 F per hour.
     fr row 1: «durant 6 heures au maximum»
@@ -391,8 +496,12 @@ theorem be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_check
 theorem be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6 : Overlap be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_s be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_r1 be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_r2 :=
   ⟨by decide, [6], overlap_of_check _ _ _ _ (by decide) be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_check⟩
 theorem be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_at : eval [6] be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_r1.1 = true ∧ eval [6] be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_exact : ∀ v, Valid be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_s v → (eval v be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_r1.1 = true ∧ eval v be_arrete_communaute_flamande_1995_1995036043_art_8f6815_overlap_6_r2.1 = true ↔
+    eval v (.cmp 0 .eq 6) = true) := overlap_exact (by decide +kernel)
 
-/-- BE arrete/economie-pme-classes-moyennes-energie/2007/2007011234, arrete/economie-pme-classes-moyennes-energie/2007/2007011234#art:73 (band table: overlap). row 1 = suspension may be published on the Institute website; row 2 = audit firm may continue activities by paying the Institute.
+/-- BE arrete/economie-pme-classes-moyennes-energie/2007/2007011234, arrete/economie-pme-classes-moyennes-energie/2007/2007011234#art:73 (band table: overlap). WITHDRAWN as a defect of the law (23 December 2026): The two rules answer different questions (publication of a suspension; carrying on by paying). Both can apply at one month without conflict. The statement still holds of the bands as written.
+    row 1 = suspension may be published on the Institute website; row 2 = audit firm may continue activities by paying the Institute.
     fr row 1: «pour une suspension d'un mois au moins, de la publication de la suspension sur le site internet de l'Institut»
     fr row 2: «lorsqu'une suspension d'un mois maximum est infligée à un cabinet de révision, celui-ci peut poursuivre ses activités professionnelles» -/
 def be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_s : Schema := [⟨0, none⟩]
@@ -402,6 +511,9 @@ theorem be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_chec
 theorem be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1 : Overlap be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_s be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_r1 be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_r2 :=
   ⟨by decide, [1], overlap_of_check _ _ _ _ (by decide) be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_check⟩
 theorem be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_at : eval [1] be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_r1.1 = true ∧ eval [1] be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_exact : ∀ v, Valid be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_s v → (eval v be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_r1.1 = true ∧ eval v be_arrete_economie_pme_classes_moyennes_energie_20_022238_overlap_1_r2.1 = true ↔
+    eval v (.cmp 0 .eq 1) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/economie-pme-classes-moyennes-energie-sante-publ/2004/2004011145, arrete/economie-pme-classes-moyennes-energie-sante-publ/2004/2004011145#art:1 (band table: overlap). row 1 = lait concentré partiellement écrémé; row 2 = lait concentré écrémé.
     fr row 1: «au moins 1 % et moins de 7,5 % de matières grasses»
@@ -413,6 +525,9 @@ theorem be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_chec
 theorem be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1 : Overlap be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_s be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_r1 be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_r2 :=
   ⟨by decide, [1], overlap_of_check _ _ _ _ (by decide) be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_check⟩
 theorem be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_at : eval [1] be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_r1.1 = true ∧ eval [1] be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_exact : ∀ v, Valid be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_s v → (eval v be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_r1.1 = true ∧ eval v be_arrete_economie_pme_classes_moyennes_energie_sa_a38ff0_overlap_1_r2.1 = true ↔
+    eval v (.cmp 0 .eq 1) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/brussels-capital/2009/2009031628, arrete/brussels-capital/2009/2009031628#ann:v (band table: overlap). row 1 = indoor maximum 13 animals/m2; outdoor minimum 1 m2/animal; row 2 = indoor maximum 10 animals/m2.
     fr row 1: «6 à 12 semaines»
@@ -424,6 +539,9 @@ theorem be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_check
 theorem be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12 : Overlap be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_s be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_r1 be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_r2 :=
   ⟨by decide, [12], overlap_of_check _ _ _ _ (by decide) be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_check⟩
 theorem be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_at : eval [12] be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_r1.1 = true ∧ eval [12] be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_exact : ∀ v, Valid be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_s v → (eval v be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_r1.1 = true ∧ eval v be_arrete_brussels_capital_2009_2009031628_ann_v_2e955f_overlap_12_r2.1 = true ↔
+    eval v (.cmp 0 .eq 12) = true) := overlap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2004/2004202206, arrete/emploi-travail-concertation-sociale/2004/2004202206#art:12~2 (band table: overlap). row 1 = latent rights are vested in the member; row 2 = the procedure repeats and reserves are paid into the financing fund.
     fr row 1: «délai d'affiliation total d'au moins 12 mois»
@@ -435,8 +553,12 @@ theorem be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_che
 theorem be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12 : Overlap be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_s be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_r1 be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_r2 :=
   ⟨by decide, [12], overlap_of_check _ _ _ _ (by decide) be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_check⟩
 theorem be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_at : eval [12] be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_r1.1 = true ∧ eval [12] be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_r1.1 = true ∧ eval v be_arrete_emploi_travail_concertation_sociale_2004_5f9cea_overlap_12_r2.1 = true ↔
+    eval v (.cmp 0 .eq 12) = true) := overlap_exact (by decide +kernel)
 
-/-- BE arrete/french-community/2023/2023043757, arrete/french-community/2023/2023043757#art:1 (band table: overlap). row 1 = lesson for beginner pupils; row 2 = lesson for advanced pupils.
+/-- BE arrete/french-community/2023/2023043757, arrete/french-community/2023/2023043757#art:1 (band table: overlap). WITHDRAWN as a defect of the law (23 December 2026): Two parts of one examination, both taken by every candidate; a class with exactly two years of lessons suits either part. The statement still holds of the bands as written.
+    row 1 = lesson for beginner pupils; row 2 = lesson for advanced pupils.
     fr row 1: «dispensée à des élèves ayant suivi au maximum deux années de cours»
     fr row 2: «dispensée à des élèves ayant suivi au minimum deux années de cours» -/
 def be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_s : Schema := [⟨0, none⟩]
@@ -446,6 +568,9 @@ theorem be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_check 
 theorem be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2 : Overlap be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_s be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_r1 be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_r2 :=
   ⟨by decide, [2], overlap_of_check _ _ _ _ (by decide) be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_check⟩
 theorem be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_at : eval [2] be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_r1.1 = true ∧ eval [2] be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_exact : ∀ v, Valid be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_s v → (eval v be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_r1.1 = true ∧ eval v be_arrete_french_community_2023_2023043757_art_1_95a066_overlap_2_r2.1 = true ↔
+    eval v (.cmp 0 .eq 2) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/decret/1991/decret-91-155, textes/decret/1991/decret-91-155#art:42 (band table: overlap). row 1 = one month notice; row 2 = two months notice.
     fr row 1: «Un mois pour ceux qui ont au moins six mois et au plus deux ans de services»
@@ -457,7 +582,13 @@ theorem fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_check : chec
 theorem fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2 : Overlap fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_s fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_r1 fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_r2 :=
   ⟨by decide, [2], overlap_of_check _ _ _ _ (by decide) fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_check⟩
 theorem fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_at : eval [2] fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_r1.1 = true ∧ eval [2] fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_exact : ∀ v, Valid fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_s v → (eval v fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_r1.1 = true ∧ eval v fr_textes_decret_1991_decret_91_155_art_42_7bfd50_overlap_2_r2.1 = true ↔
+    eval v (.cmp 0 .eq 2) = true) := overlap_exact (by decide +kernel)
 
+/-! The next case is WITHDRAWN 23 Dec 2026 as a defect of the law. Article 198 is graduated: § 3 (three months or more) repeats the
+reductions of § 2 (two months or more) for the first two months and adds a third, so the paragraphs agree wherever both apply.
+The exact form shows the difference: every other overlap in this file is a single value, this one is every value from 3. -/
 /-- BE loi/chancellerie-premier-ministre/2022/2022043127, loi/chancellerie-premier-ministre/2022/2022043127#art:198 (band table: overlap). row 1 = reduction of 25% then 50% for the first two months of professional activity; row 2 = reduction of 25%, 50% then 75% for the first three months of professional activity.
     fr row 1: «pendant au moins deux mois civils, la prestation financière, visée à l'article 196, § 1er, est réduite»
     fr row 2: «pendant au moins trois mois civils, la prestation financière, visée à l'article 196, § 1er, est réduite» -/
@@ -468,6 +599,9 @@ theorem be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_chec
 theorem be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3 : Overlap be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_s be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_r1 be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_r2 :=
   ⟨by decide, [3], overlap_of_check _ _ _ _ (by decide) be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_check⟩
 theorem be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_at : eval [3] be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_r1.1 = true ∧ eval [3] be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_exact : ∀ v, Valid be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_s v → (eval v be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_r1.1 = true ∧ eval v be_loi_chancellerie_premier_ministre_2022_20220431_89417c_overlap_3_r2.1 = true ↔
+    eval v (.cmp 0 .ge 3) = true) := overlap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2012/arrete-2012-01-17-269388, textes/arrete/2012/arrete-2012-01-17-269388#ann:ii (band table: overlap). row 1 = base tariff applies; row 2 = 25% surcharge on the tariff.
     fr row 1: «Les tarifs indiqués sont applicables à des équipes techniques de 20 personnes minimum et jusqu'à 50 personnes.»
@@ -479,8 +613,12 @@ theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_che
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50 : Overlap fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_s fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_r1 fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_r2 :=
   ⟨by decide, [50], overlap_of_check _ _ _ _ (by decide) fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_check⟩
 theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_at : eval [50] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_r1.1 = true ∧ eval [50] fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_exact : ∀ v, Valid fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_s v → (eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_r1.1 = true ∧ eval v fr_textes_arrete_2012_arrete_2012_01_17_269388_ann_462043_overlap_50_r2.1 = true ↔
+    eval v (.cmp 0 .eq 50) = true) := overlap_exact (by decide +kernel)
 
-/-- BE arrete/emploi-travail/2002/2002013317, arrete/emploi-travail/2002/2002013317#art:1~2 (band table: overlap). row 1 = convention applies; row 2 = employer counted as occupying 5 or more workers (opposite category to the one in scope).
+/-- BE arrete/emploi-travail/2002/2002013317, arrete/emploi-travail/2002/2002013317#art:1~2 (band table: overlap). WITHDRAWN as a defect of the law (23 December 2026): The second quote only says how workers are counted; it applies no opposite rule to an employer of five. The statement still holds of the bands as written.
+    row 1 = convention applies; row 2 = employer counted as occupying 5 or more workers (opposite category to the one in scope).
     fr row 1: «qui occupent 5 travailleurs au plus»
     fr row 2: «Pour définir si un employeur occupe "5 travailleurs ou plus"» -/
 def be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_s : Schema := [⟨0, none⟩]
@@ -490,6 +628,9 @@ theorem be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_check 
 theorem be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5 : Overlap be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_s be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_r1 be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_r2 :=
   ⟨by decide, [5], overlap_of_check _ _ _ _ (by decide) be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_check⟩
 theorem be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_at : eval [5] be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_r1.1 = true ∧ eval [5] be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_r2.1 = true := by decide
+/-- Exactly where both rows apply. -/
+theorem be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_exact : ∀ v, Valid be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_s v → (eval v be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_r1.1 = true ∧ eval v be_arrete_emploi_travail_2002_2002013317_art_1_2_2a7f75_overlap_5_r2.1 = true ↔
+    eval v (.cmp 0 .eq 5) = true) := overlap_exact (by decide +kernel)
 
 /-- FR codes/code-de-l-action-sociale-et-des-familles, codes/code-de-l-action-sociale-et-des-familles#art:d311 (band table: gap). rows: 1 = contrat de séjour concluded; 2 = document individuel de prise en charge established.
     fr row 1: «d'une durée prévisionnelle supérieure à deux mois»
@@ -500,6 +641,9 @@ def fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_rows : List R
 theorem fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_check : check fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_s fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_dom (.and fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_dom (anyRow fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_rows)) = some [2] := by decide
 theorem fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2 : Gap fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_s fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_dom fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_rows :=
   gap_of_check _ _ _ _ fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_exact : ∀ v, Valid fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_s v → (eval v fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_dom = true ∧ (∀ r ∈ fr_codes_code_de_l_action_sociale_et_des_familles_86e296_gap_2_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 2) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2026/arrete-2026-04-09-927231, textes/arrete/2026/arrete-2026-04-09-927231#ann (band table: gap). rows: 1 = must file the national service document; 2 = not required to file the document.
     fr row 1: «l'inscription des personnes de moins de 25 ans»
@@ -510,6 +654,9 @@ def fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_rows : List
 theorem fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_check : check fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_s fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_dom (.and fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_dom (anyRow fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_rows)) = some [25] := by decide
 theorem fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25 : Gap fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_s fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_dom fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_exact : ∀ v, Valid fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_s v → (eval v fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_dom = true ∧ (∀ r ∈ fr_textes_arrete_2026_arrete_2026_04_09_927231_ann_ca5def_gap_25_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 25) = true) := gap_exact (by decide +kernel)
 
 /-- BE ordonnance/brussels-capital/2025/2025002543, ordonnance/brussels-capital/2025/2025002543#art:39 (band table: gap). rows: 1 = deputy exercises the function under the accountant's responsibility; 2 = deputy temporarily assumes the function of regional accountant.
     fr row 1: «En cas d'absence de moins de 60 jours calendrier du comptable régional, sa fonction est exercée, sous sa responsabilité, par son unique suppléant»
@@ -520,6 +667,9 @@ def be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_rows : List
 theorem be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_check : check be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_s be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_dom (.and be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_dom (anyRow be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_rows)) = some [60] := by decide
 theorem be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60 : Gap be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_s be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_dom be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_rows :=
   gap_of_check _ _ _ _ be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_exact : ∀ v, Valid be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_s v → (eval v be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_dom = true ∧ (∀ r ∈ be_ordonnance_brussels_capital_2025_2025002543_art_f6a054_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/brussels-capital/1996/1996931250, arrete/brussels-capital/1996/1996931250#art:2 (band table: gap). rows: 1 = invoices due at most one year after the provisional decision; 2 = invoices due at most three months after publication.
     fr row 1: «notifiée moins de neuf mois avant la publication du présent arrêté»
@@ -530,6 +680,9 @@ def be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_rows : List Ro
 theorem be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_check : check be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_s be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_dom (.and be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_dom (anyRow be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_rows)) = some [9] := by decide
 theorem be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9 : Gap be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_s be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_dom be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_rows :=
   gap_of_check _ _ _ _ be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_exact : ∀ v, Valid be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_s v → (eval v be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_dom = true ∧ (∀ r ∈ be_arrete_brussels_capital_1996_1996931250_art_2_97fa6a_gap_9_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 9) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 10 years and under 15 years employment»
@@ -540,6 +693,9 @@ def ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_rows : List
 theorem ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_check : check ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_s ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_dom (.and ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_dom (anyRow ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_rows)) = some [15] := by decide
 theorem ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15 : Gap ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_s ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_dom ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_exact : ∀ v, Valid ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_s v → (eval v ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_15_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 15) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2021/arrete-2021-04-20-470094, textes/arrete/2021/arrete-2021-04-20-470094#legiarti:43470100 (band table: gap). rows: 1 = eligible; 2 = excluded.
     fr row 1: «Logements livrés depuis plus de 15 ans au 1er janvier 2021»
@@ -550,6 +706,9 @@ def fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_rows : List
 theorem fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_check : check fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_s fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_dom (.and fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_dom (anyRow fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_rows)) = some [15] := by decide
 theorem fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15 : Gap fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_s fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_dom fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_exact : ∀ v, Valid fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_s v → (eval v fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_dom = true ∧ (∀ r ∈ fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_15_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 15) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/loi/1989/loi-89-462, textes/loi/1989/loi-89-462#art:15 (band table: gap). rows: 1 = landlord may give notice to sell at end of current lease; 2 = notice to sell only at end of first tacit renewal or renewal.
     fr row 1: «lorsque le terme du contrat de location en cours intervient plus de trois ans après la date d'acquisition»
@@ -560,6 +719,9 @@ def fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_rows : List Row := [((.cmp
 theorem fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_check : check fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_s fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_dom (.and fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_dom (anyRow fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_rows)) = some [3] := by decide
 theorem fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3 : Gap fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_s fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_dom fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_rows :=
   gap_of_check _ _ _ _ fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_exact : ∀ v, Valid fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_s v → (eval v fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_dom = true ∧ (∀ r ∈ fr_textes_loi_1989_loi_89_462_art_15_c8739f_gap_3_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 3) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/wallonia-service/2009/2009204967, arrete/wallonia-service/2009/2009204967#art:4 (band table: gap). rows: 1 = OPEN subscription tariff; 2 = ALTO subscription tariff.
     fr row 1: «les personnes âgées de 25 à moins de 60 ans ("OPEN")»
@@ -570,6 +732,9 @@ def be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_rows : List R
 theorem be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_check : check be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_s be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_dom (.and be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_dom (anyRow be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_rows)) = some [60] := by decide
 theorem be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60 : Gap be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_s be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_dom be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_rows :=
   gap_of_check _ _ _ _ be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_exact : ∀ v, Valid be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_s v → (eval v be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_dom = true ∧ (∀ r ∈ be_arrete_wallonia_service_2009_2009204967_art_4_dc4d21_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/wallonia-service/2015/2015203428, arrete/wallonia-service/2015/2015203428#art:14 (band table: gap). rows: 1 = at least one price offer required; 2 = at least three price offers required.
     fr row 1: «le montant de la demande est inférieur à 8.500 euros hors T.V.A»
@@ -580,8 +745,12 @@ def be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_rows : Lis
 theorem be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_check : check be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_s be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_dom (.and be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_dom (anyRow be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_rows)) = some [8500] := by decide
 theorem be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500 : Gap be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_s be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_dom be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_rows :=
   gap_of_check _ _ _ _ be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_exact : ∀ v, Valid be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_s v → (eval v be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_dom = true ∧ (∀ r ∈ be_arrete_wallonia_service_2015_2015203428_art_14_6a8313_gap_8500_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 8500) = true) := gap_exact (by decide +kernel)
 
-/-- BE arrete/brussels-capital/2019/2019012559, arrete/brussels-capital/2019/2019012559#art:15 (band table: gap). rows: 1 = étude de bruit obligatoire; 2 = dérogation possible à l'étude (installations existantes sans plaintes).
+/-- BE arrete/brussels-capital/2019/2019012559, arrete/brussels-capital/2019/2019012559#art:15 (band table: gap). WITHDRAWN as a defect of the law (23 December 2026): Not two bands: the study is due for every hall adjoining homes and for halls above 3,000, and the waiver is an exception. At exactly 3,000 the text gives an answer. The statement still holds of the bands as written.
+    rows: 1 = étude de bruit obligatoire; 2 = dérogation possible à l'étude (installations existantes sans plaintes).
     fr row 1: «les salles d'une capacité d'accueil de plus de 3.000 personnes»
     fr row 2: «les salles de moins de 3.000 personnes d'installations existantes» -/
 def be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_s : Schema := [⟨0, none⟩]
@@ -590,6 +759,9 @@ def be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_rows : Lis
 theorem be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_check : check be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_s be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_dom (.and be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_dom (anyRow be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_rows)) = some [3000] := by decide
 theorem be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000 : Gap be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_s be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_dom be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_rows :=
   gap_of_check _ _ _ _ be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_exact : ∀ v, Valid be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_s v → (eval v be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_dom = true ∧ (∀ r ∈ be_arrete_brussels_capital_2019_2019012559_art_15_41e39f_gap_3000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 3000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/autorite-flamande/2008/2008036004, arrete/autorite-flamande/2008/2008036004#art:7 (band table: gap). rows: 1 = minimum 60 activities per year, 12.5% own revenue; 2 = minimum 120 activities per year.
     fr row 1: «perçoivent un budget de financement supérieur à 250.000 euros et inférieur à 1.000.000 euros par an»
@@ -600,6 +772,9 @@ def be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_rows : 
 theorem be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_check : check be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_s be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_dom (.and be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_dom (anyRow be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_rows)) = some [1000000] := by decide
 theorem be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000 : Gap be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_s be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_dom be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_rows :=
   gap_of_check _ _ _ _ be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_exact : ∀ v, Valid be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_s v → (eval v be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_dom = true ∧ (∀ r ∈ be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_1000000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 1000000) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment»
@@ -610,6 +785,9 @@ def ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_rows : List
 theorem ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_check : check ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_s ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_dom (.and ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_dom (anyRow ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10 : Gap ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_s ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_dom ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_s v → (eval v ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2005/arrete-2005-12-28-260041, textes/arrete/2005/arrete-2005-12-28-260041#art:12 (band table: gap). rows: 1 = fee based on time spent; 2 = only administrative fees due.
     fr row 1: «dont le CdN est échu depuis plus de six mois, la redevance est établie sur la base du temps passé»
@@ -620,6 +798,9 @@ def fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_rows : List 
 theorem fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_check : check fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_s fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_dom (.and fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_dom (anyRow fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_rows)) = some [6] := by decide
 theorem fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6 : Gap fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_s fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_dom fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_exact : ∀ v, Valid fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_s v → (eval v fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_dom = true ∧ (∀ r ∈ fr_textes_arrete_2005_arrete_2005_12_28_260041_art_628872_gap_6_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 6) = true) := gap_exact (by decide +kernel)
 
 /-- IE acts/2022/5-consumer-protection-regulation-of-retail-credit-and-credit-servicing-firms-act, acts/2022/5-consumer-protection-regulation-of-retail-credit-and-credit-servicing-firms-act#sec:2 (band table: gap). rows: 1 = consumer-hire agreement; 2 = excluded from 'credit'.
     en row 1: «an agreement of more than three months duration for the bailment of goods»
@@ -630,6 +811,9 @@ def ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_rows : List 
 theorem ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_check : check ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_s ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_dom (.and ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_dom (anyRow ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_rows)) = some [3] := by decide
 theorem ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3 : Gap ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_s ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_dom ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_rows :=
   gap_of_check _ _ _ _ ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_exact : ∀ v, Valid ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_s v → (eval v ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_dom = true ∧ (∀ r ∈ ie_acts_2022_5_consumer_protection_regulation_of_r_80e510_gap_3_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 3) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/2001/2001012438, arrete/emploi-travail/2001/2001012438#art:3 (band table: gap). rows: 1 = wage scale 1 (38-hour regime); 2 = wage scale 2 (37h30 regime).
     fr row 1: «Entreprises "moins de 50 travailleurs"»
@@ -640,8 +824,12 @@ def be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_rows : List Row
 theorem be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_check : check be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_s be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_dom (.and be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_dom (anyRow be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50 : Gap be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_s be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_dom be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_s v → (eval v be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_2001_2001012438_art_3_4d8bd2_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
-/-- FR textes/arrete/2003/arrete-2003-03-12-634695, textes/arrete/2003/arrete-2003-03-12-634695#art:2 (band table: gap). rows: 1 = classified as verre oxydé au sulfate; 2 = classified as verre réduit.
+/-- FR textes/arrete/2003/arrete-2003-03-12-634695, textes/arrete/2003/arrete-2003-03-12-634695#art:2 (band table: gap). The first class also takes glass with more than 0.45 % sulphate, so the gap at 50 % is for glass at or below that.
+    rows: 1 = classified as verre oxydé au sulfate; 2 = classified as verre réduit.
     fr row 1: «verres dont le rapport Fe2+/Fe total est inférieur à 50 %»
     fr row 2: «verres dont le rapport Fe2+/Fe total est supérieur à 50 %» -/
 def fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_s : Schema := [⟨0, none⟩]
@@ -650,6 +838,9 @@ def fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_rows : List
 theorem fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_check : check fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_s fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_dom (.and fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_dom (anyRow fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_rows)) = some [50] := by decide
 theorem fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50 : Gap fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_s fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_dom fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_exact : ∀ v, Valid fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_s v → (eval v fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_dom = true ∧ (∀ r ∈ fr_textes_arrete_2003_arrete_2003_03_12_634695_art_e4bd04_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2003/2003012262, arrete/emploi-travail-concertation-sociale/2003/2003012262#art:5 (band table: gap). rows: 1 = lower wage increase schedule (0,0744 EUR from 1 Jan 2002); 2 = higher wage increase schedule (0,0992 EUR from 1 Jan 2002).
     fr row 1: «Dans les entreprises qui occupent moins de 50 travailleurs»
@@ -660,6 +851,9 @@ def be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_rows : List
 theorem be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_check : check be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_s be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_dom (.and be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50 : Gap be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_s be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_dom be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2003_aee55b_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/chancellerie-premier-ministre/2018/2018205026, arrete/chancellerie-premier-ministre/2018/2018205026#art:1 (band table: gap). rows: 1 = prior approval of the contract subject by the Prime Minister; 2 = prior approval of the contract subject by the head of internal audit.
     fr row 1: «pour les marchés dont la dépense dépasse le montant de 30.000 euros, le Premier Ministre ait approuvé l'objet du marché au préalable»
@@ -670,6 +864,9 @@ def be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_rows : L
 theorem be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_check : check be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_s be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_dom (.and be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_dom (anyRow be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_rows)) = some [30000] := by decide
 theorem be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000 : Gap be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_s be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_dom be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_rows :=
   gap_of_check _ _ _ _ be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_exact : ∀ v, Valid be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_s v → (eval v be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_dom = true ∧ (∀ r ∈ be_arrete_chancellerie_premier_ministre_2018_20182_31d8e0_gap_30000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 30000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/communications/1994/1994014291, arrete/communications/1994/1994014291#art:33~13 (band table: gap). rows: 1 = difference up to 740 may be invoiced; 2 = actual services charged at standard tariffs.
     fr row 1: «est inférieur à 740 euros pour une demi-journée»
@@ -680,6 +877,9 @@ def be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_rows : Lis
 theorem be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_check : check be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_s be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_dom (.and be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_dom (anyRow be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_rows)) = some [740] := by decide
 theorem be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740 : Gap be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_s be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_dom be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_rows :=
   gap_of_check _ _ _ _ be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_exact : ∀ v, Valid be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_s v → (eval v be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_dom = true ∧ (∀ r ∈ be_arrete_communications_1994_1994014291_art_33_13_2f134c_gap_740_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 740) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/decret/2017/decret-2017-1820, textes/decret/2017/decret-2017-1820#ann:iv (band table: gap). rows: 1 = CSP (contrat de sécurisation professionnelle) wording; 2 = congé de reclassement wording.
     fr row 1: «Si l'entreprise comprend moins de 1 000 salariés»
@@ -690,6 +890,9 @@ def fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_rows : List Ro
 theorem fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_check : check fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_s fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_dom (.and fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_dom (anyRow fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_rows)) = some [1000] := by decide
 theorem fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000 : Gap fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_s fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_dom fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_rows :=
   gap_of_check _ _ _ _ fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_exact : ∀ v, Valid fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_s v → (eval v fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_dom = true ∧ (∀ r ∈ fr_textes_decret_2017_decret_2017_1820_ann_iv_dda0a6_gap_1000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 1000) = true) := gap_exact (by decide +kernel)
 
 /-- BE decret/autorite-flamande/2022/2022040486, decret/autorite-flamande/2022/2022040486#art:18 (band table: gap). rows: 1 = infrastructure kept open at least 15 years; 2 = infrastructure kept open at least 5 years.
     fr row 1: «les travaux dont la subvention s'élève à plus de 50 000 euros»
@@ -700,6 +903,9 @@ def be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_rows : L
 theorem be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_check : check be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_s be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_dom (.and be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_dom (anyRow be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_rows)) = some [50000] := by decide
 theorem be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000 : Gap be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_s be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_dom be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_rows :=
   gap_of_check _ _ _ _ be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_exact : ∀ v, Valid be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_s v → (eval v be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_dom = true ∧ (∀ r ∈ be_decret_autorite_flamande_2022_2022040486_art_18_5cade7_gap_50000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/communaute-flamande/2004/2004036419, arrete/communaute-flamande/2004/2004036419#art:1 (band table: gap). rows: 1 = PME (SME); 2 = grande entreprise (large enterprise).
     fr row 1: «une entreprise de moins de 250 travailleurs»
@@ -710,6 +916,9 @@ def be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_rows : List
 theorem be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_check : check be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_s be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_dom (.and be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_dom (anyRow be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_rows)) = some [250] := by decide
 theorem be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250 : Gap be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_s be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_dom be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_rows :=
   gap_of_check _ _ _ _ be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_exact : ∀ v, Valid be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_s v → (eval v be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_dom = true ∧ (∀ r ∈ be_arrete_communaute_flamande_2004_2004036419_art_0ea50b_gap_250_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 250) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2003/2003012262, arrete/emploi-travail-concertation-sociale/2003/2003012262#art:3 (band table: gap). rows: 1 = wage scale 1, 38-hour week; 2 = wage scale 2, 37h30 week.
     fr row 1: «Entreprises "moins de 50 travailleurs"»
@@ -720,6 +929,9 @@ def be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_rows : List
 theorem be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_check : check be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_s be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_dom (.and be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50 : Gap be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_s be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_dom be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2003_2f39e0_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE decret/wallonia-service/2013/2013204569, decret/wallonia-service/2013/2013204569#art:26 (band table: gap). rows: 1 = mandatory prior legality opinion; 2 = legality opinion on own initiative.
     fr row 1: «ayant une incidence financière ou budgétaire supérieure à 22.000 euros»
@@ -730,6 +942,9 @@ def be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_rows : Li
 theorem be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_check : check be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_s be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_dom (.and be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_dom (anyRow be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_rows)) = some [22000] := by decide
 theorem be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000 : Gap be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_s be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_dom be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_rows :=
   gap_of_check _ _ _ _ be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_exact : ∀ v, Valid be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_s v → (eval v be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_dom = true ∧ (∀ r ∈ be_decret_wallonia_service_2013_2013204569_art_26_f75253_gap_22000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 22000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/1998/1998012624, arrete/emploi-travail/1998/1998012624#art:3 (band table: gap). rows: 1 = flexible hours introduced by amending the work rules; 2 = separate provisions for larger enterprises.
     fr row 1: «moins de 50 travailleurs»
@@ -740,6 +955,9 @@ def be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_rows : List Row
 theorem be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_check : check be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_s be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_dom (.and be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_dom (anyRow be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50 : Gap be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_s be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_dom be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_s v → (eval v be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_1998_1998012624_art_3_540223_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/wallonia-service/2010/2010027253, arrete/wallonia-service/2010/2010027253#art:4 (band table: gap). rows: 1 = OPEN subscription at the standard price; 2 = ALTO subscription at the reduced price.
     fr row 1: «Abonnements pour les personnes âgées de 25 à moins de 60 ans (« OPEN »)»
@@ -750,6 +968,9 @@ def be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_rows : List R
 theorem be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_check : check be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_s be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_dom (.and be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_dom (anyRow be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_rows)) = some [60] := by decide
 theorem be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60 : Gap be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_s be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_dom be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_rows :=
   gap_of_check _ _ _ _ be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_exact : ∀ v, Valid be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_s v → (eval v be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_dom = true ∧ (∀ r ∈ be_arrete_wallonia_service_2010_2010027253_art_4_1d7289_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/sante-publique-securite-chaine-alimentaire-envir/2003/2003022256, arrete/sante-publique-securite-chaine-alimentaire-envir/2003/2003022256#art:3 (band table: gap). rows: 1 = internal standards must be added before extraction; 2 = internal standards may be added before extraction or after fat extraction.
     fr row 1: «denrées alimentaires d'origine animale contenant moins de 10 % de graisses, il est obligatoire d'ajouter les étalons internes avant la phase d'extraction»
@@ -760,6 +981,9 @@ def be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_rows : List
 theorem be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_check : check be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_s be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_dom (.and be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_dom (anyRow be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_rows)) = some [10] := by decide
 theorem be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10 : Gap be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_s be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_dom be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_rows :=
   gap_of_check _ _ _ _ be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_exact : ∀ v, Valid be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_s v → (eval v be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_dom = true ∧ (∀ r ∈ be_arrete_sante_publique_securite_chaine_alimentai_351485_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment»
@@ -770,6 +994,9 @@ def ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_rows : List
 theorem ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_check : check ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_s ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_dom (.and ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_dom (anyRow ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10 : Gap ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_s ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_dom ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_s v → (eval v ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1978_266_employment_regul_be0da2_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- FR codes/code-general-des-collectivites-territoriales, codes/code-general-des-collectivites-territoriales#art:r2123-11-5 (band table: gap). rows: 1 = paid monthly; 2 = paid in four instalments per twelve months.
     fr row 1: «dès lors que son montant mensuel est supérieur à 100 euros»
@@ -780,6 +1007,9 @@ def fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_rows : Lis
 theorem fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_check : check fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_s fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_dom (.and fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_dom (anyRow fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_rows)) = some [100] := by decide
 theorem fr_codes_code_general_des_collectivites_territoria_414d27_gap_100 : Gap fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_s fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_dom fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_rows :=
   gap_of_check _ _ _ _ fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_exact : ∀ v, Valid fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_s v → (eval v fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_dom = true ∧ (∀ r ∈ fr_codes_code_general_des_collectivites_territoria_414d27_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2004/2004200812, arrete/emploi-travail-concertation-sociale/2004/2004200812#art:19 (band table: gap). rows: 1 = indemnity of one year's gross pay; 2 = indemnity of 2-4 years' gross pay.
     fr row 1: «Dans les établissements occupant moins de 50 travailleurs»
@@ -790,6 +1020,9 @@ def be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_rows : List
 theorem be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_check : check be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_s be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_dom (.and be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50 : Gap be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_s be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_dom be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2004_8bb187_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- FR codes/code-general-des-collectivites-territoriales, codes/code-general-des-collectivites-territoriales#art:r3123-8-5 (band table: gap). rows: 1 = paid every month; 2 = paid in four instalments.
     fr row 1: «dès lors que son montant mensuel est supérieur à 100 euros»
@@ -800,8 +1033,12 @@ def fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_rows : Lis
 theorem fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_check : check fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_s fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_dom (.and fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_dom (anyRow fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_rows)) = some [100] := by decide
 theorem fr_codes_code_general_des_collectivites_territoria_b80040_gap_100 : Gap fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_s fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_dom fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_rows :=
   gap_of_check _ _ _ _ fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_exact : ∀ v, Valid fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_s v → (eval v fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_dom = true ∧ (∀ r ∈ fr_codes_code_general_des_collectivites_territoria_b80040_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
-/-- BE arrete/brussels-capital/2021/2021032687, arrete/brussels-capital/2021/2021032687#pre (band table: gap). rows: 1 = authorisation by the municipal authorities; 2 = prior authorisation required by the federal authority.
+/-- BE arrete/brussels-capital/2021/2021032687, arrete/brussels-capital/2021/2021032687#pre (band table: gap). WITHDRAWN as a defect of the law (23 December 2026): The quotes are recitals that describe other rules; they are not bands of a rule of this order. The statement still holds of the bands as written.
+    rows: 1 = authorisation by the municipal authorities; 2 = prior authorisation required by the federal authority.
     fr row 1: «l'autorisation des autorités communales pour les évènements de moins de 200 personnes en intérieur»
     fr row 2: «l'obligation de solliciter une autorisation préalable pour les évènements de plus de 200 personnes en intérieur» -/
 def be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_s : Schema := [⟨0, none⟩]
@@ -810,6 +1047,9 @@ def be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_rows : List Ro
 theorem be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_check : check be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_s be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_dom (.and be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_dom (anyRow be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_rows)) = some [200] := by decide
 theorem be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200 : Gap be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_s be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_dom be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_rows :=
   gap_of_check _ _ _ _ be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_exact : ∀ v, Valid be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_s v → (eval v be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_dom = true ∧ (∀ r ∈ be_arrete_brussels_capital_2021_2021032687_pre_e93d41_gap_200_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 200) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2009/arrete-2009-12-18-521589, textes/arrete/2009/arrete-2009-12-18-521589#ann:2 (band table: gap). rows: 1 = Désastreux; 2 = Catastrophique.
     fr row 1: «Plus de 10 personnes exposées»
@@ -820,9 +1060,13 @@ def fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_rows : List
 theorem fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_check : check fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_s fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_dom (.and fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_dom (anyRow fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_rows)) = some [10] := by decide
 theorem fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10 : Gap fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_s fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_dom fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_exact : ∀ v, Valid fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_s v → (eval v fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_dom = true ∧ (∀ r ∈ fr_textes_arrete_2009_arrete_2009_12_18_521589_ann_56428e_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- BE loi/finances/2004/2004003234, loi/finances/2004/2004003234#art:2 (band table: gap). rows: 1 = max 70% of equities; 2 = max 30% of equities.
-    
+    fr row 1: «dont la capitalisation boursière est supérieure à 1.000.000.000 EUR»
+    fr row 2: «dont la capitalisation boursière est inférieure à 1.000.000.000 EUR»
     -/
 def be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_s : Schema := [⟨0, none⟩]
 def be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_dom : Cond := (.cmp 0 .ge 0)
@@ -830,6 +1074,9 @@ def be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_rows : List Row 
 theorem be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_check : check be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_s be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_dom (.and be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_dom (anyRow be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_rows)) = some [1000000000] := by decide
 theorem be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000 : Gap be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_s be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_dom be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_rows :=
   gap_of_check _ _ _ _ be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_exact : ∀ v, Valid be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_s v → (eval v be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_dom = true ∧ (∀ r ∈ be_loi_finances_2004_2004003234_art_2_4353ac_gap_1000000000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 1000000000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/politique-scientifique/2015/2015021095, arrete/politique-scientifique/2015/2015021095#art:12 (band table: gap). rows: 1 = approved by the administrative commission; 2 = approved by the minister.
     fr row 1: «dont la valeur est supérieure à 50 000 euros mais inférieure à 250 000 euros»
@@ -840,6 +1087,9 @@ def be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_rows : 
 theorem be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_check : check be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_s be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_dom (.and be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_dom (anyRow be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_rows)) = some [250000] := by decide
 theorem be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000 : Gap be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_s be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_dom be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_rows :=
   gap_of_check _ _ _ _ be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_exact : ∀ v, Valid be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_s v → (eval v be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_dom = true ∧ (∀ r ∈ be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_250000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 250000) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1979/arrete-1979-01-25-074187, textes/arrete/1979/arrete-1979-01-25-074187#art:2 (band table: gap). rows: 1 = minimum door width 1.40 m; 2 = minimum door width 0.90 m.
     fr row 1: «lorsqu'elles désservent un local pouvant recevoir plus de cent personnes»
@@ -850,6 +1100,9 @@ def fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_rows : Lis
 theorem fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_check : check fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_s fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_dom (.and fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_dom (anyRow fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_rows)) = some [100] := by decide
 theorem fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100 : Gap fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_s fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_dom fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_exact : ∀ v, Valid fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_s v → (eval v fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_dom = true ∧ (∀ r ∈ fr_textes_arrete_1979_arrete_1979_01_25_074187_art_298990_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- LU loi/2008/11/19/n1, loi/2008/11/19/n1#art:1/er (band table: gap). rows: 1 = ministerial approval required; 2 = co-financing upon presenting a training report.
     fr row 1: «dépassant le montant total de 75.000 euros doivent obtenir, sur demande écrite, l'approbation du ministre»
@@ -860,6 +1113,9 @@ def lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_rows : List Row := [((.cmp 0 
 theorem lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_check : check lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_s lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_dom (.and lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_dom (anyRow lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_rows)) = some [75000] := by decide
 theorem lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000 : Gap lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_s lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_dom lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_rows :=
   gap_of_check _ _ _ _ lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_exact : ∀ v, Valid lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_s v → (eval v lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_dom = true ∧ (∀ r ∈ lu_loi_2008_11_19_n1_art_1_er_fddab9_gap_75000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 75000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/interieur/2003/2003000892, arrete/interieur/2003/2003000892#art:13 (band table: gap). rows: 1 = Commissaire général responsible; 2 = made by the president of the SPF management committee.
     fr row 1: «Le Commissaire général est responsable des dépenses en matière d'ICT inférieures à 30.000 euros»
@@ -870,6 +1126,9 @@ def be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_rows : List Row 
 theorem be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_check : check be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_s be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_dom (.and be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_dom (anyRow be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_rows)) = some [30000] := by decide
 theorem be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000 : Gap be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_s be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_dom be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_rows :=
   gap_of_check _ _ _ _ be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_exact : ∀ v, Valid be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_s v → (eval v be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_dom = true ∧ (∀ r ∈ be_arrete_interieur_2003_2003000892_art_13_3ee5b9_gap_30000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 30000) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2011/arrete-2011-03-22-754652, textes/arrete/2011/arrete-2011-03-22-754652#art:1 (band table: gap). rows: 1 = category 2 usury threshold; 2 = category 4 usury threshold.
     fr row 1: «d'un montant supérieur à 1 524 euros et inférieur à 3 000 euros»
@@ -880,8 +1139,12 @@ def fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_rows : Li
 theorem fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_check : check fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_s fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_dom (.and fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_dom (anyRow fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_rows)) = some [3000] := by decide
 theorem fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000 : Gap fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_s fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_dom fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_exact : ∀ v, Valid fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_s v → (eval v fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_dom = true ∧ (∀ r ∈ fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_3000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 3000) = true) := gap_exact (by decide +kernel)
 
-/-- BE decret/wallonia-service/2022/2023200870, decret/wallonia-service/2022/2023200870#art:16 (band table: gap). rows: 1 = irrecoverability certificate may be issued in case of fraud; 2 = sum may exceed the limit if the debtor has left for abroad.
+/-- BE decret/wallonia-service/2022/2023200870, decret/wallonia-service/2022/2023200870#art:16 (band table: gap). WITHDRAWN as a defect of the law (23 December 2026): The second sentence is an exception to the first for a debtor abroad, not the next band. The statement still holds of the bands as written.
+    rows: 1 = irrecoverability certificate may be issued in case of fraud; 2 = sum may exceed the limit if the debtor has left for abroad.
     fr row 1: «si la somme à récupérer est inférieure à cinquante euros»
     fr row 2: «La somme à récupérer peut-être supérieure à cinquante euros si le débiteur est parti pour l'étranger» -/
 def be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_s : Schema := [⟨0, none⟩]
@@ -890,6 +1153,9 @@ def be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_rows : List 
 theorem be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_check : check be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_s be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_dom (.and be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_dom (anyRow be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_rows)) = some [50] := by decide
 theorem be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50 : Gap be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_s be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_dom be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_rows :=
   gap_of_check _ _ _ _ be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_exact : ∀ v, Valid be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_s v → (eval v be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_dom = true ∧ (∀ r ∈ be_decret_wallonia_service_2022_2023200870_art_16_9634ea_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE decret/french-community/2008/2008029195, decret/french-community/2008/2008029195#art:12 (band table: gap). rows: 1 = participation of 2.500 euro; 2 = participation of 5.000 euro.
     fr row 1: «2.500 euro si le chiffre d'affaires de l'éditeur de service est inférieur à 500.000 euro»
@@ -900,6 +1166,9 @@ def be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_rows : L
 theorem be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_check : check be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_s be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_dom (.and be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_dom (anyRow be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_rows)) = some [500000] := by decide
 theorem be_decret_french_community_2008_2008029195_art_12_631607_gap_500000 : Gap be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_s be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_dom be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_rows :=
   gap_of_check _ _ _ _ be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_exact : ∀ v, Valid be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_s v → (eval v be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_dom = true ∧ (∀ r ∈ be_decret_french_community_2008_2008029195_art_12_631607_gap_500000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 500000) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2018/arrete-2018-06-06-033795, textes/arrete/2018/arrete-2018-06-06-033795#legiarti:37033816 (band table: gap). rows: 1 = minimum distance 35 metres; 2 = minimum distance 100 metres.
     fr row 1: «Pente du terrain inférieure à 7 %»
@@ -910,6 +1179,9 @@ def fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_rows : List 
 theorem fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_check : check fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_s fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_dom (.and fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_dom (anyRow fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_rows)) = some [7] := by decide
 theorem fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7 : Gap fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_s fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_dom fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_exact : ∀ v, Valid fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_s v → (eval v fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_dom = true ∧ (∀ r ∈ fr_textes_arrete_2018_arrete_2018_06_06_033795_leg_2bcaca_gap_7_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 7) = true) := gap_exact (by decide +kernel)
 
 /-- IE statutory-instruments/1977/401-european-communities-non-life-insurance-accounts-regulations-1977, statutory-instruments/1977/401-european-communities-non-life-insurance-accounts-regulations-1977#sch (band table: gap). rows: 1 = reported as risk of less than 12 months; 2 = reported as risk of more than 12 months.
     en row 1: «Risks of less than 12 months in force at the end of the year»
@@ -920,6 +1192,9 @@ def ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_rows : List
 theorem ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_check : check ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_s ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_dom (.and ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_dom (anyRow ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_rows)) = some [12] := by decide
 theorem ie_statutory_instruments_1977_401_european_communi_56834b_gap_12 : Gap ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_s ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_dom ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_exact : ∀ v, Valid ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_s v → (eval v ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1977_401_european_communi_56834b_gap_12_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 12) = true) := gap_exact (by decide +kernel)
 
 /-- BE ordonnance/brussels-capital/2024/2024011912, ordonnance/brussels-capital/2024/2024011912#art:41 (band table: gap). rows: 1 = substitute exercises the function under the accountant's responsibility; 2 = substitute temporarily assumes the function of regional accountant.
     fr row 1: «En cas d'absence de moins de 60 jours calendrier du comptable régional, sa fonction est exercée, sous sa responsabilité, par son unique suppléant»
@@ -930,6 +1205,9 @@ def be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_rows : List
 theorem be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_check : check be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_s be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_dom (.and be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_dom (anyRow be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_rows)) = some [60] := by decide
 theorem be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60 : Gap be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_s be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_dom be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_rows :=
   gap_of_check _ _ _ _ be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_exact : ∀ v, Valid be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_s v → (eval v be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_dom = true ∧ (∀ r ∈ be_ordonnance_brussels_capital_2024_2024011912_art_62dc30_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/1998/1998012110, arrete/emploi-travail/1998/1998012110#art:3 (band table: gap). rows: 1 = cap of 5% of workers on staggered hours; 2 = cap of maximum 10 workers on staggered hours.
     fr row 1: «soit 5 p.c. des travailleurs occupés dans les entreprises dont l'effectif est supérieur à 200 travailleurs»
@@ -940,6 +1218,9 @@ def be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_rows : List Ro
 theorem be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_check : check be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_s be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_dom (.and be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_dom (anyRow be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_rows)) = some [200] := by decide
 theorem be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200 : Gap be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_s be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_dom be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_exact : ∀ v, Valid be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_s v → (eval v be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_1998_1998012110_art_3_077338_gap_200_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 200) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/wallonia-service/2011/2011027212, arrete/wallonia-service/2011/2011027212#art:4 (band table: gap). rows: 1 = OPEN subscription tariff; 2 = ALTO reduced subscription tariff.
     fr row 1: «Abonnements pour les personnes âgées de 25 à moins de 60 ans ("OPEN")»
@@ -950,6 +1231,9 @@ def be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_rows : List R
 theorem be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_check : check be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_s be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_dom (.and be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_dom (anyRow be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_rows)) = some [60] := by decide
 theorem be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60 : Gap be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_s be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_dom be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_rows :=
   gap_of_check _ _ _ _ be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_exact : ∀ v, Valid be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_s v → (eval v be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_dom = true ∧ (∀ r ∈ be_arrete_wallonia_service_2011_2011027212_art_4_7ca2d6_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/2002/2002012593, arrete/emploi-travail/2002/2002012593#art:3 (band table: gap). rows: 1 = wage scale 1 (38-hour regime); 2 = wage scale 2 (37h30 regime).
     fr row 1: «Entreprises de moins de 50 travailleurs»
@@ -960,6 +1244,9 @@ def be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_rows : List Row
 theorem be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_check : check be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_s be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_dom (.and be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_dom (anyRow be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50 : Gap be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_s be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_dom be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_s v → (eval v be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_2002_2002012593_art_3_886869_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 10 years and under 15 years employment»
@@ -970,6 +1257,9 @@ def ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_rows : List
 theorem ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_check : check ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_s ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_dom (.and ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_dom (anyRow ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_rows)) = some [15] := by decide
 theorem ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15 : Gap ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_s ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_dom ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_exact : ∀ v, Valid ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_s v → (eval v ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1982_129_employment_regul_9c54e0_gap_15_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 15) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1980/arrete-1980-06-25-303557, textes/arrete/1980/arrete-1980-06-25-303557#art:m29 (band table: gap). rows: 1 = agents designated by the operator; 2 = surveillance by fire safety agents under MS 46.
     fr row 1: «l'effectif du public reçu est inférieur à 4 000 personnes»
@@ -980,6 +1270,9 @@ def fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_rows : Li
 theorem fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_check : check fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_s fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_dom (.and fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_dom (anyRow fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_rows)) = some [4000] := by decide
 theorem fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000 : Gap fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_s fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_dom fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_exact : ∀ v, Valid fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_s v → (eval v fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_dom = true ∧ (∀ r ∈ fr_textes_arrete_1980_arrete_1980_06_25_303557_art_31e130_gap_4000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 4000) = true) := gap_exact (by decide +kernel)
 
 /-- BE autre/justel/1921/1921022450, autre/justel/1921/1921022450#art:2bis (band table: gap). rows: 1 = level 4 penalty; 2 = level 5 penalty.
     fr row 1: «âgé de plus de douze ans accomplis et de moins de seize ans accomplis»
@@ -990,6 +1283,9 @@ def be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_rows : List Row := [(
 theorem be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_check : check be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_s be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_dom (.and be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_dom (anyRow be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_rows)) = some [12] := by decide
 theorem be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12 : Gap be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_s be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_dom be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_rows :=
   gap_of_check _ _ _ _ be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_exact : ∀ v, Valid be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_s v → (eval v be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_dom = true ∧ (∀ r ∈ be_autre_justel_1921_1921022450_art_2bis_e64cdf_gap_12_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 12) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 15 years and under 20 years employment»
@@ -1000,6 +1296,9 @@ def ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_rows : List
 theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_check : check ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_s ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_dom (.and ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_dom (anyRow ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_rows)) = some [20] := by decide
 theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20 : Gap ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_s ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_dom ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_exact : ∀ v, Valid ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_s v → (eval v ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_20_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 20) = true) := gap_exact (by decide +kernel)
 
 /-- BE ordonnance/brussels-capital/2009/2009031267, ordonnance/brussels-capital/2009/2009031267#art:26 (band table: gap). rows: 1 = title applies; may join a common plan under §3; 2 = may establish a common travel plan with others.
     fr row 1: «l'entreprise occupant plus de cent travailleurs sur un même site»
@@ -1010,6 +1309,9 @@ def be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_rows : Lis
 theorem be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_check : check be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_s be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_dom (.and be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_dom (anyRow be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_rows)) = some [100] := by decide
 theorem be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100 : Gap be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_s be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_dom be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_rows :=
   gap_of_check _ _ _ _ be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_exact : ∀ v, Valid be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_s v → (eval v be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_dom = true ∧ (∀ r ∈ be_ordonnance_brussels_capital_2009_2009031267_art_1afbfd_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/interieur/2025/2025003535, arrete/interieur/2025/2025003535#par:2~3 (band table: gap). rows: 1 = fee 75 000 (with weight over 10M); 2 = fee 8000 (with weight not over 10M).
     fr row 1: «qui durera plus de cinq ans et qui coûtera plus de dix millions d'euros»
@@ -1020,6 +1322,9 @@ def be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_rows : List Row := 
 theorem be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_check : check be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_s be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_dom (.and be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_dom (anyRow be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_rows)) = some [5] := by decide
 theorem be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5 : Gap be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_s be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_dom be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_rows :=
   gap_of_check _ _ _ _ be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_exact : ∀ v, Valid be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_s v → (eval v be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_dom = true ∧ (∀ r ∈ be_arrete_interieur_2025_2025003535_par_2_3_af7aa3_gap_5_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 5) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2010/2009204346, arrete/emploi-travail-concertation-sociale/2010/2009204346#art:2 (band table: gap). rows: 1 = transition premium of 61,53 EUR/month for 12 months; 2 = transition premium of 82,03 EUR/month for 24 months.
     fr row 1: «Le travailleur qui a moins de 55 ans à la date où le travail plus léger est entamé»
@@ -1030,6 +1335,9 @@ def be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_rows : List
 theorem be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_check : check be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_s be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_dom (.and be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_rows)) = some [55] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55 : Gap be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_s be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_dom be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2010_0738ef_gap_55_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 55) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2012/arrete-2012-04-20-791983, textes/arrete/2012/arrete-2012-04-20-791983#ann:ii (band table: gap). rows: 1 = minimum distance 35 metres; 2 = minimum distance 100 metres.
     fr row 1: «Pente du terrain inférieure à 7 %»
@@ -1040,6 +1348,9 @@ def fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_rows : List 
 theorem fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_check : check fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_s fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_dom (.and fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_dom (anyRow fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_rows)) = some [7] := by decide
 theorem fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7 : Gap fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_s fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_dom fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_exact : ∀ v, Valid fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_s v → (eval v fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_dom = true ∧ (∀ r ∈ fr_textes_arrete_2012_arrete_2012_04_20_791983_ann_7e698e_gap_7_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 7) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 10 years and under 15 years employment»
@@ -1050,6 +1361,9 @@ def ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_rows : List
 theorem ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_check : check ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_s ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_dom (.and ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_dom (anyRow ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_rows)) = some [15] := by decide
 theorem ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15 : Gap ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_s ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_dom ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_exact : ∀ v, Valid ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_s v → (eval v ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_15_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 15) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1994/arrete-1994-05-31-616042, textes/arrete/1994/arrete-1994-05-31-616042#art:2 (band table: gap). rows: 1 = minimum door width 1.40 m; 2 = minimum door width 0.90 m.
     fr row 1: «lorsqu'elles desservent un local pouvant recevoir plus de cent personnes»
@@ -1060,6 +1374,9 @@ def fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_rows : Lis
 theorem fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_check : check fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_s fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_dom (.and fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_dom (anyRow fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_rows)) = some [100] := by decide
 theorem fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100 : Gap fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_s fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_dom fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_exact : ∀ v, Valid fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_s v → (eval v fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_dom = true ∧ (∀ r ∈ fr_textes_arrete_1994_arrete_1994_05_31_616042_art_852bbb_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/agence-federale-pour-securite-chaine-alimentaire/2006/2006022033, arrete/agence-federale-pour-securite-chaine-alimentaire/2006/2006022033#art:2 (band table: gap). rows: 1 = internal standards must be added before extraction; 2 = internal standards may be added before or after fat extraction.
     fr row 1: «contenant moins de 10 % de graisses, il est obligatoire d'ajouter les étalons internes avant la phase d'extraction»
@@ -1070,6 +1387,9 @@ def be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_rows : List
 theorem be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_check : check be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_s be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_dom (.and be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_dom (anyRow be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_rows)) = some [10] := by decide
 theorem be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10 : Gap be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_s be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_dom be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_rows :=
   gap_of_check _ _ _ _ be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_exact : ∀ v, Valid be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_s v → (eval v be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_dom = true ∧ (∀ r ∈ be_arrete_agence_federale_pour_securite_chaine_ali_0df290_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «over 15 years and under 20 years' employment 75p per week»
@@ -1080,6 +1400,9 @@ def ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_rows : List
 theorem ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_check : check ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_s ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_dom (.and ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_dom (anyRow ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_rows)) = some [20] := by decide
 theorem ie_statutory_instruments_1977_163_employment_regul_071803_gap_20 : Gap ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_s ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_dom ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_exact : ∀ v, Valid ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_s v → (eval v ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1977_163_employment_regul_071803_gap_20_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 20) = true) := gap_exact (by decide +kernel)
 
 /-- FR codes/code-general-des-collectivites-territoriales, codes/code-general-des-collectivites-territoriales#art:r2336-6 (band table: gap). rows: 1 = single payment before 30 November; 2 = monthly payments.
     fr row 1: «Si le montant de l'attribution est inférieur à 10 000 euros, le versement est réalisé en une fois avant le 30 novembre»
@@ -1090,6 +1413,9 @@ def fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_rows : L
 theorem fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_check : check fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_s fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_dom (.and fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_dom (anyRow fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_rows)) = some [10000] := by decide
 theorem fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000 : Gap fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_s fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_dom fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_rows :=
   gap_of_check _ _ _ _ fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_exact : ∀ v, Valid fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_s v → (eval v fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_dom = true ∧ (∀ r ∈ fr_codes_code_general_des_collectivites_territoria_bfbb33_gap_10000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10000) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 10 years and under 15 years employment»
@@ -1100,6 +1426,9 @@ def ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_rows : List
 theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_check : check ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_s ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_dom (.and ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_dom (anyRow ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_rows)) = some [15] := by decide
 theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15 : Gap ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_s ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_dom ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_exact : ∀ v, Valid ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_s v → (eval v ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_15_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 15) = true) := gap_exact (by decide +kernel)
 
 /-- FR codes/code-general-des-collectivites-territoriales, codes/code-general-des-collectivites-territoriales#art:r2336-3 (band table: gap). rows: 1 = single deduction before 30 November; 2 = monthly deductions.
     fr row 1: «Si le montant de la contribution individuelle est inférieur à 10 000 euros, le prélèvement est réalisé en une fois avant le 30 novembre»
@@ -1110,6 +1439,9 @@ def fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_rows : L
 theorem fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_check : check fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_s fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_dom (.and fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_dom (anyRow fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_rows)) = some [10000] := by decide
 theorem fr_codes_code_general_des_collectivites_territoria_453598_gap_10000 : Gap fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_s fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_dom fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_rows :=
   gap_of_check _ _ _ _ fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_exact : ∀ v, Valid fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_s v → (eval v fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_dom = true ∧ (∀ r ∈ fr_codes_code_general_des_collectivites_territoria_453598_gap_10000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10000) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 10 years and under 15 years employment»
@@ -1120,6 +1452,9 @@ def ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_rows : List
 theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_check : check ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_s ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_dom (.and ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_dom (anyRow ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_rows)) = some [15] := by decide
 theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15 : Gap ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_s ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_dom ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_exact : ∀ v, Valid ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_s v → (eval v ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_15_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 15) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/autorite-flamande/2008/2008036004, arrete/autorite-flamande/2008/2008036004#art:7 (band table: gap). rows: 1 = obligations under 4° (min 30 activities/year); 2 = obligations under 5° (min 60 activities/year).
     fr row 1: «un budget de financement inférieur à 250.000 euros par an»
@@ -1130,6 +1465,9 @@ def be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_rows : L
 theorem be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_check : check be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_s be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_dom (.and be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_dom (anyRow be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_rows)) = some [250000] := by decide
 theorem be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000 : Gap be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_s be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_dom be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_rows :=
   gap_of_check _ _ _ _ be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_exact : ∀ v, Valid be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_s v → (eval v be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_dom = true ∧ (∀ r ∈ be_arrete_autorite_flamande_2008_2008036004_art_7_2f5e0d_gap_250000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 250000) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/decret/2017/decret-2017-1820, textes/decret/2017/decret-2017-1820#ann:vi (band table: gap). rows: 1 = contrat de sécurisation professionnelle proposed; 2 = congé de reclassement proposed.
     fr row 1: «Si l'entreprise comprend moins de 1 000 salariés»
@@ -1140,6 +1478,9 @@ def fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_rows : List Ro
 theorem fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_check : check fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_s fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_dom (.and fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_dom (anyRow fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_rows)) = some [1000] := by decide
 theorem fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000 : Gap fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_s fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_dom fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_rows :=
   gap_of_check _ _ _ _ fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_exact : ∀ v, Valid fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_s v → (eval v fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_dom = true ∧ (∀ r ∈ fr_textes_decret_2017_decret_2017_1820_ann_vi_cbe9a8_gap_1000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 1000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/securite-sociale/2009/2009022500, arrete/securite-sociale/2009/2009022500#art:1 (band table: gap). rows: 1 = alkaline phosphatase above the upper limit of normal suffices; 2 = alkaline phosphatase must exceed double the upper limit of normal.
     fr row 1: «si chez un patient de moins de 50 ans»
@@ -1150,6 +1491,9 @@ def be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_rows : List R
 theorem be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_check : check be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_s be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_dom (.and be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_dom (anyRow be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50 : Gap be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_s be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_dom be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_exact : ∀ v, Valid be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_s v → (eval v be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_dom = true ∧ (∀ r ∈ be_arrete_securite_sociale_2009_2009022500_art_1_85f94e_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment»
@@ -1160,6 +1504,9 @@ def ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_rows : List
 theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_check : check ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_s ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_dom (.and ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_dom (anyRow ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10 : Gap ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_s ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_dom ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_s v → (eval v ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1979_426_employment_regul_ae17ff_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2021/arrete-2021-04-20-470094, textes/arrete/2021/arrete-2021-04-20-470094#legiarti:43470100 (band table: gap). rows: 1 = operation eligible (Mayotte); 2 = operation excluded (Mayotte).
     fr row 1: «sauf Mayotte (opérations de plus de 10 ans)»
@@ -1170,6 +1517,9 @@ def fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_rows : List
 theorem fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_check : check fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_s fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_dom (.and fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_dom (anyRow fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_rows)) = some [10] := by decide
 theorem fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10 : Gap fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_s fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_dom fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_exact : ∀ v, Valid fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_s v → (eval v fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_dom = true ∧ (∀ r ∈ fr_textes_arrete_2021_arrete_2021_04_20_470094_leg_3e6619_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/politique-scientifique/2015/2015021095, arrete/politique-scientifique/2015/2015021095#art:12 (band table: gap). rows: 1 = approved by the secrétaire perpétuel; 2 = approved by the commission administrative.
     fr row 1: «pour autant que leur valeur soit inférieure à 50 000 euros»
@@ -1180,6 +1530,9 @@ def be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_rows : L
 theorem be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_check : check be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_s be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_dom (.and be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_dom (anyRow be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_rows)) = some [50000] := by decide
 theorem be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000 : Gap be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_s be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_dom be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_rows :=
   gap_of_check _ _ _ _ be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_exact : ∀ v, Valid be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_s v → (eval v be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_dom = true ∧ (∀ r ∈ be_arrete_politique_scientifique_2015_2015021095_a_1cb3bb_gap_50000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50000) = true) := gap_exact (by decide +kernel)
 
 /-- BE ordonnance/brussels-capital/2025/2025007322, ordonnance/brussels-capital/2025/2025007322#art:44 (band table: gap). rows: 1 = the substitute exercises the function under the accountant's responsibility; 2 = the substitute temporarily assumes the function of regional accountant.
     fr row 1: «En cas d'absence de moins de 60 jours calendrier»
@@ -1190,6 +1543,9 @@ def be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_rows : List
 theorem be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_check : check be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_s be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_dom (.and be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_dom (anyRow be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_rows)) = some [60] := by decide
 theorem be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60 : Gap be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_s be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_dom be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_rows :=
   gap_of_check _ _ _ _ be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_exact : ∀ v, Valid be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_s v → (eval v be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_dom = true ∧ (∀ r ∈ be_ordonnance_brussels_capital_2025_2025007322_art_f7a405_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/finances-politique-scientifique/2009/2009021065, arrete/finances-politique-scientifique/2009/2009021065#art:46 (band table: gap). rows: 1 = acceptance decided by the director of the Secrétariat Polaire; 2 = acceptance decided by the Conseil stratégique.
     fr row 1: «le directeur du Secrétariat Polaire lorsque la valeur du don ou du legs est inférieure à 50.000 EUR»
@@ -1200,6 +1556,9 @@ def be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_rows : L
 theorem be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_check : check be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_s be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_dom (.and be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_dom (anyRow be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_rows)) = some [50000] := by decide
 theorem be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000 : Gap be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_s be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_dom be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_rows :=
   gap_of_check _ _ _ _ be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_exact : ∀ v, Valid be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_s v → (eval v be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_dom = true ∧ (∀ r ∈ be_arrete_finances_politique_scientifique_2009_200_803e80_gap_50000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50000) = true) := gap_exact (by decide +kernel)
 
 /-- BE decret/region-wallonne/2002/2002027844, decret/region-wallonne/2002/2002027844#art:70 (band table: gap). rows: 1 = demonstration must rest on acts performed before 1 December 2000; 2 = demonstration may rest on acts performed within three years of establishment.
     fr row 1: «a été établie plus de trois ans avant le 1er décembre 2000»
@@ -1210,6 +1569,9 @@ def be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_rows : List Ro
 theorem be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_check : check be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_s be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_dom (.and be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_dom (anyRow be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_rows)) = some [3] := by decide
 theorem be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3 : Gap be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_s be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_dom be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_rows :=
   gap_of_check _ _ _ _ be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_exact : ∀ v, Valid be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_s v → (eval v be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_dom = true ∧ (∀ r ∈ be_decret_region_wallonne_2002_2002027844_art_70_ce4ab0_gap_3_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 3) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1965/arrete-1965-03-23-271908, textes/arrete/1965/arrete-1965-03-23-271908#art:ct2 (band table: gap). rows: 1 = access roads 3.5 m wide; 2 = access roads 7 m wide.
     fr row 1: «3,5 mètres pour les établissements recevant moins de 1 500 personnes»
@@ -1220,6 +1582,9 @@ def fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_rows : Li
 theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_check : check fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_s fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_dom (.and fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_dom (anyRow fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_rows)) = some [1500] := by decide
 theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500 : Gap fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_s fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_dom fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_exact : ∀ v, Valid fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_s v → (eval v fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_dom = true ∧ (∀ r ∈ fr_textes_arrete_1965_arrete_1965_03_23_271908_art_7d6160_gap_1500_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 1500) = true) := gap_exact (by decide +kernel)
 
 /-- FR codes/code-general-des-collectivites-territoriales, codes/code-general-des-collectivites-territoriales#art:r4135-8-5 (band table: gap). rows: 1 = paid every month; 2 = paid in four instalments.
     fr row 1: «dès lors que son montant mensuel est supérieur à 100 euros»
@@ -1230,8 +1595,12 @@ def fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_rows : Lis
 theorem fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_check : check fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_s fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_dom (.and fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_dom (anyRow fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_rows)) = some [100] := by decide
 theorem fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100 : Gap fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_s fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_dom fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_rows :=
   gap_of_check _ _ _ _ fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_exact : ∀ v, Valid fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_s v → (eval v fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_dom = true ∧ (∀ r ∈ fr_codes_code_general_des_collectivites_territoria_6fded3_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
-/-- BE arrete/emploi-travail/2001/2001012234, arrete/emploi-travail/2001/2001012234#art:3 (band table: gap). rows: 1 = low-qualified unemployed person risk group; 2 = young person in part-time compulsory schooling risk group.
+/-- BE arrete/emploi-travail/2001/2001012234, arrete/emploi-travail/2001/2001012234#art:3 (band table: gap). WITHDRAWN as a defect of the law (23 December 2026): Two definitions of separate risk groups, not bands of one table; nobody is meant to fall in one or the other. The statement still holds of the bands as written.
+    rows: 1 = low-qualified unemployed person risk group; 2 = young person in part-time compulsory schooling risk group.
     fr row 1: «le demandeur d'emploi de plus de 18 ans qui n'est titulaire»
     fr row 2: «le demandeur d'emploi âgé de moins de 18 ans qui est encore soumis à l'obligation scolaire» -/
 def be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_s : Schema := [⟨0, none⟩]
@@ -1240,6 +1609,9 @@ def be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_rows : List Row
 theorem be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_check : check be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_s be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_dom (.and be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_dom (anyRow be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_rows)) = some [18] := by decide
 theorem be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18 : Gap be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_s be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_dom be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_exact : ∀ v, Valid be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_s v → (eval v be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_2001_2001012234_art_3_f2d1b2_gap_18_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 18) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2006/2006200962, arrete/emploi-travail-concertation-sociale/2006/2006200962#art:12quater (band table: gap). rows: 1 = dismissal must concern at least 10 workers; 2 = dismissal must concern at least 10% of workers.
     fr row 1: «Pour les entreprises occupant plus de 20 travailleurs et moins de 100 travailleurs, le licenciement collectif doit concerner au moins 10 travailleurs.»
@@ -1250,6 +1622,9 @@ def be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_rows : Lis
 theorem be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_check : check be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_s be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_dom (.and be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_rows)) = some [100] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100 : Gap be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_s be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_dom be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2006_029260_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE ordonnance/brussels-capital/2025/2025004740, ordonnance/brussels-capital/2025/2025004740#art:40 (band table: gap). rows: 1 = substitute exercises the function under the accountant's responsibility; 2 = substitute temporarily assumes the function of regional accountant.
     fr row 1: «En cas d'absence de moins de 60 jours calendrier du comptable régional, sa fonction est exercée, sous sa responsabilité, par son unique suppléant»
@@ -1260,6 +1635,9 @@ def be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_rows : List
 theorem be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_check : check be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_s be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_dom (.and be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_dom (anyRow be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_rows)) = some [60] := by decide
 theorem be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60 : Gap be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_s be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_dom be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_rows :=
   gap_of_check _ _ _ _ be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_exact : ∀ v, Valid be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_s v → (eval v be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_dom = true ∧ (∀ r ∈ be_ordonnance_brussels_capital_2025_2025004740_art_f57b65_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 15 years and under 20 years employment»
@@ -1270,6 +1648,9 @@ def ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_rows : List
 theorem ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_check : check ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_s ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_dom (.and ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_dom (anyRow ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_rows)) = some [20] := by decide
 theorem ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20 : Gap ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_s ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_dom ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_exact : ∀ v, Valid ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_s v → (eval v ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1983_130_employment_regul_edef8c_gap_20_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 20) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2005/arrete-2005-09-29-247697, textes/arrete/2005/arrete-2005-09-29-247697#ann:3 (band table: gap). rows: 1 = Désastreux; 2 = Catastrophique.
     fr row 1: «Plus de 10 personnes exposées (1).»
@@ -1280,6 +1661,9 @@ def fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_rows : List
 theorem fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_check : check fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_s fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_dom (.and fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_dom (anyRow fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_rows)) = some [10] := by decide
 theorem fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10 : Gap fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_s fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_dom fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_exact : ∀ v, Valid fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_s v → (eval v fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_dom = true ∧ (∀ r ∈ fr_textes_arrete_2005_arrete_2005_09_29_247697_ann_833f1a_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2003/2003012538, arrete/emploi-travail-concertation-sociale/2003/2003012538#art:3 (band table: gap). rows: 1 = flexible hours via work-rules amendment procedure; 2 = provisions for larger enterprises.
     fr row 1: «occupent habituellement en moyenne moins de 50 travailleurs»
@@ -1290,6 +1674,9 @@ def be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_rows : List
 theorem be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_check : check be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_s be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_dom (.and be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50 : Gap be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_s be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_dom be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2003_868aae_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2025/2025006423, arrete/emploi-travail-concertation-sociale/2025/2025006423#art:6quater (band table: gap). rows: 1 = collective dismissal must concern at least 10 workers; 2 = collective dismissal must concern at least 10% of workers.
     fr row 1: «plus de 20 travailleurs et moins de 100 travailleurs»
@@ -1300,6 +1687,9 @@ def be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_rows : Lis
 theorem be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_check : check be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_s be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_dom (.and be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_rows)) = some [100] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100 : Gap be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_s be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_dom be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2025_abadde_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/sante-publique-securite-chaine-alimentaire-envir/2003/2003022216, arrete/sante-publique-securite-chaine-alimentaire-envir/2003/2003022216#art:3 (band table: gap). rows: 1 = internal standards must be added before extraction; 2 = internal standards may be added before extraction or after fat extraction.
     fr row 1: «contenant moins de 10 % de graisses, il est obligatoire d'ajouter les étalons internes avant la phase d'extraction»
@@ -1310,6 +1700,9 @@ def be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_rows : List
 theorem be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_check : check be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_s be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_dom (.and be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_dom (anyRow be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_rows)) = some [10] := by decide
 theorem be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10 : Gap be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_s be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_dom be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_rows :=
   gap_of_check _ _ _ _ be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_exact : ∀ v, Valid be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_s v → (eval v be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_dom = true ∧ (∀ r ∈ be_arrete_sante_publique_securite_chaine_alimentai_716b15_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1989/arrete-1989-04-01-058913, textes/arrete/1989/arrete-1989-04-01-058913#art:4 (band table: gap). rows: 1 = document must be signed before 31 December 1989; 2 = document must be signed within one year of publication.
     fr row 1: «avant le 31 décembre 1989 pour les entreprises de plus de 300 salariés»
@@ -1320,6 +1713,9 @@ def fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_rows : Lis
 theorem fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_check : check fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_s fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_dom (.and fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_dom (anyRow fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_rows)) = some [300] := by decide
 theorem fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300 : Gap fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_s fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_dom fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_exact : ∀ v, Valid fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_s v → (eval v fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_dom = true ∧ (∀ r ∈ fr_textes_arrete_1989_arrete_1989_04_01_058913_art_d54d88_gap_300_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 300) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail-concertation-sociale/2007/2007201609, arrete/emploi-travail-concertation-sociale/2007/2007201609#art:15 (band table: gap). rows: 1 = collective dismissal must concern at least 10 workers; 2 = dismissal must concern at least 10% of workers.
     fr row 1: «Pour les entreprises occupant plus de 20 travailleurs et moins de 100 travailleurs, le licenciement collectif doit concerner au moins 10 travailleurs.»
@@ -1330,6 +1726,9 @@ def be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_rows : Lis
 theorem be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_check : check be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_s be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_dom (.and be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_dom (anyRow be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_rows)) = some [100] := by decide
 theorem be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100 : Gap be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_s be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_dom be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_exact : ∀ v, Valid be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_s v → (eval v be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_concertation_sociale_2007_afcf1e_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/french-community/2009/2009029558, arrete/french-community/2009/2009029558#art:29 (band table: gap). rows: 1 = reimbursed under § 1 (common-room rate rules); 2 = reimbursed under § 2.
     fr row 1: «Les frais d'hospitalisation inférieurs à 500,00 EUR pour une même intervention»
@@ -1340,6 +1739,9 @@ def be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_rows : List
 theorem be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_check : check be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_s be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_dom (.and be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_dom (anyRow be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_rows)) = some [500] := by decide
 theorem be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500 : Gap be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_s be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_dom be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_rows :=
   gap_of_check _ _ _ _ be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_exact : ∀ v, Valid be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_s v → (eval v be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_dom = true ∧ (∀ r ∈ be_arrete_french_community_2009_2009029558_art_29_48db61_gap_500_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 500) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/finances-politique-scientifique/2009/2009021065, arrete/finances-politique-scientifique/2009/2009021065#art:46 (band table: gap). rows: 1 = accepted by the Conseil stratégique; 2 = accepted by the Minister.
     fr row 1: «le Conseil stratégique lorsque la valeur est supérieure à 50.000 EUR et inférieure à 250.000 EUR»
@@ -1350,6 +1752,9 @@ def be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_rows : 
 theorem be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_check : check be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_s be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_dom (.and be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_dom (anyRow be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_rows)) = some [250000] := by decide
 theorem be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000 : Gap be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_s be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_dom be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_rows :=
   gap_of_check _ _ _ _ be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_exact : ∀ v, Valid be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_s v → (eval v be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_dom = true ∧ (∀ r ∈ be_arrete_finances_politique_scientifique_2009_200_803e80_gap_250000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 250000) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment»
@@ -1360,6 +1765,9 @@ def ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_rows : List
 theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_check : check ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_s ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_dom (.and ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_dom (anyRow ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10 : Gap ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_s ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_dom ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_s v → (eval v ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/decret/2017/decret-2017-1820, textes/decret/2017/decret-2017-1820#ann:v (band table: gap). rows: 1 = letter offers the contrat de sécurisation professionnelle; 2 = letter offers the congé de reclassement.
     fr row 1: «Si l'entreprise comprend moins de 1 000 salariés»
@@ -1370,6 +1778,9 @@ def fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_rows : List Row
 theorem fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_check : check fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_s fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_dom (.and fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_dom (anyRow fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_rows)) = some [1000] := by decide
 theorem fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000 : Gap fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_s fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_dom fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_rows :=
   gap_of_check _ _ _ _ fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_exact : ∀ v, Valid fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_s v → (eval v fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_dom = true ∧ (∀ r ∈ fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_1000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 1000) = true) := gap_exact (by decide +kernel)
 
 /-- BE loi/finances/2019/2019012449, loi/finances/2019/2019012449#art:223 (band table: gap). rows: 1 = may make up at most 70% of the shares held; 2 = may make up at most 30% of the shares held.
     fr row 1: «dont la capitalisation boursière est supérieure à 3 000 000 000 euros»
@@ -1380,6 +1791,9 @@ def be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_rows : List Ro
 theorem be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_check : check be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_s be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_dom (.and be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_dom (anyRow be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_rows)) = some [3000000000] := by decide
 theorem be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000 : Gap be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_s be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_dom be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_rows :=
   gap_of_check _ _ _ _ be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_exact : ∀ v, Valid be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_s v → (eval v be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_dom = true ∧ (∀ r ∈ be_loi_finances_2019_2019012449_art_223_40dc0c_gap_3000000000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 3000000000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/politique-scientifique/2019/2019013155, arrete/politique-scientifique/2019/2019013155#art:7 (band table: gap). rows: 1 = prior opinion given by the Secrétaire perpétuel; 2 = prior opinion given by the Commission administrative.
     fr row 1: «pour autant que leur valeur soit inférieure à 50.000 euros, hors prélèvements fiscaux»
@@ -1390,6 +1804,9 @@ def be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_rows : L
 theorem be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_check : check be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_s be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_dom (.and be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_dom (anyRow be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_rows)) = some [50000] := by decide
 theorem be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000 : Gap be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_s be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_dom be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_rows :=
   gap_of_check _ _ _ _ be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_exact : ∀ v, Valid be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_s v → (eval v be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_dom = true ∧ (∀ r ∈ be_arrete_politique_scientifique_2019_2019013155_a_c567e1_gap_50000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/politique-scientifique/2005/2005021044, arrete/politique-scientifique/2005/2005021044#art:47 (band table: gap). rows: 1 = the ordonnateur decides; 2 = the commission de gestion decides.
     fr row 1: «soit inférieur à 50.000 EUR, hors prélèvements fiscaux»
@@ -1400,6 +1817,9 @@ def be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_rows : L
 theorem be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_check : check be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_s be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_dom (.and be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_dom (anyRow be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_rows)) = some [50000] := by decide
 theorem be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000 : Gap be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_s be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_dom be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_rows :=
   gap_of_check _ _ _ _ be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_exact : ∀ v, Valid be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_s v → (eval v be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_dom = true ∧ (∀ r ∈ be_arrete_politique_scientifique_2005_2005021044_a_2fcf84_gap_50000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50000) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1965/arrete-1965-03-23-271908, textes/arrete/1965/arrete-1965-03-23-271908#art:ct24 (band table: gap). rows: 1 = six-month compliance deadline; 2 = one-year compliance deadline.
     fr row 1: «Etablissements recevant plus de 500 personnes : six mois»
@@ -1410,6 +1830,9 @@ def fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_rows : Lis
 theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_check : check fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_s fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_dom (.and fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_dom (anyRow fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_rows)) = some [500] := by decide
 theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500 : Gap fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_s fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_dom fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_exact : ∀ v, Valid fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_s v → (eval v fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_dom = true ∧ (∀ r ∈ fr_textes_arrete_1965_arrete_1965_03_23_271908_art_b8a6fa_gap_500_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 500) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/1965/arrete-1965-03-23-271908, textes/arrete/1965/arrete-1965-03-23-271908#art:ct6 (band table: gap). rows: 1 = at least two normal exits totalling at least 3.60 m; 2 = one additional exit per extra fraction of 500 persons, total width up 3 m per fr.
     fr row 1: «Pour les établissements recevant moins de 500 personnes»
@@ -1420,6 +1843,9 @@ def fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_rows : Lis
 theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_check : check fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_s fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_dom (.and fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_dom (anyRow fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_rows)) = some [500] := by decide
 theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500 : Gap fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_s fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_dom fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_exact : ∀ v, Valid fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_s v → (eval v fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_dom = true ∧ (∀ r ∈ fr_textes_arrete_1965_arrete_1965_03_23_271908_art_f4ca61_gap_500_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 500) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/interieur/2024/2024006084, arrete/interieur/2024/2024006084#par:2~18 (band table: gap). rows: 1 = fee 79632 (when weight also exceeds 10 million EUR); 2 = fee 8494 (when weight does not exceed 10 million EUR).
     fr row 1: «qui durera plus de cinq ans et qui coûtera plus de dix millions d'euros»
@@ -1430,6 +1856,9 @@ def be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_rows : List Row :=
 theorem be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_check : check be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_s be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_dom (.and be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_dom (anyRow be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_rows)) = some [5] := by decide
 theorem be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5 : Gap be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_s be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_dom be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_rows :=
   gap_of_check _ _ _ _ be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_exact : ∀ v, Valid be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_s v → (eval v be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_dom = true ∧ (∀ r ∈ be_arrete_interieur_2024_2024006084_par_2_18_331910_gap_5_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 5) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/french-community/2019/2019010589, arrete/french-community/2019/2019010589#art:51 (band table: gap). rows: 1 = the Government is competent; 2 = the Minister is competent.
     fr row 1: «dont le montant estimé initial dépasse 5.000.000 EUR»
@@ -1440,6 +1869,9 @@ def be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_rows : 
 theorem be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_check : check be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_s be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_dom (.and be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_dom (anyRow be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_rows)) = some [5000000] := by decide
 theorem be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000 : Gap be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_s be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_dom be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_rows :=
   gap_of_check _ _ _ _ be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_exact : ∀ v, Valid be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_s v → (eval v be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_dom = true ∧ (∀ r ∈ be_arrete_french_community_2019_2019010589_art_51_e9bc09_gap_5000000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 5000000) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 15 years and under 20 years employment»
@@ -1450,6 +1882,9 @@ def ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_rows : List
 theorem ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_check : check ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_s ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_dom (.and ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_dom (anyRow ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_rows)) = some [20] := by decide
 theorem ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20 : Gap ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_s ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_dom ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_exact : ∀ v, Valid ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_s v → (eval v ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_20_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 20) = true) := gap_exact (by decide +kernel)
 
 /-- BE convention/emploi-travail/1995/1995031658, convention/emploi-travail/1995/1995031658#art:2 (band table: gap). rows: 1 = wage scale 1 (38-hour regime); 2 = wage scale 2 (37h30 regime).
     fr row 1: «Entreprises "moins de 50 travailleurs"»
@@ -1460,6 +1895,9 @@ def be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_rows : List
 theorem be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_check : check be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_s be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_dom (.and be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_dom (anyRow be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_rows)) = some [50] := by decide
 theorem be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50 : Gap be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_s be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_dom be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_rows :=
   gap_of_check _ _ _ _ be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_exact : ∀ v, Valid be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_s v → (eval v be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_dom = true ∧ (∀ r ∈ be_convention_emploi_travail_1995_1995031658_art_2_8bfe81_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /-- BE decret/french-community/2021/2021020568, decret/french-community/2021/2021020568#art:6 (band table: gap). rows: 1 = participation de 2.500 euros; 2 = participation de 5.000 euros.
     fr row 1: «2.500 euros si le chiffre d'affaires de l'éditeur de service est inférieur à 500.000 euros»
@@ -1470,6 +1908,9 @@ def be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_rows : Li
 theorem be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_check : check be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_s be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_dom (.and be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_dom (anyRow be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_rows)) = some [500000] := by decide
 theorem be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000 : Gap be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_s be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_dom be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_rows :=
   gap_of_check _ _ _ _ be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_exact : ∀ v, Valid be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_s v → (eval v be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_dom = true ∧ (∀ r ∈ be_decret_french_community_2021_2021020568_art_6_d45b27_gap_500000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 500000) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/agence-federale-pour-securite-chaine-alimentaire/2004/2004022709, arrete/agence-federale-pour-securite-chaine-alimentaire/2004/2004022709#art:3 (band table: gap). rows: 1 = double analysis required, mean compared to maximum; 2 = lot accepted.
     fr row 1: «si le résultat de la première analyse est de moins de 20 % inférieur ou supérieur à la teneur maximale»
@@ -1480,6 +1921,9 @@ def be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_rows : List
 theorem be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_check : check be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_s be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_dom (.and be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_dom (anyRow be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_rows)) = some [20] := by decide
 theorem be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20 : Gap be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_s be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_dom be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_rows :=
   gap_of_check _ _ _ _ be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_exact : ∀ v, Valid be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_s v → (eval v be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_dom = true ∧ (∀ r ∈ be_arrete_agence_federale_pour_securite_chaine_ali_f008fc_gap_20_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 20) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/arrete/2011/arrete-2011-03-22-754652, textes/arrete/2011/arrete-2011-03-22-754652#art:1 (band table: gap). rows: 1 = usury category 4°; 2 = usury category 6°.
     fr row 1: «d'un montant supérieur à 3 000 euros et inférieur à 6 000 euros»
@@ -1490,6 +1934,9 @@ def fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_rows : Li
 theorem fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_check : check fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_s fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_dom (.and fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_dom (anyRow fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_rows)) = some [6000] := by decide
 theorem fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000 : Gap fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_s fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_dom fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_rows :=
   gap_of_check _ _ _ _ fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_exact : ∀ v, Valid fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_s v → (eval v fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_dom = true ∧ (∀ r ∈ fr_textes_arrete_2011_arrete_2011_03_22_754652_art_125ea6_gap_6000_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 6000) = true) := gap_exact (by decide +kernel)
 
 /-- BE decret/french-community/2009/2009029312, decret/french-community/2009/2009029312#art:61 (band table: gap). rows: 1 = lump sum = (members/5) x 90 euros; 2 = lump sum = [(members/5 - 900) x 35] + 81000 euros.
     fr row 1: «si le mouvement de jeunesse compte moins de 4500 membres : (nombre de membres/5) X 90 euros»
@@ -1500,6 +1947,9 @@ def be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_rows : Lis
 theorem be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_check : check be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_s be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_dom (.and be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_dom (anyRow be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_rows)) = some [4500] := by decide
 theorem be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500 : Gap be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_s be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_dom be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_rows :=
   gap_of_check _ _ _ _ be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_exact : ∀ v, Valid be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_s v → (eval v be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_dom = true ∧ (∀ r ∈ be_decret_french_community_2009_2009029312_art_61_6038ee_gap_4500_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 4500) = true) := gap_exact (by decide +kernel)
 
 /-- BE loi/justice/2016/2016009070, loi/justice/2016/2016009070#art:8 (band table: gap). rows: 1 = réclusion de cinq ans à dix ans; 2 = réclusion de dix ans à quinze ans.
     fr row 1: «d'un mineur de plus de seize ans accomplis, le coupable subira la réclusion de cinq ans à dix ans»
@@ -1510,6 +1960,9 @@ def be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_rows : List Row := [((.cm
 theorem be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_check : check be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_s be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_dom (.and be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_dom (anyRow be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_rows)) = some [16] := by decide
 theorem be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16 : Gap be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_s be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_dom be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_rows :=
   gap_of_check _ _ _ _ be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_exact : ∀ v, Valid be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_s v → (eval v be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_dom = true ∧ (∀ r ∈ be_loi_justice_2016_2016009070_art_8_3c5da7_gap_16_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 16) = true) := gap_exact (by decide +kernel)
 
 /-- FR textes/decret/2017/decret-2017-1820, textes/decret/2017/decret-2017-1820#ann:v (band table: gap). rows: 1 = letter not before 30 days after notification to the administrative authority; 2 = letter not less than 7 working days after the preliminary interview.
     fr row 1: «Lorsque le licenciement concerne plus de 10 salariés dans une même période de trente jours dans une entreprise de moins de 50 salariés»
@@ -1520,6 +1973,9 @@ def fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_rows : List Row :
 theorem fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_check : check fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_s fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_dom (.and fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_dom (anyRow fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_rows)) = some [10] := by decide
 theorem fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10 : Gap fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_s fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_dom fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_rows :=
   gap_of_check _ _ _ _ fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_exact : ∀ v, Valid fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_s v → (eval v fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_dom = true ∧ (∀ r ∈ fr_textes_decret_2017_decret_2017_1820_ann_v_f0d142_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- BE autre/agence-federale-controle-nucleaire/2025/2025009449, autre/agence-federale-controle-nucleaire/2025/2025009449#text (band table: gap). rows: 1 = fee 79632; 2 = fee 8494.
     fr row 1: «d'un projet d'assainissement qui durera plus de cinq ans et qui coûtera plus de dix millions d'euros»
@@ -1530,6 +1986,9 @@ def be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_rows : List 
 theorem be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_check : check be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_s be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_dom (.and be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_dom (anyRow be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_rows)) = some [5] := by decide
 theorem be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5 : Gap be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_s be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_dom be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_rows :=
   gap_of_check _ _ _ _ be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_exact : ∀ v, Valid be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_s v → (eval v be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_dom = true ∧ (∀ r ∈ be_autre_agence_federale_controle_nucleaire_2025_2_aa874c_gap_5_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 5) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/1990/1990012934, arrete/emploi-travail/1990/1990012934#art:9 (band table: gap). rows: 1 = dismissal must concern at least 10 workers; 2 = dismissal must concern at least 10 p.c. of workers.
     fr row 1: «Pour les entreprises occupant plus de 20 travailleurs et moins de 100 travailleurs, le licenciement doit concerner au moins 10 travailleurs.»
@@ -1540,6 +1999,9 @@ def be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_rows : List Ro
 theorem be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_check : check be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_s be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_dom (.and be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_dom (anyRow be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_rows)) = some [100] := by decide
 theorem be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100 : Gap be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_s be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_dom be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_exact : ∀ v, Valid be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_s v → (eval v be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_1990_1990012934_art_9_9fca6b_gap_100_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 100) = true) := gap_exact (by decide +kernel)
 
 /-- BE ordonnance/brussels-capital/2026/2026002532, ordonnance/brussels-capital/2026/2026002532#art:31 (band table: gap). rows: 1 = deputy exercises the function under the accountant's responsibility; 2 = deputy temporarily assumes the function of regional accountant.
     fr row 1: «En cas d'absence de moins de 60 jours calendrier du comptable régional»
@@ -1550,6 +2012,9 @@ def be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_rows : List
 theorem be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_check : check be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_s be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_dom (.and be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_dom (anyRow be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_rows)) = some [60] := by decide
 theorem be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60 : Gap be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_s be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_dom be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_rows :=
   gap_of_check _ _ _ _ be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_exact : ∀ v, Valid be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_s v → (eval v be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_dom = true ∧ (∀ r ∈ be_ordonnance_brussels_capital_2026_2026002532_art_417255_gap_60_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 60) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 15 years and under 20 years employment»
@@ -1560,6 +2025,9 @@ def ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_rows : List
 theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_check : check ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_s ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_dom (.and ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_dom (anyRow ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_rows)) = some [20] := by decide
 theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20 : Gap ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_s ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_dom ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_exact : ∀ v, Valid ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_s v → (eval v ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1981_45_employment_regula_bff36e_gap_20_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 20) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment—»
@@ -1570,6 +2038,9 @@ def ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_rows : List
 theorem ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_check : check ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_s ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_dom (.and ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_dom (anyRow ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10 : Gap ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_s ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_dom ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_s v → (eval v ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1980_397_employment_regul_b5d663_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /-- BE arrete/emploi-travail/1996/1997012888, arrete/emploi-travail/1996/1997012888#art:2~2 (band table: gap). rows: 1 = agreement applies (if no union delegation instituted); 2 = agreement applies.
     fr row 1: «entreprises qui occupent habituellement en moyenne moins de 50 travailleurs»
@@ -1580,6 +2051,9 @@ def be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_rows : List R
 theorem be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_check : check be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_s be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_dom (.and be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_dom (anyRow be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_rows)) = some [50] := by decide
 theorem be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50 : Gap be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_s be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_dom be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_rows :=
   gap_of_check _ _ _ _ be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_exact : ∀ v, Valid be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_s v → (eval v be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_dom = true ∧ (∀ r ∈ be_arrete_emploi_travail_1996_1997012888_art_2_2_a866d6_gap_50_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 50) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment»
@@ -1590,6 +2064,9 @@ def ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_rows : List
 theorem ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_check : check ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_s ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_dom (.and ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_dom (anyRow ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10 : Gap ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_s ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_dom ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_s v → (eval v ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1982_85_employment_regula_5881a3_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
 
 /--
     en row 1: «Over 5 years and under 10 years employment»
@@ -1600,5 +2077,12 @@ def ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_rows : List
 theorem ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_check : check ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_s ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_dom (.and ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_dom (anyRow ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_rows)) = some [10] := by decide
 theorem ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10 : Gap ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_s ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_dom ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_rows :=
   gap_of_check _ _ _ _ ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_check
+/-- Exactly the part of the domain that no row reaches. -/
+theorem ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_exact : ∀ v, Valid ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_s v → (eval v ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_dom = true ∧ (∀ r ∈ ie_statutory_instruments_1979_393_employment_regul_9d13c2_gap_10_rows, eval v r.1 = false) ↔
+    eval v (.cmp 0 .eq 10) = true) := gap_exact (by decide +kernel)
+
+/-! Controls: that there is no fault, or that it is everywhere, is refused (one case). -/
+example : check be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_s (.and be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r1.1 be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r2.1) .ff ≠ none := by decide
+example : check be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_s (.and be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r1.1 be_arrete_interieur_2022_2022030950_art_13_7ccc3c_overlap_50_r2.1) .tt ≠ none := by decide
 
 end B3.Defects_v3

@@ -113,6 +113,12 @@ def K3.le : K3 → K3 → Prop
 /-- the joint operator of ES 17.1(c) and IT 3-bis in the main fact pattern -/
 def step (p : K3 × K3) : K3 × K3 := (K3.neg p.2, K3.neg p.1)
 
+/-- Exact: the joint operator has three fixed points, no answer at all and the two assignments of
+`actual_two_fixed_points`. The first lies below the others, so the cautious reading gives no answer. (The second half of
+`grounded_is_undetermined` alone says nothing: u is below everything.) -/
+theorem step_fixed (p : K3 × K3) : step p = p ↔ p = (.u, .u) ∨ p = (.t, .f) ∨ p = (.f, .t) := by
+  obtain ⟨a, b⟩ := p; cases a <;> cases b <;> decide
+
 theorem grounded_is_undetermined :
     step (.u, .u) = (.u, .u) ∧
     ∀ p : K3 × K3, step p = p → K3.le K3.u p.1 ∧ K3.le K3.u p.2 := by
@@ -187,3 +193,8 @@ theorem classification :
   decide
 
 #print axioms classification
+/-- The hypothesis `0 < n` of `residual_iff_exactly_one` is needed: with no state the rules hold and nobody grants. -/
+theorem residual_none (x : Fin 0 → Bool) : Residual 0 x ∧ ¬ ∃ i, ∀ j, x j = true ↔ j = i :=
+  ⟨fun i => i.elim0, fun ⟨i, _⟩ => i.elim0⟩
+#print axioms step_fixed
+#print axioms residual_none

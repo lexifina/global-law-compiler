@@ -1,4 +1,12 @@
 -- proof-id: pf-c1d00584cb2a
+/-! India, Argentina and Canada: a constitutional clause read by its words beside the outcome of the leading judgment, on fixed facts.
+India: Constitution art. 368(4)-(5) (no review of amendments), art. 323A (administrative tribunals), art. 124 with 124A (appointment of judges) and
+art. 31B (listed laws), each beside the basic-structure limit. Argentina: Constitution art. 99(4), new appointment at 75, before and after the 2017
+judgment. Canada: a law held unconstitutional whose invalidity is suspended (Constitution Act 1982 s. 52(1)).
+Each field is one condition (true = met). `impossible`, `selfPriority`, `partialStrike`, `restoredAge`, `delayCA` and `grantLink` hold for every case;
+the others are single cases that change one fact. `hierarchy`, `restoration` and `restrictedMandate` only show that a reading reduces to the other
+once its premise is given, and hold by unfolding.
+This compares readings; it does not say which is right. -/
 -- All outputs concern one specific power, condition or immunity, not ultimate success.
 -- 368: other jurisdictional requirements met. Is review barred by clause 4?
 structure Attempt where

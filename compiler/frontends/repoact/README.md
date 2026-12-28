@@ -5,12 +5,10 @@ Gazette-like units (`2:hu-kozlony`, `2:tr-gazette`) are shared with the gazette
 family: claimed here only until the reviewers split them.
 
 ## Interface (milestone 1)
-- `parse.parse(data: bytes, path: str) -> list[Line]`: classify each line
-  (front matter, heading, designation, quotation span, contents list, table, body).
-- `adapter.build(unit, rel_path, data, source) -> dict[str, list]`: tables for one
-  source file in the core row shapes (acquisition, source, text, rendition, tree,
-  node, reference, stated_count, index_act) and `_blobs`.
-- `run.py --unit U --shard N --out DIR`: writes `sNN/{manifest.json, tables/,
+- `adapter.emit(out, rec, data, keys, run) -> (tree_id, stats)`: appends the rows of one
+  source file to `out` in the core row shapes (acquisition, source, text, rendition, tree,
+  node, reference) and `_blobs`.
+- `run.py scope --out DIR`, then `run.py build --scope DIR --shards A-B [--workers N]`: writes `sNN/{manifest.json, tables/,
   blobs/, stats.jsonl}` as the UK pilot does; one stats line per tree with id,
   nodes, provisions, stated, sha_ok, unparsed, references, tree_id.
 

@@ -1,0 +1,39 @@
+{
+  "roots": {
+    "defect/contradiction": [
+      "proofs/lean/defect/other"
+    ],
+    "defect/dates": [
+      "proofs/lean/pipeline/dates"
+    ],
+    "improver/dates": [
+      "proofs/lean/pipeline/dates"
+    ],
+    "lib": [
+      "proofs/lean/pipeline/dates"
+    ],
+    "stream/sums-and-counts/exC-cz-247-1995-negative-vote-weight-r1": [
+      "proofs/lean/exploratory/other/explore-c/cz"
+    ],
+    "pipeline/numbering": [
+      "formal/lean/lawspec"
+    ],
+    "pipeline/fixed-point-or-circular-definition": [
+      "formal/lean/lawspec"
+    ],
+    "pipeline/threshold-or-boundary": [
+      "formal/lean/lawspec"
+    ],
+    "pipeline/general-lemma-or-test": [
+      "formal/lean/front"
+    ]
+  },
+  "controls": {
+    "improver/sums-and-counts/24/MutImp24a.lean": "Did not find an occurrence of the pattern",
+    "improver/sums-and-counts/25/MutImp25a.lean": "Type mismatch",
+    "improver/sums-and-counts/24/MutImp24b.lean": "Did not find an occurrence of the pattern",
+    "improver/sums-and-counts/25/MutImp25b.lean": "Type mismatch",
+    "pipeline/general-lemma-or-test/Test3Wrong.lean": "Function expected at"
+  },
+  "slow": {}
+}

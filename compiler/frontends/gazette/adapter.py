@@ -4060,6 +4060,7 @@ def emit_rows(out: dict, rec: dict, data: bytes, keys, run: str) -> tuple[str, d
             # the closing ends the open divisions: what follows (an attachment) is not inside them,
             # else a division would widen over this root-level signature (C03 overlap, W3 18 Dec)
             del stack[:]
+            trans[0] = None                # the transitional division is closed by it as well
             continue
         k = "provision" if whole else _kind(c["path"])
         if c.get("quoted_by"):

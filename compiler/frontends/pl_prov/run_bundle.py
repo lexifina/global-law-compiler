@@ -11,6 +11,7 @@ import argparse
 import json
 import os
 import shlex
+import shutil
 import socket
 import subprocess
 import sys
@@ -192,17 +193,27 @@ def act_chunks(sel, size):
     return chunks
 
 
-def run_shard(name, chunk, readme_rows, a, t_start, sel_all=()):
+def by_act(rows):
+    """{act: its (blob, path) rows}, in the order of rows."""
+    out = {}
+    for r in rows:
+        out.setdefault(adapter.act_of(r[1]), []).append(r)
+    return out
+
+
+def run_shard(name, chunk, readme_rows, a, whole_acts):
+    """whole_acts: by_act() of every selected file, not only this shard's."""
     t0 = time.time()
-    acts = sorted({adapter.act_of(p) for _, p in chunk})
+    here = by_act(chunk)
+    acts = sorted(here)
     rb = [(readme_rows[x], x) for x in acts if x in readme_rows]
     data = cat([s for s, _ in chunk] + [s for s, _ in rb], a.remote)
     files = [(p, d, s) for (s, p), d in zip(chunk, data[:len(chunk)])]
     readmes = {x: d for (_, x), d in zip(rb, data[len(chunk):])}
     withhold = set()
     for act in acts:     # an act split over shards: find its key collisions over the whole act
-        whole = [r for r in sel_all if adapter.act_of(r[1]) == act]
-        if len(whole) > sum(1 for _, p in chunk if adapter.act_of(p) == act):
+        whole = whole_acts.get(act, [])
+        if len(whole) > len(here[act]):
             wb = cat([s for s, _ in whole], a.remote)
             pb, _ = build([(p, d, s) for (s, p), d in zip(whole, wb)], a.run, readmes)
             files_of = {n["tree_id"]: n["ext"]["file"] for n in pb.rows("node") if n["kind"] == "instrument"}
@@ -211,6 +222,8 @@ def run_shard(name, chunk, readme_rows, a, t_start, sel_all=()):
     b, stats = build(files, a.run, readmes, withhold=withhold)
     dest = os.path.join(a.out, name)
     tmp = dest + ".tmp"
+    if os.path.exists(tmp):          # left by a failed shard; Bundle.save never removes files
+        shutil.rmtree(tmp)
     b.save(tmp)
     from glcv.checks import run_all
     lb = Bundle.load(tmp)
@@ -227,6 +240,10 @@ def run_shard(name, chunk, readme_rows, a, t_start, sel_all=()):
                 "replay": {"applicable": len(rp), "ok": sum(rp.values())},
                 "elapsed_s": round(time.time() - t0, 1)})
     ok = all(r["ok"] for r in res) and man["reload_digest_equal"] and all(rp.values())
+    kept = os.path.exists(dest)      # built by an earlier run: never replaced, so it must hold the same rows
+    if kept and Bundle.load(dest).digest() != b.digest():
+        print("%s holds another build; the new one is left in %s" % (dest, tmp), file=sys.stderr)
+        ok = False
     man["exit_code"] = 0 if ok else 1
     with open(os.path.join(tmp, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(man, f, sort_keys=True, indent=1)
@@ -237,8 +254,10 @@ def run_shard(name, chunk, readme_rows, a, t_start, sel_all=()):
                                 "references": 0, "effects": s["effects"], "state": s["state"],
                                 "kind": s["kind"], "replay_ok": rp.get(s["tree_id"]),
                                 "tree_id": s["tree_id"]}, sort_keys=True) + "\n")
-    if ok:
-        os.replace(tmp, dest) if not os.path.exists(dest) else None
+    if ok and kept:
+        shutil.rmtree(tmp)
+    elif ok:
+        os.replace(tmp, dest)
     return ok, man, dest if ok else tmp
 
 
@@ -256,16 +275,15 @@ def main():
     ap.add_argument("--shards", type=int, default=0, help="number of shards to build (0: all)")
     ap.add_argument("--publish", default=None, help='e.g. "lint-server:/data/lint/ast-store/glc-p4-pl/gen1"')
     a = ap.parse_args()
-    t_start = time.time()
     rows = listing(a.remote)
     readme_rows = {adapter.act_of(p): s for s, p in rows if p.endswith("/README.md") and p.count("/") == 3}
     sel = select(rows, a)
-    chunks = act_chunks(sel, a.shard)
+    chunks, whole_acts = act_chunks(sel, a.shard), by_act(sel)
     idx = range(a.first_shard, len(chunks) if not a.shards else min(len(chunks), a.first_shard + a.shards))
     allok = True
     for k in idx:
         name = "s%02d" % k
-        ok, man, path = run_shard(name, chunks[k], readme_rows, a, t_start, sel)
+        ok, man, path = run_shard(name, chunks[k], readme_rows, a, whole_acts)
         allok &= ok
         rep = {"shard": name, "ok": ok, "files": man["files"], "trees": man["trees"], "held": man["held"],
                "bad": man["validator_bad"], "replay": man["replay"], "elapsed_s": man["elapsed_s"]}

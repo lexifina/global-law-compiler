@@ -1,4 +1,9 @@
 -- proof-id: pf-e118245158e3
+/-! United States, Constitution art. I s. 10 cl. 1 ("No State shall ... pass any ... Law impairing the Obligation of Contracts") beside the test the
+Supreme Court applies to it (substantial impairment, then a significant public purpose pursued by reasonable means; Home Building & Loan Assn.
+v. Blaisdell, 290 U.S. 398 (1934), and later cases). `impairment` is the clause read by its words, `bar` the test.
+`contractBoundary` gives the exact cases in which the two differ; `contractControls` changes one fact at a time.
+This compares two readings; it does not say which is right. -/
 -- State enactment affecting an existing private contract. True = barred here.
 structure Change where
   core : Bool

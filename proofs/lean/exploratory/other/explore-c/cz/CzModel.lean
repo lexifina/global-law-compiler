@@ -1,4 +1,5 @@
 -- proof-id: pf-4bf08b8712d4
+import WllLemmas.Force
 /-!
 Czech Republic, Act No. 247/1995 Coll. (elections to Parliament), ss. 48-51
 as amended by Act No. 189/2021 Coll.: the exact seat procedure for the
@@ -180,6 +181,62 @@ def run (rd : Bool) (d : Nat) : Outcome := allocate rd (validD d) (votesD d) (na
 def okOutcome (o : Outcome) : Bool := o.lotFree && decide (72 ≤ o.totals.getD 3 0)
 def okAt (rd : Bool) (d : Nat) : Bool := thresholdOk d && okOutcome (run rd d)
 
+/-! The same procedure with every intermediate list worked out once (`okFast_eq`: equal to `okAt`), for the chunk checks. -/
+open WllLemmas.Force
+
+noncomputable def s48F {α : Type} (total : Nat) (vs : List Nat) (go : List Nat → α) : α :=
+  nat (rdiv (lsum vs) total) fun q => nats (vs.map (· % q)) fun rems =>
+    nat (total - lsum (vs.map (· / q))) fun left =>
+      nats (vs.map fun v => v / q + (if countGt (v % q) rems < left then 1 else 0)) go
+theorem s48F_eq {α : Type} (total : Nat) (vs : List Nat) (go : List Nat → α) : s48F total vs go = go (s48 total vs) := by
+  simp only [s48F, nat_eq, nats_eq]; rfl
+
+noncomputable def s50F {α : Type} (rd : Bool) (M : Nat) (vs : List Nat) (go : List Nat × List Nat × Bool → α) : α :=
+  nat (rdiv (lsum vs) (M + 2)) fun q => nats (vs.map (· / q)) fun a => nat (lsum a - M) fun over =>
+    pairs (vs.map (fun v => (v % q, v))) fun keys =>
+    pairs (((a.zip keys).filter (fun p => 0 < p.1)).map (·.2)) fun elig =>
+    listWith bool ((a.zip keys).map fun p => decide (0 < p.1) && decide (countLexLt p.2 elig < over)) fun lose =>
+    nats (List.zipWith (fun x l => if l then x - 1 else x) a lose) fun seats =>
+    nats (List.zipWith (fun v l => if l && rd then v % q + q else v % q) vs lose) fun rems =>
+    bool (decide (lsum seats = min (lsum a) M) && decide (over ≤ elig.length)) fun ok => go (seats, rems, ok)
+theorem s50F_eq {α : Type} (rd : Bool) (M : Nat) (vs : List Nat) (go : List Nat × List Nat × Bool → α) :
+    s50F rd M vs go = go (s50 rd M vs) := by
+  simp only [s50F, nat_eq, nats_eq, pairs_eq, bool_eq, listWith_eq _ bool_eq]; rfl
+
+noncomputable def regF {α : Type} (rd : Bool) : List Nat → List (List Nat) → (List (List Nat × List Nat × Bool) → α) → α
+  | m :: ms, v :: vs, go => s50F rd m v fun r => regF rd ms vs fun rs => go (r :: rs)
+  | _, _, go => go []
+theorem regF_eq {α : Type} (rd : Bool) : ∀ (ms : List Nat) (vs : List (List Nat)) (go : List (List Nat × List Nat × Bool) → α),
+    regF rd ms vs go = go (List.zipWith (fun m v => s50 rd m v) ms vs)
+  | [], _, _ => by simp [regF]
+  | _ :: _, [], _ => by simp [regF]
+  | m :: ms, v :: vs, go => by simp only [regF, s50F_eq, regF_eq rd ms vs, List.zipWith_cons_cons]
+
+/-- s.49 on given national totals; `thresholdOk` is the case `nationalD d`. -/
+def thresholdOn (nv : List (Nat × Nat)) (vt : Nat) : Bool :=
+  (List.range nv.length).all fun i =>
+    let vc := nv.getD i (0, 0)
+    passes vt vc.1 vc.2 == passIdx.contains i
+
+noncomputable def okRun (rd : Bool) (np valid : List Nat) (votes : List (List Nat)) : Bool :=
+  s48F 200 valid fun M => regF rd M votes fun reg =>
+  nats ((transpose4 (reg.map (·.1))).map lsum) fun s1 => rows (transpose4 (reg.map (·.2.1))) fun rp =>
+  nats (rp.map lsum) fun zb => nat (200 - lsum s1) fun k => nats (s51 k zb np).1 fun s2 =>
+  (decide (lsum M = 200) && reg.all (·.2.2) && (s51 k zb np).2 &&
+    (List.zipWith (fun n rs => decide (lsum (rs.map (fun r => if countGt r rs < n then 1 else 0)) = n)) s2 rp).all id) &&
+  decide (72 ≤ (List.zipWith (· + ·) s1 s2).getD 3 0)
+
+theorem okRun_eq (rd : Bool) (np valid : List Nat) (votes : List (List Nat)) :
+    okRun rd np valid votes = okOutcome (allocate rd valid votes np) := by
+  simp only [okRun, s48F_eq, regF_eq, nat_eq, nats_eq, rows_eq]; rfl
+
+noncomputable def okFast (rd : Bool) (d : Nat) : Bool :=
+  pairs (nationalD d) fun nv => nat (lsum (nv.map (·.1))) (thresholdOn nv) &&
+    nats (passIdx.map fun i => (nv.getD i (0, 0)).1) fun np => nats (validD d) fun valid => rows (votesD d) (okRun rd np valid)
+
+theorem okFast_eq (rd : Bool) (d : Nat) : okFast rd d = okAt rd d := by
+  simp only [okFast, okRun_eq, nat_eq, nats_eq, pairs_eq, rows_eq]; rfl
+
 def allIn (rd : Bool) (lo : Nat) : Nat → Bool
   | 0 => true
   | n + 1 => allIn rd lo n && okAt rd (lo + n)
@@ -198,3 +255,12 @@ theorem allIn_spec (rd : Bool) (lo : Nat) : ∀ n, allIn rd lo n = true → ∀ 
     rcases Nat.lt_succ_iff_lt_or_eq.mp hd with h1 | h1
     · exact allIn_spec rd lo n h.1 d h1
     · subst h1; exact h.2
+
+/-- The chunk check through the fast form. -/
+noncomputable def allFast (rd : Bool) (lo : Nat) : Nat → Bool
+  | 0 => true
+  | n + 1 => allFast rd lo n && nat (lo + n) (okFast rd)
+
+theorem allFast_eq (rd : Bool) (lo : Nat) : ∀ n, allFast rd lo n = allIn rd lo n
+  | 0 => rfl
+  | n + 1 => by rw [allFast, allIn, allFast_eq rd lo n, nat_eq, okFast_eq]

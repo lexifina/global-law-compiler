@@ -49,8 +49,6 @@ theorem exactCover (t : List Band) : check t = true ↔ ∀ x, count t x = 1 := 
   · exact fun h x _ => h x
 
 
-set_option maxRecDepth 4096
-set_option maxHeartbeats 3000000
 -- spain-law/estatal/ley-organica/1985/BOE-A-1985-11672/acientosetentaynueve.md; index = residents - 1
 def ES : List Band := [⟨0,some 100⟩, ⟨100,some 250⟩, ⟨250,some 1000⟩, ⟨1000,some 2000⟩, ⟨2000,some 5000⟩, ⟨5000,some 10000⟩, ⟨10000,some 20000⟩, ⟨20000,some 50000⟩, ⟨50000,some 100000⟩, ⟨100000,none⟩]
 theorem passES : ∀ x, count ES x = 1 := (exactCover _).mp (by decide)

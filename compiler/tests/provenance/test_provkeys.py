@@ -1,7 +1,7 @@
-"""Provenance keys (compiler/ids/provkeys.py; SPEC.md v1.1 of the provenance fix)."""
+"""Provenance keys (compiler/provenance/provkeys.py; SPEC.md v1.1 of the provenance fix)."""
 import pytest
 
-from compiler.provenance import provkeys as pk
+from compiler.provenance import model, provkeys as pk
 from compiler.ids.canon import IdentityError, is_key, is_minted
 from compiler.ids.registry import Registry
 
@@ -227,3 +227,9 @@ def test_text_identity_is_order_and_title_free():
     a2 = [dict(r, title=None) if r["act_id"].endswith("anexa-2") else r for r in a]
     k = lambda rows: {r["prov_id"]: r["address"] for r in rows}
     assert k(pk.unit_addresses("national", META, a, p)) == k(pk.unit_addresses("national", META, a2, p2))
+
+
+def test_every_level_the_resolver_reads_is_a_valid_level():
+    for level in model.LEVELS:                                # idx-fix2, a private corrected copy, was missing here
+        rec = {"schema": "glc-prov/1", "artefact": {"kind": "lean_theorem", "id": "T"}, "places": [{"level": level}]}
+        assert "place0.level" not in pk.check_record(rec)

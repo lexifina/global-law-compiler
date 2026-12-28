@@ -77,8 +77,8 @@ def content(text: str) -> dict:
             "chars": sum(len(x) for x in body), "sents": _sentences(rest), "emb": emb}
 
 
-def content_facts(history: str, specs: list[str]) -> dict:
-    """content() for each 'sha:path' (one cat-file process); None when unreadable."""
+def cat(history: str, specs: list[str]) -> dict:
+    """(blob id, bytes) of each 'revision:path' (one cat-file process); None when unreadable."""
     env = dict(os.environ, GIT_NO_LAZY_FETCH="1")
     p = subprocess.run(["git", "-C", history, "-c", "gc.auto=0", "cat-file", "--batch"],
                        input="\n".join(specs).encode() + b"\n", env=env,
@@ -92,10 +92,15 @@ def content_facts(history: str, specs: list[str]) -> dict:
             res[spec] = None
             continue
         size = int(head[2])
-        res[spec] = content(data[pos:pos + size].decode("utf-8", "replace"))
-        res[spec]["blob"] = head[0].decode()
+        res[spec] = head[0].decode(), data[pos:pos + size]
         pos += size + 1
     return res
+
+
+def content_facts(history: str, specs: list[str]) -> dict:
+    """content() for each 'sha:path'; None when unreadable."""
+    return {spec: got and dict(content(got[1].decode("utf-8", "replace")), blob=got[0])
+            for spec, got in cat(history, specs).items()}
 
 
 def _key(fx: dict, path: str):
@@ -437,10 +442,9 @@ def build(commits: list[dict], cfacts: dict, planted: bool = False) -> list[dict
                 if fx is None:                   # unreadable blob: no lineage claim
                     # the earlier state no longer describes this path: clear it, so
                     # the next modification is compared with nothing (unknown)
-                    state.pop(cur, None)
-                    last_date.pop(cur, None)
+                    held, since = state.pop(cur, None), last_date.pop(cur, None)
                     rows.append(_row(a, None, (cur, None), "unknown", "repository_record",
-                                     "low", last_date.get(cur), vf, c,
+                                     "low", since if held else None, vf, c,
                                      note="blob not readable"))
                     continue
                 prev = state.get(cur)

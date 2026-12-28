@@ -18,10 +18,10 @@ from urllib.parse import parse_qsl, urlsplit
 from compiler.ids.canon import IdentityError, digest, is_sha256, norm_text, sha256_hex
 from compiler.ids.keys import pexpr_key
 from compiler.ids.registry import key_token
+from compiler.provenance.model import LEVELS
 
 PROV_SCHEMA = "glc-prov/1"
 SNAPSHOT_FORM = "glc-snapshot/1"
-LEVELS = ("national", "nat2", "sub", "local", "intl", "idx-fix", "jud")
 ACT_BASES = ("eli", "celex", "url", "h", "t")
 MIN_TITLE = 24            # a shorter title ("Anexa", "Regulament") never names an act alone
 _ELI = re.compile(r"/eli/([^?#]+)", re.I)

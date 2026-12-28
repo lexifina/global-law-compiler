@@ -13,6 +13,7 @@ structure Flat where
   request : Bool
   attending : Bool
   yes : Bool
+deriving DecidableEq
 structure First where
   flats : List Flat
   year : Nat
@@ -69,4 +70,32 @@ theorem witness : base meeting ∧ support meeting ∧ ∀ rep c years,
 #print axioms reachable
 #print axioms incompatible
 #print axioms witness
+/-- Exact, every building whose flats are listed once each, whatever else holds of the meeting: some choice of
+representatives allows a committee of three iff there are at least three flats. -/
+theorem formation_any_iff (m : First) (h : m.flats.Nodup) :
+    (∃ rep c years, formation (assembly m rep) c years) ↔ 3 ≤ m.flats.length := by
+  constructor
+  · rintro ⟨rep, c, years, f⟩
+    exact Nat.le_of_not_lt fun small => incompatible m small rep c years f
+  · intro big
+    let rep : Flat → Person := fun f => if f = m.flats[0] then 0 else if f = m.flats[1] then 1 else 2
+    have ne (i j : Nat) (hi : i < m.flats.length) (hj : j < m.flats.length) (hij : j < i) : m.flats[i] ≠ m.flats[j] :=
+      (List.pairwise_iff_getElem.1 h j i hj hi hij).symm
+    refine ⟨rep, [0,1,2], 2, rfl, by decide, rfl, fun p hp => ?_⟩
+    have at0 : rep m.flats[0] = 0 := by simp [rep]
+    have at1 : rep m.flats[1] = 1 := by simp [rep, ne 1 0 (by omega) (by omega) (by decide)]
+    have at2 : rep m.flats[2] = 2 := by
+      simp [rep, ne 2 0 (by omega) (by omega) (by decide), ne 2 1 (by omega) (by omega) (by decide)]
+    simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+    rcases hp with rfl | rfl | rfl
+    · exact List.mem_map.2 ⟨_, List.getElem_mem _, at0⟩
+    · exact List.mem_map.2 ⟨_, List.getElem_mem _, at1⟩
+    · exact List.mem_map.2 ⟨_, List.getElem_mem _, at2⟩
+
+/-- Exact, every first meeting that meets the base conditions: a committee of three can be chosen for some choice of
+representatives iff the building has at least three flats. The planted fault is a building of three. -/
+theorem formation_iff (m : First) (h : base m) :
+    (∃ rep c years, formation (assembly m rep) c years) ↔ 3 ≤ m.flats.length := by
+  exact formation_any_iff m ((List.pairwise_map.1 h.2.2.2.1).imp fun k e => k (congrArg _ e))
 end SY55
+#print axioms SY55.formation_iff

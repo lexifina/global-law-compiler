@@ -1,4 +1,5 @@
 # proof-id: pf-ec85871b6d45
+# not-a-proof: records file digests; no claim about a law
 import hashlib,json,re
 s=json.load(open('source.json')); p=s['p']
 f='model/Time.lean';body=open('Time.in').read();sha=lambda x:hashlib.sha256(x.encode()).hexdigest()

@@ -1,7 +1,5 @@
 -- proof-id: pf-2e9f84071ef3
 import WllLemmas.MandatoryRoster
-set_option maxRecDepth 4096
-set_option maxHeartbeats 1500000
 namespace Iasi
 -- Art 1 “Se aprobă repartizarea ... finanțate de la bugetul de stat ... anul universitar 2008-2009”
 -- Art 8 “alocate de Ministerul Educației, Cercetării și Tineretului prin prezentul ordin”
@@ -45,17 +43,46 @@ theorem attainable : base published (List.range 462) [460,461] trial := by
     all_goals first | exact List.nodup_range' .. | simp | skip
     all_goals intro x hx; simp [List.mem_range'] at hx; simp; omega
 
+/-- Only the printed field sizes and more than 460 different places are used: no year, stage, tag or field content. -/
+theorem fields_hold (g : List (List Nat)) (fields : g.map List.length = sizes) : g.flatten.length = 460 := by
+  rw [List.length_flatten, fields]; decide
+
+theorem obstruction_any (p : List Nat) (g : List (List Nat)) (uniq : p.Nodup) (n : 460 < p.length)
+    (fields : g.map List.length = sizes) : ¬ complete p g :=
+  WllLemmas.MandatoryRoster.excess p 460 uniq n g.flatten (Nat.le_of_eq (fields_hold g fields))
+
+/-- Nor do smaller fields help: any fields that together print at most 460 places leave one out. -/
+theorem obstruction_upto (p : List Nat) (g : List (List Nat)) (uniq : p.Nodup) (n : 460 < p.length)
+    (fields : (g.map List.length).sum ≤ 460) : ¬ complete p g :=
+  WllLemmas.MandatoryRoster.excess p 460 uniq n g.flatten (by rw [List.length_flatten]; exact fields)
+
 theorem obstruction (c : Case) (p t : List Nat) (g : List (List Nat))
     (h : base c p t g) (duty : complete p g) : False := by
   obtain ⟨_,_,uniq,n,_,_,_,fields,_⟩ := h
-  have limit : g.flatten.length ≤ 460 := by rw [List.length_flatten, fields]; decide
-  unfold complete at duty
-  apply WllLemmas.MandatoryRoster.excess p 460 uniq (by omega) g.flatten limit
-  exact duty
+  exact obstruction_any p g uniq (by omega) fields duty
 
 theorem asIssued : ¬ complete (List.range 462) trial :=
   obstruction published _ _ _ attainable
 #print axioms attainable
 #print axioms obstruction
 #print axioms asIssued
+/-- Exact need: whatever the places, the fields printed in row 30 hold 460 entries, so at least two of the 462 places
+are in no field. The planted fault is a row of 460. -/
+theorem left_over (c : Case) (p t : List Nat) (g : List (List Nat)) (h : base c p t g) :
+    g.flatten.length = 460 ∧ p.length = g.flatten.length + 2 := by
+  have e := fields_hold g h.2.2.2.2.2.2.2.1
+  exact ⟨e, by rw [e]; exact h.2.2.2.1⟩
+theorem covered_control : complete (List.range 460) trial := by
+  intro x hx
+  have hx := List.mem_range.1 hx
+  simp only [trial, List.mem_flatten]
+  by_cases a : x < 37
+  · exact ⟨List.range' 0 37, by simp, List.mem_range'_1.2 (by omega)⟩
+  by_cases b : x < 284
+  · exact ⟨List.range' 37 247, by simp, List.mem_range'_1.2 (by omega)⟩
+  by_cases d : x < 368
+  · exact ⟨List.range' 284 84, by simp, List.mem_range'_1.2 (by omega)⟩
+  · exact ⟨List.range' 368 92, by simp, List.mem_range'_1.2 (by omega)⟩
 end Iasi
+#print axioms Iasi.left_over
+#print axioms Iasi.covered_control

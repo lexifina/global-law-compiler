@@ -5,13 +5,13 @@ sha), so the trace check sees exactly the artefacts whose proofs are checked and
 together: an artefact is VERIFIED only when it compiles (pass) and its places resolve.
 One JSON line per artefact in `out`; the summary counts artefacts and places by status.
 A Python file counts as a Z3 artefact only if it imports z3. Lake build folders are skipped."""
+import contextlib
 import json
 import os
 import re
 
-from .gate import check_artefact, index_registry, records_for
-from .model import COPIES, ORDER
-from .store import iter_registry_records
+from .gate import check_artefact, check_record, prefetch_records, records_for
+from .model import COPIES, ORDER, artefact_of, artefact_text, places_of, reference_of
 
 DEFAULT = ("**/*.lean", "**/*.smt2", "**/*.py")
 SKIP = ("/.lake/", "/lake-packages/", "/__pycache__/", "/.git/", "/node_modules/")
@@ -42,6 +42,24 @@ class NoStore:
 
     def quote_places(self, k):
         return []
+
+
+@contextlib.contextmanager
+def _whole_file(out):
+    """The output file of a run, or None without a path: it takes its name only when the run ends without an
+    exception, so a run that stops half way never replaces the last complete output with a cut one."""
+    if not out:
+        yield None
+        return
+    tmp = out + ".tmp"
+    try:
+        with open(tmp, "w", encoding="utf-8") as fh:
+            yield fh
+    except BaseException:
+        with contextlib.suppress(OSError):
+            os.remove(tmp)
+        raise
+    os.replace(tmp, out)
 
 
 def artefacts(root, patterns=None):
@@ -80,22 +98,21 @@ def scan(root, src, patterns=None, out=None, registries=None, inventory=None):
     from .store import FileIndex, registry_globs
     regs = [FileIndex(registries if registries is not None else registry_globs())]
     counts, places, both, kinds, files, failed, with_rec = {}, {}, 0, {}, 0, 0, 0
-    fh = open(out + ".tmp", "w", encoding="utf-8") if out else None
     items = list(from_inventory(inventory) if inventory else artefacts(root, patterns))
     if hasattr(src, "prefetch"):            # one store query for every key, then one index read per unit
         keys, nodes = set(), set()
         for f, _ in items:
             if os.path.isfile(f):
                 for r in records_for(f, regs)[0]:
-                    for pl in (r.get("places") or []) if isinstance(r, dict) else []:
-                        if isinstance(pl, dict) and isinstance(pl.get("provision_key"), str):
+                    for pl in places_of(r):
+                        if isinstance(pl.get("provision_key"), str):
                             keys.add(pl["provision_key"])
                             nodes.add((pl.get("level"), pl.get("unit")))
         src.prefetch(sorted(keys))
         if hasattr(src, "prefetch_texts"):
             src.prefetch_texts([(lv, o["unit"], o["prov_id"]) for k in keys for o in src.occurrences(k)
                                 for lv in {o["level"]} | {l for l, u in nodes if u == o["unit"] and l in COPIES}])
-    try:
+    with _whole_file(out) as fh:
         for f, comp in items:
             files += 1
             if not os.path.isfile(f):
@@ -120,10 +137,6 @@ def scan(root, src, patterns=None, out=None, registries=None, inventory=None):
             if fh:
                 fh.write(json.dumps({"file": f, "ok": v["ok"], "status": v["status"], "compile": cst,
                                      "verified": verified, "reasons": v["reasons"][:6]}, ensure_ascii=False) + "\n")
-    finally:
-        if fh:
-            fh.close()
-            os.replace(out + ".tmp", out)
     return {"root": root, "inventory": inventory, "release": getattr(src, "release", None), "artefacts": files,
             "with_record": with_rec, "resolved_or_method": files - failed, "failed": failed,
             "verified_compiled_and_resolved": both, "by_status": counts, "places": places, "by_kind": kinds}
@@ -162,33 +175,19 @@ def confirm(src, registries=None, level=None, unit=None, out=None, records=None,
     shard=(i, n) takes every n-th record (parallel runs; merge the summaries). Records that use places_by_reference
     are resolved after the others, through their target's result. Summary: records and places by status, per
     artefact kind and per registry file; `share_resolved` = RESOLVED records / all records."""
-    from .gate import check_record
-    from .model import reference_of
     if records is not None:
         rows = [("given", r) for k, r in enumerate(records) if not shard or k % shard[1] == shard[0]]
     else:
         rows = list(_registry_rows(registries, shard))
     if level or unit:
-        rows = [(f, r) for f, r in rows if any(isinstance(p, dict) and (not level or p.get("level") == level)
-                                               and (not unit or p.get("unit") == unit) for p in r.get("places") or [])]
-    if hasattr(src, "prefetch"):
-        keys = sorted({p["provision_key"] for _, r in rows for p in r.get("places") or []
-                       if isinstance(p, dict) and isinstance(p.get("provision_key"), str)})
-        src.prefetch(keys)
-        if hasattr(src, "prefetch_texts"):
-            want = set()
-            for _, r in rows:
-                for p in r.get("places") or []:
-                    if isinstance(p, dict) and isinstance(p.get("provision_key"), str):
-                        for o in src.occurrences(p["provision_key"]):
-                            want.add((p.get("level"), o["unit"], o["prov_id"]))
-            src.prefetch_texts(sorted(want, key=str))
+        rows = [(f, r) for f, r in rows if any((not level or p.get("level") == level) and (not unit or p.get("unit") == unit)
+                                               for p in places_of(r))]
+    prefetch_records(src, [r for _, r in rows])
     direct = [(f, r) for f, r in rows if reference_of(r) is None]
     refs = [(f, r) for f, r in rows if reference_of(r) is not None]
     deferred = []
     if defer_refs:            # sharded runs: a reference takes its target's status at the merge (resolve_references)
-        deferred = [[(r.get("artefact") or {}).get("id"), reference_of(r), os.path.basename(f),
-                     (r.get("artefact") or {}).get("kind")] for f, r in refs]
+        deferred = [[artefact_of(r).get("id"), reference_of(r), os.path.basename(f), artefact_of(r).get("kind")] for f, r in refs]
         refs = []
     memo = {}
     try:
@@ -196,16 +195,15 @@ def confirm(src, registries=None, level=None, unit=None, out=None, records=None,
     except AttributeError:
         pass
     by_kind, by_status, places, by_source, done = {}, {}, {}, {}, {}
-    fh = open(out + ".tmp", "w", encoding="utf-8") if out else None
-    try:
+    with _whole_file(out) as fh:
         for f, r in direct + refs:
             v = check_record(r, src)
-            aid = (r.get("artefact") or {}).get("id") if isinstance(r, dict) else None
+            aid = artefact_text(r, "id") or None
             if reference_of(r) is None and aid is not None:      # what a reference to this id will see
                 old = done.get(aid)
                 done[aid] = v["status"] if old is None else min((old, v["status"]), key=ORDER.index)
                 memo[aid] = (done[aid], ["%s" % done[aid]])
-            kind = (r.get("artefact") or {}).get("kind") if isinstance(r, dict) else None
+            kind = artefact_text(r, "kind") or None
             for d, k in ((by_kind, kind or "?"), (by_source, os.path.basename(f))):
                 e = d.setdefault(k, {})
                 e[v["status"]] = e.get(v["status"], 0) + 1
@@ -215,10 +213,6 @@ def confirm(src, registries=None, level=None, unit=None, out=None, records=None,
             if fh:
                 fh.write(json.dumps({"artefact": aid, "kind": kind, "source": os.path.basename(f), "ok": v["ok"],
                                      "status": v["status"], "reasons": v["reasons"][:4]}, ensure_ascii=False) + "\n")
-    finally:
-        if fh:
-            fh.close()
-            os.replace(out + ".tmp", out)
     n = len(rows) - len(deferred)
     return {"release": getattr(src, "release", None), "records": n, "deferred": deferred, "by_status": by_status, "by_kind": by_kind,
             "by_source": by_source, "places": places, "references": len(refs),

@@ -1,5 +1,6 @@
 -- proof-id: pf-b3779acbc66e
 import Init
+import WllLemmas.AwardExact
 namespace TweedeKamer
 -- Admitted lists after consolidation. All have different nominees and names.
 -- H11: “dezelfde aanduiding van een politieke groepering ... of waarvan de eerste kandidaat dezelfde is”
@@ -43,4 +44,23 @@ theorem blocked : ¬ firstStep := by
   exact no hi
 #print axioms tally
 #print axioms blocked
+-- The same for any poll, 150 seats, exact quota: list i is below the quota iff votes_i * 150 < total.
+open WllLemmas.ShareGate WllLemmas.QuotaFloor in
+/-- Exact: some poll leaves every one of n lists below the quota (so no remainder seat can be given under P7(2)) iff
+there are at least 151 lists. The planted fault is 150 lists: some list then always reaches the quota. -/
+theorem all_below_exact (n : Nat) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 1 seats vs.sum v) ↔ count ≤ n := by
+  rw [allFail_iff 1 seats n, Nat.one_mul]
+  exact Iff.rfl
+
+open WllLemmas.ShareGate in
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 1 seats vs.sum v) ↔ count ≤ n := all_below_exact n
+
+open WllLemmas.ShareGate in
+/-- Exact for lists with the same number of votes: they reach the quota iff there are at most 150 of them. -/
+theorem equal_iff (n v : Nat) (hv : 0 < v) : passes 1 seats (n * v) v ↔ n ≤ seats := by
+  rw [WllLemmas.AwardExact.equal_passes_iff 1 seats n v hv, Nat.one_mul]
 end TweedeKamer
+#print axioms TweedeKamer.all_below_iff
+#print axioms TweedeKamer.equal_iff

@@ -1,4 +1,5 @@
 # proof-id: pf-322c82942b5c
+# not-a-proof: checks the stored record; no claim about a law
 from pathlib import Path as P
 import json,re,hashlib
 records=list(map(json.loads,open('provenance.jsonl'))); assert len(records)==5

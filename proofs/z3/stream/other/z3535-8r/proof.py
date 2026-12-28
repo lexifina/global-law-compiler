@@ -1,88 +1,35 @@
 # proof-id: pf-8c8ebc19b2b1
-"""z3535-8r (supersedes z3535-8). FI Työntekijän eläkelaki 395/2006 (TyEL) §87(2) dead revision trigger.
-Over EVERY history (integer month indices, arbitrary start, death, survivor-pension end and calendar
-year), with EVERY one-off increase (kertakorotus) the act provides. Full-act scan of the held
-laki/2006/395 (233 files): kertakorotus is ADDED only in §81(1) and §84 last paragraph (two branches);
-§§34, 92, 94, 175 mention it without adding one; §84(3) adds nothing.
-Run: PYTHONPATH=<lib/z3> python proof.py [seed]
+"""Finland, employees pensions act (395/2006), section 87(2): the event that should trigger a revision of the family pension never happens.
+Text: 87(2) "tarkistetaan myös, kun perhe-eläkkeen perusteena olevaan työkyvyttömyyseläkkeeseen lisätään 84 §:n 3 momentin mukaisesti kertakorotus";
+81(1) "työkyvyttömyyseläkkeeseen lisätään kertakorotus sen kalenterivuoden alusta, johon mennessä eläkkeen alkamisesta on kulunut viisi
+kalenterivuotta"; 84 last paragraph "maksussa olevaan perhe-eläkkeeseen lisätään kertakorotus"; 58 the family pension is paid from the month after
+the death; 113(1) a pension is paid to the end of the month in which the right ends.
+Encoded: months as whole numbers without limit. s start of the disability pension, d death, e end of the family pension, t the increase, year Y.
+Assumed: sections 81(1) and 84 are the only ones that add an increase (the held text was searched for "kertakorotus": sections 34, 92, 94 and 175
+name it and add none).
 """
-import sys, json
-import z3
-import wll_z3 as w
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-seed = int(sys.argv[1]) if len(sys.argv) > 1 else 0
-M = sys.argv[2:]  # mutant names, for the mutation test
-
-I = z3.Int
-s, d, e, t, Y, src, obj, basis = (I(n) for n in ['s', 'd', 'e', 't', 'Y', 'src', 'obj', 'basis'])
-S81, S84_3, S84A, S84B = 81, 843, 8461, 8462       # source of the increase
-DIS, SURV = 0, 1                                    # object the increase is added to
-ACTUAL, NOTIONAL = 0, 1                             # §84(1) pension received vs §84(2) notional pension
-
-def disInPayment(m):
-    # §84(1) basis 'edunjättäjän kuollessaan saaman ... täyden työkyvyttömyyseläkkeen': received pension.
-    # §113(1) 'Eläkettä maksetaan sen kalenterikuukauden loppuun, jonka aikana oikeus eläkkeen saamiseen
-    # on lakannut': the worker's own pension is paid to the end of the month of death (right ends at death).
-    # §84(2) notional pension ('olisi saanut') is never in payment.
-    if 'M1' in M:                                    # M1: worker's pension paid past the death month
-        return z3.And(basis == ACTUAL, s <= m)
-    return z3.And(basis == ACTUAL, s <= m, m <= d)
-
-def survInPayment(m):
-    # §58 'Perhe-eläkettä maksetaan edunjättäjän kuolemaa seuraavan kuukauden alusta.'
-    return z3.And(d + 1 <= m, m <= e)
-
-rules = [
-    ('domain', z3.And(s >= 0, d >= 0, e >= d + 1, z3.Or(basis == ACTUAL, basis == NOTIONAL),
-                      z3.Or(obj == DIS, obj == SURV),
-                      z3.Implies(basis == ACTUAL, s <= d),  # died while on the received pension
-                      # exhaustive full-act scan: every kertakorotus addition has one of these sources
-                      z3.Or(src == S81, src == S84_3, src == S84A, src == S84B))),
-    # §81(1) 'Työntekijän työkyvyttömyyseläkkeeseen lisätään kertakorotus sen kalenterivuoden alusta,
-    # johon mennessä eläkkeen alkamisesta on kulunut viisi kalenterivuotta.'
-    ('s81', z3.Implies(src == S81, z3.And(obj == DIS, t == 12 * Y, 12 * Y >= 12 * (s / 12) + 60,
-                                          disInPayment(t)))),
-    # §84(3) 'Perhe-eläkkeen perusteessa ei oteta huomioon 92–94 §:n mukaista edunjättäjän eläkkeen
-    # vähennystä.' No increase is added under it.
-    ('s84_3', z3.Implies(src == S84_3, z3.BoolVal('M3' in M))),
-    # §84 last para, first branch: 'Jos edunjättäjä oli kuollessaan työkyvyttömyyseläkkeellä, johon ei
-    # sisältynyt 81 §:ssä tarkoitettua kertakorotusta, maksussa olevaan perhe-eläkkeeseen lisätään
-    # kertakorotus sen kalenterivuoden alusta ...'
-    ('s84_last_a', z3.Implies(src == S84A, z3.And(obj == (DIS if 'M2' in M else SURV), basis == ACTUAL,
-                                                  t == 12 * Y, survInPayment(t)))),
-    # second branch: 'Jos edunjättäjä ei ollut kuollessaan eläkkeellä, kertakorotus lisätään maksussa
-    # olevaan perhe-eläkkeeseen sen kalenterivuoden alusta ...'
-    ('s84_last_b', z3.Implies(src == S84B, z3.And(obj == (DIS if 'M2' in M else SURV), basis == NOTIONAL,
-                                                  t == 12 * Y, survInPayment(t)))),
-]
-
-# §87(2) 'Perhe-eläkkeen määrä tarkistetaan myös, kun perhe-eläkkeen perusteena olevaan
-# työkyvyttömyyseläkkeeseen lisätään 84 §:n 3 momentin mukaisesti kertakorotus. Tällöin perhe-eläke
-# tarkistetaan samasta ajankohdasta kuin kertakorotus lisätään.' A revision of a survivor pension in
-# payment at the time of the addition.
-trigger = [('object_disability', obj == DIS), ('survivor_in_payment', survInPayment(t))]
-cited = [('cited_84_3', src == S84_3)]
-last = [('cited_84_last', z3.Or(src == S84A, src == S84B))]
-
-def run(label, tracked):
-    res, info = w.satisfiable_with_core(tracked, seed)
-    key = w.formula_key([f for _, f in tracked], label)
-    if not M and w.memo_get(key) is None:   # MEMOIZE: store the unmutated results once
-        w.memo_put(key, res, info, 0, 'RDLN-I z3535-8r')
-    print(json.dumps({'query': label, 'result': res, 'detail': info, 'key': key[:16]}, ensure_ascii=False))
-    return res
-
-out = {}
-out['Q1_as_written'] = run('Q1 §87(2) as written (cited §84(3))', rules + trigger + cited)
-out['Q2_any_source'] = run('Q2 reference deleted: any increase the act adds', rules + trigger)
-out['Q3_reference_to_last'] = run('Q3 reference repaired to §84 last para only', rules + trigger + last)
-# liveness controls: each addition rule fires on some history; survivor-pension increases do occur
-out['L81'] = run('L81 §81 increase happens', rules + [('pick', src == S81)])
-out['L84a'] = run('L84a §84 last para (a) happens', rules + [('pick', src == S84A)])
-out['L84b'] = run('L84b §84 last para (b) happens', rules + [('pick', src == S84B)])
-out['L_surv_revision'] = run('L revision with object survivor pension, source §84 last para',
-                             rules + [('obj', obj == SURV), trigger[1]] + last)
-print(json.dumps({'mutants': M, 'summary': out}))
-expect = {'Q1_as_written': 'unsat', 'Q2_any_source': 'unsat', 'Q3_reference_to_last': 'unsat',
-          'L81': 'sat', 'L84a': 'sat', 'L84b': 'sat', 'L_surv_revision': 'sat'}
-sys.exit(0 if out == expect else 3)
+s, d, e, t, Y, source, target = Ints('s d e t Y source target'); actual = Bool('pension_was_paid')
+S81, S84_3, S84a, S84b = 81, 843, 8461, 8462; DISABILITY, FAMILY = 0, 1
+def law(paid_after_death=False, s84_to_disability=False, s84_3_adds=False):
+    own = And(actual, s <= t, *([] if paid_after_death else [t <= d])); family = And(d + 1 <= t, t <= e)
+    goes = DISABILITY if s84_to_disability else FAMILY
+    return [e >= d + 1, Or(target == DISABILITY, target == FAMILY), Implies(actual, s <= d), Or(*[source == v for v in (S81, S84_3, S84a, S84b)]), t == 12 * Y,
+            Implies(source == S81, And(target == DISABILITY, t >= 12 * (s / 12) + 60, own)), Implies(source == S84_3, BoolVal(s84_3_adds)),
+            Implies(source == S84a, And(target == goes, actual, family)), Implies(source == S84b, And(target == goes, Not(actual), family))]
+event = [target == DISABILITY, d + 1 <= t, t <= e]           # an increase to the disability pension while the family pension is paid
+check('the event under section 84(3), as written', 'unsat', law(), event, source == S84_3)
+check('the event from any source, the reference struck out', 'unsat', law(), event)
+check('the event with the reference corrected to the last paragraph of section 84', 'unsat', law(), event, Or(source == S84a, source == S84b))
+always('any increase to the disability pension is over before the family pension starts', t < d + 1, law(), target == DISABILITY)
+for v, name in ((S81, 'section 81'), (S84a, 'section 84, pension was paid'), (S84b, 'section 84, pension was not paid')):
+    check(f'an increase under {name} does happen', 'sat', law(), source == v)
+control('own pension paid after the death: the event exists', 'sat', law(paid_after_death=True), event)
+control('section 84 adding to the disability pension: the event exists', 'sat', law(s84_to_disability=True), event, Or(source == S84a, source == S84b))
+control('section 84(3) adding an increase: the event exists', 'sat', law(s84_3_adds=True), event, source == S84_3)
+done()

@@ -241,7 +241,8 @@ def bind(tables, blob, ids, registry, generation, spec):
         o = R.occurrence(k["n"], ext["label_key"], k["e"], n.get("label_raw") or None)
         occ_of[k["n"]] = n["node_key"]
         by_tree.setdefault(n["tree_id"], []).append(o)
-    for tid in sorted(by_tree, key=lambda t: acq[{x["tree_id"]: x for x in trees}[t]["acquisition"]]["path"]):
+    path_of = {t["tree_id"]: acq[t["acquisition"]]["path"] for t in trees}
+    for tid in sorted(by_tree, key=path_of.__getitem__):
         tr = b.tree.get(tid)
         if not tr:
             continue

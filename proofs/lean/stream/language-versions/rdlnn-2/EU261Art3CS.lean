@@ -1,5 +1,5 @@
 -- proof-id: pf-923987e19c77
-import WllLemmas.Versions
+import WllLemmas.VersionsExact
 import WllLemmas.DeMorganSlip
 /-!
 RDLN-N (19 Dec 2026). Regulation (EC) No 261/2004, Article 3(1)(b): who is covered on a flight from a third country.
@@ -84,6 +84,17 @@ theorem cs_is_demorgan_slip : ∀ c : Case,
     en1 c = (c.route && WllLemmas.DeMorganSlip.unlessBoth (c.ben || c.comp) c.asst) := by
   intro ⟨r, b, k, a⟩; revert r b k a; decide
 
+/-- Exact, every passenger and every pair of faithful readings: the English and Czech texts always answer differently
+exactly for a covered route with assistance and neither benefits nor compensation. -/
+theorem forced_iff (c : Case) :
+    (∀ R S, WllLemmas.Versions.Faithful enLo enHi R → WllLemmas.Versions.Faithful csLo csHi S → R c ≠ S c) ↔
+      (c.route = true ∧ c.asst = true ∧ c.ben = false ∧ c.comp = false) := by
+  rw [WllLemmas.Versions.forced_apart_iff _ _ _ _ en_lo_le_hi cs_lo_le_hi]
+  obtain ⟨r, b, k, a⟩ := c
+  revert r b k a; decide
+/-- Control: with "nebo" for "a" before the assistance clause the Czech rule is the English one in its natural parse. -/
+theorem or_control : ∀ c : Case, (c.route && ((!c.ben && !c.comp) || !c.asst)) = en1 c := by
+  intro ⟨r, b, k, a⟩; revert r b k a; decide
 end RDLNN.EU261Art3
 
 #print axioms RDLNN.EU261Art3.en_lo_le_hi
@@ -96,3 +107,5 @@ end RDLNN.EU261Art3
 #print axioms RDLNN.EU261Art3.cs_is_demorgan_slip
 #print axioms WllLemmas.DeMorganSlip.slipped_le
 #print axioms WllLemmas.DeMorganSlip.lost_exactly
+#print axioms RDLNN.EU261Art3.forced_iff
+#print axioms RDLNN.EU261Art3.or_control

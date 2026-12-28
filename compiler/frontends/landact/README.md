@@ -3,11 +3,8 @@
 Builds one canonical tree per held act file in collections whose landing
 format is one Markdown file per act (frontmatter or key list, then body).
 
-Status: WIP. Interfaces coded against the frozen M1 signatures; keys come
-from compiler/tests/glcv (as in the UK pilot) until compiler/ids merges.
-Swap point: landact/keys_bridge.py.
-
-Pins (dependency commits at start): see status file and PINS below.
+Keys come from the identity core (compiler/ids) through `idkeys.py`; `GLC_LANDACT_KEYS=ref`
+uses the reference keys of compiler/tests/glcv instead. The build command is in the docstring of `run.py`.
 
 ## Line readings per unit (index META.json "line_shim")
 Four units' indexes were built with a per-unit line reading (s:br-pe, s:br-es, s:br-am: pt_md; s:au-saadd:

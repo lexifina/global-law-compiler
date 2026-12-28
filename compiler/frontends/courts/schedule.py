@@ -40,9 +40,10 @@ def main():
         free = [i for i, j in enumerate(jobs) if j[0] not in busy]
         if free and len(running) < limit(a.workers) and os.getloadavg()[0] < a.max_load:
             c, x, y = jobs.pop(free[0])
-            lf = open(os.path.join(a.log, "%s-%03d.log" % (c, x)), "w")
-            p = subprocess.Popen([sys.executable, "-m", "compiler.frontends.courts.bulk", "--court", c, "--shards",
-                                  "%d:%d" % (x, y), "--store", a.store, "--run", a.run], stdout=lf, stderr=subprocess.STDOUT)
+            with open(os.path.join(a.log, "%s-%03d.log" % (c, x)), "w") as lf:   # the worker keeps its own handle
+                p = subprocess.Popen([sys.executable, "-m", "compiler.frontends.courts.bulk", "--court", c, "--shards",
+                                      "%d:%d" % (x, y), "--store", a.store, "--run", a.run], stdout=lf,
+                                     stderr=subprocess.STDOUT)
             running.append((p, (c, x, y)))
             print("start", c, x, y, "load %.1f" % os.getloadavg()[0], "workers", len(running), flush=True)
             time.sleep(20)

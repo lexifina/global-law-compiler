@@ -1,6 +1,20 @@
 # proof-id: pf-d577fc76b050
-"""Check the exact boundary without a truncation, using statutory daily rates."""
+"""Australia, Social Security (Administration) Act 1999 sections 43 and 54: do the smallest instalment and rounding decide between the two partners?
+Text: section 43(5AA), (5AB) lift a small daily amount to a minimum, "but more than a nil amount"; section 54(4) lifts an instalment under $1.00 to $1.00.
+Encoded: base from basic, supplement and energy parts; the daily rate over 364 days; the minimum; 14 equal days and rounding to the cent.
+Assumed: as in proof.py; an instalment exists only where a payment is payable. Neither rule makes a nil rate positive, so both answers stay.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+import re
+import z3 as z
 from z3 import *
+import claim
+from claim import always, control, done, equal
+
+CONTROL = re.compile(r'''contrary card|unconditional rounding|named recipient''')
+def ask(label, want, *facts): return claim.check(label, str(want), *facts, control=bool(CONTROL.search(label)))
 B,F,H,Y,M = Reals('B F H Y M')
 ps, basic, energy, minimum = Reals('supplement basic energy minimum')
 # Annual components and the minimum instalment rule; no quarterly elections.
@@ -21,9 +35,7 @@ for i in range(2):
         inc[i]==(364*rate[i]>B-(Y-H)/2),
         card[i]==rec[i],
         paid[i]==If(And(ps>basic,rate[i]>0,rate[i]<M/364),M/364,rate[i])]
-def test(label,extra,want=unsat):
-    s=Solver();s.add(*(base+constraints+extra)); res=s.check(); print(label,res)
-    if res!=want: raise RuntimeError(label)
+def test(label,extra,want=unsat): ask(label, want, *(base+constraints+extra))
 for i in range(2):
     for floor in [False,True]:
         test('sole recipient '+str(i)+' floor binds '+str(floor),
@@ -55,3 +67,4 @@ test('unconditional rounding pays a nonrecipient',
      [Or(*[And(Not(rec[i]),cents(paid[i])==100) for i in range(2)])],sat)
 test('unconditional rounding compatible with statutory recipients',
      [And(*[(cents(paid[i])>0)==rec[i] for i in range(2)])])
+done()

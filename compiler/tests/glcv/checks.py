@@ -216,6 +216,23 @@ def utc_instant(v):
     except ValueError:
         return False
 
+def calendar_day(v):
+    """YYYY-MM-DD in ASCII digits, a real calendar day."""
+    import datetime
+    if not isinstance(v, str) or not v.isascii() or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+        return False
+    try:
+        datetime.date.fromisoformat(v)
+        return True
+    except ValueError:
+        return False
+
+def day_retrieval(a):
+    """The row states its retrieval as a calendar day, with that precision, in a holding of the closed
+    list spec.DAY_PRECISION_HOLDINGS, and claims no time."""
+    return (a.get("holding") in spec.DAY_PRECISION_HOLDINGS and a.get("retrieved_precision") == "day"
+            and calendar_day(a.get("retrieved_on")) and a.get("retrieved_at") is None)
+
 def c01_acquisition(ix):
     bad, rows = [], ix.b.rows("source")
     by_src = defaultdict(list)
@@ -235,11 +252,15 @@ def c01_acquisition(ix):
                 bad.append((a.get("acquisition_id"), "no retrieval detail"))
             # table 31: the row key is built from the commit, the release or the retrieval time,
             # so a file held from neither a commit nor a release states when it was fetched
-            if _blank(a.get("commit")) and _blank(a.get("release")) and _blank(a.get("retrieved_at")):
+            # (a holding of the closed day list may state the day it was fetched, marked as a day)
+            if _blank(a.get("commit")) and _blank(a.get("release")) and _blank(a.get("retrieved_at")) \
+                    and not day_retrieval(a):
                 bad.append((a.get("acquisition_id"), "no commit, release or retrieval time (UTC)"))
             for f in ("retrieved_at", "observed_on"):
                 if f in a and a[f] is not None and not utc_instant(a[f]):
                     bad.append((a.get("acquisition_id"), f + " not a UTC instant"))
+            if ("retrieved_on" in a or "retrieved_precision" in a) and not day_retrieval(a):
+                bad.append((a.get("acquisition_id"), "retrieved_on is not a day of a day-precision holding"))
     for a in ix.b.rows("acquisition"):
         if a.get("source_sha256") not in ix.sources:
             bad.append((a.get("acquisition_id"), "acquisition of unregistered bytes"))

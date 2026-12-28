@@ -72,3 +72,8 @@ theorem network {C : Type} (p b : C → Prop) :
 #print axioms insured
 #print axioms allFamilies
 #print axioms network
+
+/-! Controls: `mono` is needed. With a grant given alongside the other but not alone, no pair of answers exists. -/
+example : ¬ ∃ x y : Prop, (x ↔ (¬ y ∧ True) ∨ (y ∧ False)) ∧ (y ↔ (¬ x ∧ False) ∨ (x ∧ True)) := by
+  rintro ⟨x, y, h, k⟩
+  by_cases a : x <;> by_cases b : y <;> simp [a, b] at h k

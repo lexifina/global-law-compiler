@@ -1,5 +1,11 @@
 -- proof-id: pf-c7b1a4d01c3b
+/- No law is encoded here. What a claimed conflict between provisions means when a text has several readings: the exact form of a
+collision, a finding that holds on every reading, and one that depends on a missing fact. `return_exception` shows that an exception to an
+exception is not the same as two exceptions. -/
 import Std
+/-! Not merged with `GeneralTheorems.lean`: the same definitions stand twice in the formal packages, under the same names, once in
+`formal/lean/lawspec/Library.lean` and once in `formal/lean/juris/Juris/Reading.lean`. Lean refuses to load both ("environment already
+contains 'Juris.right' from Library"), and the packages are kept as published, so neither file can import the other. -/
 
 namespace Juris
 

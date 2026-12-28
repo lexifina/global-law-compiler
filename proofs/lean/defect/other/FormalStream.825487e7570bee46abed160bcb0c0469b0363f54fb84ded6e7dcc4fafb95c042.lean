@@ -69,6 +69,13 @@ theorem separate_exists : ∃ holder : Post → Nat, (∀ p q, p ≠ q → holde
   intro p q hpq
   cases p <;> cases q <;> simp_all
 
+/-- Control: a board of six does exist once one person holds two of the listed posts (president and executive). -/
+theorem compliant_exists : ∃ holder : Post → Nat, compliant holder ∧ holder .president = holder .executive := by
+  refine ⟨fun p => match p with
+    | .president => 0 | .executive => 0 | .planning => 2 | .professionals => 3
+    | .workers => 4 | .agroIndustry => 5 | .miningCommerce => 6, ?_, rfl⟩
+  unfold compliant; decide
+
 #print axioms listed_distinct
 #print axioms separate_not_compliant
 #print axioms compliant_needs_dual

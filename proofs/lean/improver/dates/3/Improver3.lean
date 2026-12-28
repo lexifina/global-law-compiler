@@ -20,11 +20,13 @@ def D (y m d : Nat) : Nat := byYears (y-1) + start y m + d - 1
 theorem succ_in_month (y m d : Nat) (h : 1 ≤ d) : D y m (d+1) = D y m d + 1 := by
   unfold D; omega
 /-- (i) last day of month m (1..11) → first day of month m+1 -/
-theorem succ_month_end (y m : Nat) (h1 : 1 ≤ m) (h2 : m < 12) :
+theorem succ_month_end_any (y m : Nat) (h1 : 1 ≤ m) (h2 : m ≤ 12) :
     D y (m+1) 1 = D y m (lengthOf y m) + 1 := by
-  have hb := boundaries y m h1 (by omega)
+  have hb := boundaries y m h1 h2
   have hl : 1 ≤ lengthOf y m := by unfold lengthOf; split <;> (try split) <;> omega
   unfold D; rw [hb]; omega
+theorem succ_month_end (y m : Nat) (h1 : 1 ≤ m) (h2 : m < 12) :
+    D y (m+1) 1 = D y m (lengthOf y m) + 1 := succ_month_end_any y m h1 (Nat.le_of_lt h2)
 /-- (i) 31 December of year n+1 → 1 January of year n+2 (every year from 1) -/
 theorem succ_year_end (n : Nat) : D (n+2) 1 1 = D (n+1) 12 31 + 1 := by
   have l : ((n+1) % 400 = 0 ∨ (n+1) % 4 = 0 ∧ (n+1) % 100 ≠ 0) ↔

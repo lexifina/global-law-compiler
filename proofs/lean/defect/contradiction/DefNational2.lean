@@ -114,4 +114,11 @@ theorem mc_art349_never_applies : ∀ c, ¬ MC_ages.Applies c 2 := by
   rintro c ⟨_, h⟩
   simp [MC_ages, Act.rule, Cond.eval, Op.eval] at h <;> omega
 
+/-- Controls: other rules of the same code do apply to a minor of 17, and the rule of art. 349 would too if it named
+seventeen years. -/
+theorem mc_control : MC_ages.Valid [17] ∧ MC_ages.Applies [17] 1 ∧ ¬ MC_ages.Applies [17] 2 :=
+  ⟨⟨rfl, by decide⟩, ⟨by decide, by decide⟩, mc_art349_never_applies _⟩
+example : ∀ i, (Act.mk [⟨some 0, some 120⟩] [⟨.atom 0 .lt 18, 0⟩, ⟨.and (.atom 0 .lt 18) (.not (.atom 0 .lt 17)), 0⟩] []).Never i ↔
+    i ∈ ([] : List Nat) := never_exactly _ _ (by decide)
+
 end Defaults.National

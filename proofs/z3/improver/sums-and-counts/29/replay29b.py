@@ -1,52 +1,41 @@
 # proof-id: pf-33e76a079f7f
-# replay29: RO Order 3325/2008 Annex 1 (57 rows + TOTAL GENERAL), Art 3 (493) and Annex 5 sheet 30.
-# Minimum number of printed cells that must change so that every footing holds; enumerate all minimum change-sets.
-import sys, re, json, hashlib, z3 as z
-seed = int(sys.argv[1]); z.set_param('smt.random_seed', seed); z.set_param('sat.random_seed', seed)
-rows = []
-for l in open('A1.md'):
-    m = re.match(r'(\d+) (.*?) ((?:\d+ ){17}\d+)\s*$', l.strip() + ' ')
-    if m: rows.append(list(map(int, m.group(3).split())))
-assert len(rows) == 57 and rows[29] == [0,37,0,0,0,0,0,0,0,0,247,84,0,92,0,0,462,2]
-NAT = [3632,2594,4445,1349,1861,6193,6933,1665,483,1003,1970,24802,546,497,3713,312,62000,493]  # official TOTAL GENERAL
-SH = rows[29][:]  # Annex 5 sheet 30: same 16 fields, TOTAL 462, din care romi 2 (official page)
-ART3 = 493
-def build(scope):
-    cells, A = {}, []
-    def cell(name, v): x = z.Int(name); cells[name] = (x, v); A.append(x >= 0); return x
-    R = [[cell('r%d_%d' % (i + 1, k), v) for k, v in enumerate(r)] for i, r in enumerate(rows)]
-    for r in R: A += [z.Sum(r[:16]) == r[16], r[17] <= r[16]]
-    if 'nat' in scope:
-        N = [cell('nat_%d' % k, v) for k, v in enumerate(NAT)]
-        A += [N[k] == z.Sum([r[k] for r in R]) for k in range(18)] + [z.Sum(N[:16]) == N[16]]
-        A.append(cell('art3', ART3) == N[17])
-    if 'sheet' in scope:
-        S = [cell('s30_%d' % k, v) for k, v in enumerate(SH)]
-        A += [S[k] == R[29][k] for k in range(18)] + [z.Sum(S[:16]) == S[16]]
-    return cells, A
-def minimum(scope, cap=40):
-    cells, A = build(scope)
-    d = {n: z.Bool('d_' + n) for n in cells}
-    A = A + [z.Implies(z.Not(d[n]), x == v) for n, (x, v) in cells.items()]
-    D = list(d.values()); best = None
-    for k in range(0, 6):  # smallest k with a consistent table (cardinality, exact)
-        s = z.Solver(); s.add(A); s.add(z.AtMost(*D, k))
-        if str(s.check()) == 'sat': best = k; break
-    assert best is not None
-    sets = []
-    while len(sets) < cap and str(s.check()) == 'sat':
-        m = s.model(); cs = sorted(n for n, (x, v) in cells.items() if m.eval(x).as_long() != v)
-        assert len(cs) == best
-        sets.append({n: [cells[n][1], m.eval(cells[n][0]).as_long()] for n in cs})
-        s.add(z.Or([z.Not(d[n]) for n in cs]))  # block this change-set (and supersets)
-    sets.sort(key=lambda d: json.dumps(sorted(d.items())))
-    return best, sets
-out = {}
-for scope in ([], ['nat'], ['nat', 'sheet']):
-    best, sets = minimum(scope)
-    out['+'.join(['A1rows'] + scope)] = {'min_edits': best, 'n_min_sets': len(sets), 'sets': sets}
-txt = json.dumps(out, sort_keys=True)
-print(seed, hashlib.sha256(txt.encode()).hexdigest()[:16])
-for k, v in out.items():
-    print(k, 'min', v['min_edits'], 'sets', v['n_min_sets'], [sorted(s) for s in v['sets']][:4], '...')
-print(json.dumps(out["A1rows+nat+sheet"]["sets"]))
+"""Romania, order 3325/2008, annex 1 (places at state universities, 57 rows): the total row and row 30 do not add up, and one correction cannot repair them.
+Text: row 30: 37, 247, 84 and 92 places, total "462" (they make 460), of these "2" for Roma; the same row on sheet 30 of annex 5; TOTAL GENERAL "62000", its fields
+make 61,998; article 3 "493" for Roma. All other rows and all columns add up.
+Encoded: every printed figure may be right or wrong; a figure not marked wrong keeps its value. table.json holds the 57 rows (16 fields, total, Roma).
+Assumed: totals are sums of their fields, columns of their rows; annex 5 repeats row 30.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+import json
+from z3 import *
+from claim import always, check, control, done, equal
+
+ROWS = json.loads((Path(__file__).parent / 'table.json').read_text())
+NAT = [3632, 2594, 4445, 1349, 1861, 6193, 6933, 1665, 483, 1003, 1970, 24802, 546, 497, 3713, 312, 62000, 493]; F = range(16)
+equal('rows whose fields do not make their total', [i + 1 for i, r in enumerate(ROWS) if sum(r[:16]) != r[16]], [30])
+equal('row 30 and the national fields', (sum(ROWS[29][:16]), ROWS[29][16], sum(NAT[:16]), NAT[16]), (460, 462, 61998, 62000))
+equal('columns that do not make the national row', [k for k in range(18) if sum(r[k] for r in ROWS) != NAT[k]], [])
+def table(fixed):
+    """The three places that fail (row 30, the national row, the sheet) as figures that may be wrong; the other rows keep their values unless fixed is False,
+    when what they add to a column is free."""
+    figures, laws = {}, []
+    def cells(name, values): x = IntVector(name, 18); figures.update({f'{name}_{k}': (x[k], v) for k, v in enumerate(values)}); laws.extend([v >= 0 for v in x] + [Sum(x[:16]) == x[16]]); return x
+    row, nat, sheet = cells('row30', ROWS[29]), cells('national', NAT), cells('sheet', ROWS[29])
+    rest = [IntVal(sum(r[k] for r in ROWS) - ROWS[29][k]) if fixed else Int(f'rest_{k}') for k in range(18)]
+    laws += [nat[k] == rest[k] + row[k] for k in range(18)] + [sheet[k] == row[k] for k in range(18)] + [nat[17] == 493]
+    wrong = {n: Bool('wrong_' + n) for n in figures}
+    return laws + [Implies(Not(wrong[n]), x == v) for n, (x, v) in figures.items()], wrong
+# Row 30, the national row and the sheet share no figure and each fails by itself, whatever the other rows say: so three wrong figures at least,
+# and with three every other row is right.
+laws, wrong = table(False)
+for place in ('row30', 'national', 'sheet'): check(f'{place}: at least one of its figures is wrong', 'unsat', laws, [Not(b) for n, b in wrong.items() if n.startswith(place)])
+laws, wrong = table(True)
+ways = [{f'{p}_{k}' for p in ('row30', 'national', 'sheet')} for k in range(17)]
+for k, w in enumerate(ways): check(f'one field in all three places repairs it: no. {k + 1}', 'sat', laws, [Not(b) for n, b in wrong.items() if n not in w])
+check('while the other rows stand, every repair, however many figures it changes, contains one of these 17', 'unsat', laws, [Or(*[Not(wrong[n]) for n in w]) for w in ways])
+control('if the sheet were left out, two places would do', 'sat', [f for f in laws if 'sheet' not in str(f)], Sum([If(b, 1, 0) for b in wrong.values()]) <= 2)
+ROWS[29][10] += 2; NAT[10] += 2; laws, wrong = table(True)
+control('with 249 for 247 in all three places nothing is wrong', 'sat', laws, *[Not(b) for b in wrong.values()])
+done()

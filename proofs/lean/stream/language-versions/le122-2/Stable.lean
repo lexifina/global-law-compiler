@@ -48,4 +48,24 @@ theorem witness : english exampleSite ∧
   decide
 #print axioms incompatible
 #print axioms witness
+/-- Exact, every distance: the French line condition is the negation of the English one. -/
+theorem opposite (m : Nat) : frLine m ↔ ¬ enLine m := (Nat.not_le).symm
+/-- Every site: no stable meets both versions, whichever way the watercourse words are read. -/
+theorem never_both (s : Site) : ¬ ((common s ∧ enLine s.nearest) ∧ french s) :=
+  fun h => incompatible _ ⟨h.1.2, h.2.2.1⟩
+/-- Every site meeting the common conditions at 30 m or more from water meets exactly one version. -/
+theorem exactly_one (s : Site) (h : common s) (w : 30 ≤ s.stream) : french s ↔ ¬ (common s ∧ enLine s.nearest) :=
+  ⟨fun f e => never_both s ⟨e, f⟩, fun e => ⟨h, (opposite _).2 fun l => e ⟨h, l⟩, w⟩⟩
+/-- Exact, every site: exactly one version is met iff the common conditions hold and, closer than 3 m to a property line,
+the water is at least 30 m away. -/
+theorem exactly_one_iff (s : Site) : (french s ↔ ¬ (common s ∧ enLine s.nearest)) ↔
+    common s ∧ (s.nearest < 3 → 30 ≤ s.stream) := by
+  unfold french enLine frLine
+  by_cases c : common s <;> by_cases l : s.nearest < 3 <;> by_cases w : 30 ≤ s.stream <;> simp [c, l, w] <;> omega
+/-- Control: with "pas à moins de 3 m" the two line conditions are the same. -/
+theorem corrected (m : Nat) : ¬ frLine m ↔ enLine m := Nat.not_lt
 end Moncton
+#print axioms Moncton.opposite
+#print axioms Moncton.never_both
+#print axioms Moncton.exactly_one
+#print axioms Moncton.corrected

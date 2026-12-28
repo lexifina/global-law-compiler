@@ -57,19 +57,37 @@ def localPlan (t : Term) (f : Nat → Nat) := applies t ∧ ∀ r ∈ rows, f r.
 def total (f : Nat → Nat) := (rows.map (fun r => f r.1)).sum = 1500
 def fall : Term := ⟨20160915,20161231,true⟩
 def listed (code : Nat) := (rows.lookup code).getD 0
-set_option maxRecDepth 8000
-set_option maxHeartbeats 2000000
 theorem possible : localPlan fall listed := by
   refine ⟨by unfold applies fall; decide, ?_⟩
   have h : rows.all (fun r => listed r.1 == r.2) = true := by decide
   exact fun r hr => eq_of_beq (List.all_eq_true.mp h r hr)
-theorem conflict (t : Term) (f : Nat → Nat) (h : localPlan t f) : ¬ total f := by
-  intro impossible
-  have b := (WllLemmas.FixedRows.bound rows f h.2 0 1498).mpr (by decide)
-  unfold total at impossible
-  omega
+/-- Exact, every plan following the rows of the table, whatever the period: they add up to 1498 and to nothing else. -/
+theorem rows_sum_iff (f : Nat → Nat) (h : ∀ r ∈ rows, f r.1 = r.2) (T : Nat) :
+    (rows.map (fun r => f r.1)).sum = T ↔ T = 1498 := by
+  have : rows.map (fun r => f r.1) = rows.map Prod.snd := List.map_congr_left h
+  rw [this]
+  exact eq_comm
+
+/-- Keeping every row at or below its figure is enough to miss the printed total. -/
+theorem conflict_upto (f : Nat → Nat) (h : ∀ r ∈ rows, f r.1 ≤ r.2) : ¬ total f := by
+  have le : ∀ l : List (Nat × Nat), (∀ r ∈ l, f r.1 ≤ r.2) → (l.map fun r => f r.1).sum ≤ (l.map Prod.snd).sum := by
+    intro l; induction l with
+    | nil => simp
+    | cons a l ih =>
+      intro k; simp only [List.map_cons, List.sum_cons]
+      exact Nat.add_le_add (k a List.mem_cons_self) (ih fun r m => k r (List.mem_cons_of_mem _ m))
+  have := le rows h
+  have : (rows.map Prod.snd).sum = 1498 := by decide
+  unfold total; omega
+theorem conflict (t : Term) (f : Nat → Nat) (h : localPlan t f) : ¬ total f :=
+  conflict_upto f fun r m => Nat.le_of_eq (h.2 r m)
 theorem exampleFall : ¬ total listed := conflict fall listed possible
 #print axioms possible
 #print axioms conflict
 #print axioms exampleFall
+/-- Exact, every plan following the table: the rows add up to 1498 and to nothing else. The planted fault is that
+figure in place of the printed 1500. -/
+theorem sum_iff (t : Term) (f : Nat → Nat) (h : localPlan t f) (T : Nat) :
+    (rows.map (fun r => f r.1)).sum = T ↔ T = 1498 := rows_sum_iff f h.2 T
 end Autumn
+#print axioms Autumn.sum_iff

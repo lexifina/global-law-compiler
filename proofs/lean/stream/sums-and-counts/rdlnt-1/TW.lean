@@ -1,5 +1,5 @@
 -- proof-id: pf-03ea5268b8a4
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-T lead 1 (19 Dec 2026). Taiwan, 公職人員選舉罷免法 (Civil Servants Election and Recall Act) art 67(2),
 with 中華民國憲法增修條文 (Additional Articles of the Constitution) art 4.
@@ -7,7 +7,7 @@ Held: taiwan-law law/1980/D0020010#art:67, constitution/1991/A0000002#art:4.
 Publisher: https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=67 (act 修正日期 民國115年07月01日).
 
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 namespace RDLNT.TW
 
 /-- One at-large election (全國不分區及僑居國外國民立法委員選舉): art 63 「圈選一政黨」, one party vote per
@@ -51,10 +51,13 @@ theorem filled_zero (p : Poll) (low : ∀ v ∈ p.parties, ¬ counted p v) (k : 
   exact ⟨rfl, by decide, by decide⟩
 
 /-- Reachability, sharp: n ≥ 1 parties can all fall below 5 % iff n ≥ 21. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 5 100 vs.sum v) ↔ 21 ≤ n := by
-  rw [allFail_reachable_iff 5 100 n hn]
+  rw [allFail_iff 5 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 5 100 vs.sum v) ↔ 21 ≤ n := all_below_exact n
 
 /-- The equal election: n parties with c votes each. -/
 def equalPoll (n c : Nat) : Poll := ⟨List.replicate n c⟩
@@ -93,9 +96,32 @@ example : ∃ ps, Distribution ⟨5 :: List.replicate 20 4⟩ atLarge ps :=
 example : ¬ ∃ ps, Distribution (equalPoll 21 600000) atLarge ps :=
   cannot_fill_34 21 600000 (by decide) (by decide)
 
+/-- Exact, every election and every k: k seats can be given out iff k = 0 or some list passes the gate. -/
+theorem distribution_iff (p : Poll) (k : Nat) : (∃ ps, Distribution p k ps) ↔ k = 0 ∨ ∃ v ∈ p.parties, counted p v :=
+  award_map_iff (counted p) p.parties k
+
+/-- Exact on equal polls: with n ≥ 1 recipients of c > 0 votes each, it is possible iff n ≤ 20. The planted fault is
+the poll one recipient short of the threshold: the seats can be given. -/
+theorem equal_iff (n c k : Nat) (hn : 0 < n) (hc : 0 < c) (hk : 0 < k) :
+    (∃ ps, Distribution (equalPoll n c) k ps) ↔ n ≤ 20 := by
+  have e : (equalPoll n c).base = n * c := sum_rep n c
+  rw [distribution_iff, or_iff_right (Nat.ne_of_gt hk)]
+  constructor
+  · rintro ⟨v, hv, h⟩
+    obtain rfl : v = c := List.eq_of_mem_replicate hv
+    have := (equal_passes_iff 5 100 n v hc).1 (e ▸ h)
+    omega
+  · intro h
+    refine ⟨c, List.mem_replicate.2 ⟨by omega, rfl⟩, ?_⟩
+    unfold counted
+    rw [e]
+    exact (equal_passes_iff 5 100 n c hc).2 (by omega)
+
 end RDLNT.TW
 #print axioms RDLNT.TW.no_distribution
 #print axioms RDLNT.TW.filled_zero
 #print axioms RDLNT.TW.all_below_iff
 #print axioms RDLNT.TW.cannot_fill_34
 #print axioms RDLNT.TW.base
+#print axioms RDLNT.TW.distribution_iff
+#print axioms RDLNT.TW.equal_iff

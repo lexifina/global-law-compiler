@@ -1,4 +1,5 @@
 # proof-id: pf-fb13392226ea
+# not-a-proof: compares stored quotations with the collection; no claim about a law
 import json,hashlib
 p=json.loads(open('provenance.jsonl').readline())['places']
 s=open('report.md').read().split('\n### Q1.')[0].replace('p:PLACE15',p[15]['provision_key']).rstrip()+'\n'

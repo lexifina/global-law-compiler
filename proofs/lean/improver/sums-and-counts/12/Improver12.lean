@@ -3,7 +3,7 @@ import WllLemmas.Distinct
 /-!
 IMPROVER #12 (19 Dec 2026). İnönü Üniversitesi İlaç Uygulama ve Araştırma Merkezi Yönetmeliği
 (mevzuat no 38383), art 8(2) and art 10(1),(3); official text re-read 19 Dec (mevzuat.gov.tr,
-no amendment marks). Original: lns-le175-190110/out/Board.lean (constants 1 + 2 + 3 vs 5).
+no amendment marks). The first version of this proof added the constants 1 + 2 + 3 and compared them with 5.
 
 What this version adds:
 * A. every person type and every holder map: five members need one person in two listed posts
@@ -44,11 +44,14 @@ theorem A_separate_six {α : Type} [DecidableEq α] (h : Post → α)
   have := members_of_separate posts posts_pairwise h sep
   simpa [posts] using this
 
+/-- Any total below six needs it, not only the printed five. -/
+theorem A_fewer_needs_dual {α : Type} [DecidableEq α] (h : Post → α)
+    (fewer : (members posts h).length < 6) :
+    ∃ p ∈ posts, ∃ q ∈ posts, p ≠ q ∧ h p = h q := shared_of_fewer posts posts_pairwise h fewer
+
 theorem A_five_needs_dual {α : Type} [DecidableEq α] (h : Post → α)
     (five : (members posts h).length = printedTotal) :
-    ∃ p ∈ posts, ∃ q ∈ posts, p ≠ q ∧ h p = h q := by
-  apply shared_of_fewer posts posts_pairwise h
-  rw [five]; decide
+    ∃ p ∈ posts, ∃ q ∈ posts, p ≠ q ∧ h p = h q := A_fewer_needs_dual h (by rw [five]; decide)
 
 theorem A_separate_never_printed {α : Type} [DecidableEq α] (h : Post → α)
     (sep : ∀ p q, p ≠ q → h p ≠ h q) : (members posts h).length ≠ printedTotal := by
@@ -76,10 +79,15 @@ theorem B_five_iff : ∀ a1 a2 a3 : Fin 6, a1 ≠ a2 → a1 ≠ a3 → a2 ≠ a3
 theorem B_witness : (members posts (hold 1 3 4)).length = 5 := by decide
 
 /-- C. Minimal pairs. -/
+theorem C_one_deputy_five_listed {α : Type} [DecidableEq α] (h : Post → α)
+    (sep : ∀ p ∈ postsOneDeputy, ∀ q ∈ postsOneDeputy, p ≠ q → h p ≠ h q) :
+    (members postsOneDeputy h).length = printedTotal := by
+  have := members_of_separate_listed postsOneDeputy postsOne_pairwise h sep
+  simpa [postsOneDeputy, printedTotal] using this
+
 theorem C_one_deputy_five {α : Type} [DecidableEq α] (h : Post → α)
     (sep : ∀ p q, p ≠ q → h p ≠ h q) : (members postsOneDeputy h).length = printedTotal := by
-  have := members_of_separate postsOneDeputy postsOne_pairwise h sep
-  simpa [postsOneDeputy, printedTotal] using this
+  exact C_one_deputy_five_listed h fun p _ q _ => sep p q
 
 def seatsWithRector (countRector : Bool) : Nat := posts.length + (if countRector then 1 else 0)
 theorem C_rector : seatsWithRector false = 6 ∧ seatsWithRector true = 7 := by decide
@@ -89,9 +97,10 @@ def quorum (full : Nat) : Nat := full / 2 + 1
 def quorate (full present : Nat) : Bool := decide (quorum full ≤ present)
 
 theorem D_three_separates : quorate printedTotal 3 = true ∧ quorate 6 3 = false := by decide
-/-- Exactly three present is the only attendance on which the two full numbers differ (0..6). -/
-theorem D_only_three : ∀ p : Fin 7, quorate printedTotal p.val ≠ quorate 6 p.val ↔ p.val = 3 := by
-  decide
+/-- Exactly three present is the only attendance on which the two full numbers differ, for every attendance. -/
+theorem D_only_three (p : Nat) : quorate printedTotal p ≠ quorate 6 p ↔ p = 3 := by
+  unfold quorate quorum printedTotal
+  rw [Ne, decide_eq_decide]; omega
 
 #print axioms A_five_needs_dual
 #print axioms A_separate_never_printed

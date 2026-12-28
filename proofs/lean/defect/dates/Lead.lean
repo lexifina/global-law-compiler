@@ -1,4 +1,10 @@
 -- proof-id: pf-cae62942001d
+/-! German works councils: Works Constitution Act §§ 9 (B9), 15 (B15) and Election Regulation §§ 5, 15, 17 (W5, W15, W17).
+101 to 200 employees elect seven members; the gender in the minority has a minimum number of seats; when an elected person
+declines, the next person on the same list follows, of the same gender where the minimum would otherwise be missed.
+Encoded: two lists of fourteen names, the seat formula, the correction for the minimum and the succession rule read word
+for word ("named after them" on the list). `minor`: the names of the gender in the minority. Sections 5, 15 and 17 of the Election
+Regulation were compared with the official text (gesetze-im-internet.de) on 23 December 2026. -/
 -- Fixed-case check. A positions 1..14, B positions 101..114.
 -- B9
 private def seats (n : Nat) := if 101 ≤ n && n ≤ 200 then 7 else 0
@@ -54,5 +60,12 @@ theorem timing_distinct :
     initial 7 9 m = [1,2,3,101,102,103,110] ∧
     111 ∈ history m 1 110 ∧ 111 ∉ history m 110 1 ∧
     114 ∈ history m 110 1 ∧ 114 ∉ history m 1 110 := by decide +kernel
+/-- Exact form of `literal_vacancy`: with one candidate of the minority gender on list B, at place `p`, declining leaves
+the seat with no successor exactly when that candidate stands last on the list. -/
+theorem vacancy_iff : ∀ p ∈ (List.range 14).map (· + 101),
+    successorPool (initial 2 15 [p]) [p] [] p = [] ↔ p = 114 := by decide +kernel
+
+/-- Control for `timing_distinct`: with no gender to protect, the order of the two refusals makes no difference. -/
+theorem timing_control : ∀ x ∈ names, x ∈ history [] 1 110 ↔ x ∈ history [] 110 1 := by decide +kernel
 #print axioms literal_vacancy
 #print axioms timing_distinct

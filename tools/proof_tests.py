@@ -13,7 +13,7 @@ CASES={
     'checks/modules/refs':'tests',
     'checks/modules/cross_work':'tests',
     'checks/modules/text_work':'test_text calendar_test',
-    'z3/questions':'test_units test_offline test_rules',
+    'z3/questions':'test_units test_offline test_rules test_frontend',
     'z3/strong':'test_es22 test_sweep smoketyped',
     'z3/improved/tools':'test_axis_impossible1 test_joint_impossible1',
     'z3/compose':'testlinear testbounds testvote testbox testsheet testgen testcouncil',
@@ -70,7 +70,7 @@ for task in [lambda: socket.socket(), lambda: pathlib.Path('blocked').touch(),la
             for case in names.split():
                 unit=directory=='standard/quality'
                 args=['-m','unittest',case] if unit else [case+'.py']
-                r=run(src/directory,py,'-B',*args,local=case in ('test_q3','test_sweep','test_offline'))
+                r=run(src/directory,py,'-B',*args,local=case in ('test_q3','test_sweep','test_offline','test_frontend'))
                 m=re.search(r'Ran ([1-9]\d*) tests?',r.stdout) if unit else None
                 success=r.returncode==0 and (not unit or (m and re.search(r'^OK$',r.stdout,re.M)))
                 if not success:failed+=1

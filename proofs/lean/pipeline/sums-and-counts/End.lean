@@ -107,3 +107,8 @@ theorem iff_total (b : Book V) : unique b ↔ total b := by
 #print axioms flip
 #print axioms iff_total
 end Dependency
+
+/-! Controls: a clause that only refers to itself is not unique; the same clause with a stated result is. -/
+example : ¬ Dependency.unique (fun _ : Fin 1 => .inr (0, false)) :=
+  Dependency.flip (f := fun _ => True) ⟨⟨0, trivial⟩, by simp, by simp⟩
+example : Dependency.unique (fun _ : Fin 1 => .inl true) := Dependency.determines fun _ => ⟨true, .base rfl⟩

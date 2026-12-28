@@ -1,4 +1,5 @@
 # proof-id: pf-894b4f542152
+# not-a-proof: compares quotations of a report with saved hashes; no claim about a law
 from pathlib import Path
 import re,hashlib
 q=re.findall('^> (.+)$',Path('report.md').read_text(),re.M)

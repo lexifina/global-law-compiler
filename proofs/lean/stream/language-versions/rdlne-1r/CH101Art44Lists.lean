@@ -63,4 +63,14 @@ theorem both_ways :
 #print axioms no_common_list
 #print axioms both_ways
 
+/-- Control: with "Cantoni" for "Comuni" one list is the explicit list of all three versions. -/
+theorem cantoni_control : ∃ R : Dispute → Bool, ∀ v, Faithful
+    (if v = V.it then fun d => between .canton .canton d || between .canton .confed d else list v)
+    (if v = V.it then fun d => between .canton .canton d || between .canton .confed d else list v) R :=
+  ⟨deList, fun v x => by cases v <;> exact ⟨id, id⟩⟩
+/-- Control: with "Cantoni" for "Comuni", as the official footnote says the French and German texts read, the Italian
+list is the same as theirs. -/
+theorem footnote_control : ∀ d, (between .canton .canton d || between .canton .confed d) = deList d := fun _ => rfl
 end RDLNI.CH101Art44Lists
+#print axioms RDLNI.CH101Art44Lists.footnote_control
+#print axioms RDLNI.CH101Art44Lists.cantoni_control

@@ -26,4 +26,13 @@ theorem blocked (a b : Nat) : ¬ filled a b := by
   omega
 #print axioms witness
 #print axioms blocked
+/-- Exact: two parties with a and b nominees can fill k seats between them iff a + b ≥ k; here 70 + 70 < 150. -/
+theorem fill_iff (a b k : Nat) : (∃ x y, x + y = k ∧ x ≤ a ∧ y ≤ b) ↔ k ≤ a + b := by
+  constructor
+  · rintro ⟨x, y, h⟩; omega
+  · intro h; exact ⟨min a k, k - min a k, by omega⟩
+/-- Control: with 75 nominees each the seats are filled. -/
+theorem control : ∃ x y, x + y = seats ∧ x ≤ 75 ∧ y ≤ 75 := (fill_iff 75 75 seats).2 (by decide)
 end SK
+#print axioms SK.fill_iff
+#print axioms SK.control

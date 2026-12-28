@@ -130,3 +130,7 @@ end Choice
 #print axioms Choice.distinction
 #print axioms Choice.separate
 #print axioms Choice.refusal_cover
+
+/-! Controls: testing the first day alone would miss the conflict that the scan finds, and an act outside the list gives none. -/
+example : Choice.scan [1] (1,10) [⟨[1],(5,9)⟩] (·.all id) = true ∧ Choice.seen ⟨[1],(5,9)⟩ (some (1,1)) = false := by decide
+example : Choice.scan [2] (1,10) [⟨[1],(5,9)⟩] (·.all id) = false := by decide

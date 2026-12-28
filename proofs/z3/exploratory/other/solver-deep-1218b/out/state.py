@@ -1,4 +1,5 @@
 # proof-id: pf-ef800ba28808
+# not-a-proof: collects one quoted provision from the store; no claim about a law
 from compiler.provenance.store import StoreSource
 from compiler.provenance.produce import place_for
 import json

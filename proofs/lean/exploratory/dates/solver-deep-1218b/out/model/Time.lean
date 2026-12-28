@@ -1,4 +1,11 @@
 -- proof-id: pf-9953a5cc62a3
+/-! Germany, simplified works council election in two meetings. BetrVG section 14a(1): the council is elected at a second meeting
+"eine Woche nach" the first (`voteDate`). Wahlordnung section 31(1): the notice of election is issued at the first meeting (`noticeDate`);
+section 30(2): objections to the voter list "nur vor Ablauf von drei Tagen seit Erlass des Wahlausschreibens" (`deadline`), with
+BGB sections 187, 188 and 193 through Wahlordnung section 41; section 4(2), applied by section 30(2): the decision on an objection must reach the
+employee "spätestens am Tage vor dem Beginn der Stimmabgabe" (`complies`).
+Proved: with a first meeting on a Wednesday 20 December the last day for objections is the day of the vote, so an objection filed then cannot be decided in time. `Cycle.lean` derives the closed days from the calendar.
+Assumed: 25 and 26 December are the only public holidays in the days counted, and no longer period is given for written votes. -/
 -- December, Wednesday 20, direct two-meeting election. Days in month.
 -- B14a
 private def voteDate (assembly : Nat) := assembly + 7
@@ -27,3 +34,12 @@ theorem holiday_collision :
   intro d h
   exact (Nat.not_lt_of_ge h.1) h.2
 #print axioms holiday_collision
+/-- Exact: an objection can still be decided and served in time iff it is filed before the day of the vote. -/
+theorem served_in_time_iff (assembly filed : Nat) :
+    (∃ served, complies assembly filed served) ↔ filed < voteDate assembly :=
+  ⟨fun ⟨_, h⟩ => Nat.lt_of_le_of_lt h.1 h.2, fun h => ⟨filed, Nat.le_refl _, h⟩⟩
+/-- Control: with the same weekend and no public holidays the last day for objections is before the vote. -/
+theorem no_holiday_control : deadline 20 [23, 24, 30, 31] = some 25 ∧ ∃ d, complies 20 25 d :=
+  ⟨by decide, (served_in_time_iff 20 25).mpr (by decide)⟩
+#print axioms served_in_time_iff
+#print axioms no_holiday_control

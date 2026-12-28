@@ -67,7 +67,18 @@ theorem ring (ss : List Bool) :
   have e := complements ss
   cases h : follow ss false <;> simp [h] at e <;> simp [e,h]
 
-/-- The first constant cuts the dependency and gives exactly one solution. -/
+/-- A constant at the start of a chain of any length: exactly one assignment to all its members satisfies every rule.
+(In a ring without a constant there are none or two, `ring`.) -/
+theorem anchor_chain (s : Nat → Bool) (fixed : Bool) :
+    ∃ x : Nat → Bool, (x 0 = fixed ∧ ∀ n, x (n+1) = if s n then !x n else x n) ∧
+      ∀ y : Nat → Bool, (y 0 = fixed ∧ ∀ n, y (n+1) = if s n then !y n else y n) → y = x := by
+  let x : Nat → Bool := fun n => Nat.rec fixed (fun n b => if s n then !b else b) n
+  refine ⟨x,⟨rfl,fun _ => rfl⟩,fun y ⟨h,k⟩ => funext fun n => ?_⟩
+  induction n with
+  | zero => exact h
+  | succ n ih => rw [k n,ih]
+
+/-- The value at the end of the chain. This is true of every function; the content is in `anchor_chain`. -/
 theorem anchor (ss : List Bool) (fixed : Bool) :
     ∃ b, follow ss fixed = b ∧ ∀ c, follow ss fixed = c → c = b := by
   exact ⟨_,rfl,fun _ h => h.symm⟩

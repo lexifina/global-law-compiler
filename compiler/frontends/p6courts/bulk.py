@@ -29,10 +29,7 @@ def main(argv=None):
     lo, hi = (0, 10 ** 9)
     if a.shards:
         lo, hi = (int(x) for x in a.shards.split("-"))
-    commit, dirty = run.subprocess.run(["git", "-C", run.ROOT, "rev-parse", "HEAD"], capture_output=True,
-                                       text=True).stdout.strip(), False
-    dirty = bool(run.subprocess.run(["git", "-C", run.ROOT, "status", "--porcelain", "compiler"],
-                                    capture_output=True, text=True).stdout.strip())
+    commit, dirty = run.git_state()
     # the harness is an untracked fetched copy: pin it by the digest of its files
     hdir = os.path.join(run.ROOT, "compiler", "tests", "glcv")
     hd = hashlib.sha256()

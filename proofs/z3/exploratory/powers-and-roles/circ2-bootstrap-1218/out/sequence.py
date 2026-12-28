@@ -1,36 +1,22 @@
 # proof-id: pf-850cde1b34a5
-"""Ordering, not elapsed time. Compare a real statutory outside-appointment design."""
+"""California, constitution article XXI section 2(c)(5) and Government Code section 8252.5(b)(1): a redistricting commission with eight members left.
+Text: "Nine members of the commission shall constitute a quorum. Nine or more affirmative votes shall be required for any official action"; a vacancy "shall be
+filled by the commission within the 30 days".
+Also: Government Code section 1360 (oath "before any officer enters on the duties") and section 1780 (special districts: another body restores the quorum).
+Encoded: the order of decision, appointment, oath and first vote of a new member; yes votes of the eight, of new members and of members from outside.
+Assumed: as in proof.py; a member votes only after his appointment.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
 from z3 import *
-import json,hashlib
-raw=open('sequence.json','rb').read()
-rows=json.loads(raw)
-texts={k:t for k,t,*_ in rows}
-checks=[('sequence digest',hashlib.sha256(raw).hexdigest()=='ba3448f7f1356040dce8cf824e1d54701052cac7470d5f5a334f51c61ecc29dc'),
- ('five additional hashes',len(rows)==5 and all(hashlib.sha256(t.encode()).hexdigest()==h for k,t,h,*_ in rows)),
- ('order provision','following any election or appointment and before any officer enters on the duties' in texts['code/gov/1360#text']),
- ('express external restoration','shall only fill enough vacancies by appointment or by election to provide the district board with a quorum' in texts['code/gov/1780#text'])]
-for label,ok in checks:
-    print('PASS' if ok else 'FAIL',label)
-    if not ok: raise SystemExit(1)
+from claim import always, check, control, done
 
-def run(label,want,*args):
-    s=Solver();s.add(*args);r=s.check();print('PASS' if r==want else 'FAIL',label,':',r)
-    if r!=want: raise SystemExit(1)
-    if r==sat: print('  '+', '.join(f'{x}={s.model()[x]}' for x in sorted(s.model(),key=str)))
-# A proposed first successful decision. Stages can share a timestamp in real life;
-# rank means logical precedence in the conferral of voting power.
-decision,appointment,oath,exercise=Ints('decision appointment oath exercise')
-prior,outsider,needed=Ints('preexistingYes externalYes newYes')
-base=And(prior>=0,prior<=8,outsider>=0,outsider<=1,needed>=0,needed<=6,
-         prior+outsider+needed>=9,decision==0,decision<=appointment,
-         Implies(needed>0,exercise<=decision))
-ordered=And(appointment<oath,oath<exercise)
-run('first successful vote needs an already qualified ninth',unsat,base,ordered,outsider==0)
-run('even without oath, power after appointment suffices for deadlock',unsat,base,appointment<exercise,outsider==0)
-run('simultaneous exercise and conferral if precedence erased',sat,base,appointment==exercise,outsider==0,needed==1)
-run('one previously qualified outside appointee enables ordinary vote',sat,base,ordered,outsider==1,needed==0)
-# Counterfactual borrowing §1780 mechanism for a commission of size 14 and quorum 9.
-elective,special,request,choose= Bools('elective specialDistrict request chooseAppointment')
-aid=And(request,choose,Implies(outsider>0,And(elective,special,request,choose,8+outsider==9)))
-run('special district route unavailable to statewide selectors',unsat,base,ordered,aid,Not(elective),Not(special))
-run('express district-style repair would suffice',sat,base,ordered,aid,elective,special,needed==0)
+decision, appointed, oath, votes_from = Ints('decision appointed oath votes_from'); old, new, outside = Ints('old new outside')
+base = [old >= 0, old <= 8, new >= 0, outside >= 0, old + new + outside >= 9, decision <= appointed, Implies(new > 0, votes_from <= decision)]
+check('a new member cannot give the vote that appoints him', 'unsat', base, appointed < oath, oath < votes_from, outside == 0)
+check('nor without the oath', 'unsat', base, appointed < votes_from, outside == 0)
+always('so the first valid decision needs a member from outside', outside >= 1, base, appointed < votes_from)
+control('one such member is enough', 'sat', base, appointed < oath, oath < votes_from, outside == 1, new == 0)
+control('if appointment and vote could be one moment, it would work', 'sat', base, appointed == votes_from, outside == 0)
+done()

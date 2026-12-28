@@ -1,14 +1,22 @@
 # proof-id: pf-307dd70364be
-# IMPROVER #2 Z3 replay (décret 91-155 art. 42): reuses lib wll_z3.band_cover (memoised).
-import sys, json
-pass  # a local setup line (host or path) is not published
-import wll_z3 as W
-J = 'IMPROVER-2'
-# seniority in days is not a fixed multiple of years; months used, real-valued (any fraction of a month)
-printed = [(None, 6, False, True, '8 days'), (6, 24, False, False, '1 month'), (24, None, False, False, '2 months')]
-mutant  = [(None, 6, False, True, '8 days'), (6, 24, False, True, '1 month'), (24, None, False, False, '2 months')]
-orig    = [(0, 24, False, False, '1 month'), (24, None, False, False, '2 months')]   # original spec in months (0 years -> 0)
-out = {}
-for name, b in (('printed', printed), ('mutant_moins_de_deux_ans', mutant), ('original_spec', orig)):
-    out[name] = W.band_cover(b, dom_lo=0, job=J, tag=name)
-print(json.dumps(out, default=str))
+"""France, decree 91-155 article 42: exactly two years of service have two notice periods.
+Text: "1° Huit jours pour les agents qui ont moins de six mois de services ; 2° Un mois pour ceux qui ont au moins six mois et au plus deux ans de services ;
+3° Deux mois pour ceux qui ont au moins deux ans de services."
+Encoded: service in months as any real number, with two years = 24 months.
+Assumed: the periods are alternatives, not added together; the held text is the version in force from 1 October 2025.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+x, a = Reals('months a'); first, second, third = x < 6, And(x >= 6, x <= 24), x >= 24
+two = Or(And(first, second), And(first, third), And(second, third))
+always('two periods apply exactly at 24 months', two == (x == 24), x >= 0)
+always('no length of service is left out', Or(first, second, third), x >= 0)
+always('for every limit a, "at most a" and "at least a" both take in exactly a', And(x <= a, x >= a) == (x == a))
+control('2° with "moins de deux ans": no length has two', 'unsat', x >= 0, x >= 6, x < 24, third)
+control('and none is left out', 'unsat', x >= 0, Not(Or(first, x < 24, third)))
+control('3° with "plus de deux ans": no length has two', 'unsat', second, x > 24)
+done()

@@ -1,35 +1,27 @@
 # proof-id: pf-766f1ebceb57
-"""Run python proof.py CASE SEED [delete]. Exact premises in frozen prereg/CASE.md."""
-import sys,z3 as z,json,hashlib,pathlib
-case,seed=sys.argv[1:3]; delete=sys.argv[3:]==['delete']
-assert z.get_version_string()=='4.15.4' and case in ['1','2']
-f=pathlib.Path('prereg/'+case+'.md');h=hashlib.sha256(f.read_bytes()).hexdigest()
-assert h=={'1':'ee7ec2993d57f31e8c834c26212731f0bacfd5e442ca7c171068290731ed920e','2':'1e27c8741230e1023def0d1ba68dd0988f909bba188e707672a76192af3902b3'}[case]
-s=z.Solver();s.set(random_seed=int(seed))
-def rule(label,*xs):s.assert_and_track(z.And(*xs),label)
-if case=='1':
-    # §1: “Twenty-seven”, “Twelve”, “Four”; “appointive and ex-officio members”
-    n,a,b,c=z.Ints('appointed oneYear twoYears threeYears')
-    rule('appointive_list',n==27+12+4)
-    # §4: “shall serve for one year ... two years ... three years ... indicated in their appointments”
-    rule('allocate',a+b+c==n,a>0,b>0,c>0)
-    if not delete:
-        # “one-third of the members appointed under this Act ... one-third ... and one-third”
-        rule('thirds',3*a==n,3*b==n,3*c==n)
-    else: s.add(a<=b,b<=c,c-a<=1) # stronger control: exhibit near-even distribution
-else:
-    n,k,a,b=z.Ints('members halfFloor firstRenewal nextRenewal')
-    # Art 10: “En el evento en que el número de integrantes del Consejo sea impar”
-    rule('odd',n==2*k+1,k>=1)
-    # Art 340 “se renovará parcialmente”; art 10 “la mitad ... cada cuatro años”
-    # allow the two nearest whole choices before enforcing the rounding direction
-    rule('partial',a>0,b>0,a<n,b<n,k<=a,a<=k+1,k<=b,b<=k+1)
-    # “período de ocho años”: appointments at the first ordinary renewal persist at +4.
-    # Weak necessary capacity bound even if some seats renew in neither wave.
-    rule('term_survival',a+b<=n)
-    if not delete:
-        # “aproximar el cociente al número entero siguiente”
-        rule('round_up',a==k+1,b==k+1)
-    else:s.add(n==33,a+b==n) # concrete odd test size; not an observed membership
-r=s.check();print(json.dumps(dict(case=case,hash=h,seed=seed,delete=delete,result=str(r),detail=str(s.model() if r==z.sat else s.unsat_core()))))
-assert r==(z.sat if delete else z.unsat)
+"""Two boards renewed by fractions that do not exist.
+1. Philippines, republic act 3849, sections 1 and 4: 27 + 12 + 4 appointed members, of whom "one-third ... shall serve for one year, one-third for two years and
+one-third for three years".
+2. Colombia, law 152 of 1994, article 10: terms of eight years, half renewed every four; with an odd number the renewed part is "el que resulte de aproximar
+el cociente al número entero siguiente" (rounded up), so two renewals ask for more seats than there are.
+Encoded: n members, any number; whole people.
+Assumed: 1: "the members appointed under this Act" are the 43 and not the two ex officio members. 2: nobody leaves early and n stays the same; the
+paragraph of article 10 settles only the first renewal.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+n, a, b, c = Ints('n first second third'); parts = [a >= 0, b >= 0, c >= 0, a + b + c == n]
+always('three equal parts of n people exist exactly when n is a multiple of three', Exists([a, b, c], And(a + b + c == n, 3 * a == n, 3 * b == n, 3 * c == n)) == (n % 3 == 0), n >= 0)
+check('Philippines: 43 members have no thirds', 'unsat', parts, n == 27 + 12 + 4, 3 * a == n, 3 * b == n, 3 * c == n)
+control('42 members have', 'sat', parts, n == 42, 3 * a == n, 3 * b == n, 3 * c == n)
+control('43 members as 14, 14 and 15', 'sat', parts, n == 43, a == 14, b == 14, c == 15)
+up = (n + 1) / 2                                                # half of n, rounded up
+always('Colombia: two renewals within eight years ask for more than n seats exactly when n is odd', (2 * up > n) == (n % 2 == 1), n >= 1)
+check('Colombia: so an odd council cannot renew twice without ending a term early', 'unsat', n >= 1, n % 2 == 1, a == up, b == up, a + b <= n)
+control('an even council can', 'sat', n == 34, a == up, b == up, a + b <= n)
+control('an odd council can if the second renewal is rounded down', 'sat', n == 33, a == up, b == n / 2, a + b <= n)
+done()

@@ -1,4 +1,5 @@
 # proof-id: pf-924f1af9e5f0
+# not-a-proof: prints stored provisions; no claim about a law
 from compiler.provenance.store import StoreSource
 from compiler.provenance.produce import place_for,record,canonical_json
 import json

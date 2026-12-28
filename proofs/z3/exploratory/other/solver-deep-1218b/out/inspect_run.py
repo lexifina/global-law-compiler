@@ -1,4 +1,5 @@
 # proof-id: pf-8a7803b518ac
+# not-a-proof: prints parts of a stored run; no claim about a law
 import json,hashlib,collections,pathlib,re
 s=json.load(open('source.json'));p=s['p'];sha=lambda x:hashlib.sha256(x.encode()).hexdigest()
 st=json.load(open("state.json"));assert st["store"]==s["store"];p.update(st["p"])

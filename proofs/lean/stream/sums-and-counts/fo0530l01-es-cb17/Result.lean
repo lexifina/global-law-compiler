@@ -60,3 +60,19 @@ theorem fault : base exampleCall ordinary paperwork sample 102 500 ∧
     ∀ a, ¬ (elected a ∧ admissibleAwards sample 500 a) := by
   exact ⟨lawful,rfl,rfl,rfl,obstruction sample 500 6000 (by intro b; cases b <;> decide) (by decide)⟩
 #print axioms fault
+/-- Exact, any table and any number of them: some seat can be given iff one of the two lists reaches the barrier. -/
+theorem award_iff (t : Table) (n : Nat) :
+    (∃ a, elected a ∧ admissibleAwards t n a) ↔ ∃ b, barrier * total t n ≤ 100 * votes t n b := by
+  constructor
+  · rintro ⟨a, ha, h⟩
+    match a, ha, h with
+    | b :: _, _, h => exact ⟨b, h b (by simp)⟩
+  · rintro ⟨b, h⟩
+    exact ⟨[b], by simp [elected], fun c hc => by rw [List.mem_singleton.1 hc]; exact h⟩
+/-- Control at the edge: 25 votes of 500 at each table are exactly five per cent and a seat can be given; with 24 of 500
+none can. -/
+theorem edge_control : (∃ a, elected a ∧ admissibleAwards { sample with left := 25, right := 1, empty := 474 } 500 a) ∧
+    ¬ ∃ a, elected a ∧ admissibleAwards { sample with left := 24, right := 1, empty := 475 } 500 a := by
+  rw [award_iff, award_iff]; decide
+#print axioms award_iff
+#print axioms edge_control

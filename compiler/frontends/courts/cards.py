@@ -70,7 +70,9 @@ def tree_parts(shard_dir, tree_id):
 def card(i, court, shard_dir, row, trig):
     nodes, refs, dec = tree_parts(shard_dir, row["tree_id"])
     sha = row["source_sha256"]
-    b = open(os.path.join(shard_dir, "blobs", sha), "rb").read()
+    # node and reference spans are offsets into the text, which is not the source when that has CRLF, markup or non-NFC
+    th = next((x["segments"][0][0] for x in nodes if x.get("segments")), sha)
+    b = open(os.path.join(shard_dir, "blobs", th), "rb").read()
     n = max(len(b), 1)
     kind = {x["node_key"]: x["kind"] for x in nodes}
     paras = {}

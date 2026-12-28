@@ -121,6 +121,16 @@ def test_record_index(tmp_path, monkeypatch):
     assert len(os.listdir(tmp_path / "cache")) == 1
 
 
+def test_record_index_spaced_json(tmp_path, monkeypatch):
+    monkeypatch.setattr(store_mod, "INDEX_CACHE", str(tmp_path / "cache"))
+    f = tmp_path / "z3.prov.jsonl"
+    rec = {"artefact": {"file": "q.smt2", "id": "ab12#file", "kind": "z3_check"}, "places": [], "schema": "glc-prov/1"}
+    f.write_text(json.dumps(rec) + "\n", encoding="utf-8")                      # as the solver registry is written
+    compact = store_mod.re.compile(rb'"artefact":\{[^{}]*?"id":"([^"]*)"')
+    assert store_mod._file_offsets(str(f), compact, "id") == {}                 # what an older pattern left in the cache
+    assert store_mod.RecordIndex([str(f)]).get("ab12#file") == [rec]
+
+
 def test_file_index_spaced_json(tmp_path, monkeypatch):
     monkeypatch.setattr(store_mod, "INDEX_CACHE", str(tmp_path / "cache"))
     registry = tmp_path / "registry.jsonl"

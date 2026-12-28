@@ -263,6 +263,16 @@ def build_shard(items, run, d):
     return outcome, b.manifest["shard_checks"]
 
 
+def git_state():
+    """(commit, worktree dirty) of the checkout that builds; ("", True) when git cannot tell."""
+    try:
+        commit, status = (subprocess.run(["git", "-C", ROOT] + args, capture_output=True, text=True, check=True).stdout.strip()
+                          for args in (["rev-parse", "HEAD"], ["status", "--porcelain", "compiler"]))
+    except (OSError, subprocess.CalledProcessError):
+        return "", True
+    return commit, bool(status)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--corpora", default="/data/lint/jud/corpora")
@@ -281,12 +291,7 @@ def main(argv=None):
         hd, rows = listing(a.corpora, court, a.limit, a.sample)   # raises Sealed before any listing
         items += [(court, hd, r) for r in rows]
     only = {int(x) for x in a.only_shards.split(",") if x}
-    try:
-        commit = subprocess.run(["git", "-C", ROOT, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
-        dirty = bool(subprocess.run(["git", "-C", ROOT, "status", "--porcelain", "compiler"], capture_output=True,
-                                    text=True).stdout.strip())
-    except Exception:
-        commit, dirty = "", True
+    commit, dirty = git_state()
     for k in range(0, len(items), SHARD):
         n = a.first_shard + k // SHARD
         if only and n not in only:

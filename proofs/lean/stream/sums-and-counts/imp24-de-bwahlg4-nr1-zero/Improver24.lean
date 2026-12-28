@@ -1,5 +1,6 @@
 -- proof-id: pf-79a8ab11b0f8
 import WllLemmas.DivisorZero
+import WllLemmas.Quotients
 /-!
 IMPROVER #24 (19 Dec 2026). Lead rdlnp-2: Germany, Bundeswahlgesetz (2023 text, BVerfG 2 BvF 1/23 footnote),
 Oberverteilung of the seats left after successful independents. Official text: gesetze-im-internet.de/bwahlg
@@ -116,6 +117,21 @@ theorem single_iff (p : Poll) (q : Party) (rest : List Party) (hq : p.parties = 
   · rintro ⟨hc, hpos⟩
     exact exists_single p q rest hq hc hpos hrest
 
+/-- Exact, every poll, any number of parties: a lawful Oberverteilung exists iff some considered party has a counted
+Zweitstimme. -/
+theorem lawful_iff (p : Poll) : (∃ ps, lawful p ps) ↔ ∃ q ∈ p.parties, considered p q ∧ 0 < q.c := by
+  refine ⟨needs_counted p, fun ⟨q, hq, hc, hpos⟩ => ?_⟩
+  classical
+  obtain ⟨ps, hmap, hsum, P, Q, hP, hQ, hall⟩ :=
+    (WllLemmas.Quotients.webster_iff (fun q => if considered p q then q.c else 0) p.parties p.available
+      (available_pos p)).2 ⟨q, hq, by simpa [hc] using hpos⟩
+  refine ⟨ps, hmap, hsum, P, Q, hP, hQ, fun e he => ⟨fun h => ?_, fun h => ?_⟩⟩
+  · have := hall e he
+    rwa [if_pos h] at this
+  · have := hall e he
+    rw [if_neg h] at this
+    exact webster_zero hP this
+
 /-! Minimal pairs. -/
 
 /-- P1: every voter in all 299 Wahlkreise votes for the local independent and gives the Zweitstimme to
@@ -155,6 +171,7 @@ end Improver24
 #print axioms Improver24.no_lawful
 #print axioms Improver24.needs_counted
 #print axioms Improver24.single_iff
+#print axioms Improver24.lawful_iff
 #print axioms Improver24.base_fails
 #print axioms Improver24.P2_some
 #print axioms Improver24.P4_none

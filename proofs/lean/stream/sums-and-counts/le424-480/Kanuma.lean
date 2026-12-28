@@ -42,23 +42,26 @@ def vacant (p q : Posts) := (q.mayor - p.mayor) + (q.assembly - p.assembly) +
   (q.education - p.education) + (q.agriculture - p.agriculture) +
   (q.fire - p.fire) + (q.water - p.water)
 
-theorem accounting (p q : Posts) (h : within p q) :
-    total p + vacant p q = total q := by
-  unfold within at h
-  unfold vacant total
+/-- Exact: people in post and vacancies add up to the quotas iff no bureau is over its own quota. -/
+theorem accounting_iff (p q : Posts) : total p + vacant p q = total q ↔ within p q := by
+  unfold within vacant total
   omega
+
+theorem accounting (p q : Posts) (h : within p q) :
+    total p + vacant p q = total q := (accounting_iff p q).2 h
 
 theorem witness : total listed = 926 := by decide
 
 theorem mismatch : total listed ≠ printed := by decide
 
 -- Sensitivity test only: even reading the total as a ceiling prevents full use.
-theorem cannotFill (p : Posts) (h : within p listed) (cap : total p ≤ printed) :
-    0 < vacant p listed := by
-  have a := accounting p listed h
-  unfold printed at cap
-  have b := witness
+/-- Also when some bureau is over its own quota. -/
+theorem cannotFill_any (p : Posts) (cap : total p ≤ printed) : 0 < vacant p listed := by
+  simp only [total, printed, vacant, listed] at *
   omega
+
+theorem cannotFill (p : Posts) (_h : within p listed) (cap : total p ≤ printed) :
+    0 < vacant p listed := cannotFill_any p cap
 
 -- No claim that ordinary partial staffing is impossible.
 def partialRoster : Posts := { listed with mayor := 617 }
@@ -71,3 +74,16 @@ theorem tight : within partialRoster listed ∧ total partialRoster = printed �
 #print axioms mismatch
 #print axioms cannotFill
 #print axioms tight
+
+/-- Exact: a printed total T is the sum of the listed quotas iff T = 926. The planted fault is that figure. -/
+theorem total_iff (T : Nat) : total listed = T ↔ T = 926 := by rw [witness]; exact eq_comm
+/-- Exact: all posts can be filled under a ceiling T iff T ≥ 926. -/
+theorem full_iff (T : Nat) : (∃ p, within p listed ∧ vacant p listed = 0 ∧ total p ≤ T) ↔ 926 ≤ T := by
+  constructor
+  · rintro ⟨p, h, hv, hc⟩
+    have := accounting p listed h
+    have := witness
+    omega
+  · exact fun h => ⟨listed, by unfold within; decide, by decide, by rw [witness]; exact h⟩
+#print axioms total_iff
+#print axioms full_iff

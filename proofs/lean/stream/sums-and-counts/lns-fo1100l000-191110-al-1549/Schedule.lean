@@ -57,4 +57,47 @@ theorem witness : ¬ ratio national := conflict year .initial national possible 
 #print axioms conflict
 #print axioms possible
 #print axioms witness
+/-- Exact need: a schedule with these totals whose rows all keep the 2:1 ratio (rounded up) has at least 123 rows; the
+table has 96 at most. -/
+theorem rows_needed (s : Scope) (t : Stage) (p : Plan) (h : base s t p) (hr : ratio p) : 123 ≤ p.blocks.length :=
+  Nat.le_of_not_lt fun few => by
+    have bound : A p ≤ 2 * B p + 2 * p.blocks.length :=
+      WllLemmas.blockSlack p.blocks Prod.fst Prod.snd 2 2 (by
+        intro x hx
+        have := hr x hx
+        omega)
+    obtain ⟨_,_,_,ha,hb,_,_⟩ := h
+    omega
+/-- Exact: a schedule with these totals and the ratio in every row exists with n rows iff n ≥ 123. The witness is the
+extreme one: 122 rows of (2, 0), one of (2801, 1400), the rest empty. -/
+theorem rows_iff (n : Nat) : (∃ p, base year .initial p ∧ ratio p ∧ p.blocks.length = n) ↔ 123 ≤ n := by
+  constructor
+  · rintro ⟨p, h, r, rfl⟩; exact rows_needed year .initial p h r
+  · intro h
+    refine ⟨⟨List.replicate 122 (2,0) ++ (2801,1400) :: List.replicate (n-123) (0,0),200,200⟩, ?_, ?_, ?_⟩
+    · have z : ∀ k, (List.replicate k (0 : Nat)).sum = 0 := fun k => by
+        induction k with
+        | zero => rfl
+        | succ k ih => rw [List.replicate_succ, List.sum_cons, ih]
+      have two : ∀ k, (List.replicate k (2 : Nat)).sum = 2 * k := fun k => by
+        induction k with
+        | zero => rfl
+        | succ k ih => rw [List.replicate_succ, List.sum_cons, ih]; omega
+      have a := two 122
+      simp only [base, covered, A, B, year, List.map_append, List.map_cons, List.map_replicate, List.sum_append,
+        List.sum_cons, z, a]
+      simp
+    · intro x hx
+      rcases List.mem_append.1 hx with q | q
+      · rw [List.eq_of_mem_replicate q]; decide
+      · rcases List.mem_cons.1 q with q | q
+        · rw [q]; decide
+        · rw [List.eq_of_mem_replicate q]; decide
+    · simp only [List.length_append, List.length_cons, List.length_replicate]; omega
+/-- Control: 4445 places split 2:1 (2963 and 1482) keep the ratio. -/
+theorem split_control : ratio ⟨[(2963,1482)],200,200⟩ ∧ 2963 + 1482 = 3045 + 1400 := by
+  unfold ratio; simp
 end Intake
+#print axioms Intake.rows_needed
+#print axioms Intake.rows_iff
+#print axioms Intake.split_control

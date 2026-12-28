@@ -54,3 +54,20 @@ def test_quota_scaled_to_n(tmp_path):
         _shard(tmp_path, court, "s00", [TEXT + str(k) for k in range(3)])
     keys = build(str(tmp_path), "pt", str(tmp_path / "o"), n=5)
     assert len(keys) == 5
+
+
+def test_context_is_read_from_the_text_the_spans_point_into(tmp_path):
+    """A source received with CRLF has other offsets than its text; the card shows the text's bytes."""
+    from compiler.frontends.courts.cards import build
+    _shard(tmp_path, "pt-tc", "s00", [TEXT])
+    d = tmp_path / "pt-tc" / "s00"
+    raw = TEXT.replace("\n", "\r\n").encode("utf-8")
+    src = hashlib.sha256(raw).hexdigest()
+    (d / "blobs" / src).write_bytes(raw)
+    rows = [json.loads(x) for x in (d / "stats.jsonl").read_text().splitlines()]
+    rows[0]["source_sha256"] = src
+    (d / "stats.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    keys = build(str(tmp_path), "pt", str(tmp_path / "o"), n=1, courts={"pt-tc": 1})
+    md = (tmp_path / "o" / "pt.md").read_text(encoding="utf-8")
+    assert "⟦artigo 13.º⟧" in md and "«Fundamentação" in md
+    assert keys[0]["source_sha256"] == src

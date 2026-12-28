@@ -17,8 +17,10 @@ def run(n=200, show=0):
         for p in fs:
             # Effective label: node detector if confident, else the expression's label
             # (detector over all files of the same folder; the folder name is not used).
-            d = L.effective(G.body(p), exp.setdefault(G.act_dir(p), G.expression_lang(p, G.LANGS[cc])),
-                            G.LANGS[cc])
+            a = G.act_dir(p)
+            if a not in exp:                 # reads every file of the act: once per act
+                exp[a] = G.expression_lang(p, G.LANGS[cc])
+            d = L.effective(G.body(p), exp[a], G.LANGS[cc])
             if d == lg:
                 ok += 1
             elif d == "und":

@@ -26,10 +26,6 @@ N = 2000
 ROW = re.compile(r"^\|\s*\[[^\]]*\]\(([^)\s]+\.md)\)\s*\|", re.M)
 
 
-def rank(seed, path):
-    return hashlib.sha256(("%s\0%s" % (seed, path)).encode()).hexdigest()
-
-
 def draw(paths, n=N, seed=SEED):
     """The harness rule (glcv.baseline): random.Random(seed).sample(paths, n) over the eligible
     list in its written order (all when fewer), listed in path order."""
@@ -75,9 +71,14 @@ def stated_counts(b, readmes, pin_paths):
         rows.append({"tree_id": tid, "kind": "provision", "count": 1,
                      "basis": "readme_row:%s/README.md" % d})
         acts.setdefault(d, None)
-    for d in sorted({p.rsplit("/", 1)[0] for p in path_of.values()}):
+    held_of = {p.rsplit("/", 1)[0]: [] for p in path_of.values()}
+    for p in pin_paths:
+        d, name = p.rsplit("/", 1)
+        if d in held_of:
+            held_of[d].append(name)
+    for d in sorted(held_of):
         listed = readmes.get(d) or []
-        held = sorted(p.rsplit("/", 1)[1] for p in pin_paths if p.rsplit("/", 1)[0] == d)
+        held = sorted(held_of[d])
         acts[d] = {"readme_rows": len(listed), "files": len(held), "equal": sorted(listed) == held,
                    "only_readme": sorted(set(listed) - set(held))[:5],
                    "only_files": sorted(set(held) - set(listed))[:5]}

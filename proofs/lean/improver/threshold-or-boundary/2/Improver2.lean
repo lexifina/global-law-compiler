@@ -33,6 +33,9 @@ theorem outer_disjoint (h : six ≤ two) (x : Int) : ¬ (r0 six x ∧ r2 two x) 
 theorem overlap_exact (h : six ≤ two) (x : Int) : (r1 six two x ∧ r2 two x) ↔ x = two := by
   unfold r1 r2; omega
 
+/-- exact without the hypothesis: the overlap is `two`, and it is there iff the six-month floor is not above `two` -/
+theorem overlap_iff_any (x : Int) : (r1 six two x ∧ r2 two x) ↔ x = two ∧ six ≤ two := by unfold r1 r2; omega
+
 /-- concrete instance in months (six = 6, two = 24): minimal pairs -/
 theorem pair_23 : r1 6 24 23 ∧ ¬ r2 24 23 := by unfold r1 r2; omega
 theorem pair_24 : r1 6 24 24 ∧ r2 24 24 := (overlap_exact 6 24 (by decide) 24).2 rfl
@@ -53,9 +56,26 @@ theorem printed_not_clean (h : six < two) :
     ¬ ∀ x, (x < six ∨ mid true true six two x ∨ two ≤ x) ∧ ¬ (mid true true six two x ∧ two ≤ x) :=
   fun hall => by have := (scale_clean_iff true true six two h).1 hall; simp at this
 
+/-- exact: with 2° closed at `two` as printed the scale is clean iff `two` lies below the six-month floor, which the
+decree's figures (6 and 24 months) do not satisfy; `mutant_partition` needs no hypothesis -/
+theorem printed_clean_iff :
+    (∀ x, (x < six ∨ mid true true six two x ∨ two ≤ x) ∧ ¬ (mid true true six two x ∧ two ≤ x)) ↔ two < six := by
+  constructor
+  · intro h
+    have := (h two).2
+    simp [mid] at this; omega
+  · intro h x
+    simp [mid]; omega
+theorem mutant_partition_any (x : Int) :
+    (x < six ∨ mid true false six two x ∨ two ≤ x) ∧ ¬ (mid true false six two x ∧ two ≤ x) := by
+  simp [mid]; omega
+
 end Improver2
 #print axioms Improver2.covered
 #print axioms Improver2.overlap_exact
 #print axioms Improver2.original_floor_wrong
 #print axioms Improver2.mutant_partition
 #print axioms Improver2.printed_not_clean
+#print axioms Improver2.overlap_iff_any
+#print axioms Improver2.printed_clean_iff
+#print axioms Improver2.mutant_partition_any

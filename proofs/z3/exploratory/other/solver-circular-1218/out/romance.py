@@ -1,4 +1,5 @@
 # proof-id: pf-8a1feaa795b4
+# not-a-proof: searches six acts for cross-references; no claim about a law
 import duckdb as d, re,sys,collections
 c=d.connect(config={'threads':1,'memory_limit':'350MB','temp_directory':''});rows=[]
 for cc,acts,rx in [('it',['normativa/legge/1992/91','normativa/dpr/1993/572','normativa/decreto-legge/2025/36','normativa/legge/1995/218'],r'in deroga|salvo|eccetto|ai sensi|previst[oaie]|a norma|in conformit[aà]|sentit[oaie]|su proposta|previa|di cui|secondo|in base|indicati|stabilit[oaie]|definit[oaie]|se'),('pt',['legislacao/lei/1981/37','legislacao/decreto-lei/2006/237-a'],r'sem prejuízo|salvo|exceto|nos termos|para efeitos|previst[ao]s?|referid[oa]s?|ouvid[oa]s?|sob proposta|mediante|ao abrigo|de acordo|definid[oa]s?|conforme|se')]:

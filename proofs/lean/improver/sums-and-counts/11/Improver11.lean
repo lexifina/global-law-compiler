@@ -1,10 +1,11 @@
 -- proof-id: pf-bac4bc99c220
+import WllLemmas.QuotaFloor
 /-
 IMPROVER #11 (19 Dec 2026). Netherlands, Kieswet arts P 5 - P 7 (Tweede Kamer), lead le142-1.
 
 `quota := total / seats` (Nat floor division), `eligible i := quota ≤ votes i`, `initial i := votes i / quota`;
 theorem blocked : ¬ firstStep.
-Official text: BWBR0004627 2026-10-01_0 (latest item, XML fetched 19 Dec 2026, sha256 9984f3fb...):
+Official text: BWBR0004627, 2026-10-01_0:
 P 5 "deelt de som van de stemcijfers van alle lijsten door het aantal te verdelen zetels ... quotiënt ... kiesdeler";
 P 6 "Zoveel maal als de kiesdeler is begrepen in het stemcijfer van een lijst wordt aan die lijst een zetel toegewezen";
 P 7(2) "komen bij deze toewijzing niet in aanmerking lijsten waarvan het stemcijfer lager is dan de kiesdeler".
@@ -31,45 +32,22 @@ theorem blocked_iff_none_eligible (vs : List Nat) : blocked vs ↔ ¬ ∃ v ∈ 
 theorem no_full_seat (vs : List Nat) (h : blocked vs) : ∀ v ∈ vs, v * S / vs.sum = 0 :=
   fun v hv => Nat.div_eq_of_lt (h v hv)
 
-theorem sum_bound (T : Nat) : ∀ vs : List Nat, (∀ v ∈ vs, v * S < T) → vs.sum * S + vs.length ≤ vs.length * T
-  | [], _ => by simp
-  | a :: l, h => by
-    have ha : a * S < T := h a (by simp)
-    have ih := sum_bound T l (fun v hv => h v (by simp [hv]))
-    simp only [List.sum_cons, List.length_cons, Nat.add_mul, Nat.succ_mul]
-    omega
+theorem sum_bound (T : Nat) (vs : List Nat) (h : ∀ v ∈ vs, v * S < T) : vs.sum * S + vs.length ≤ vs.length * T :=
+  WllLemmas.QuotaFloor.sum_bound S T vs h
 
 /-- whole domain: a poll with any valid vote in which no list reaches the kiesdeler needs more than 150 lists -/
-theorem needs_more_lists (vs : List Nat) (hT : 0 < vs.sum) (h : blocked vs) : S < vs.length := by
-  have hb := sum_bound vs.sum vs h
-  have hlen : 0 < vs.length := by
-    cases vs with
-    | nil => simp at hT
-    | cons a l => simp
-  have hc : vs.sum * S = S * vs.sum := Nat.mul_comm _ _
-  by_cases hn : S < vs.length
-  · exact hn
-  · have : vs.length * vs.sum ≤ S * vs.sum := Nat.mul_le_mul_right _ (by omega)
-    omega
+theorem needs_more_lists (vs : List Nat) (hT : 0 < vs.sum) (h : blocked vs) : S < vs.length :=
+  WllLemmas.QuotaFloor.more_lists_than_seats S vs hT h
 
-theorem sum_rep (n c : Nat) : (List.replicate n c).sum = n * c := by
-  induction n with
-  | zero => simp
-  | succ k ih => rw [List.replicate_succ, List.sum_cons, ih, Nat.succ_mul, Nat.add_comm]
+theorem sum_rep (n c : Nat) : (List.replicate n c).sum = n * c := WllLemmas.QuotaFloor.sum_rep n c
+
+/-- exact: a poll of n lists with some vote cast in which no list reaches the kiesdeler exists iff n > 150 -/
+theorem blocked_exists_iff (n : Nat) : (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ blocked vs) ↔ S < n :=
+  WllLemmas.QuotaFloor.all_below_iff S n
 
 /-- ... and every number of lists above 150 can do it: n equal lists of c > 0 votes are blocked iff n > 150 -/
 theorem equal_poll_blocked_iff (n c : Nat) (hn : 0 < n) (hc : 0 < c) :
-    blocked (List.replicate n c) ↔ S < n := by
-  unfold blocked
-  rw [sum_rep]
-  constructor
-  · intro h
-    have h1 : c * S < n * c := h c (List.mem_replicate.2 ⟨by omega, rfl⟩)
-    rw [Nat.mul_comm n c] at h1
-    exact Nat.lt_of_mul_lt_mul_left h1
-  · intro h v hv
-    rw [(List.mem_replicate.1 hv).2, Nat.mul_comm n c]
-    exact Nat.mul_lt_mul_of_pos_left h hc
+    blocked (List.replicate n c) ↔ S < n := WllLemmas.QuotaFloor.equal_allBelow_iff S n c hn hc
 
 /-- the original poll, now one instance -/
 theorem original : blocked (List.replicate 151 150) := (equal_poll_blocked_iff 151 150 (by decide) (by decide)).2 (by decide)
@@ -101,19 +79,12 @@ theorem floor_spec_wrong : floorEligible 22651 151 ∧ ¬ eligible 22651 151 := 
 /-- P 6 with a floor-rounded kiesdeler overstates seats: kiesdeler 150.5 (T = 22575), stemcijfer 300 -/
 theorem floor_spec_wrong_P6 : 300 / (22575 / S) = 2 ∧ 300 * S / 22575 = 1 := by decide
 /-- the two specs agree whenever the kiesdeler is a whole number (the original's instance) -/
-theorem floor_agrees_exact (T v : Nat) (h : T % S = 0) : floorEligible T v ↔ eligible T v := by
-  unfold floorEligible eligible
-  have hT : T = S * (T / S) := (Nat.mul_div_cancel' (Nat.dvd_of_mod_eq_zero h)).symm
-  constructor
-  · intro hl
-    have : S * (T / S) ≤ S * v := Nat.mul_le_mul_left S hl
-    rw [Nat.mul_comm S v] at this; omega
-  · intro hl
-    rw [hT, Nat.mul_comm v S] at hl
-    exact Nat.le_of_mul_le_mul_left hl (by decide)
+theorem floor_agrees_exact (T v : Nat) (h : T % S = 0) : floorEligible T v ↔ eligible T v :=
+  WllLemmas.QuotaFloor.floor_agrees_exact S T v (by decide) h
 
 #print axioms blocked_iff_none_eligible
 #print axioms needs_more_lists
+#print axioms blocked_exists_iff
 #print axioms equal_poll_blocked_iff
 #print axioms original
 #print axioms pair_one_list_151

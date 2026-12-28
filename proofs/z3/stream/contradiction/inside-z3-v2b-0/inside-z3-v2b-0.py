@@ -1,12 +1,13 @@
 # proof-id: pf-4e308239d277
-"""inside-z3-v2b-0 (supersedes inside-v2b-0): row 'below 5.0' (strict) and row 'above 5.0' (strict). Claim check gap_witness(5.0) must be sat; mutation gap_witness(5.0, above_strict=False) must be unsat.
+"""Honduras, decree 127-2022, article 4 (concrete works).
+Text: "Miembros verticales de más de 5 metros de altura" ... "de menos de 5 metros de altura".
+Read in full in the held gazette (La Gaceta 36165 of 25 February 2023), in the contract conditions the decree approves. The rule just below, for the walls of box
+culverts, says "de menos de 5 metros" and then "de 5 metros o más": there 5 metres has a row, which shows how the pair here was meant.
+Encoded: the two rows as printed. Assumed: no other row of the provision takes in the value.
 """
-import sys, os
-pass  # a local setup line (host or path) is not published
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
 import inside_z3 as Q
-def ev(e):
-    out = eval("Q." + e); return (out[0], (out[1],)) if isinstance(out, tuple) else (out, ())
-r1 = Q.run(*ev('gap_witness(5.0)')[:1], show=ev('gap_witness(5.0)')[1], memo=False)[0]
-r2 = Q.run(*ev('gap_witness(5.0, above_strict=False)')[:1], show=ev('gap_witness(5.0, above_strict=False)')[1], memo=False)[0]
-assert (r1, r2) == ('sat', 'unsat'), (r1, r2)
-print("OK", r1, r2)
+
+Q.gap(5, 'metres')

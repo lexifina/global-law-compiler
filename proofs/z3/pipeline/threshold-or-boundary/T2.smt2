@@ -1,61 +1,42 @@
 ; proof-id: pf-cdd52129fb59
-; min 16 age None
-(reset)
-(declare-const age Int)
-(assert (and (>= age 16) (< age 15) true))
+; ILO Convention 138 article 2(3) and Brazil, constitution article 7 XXXIII, minimum age for ordinary work.
+; Text: "shall not be less than 15 years"; "qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos".
+; Encoded: age in completed years, own = the national minimum. Assumed: ordinary daytime work, outside light work, training and family exceptions; one
+; number is compared, not compliance with the convention.
+(set-logic ALL)
+(declare-const age Int) (declare-const own Int)
+
+; nobody below 15 passes the national test
+; expect: unsat
+(push 1)
+(assert (and (= own 16) (>= age own) (< age 15)))
 (check-sat)
-; min 16 age 13
-(reset)
-(declare-const age Int)
-(assert (and (>= age 16) (< age 15) (= age 13)))
+(pop 1)
+
+; someone does pass it
+; expect: sat
+(push 1)
+(assert (and (= own 16) (>= age own)))
 (check-sat)
-; min 16 age 14
-(reset)
-(declare-const age Int)
-(assert (and (>= age 16) (< age 15) (= age 14)))
+(pop 1)
+
+; any national minimum: someone below 15 passes exactly when it is below 15
+; expect: unsat
+(push 1)
+(assert (not (= (exists ((y Int)) (and (>= y own) (< y 15))) (< own 15))))
 (check-sat)
-; min 16 age 15
-(reset)
-(declare-const age Int)
-(assert (and (>= age 16) (< age 15) (= age 15)))
+(pop 1)
+
+; control: a minimum of 14
+; expect: sat
+(push 1)
+(assert (and (= own 14) (>= age own) (< age 15)))
 (check-sat)
-; min 16 age 16
-(reset)
-(declare-const age Int)
-(assert (and (>= age 16) (< age 15) (= age 16)))
+(pop 1)
+
+; and it is the 14-year-old
+; expect: unsat
+(push 1)
+(assert (and (= own 14) (>= age own) (< age 15) (distinct age 14)))
 (check-sat)
-; min 16 age 17
-(reset)
-(declare-const age Int)
-(assert (and (>= age 16) (< age 15) (= age 17)))
-(check-sat)
-; min 14 age None
-(reset)
-(declare-const age Int)
-(assert (and (>= age 14) (< age 15) true))
-(check-sat)
-; min 14 age 13
-(reset)
-(declare-const age Int)
-(assert (and (>= age 14) (< age 15) (= age 13)))
-(check-sat)
-; min 14 age 14
-(reset)
-(declare-const age Int)
-(assert (and (>= age 14) (< age 15) (= age 14)))
-(check-sat)
-; min 14 age 15
-(reset)
-(declare-const age Int)
-(assert (and (>= age 14) (< age 15) (= age 15)))
-(check-sat)
-; min 14 age 16
-(reset)
-(declare-const age Int)
-(assert (and (>= age 14) (< age 15) (= age 16)))
-(check-sat)
-; min 14 age 17
-(reset)
-(declare-const age Int)
-(assert (and (>= age 14) (< age 15) (= age 17)))
-(check-sat)
+(pop 1)

@@ -61,7 +61,11 @@ def _hash_version(gen_dir):
     for sh in sorted(glob.glob(os.path.join(gen_dir, "s[0-9]*"))):
         nf = os.path.join(sh, "tables", "node.jsonl")
         if os.path.exists(nf):
-            n = json.loads(open(nf).readline())
+            # the first provision states where its key is; the first row is the root, which has none
+            with open(nf) as f:
+                rows = map(json.loads, f)
+                first = next(rows)
+                n = next((r for r in rows if r.get("kind") == "provision"), first)
             return {"subtree_key_prefix": n["subtree_key"][:2],
                     "provision_key_field": "provision_key" if "provision_key" in n or not n.get("ext", {}).get("identity_pending") else "ext.provision_candidate",
                     "identity_pending": (n.get("ext") or {}).get("identity_pending")}
@@ -84,6 +88,9 @@ def migrate(old_dir, new_dir, out_dir, reason):
             if not b:
                 c["tree_retired"] += 1
                 row["change"] = "retired"
+                for r in classify(p1.get(a, ()), ()):
+                    c[r["status"]] += 1
+                    pm.write(json.dumps(dict(old_tree=a, new_tree=None, **r)) + "\n")
             else:
                 c["tree_mapped"] += 1
                 sts = collections.Counter()
@@ -97,7 +104,12 @@ def migrate(old_dir, new_dir, out_dir, reason):
                 row["statuses"] = dict(sts)
                 per_tree[ch] += 1
             tm.write(json.dumps(row) + "\n")
-    c["new_trees_unmapped"] = sum(1 for k in t2 if k not in t1)
+        born = sorted(k for k in t2 if k not in t1)
+        c["new_trees_unmapped"] = len(born)
+        for k in born:
+            for r in classify((), p2.get(t2[k][0], ())):
+                c[r["status"]] += 1
+                pm.write(json.dumps(dict(old_tree=None, new_tree=t2[k][0], **r)) + "\n")
     runs = {}
     for tag, d in (("old", old_dir), ("new", new_dir)):
         try:

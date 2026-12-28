@@ -1,4 +1,11 @@
 -- proof-id: pf-1923d2b26dc0
+/-! Germany, simplified works council election in two meetings. BetrVG section 14a(1): the council is elected at a second meeting
+"eine Woche nach" the first (`voteDate`). Wahlordnung section 31(1): the notice of election is issued at the first meeting (`noticeDate`);
+section 30(2): objections to the voter list "nur vor Ablauf von drei Tagen seit Erlass des Wahlausschreibens" (`deadline`), with
+BGB sections 187, 188 and 193 through Wahlordnung section 41; section 4(2), applied by section 30(2): the decision on an objection must reach the
+employee "spätestens am Tage vor dem Beginn der Stimmabgabe" (`complies`).
+Proved: with a first meeting on Wednesday 20 December 2028 or Monday 22 December 2031, the last day for objections is the day of the vote, so an objection filed then cannot be decided in time.
+Assumed: 25 and 26 December are the only public holidays in the days counted, and no longer period is given for written votes. -/
 -- B14a
 private def voteDate (assembly : Nat) := assembly + 7
 -- W31
@@ -32,3 +39,18 @@ theorem two_calendars :
     intro d h
     exact (Nat.not_lt_of_ge h.1) h.2
 #print axioms two_calendars
+/-- Exact: an objection can still be decided and served in time iff it is filed before the day of the vote. -/
+theorem served_iff (assembly filed : Nat) :
+    (∃ served, complies assembly filed served) ↔ filed < voteDate assembly :=
+  ⟨fun ⟨_, h⟩ => Nat.lt_of_le_of_lt h.1 h.2, fun h => ⟨filed, Nat.le_refl _, h⟩⟩
+/-- Control: with the same weekend and no public holidays the last day for objections is before the vote. -/
+theorem weekend_control : deadline 20 [23, 24, 30, 31] = some 25 ∧ ∃ d, complies 20 25 d :=
+  ⟨by decide, (served_iff 20 25).mpr (by decide)⟩
+#print axioms served_iff
+#print axioms weekend_control
+/-- Exact: over all December calendars (`w` is the weekday of 1 December, Monday = 0) and all first meetings held on a
+working day from 1 to 24 December, the last day for objections reaches the day of the vote only in the two calendars above. -/
+theorem calendars_iff : ∀ w ∈ List.range 7, ∀ d ∈ List.range 25, 1 ≤ d → (closures w).contains d = false →
+    (((deadline d (closures w)).any fun f => decide (voteDate d ≤ f)) = true ↔ (w = 4 ∧ d = 20) ∨ (w = 0 ∧ d = 22)) := by
+  decide +kernel
+#print axioms calendars_iff

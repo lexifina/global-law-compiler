@@ -1,5 +1,6 @@
 -- proof-id: pf-d31a0f8e77f3
 import WllLemmas.MandatoryRoster
+import WllLemmas.Distinct
 -- Maltepe RG 32557, original composition, not attendance. IDs denote persons.
 structure Facts where
   -- 22 “yayımı tarihinde yürürlüğe girer”: years relative to publication
@@ -68,3 +69,44 @@ theorem witness : ¬ total (named exampleFacts) := conflict _ _ base.2.2.2
 #print axioms base
 #print axioms conflict
 #print axioms witness
+
+/-- Exact on the example: a board of n different people from the listed offices exists iff n ≤ 6, so seven never fit.
+The planted fault is the size six. -/
+theorem size_iff (n : Nat) :
+    (∃ board, within exampleFacts board ∧ board.Nodup ∧ board.length = n) ↔ n ≤ 6 := by
+  constructor
+  · rintro ⟨board, w, d, rfl⟩
+    exact (List.Nodup.length_le_of_subset d w.2 : board.length ≤ (named exampleFacts).length)
+  · intro h
+    refine ⟨(named exampleFacts).take n, ⟨Nat.le_of_eq base.2.1, fun p hp => List.mem_of_mem_take hp⟩,
+      base.2.2.1.sublist (List.take_sublist _ _), ?_⟩
+    rw [List.length_take]
+    exact Nat.min_eq_left h
+#print axioms size_iff
+
+/-- Exact for any facts with at most two appointed members: n iff the listed offices name n different people. -/
+theorem size_any_iff (f : Facts) (h : f.pair.length ≤ 2) (n : Nat) :
+    (∃ board, within f board ∧ board.Nodup ∧ board.length = n) ↔ n ≤ (WllLemmas.Distinct.distinct (named f)).length := by
+  rw [← WllLemmas.Distinct.board_iff]
+  constructor
+  · rintro ⟨b, w, d, l⟩; exact ⟨b, d, l, w.2⟩
+  · rintro ⟨b, d, l, w⟩; exact ⟨b, ⟨h, w⟩, d, l⟩
+#print axioms size_any_iff
+
+/-- The same count in Kafkas University regulation 46301 of 2026, art. 12(1): the director, two deputy directors (art. 8(2)
+"iki öğretim elemanı") and five appointed members, "toplam dokuz üyeden oluşur". No board of nine different people comes
+from these eight places; eight is possible (control). -/
+theorem kafkas (director : Nat) (deputies appointed : List Nat) (d : deputies.length ≤ 2) (a : appointed.length ≤ 5) :
+    ¬ ∃ board : List Nat, board.Nodup ∧ board.length = 9 ∧ ∀ p ∈ board, p ∈ director :: (deputies ++ appointed) := by
+  rintro ⟨board, nd, len, sub⟩
+  have := List.Nodup.length_le_of_subset nd sub
+  simp only [List.length_cons, List.length_append] at this; omega
+theorem kafkas_eight : ∃ board : List Nat, board.Nodup ∧ board.length = 8 ∧
+    ∀ p ∈ board, p ∈ 0 :: ([1,2] ++ [3,4,5,6,7]) := ⟨[0,1,2,3,4,5,6,7], by decide⟩
+/-- Exact for the Kafkas board: n members iff the director, deputies and appointed members are n different people. -/
+theorem kafkas_iff (director : Nat) (deputies appointed : List Nat) (n : Nat) :
+    (∃ board : List Nat, board.Nodup ∧ board.length = n ∧ ∀ p ∈ board, p ∈ director :: (deputies ++ appointed)) ↔
+      n ≤ (WllLemmas.Distinct.distinct (director :: (deputies ++ appointed))).length := WllLemmas.Distinct.board_iff _ n
+#print axioms kafkas_iff
+#print axioms kafkas
+#print axioms kafkas_eight

@@ -1,42 +1,30 @@
 # proof-id: pf-c1d5086ceb66
-# Differential check: art 110 points 1-7 run literally vs the exact condition s_d <= 2*E_d.
-import random
-K=[6,9,9,12,9,9]; S=[1,1,1,2,2,2]
-def run(polls):
-    # polls[p][d] = votes or None (no list)
-    P=len(polls); T=sum(v for p in polls for v in p if v)
-    seats=[[0]*6 for _ in range(P)]
-    for d in range(6):
-        for _ in range(K[d]):
-            best=max(((polls[p][d]/(seats[p][d]+1), random.random(), p) for p in range(P) if polls[p][d] is not None), default=None)
-            if best is None: break
-            seats[best[2]][d]+=1
-    elig=[p for p in range(P) if 20*sum(v or 0 for v in polls[p])>=T and T>0]
-    tot=[sum(v or 0 for p2 in range(P) for v in [polls[p2][d]]) for d in range(6)]
-    reg={(p,d,j):(polls[p][d]/(seats[p][d]+j))/max(tot[d],1) for p in elig for d in range(6) if polls[p][d] is not None for j in (1,2)}
-    nat={p:0 for p in elig}  # next j index offset
-    Kp={p:sum(seats[p]) for p in elig}
-    natalive=set(elig); left=S[:]; 
-    while sum(left)>0:
-        if not natalive: return False
-        p=max(natalive,key=lambda q:(sum(v or 0 for v in polls[q])/(Kp[q]+1+nat[q]),random.random()))
-        nat[p]+=1
-        cand=[k for k in reg if k[0]==p]
-        k=max(cand,key=lambda k:(reg[k],random.random()))
-        d=k[1]; left[d]-=1; del reg[k]
-        if left[d]==0:
-            for kk in [kk for kk in reg if kk[1]==d]: del reg[kk]
-        for q in list(natalive):
-            if not any(kk[0]==q for kk in reg): natalive.discard(q)
-    return True
-def cond(polls):
-    P=len(polls); T=sum(v for p in polls for v in p if v)
-    elig=[p for p in range(P) if 20*sum(v or 0 for v in polls[p])>=T and T>0]
-    return all(S[d]<=2*sum(1 for p in elig if polls[p][d] is not None) for d in range(6))
-random.seed(20); agree=0; fails=0; N=30000
-for i in range(N):
-    P=random.randint(1,7)
-    polls=[[ (random.choice([0,random.randint(0,60000)]) if random.random()<random.choice([0.3,0.7,1.0]) else None) for d in range(6)] for _ in range(P)]
-    a=run(polls); b=cond(polls); agree+= (a==b); fails+= (not a)
-    if a!=b: print("DISAGREE",polls,a,b); break
-print("agree",agree,"of",N,"procedure fails",fails)
+"""Iceland, election act 112/2021, article 110: when the seats that level out the result cannot all be given.
+Text: point 2 lists "þau tvö sæti hvers framboðslista" (two seats of each list) per district; 3 the next seat goes to the party's list with the highest figure, and
+both figures are struck; 5 a full district loses its figures; 6 a party without figures leaves; 7 repeat until all these seats are given.
+Article 9: one such seat in three districts, two in three. Parties need 5% of the vote in the country.
+Encoded: any number of districts and lists. In one district: s seats, e lists of parties above 5%, given = seats given there, left = figures not yet struck.
+Assumed: nothing else strikes a figure. This replaces a check on 30,000 invented results, which had agreed with the same condition.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+s, e, given, left, g2, l2 = Ints('s e given left given2 left2')
+sound = lambda given, left: And(given >= 0, given <= s, given <= 2 * e, left >= 0, Implies(given < s, given + left == 2 * e))
+size = [s >= 1, e >= 0]
+always('at the start the figures number two per list', sound(IntVal(0), 2 * e), size)
+step = And(given < s, left > 0, g2 == given + 1, l2 == If(g2 == s, 0, left - 1))
+always('each seat given strikes one figure, and the last strikes the rest', sound(g2, l2), size, sound(given, left), step)
+stopped = left == 0                                                # no party has a figure left, in this district as in all others
+always('so when the count stops, seats are missing in a district exactly when s is more than two per list', (given < s) == (s > 2 * e), size, sound(given, left), stopped)
+always('a district of one seat fails exactly when no list there belongs to a party above 5%', (1 > 2 * e) == (e == 0), e >= 0)
+always('and a district of two seats likewise', (2 > 2 * e) == (e == 0), e >= 0)
+parties = Int('lists'); share = Real('share')
+check('possible: no party reaches 5%', 'sat', parties == 21, share == 1 / ToReal(parties), share < Q(1, 20), s == 1, e == 0)
+control('three seats and one list: the third stays empty', 'sat', size, sound(given, left), stopped, s == 3, e == 1, given == 2)
+control('two seats and one list: both are given', 'unsat', size, sound(given, left), stopped, s == 2, e == 1, given < s)
+control('with three figures per list a district of three would be served', 'unsat', s == 3, e == 1, given >= 0, given + left == 3 * e, left == 0, given < s)
+done()

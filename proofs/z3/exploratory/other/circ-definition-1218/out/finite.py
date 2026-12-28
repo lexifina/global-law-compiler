@@ -1,55 +1,27 @@
 # proof-id: pf-bd10493db7ac
-"""Offline finite proof. Iterate proposed *counts*, not employer status.
-For a fixed employer classification all membership bits are determined by
-relationships, so only the induced count can be consistent. independent.py
-checks this reduction without assuming it at 14, 15 and 16.
+"""United States, Americans with Disabilities Act, 42 U.S.C. section 12111(4) and (5)(A): an employee is one "employed by an employer"; an employer has 15 employees.
+Text: "The term \"employee\" means an individual employed by an employer"; "The term \"employer\" means a person ... who has 15 or more employees for each working
+day in each of 20 or more calendar weeks in the current or preceding calendar year".
+Encoded: any number of workers who all work there; then each of 15 named workers has his own "employee" bit, which nothing forces to be equal; then single changes of the facts.
+Assumed: as in independent.py.
 """
-from itertools import product
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
 
-def census(n, *, service=None, ordinary=False, factual=False, payroll=False,
-           seed=False, second=False, person=True, commerce=True, excluded=False,
-           agent=False, other=False, question=True, outside=False):
-    if service is None: service=n
-    out=[]
-    for k in range(n+1):
-        total=n if payroll else service if factual else k
-        h=not excluded and (agent or (person and commerce and total>=15))
-        members=[i<service and (ordinary or h or (i==0 and second)) for i in range(n)]
-        if sum(members)!=k or (seed and not members[0]): continue
-        c=h or other
-        out.append(tuple(map(int,(h,k,c,(question and c) or outside))))
-    return out
-zero=(0,0,0,0); yes=(1,15,1,1); both=[zero,yes]
-for n in range(1,18):
-    expected=[zero]+([(1,n,1,1)] if n>=15 else [])
-    assert census(n)==expected and census(n,factual=True)==expected[-1:]
-    assert census(n,ordinary=True)==([(0,n,0,0)] if n<15 else expected[-1:])
-assert census(15,seed=True)==[yes] and not census(14,seed=True)
-assert census(15,second=True)==[(0,1,0,0),yes]
-assert census(15,service=14)==[zero]==census(15,service=14,factual=True)
-assert census(15,service=14,payroll=True)==[(1,14,1,1)]
-for change in [dict(person=False),dict(commerce=False),dict(excluded=True)]:
-    assert census(15,**change)==[zero]
-assert census(15,agent=True)==[yes]
-assert census(15,other=True)==[(0,0,1,1),yes]
-assert census(15,question=False)==[zero,(1,15,1,0)]
-assert census(15,outside=True)==[(0,0,0,1),yes]
-assert {b for a,b in product(census(40),census(15)) if a[0]}==set(both)
-print('Offline count proof:',census(15),'sizes 1..17 and counterexamples OK')
-
-def years(mode,n):
-    pairs=[]
-    for k,l in product(range(16),range(n+1)):
-        h25=k>=15
-        for h26 in (False,True):
-            previous=15*int(h26) if mode=='today' else k
-            if h26!=(l>=15 or previous>=15): continue
-            if k!=15*(mode=='facts' or h25): continue
-            if l!=n*(mode=='facts' or h26): continue
-            pairs.append(str(int(h25))+str(int(h26)))
-    return sorted(pairs)
-assert years('worked',15)==['00','01','11']
-assert years('today',15)==['00','01','10','11']
-assert years('facts',15)==['11']
-assert years('worked',14)==['00','11']
-print('Offline annual proof:',years('worked',15),'alternative readings OK')
+firm = Bool('firm'); works = [Bool(f'works{i}') for i in range(15)]; emp = [Bool(f'employee{i}') for i in range(15)]
+rules = [e == And(x, firm) for e, x in zip(emp, works)]; count = Sum([If(e, 1, 0) for e in emp]); law = [*rules, firm == (count >= 15)]
+always('with 15 workers every answer has all 15 or none as employees', And(count == If(firm, 15, 0), Or(And(*emp), Not(Or(*emp)))), law, works)
+check('all fifteen', 'sat', law, works, firm); check('or none', 'sat', law, works, Not(firm))
+check('if one of them does not work there, only none', 'unsat', law, Not(works[0]), firm)
+second = [emp[0] == works[0]] + rules[1:] + [firm == (count >= 15)]
+check('one worker who is an employee because of a second job elsewhere does not settle it', 'sat', second, works, Not(firm)); check('the full answer fits too', 'sat', second, works, firm)
+W = Int('workers'); fits = lambda v: v == (If(v, W, 0) >= 15)     # any number of workers
+always('for any number of workers: both answers fit exactly from 15 on, and only "no employer" below', And(fits(BoolVal(False)), fits(BoolVal(True)) == (W >= 15)), W >= 0)
+other = Bool('employer_by_another_test'); wider = firm == Or(count >= 15, other)
+check('a second test of what an employer is leaves two answers while it is not met', 'sat', rules, works, wider, Not(other), Not(firm))
+control('and settles the case when it is met', 'unsat', rules, works, wider, other, Not(firm))
+control('so does counting them by the common law test', 'unsat', works, [e == x for e, x in zip(emp, works)], firm == (count >= 15), Not(firm))
+done()

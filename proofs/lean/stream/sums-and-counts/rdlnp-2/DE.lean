@@ -1,13 +1,14 @@
 -- proof-id: pf-f37372459df4
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-P lead 2 (19 Dec 2026). Germany, Bundeswahlgesetz as amended 2023: upper distribution of Bundestag
 seats. Held keys p:00f7xdp80 (§4), p:00f7xe316 (§5), p:00f7xcn49 (§1), p:00f7xea17 (§6), p:00f7xd1d2 (§20).
 Publisher: https://www.gesetze-im-internet.de/bwahlg/ (checked 19 Dec 2026: same wording; §4 footnote applies
 BVerfG 30 July 2024, 2 BvF 1/23: parties under 5 % are left out only if their candidates won fewer than
+three Wahlkreise).
 
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 
 namespace RDLNP.DE
 
@@ -70,10 +71,13 @@ theorem no_distribution (p : Poll) (none : ∀ q ∈ p.parties, ¬ considered p 
 
 /-- Reachability of the 5 % part, sharp: n ≥ 1 parties sharing positive Zweitstimmen can all fall
 below 5 % iff n ≥ 21. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ zs : List Nat, zs.length = n ∧ 0 < zs.sum ∧ ∀ z ∈ zs, ¬ passes 5 100 zs.sum z) ↔ 21 ≤ n := by
-  rw [allFail_reachable_iff 5 100 n hn]
+  rw [allFail_iff 5 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ zs : List Nat, zs.length = n ∧ 0 < zs.sum ∧ ∀ z ∈ zs, ¬ passes 5 100 zs.sum z) ↔ 21 ≤ n := all_below_exact n
 
 theorem sumw_zero : ∀ n c : Nat, ((List.replicate n (Party.mk c 0 false)).map Party.w).sum = 0
   | 0, _ => rfl
@@ -125,8 +129,27 @@ example : ∃ ps, Oberverteilung ⟨Party.mk 5 0 false :: List.replicate 20 (Par
     by decide⟩ ps :=
   base _ _ _ rfl (Or.inr (Or.inl (by unfold passes Poll.Z; decide)))
 
+/-- Exact, every poll: an Oberverteilung exists iff some party is considered. -/
+theorem oberverteilung_iff (p : Poll) : (∃ ps, Oberverteilung p ps) ↔ ∃ q ∈ p.parties, considered p q :=
+  (award_map_iff (considered p) p.parties p.available).trans (or_iff_right (Nat.ne_of_gt (available_pos p)))
+
+/-- Exact on the equal polls above: possible iff n ≤ 20. The planted fault is the poll one party short of the
+threshold: the seats can be distributed. -/
+theorem equal_iff (n c : Nat) (hn : 0 < n) (hc : 0 < c) :
+    (∃ ps, Oberverteilung (equalPoll n c) ps) ↔ n ≤ 20 := by
+  rw [oberverteilung_iff]
+  constructor
+  · rintro ⟨q, hq, h⟩
+    exact Nat.le_of_not_lt fun hlt => equal_none n c hlt hc q hq h
+  · intro h
+    refine ⟨⟨c, 0, false⟩, List.mem_replicate.2 ⟨by omega, rfl⟩, Or.inr (Or.inl ?_)⟩
+    rw [show (equalPoll n c).Z = n * c from sumz n c]
+    exact (equal_passes_iff 5 100 n c hc).2 (by omega)
+
 end RDLNP.DE
 #print axioms RDLNP.DE.no_distribution
 #print axioms RDLNP.DE.all_below_iff
 #print axioms RDLNP.DE.cannot_distribute
 #print axioms RDLNP.DE.base
+#print axioms RDLNP.DE.oberverteilung_iff
+#print axioms RDLNP.DE.equal_iff

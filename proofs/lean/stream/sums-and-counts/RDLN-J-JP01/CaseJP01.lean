@@ -19,5 +19,11 @@ def listed : List String :=
    "危険航空灯台（航行中の航空機に特に危険を及ぼすおそれのある区域を示すために設置する灯火）"]
 /-- The stated number of kinds differs from the number of kinds listed. -/
 theorem count_vs_list : listed.length ≠ stated := count_ne_length stated listed (by decide)
+/-- Exact: a stated number agrees with the list iff it is three. -/
+theorem stated_iff (n : Nat) : listed.length = n ↔ n = 3 := eq_comm
+/-- Control: with one more kind listed the stated four is right. -/
+theorem fourth_control (kind : String) : (listed ++ [kind]).length = stated := rfl
 end RDLNJ.JP01
 #print axioms RDLNJ.JP01.count_vs_list
+#print axioms RDLNJ.JP01.stated_iff
+#print axioms RDLNJ.JP01.fourth_control

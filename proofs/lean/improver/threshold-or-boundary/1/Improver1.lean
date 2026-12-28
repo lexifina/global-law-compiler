@@ -31,7 +31,8 @@ theorem gap_exact_fr (x : Int) : (¬ frRow1 x ∧ ¬ frRow2 x) ↔ x = 50 :=
 /-- (1) same in the Dutch version -/
 theorem gap_exact_nl (x : Int) : (¬ nlRow1 x ∧ ¬ nlRow2 x) ↔ x = 50 :=
   strict_pair_gap_exact 50 x
-/-- (2) the two official versions give the same rows for every head count -/
+/-- (2) the two official versions give the same rows for every head count. True by the encoding: "minder dan 50" and
+"meer dan 50" were read as the same two strict comparisons as the French; the reading is the content, not the proof -/
 theorem versions_same (x : Int) : (frRow1 x ↔ nlRow1 x) ∧ (frRow2 x ↔ nlRow2 x) := ⟨Iff.rfl, Iff.rfl⟩
 /-- the rows never overlap (so the only defect is the gap) -/
 theorem rows_disjoint (x : Int) : ¬ (frRow1 x ∧ frRow2 x) := by unfold frRow1 frRow2; omega

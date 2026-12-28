@@ -32,8 +32,6 @@ def examplePoll : Profile where
   personal := fun _ => 420
   blank := fun _ => 0
 -- Independently check all districts, not just one. Use Finite list evaluation.
-set_option maxRecDepth 8000
-set_option maxHeartbeats 8000000
 local macro "unpack" : tactic => `(tactic| simp only [ready, running, filed, organisation,
   eligible, voter, marked, clean, exactRoll, localOK, direct, bases, qualifies, district])
 theorem admissible : ready examplePoll := by unpack; decide +kernel

@@ -43,4 +43,27 @@ theorem noResult (a : Awards) : ¬ (complete a ∧ localOnly a ∧ national samp
 #print axioms exampleFacts
 #print axioms conflict
 #print axioms noResult
+/-- Control: with 16,000 votes for each list in every district the lists standing only in the north-west pass the
+national five per cent, so the adjustment seat there can be given. -/
+theorem control : eligible { sample with votes := fun _ _ => 16000 } (true, true) := by
+  unfold eligible; decide +kernel
+/-- Exact, every poll: the adjustment seats can all be given iff every district that has one has a list whose party
+passes the national five per cent. -/
+theorem result_iff (x : Poll) : (∃ a, complete a ∧ localOnly a ∧ national x a) ↔
+    ∀ d, 0 < adj d → ∃ p, listed d p ∧ eligible x p := by
+  constructor
+  · rintro ⟨a, h, l, n⟩ d pos
+    cases e : a d with
+    | nil => have := h d; rw [e] at this; simp only [List.length_nil] at this; omega
+    | cons p _ => exact ⟨p, l d p (e ▸ List.mem_cons_self), n d p (e ▸ List.mem_cons_self)⟩
+  · intro h
+    have each : ∀ d, ∃ ps : List Party, ps.length = adj d ∧ ∀ p ∈ ps, listed d p ∧ eligible x p := fun d => by
+      by_cases pos : 0 < adj d
+      · obtain ⟨p, hp⟩ := h d pos
+        exact ⟨List.replicate (adj d) p, List.length_replicate, fun q hq => List.eq_of_mem_replicate hq ▸ hp⟩
+      · exact ⟨[], by simp only [List.length_nil]; omega, fun _ hp => nomatch hp⟩
+    exact ⟨fun d => (each d).choose, fun d => (each d).choose_spec.1,
+      fun d p hp => ((each d).choose_spec.2 p hp).1, fun d p hp => ((each d).choose_spec.2 p hp).2⟩
+#print axioms result_iff
 end IS
+#print axioms IS.control

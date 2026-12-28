@@ -1,38 +1,21 @@
 # proof-id: pf-3c08d26ef6f2
-exec(open("es_alab.py").read().split("import sys")[0])
-p=pop[2018]; names=[k for k in p if k not in ("Ceuta","Melilla")]
-P=[p[k] for k in names]; T=sum(P)
-# all remainders distinct for every n in 198..298?
-for n in range(198,299):
-    rs=[(x*n)%T for x in P]; assert len(set(rs))==len(rs),n
-s350,_=hamN(p,350); off=[s350[k] for k in names]
-steps=[]; 
-for H in range(300,400):
-    a,_=hamN(p,H); b,_=hamN(p,H+1)
-    l=[(k,a[k],b[k]) for k in names if b[k]<a[k]]
-    if l: steps.append(H); print(H,l)
-print(names.index("León"), sum(P), steps)
-L=open("EsAlabama2018.lean","w")
-L.write("""-- Spain, LOREG (Ley Organica 5/1985) art. 162: largest-remainder apportionment of the Congress.
--- Population: official padron figures at 1 January 2018 (basis of RD 129/2019), INE table 2852, 50 provinces in BOE annex order.
-def pops : List Nat := %s
-def total : Nat := pops.foldl (fun a b => a + b) 0
--- art. 162.3 with n seats to distribute (n = size - 102); returns seats per province including the 2-seat minimum of art. 162.2
-def seats (n : Nat) : List Nat :=
-  let fl := pops.map (fun p => p * n / total)
-  let r := n - fl.foldl (fun a b => a + b) 0
-  let rs := pops.map (fun p => p * n %% total)
-  (fl.zip rs).map (fun fx => fx.1 + 2 + (if (rs.filter (fun y => decide (y > fx.2))).length < r then 1 else 0))
--- every remainder distinct (no lot needed, art. 162.3 c is well defined) for every size 300..400
-def distinctRems (n : Nat) : Bool := (pops.map (fun p => p * n %% total)).Nodup
-def lost (H : Nat) : Bool := ((seats (H - 102)).zip (seats (H - 101))).any (fun ab => decide (ab.2 < ab.1))
-def alabamaSteps : List Nat := ((List.range 100).map (fun i => 300 + i)).filter lost
+"""Spain, seats of the provinces in the Congress: the rule gives the numbers of the decree that called the election of 28 April 2019.
+Text: LOREG (Organic Act 5/1985) article 162(2)-(3): two deputies for each province, the other 248 in proportion to population: whole parts of population / quota,
+then one each to the provinces with the largest fractions; Ceuta and Melilla have one each.
+Encoded: see es_ham.py. The numbers are those of the annex to Royal Decree 129/2019, in its order of provinces; that annex is not in the held
+collection and was compared in full on 23 December 2026 with the official page (boe.es, BOE-A-2019-3109).
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from claim import done, equal
+from es_ham import *
 
-theorem reproduces_RD_129_2019 : seats 248 = %s := by decide +kernel
-theorem no_lot_300_400 : ((List.range 101).all (fun i => distinctRems (198 + i))) = true := by decide +kernel
--- Alabama paradox: exactly these sizes H in [300,399] make some province lose a deputy when the Congress grows from H to H+1
-theorem alabama_steps : alabamaSteps = %s := by decide +kernel
--- Leon (index 26): 4 deputies with 353 seats, 3 with 354
-theorem leon_353_354 : (seats 251).getD 26 0 = 4 /\\ (seats 252).getD 26 0 = 3 := by decide +kernel
-""" % (str(P), str(off), str(steps)))
-L.close()
+
+DECREE = [4, 12, 6, 4, 7, 3, 6, 8, 32, 8, 4, 4, 9, 5, 5, 5, 6, 8, 3, 6, 6, 7, 3, 5, 3, 5, 4, 4, 4, 37, 11, 10, 5, 4, 3, 8, 7, 4, 4, 7, 3, 12, 2, 6, 3, 6, 15, 5, 3, 7]
+ORDER = 'Albacete|Alicante/Alacant|Almería|Araba/Álava|Asturias|Ávila|Badajoz|Balears, Illes|Barcelona|Bizkaia|Burgos|Cáceres|Cádiz|Cantabria|Castellón/Castelló|Ciudad Real|Córdoba|Coruña, A|Cuenca|Gipuzkoa|Girona|Granada|Guadalajara|Huelva|Huesca|Jaén|León|Lleida|Lugo|Madrid|Málaga|Murcia|Navarra|Ourense|Palencia|Palmas, Las|Pontevedra|Rioja, La|Salamanca|Santa Cruz de Tenerife|Segovia|Sevilla|Soria|Tarragona|Teruel|Toledo|Valencia/València|Valladolid|Zamora|Zaragoza'.split('|')
+equal('every province has the number of the decree', [k for k, n in zip(ORDER, DECREE) if congress(2018)[k] != n], [])
+equal('the population of a year before gives other numbers', [k for k, n in zip(ORDER, DECREE) if congress(2007)[k] != n] != [], True, control=True)
+equal('fractions are all different for every size from 300 to 400, so no size needs a rule for equal ones', [n for n in range(198, 299) if len({v * n % sum(POP[2018].values()) for v in POP[2018].values()}) < 50], [])
+done()

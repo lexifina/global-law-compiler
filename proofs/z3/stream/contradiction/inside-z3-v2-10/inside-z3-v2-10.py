@@ -1,12 +1,12 @@
 # proof-id: pf-88c4af73a74d
-"""inside-z3-v2-10 (supersedes inside-v2-10): row 'up to 2.0' (inclusive) and row 'from 2.0' (inclusive). Claim check overlap_witness(2.0) must be sat; mutation overlap_witness(2.0, from_incl=False) must be unsat.
+"""Iowa, Des Moines County, zoning ordinance of 2022, article 1 (definitions).
+Text: a carport is enclosed "on not more than two sides"; a building is "enclosed by walls on at least two sides".
+Encoded: the number of enclosed sides. Two definitions may both apply, so this shows only that a structure enclosed on
+exactly two sides meets both tests; it is not by itself a contradiction. The earlier note called the second term a garage.
 """
-import sys, os
-pass  # a local setup line (host or path) is not published
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
 import inside_z3 as Q
-def ev(e):
-    out = eval("Q." + e); return (out[0], (out[1],)) if isinstance(out, tuple) else (out, ())
-r1 = Q.run(*ev('overlap_witness(2.0)')[:1], show=ev('overlap_witness(2.0)')[1], memo=False)[0]
-r2 = Q.run(*ev('overlap_witness(2.0, from_incl=False)')[:1], show=ev('overlap_witness(2.0, from_incl=False)')[1], memo=False)[0]
-assert (r1, r2) == ('sat', 'unsat'), (r1, r2)
-print("OK", r1, r2)
+
+Q.overlap(2, 'enclosed sides')

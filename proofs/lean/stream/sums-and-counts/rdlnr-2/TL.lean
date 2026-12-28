@@ -1,5 +1,5 @@
 -- proof-id: pf-3810da537ff5
-import WllLemmas.ShareGate
+import WllLemmas.AwardExact
 /-!
 RDLN-R lead 2 (19 Dec 2026). Timor-Leste, Lei n.º 6/2006 (Lei Eleitoral para o Parlamento Nacional) as
 republished in the annex of Lei n.º 9/2017 (fourth amendment), arts 10 and 13, with Constituição art 93.
@@ -7,7 +7,7 @@ Held: leis/2017/9-quarta-alteracao-a-lei-n-o-6-2006-de-28-de-dezembro-lei#ann:an
 constituicao#art:93. Publisher: Jornal da República https://www.mj.gov.tl/jornal/public/docs/2017/serie_1/SERIE_I_NO_17_A.pdf
 
 -/
-open WllLemmas.ShareGate WllLemmas.QuotaFloor
+open WllLemmas.ShareGate WllLemmas.QuotaFloor WllLemmas.AwardExact
 namespace RDLNR.TL
 
 /-- One election of the Parlamento Nacional.
@@ -57,10 +57,13 @@ theorem elected_zero (p : Poll) (low : ∀ v ∈ p.lists, ¬ entitled p v) (k : 
   exact ⟨rfl, by decide, by decide⟩
 
 /-- Reachability, sharp: n ≥ 1 lists can all fall below 4 % iff n ≥ 26. -/
-theorem all_below_iff (n : Nat) (hn : 0 < n) :
+theorem all_below_exact (n : Nat) :
     (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 4 100 vs.sum v) ↔ 26 ≤ n := by
-  rw [allFail_reachable_iff 4 100 n hn]
+  rw [allFail_iff 4 100 n]
   omega
+
+theorem all_below_iff (n : Nat) (_hn : 0 < n) :
+    (∃ vs : List Nat, vs.length = n ∧ 0 < vs.sum ∧ ∀ v ∈ vs, ¬ passes 4 100 vs.sum v) ↔ 26 ≤ n := all_below_exact n
 
 /-- The equal election: n lists with c votes each, b blank votes. -/
 def equalPoll (n c b : Nat) : Poll := ⟨List.replicate n c, b⟩
@@ -100,9 +103,32 @@ example : ∃ ps, Conversion ⟨5 :: List.replicate 25 1, 0⟩ deputies ps :=
 example : ¬ ∃ ps, Conversion (equalPoll 26 30000 1000) deputies ps :=
   cannot_fill_65 26 30000 1000 (by decide) (by decide)
 
+/-- Exact, every election and every k: k seats can be given out iff k = 0 or some list passes the gate. -/
+theorem conversion_iff (p : Poll) (k : Nat) : (∃ ps, Conversion p k ps) ↔ k = 0 ∨ ∃ v ∈ p.lists, entitled p v :=
+  award_map_iff (entitled p) p.lists k
+
+/-- Exact on equal polls: with n ≥ 1 recipients of c > 0 votes each, it is possible iff n ≤ 25. The planted fault is
+the poll one recipient short of the threshold: the seats can be given. -/
+theorem equal_iff (n c b k : Nat) (hn : 0 < n) (hc : 0 < c) (hk : 0 < k) :
+    (∃ ps, Conversion (equalPoll n c b) k ps) ↔ n ≤ 25 := by
+  have e : (equalPoll n c b).base = n * c := sum_rep n c
+  rw [conversion_iff, or_iff_right (Nat.ne_of_gt hk)]
+  constructor
+  · rintro ⟨v, hv, h⟩
+    obtain rfl : v = c := List.eq_of_mem_replicate hv
+    have := (equal_passes_iff 4 100 n v hc).1 (e ▸ h)
+    omega
+  · intro h
+    refine ⟨c, List.mem_replicate.2 ⟨by omega, rfl⟩, ?_⟩
+    unfold entitled
+    rw [e]
+    exact (equal_passes_iff 4 100 n c hc).2 (by omega)
+
 end RDLNR.TL
 #print axioms RDLNR.TL.no_mandate
 #print axioms RDLNR.TL.elected_zero
 #print axioms RDLNR.TL.all_below_iff
 #print axioms RDLNR.TL.cannot_fill_65
 #print axioms RDLNR.TL.base
+#print axioms RDLNR.TL.conversion_iff
+#print axioms RDLNR.TL.equal_iff

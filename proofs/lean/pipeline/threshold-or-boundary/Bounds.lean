@@ -85,3 +85,7 @@ theorem not_unique : Up ext (fun b : Book V => ¬ unique b) := by
 #print axioms shorten
 #print axioms not_unique
 end Bounds
+
+/-! Controls: the order condition is needed. A property that holds at both ends of a range can fail inside it. -/
+example : (0:Nat) ≠ 1 ∧ (2:Nat) ≠ 1 ∧ ¬ ∀ z, Bounds.Between (· ≤ ·) (0:Nat) 2 z → z ≠ 1 :=
+  ⟨by decide, by decide, fun h => h 1 ⟨by decide, by decide⟩ rfl⟩

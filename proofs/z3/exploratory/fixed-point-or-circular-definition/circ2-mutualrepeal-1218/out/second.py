@@ -1,19 +1,24 @@
 # proof-id: pf-ad0148d713d1
-# Direct enumeration of permissible conduct, no solver or defeat equations.
-from itertools import combinations
-acts={'quiet','police','unit','other disclosure'}
-rules={'19':{'police','unit'},'23':{'quiet'}}
-feasible={}
-for k in range(3):
- for subset in combinations(rules,k):
-  conduct=acts.intersection(*(rules[x] for x in subset))
-  if conduct: feasible[frozenset(subset)]=conduct
-maxima=[x for x in feasible if not any(x<y for y in feasible)]
-assert frozenset(rules) not in feasible,'joint compliance'
-print('PASS neither police channel allows joint compliance')
-assert {tuple(x) for x in maxima}=={('19',),('23',)},'maximal sets'
-for x in maxima: print('PASS maximal compatible duties',*x,'=>',sorted(feasible[x]))
-# Orders of precedence consistent with BOTH claims
-orders=[('19','23'),('23','19')]
-assert not any(a.index('19')<a.index('23') and a.index('23')<a.index('19') for a in orders),'strict rankings'
-print('PASS 0 strict rankings satisfy both clauses')
+"""India, POCSO Act section 42A and Mental Healthcare Act 2017 section 120: each act says it prevails over the other.
+Text: 42A "in case of any inconsistency, the provisions of this Act shall have overriding effect"; 120 "The provisions of this Act shall have overriding effect
+notwithstanding anything inconsistent therewith contained in any other law".
+Encoded: p, m = the duty to report, the duty of confidence, in force for one report that cannot be split; ranks as numbers.
+Assumed: the two duties conflict on the facts (payload.py). Which act a court would prefer (the later, the more special) is a premise, asked at the end.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+rp, rm = Ints('rank_POCSO rank_MHCA'); p, m, conflict = Bools('p m conflict'); P, M = Bools('report_due confidence_due')
+always('a ranking that obeys both clauses exists exactly when the duties do not conflict', Exists([rp, rm], Implies(conflict, And(rp > rm, rm > rp))) == Not(conflict))
+control('with section 120 alone there is one', 'sat', conflict, rm > rp)
+control('with section 42A alone there is one', 'sat', conflict, rp > rm)
+clash = And(P, M, conflict); fits = lambda p, m: And(p == And(P, Not(And(clash, m))), m == And(M, Not(And(clash, p))))
+always('if each clause only sets aside a duty that is itself in force: one of the two stays, either one', fits(p, m) == (p != m), clash)
+always('and without a conflict both stay as they are', fits(p, m) == And(p == P, m == M), Not(clash))
+report = Bool('report')
+check('no conduct meets both duties', 'unsat', clash, p, m, Implies(p, report), Implies(m, Not(report)))
+control('preferring the later act leaves confidence only', 'unsat', clash, fits(p, m), m, p)
+done()

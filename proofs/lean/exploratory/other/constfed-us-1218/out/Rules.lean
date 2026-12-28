@@ -1,4 +1,16 @@
 -- proof-id: pf-59a2c031ae70
+/-! United States: a constitutional clause read by its words beside the rule the courts apply, on fixed facts, for five subjects.
+1. Criminal jury: art. III s. 2 cl. 3 ("all Crimes, except in Cases of Impeachment") and the Sixth Amendment ("all criminal prosecutions") beside
+   the petty-offence exception (six months or less for each offence; Lewis v. United States, 518 U.S. 322 (1996)).
+2. Compacts: art. I s. 10 cl. 3 (no agreement between States without the consent of Congress) beside the test of increased state power
+   (Virginia v. Tennessee, 148 U.S. 503 (1893)).
+3. Recess appointments: art. II s. 2 cl. 3 ("Vacancies that may happen during the Recess") beside NLRB v. Noel Canning, 573 U.S. 513 (2014).
+4. Appointed counsel: the Sixth Amendment beside the actual-imprisonment rule (Scott v. Illinois, 440 U.S. 367 (1979); Alabama v. Shelton,
+   535 U.S. 654 (2002)).
+5. The same comparisons applied to several charges and to a board member's appointment.
+The `...Frontier` theorems give the exact cases in which clause and rule differ; the `controls`, `alternatives`, `timing` and `...Control` theorems
+change one fact at a time; the theorems with a reading switched on show that the rule is the clause under that reading.
+This compares readings; it does not say which is right. -/
 -- Fixed domain: ordinary contested civilian federal criminal trial, jury requested,
 -- two statutory counts, maxima in months; no contempt. Output: jury required.
 structure Trial where

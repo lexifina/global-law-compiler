@@ -165,6 +165,11 @@ theorem count_two_narrow :
     (allProfs.filter fun p => !p.broad && (answers p).length == 2).length = 132 := by decide +kernel
 
 /-! ## Why existence holds under the broad reading (general, any candidates and laws) -/
+/-- Exact: some candidate is confirmed iff some law is open on the hypothesis that its own choice is the father. -/
+theorem answer_iff {C L : Type} (perm : C → List L) (v : L → C) :
+    (∃ c, ∃ l ∈ perm c, v l = c) ↔ ∃ l, l ∈ perm (v l) :=
+  ⟨fun ⟨_, l, h, e⟩ => ⟨l, e ▸ h⟩, fun ⟨l, h⟩ => ⟨v l, l, h, rfl⟩⟩
+
 theorem common_law_gives_answer {C L : Type} (perm : C → List L) (v : L → C) (l0 : L)
     (h : ∀ c, l0 ∈ perm c) : ∃ c, ∃ l ∈ perm c, v l = c :=
   ⟨v l0, l0, h (v l0), rfl⟩

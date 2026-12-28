@@ -62,4 +62,10 @@ theorem hiringOnly : CapacitySum.Reach (fun (r : Code × Nat) x => x ≤ r.2) ro
 #print axioms conflict
 #print axioms witness
 #print axioms hiringOnly
+/-- Exact, with any further posts: the printed rows fit a total iff it is 27 or more. 26, the printed total, is the planted
+fault and 27 the control. -/
+theorem total_iff (total : Nat) : (∃ (capacity : Code → Nat) (reserve : Nat), (∀ r ∈ rows, capacity r.1 = r.2) ∧
+    (rows.map (fun r => capacity r.1)).sum + reserve = total) ↔ 27 ≤ total :=
+  FixedRows.total_with_reserve_iff rows (by decide) total
+#print axioms total_iff
 end Istria

@@ -1,5 +1,8 @@
 """pf-gate/1: a record without the keys is refused, a good one is accepted; Lean / SMT marks; modes."""
 import json
+import os
+
+import pytest
 
 from compiler.provenance import gate
 from compiler.provenance.model import INVALID, RESOLVED, record_digest
@@ -137,6 +140,41 @@ def test_confirm_over_registered_records():
     s = confirm(src, records=[good, bad])
     assert s["records"] == 2 and s["by_status"] == {"RESOLVED": 1, "INVALID": 1} and s["share_resolved"] == 0.5
     assert confirm(src, records=[good, bad], unit="xx")["records"] == 0
+
+
+def test_malformed_records_are_invalid_and_never_stop_a_run(tmp_path):
+    from compiler.provenance.scan import confirm, scan
+    src, p = setup()
+    good = record("lean_theorem", "T.good", "f", "0" * 64, RELEASE, [p])
+    bad = [dict(good, artefact="T.x"), dict(good, artefact=["T.x"]), dict(good, artefact={"kind": ["z3_check"], "id": 7, "file": 7}),
+           dict(good, places=5), dict(good, places="p:1"), dict(good, places=[dict(p, span=5)])]
+    for r in bad:
+        assert gate.check_record(r, src)["status"] == INVALID, r
+    assert confirm(src, records=bad + [good])["by_status"] == {"INVALID": len(bad), "RESOLVED": 1}
+    f = tmp_path / "Good.lean"
+    f.write_text("%s\ntheorem good : True := trivial\n" % lean_mark(good))
+    (tmp_path / "Good.lean.prov.jsonl").write_text("".join(json.dumps(r) + "\n" for r in [good] + bad))
+    s = scan(str(tmp_path), src, registries=[])
+    assert s["artefacts"] == 1 and s["failed"] == 1
+
+
+def test_a_run_that_stops_keeps_the_last_complete_output(tmp_path, monkeypatch):
+    from compiler.provenance import scan
+    src, p = setup()
+    good = record("lean_theorem", "T.good", "f", "0" * 64, RELEASE, [p])
+    out = tmp_path / "rows.jsonl"
+    scan.confirm(src, records=[good, good], out=str(out))
+    whole, calls = out.read_text(), []
+
+    def stops(rec, s):
+        calls.append(rec)
+        if len(calls) == 2:
+            raise OSError("index unreadable")
+        return gate.check_record(rec, s)
+    monkeypatch.setattr(scan, "check_record", stops)
+    with pytest.raises(OSError):
+        scan.confirm(src, records=[good, good], out=str(out))
+    assert len(calls) == 2 and out.read_text() == whole and os.listdir(tmp_path) == ["rows.jsonl"]
 
 
 def test_places_by_reference_transitive():

@@ -52,9 +52,17 @@ theorem impossible (d : Nat) (hd : active d) (f : Plan) (reserve : Nat) :
   have lim := (WllLemmas.FixedRows.bound rows f pair.1 reserve 276).mp cap
   have count : (rows.map Prod.snd).sum = 277 := rfl
   omega
+/-- Exact: the decree can be complied with on a day iff it is not in force on that day. -/
+theorem complies_iff (d : Nat) (f : Plan) (reserve : Nat) : complies d f reserve ↔ ¬ active d :=
+  ⟨fun h hd => impossible d hd f reserve h, fun h hd => absurd hd h⟩
 theorem original : ¬ ∃ f r, complies 1 f r := by
   rintro ⟨f,r,h⟩
   exact impossible 1 baseline.1 f r h
+/-- Exact, with any unlisted reserve: the printed rows fit a total iff it is 277 or more. 276, the printed total, is the
+planted fault and 277 the control. -/
+theorem total_iff (total : Nat) : (∃ f reserve, split f ∧ mass f reserve = total) ↔ 277 ≤ total :=
+  WllLemmas.FixedRows.total_with_reserve_iff rows (by decide) total
+#print axioms total_iff
 #print axioms baseline
 #print axioms repair
 #print axioms impossible

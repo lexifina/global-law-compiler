@@ -6,8 +6,12 @@
   `∃ v, Separates s a b v` and the least such input follow from Versions.check_correct; `_at` states both
   versions' answers at a realistic case, proved from the meaning (eval) by decide, not through the checker.
   Band tables: `Overlap` / `Gap` from B3Bands.overlap_of_check / gap_of_check.
+  Compared with the official text on 23 December 2026, both versions of all 5 leads: the Official Journal text and the latest consolidated text,
+  as published by the Publications Office of the European Union, with the corrigenda in each language quoted.
+  Every quote is in the provision named.
 -/
 import VProof
+import Exact
 import B3Bands
 namespace B3.Defects_v4
 open Versions B3
@@ -25,6 +29,9 @@ theorem eu_32022r1925_38_de_es_differ : ∃ v, Separates eu_32022r1925_38_de_es_
 theorem eu_32022r1925_38_de_es_differ_least : ∀ v, Separates eu_32022r1925_38_de_es_differ_s eu_32022r1925_38_de_es_differ_a eu_32022r1925_38_de_es_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32022r1925_38_de_es_differ_check).2
 theorem eu_32022r1925_38_de_es_differ_at : eval [45] eu_32022r1925_38_de_es_differ_a = true ∧ eval [45] eu_32022r1925_38_de_es_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32022r1925_38_de_es_differ_exact : ∀ v, Valid eu_32022r1925_38_de_es_differ_s v → (eval v eu_32022r1925_38_de_es_differ_a ≠ eval v eu_32022r1925_38_de_es_differ_b ↔
+    eval v (.or (.cmp 0 .le 29) (.cmp 0 .ge 31)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2022/2554 (DORA), Art. 2(3)(c) (authentic versions: boundary). Facts: 0: members of the pension schemes operated by the institution, in total. condition = the institution is outside the Regulation (NL "niet meer dan 15 leden", RO "nu au mai mult de 15 membri" read as EN).
     en: «institutions for occupational retirement provision which operate pension schemes which together do not have more than 15 members in total»
@@ -39,6 +46,9 @@ theorem eu_32022r2554_2_3_c_en_de_differ : ∃ v, Separates eu_32022r2554_2_3_c_
 theorem eu_32022r2554_2_3_c_en_de_differ_least : ∀ v, Separates eu_32022r2554_2_3_c_en_de_differ_s eu_32022r2554_2_3_c_en_de_differ_a eu_32022r2554_2_3_c_en_de_differ_b v → LexLe [15] v :=
   ((check_correct _ _ _).2 _ eu_32022r2554_2_3_c_en_de_differ_check).2
 theorem eu_32022r2554_2_3_c_en_de_differ_at : eval [15] eu_32022r2554_2_3_c_en_de_differ_a = true ∧ eval [15] eu_32022r2554_2_3_c_en_de_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32022r2554_2_3_c_en_de_differ_exact : ∀ v, Valid eu_32022r2554_2_3_c_en_de_differ_s v → (eval v eu_32022r2554_2_3_c_en_de_differ_a ≠ eval v eu_32022r2554_2_3_c_en_de_differ_b ↔
+    eval v (.cmp 0 .eq 15) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2023/2854 (Data Act), Art. 30 (compatibility with common specifications) (authentic versions: opposite direction). Facts: 0: months after publication of the references at which compatibility is ensured. condition = the timing meets the provision (FR "au moins douze mois après", RO "cel puțin 12 luni" read as EN).
     en: «shall ensure compatibility with common specifications based on open interoperability specifications or harmonised standards for interoperability at least 12 months after the references to those common specifications»
@@ -53,6 +63,9 @@ theorem eu_32023r2854_30_en_nl_differ : ∃ v, Separates eu_32023r2854_30_en_nl_
 theorem eu_32023r2854_30_en_nl_differ_least : ∀ v, Separates eu_32023r2854_30_en_nl_differ_s eu_32023r2854_30_en_nl_differ_a eu_32023r2854_30_en_nl_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32023r2854_30_en_nl_differ_check).2
 theorem eu_32023r2854_30_en_nl_differ_at : eval [6] eu_32023r2854_30_en_nl_differ_a = false ∧ eval [6] eu_32023r2854_30_en_nl_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32023r2854_30_en_nl_differ_exact : ∀ v, Valid eu_32023r2854_30_en_nl_differ_s v → (eval v eu_32023r2854_30_en_nl_differ_a ≠ eval v eu_32023r2854_30_en_nl_differ_b ↔
+    eval v (.or (.cmp 0 .le 11) (.cmp 0 .ge 13)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2024/1348 (asylum procedure), Art. 77 (information for the Commission report) (authentic versions: opposite direction). Facts: 0: months before the deadline at which the Member State transmits the information. condition = the transmission is in time.
     it: «Gli Stati membri trasmettono alla Commissione, su sua richiesta, le informazioni necessarie per la stesura della relazione almeno nove mesi prima di detto termine»
@@ -67,6 +80,9 @@ theorem eu_32024r1348_77_it_ro_differ : ∃ v, Separates eu_32024r1348_77_it_ro_
 theorem eu_32024r1348_77_it_ro_differ_least : ∀ v, Separates eu_32024r1348_77_it_ro_differ_s eu_32024r1348_77_it_ro_differ_a eu_32024r1348_77_it_ro_differ_b v → LexLe [0] v :=
   ((check_correct _ _ _).2 _ eu_32024r1348_77_it_ro_differ_check).2
 theorem eu_32024r1348_77_it_ro_differ_at : eval [3] eu_32024r1348_77_it_ro_differ_a = false ∧ eval [3] eu_32024r1348_77_it_ro_differ_b = true := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32024r1348_77_it_ro_differ_exact : ∀ v, Valid eu_32024r1348_77_it_ro_differ_s v → (eval v eu_32024r1348_77_it_ro_differ_a ≠ eval v eu_32024r1348_77_it_ro_differ_b ↔
+    eval v (.or (.cmp 0 .le 8) (.cmp 0 .ge 10)) = true) := differ_exact (by decide +kernel)
 
 /-- EU Regulation (EU) 2024/1689 (AI Act), Art. 79 (period for corrective action) (authentic versions: boundary). Facts: 0: working days given to take the corrective action. condition = the period is allowed (FR "au plus tard dans les 15 jours ouvrables", IT "entro 15 giorni lavorativi", ES "en un plazo de quince días hábiles a más tardar" read as EN).
     en: «and in any event within the shorter of 15 working days, or as provided for in the relevant Union harmonisation»
@@ -81,5 +97,12 @@ theorem eu_32024r1689_79_en_de_differ : ∃ v, Separates eu_32024r1689_79_en_de_
 theorem eu_32024r1689_79_en_de_differ_least : ∀ v, Separates eu_32024r1689_79_en_de_differ_s eu_32024r1689_79_en_de_differ_a eu_32024r1689_79_en_de_differ_b v → LexLe [15] v :=
   ((check_correct _ _ _).2 _ eu_32024r1689_79_en_de_differ_check).2
 theorem eu_32024r1689_79_en_de_differ_at : eval [15] eu_32024r1689_79_en_de_differ_a = true ∧ eval [15] eu_32024r1689_79_en_de_differ_b = false := by decide
+/-- Exactly where the two versions differ. -/
+theorem eu_32024r1689_79_en_de_differ_exact : ∀ v, Valid eu_32024r1689_79_en_de_differ_s v → (eval v eu_32024r1689_79_en_de_differ_a ≠ eval v eu_32024r1689_79_en_de_differ_b ↔
+    eval v (.cmp 0 .eq 15) = true) := differ_exact (by decide +kernel)
+
+/-! Controls: that there is no fault, or that it is everywhere, is refused (one case). -/
+example : check eu_32022r1925_38_de_es_differ_s (xor eu_32022r1925_38_de_es_differ_a eu_32022r1925_38_de_es_differ_b) .ff ≠ none := by decide
+example : check eu_32022r1925_38_de_es_differ_s (xor eu_32022r1925_38_de_es_differ_a eu_32022r1925_38_de_es_differ_b) .tt ≠ none := by decide
 
 end B3.Defects_v4

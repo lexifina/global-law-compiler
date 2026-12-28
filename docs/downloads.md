@@ -1,15 +1,15 @@
 # Download the errors
 
-Every counted error in the law we hold, outside tax acts, as one table in several formats. This build holds **52,974 errors** (errors database of 2026-12-19 18:46 UTC): the headline count of 55,098 counted errors, less 2,124 in tax acts, which these files leave out.
+Every counted error in the law we hold, outside tax acts, as one table in several formats. This build holds **82,144 errors** (errors database of 2026-12-28 04:29 UTC): the headline count of 84,847 counted errors, less 2,703 that these files leave out: nearly all are in tax acts, some quote personal details of private people, and a few have no identified act.
 
 | Format | What it holds | Link |
 |---|---|---|
 | CSV | All columns, UTF-8 with BOM, comma separated; opens in Excel and LibreOffice | [current CSV files](https://lexifina.com/global-law/errors) (in the Download menu; split by country code) |
-| Excel (XLSX) | The same rows as a spreadsheet | [errors.xlsx](https://global-law.lexifina.com/errors/v1/downloads/errors.xlsx) (11.8 MB) |
-| Parquet | The same rows, typed, for pandas, R, Spark or DuckDB | [errors.parquet](https://global-law.lexifina.com/errors/v1/downloads/errors.parquet) (8.4 MB) |
-| DuckDB | Table `errors` (the rows) and table `meta` (build date, headline, counting rules) | [errors.duckdb](https://global-law.lexifina.com/errors/v1/downloads/errors.duckdb) (19.7 MB) |
+| Excel (XLSX) | The same rows as a spreadsheet | [errors.xlsx](https://global-law.lexifina.com/errors/v1/downloads/errors.xlsx) (20.5 MB) |
+| Parquet | The same rows, typed, for pandas, R, Spark or DuckDB | [errors.parquet](https://global-law.lexifina.com/errors/v1/downloads/errors.parquet) (13.6 MB) |
+| DuckDB | Table `errors` (the rows) and table `meta` (build date, headline, counting rules) | [errors.duckdb](https://global-law.lexifina.com/errors/v1/downloads/errors.duckdb) (30.2 MB) |
 
-The same rows, one JSON file per country, are listed in [index.json](https://global-law.lexifina.com/errors/v1/index.json) (`shards`), with counts by country, kind, level and label (`facets`). Each error also has its own record in [`errors/<country>/<key>.json`](../errors/) and its place in [`manifest/locations.json`](../manifest/locations.json).
+The same rows, one JSON file per country, are listed in [index.json](https://global-law.lexifina.com/errors/v1/index.json) (`shards`), with counts by country, kind, level and label (`facets`). The errors counted up to 19 December 2026 (52,613) also have their own record in [`errors/<country>/<key>.json`](../errors/) and their place in [`manifest/locations.json`](../manifest/locations.json).
 
 ## Columns
 
@@ -27,6 +27,6 @@ CC0 1.0 Universal, as the rest of this repository ([LICENSE](../LICENSE)). The q
 
 ## How to cite
 
-Lexifina (2026). *Errors in the law: counted errors, version 1, data of 2026-12-19*. Global law compiler. https://github.com/lexifina/global-law-compiler/blob/main/docs/downloads.md
+Lexifina (2026). *Errors in the law: counted errors, version 1, data of 2026-12-28*. Global law compiler. https://github.com/lexifina/global-law-compiler/blob/main/docs/downloads.md
 
 See also [CITATION.cff](../CITATION.cff).

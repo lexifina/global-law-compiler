@@ -1,44 +1,30 @@
 # proof-id: pf-9ff562abca6e
-"""KM art 233. Run with streams/lib/z3 on PYTHONPATH, see prereg/1.md and held for
-full quotes by number and the fixed case type. This is status, not exercise."""
-from z3 import *
-from wll_z3 import check_sat, formula_key_memo
+"""Comoros, labour code (law 12-12/AU of 2012), article 233: a judgment is final and open to appeal at once.
+Text: "rendus en premier et dernier ressort, sauf du chef de la compétence, lorsque le chiffre de la demande n'excède pas
+150. 000 francs. Au-dessus de 60.000 francs, les jugements sont susceptibles d'appel".
+Encoded: x is the amount claimed; a judgment on the merits; "final" means not open to appeal (article 234: "sans qu'il y ait lieu à appel").
+Article 234: where a counterclaim or a set-off exceeds the limit of the last resort, the whole judgment is open to appeal.
+Assumed: no such counterclaim or set-off; neither sentence is an exception to the other; the text has no "toutefois", and each amount reaches outside the other's range.
+"""
 import sys
-job='z3s-fo1130z024-191150'
-seed=int(sys.argv[1])
-due,paid,work,seat,branch,lab,emp,call,meet,hear,file=Ints('due paid work seat branch lab emp call meet hear file')
-local,directed,publicPost,individual,inspectorAgreement,certificate,employeeHere,employerHere,courtAgreement,reasoned,jurisdiction,waived=Bools('local directed publicPost individual inspectorAgreement certificate employeeHere employerHere courtAgreement reasoned jurisdiction waived')
-# 1,116-117: recent net contractual remuneration after work performed;
-# 212-217: nontermination case. Labels denote places and industries, not seat counts.
-worker=And(local,directed,due>0,Not(publicPost))
-amount=due-paid
-award=amount  # full success subdomain (not a mandatory merits result)
-trial=And(worker,individual,paid>=0,amount>0,seat==work,lab==branch,emp==branch)
-# 219-230: delays in days from registry to summons, then appearance, then hearing.
-# Short actual delays also fit 220 after subtracting Sundays/holidays.
-process=And(Not(inspectorAgreement),certificate,call>=1,call<=4,meet>=5,meet<=7,
-            employeeHere,employerHere,Not(courtAgreement),hear>=1,hear<3*7,reasoned)
-# 233-236: sole merits head, adverse award; registry tender days from pronouncement.
-# Interior days only, not a rule for computing the last day. No default/joinder.
-D=And(trial,process,Not(jurisdiction),award>0,Not(waived),file>=1,file<15)
-example=And(due==200000,paid==100000,call==1,meet==7,hear==7,file==1,
-            work==0,branch==0)
-A=Bool('ordinary_merits_appealable')
-# 233 'en premier et dernier ressort, sauf du chef de la compétence ...
-# n’excède pas 150. 000 francs' (234 'sans qu’il y ait lieu à appel')
-closed=Implies(And(Not(jurisdiction),amount<=150000),Not(A))
-# 'Au-dessus de 60.000 francs, les jugements sont susceptibles d’appel ...'
-opened=Implies(amount>60000,A)
-interval=And(amount>60000,amount<=150000)
-def impossible(f):
-    return Not(Or(*[substitute(f,(A,BoolVal(b))) for b in [False,True]]))
-queries=[('facts',[D,example],'sat'),('whole_band',[D,interval,closed,opened],'unsat'),
- ('wrong_region',[D,Xor(interval,impossible(And(closed,opened)))],'unsat')]
-for name,remain in [('delete_first',opened),('delete_second',closed)]:
-    queries.extend([(name,[D,example,remain],'sat'),(name+'_any_conflict',[D,impossible(remain)],'unsat')])
-for name,q,want in queries:
-    key=formula_key_memo(q,'|min=')
-    if seed<0: print(key);continue
-    status,model=check_sat(q,[due,paid,amount,call,meet,hear,file]+([] if name=='facts' else [A]),
-        seed=seed,job=job,use_memo=seed==17)
-    print(seed,name,key,status,model);assert status==want
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'lib'))
+from z3 import *
+from claim import always, check, control, done
+
+x, top, floor = Ints('x top floor'); appeal, merits = Bools('appeal merits')
+final = lambda t: Implies(And(merits, x <= t), Not(appeal))
+opened = lambda f: Implies(And(merits, x > f), appeal)
+clash = lambda t, f: And(*[Not(substitute(And(final(t), opened(f)), (appeal, BoolVal(v)))) for v in (True, False)])
+
+always('for any two amounts, no answer fits both sentences exactly when floor < x <= top', clash(top, floor) == And(floor < x, x <= top), merits)
+always('so the two sentences can live together for all claims only if top <= floor', Implies(ForAll([x], Not(And(floor < x, x <= top))), top <= floor), top >= 0)
+T, F = 150000, 60000
+check('60,000 to 150,000 francs: no judgment on the merits can satisfy both', 'unsat', merits, x > F, x <= T, final(T), opened(F))
+always('and only there', clash(T, F) == And(x > F, x <= T), merits)
+check('a claim of 100,000 francs is such a case', 'sat', merits, x == 100000, clash(T, F))
+control('first sentence alone', 'sat', merits, x == 100000, final(T))
+control('second sentence alone', 'sat', merits, x == 100000, opened(F))
+control('both sentences with one amount, 150,000', 'unsat', merits, clash(T, T))
+control('a judgment on jurisdiction is outside the clash', 'sat', Not(merits), x == 100000, final(T), opened(F))
+done()

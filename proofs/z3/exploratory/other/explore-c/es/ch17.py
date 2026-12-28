@@ -1,38 +1,39 @@
 # proof-id: pf-07f86d60cfe9
+"""Switzerland, seats of the cantons in the National Council: has a canton that grew faster ever lost a seat to one that grew more slowly?
+Text: Political Rights Act article 17: a canton below the next whole number above population / seats has one seat and drops out, again and again; the others
+have as many seats as that number is contained in their population; the seats left go to the largest remainders.
+Encoded: exact whole numbers; permanent population at the end of 2010 to 2025 (../data/ch-population.json, Federal Statistical Office). The law counts the
+population registers of the year before the election year's; the check with the ordinance for the council elected in 2019 (SR 161.12) shows they agree there.
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / 'lib'))
+from claim import done, equal, fail
 import json
-from fractions import Fraction as F
-d=json.load(open("ch_pop.json"))
-pop={}
-for r in d["data"]:
-    y,k=r["key"][0],r["key"][1]; pop.setdefault(int(y),{})[k]=int(r["values"][0])
-def art17(p, N=200):
-    seats={}; rem=dict(p); n=N
+
+POP = {int(y): p for y, p in json.loads((Path(__file__).resolve().parent.parent / 'data/ch-population.json').read_text(encoding='utf8')).items()}
+
+
+def council(people, seats=200):
+    out = {}; rest = dict(people); left = seats
     while True:
-        tot=sum(rem.values())
-        vz=tot//n+1 if tot%n else tot//n   # naechsthoehere ganze Zahl (see note)
-        vz=tot//n+1
-        small=[k for k in rem if rem[k]<vz]
+        number = sum(rest.values()) // left + 1; small = [k for k in rest if rest[k] < number]
         if not small: break
-        for k in small: seats[k]=1; del rem[k]; n-=1
-    for k in rem: seats[k]=rem[k]//vz
-    left=N-sum(seats.values())
-    r=sorted(rem,key=lambda k:rem[k]%vz,reverse=True)
-    tie=left<len(r) and rem[r[left-1]]%vz==rem[r[left]]%vz
-    for k in r[:left]: seats[k]+=1
-    return seats,vz,tie
-A={y:art17(pop[y]) for y in sorted(pop)}
-for y in sorted(A):
-    s,vz,t=A[y]; print(y,vz,"TIE" if t else "",{k:s[k] for k in ["ZH","BE","VD","AG","GE","TI","BS","LU","VS","SG","FR","NE","SZ","ZG","SO","TG","BL","GR"]})
-def paradox(y1,y2):
-    a,b=A[y1][0],A[y2][0]; out=[]
-    for i in a:
-        for j in a:
-            if i!=j and F(pop[y2][i],pop[y1][i])>F(pop[y2][j],pop[y1][j]) and b[i]<a[i] and b[j]>a[j]:
-                out.append((i,j,round((pop[y2][i]/pop[y1][i]-1)*100,3),round((pop[y2][j]/pop[y1][j]-1)*100,3)))
+        for k in small: out[k] = 1; del rest[k]; left -= 1
+    for k in rest: out[k] = rest[k] // number
+    more = seats - sum(out.values()); order = sorted(rest, key=lambda k: -(rest[k] % number))
+    if 0 < more < len(order) and rest[order[more - 1]] % number == rest[order[more]] % number: fail('equal remainders at the last seat')
+    for k in order[:more]: out[k] += 1
     return out
-ys=sorted(pop)
-for y1 in ys:
-    for y2 in ys:
-        if y2>y1:
-            p=paradox(y1,y2)
-            if p: print("PARADOX",y1,y2,p)
+
+
+def swaps(p, q, a, b): return [(i, j) for i in a for j in a if b[i] < a[i] and b[j] > a[j] and q[i] * p[j] > q[j] * p[i]]
+
+
+A = {y: council(p) for y, p in POP.items()}; ORDINANCE = dict(ZH=35, BE=24, LU=9, UR=1, SZ=4, OW=1, NW=1, GL=1, ZG=3, FR=7, SO=6, BS=5, BL=7, SH=2, AR=1, AI=1, SG=12, GR=5, AG=16, TG=6, TI=8, VD=19, VS=8, NE=4, GE=12, JU=2)
+equal('population at the end of 2016: the seats fixed by ordinance SR 161.12 article 1', A[2016] == ORDINANCE, True)
+pairs = [(x, y) for x in sorted(POP) for y in sorted(POP) if x < y]
+equal('pairs of years, and those where a faster-growing canton lost a seat to a slower one', (len(pairs), [t for t in pairs if swaps(POP[t[0]], POP[t[1]], A[t[0]], A[t[1]])]), (120, []))
+p, q = dict(A=546, B=2688, C=1918), dict(A=555, B=2702, C=1940)
+equal('the rule allows it: A grows by 1.65 % and loses a seat, C grows by 1.15 % and wins one', (council(p), council(q), swaps(p, q, council(p), council(q))), (dict(A=22, B=104, C=74), dict(A=21, B=104, C=75), [('A', 'C')]), control=True)
+done()

@@ -67,4 +67,24 @@ theorem instanceFault : closed sample false (seats sample false) ∧
 #print axioms attainable
 #print axioms conflict
 #print axioms instanceFault
+/-- Exact on the sample, minister or delegate: a board of n different people from the listed seats exists iff n ≤ 11. The
+twelve members of the text are the planted fault. -/
+theorem size_iff (p : Bool) (n : Nat) :
+    (∃ board, closed sample p board ∧ board.Nodup ∧ board.length = n) ↔ n ≤ 11 := by
+  constructor
+  · rintro ⟨board, c, d, rfl⟩
+    exact Nat.le_trans (List.Nodup.length_le_of_subset d c) (length_distinct_le (seats sample p))
+  · intro h
+    refine ⟨(seats sample p).take n, fun x hx => (attainable p).1 (List.mem_of_mem_take hx),
+      (attainable p).2.1.sublist (List.take_sublist _ _), ?_⟩
+    rw [List.length_take, (attainable p).2.2]; exact Nat.min_eq_left h
+#print axioms size_iff
+/-- Exact for any holders, one person in several seats included: n members iff the listed seats name n different people. -/
+theorem size_any_iff (s : Sources) (p : Bool) (n : Nat) :
+    (∃ board, closed s p board ∧ board.Nodup ∧ board.length = n) ↔ n ≤ (distinct (seats s p)).length := by
+  rw [← board_iff]
+  constructor
+  · rintro ⟨b, c, d, l⟩; exact ⟨b, d, l, fun x hx => (mem_distinct _ x).1 (c hx)⟩
+  · rintro ⟨b, d, l, c⟩; exact ⟨b, fun x hx => (mem_distinct _ x).2 (c x hx), d, l⟩
+#print axioms size_any_iff
 end OMH

@@ -22,4 +22,11 @@ theorem first : hu 3501 ∧ ¬ ro 3501 ∧ ∀ k < 3501, (ro k ↔ hu k) := by
   omega
 #print axioms gap
 #print axioms first
+/-- Control: with 7,5 t in the Romanian text too, the two texts agree for every vehicle. -/
+theorem same_limit_control (kg : Nat) : kg ≤ 7500 ↔ hu kg := Iff.rfl
+#print axioms same_limit_control
+/-- Exact, any two limits: the texts agree on every vehicle iff the limits are the same figure. -/
+theorem agree_iff (r h : Nat) : (∀ kg : Nat, kg ≤ r ↔ kg ≤ h) ↔ r = h :=
+  ⟨fun a => Nat.le_antisymm ((a r).1 (Nat.le_refl r)) ((a h).2 (Nat.le_refl h)), fun e _ => by rw [e]⟩
+#print axioms agree_iff
 end Traffic
