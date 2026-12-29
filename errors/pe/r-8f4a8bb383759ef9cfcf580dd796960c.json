@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8f4a8bb383759ef9cfcf580dd796960c",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2026/decreto-de-alcaldia-013-2026-mph",
+ "act_title": "Decreto de Alcaldía N.° 013-2026-MPH",
+ "provision": "acts/decreto-de-alcaldia/2026/decreto-de-alcaldia-013-2026-mph#text",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/10717320/8663811-decreto-de-alcaldia-n-013-2026-mph.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05hwyjs10",
+ "proof_ids": []
+}

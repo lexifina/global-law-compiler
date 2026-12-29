@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a982baeba25db05df6cad24087eb9557",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/68331_PLU_20240708",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sundhoffen",
+ "provision": "acts/reglement/2024/68331_PLU_20240708#doc:18/sec:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68331/9c9f2334b49eb975980822598dcf9507/68331_reglement_20240708.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2v8c81",
+ "proof_ids": []
+}

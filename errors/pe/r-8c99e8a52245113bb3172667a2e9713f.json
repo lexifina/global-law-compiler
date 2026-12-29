@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8c99e8a52245113bb3172667a2e9713f",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2020/ordenanza-521-mda",
+ "act_title": "Regulan el procedimiento de instalación y desinstalación de la propaganda electoral en el distrito",
+ "provision": "acts/ordenanza/2020/ordenanza-521-mda#text",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/DQZblTAWqlMBEg3agneFHX/*/1858223-1.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pn4t815",
+ "proof_ids": []
+}

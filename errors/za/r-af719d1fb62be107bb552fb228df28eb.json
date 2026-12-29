@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:af719d1fb62be107bb552fb228df28eb",
+ "country": "za",
+ "kind": "Repeated word",
+ "act": "acts/by-law/2004/emergency-services-eng",
+ "act_title": "Emergency Services By-law, 2004",
+ "provision": "acts/by-law/2004/emergency-services-eng#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://openbylaws.org.za/akn/za-jhb/act/by-law/2004/emergency-services/eng@2011-08-31/publication",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:028t4qv56",
+ "proof_ids": []
+}

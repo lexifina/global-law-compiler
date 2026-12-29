@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8ce83aa83738ebb8290f9e26c07e248d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/77258_PLU_20260612",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lognes",
+ "provision": "acts/reglement/2026/77258_PLU_20260612#doc:3/title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_77258/b4f61160b19187a754d3ed0b85be6e98/77258_reglement_20260612.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029ve0a96",
+ "proof_ids": []
+}

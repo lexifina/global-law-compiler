@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5624c4b68cfc4064d495a412319f4506",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/28227_PLU_20230405",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Maintenon",
+ "provision": "acts/reglement/2023/28227_PLU_20230405#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_28227/12f5c6d0b54ec65d12c45d7986131c36/28227_reglement_20230405.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz4wr1b",
+ "proof_ids": []
+}

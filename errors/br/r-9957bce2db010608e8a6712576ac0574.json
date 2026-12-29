@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9957bce2db010608e8a6712576ac0574",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/6.715",
+ "act_title": "DECRETO Nº 6.715",
+ "provision": "acts/decreto/2016/6.715#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/1fe2dd8a-964f-4d72-bc07-3904c4da7032/resource/890823c6-a9f4-4d6a-b95f-f9d623000004/download/cigadados_publicacoes_2016_03_01.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006jhwh97",
+ "proof_ids": []
+}

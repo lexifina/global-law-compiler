@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1b72edb09c3fa6807b0f6d8edac89cd8",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2000/451",
+ "act_title": "Commission Regulation (EC) No 451/2000 of 28 February 2000 laying down the detailed rules for the implementation of the second and third stages of the work programme referred to in Article 8(2) of Council Directive 91/414/EEC",
+ "provision": "regulation/2000/451#art:6",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0451",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j1qs2f1",
+ "proof_ids": []
+}

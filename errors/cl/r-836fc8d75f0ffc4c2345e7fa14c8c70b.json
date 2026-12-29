@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:836fc8d75f0ffc4c2345e7fa14c8c70b",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "acts/decreto-exento/2021/constitucion-4197-C-2021-10-29",
+ "act_title": "title: Ordenanza local de derechos municipales por concesiones, permisos y servicios",
+ "provision": "acts/decreto-exento/2021/constitucion-4197-C-2021-10-29#title:v",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a9v8r07",
+ "proof_ids": []
+}

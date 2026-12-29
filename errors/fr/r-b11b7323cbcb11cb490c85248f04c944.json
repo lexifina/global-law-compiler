@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b11b7323cbcb11cb490c85248f04c944",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/83043_PLU_20190328",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Collobrières",
+ "provision": "acts/reglement/2019/83043_PLU_20190328#doc:2/art:1au.9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83043/f967c59692452e416fb2629541076bcb/83043_reglement_20190328.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwybr9f",
+ "proof_ids": []
+}

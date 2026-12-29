@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e48afe2aec30c1c993842eeeb0a99c39",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/17328_PLU_20250610",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Fort-sur-Gironde",
+ "provision": "acts/reglement/2025/17328_PLU_20250610#title:ii~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17328/90a10070fbacaff6514b9153bf61708c/17328_reglement_20250610.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6gaz13",
+ "proof_ids": []
+}

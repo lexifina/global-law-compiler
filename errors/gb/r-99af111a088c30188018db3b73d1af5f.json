@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:99af111a088c30188018db3b73d1af5f",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/2024/gb-pdgov-conservation-area-document-6304302",
+ "act_title": "Conservation area area appraisal: Epping",
+ "provision": "acts/conservation_area_document/2024/gb-pdgov-conservation-area-document-6304302#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.eppingforestdc.gov.uk/wp-content/uploads/2019/01/Epping-Conservation-Area-Character-Appraisal.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00ntjfk4d",
+ "proof_ids": []
+}

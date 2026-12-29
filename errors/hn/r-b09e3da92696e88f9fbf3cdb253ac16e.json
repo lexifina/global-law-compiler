@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b09e3da92696e88f9fbf3cdb253ac16e",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/20161228-34224-p1-1",
+ "act_title": "Decreto 170-2016 (Congreso Nacional)",
+ "provision": "acts/decreto/2016/20161228-34224-p1-1#art:63",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rc170a5",
+ "proof_ids": []
+}

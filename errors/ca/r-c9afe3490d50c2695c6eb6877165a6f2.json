@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c9afe3490d50c2695c6eb6877165a6f2",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1971/ns-reg-60-1971-520a5a76",
+ "act_title": "Condominium Regulations",
+ "provision": "acts/regulation/1971/ns-reg-60-1971-520a5a76#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aerhz3f",
+ "proof_ids": []
+}

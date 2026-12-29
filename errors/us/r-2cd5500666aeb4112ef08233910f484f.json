@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2cd5500666aeb4112ef08233910f484f",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/insurance-code",
+ "act_title": "Texas Insurance Code",
+ "provision": "code/insurance-code#sec:2203-102",
+ "quoted_words": "for for",
+ "reason": "same token",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:02709fj14",
+ "proof_ids": []
+}

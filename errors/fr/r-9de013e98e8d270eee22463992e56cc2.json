@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9de013e98e8d270eee22463992e56cc2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/38215_PLU_20250610",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Luzinay",
+ "provision": "acts/reglement/2025/38215_PLU_20250610#doc:17/art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38215/b51ca9e0cd3815a85e383801fbc9ec03/38215_reglement_20250610.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jz40h6b",
+ "proof_ids": []
+}

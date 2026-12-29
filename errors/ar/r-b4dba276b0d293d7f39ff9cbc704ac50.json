@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b4dba276b0d293d7f39ff9cbc704ac50",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/boletines/2021/boletin-2021-845",
+ "act_title": "Boletin Oficial 845",
+ "provision": "acts/boletines/2021/boletin-2021-845#doc:3/art:2",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=12972",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g1d95e7",
+ "proof_ids": []
+}

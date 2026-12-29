@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6e07d976414b0238e0c83c3a2ef82446",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/12333",
+ "act_title": "DECRETO Nº 12.333, 05 de março de 2026. - “Dispõe sobre o cancelamento total dos",
+ "provision": "acts/decreto/2026/12333#art:1",
+ "quoted_words": "da da",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/3113909/2026-03-06/390338de4924f4a6f75ec84098f655961cd5a41f.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006r26h0d",
+ "proof_ids": []
+}

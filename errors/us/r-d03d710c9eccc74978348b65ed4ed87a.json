@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d03d710c9eccc74978348b65ed4ed87a",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/code/health",
+ "act_title": "Baltimore City Code, Health Code",
+ "provision": "acts/code/health#par:8-402",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/health",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025qraf91",
+ "proof_ids": []
+}

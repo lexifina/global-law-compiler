@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9df6287b356700e3f4317493c5184162",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3651",
+ "act_title": "DECRETO Nº 3651, \\\"APROVA A UNIFICAÇÃO DO IMÓVEL URBANO DE PROPRIEDADE DE RHDIMER HOLDINGS LTDA CONFORME CONSTA",
+ "provision": "acts/decreto/2026/3651#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/5e3e3c51-48ba-4a4c-9bcc-8f51155e58a2/resource/5b1480f8-d65b-4678-8a37-64d53929ba87/download/cigadados_publicacoes_2026_03_11_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086zy704",
+ "proof_ids": []
+}

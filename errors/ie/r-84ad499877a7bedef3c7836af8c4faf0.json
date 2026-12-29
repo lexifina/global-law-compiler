@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:84ad499877a7bedef3c7836af8c4faf0",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/statutory-instrument/2006/405",
+ "act_title": "S.I. No. 405/2006 - Carriage of Dangerous Goods by Road Regulations 2006",
+ "provision": "acts/statutory-instrument/2006/405#text",
+ "quoted_words": "by by",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/2006/si/405/made/en/print",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:00vvaf917",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aa6deee93ae639cafa54bd1b2d683d68",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/01232_PLU_20240506",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Marboz",
+ "provision": "acts/reglement/2024/01232_PLU_20240506#doc:16/title:iii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01232/ea77c89e9e297656f9fff274de1128da/01232_reglement_20240506.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a69bc09",
+ "proof_ids": []
+}

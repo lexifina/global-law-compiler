@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24c8183d3b52701b51b3f9d8f2d2ae32",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-1251",
+ "act_title": "Decreto 1251/2026 (Boletín Oficial 1074)",
+ "provision": "acts/decretos/2026/decreto-2026-1251#art:1",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_1074.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g0ftc69",
+ "proof_ids": []
+}

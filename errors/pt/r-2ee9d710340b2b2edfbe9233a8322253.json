@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2ee9d710340b2b2edfbe9233a8322253",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto/1970/375",
+ "act_title": "Decreto n.º 375/70",
+ "provision": "legislacao/decreto/1970/375#chap:13",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/375-1970-139230",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:05j1tyjef",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:289519b3a812e38cf9abcb1478495b3b",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2000/law-2000-rrs-c-s-42-2-reg-3-3feb60c1",
+ "act_title": "The Securities Commission (Adoption of National Instruments) Regulations",
+ "provision": "acts/regulation/2000/law-2000-rrs-c-s-42-2-reg-3-3feb60c1#part:2~3",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:029mek514",
+ "proof_ids": []
+}

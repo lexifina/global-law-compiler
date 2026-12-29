@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f9d8248a22e7894d8067402483dff4c0",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/2017/302-2017",
+ "act_title": "To amend City of Toronto Municipal Code Chapter 441, Fees and Charges, to update the fees and charges for 2017.",
+ "provision": "acts/bylaw/2017/302-2017#chap:693",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://www.toronto.ca/legdocs/bylaws/2017/law0302.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:029mer457",
+ "proof_ids": []
+}

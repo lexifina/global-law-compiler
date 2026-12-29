@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9a4692e4102608e2d676cf16c8f8226a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/253",
+ "act_title": "DECRETO 253/2018 APROVA PLANO DE INTEGRIDADE DO MUNICÍPIO DE NAVEGANTES",
+ "provision": "acts/decreto/2018/253#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3b0ec9c-c35c-4ca4-b058-d253f41c2fc6/resource/17aa2b80-8e1b-4974-b080-60ee6d0c38c6/download/cigadados_publicacoes_2018_12_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00826jpd9",
+ "proof_ids": []
+}

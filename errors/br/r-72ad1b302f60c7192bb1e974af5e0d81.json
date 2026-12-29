@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:72ad1b302f60c7192bb1e974af5e0d81",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2025/635",
+ "act_title": "LEI Nº 635/2025 - DE 19 DE DEZEMBRO DE 2025.",
+ "provision": "acts/lei/2025/635#art:78",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/2804102/2025-12-19/291fdddc7377255e07940b92cf43b4241ba01d08.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:02a51mb5e",
+ "proof_ids": []
+}

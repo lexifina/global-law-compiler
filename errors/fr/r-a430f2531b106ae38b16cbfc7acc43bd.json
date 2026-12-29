@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a430f2531b106ae38b16cbfc7acc43bd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/66065_PLU_20260304",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Elne",
+ "provision": "acts/reglement/2026/66065_PLU_20260304#title:v~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_66065/c362d8b1b7814459f5928a5330cab49d/66065_reglement_20260304.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v7f35f",
+ "proof_ids": []
+}

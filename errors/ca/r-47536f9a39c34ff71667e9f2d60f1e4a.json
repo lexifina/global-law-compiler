@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:47536f9a39c34ff71667e9f2d60f1e4a",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1993/ss-1993-c-r-13-1-bd2ad3e8",
+ "act_title": "The Registered Psychiatric Nurses Act",
+ "provision": "acts/statute/1993/ss-1993-c-r-13-1-bd2ad3e8#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahs3507",
+ "proof_ids": []
+}

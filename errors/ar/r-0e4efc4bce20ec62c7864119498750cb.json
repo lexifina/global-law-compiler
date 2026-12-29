@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0e4efc4bce20ec62c7864119498750cb",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3572-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3572/2006 - AUTORIZAR A INFLEX S.A. POR EL TERMINO DE 2 AÑOS A PARTIR DE LA NOTIF. DE LA PTE. A OPERAR EN CARACTER DE PEC A TAL EFECTO RENUEVASELE LA MATRICULA ENARGAS N° 3124.",
+ "provision": "acts/resolucion/2006/3572-2006-t0-r9#art:3",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3572&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c91f2d",
+ "proof_ids": []
+}

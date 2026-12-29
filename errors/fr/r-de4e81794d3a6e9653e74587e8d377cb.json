@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:de4e81794d3a6e9653e74587e8d377cb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/33381_PLU_20251016",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Caprais-de-Bordeaux",
+ "provision": "acts/reglement/2025/33381_PLU_20251016#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33381/20ffeb2351f98f5cb3473d32f9f7d26d/33381_reglement_20251016.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1mh165",
+ "proof_ids": []
+}

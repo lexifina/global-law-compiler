@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0a028e1421676c921ee7d92b90f18b6d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/566",
+ "act_title": "DECRETO Nº 566/18",
+ "provision": "acts/decreto/2018/566#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/acc5eec5-8f47-4d8b-aa06-80ab1a8c42ab/resource/375a9ae4-d581-4984-98ed-381a8d5e421d/download/cigadados_publicacoes_2018_10_03.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007h3je05",
+ "proof_ids": []
+}

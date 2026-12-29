@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:539aa5fecaa194792b3e8b89078cffd4",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1976/yco-1976-230-ca6754d4",
+ "act_title": "Mayo Development Area",
+ "provision": "acts/regulation/1976/yco-1976-230-ca6754d4#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akr8aea",
+ "proof_ids": []
+}

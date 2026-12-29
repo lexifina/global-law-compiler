@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5a4f3b85c52dd0455c3e3246cd321e56",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2602-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2602/2002 - APRUEBASE LA \\\" NORMA PARA LA APROBACION DE CONEXIONES FLEXIBLES CON TUBO DE ACERO INOXIDABLE DE PARED CONTINUA PARA INSTALACIONES DOMICILIARIAS \\\" IDENTIFICADA COMO N.A.G. 154 . DEJASE SIN EFECTO SIMULTANEAMENTE LA \\\" ESPECIFICACION TECNICA PARA LA APROBACION DE TUBOS FLEXIBLES DE ACERO INOXIDABLE DE",
+ "provision": "acts/resolucion/2002/2602-2002-t0-r9#doc:2/art:3",
+ "quoted_words": "La\nLa",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2602&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c2hs6a",
+ "proof_ids": []
+}

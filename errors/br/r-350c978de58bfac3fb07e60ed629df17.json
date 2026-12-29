@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:350c978de58bfac3fb07e60ed629df17",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto-legislativo/2021/394",
+ "act_title": "DECRETO LEGISLATIVO Nº 394, DE 08 DE MARÇO DE 2021",
+ "provision": "acts/decreto-legislativo/2021/394#art:31",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a233fe4d-a008-47bb-8d09-a62b996703e4/resource/3ad84725-b4e8-47ec-90ec-e54d9d6e15ef/download/cigadados_publicacoes_2021_03_10.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007nd0ae1",
+ "proof_ids": []
+}

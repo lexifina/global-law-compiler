@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e8663fb93b025f7c4aa849bf0cbf5269",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/8.947",
+ "act_title": "DECRETO Nº 8.947",
+ "provision": "acts/decreto/2020/8.947#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/8470d299-4fda-4b87-ad29-353462fee30f/resource/bcb41137-c01f-4b2f-943d-8304001004d1/download/cigadados_publicacoes_2020_09_24.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006jyhaaf",
+ "proof_ids": []
+}

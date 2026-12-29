@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fdcbc821b062546d4a0de9fccf26a14b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/95218_PLU_20260203",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Éragny-sur-Oise",
+ "provision": "acts/reglement/2026/95218_PLU_20260203#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_95218/efa6605a3894404df43ec0d20ea4a304/95218_reglement_20260203.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxdy215",
+ "proof_ids": []
+}

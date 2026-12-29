@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "954bea8dfb402361c718294a7a1c",
+ "country": "br",
+ "kind": "Numbers and dates",
+ "act": "br-sp/lc-1991-0667",
+ "act_title": "Lei Complementar nº 667, de 26/11/1991 (Dispõe sobre a criação e extinção de cargos no Quadro do Ministério Público e dá providências correlatas.)",
+ "provision": "lc-1991-0667#art:12",
+ "quoted_words": "## Da Reclassificação de Cargos de Promotor de Justiça Auxiliar\nArtigo 12 - Os atuais 35 (trinta e cinco) cargos de Promotor de Justiça Auxiliar, classificados em 2º entrância, referência IV, criados pelo art. 2º da Lei nº 1.710, de 5 de julho de 1978 e pelo art. 1º, inciso II, da Lei Complementar nº 460, de 27 de maio de 1986, ficam reclassificados em 3ª entrância, referência V, com a seguinte denominação:\nI - 8º Promotor de Justiça de Araçatuba;\nII - 8º Promotor de Justiça de Araraquara;\nIII - 9º e 10º Promotor de Justiça de Bauru;\nIV - 6º a 8º Promotor de Justiça Criminal de Campinas;\nV - 14º e 15º Promotor de Justiça de Guarulhos,\nVI - 9º e 10º Promotor de Justiça de Jundiaí;\nVII - 7º Promotor de Justiça de Marília;\nVIII - 7º e 8º Promotor de Justiça de Mogi das Cruzes;\nIX - 14º e 15º Promotor de Justiça de Osasco;\nX - 9º Promotor de Justiça de Piracicaba;\nXI - 8º Promotor de Justiça de Presidente Prudente,\nXII - 17º e 18º Promotor de Justiça de Ribeirão Preto;\nXIII - 7º e 9º Promotor de Justiça Criminal de Santo André;\nXIV - 7º e 9º Promotor de Justiça Criminal de Santos,\nXV - 14º e 15º Promotor de Justiça de São Bernardo do Campo;\nXVI - 9º Promotor de Justiça de São Caetano do Sul;\nXVII - 12º Promotor de Justiça de São José do Rio Preto;\nXVIII - 12º Promotor de Justiça de São José dos Campos;\nXIX - 9º Promotor de Justiça de São Vicente;\nXX - 11º e 12º Promotor de Justiça de Sorocaba,\nXXI - 8º Promotor de Justiça de Taubaté.\n§ 1º - A reclassificação do cargo não acarreta a promoção de seu ocupante, ficando-lhe assegurado o direito de perceber a diferença de vencimentos.\n§ 2º - Quando promovido, o Promotor de Justiça, cujo cargo tiver sido reclassificado, poderá requerer, no prazo de 10 (dez) dias, que sua promoção se efetive no cargo reclassificado, ouvido o Conselho Superior do Ministério Público.\n§ 3º - A opção será motivadamente indeferida, se contrária aos interesses do serviço.\n§ 4º - Deferida a opção, o Procurador-Geral de Justiça expedirá o competente ato de promoção e tornará sem efeito o anterior, contando-se da publicação deste a antiguidade na entrância, seguindo-se novo concurso.",
+ "reason": "Art. 12 reclassifies \"Os atuais 35 (trinta e cinco) cargos\" \"com a seguinte denominação\", but items I–XXI name only 33 posts: ten singles, ten pairs (\"9º e 10º\" etc.) and one range \"6º a 8º\". That leaves two of the 35 posts without a designation. The likely cause is XIII and XIV, \"7º e 9º Promotor de Justiça Criminal\" (compare art. 4 I, \"1º e 7º\" for 7 posts), but the official text, republication included, says \"e\", and no other provision supplies the missing designations.",
+ "official_url": "https://www.al.sp.gov.br/norma/19219",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:009b7ahb9",
+ "proof_ids": []
+}

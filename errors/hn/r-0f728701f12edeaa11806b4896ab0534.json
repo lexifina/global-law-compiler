@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0f728701f12edeaa11806b4896ab0534",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/20200218-35178-p1-1",
+ "act_title": "Decreto 173-2019 (Congreso Nacional)",
+ "provision": "acts/decreto/2019/20200218-35178-p1-1#art:12",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rc3nkc8",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bbcde185df78c6be9b22122f2e1c6cbe",
+ "country": "fr",
+ "kind": "Numbers and dates",
+ "act": "acts/reglement/2024/97106_PLU_20240116",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bouillante",
+ "provision": "acts/reglement/2024/97106_PLU_20240116#chap:4",
+ "quoted_words": "32 décembre 1913",
+ "reason": "invalid date",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97106/5392eed2b866ba70d8cf852be351d24e/97106_reglement_20240116.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a653m54",
+ "proof_ids": []
+}

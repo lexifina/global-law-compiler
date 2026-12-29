@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1e5123b42567f1f11baa1b193726d38d",
+ "country": "cz",
+ "kind": "Repeated word",
+ "act": "local/praha/hlavni-mesto-praha/2003/29",
+ "act_title": "Obecně závazná vyhláška, kterou se mění obecně závazná vyhláška č. 55/2000 Sb. hl. m. Prahy, kterou se vydává Statut hlavního města Prahy, ve znění pozdějších předpisů",
+ "provision": "local/praha/hlavni-mesto-praha/2003/29#art:i",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://sbirkapp.gov.cz/detail/SPPJ5XOMNUKDGEMC",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "cs",
+ "provision_key": "p:00e7c3gea",
+ "proof_ids": []
+}

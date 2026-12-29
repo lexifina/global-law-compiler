@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5ecfe8cf43efd5fe1cb3260eb9b66901",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "regulation/2007/1234",
+ "act_title": "COUNCIL REGULATION (EC) No 1234/2007",
+ "provision": "regulation/2007/1234#art:115",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32007R1234",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j2jcf98",
+ "proof_ids": []
+}

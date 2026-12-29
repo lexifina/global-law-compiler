@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:485c3ac391079156e37ef7322d121bcd",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3455-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3455/2006 - SANCIONASE A GAS NATURAL BAN S.A. CON UNA MULTA DE $ 100.000 POR INCUMPLIMIENTO A LAS NOTAS 2090/97 3229/94 Y 2709/98 DE LAS REGLAS BASICAS DE LA LICENCIA DE DISTRIBUCION.",
+ "provision": "acts/resolucion/2006/3455-2006-t0-r9#doc:3/art:2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3455&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c88d26",
+ "proof_ids": []
+}

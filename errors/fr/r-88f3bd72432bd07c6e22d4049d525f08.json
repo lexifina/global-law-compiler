@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:88f3bd72432bd07c6e22d4049d525f08",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/246200844_PLUi_20250918",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC de la Région d'Audruicq",
+ "provision": "acts/reglement/2025/246200844_PLUi_20250918#doc:11/art:9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_246200844/3cdcb72ca9af39a0214997e2835d904e/246200844_reglement_20250918.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jw7f53b",
+ "proof_ids": []
+}

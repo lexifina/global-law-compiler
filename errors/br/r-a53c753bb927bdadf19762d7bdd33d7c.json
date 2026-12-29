@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a53c753bb927bdadf19762d7bdd33d7c",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/931",
+ "act_title": "DECRETO Nº 931/2025 DE 15 DE DEZEMBRO DE 2025",
+ "provision": "acts/decreto/2025/931#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/cd36fb06-58bf-423d-9ae3-471b69eceba0/resource/65222b5d-3464-45b4-b92f-f1cac58ae39a/download/cigadados_publicacoes_2025_12_15_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008thmj0a",
+ "proof_ids": []
+}

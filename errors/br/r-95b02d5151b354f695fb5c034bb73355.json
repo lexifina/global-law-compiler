@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:95b02d5151b354f695fb5c034bb73355",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2026/3854",
+ "act_title": "LEI Nº 3854/2026",
+ "provision": "acts/lei/2026/3854#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2d5c3ef6-179c-4350-bb58-c55566979f68/resource/74f007b3-6a60-4e55-a8b7-c754a5c47350/download/cigadados_publicacoes_2026_02_24_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007e65sc5",
+ "proof_ids": []
+}

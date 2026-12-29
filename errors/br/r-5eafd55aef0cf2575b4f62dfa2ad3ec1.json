@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5eafd55aef0cf2575b4f62dfa2ad3ec1",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/2020/416",
+ "act_title": "LEI COMPLEMENTAR Nº 416 DE 23 DE DEZEMBRO DE 2020",
+ "provision": "acts/lei-complementar/2020/416#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/cba969db-bcdb-499d-9c2b-1c2d97edb83a/resource/231b5caf-d50a-49f8-bbe0-7c6e57765679/download/cigadados_publicacoes_2020_12_30.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007qvrn99",
+ "proof_ids": []
+}

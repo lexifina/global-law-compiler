@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e478f1db72c3f28682430b059fc10f38",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2013/17350_PLU_20130517",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Julien-de-l'Escap",
+ "provision": "acts/reglement/2013/17350_PLU_20130517#chap:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17350/9870cc3cd3dd8278ffda45e373786159/17350_reglement_20130517.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6hb3a0",
+ "proof_ids": []
+}

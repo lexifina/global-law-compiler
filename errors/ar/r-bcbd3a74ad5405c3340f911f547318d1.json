@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bcbd3a74ad5405c3340f911f547318d1",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3485-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3485/2006 - DESESTIMASE RECURSO DE RECONSIDERACION INTERPUESTO POR LA DISTRIBUIDORA DE GAS DEL CENTRO S.A. CONTRA LA RESOLUCION N° 3346/05 ELEVENSE LAS ACTUACIONES A LA SECRETARIA DE ENERGIA A LOS FINES DE LA TRAMITACION DEL RECURSO DE ALZADA INCOADO EN SUBSIDIO.",
+ "provision": "acts/resolucion/2006/3485-2006-t0-r9#art:4.2.4",
+ "quoted_words": "para\npara",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3485&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c8fg7c",
+ "proof_ids": []
+}

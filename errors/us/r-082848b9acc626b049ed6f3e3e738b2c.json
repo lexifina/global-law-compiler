@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:082848b9acc626b049ed6f3e3e738b2c",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/2026/zoning",
+ "act_title": "Town of Bedford, Massachusetts Zoning Bylaw",
+ "provision": "acts/bylaw/2026/zoning#sec:8.2",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://www.bedfordma.gov/DocumentCenter/View/510/Zoning-Bylaws-PDF",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025rjz864",
+ "proof_ids": []
+}

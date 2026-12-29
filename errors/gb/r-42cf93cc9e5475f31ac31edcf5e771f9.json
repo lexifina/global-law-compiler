@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:42cf93cc9e5475f31ac31edcf5e771f9",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/2024/gb-pdgov-conservation-area-document-6300721",
+ "act_title": "Conservation area area appraisal: Pinner / Pinner High Street",
+ "provision": "acts/conservation_area_document/2024/gb-pdgov-conservation-area-document-6300721#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.harrow.gov.uk/downloads/file/24058/pinner-high-street-caa-ms.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:029vjx48d",
+ "proof_ids": []
+}

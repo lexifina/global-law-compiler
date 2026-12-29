@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aab6f77a336f75f39adb3fe5916888ff",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/amin/1952/1952-08-22-n1",
+ "act_title": "Arrêté ministériel du 22 août 1952, concernant la distribution des primes pour l'amélioration de la race chevaline en 1952.",
+ "provision": "acts/amin/1952/1952-08-22-n1#art:6~2",
+ "quoted_words": "du\ndu",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/amin/1952/08/22/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hpn105b",
+ "proof_ids": []
+}

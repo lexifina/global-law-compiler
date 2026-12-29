@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2164d9c0f9bb1e82aa3fc5c22db4d2e2",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1979/rss-1978-c-a-35-6caa153a",
+ "act_title": "The Automobile Accident Insurance Act",
+ "provision": "acts/statute/1979/rss-1978-c-a-35-6caa153a#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahscz36",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:09024667a1fbff48cb0bacb3a76932c5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/35164_PLU_20230131",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Marcillé-Raoul",
+ "provision": "acts/reglement/2023/35164_PLU_20230131#doc:3/chap:v",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_35164/de707b5cf4a84ac34ab3efb7fb6c04b5/35164_reglement_20230131.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vefn14",
+ "proof_ids": []
+}

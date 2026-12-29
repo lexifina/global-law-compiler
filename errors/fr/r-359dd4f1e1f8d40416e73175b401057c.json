@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:359dd4f1e1f8d40416e73175b401057c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/61168_PLU_20241015",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Ferté Macé",
+ "provision": "acts/reglement/2024/61168_PLU_20241015#doc:2/title:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_61168/5c68646fa901267957d288015fe62529/61168_reglement_20241015.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a689x8f",
+ "proof_ids": []
+}

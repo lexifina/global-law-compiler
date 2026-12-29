@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:208df92eca64c3459618849d2356bc69",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/3.622",
+ "act_title": "DECRETO N.º 3.622/2020",
+ "provision": "acts/decreto/2020/3.622#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/52f54121-ab75-41a8-a2a6-713613523e52/resource/3159eee5-e6fd-4895-8ba9-a4b93def62e9/download/cigadados_publicacoes_2020_02_27.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006m7bsc5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:55ec30c8512b714f81806b54d50d0ff8",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2011/acuerdo-de-concejo-002-2011-cm-mpu",
+ "act_title": "Acuerdo de Concejo N.° 002-2011-CM-MPU",
+ "provision": "acts/acuerdo-de-concejo/2011/acuerdo-de-concejo-002-2011-cm-mpu#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/1191954/Acuerdo_de_Consejo_N__002-2011-CM-MPU.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a87fn42",
+ "proof_ids": []
+}

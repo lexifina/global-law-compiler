@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c472083080f7f261f18a65739b7dfdb4",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-5665",
+ "act_title": "Decreto 5665/2026",
+ "provision": "acts/decretos/2026/decreto-2026-5665#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/118043",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001zv4661",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0a34bb24954b5952b89bc47f97313f08",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-securite-interieure",
+ "act_title": "Code de la sécurité intérieure",
+ "provision": "codes/code-de-la-securite-interieure#art:r321-10",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mrkfzab",
+ "proof_ids": []
+}

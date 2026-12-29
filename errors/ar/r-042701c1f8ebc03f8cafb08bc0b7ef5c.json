@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:042701c1f8ebc03f8cafb08bc0b7ef5c",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2010/1259-2010-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1259/2010 - RESUELVE: APROBAR LA CONVOCATORIA A CONTRATACION DIRECTA Nº 09/2010 INICIADA PARA LA ADQUISICION DE ELEMENTOS DE SEGURIDAD PARA EL PERSONAL DEL ENARGAS SEGUN DETALLE OBRANTE EN EL PLIEGO DE BASES Y CONDICIONES PARTICULARES QUE REGIRA EN ESTA CONTRATACION. SE PUBLICA EN B.O. S/ANEXO",
+ "provision": "acts/resolucion/2010/1259-2010-t0-r9#art:4",
+ "quoted_words": "del\ndel",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1259&Ano=2010&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cg7a27",
+ "proof_ids": []
+}

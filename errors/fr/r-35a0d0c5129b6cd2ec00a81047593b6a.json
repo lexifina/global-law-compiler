@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:35a0d0c5129b6cd2ec00a81047593b6a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/38261_PLU_20230221",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Morestel",
+ "provision": "acts/reglement/2023/38261_PLU_20230221#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38261/49bca925c90b7a44d3146c151357a0d3/38261_reglement_20230221.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vg8f6f",
+ "proof_ids": []
+}

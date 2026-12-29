@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bd27296ad3fbbcf60710c3f6b3df5dfd",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/2455",
+ "act_title": "DECRETO Nº 2455/2022, DE 25 DE AGOSTO DE 2022. CONCEDE AUTORIZAÇÃO PARA O DESDOBRAMENTO",
+ "provision": "acts/decreto/2022/2455#art:3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e12a162b-f706-44af-95f0-0ac193defb8f/resource/25ee184b-8034-47f5-8166-7dd0293bc095/download/cigadados_publicacoes_2022_08_25.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006zghja1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0e20fb5a9c345ccae6ecff045a10ad25",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/4.234",
+ "act_title": "DECRETO Nº 4.234, DE 27 DE MAIO DE 2015.",
+ "provision": "acts/decreto/2015/4.234#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/812e9267-71b8-43a8-ac94-b942d2b1aa21/resource/af984446-1b89-450b-8cda-ffc11f31bc34/download/cigadados_publicacoes_2015_06_01.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008js92d2",
+ "proof_ids": []
+}

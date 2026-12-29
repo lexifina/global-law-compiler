@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:40cbb1dfa64e1a35366be95b1da15731",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/05079_PLU_20241127",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Le Monêtier-les-Bains",
+ "provision": "acts/reglement/2024/05079_PLU_20241127#doc:2/chap:3~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_05079/134a02a8d9c23998812186fb864a3edf/05079_reglement_20241127.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vcy902",
+ "proof_ids": []
+}

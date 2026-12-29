@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:64b0c332910dc9107419c654869b40e5",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/105",
+ "act_title": "DECRETO 105-2023 - REURB. RUA MARIA ANGÉLICA",
+ "provision": "acts/decreto/2023/105#art:3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e0e52007-53cb-48fe-bb41-8a69d6a47b84/resource/7e41e6aa-4e10-4edb-84a7-4c41f1b4f80b/download/cigadados_publicacoes_2023_06_21_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007bpe804",
+ "proof_ids": []
+}

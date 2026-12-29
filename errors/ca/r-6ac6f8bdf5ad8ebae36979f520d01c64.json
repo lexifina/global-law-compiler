@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6ac6f8bdf5ad8ebae36979f520d01c64",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2016/law-2016-cqlr-c-c-26-r-292-a50cf942",
+ "act_title": "Order in Council respecting the integration of marital and family therapists into the Ordre professionnel des travailleurs sociaux du Québec",
+ "provision": "acts/regulation/2016/law-2016-cqlr-c-c-26-r-292-a50cf942#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahhtfd4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9251c14db84181c2202d0ac0ec99070d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/241200641_PLUi_20260623",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC Conques-Marcillac",
+ "provision": "acts/reglement/2026/241200641_PLUi_20260623#ann:6.10.2",
+ "quoted_words": "du du",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_241200641/a5bdd60ea08f9d39899bc7e2b0947407/241200641_reglement_20260623.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jw22y73",
+ "proof_ids": []
+}

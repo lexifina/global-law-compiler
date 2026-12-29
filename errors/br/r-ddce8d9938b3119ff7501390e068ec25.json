@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ddce8d9938b3119ff7501390e068ec25",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.755",
+ "act_title": "DECRETO Nº 3.755, “APROVA A UNIFICAÇÃO DO IMÓVEL URBANO DE PROPRIEDADE DE EDISON MIGUEL ZADOROSNY E SUELI TEREZINHA HOSTERT ZADOROSNY CONFORME CONSTA",
+ "provision": "acts/decreto/2026/3.755#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/7d82ba47-4318-4ee8-8e55-1d8d294f87f8/resource/d878a032-8043-460e-bc66-4325342846a1/download/cigadados_publicacoes_2026_11_17_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086v8xce",
+ "proof_ids": []
+}

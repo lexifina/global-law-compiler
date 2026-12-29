@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:60671c6c52d4b645b4bbf1fdd5501cf8",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2011/1981-2011-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1981/2011 - SE RESUELVE: APROBAR LA CONVOCATORIA A CONCURSO PRIVADO N° 16/2011 CUYO OBJETO ES LA CONTRATACION DE UN SERVICIO DE MEDICINA LABORAL Y CONTROL DE AUSENTISMO SEGUN LA DESCRIPCION CONTENIDA EN EL ANEXO I TERMINOS DE REFERENCIA - ESPECIFICACIONES TECNICAS QUE INTEGRAN EL PLIEGO DE BASES Y CONDICIONES P",
+ "provision": "acts/resolucion/2011/1981-2011-t0-r9#ann:i",
+ "quoted_words": "de\nDe",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1981&Ano=2011&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002ckqz02",
+ "proof_ids": []
+}

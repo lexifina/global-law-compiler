@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:39138390fe939e080d9c9d67c2cf4337",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2017/7.405",
+ "act_title": "DECRETO Nº 7.405, DE 21 DE MARÇO DE 2017",
+ "provision": "acts/decreto/2017/7.405#art:4",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/fdede24f-a2ad-4d03-808f-79053632920f/resource/505c1b0b-a028-451f-b235-9a8edc76f992/download/cigadados_publicacoes_2017_05_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007aaxxf1",
+ "proof_ids": []
+}

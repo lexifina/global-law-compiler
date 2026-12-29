@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6d4decd17cb4f330de7b6c32ff36e454",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/2010/481-2010",
+ "act_title": "To amend the General Zoning By-law No. 438-86 of the former City of Toronto with respect to lands municipally known as 426 University Avenue.",
+ "provision": "acts/bylaw/2010/481-2010#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.toronto.ca/legdocs/bylaws/2010/law0481.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00aj9qq25",
+ "proof_ids": []
+}

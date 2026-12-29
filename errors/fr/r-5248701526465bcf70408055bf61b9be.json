@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5248701526465bcf70408055bf61b9be",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/62502_PLU_20230928",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lestrem",
+ "provision": "acts/reglement/2023/62502_PLU_20230928#text",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_62502/ef24603a17d203dd29ae57c09470b344/62502_reglement_20230928.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyz6qb6",
+ "proof_ids": []
+}

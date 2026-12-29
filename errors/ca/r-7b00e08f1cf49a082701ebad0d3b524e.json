@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7b00e08f1cf49a082701ebad0d3b524e",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1990/law-1990-rrs-c-w-13-1-reg-45-a4c32d4b",
+ "act_title": "The Wildlife Management Zones and Special Areas Boundaries Regulations, 1990",
+ "provision": "acts/regulation/1990/law-1990-rrs-c-w-13-1-reg-45-a4c32d4b#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahs3ed1",
+ "proof_ids": []
+}

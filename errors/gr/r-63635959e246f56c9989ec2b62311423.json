@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:63635959e246f56c9989ec2b62311423",
+ "country": "gr",
+ "kind": "Punctuation",
+ "act": "codes/civil-procedure-code",
+ "act_title": "Κώδικας Πολιτικής Δικονομίας και Εισαγωγικός του Νόμος",
+ "provision": "codes/civil-procedure-code#art:62",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://api.et.gr/apiLAW/2/1985/503/pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "el",
+ "provision_key": "p:00r5m0ra4",
+ "proof_ids": []
+}

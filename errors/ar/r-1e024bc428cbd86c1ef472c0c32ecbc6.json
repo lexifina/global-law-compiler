@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1e024bc428cbd86c1ef472c0c32ecbc6",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2022/8481",
+ "act_title": "SAN FERNANDO DEL VALLE DE CATAMARCA,27 de Diciembre de 2022.",
+ "provision": "acts/ordenanza/2022/8481#art:157",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8481.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0292nkdfc",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5fdade11ed6fd34f81de4cdd54f50c9b",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/2012/gb-pdgov-conservation-area-document-6315833",
+ "act_title": "Conservation area management plan: All Saints, Marple - Management Plan",
+ "provision": "acts/conservation_area_document/2012/gb-pdgov-conservation-area-document-6315833#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://live-iag-static-assets.s3-eu-west-1.amazonaws.com/pdf/Stockport+Historic+Environment+Database/All+Saints%2C+Marple/All+Saints+Conservation+Area+Management+Plan.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:05gxcb978",
+ "proof_ids": []
+}

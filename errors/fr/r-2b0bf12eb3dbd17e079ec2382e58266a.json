@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2b0bf12eb3dbd17e079ec2382e58266a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "codes/code-de-la-securite-interieure",
+ "act_title": "Code de la sécurité intérieure",
+ "provision": "codes/code-de-la-securite-interieure#art:r114-3",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "fr",
+ "provision_key": "p:00mrjrh73",
+ "proof_ids": []
+}

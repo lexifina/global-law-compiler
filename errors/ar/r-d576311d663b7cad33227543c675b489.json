@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d576311d663b7cad33227543c675b489",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/boletines/2023/boletin-2023-950",
+ "act_title": "Boletin Oficial 950",
+ "provision": "acts/boletines/2023/boletin-2023-950#doc:37/art:1",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=13329",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g1x5a4a",
+ "proof_ids": []
+}

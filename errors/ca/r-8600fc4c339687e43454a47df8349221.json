@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8600fc4c339687e43454a47df8349221",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2009/ymo-2009-7-1d8424e6",
+ "act_title": "Rule Respecting the Implementation of CSA Instruments and Policies (Local Rule 11-802)",
+ "provision": "acts/regulation/2009/ymo-2009-7-1d8424e6#rule:11-801",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akq6656",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:794c54f039be04ef4ee742804f6c64a8",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1998/ss-1996-c-p-9-1-5d2c2ab8",
+ "act_title": "The Pharmacy and Pharmacy Disciplines Act",
+ "provision": "acts/statute/1998/ss-1996-c-p-9-1-5d2c2ab8#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahs7385",
+ "proof_ids": []
+}

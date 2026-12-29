@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9a0ee52aa6b2ba417c85e20972e09b6f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2685-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2685/2002 - DESESTIMASE EL RECURSO DE RECONSIDERACION INTERPUESTO POR CAMUZZI GAS PAMPEANA S.A. CONTRA LA RESOL. ENARGAS N§ 1344 RATIFICANDOSE ELLA EN TODOS SUS TERMINOS.",
+ "provision": "acts/resolucion/2002/2685-2002-t0-r9#chap:v",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2685&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:029kr2z8f",
+ "proof_ids": []
+}

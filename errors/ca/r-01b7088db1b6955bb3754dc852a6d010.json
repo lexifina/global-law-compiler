@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:01b7088db1b6955bb3754dc852a6d010",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1986/yoic-1986-142-8c54b9c9",
+ "act_title": "Public Lottery Regulations",
+ "provision": "acts/regulation/1986/yoic-1986-142-8c54b9c9#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akqka9f",
+ "proof_ids": []
+}

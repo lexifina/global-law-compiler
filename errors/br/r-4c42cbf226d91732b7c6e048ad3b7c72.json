@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4c42cbf226d91732b7c6e048ad3b7c72",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/045",
+ "act_title": "DECRETO Nº 045/2022 DE 19 DE ABRIL DE 2022",
+ "provision": "acts/decreto/2022/045#art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f6f6e35c-dc51-4b59-94d6-b19812ac790c/resource/58928e7e-6ea5-4c95-8eec-2d0ce3c1d752/download/cigadados_publicacoes_2022_04_20.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00612r5a2",
+ "proof_ids": []
+}

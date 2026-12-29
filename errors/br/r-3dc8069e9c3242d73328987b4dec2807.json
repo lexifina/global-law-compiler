@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3dc8069e9c3242d73328987b4dec2807",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2017/032",
+ "act_title": "DECRETO N.º 032/2017 - RETIFICA DECRETO Nº 062/2016",
+ "provision": "acts/decreto/2017/032#art:3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/59307f31-0a79-4fd1-abc6-4efb9a1417c9/resource/1bda0339-511e-48da-882e-db7a18172967/download/cigadados_publicacoes_2017_04_20.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009mmm7a9",
+ "proof_ids": []
+}

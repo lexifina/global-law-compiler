@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc30b59e1ab57c50957c44e5ce5a0679",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "estados/acre/leis/2026/lei-4858-de-2026",
+ "act_title": "Lei nº 4.858, de 9 de novembro de 2026, do Estado do Acre",
+ "provision": "estados/acre/leis/2026/lei-4858-de-2026#art:23",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/9888",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:00764vm04",
+ "proof_ids": []
+}

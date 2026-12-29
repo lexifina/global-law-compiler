@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f6eca22fd2dc5c9e62031bf0e9a198b0",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/2025/zoning",
+ "act_title": "Town of Swampscott Zoning By-Law",
+ "provision": "acts/bylaw/2025/zoning#sec:4.3.5.15",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://swampscottma.gov/DocumentCenter/View/344/Swampscott-Zoning-by-Laws-Version-5-21-25?bidId=",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:025rqq99d",
+ "proof_ids": []
+}

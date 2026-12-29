@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8096a10c6a378ae9f56e4da4c70eefe4",
+ "country": "eu",
+ "kind": "Repeated word",
+ "act": "vehicle-type-approval-regulation",
+ "act_title": "Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (Text with EEA relevance.)",
+ "provision": "vehicle-type-approval-regulation#art:39",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0858",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "international",
+ "language": "en",
+ "provision_key": "p:00j4v2pcd",
+ "proof_ids": []
+}

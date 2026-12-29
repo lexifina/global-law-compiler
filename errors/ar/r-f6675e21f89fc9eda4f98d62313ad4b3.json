@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f6675e21f89fc9eda4f98d62313ad4b3",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3484-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3484/2006 - CONSTITUYESE SERVIDUMBRE DE PASO DE GASODUCTO A FAVOR DE GASODUCTO NOR ANDINO ARGENTINA S.A. PROPIEDAD DEL GASODUCTO NOR ANDINO QUE SERA LLEVADA A CABO POR T.G.DEL NORTE S.A. EN INMUEBLES UBICADOS EN EL DPTO. DE ORAN PROV. DE SALTA.",
+ "provision": "acts/resolucion/2006/3484-2006-t0-r9#art:2",
+ "quoted_words": "una\nuna",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3484&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c8f833",
+ "proof_ids": []
+}

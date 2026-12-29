@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1aea6766771a628d24f090219c9e99bb",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "peraturan-pemerintah/1998/081-lalu-lintas-dan-angkutan-kereta-api",
+ "act_title": "Peraturan Pemerintah Nomor 81 Tahun 1998 tentang Lalu Lintas dan Angkutan Kereta Api",
+ "provision": "peraturan-pemerintah/1998/081-lalu-lintas-dan-angkutan-kereta-api#art:35",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://jdih.setneg.go.id/detailperaturan?jenis=PP&nomor=81&tahun=1998",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "id",
+ "provision_key": "p:00vg7b73b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ad0da40b92c8887dc4fbb8789aef4c8f",
+ "country": "pe",
+ "kind": "Punctuation",
+ "act": "decretos-leyes/1949/11172-estatuto-electoral",
+ "act_title": "Decreto Ley N° 11172, Estatuto Electoral",
+ "provision": "decretos-leyes/1949/11172-estatuto-electoral#art:48",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/11172.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:01px5sfa3",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:36d68ef5193590e5d1ae8864f34e1627",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/10261_PLU_20260302",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Mussy-sur-Seine",
+ "provision": "acts/reglement/2026/10261_PLU_20260302#art:ii~17",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_10261/d49a5825d462f238b9d0cd6c559d5033/10261_reglement_20260302.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzw76de",
+ "proof_ids": []
+}

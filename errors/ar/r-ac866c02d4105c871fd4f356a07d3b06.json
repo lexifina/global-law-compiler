@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ac866c02d4105c871fd4f356a07d3b06",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2024/decreto-2024-737",
+ "act_title": "Decreto 737/2024 (Boletín Oficial 979)",
+ "provision": "acts/decretos/2024/decreto-2024-737#art:1",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_979.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05fzvzr4b",
+ "proof_ids": []
+}

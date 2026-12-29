@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:435caf9d0b847f8ee54e2c880f001aa5",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3434-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3434/2006 - DESESTIMA EL RECURSO DE RECONSIDERACION INTERPUESTO POR LA COOPERATIVA BATAN DE OBRAS Y SERVICIOS PUBLICOS LTDA CONTRA RESOL 3069/04",
+ "provision": "acts/resolucion/2006/3434-2006-t0-r9#doc:2/art:2",
+ "quoted_words": "un\nun",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3434&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c84nf5",
+ "proof_ids": []
+}

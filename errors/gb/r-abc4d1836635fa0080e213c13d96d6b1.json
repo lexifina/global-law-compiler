@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:abc4d1836635fa0080e213c13d96d6b1",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/ukla/Geo5/23-24/21",
+ "act_title": "Oxford Corporation Act 1933",
+ "provision": "acts/ukla/Geo5/23-24/21#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.legislation.gov.uk/ukla/Geo5/23-24/21",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00ppnb235",
+ "proof_ids": []
+}

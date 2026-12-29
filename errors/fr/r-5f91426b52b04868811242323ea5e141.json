@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5f91426b52b04868811242323ea5e141",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2006/58067_PLU_20060131",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chaulgnes",
+ "provision": "acts/reglement/2006/58067_PLU_20060131#doc:14/art:2~4",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_58067/35e6438d4ce6ad6d6be166300c437bb2/58067_Reglement_20060131.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwr4d64",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:36b792bb2a5a585a3047bbf7ef84307a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2018/040",
+ "act_title": "DECRETO N° 040, DE 22 DE MARÇO DE 2018.",
+ "provision": "acts/decreto/2018/040#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/83c2df6b-e878-4a3d-99ac-827227fcf007/resource/1209cbcb-d6d6-40d7-9796-dd27f1db0bfb/download/cigadados_publicacoes_2018_03_23.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006ycknf0",
+ "proof_ids": []
+}

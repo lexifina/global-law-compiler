@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f04765d5c5fd973b80926ae36c7cdb75",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei-complementar/2017/054",
+ "act_title": "LEI COMPLEMENTAR Nº 054/2017 DE 18 DE DEZEMBRO DE 2017 DISPÕE SOBRE A ALTERAÇÃO E CONSOLIDAÇÃO DO PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO DOS SERVIDORES PÚBLICOS MUNICIPAIS, E DÁ OUTRAS PROVIDÊNCIAS",
+ "provision": "acts/lei-complementar/2017/054#par:6~3",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/3446ee1a-7dda-424a-8b87-856e048b3205/resource/15dc824c-845a-47c3-afc3-8c83fc79c35a/download/cigadados_publicacoes_2017_12_19.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007setpf5",
+ "proof_ids": []
+}

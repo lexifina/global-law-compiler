@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:13d0bf06075a00823742b5a1feb16692",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2025/nwt-reg-031-2025-bb7b1a68",
+ "act_title": "Builders' Lien Regulations",
+ "provision": "acts/regulation/2025/nwt-reg-031-2025-bb7b1a68#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aenp6ee",
+ "proof_ids": []
+}

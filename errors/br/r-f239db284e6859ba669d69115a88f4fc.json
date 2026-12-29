@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f239db284e6859ba669d69115a88f4fc",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/2.015",
+ "act_title": "DECRETO 2.015/2021",
+ "provision": "acts/decreto/2021/2.015#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6d439f5d-bf33-43b3-8e6b-e4ffff92ea0d/resource/4ffb3559-f0d6-4e6e-8c1a-06775efae986/download/cigadados_publicacoes_2021_05_20.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007w136d1",
+ "proof_ids": []
+}

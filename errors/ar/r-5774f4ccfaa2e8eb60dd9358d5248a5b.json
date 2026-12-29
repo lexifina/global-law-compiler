@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5774f4ccfaa2e8eb60dd9358d5248a5b",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2709-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2709/2002 - DESESTIMASE EL RECURSO DE RECONSIDERACION INTERPUESTO POR METROGAS S.A. CONTRA LA RESOL. ENARGAS N§ 2624.",
+ "provision": "acts/resolucion/2002/2709-2002-t0-r9#ann:xxvii",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2709&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c3ar2d",
+ "proof_ids": []
+}

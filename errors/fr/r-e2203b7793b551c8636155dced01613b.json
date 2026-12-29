@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e2203b7793b551c8636155dced01613b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/37263_PLU_20250403",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Truyes",
+ "provision": "acts/reglement/2025/37263_PLU_20250403#art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37263/bbe4698b2c05a024346aa1e320dcfb3b/37263_reglement_20210213.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3hzx94",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:617f2783da6f4e804bd09aca27fe572b",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/046",
+ "act_title": "DECRETO Nº 046 DE 05 DE OUTUBRO DE 2023",
+ "provision": "acts/decreto/2023/046#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/62ed31a6-54e1-4170-9be3-3e3af25ee6f0/resource/525e1aca-651a-4874-b7f0-cc35c9f3fdaa/download/cigadados_publicacoes_2023_10_17_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007t48me8",
+ "proof_ids": []
+}

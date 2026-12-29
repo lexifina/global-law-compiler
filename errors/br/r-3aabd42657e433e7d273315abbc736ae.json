@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3aabd42657e433e7d273315abbc736ae",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/76",
+ "act_title": "DECRETO 76/2015",
+ "provision": "acts/decreto/2015/76#pre",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/423c5fba-0b5a-4782-bbf1-930530068cfa/resource/67b7d681-aee2-48d7-9aed-e29a05b85318/download/cigadados_publicacoes_2015_08_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006rrppcd",
+ "proof_ids": []
+}

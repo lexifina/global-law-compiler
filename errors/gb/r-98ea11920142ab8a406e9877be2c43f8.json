@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:98ea11920142ab8a406e9877be2c43f8",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/1979/gb-pdgov-conservation-area-document-6300496",
+ "act_title": "Conservation area area appraisal: City Docks",
+ "provision": "acts/conservation_area_document/1979/gb-pdgov-conservation-area-document-6300496#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://www.bristol.gov.uk/files/documents/2926-city-docks-conservation-area-appraisal",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:029eba23d",
+ "proof_ids": []
+}

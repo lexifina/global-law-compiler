@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:daadc7625a9b46f12c84e91913a4e4dc",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1998/719-1998-t0-r9",
+ "act_title": "Resolución ENARGAS N° 719/1998 - CONSTITUIR SERVIDUMBRE DE PASO DE GASODUCTO A FAVOR DE CAMUZZI GAS DEL SUR - GASODUCTO LAPRIDA -.",
+ "provision": "acts/resolucion/1998/719-1998-t0-r9#art:l",
+ "quoted_words": "del\ndel",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=719&Ano=1998&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bv1f4f",
+ "proof_ids": []
+}

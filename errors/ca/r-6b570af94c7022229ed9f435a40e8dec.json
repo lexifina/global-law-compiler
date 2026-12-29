@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6b570af94c7022229ed9f435a40e8dec",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2025/rspei-1988-c-p-11-1-3ea5f2f5",
+ "act_title": "Police Act",
+ "provision": "acts/statute/2025/rspei-1988-c-p-11-1-3ea5f2f5#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahedd41",
+ "proof_ids": []
+}

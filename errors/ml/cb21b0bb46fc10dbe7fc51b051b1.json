@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "cb21b0bb46fc10dbe7fc51b051b1",
+ "country": "ml",
+ "kind": "Numbers and dates",
+ "act": "ml/decrets/2003/2003-145-determinant-le-cadre-organique-des-subdivisions",
+ "act_title": "Décret n°03-145/P-RM du 7 avril 2003 déterminant le cadre organique des Subdivisions de l’urbanisme et de l’habitat",
+ "provision": "decrets/2003/2003-145-determinant-le-cadre-organique-des-subdivisions#art:1",
+ "quoted_words": "Le cadre organique (structures et effectifs) des subdivisions de l’Urbanisme et de l’Habitat est défini et arrêté comme suit :\nCADRE ORGANIQUE DES SUBDIVISIONS DE L’URBANISME ET DE L’HABITAT :\nEFFECTIF/ANNEES STRUCTURES / EMPLOIS CADRE / CORPS CATÉG.\nI II III IV V Chef de Subdivision Ingénieur des Constructions A/B2/B1 1 1 1 1 1 Civiles/Technicien des Constructions Civiles\nSecrétaire Dactylo Adjoint de Secrétariat C 1 1 1 1 1 Chauffeur Contractuel 1 1 1 1 1 Gardien Contractuel 1 1 1 1 1\nChargé des Opérations Technicien des Constructions B2/B1/C 1 1 1 1 1 d’Urbanisme Civiles/Agent Technique des Constructions Civiles\nChargé de l’Habitat Technicien des Constructions B2/B1/C 1 1 1 2 3 Civiles/Agent Technique des Constructions Civiles\nDessinateur Technicien des Constructions B2/B1/C 1 1 1 2 2 Civiles/Agent Technique des Constructions Civiles\nTOTAL 7 7 7 10 12",
+ "reason": "The schedule's rows sum to 7/7/7/9/10. Five single-post rows (Chef de Subdivision, Secrétaire, Chauffeur, Gardien, Chargé des Opérations) give 5 each year, plus Habitat « 1 1 1 2 3 » and Dessinateur « 1 1 1 2 2 ». Yet the table states « TOTAL 7 7 7 10 12 ». Since art. 1 « défini et arrêté » the effectifs through this single table, no reading reconciles years IV and V. The only caveat is that the copy we read is an extraction across a page break, but no row appears to be missing.",
+ "official_url": "https://sgg-mali.ml/JO/2003/mali-jo-2003-12.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01k5cwc22",
+ "proof_ids": []
+}

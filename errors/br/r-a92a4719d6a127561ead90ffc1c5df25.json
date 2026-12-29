@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a92a4719d6a127561ead90ffc1c5df25",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/3598",
+ "act_title": "DECRETO Nº3598 “APROVA A RETIFICAÇÃO DE IMÓVEL URBANO DE PROPRIEDADE DE PEDRO QUIRINO DE MARCOS",
+ "provision": "acts/decreto/2025/3598#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/ddf63df1-d894-453e-a635-40bf82311463/resource/855ca2e1-7073-479c-b929-35a74013b890/download/cigadados_publicacoes_2025_11_28_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086vmwbb",
+ "proof_ids": []
+}

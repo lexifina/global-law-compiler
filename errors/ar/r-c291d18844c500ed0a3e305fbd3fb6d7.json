@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c291d18844c500ed0a3e305fbd3fb6d7",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1998/726-1998-t0-r9",
+ "act_title": "Resolución ENARGAS N° 726/1998 - CONSTITUIR SERVIDUMBRE DE PASO DE GASODUCTO A FAVOR DE CAMUZZI GAS DEL SUR - GASODUCTO ASTRA III -",
+ "provision": "acts/resolucion/1998/726-1998-t0-r9#pre",
+ "quoted_words": "del\ndel",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=726&Ano=1998&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bv2487",
+ "proof_ids": []
+}

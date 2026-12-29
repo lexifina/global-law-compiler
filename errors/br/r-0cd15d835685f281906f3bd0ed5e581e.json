@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0cd15d835685f281906f3bd0ed5e581e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto-lei/1969/129",
+ "act_title": "DECRETO-LEI Nº 129, DE 28 DE OUTUBRO DE 1969.",
+ "provision": "acts/decreto-lei/1969/129#art:65",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://legis.alepe.pe.gov.br/texto.aspx?id=27796&tipo=TEXTOATUALIZADO",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:008am2238",
+ "proof_ids": []
+}

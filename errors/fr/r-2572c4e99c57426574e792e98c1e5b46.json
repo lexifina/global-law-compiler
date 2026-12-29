@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2572c4e99c57426574e792e98c1e5b46",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/34189_PLU_20240801",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Olonzac",
+ "provision": "acts/reglement/2024/34189_PLU_20240801#ann:1~2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34189/d3d74bfbe110b9a04d7cf415d1a24f58/34189_reglement_20240801.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k029311",
+ "proof_ids": []
+}

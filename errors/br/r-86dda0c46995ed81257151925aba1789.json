@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:86dda0c46995ed81257151925aba1789",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/5463",
+ "act_title": "DECRETO Nº 5.463, DE 21 DE DEZEMBRO DE 2022",
+ "provision": "acts/decreto/2022/5463#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2022/dc_20221221_000005463.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007b6g58b",
+ "proof_ids": []
+}

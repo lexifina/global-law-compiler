@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b096a001fc52f7dfcdc65079baf58536",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2022/decreto-2022-78",
+ "act_title": "Decreto 78/2022 (Boletín Oficial 875)",
+ "provision": "acts/decretos/2022/decreto-2022-78#pre",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_875.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g0gh1fd",
+ "proof_ids": []
+}

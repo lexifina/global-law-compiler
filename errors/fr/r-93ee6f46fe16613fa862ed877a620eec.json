@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:93ee6f46fe16613fa862ed877a620eec",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/38027_PLU_20181206",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Barraux",
+ "provision": "acts/reglement/2018/38027_PLU_20181206#doc:2/chap:10",
+ "quoted_words": "et et",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38027/051e2a5ed312ddf436ad0ee2e379f5ae/38027_reglement_20181206.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029tvt73f",
+ "proof_ids": []
+}

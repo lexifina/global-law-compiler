@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4e23766edd6f72bd256392ff57b9bcdd",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-6293",
+ "act_title": "Decreto 6293/2026",
+ "provision": "acts/decretos/2026/decreto-2026-6293#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/118727",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001zydn36",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ee7d9b000b414aeab182c471cbc1dec1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/68287_PLU_20251209",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Rouffach",
+ "provision": "acts/reglement/2025/68287_PLU_20251209#sec:i~5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68287/54edb2bc0862618b6872e3f7de6f0930/68287_reglement_20251209.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1f5k6b",
+ "proof_ids": []
+}

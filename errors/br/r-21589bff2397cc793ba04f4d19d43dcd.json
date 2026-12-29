@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:21589bff2397cc793ba04f4d19d43dcd",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/013",
+ "act_title": "DECRETO Nº 013 DE FEVEREIRO DE 2025- 14.133",
+ "provision": "acts/decreto/2025/013#par:5~14",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/97fb6596-1f12-4a7b-ac86-78fe963ca562/resource/f92878c6-a7b5-4929-95d4-98cf87c42a7d/download/cigadados_publicacoes_2025_02_14_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008x6hz82",
+ "proof_ids": []
+}

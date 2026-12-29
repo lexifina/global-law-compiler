@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:775e39c33e1f0796a52a9416eaa64460",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2005/3197-2005-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3197/2005 - APROBAR LOS CUADROS TARIFARIOS CORRESP. A LOS SERVICIOS DE DISTRIB. DE GAS POR REDES DE GLP DE COOP. F.E.L. PARA LA LOC. DE LABOULAYE PROV. CORDOBA QUE COMO ANEXO I SE ACOMPAÑA. CON VIGENCIA 1/10/2004 EL PTE. CUADRO REEMPLAZA AL DICTADO MEDIANTE RESOL. 3090/04.",
+ "provision": "acts/resolucion/2005/3197-2005-t0-r9#art:44",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3197&Ano=2005&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c6gqac",
+ "proof_ids": []
+}

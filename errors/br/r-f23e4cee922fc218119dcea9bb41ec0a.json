@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f23e4cee922fc218119dcea9bb41ec0a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/2775",
+ "act_title": "DECRETO 2775",
+ "provision": "acts/decreto/2019/2775#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/4a88229a-1206-4992-b556-466d7ca8fa95/resource/43a935eb-ae60-476c-8e0b-ca61c123b74d/download/cigadados_publicacoes_2019_06_13.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007vcf7e0",
+ "proof_ids": []
+}

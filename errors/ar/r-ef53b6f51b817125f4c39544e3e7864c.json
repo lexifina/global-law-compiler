@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ef53b6f51b817125f4c39544e3e7864c",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/boletines/2016/boletin-2016-778",
+ "act_title": "Boletin Oficial 778",
+ "provision": "acts/boletines/2016/boletin-2016-778#ann:iv",
+ "quoted_words": "DE DE",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=11988",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g14srdd",
+ "proof_ids": []
+}

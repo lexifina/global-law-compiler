@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3ee5ce9baa50e07a41c5253a210ad525",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/2009/134-2009-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 134/2009 - \\\"TGN SA PLANTEA CONTROVERSIA-ART.66 DE LEY 24076- C/TOTAL AUSTRAL SA POR DESBALANCE ACUMULADO DURANTE EL DIA 26 DE JULIO DE 2004\\\" SE RESUELVE QUE SI BIEN EL PROCEDIMIENTO SEGUIDO POR LA TRANSPORTISTA HA SIDO CORRECTO Y AJUSTADO A LAS DISPOSICIONES DE LA RESOL.ENRG 716/98 EN ESTE CASO PARTICULAR NO C",
+ "provision": "acts/resolucion-mj/2009/134-2009-t1-r9#text",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=134&Ano=2009&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002ccma72",
+ "proof_ids": []
+}

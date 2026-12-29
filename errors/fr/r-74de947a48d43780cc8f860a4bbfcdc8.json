@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:74de947a48d43780cc8f860a4bbfcdc8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/13063_PLU_20261015",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Miramas",
+ "provision": "acts/reglement/2026/13063_PLU_20261015#chap:i",
+ "quoted_words": "une une",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_13063/adde538aa74af70825bfd35a2e6e3099/13063_reglement_20261015.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vf0x00",
+ "proof_ids": []
+}

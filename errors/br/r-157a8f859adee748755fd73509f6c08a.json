@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:157a8f859adee748755fd73509f6c08a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/91",
+ "act_title": "DECRETO Nº 91/2021 DE 14 DE JULHO DE 2021",
+ "provision": "acts/decreto/2021/91#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6a362260-0d17-439e-8d92-7c84b969d4d9/resource/9ca17889-1a20-4390-bee7-bf97a4a1816e/download/cigadados_publicacoes_2021_07_15.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080d53c3",
+ "proof_ids": []
+}

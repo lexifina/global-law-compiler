@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24a477645d5b03253eff500fb2b76c2f",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/pvh",
+ "act_title": "Private Housing Finance (PVH)",
+ "provision": "code/pvh#sec:29",
+ "quoted_words": "been been",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026bx9011",
+ "proof_ids": []
+}

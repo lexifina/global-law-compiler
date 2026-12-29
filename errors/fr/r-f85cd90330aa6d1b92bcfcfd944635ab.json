@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f85cd90330aa6d1b92bcfcfd944635ab",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2009/38556_PLU_20230925",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Ville-sous-Anjou",
+ "provision": "acts/reglement/2009/38556_PLU_20230925#ann:d",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_38556/eec010ee33e8882f5df86b8e92f8ec18/38556_reglement_20230925.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3wv472",
+ "proof_ids": []
+}

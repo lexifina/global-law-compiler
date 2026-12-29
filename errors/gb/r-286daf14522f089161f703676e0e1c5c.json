@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:286daf14522f089161f703676e0e1c5c",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/1973/gb-pdgov-conservation-area-document-6303353",
+ "act_title": "Conservation area management plan: Codsall & Oaken Conservation Area Management Plan",
+ "provision": "acts/conservation_area_document/1973/gb-pdgov-conservation-area-document-6303353#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.sstaffs.gov.uk/sites/default/files/2024-10/codsall_and_oaken_map_and_management_plan.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:05gxbjc85",
+ "proof_ids": []
+}

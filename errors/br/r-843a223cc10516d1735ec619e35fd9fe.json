@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:843a223cc10516d1735ec619e35fd9fe",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/607",
+ "act_title": "DECRETO 607",
+ "provision": "acts/decreto/2020/607#pre",
+ "quoted_words": "da da",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/50ca28d7-8478-4b3d-9b3a-d0ae7808ffaf/resource/3ce38973-a451-4e2a-b3e4-2d819bd04c38/download/cigadados_publicacoes_2020_07_15.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007fnp5c8",
+ "proof_ids": []
+}

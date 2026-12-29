@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4666c5bd834c1827d70bd9743937d1bb",
+ "country": "br",
+ "kind": "Punctuation",
+ "act": "acts/decreto/1988/decreto-95867-1988-03-23",
+ "act_title": "Decreto nº 95.867, de 23 de Março de 1988",
+ "provision": "acts/decreto/1988/decreto-95867-1988-03-23#text",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://bd-rest.camara.leg.br/server/api/core/bitstreams/85d49ab4-b10b-4a76-be27-14df8c1d3777/content",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009p6cj60",
+ "proof_ids": []
+}

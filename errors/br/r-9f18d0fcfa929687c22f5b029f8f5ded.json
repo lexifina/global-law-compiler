@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9f18d0fcfa929687c22f5b029f8f5ded",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/112",
+ "act_title": "DECRETO Nº 112/2024, DE 06 DE AGOSTO DE 2024",
+ "provision": "acts/decreto/2024/112#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/57ba8f13-990d-4cdb-b9d9-36384619b06f/resource/d0284a9b-668a-452e-a1ae-49f32c93ebed/download/cigadados_publicacoes_2024_08_07_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080fq665",
+ "proof_ids": []
+}

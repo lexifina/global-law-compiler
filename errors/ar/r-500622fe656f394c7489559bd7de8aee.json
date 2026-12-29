@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:500622fe656f394c7489559bd7de8aee",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2769-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2769/2002 - DESIGNAR PARA EJERCER LA REPRESENTACION JUDICIAL DEL ENARGAS Y DE SUS EMPLEADOS Y AUTORIDADES ANTE LOS TRIBUNALES JUDICIALES DE LA REPUBLICA ARGENTINA CON ESPECIALIDAD POR ANTE EL FUERO PENAL NACIONAL PROVINCIAL FEDERAL Y DE LA CIUDAD DE BUENOS AIRES AL DR. IGNACIO MARTIN CLOPPET.",
+ "provision": "acts/resolucion/2002/2769-2002-t0-r9#doc:2/art:3",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2769&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c3jjb0",
+ "proof_ids": []
+}

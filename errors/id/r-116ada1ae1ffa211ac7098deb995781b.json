@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:116ada1ae1ffa211ac7098deb995781b",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "acts/perda/2007/9",
+ "act_title": "PERATURAN DAERAH KABUPATEN PATI NOMOR 9 TAHUN 2007 TENTANG ALOKASI DANA DESA",
+ "provision": "acts/perda/2007/9#art:1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://api-jdih.patikab.go.id/uploads/docs/09_TH_2007_ALOKASI_DANA_DESA.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "id",
+ "provision_key": "p:00tsqkg81",
+ "proof_ids": []
+}

@@ -3,8 +3,8 @@ import DateFaults
 /-!
 # Printed dates that cannot be right
 
-Each theorem is about the date words of one act, given above it with the key of their error record (`key`), the country
-(`cc`) and the act. `NoSuchDate y m d n`: the month has `n` days and the printed day is not one of them.
+Each theorem is about the date words of one act. The comment above a theorem, where there is one, gives the key of the
+error record (`key`), the country (`cc`) and the act. `NoSuchDate y m d n`: the month has `n` days and the printed day is not one of them.
 `WrongWeekday y m d w r`: the date is real and falls on weekday `r`, not on the printed `w` (Monday = 0 … Sunday = 6).
 Both are in lib/DateFaults.lean, where the checkers are proved sound and complete against the Gregorian rules.
 Encoded: the printed numbers and weekday name. Not encoded: which part of the printed date is the slip.

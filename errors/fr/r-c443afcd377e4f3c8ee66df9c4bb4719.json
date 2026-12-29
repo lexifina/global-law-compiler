@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c443afcd377e4f3c8ee66df9c4bb4719",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2025/903c773a-4e44-4054-907c-0d2158e914e0",
+ "act_title": "Arrêté portant autorisation d’exercice de l’action du Solidaribus sur le domaine public",
+ "provision": "acts/arrete/2025/903c773a-4e44-4054-907c-0d2158e914e0#art:1",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "http://data.lareole.fr/OpenData/2_Urbanisme/2025/arrete_solidaribus_tampon_20250924090553559000.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyfwec5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f07b6028ef32a567ef89732f42d49b48",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/59170_PLU_20260916",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Dechy",
+ "provision": "acts/reglement/2026/59170_PLU_20260916#chap:ii",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_59170/e4b2b8c51b05d1cd39cbb8efa048c1b9/59170_reglement_20260916.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v7036f",
+ "proof_ids": []
+}

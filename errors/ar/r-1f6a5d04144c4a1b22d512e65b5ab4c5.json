@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1f6a5d04144c4a1b22d512e65b5ab4c5",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1996/385-1996-t0-r9",
+ "act_title": "Resolución ENARGAS N° 385/1996 - SANCIONASE A LITORAL GAS S.A. CON APERCIBIMIENTO POR EL INCUMPLIMIENTO DE LO DISPUESTO EN EL PUNTO 5.1. DEL CAPITULO Y DE LAS REGLAS BASICAS DE LA LIC.",
+ "provision": "acts/resolucion/1996/385-1996-t0-r9#text",
+ "quoted_words": "por\npor",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=385&Ano=1996&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bt8c40",
+ "proof_ids": []
+}

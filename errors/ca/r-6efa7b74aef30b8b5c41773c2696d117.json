@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6efa7b74aef30b8b5c41773c2696d117",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/2013/1505-2013",
+ "act_title": "To amend City of Toronto Municipal Code Chapter 179, Parking Authority, to delegate to the Toronto Parking Authority the responsibility and authority for the ownership, acquisition, management, maintenance and operation of the bike share program on behalf of the City of Toronto.",
+ "provision": "acts/bylaw/2013/1505-2013#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.toronto.ca/legdocs/bylaws/2013/law1505.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00ajf88ee",
+ "proof_ids": []
+}

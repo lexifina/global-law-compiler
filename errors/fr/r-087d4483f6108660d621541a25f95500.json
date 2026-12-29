@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:087d4483f6108660d621541a25f95500",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/57545_PLU_20251126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Plappeville",
+ "provision": "acts/reglement/2025/57545_PLU_20251126#text",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57545/08be3de25d07da71177a167efc6ddf55/57545_reglement_20251126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k0ng3a4",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c866a6a742879022b7bc9f32fa701fbd",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/1998/104-1998",
+ "act_title": "To amend the former City of Toronto Municipal Code Ch. 400, Traffic and Parking, Schedule XXVI (Permit Parking), by adding a new Part XX respecting Manning Avenue.",
+ "provision": "acts/bylaw/1998/104-1998#text",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://www.toronto.ca/legdocs/bylaws/1998/law0104.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00ahtqvba",
+ "proof_ids": []
+}

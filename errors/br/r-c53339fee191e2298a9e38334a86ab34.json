@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c53339fee191e2298a9e38334a86ab34",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.719",
+ "act_title": "DECRETO Nº 3.719, \\\"APROVA O PARCELAMENTO POR DESDOBRO DE IMÓVEL URBANO DE PROPRIEDADE DE EURICO ROSA FILHO, CONFORME ESPECIFICADO",
+ "provision": "acts/decreto/2026/3.719#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/0716936c-0fbd-4ae1-ae1c-29910897d074/resource/dbde7a23-99f6-42fe-b880-bb4cabed5591/download/cigadados_publicacoes_2026_09_11_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086yq69e",
+ "proof_ids": []
+}

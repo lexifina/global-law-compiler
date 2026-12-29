@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2d40ab1c7200ac9ee32b92f7da93887d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/4.233",
+ "act_title": "DECRETO Nº 4.233, DE 27 DE MAIO DE 2015.",
+ "provision": "acts/decreto/2015/4.233#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/812e9267-71b8-43a8-ac94-b942d2b1aa21/resource/af984446-1b89-450b-8cda-ffc11f31bc34/download/cigadados_publicacoes_2015_06_01.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008jqbw19",
+ "proof_ids": []
+}

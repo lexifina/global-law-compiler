@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1828bde7c1bb28019ef1edc9d7ab3e1e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/26206_PLU_20250708",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montmeyran",
+ "provision": "acts/reglement/2025/26206_PLU_20250708#chap:6",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_26206/a6490fd4aaf191f2bec494d3cf0fe85c/26206_reglement_20250708.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vfk746",
+ "proof_ids": []
+}

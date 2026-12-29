@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:532f470798675a55350c120416f2927e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/30155_PLU_20260625",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Manduel",
+ "provision": "acts/reglement/2026/30155_PLU_20260625#chap:ii~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_30155/ebf95c8cc1b26cf6dc901bb8c189d947/30155_reglement_20260625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029n18qf9",
+ "proof_ids": []
+}

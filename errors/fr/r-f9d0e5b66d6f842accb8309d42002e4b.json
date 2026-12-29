@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f9d0e5b66d6f842accb8309d42002e4b",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/83139_PLU_20260430",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Tourtour",
+ "provision": "acts/reglement/2026/83139_PLU_20260430#art:16",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83139/5a8b81eeb2a79544eb1abad7f84acaf4/83139_reglement_20260430.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3ft5b6",
+ "proof_ids": []
+}

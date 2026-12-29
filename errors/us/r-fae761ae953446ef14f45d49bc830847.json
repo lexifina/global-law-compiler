@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fae761ae953446ef14f45d49bc830847",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2022/2022-10-04",
+ "act_title": "Williston Unified Development Bylaw",
+ "provision": "acts/zoning-regulation/2022/2022-10-04#text",
+ "quoted_words": "or or",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Williston_Adopted_UnifiedDevelopmentBylaw_October_2022.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274vqbf1",
+ "proof_ids": []
+}

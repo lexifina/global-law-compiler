@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eaa5d370f3c801e729719bb5f9061cca",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2719-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2719/2002 - SANCIONASE A PLANTEL S.A. CON UNA MULTA DE $ 3.000 POR SU RESPONSABILIDAD EN LA ROTURA DE UNA CA¥ERIA DE DISTRIB. DE GAS NATURAL DE 125MM PRODUCIDA EL DIA 4/12/01 EN LA RUTA 88 ENTRE CALLE 135 Y 126 DEL B§ COLINA ALEGRE LOC. DE BATAN PCIA. BS.AS.",
+ "provision": "acts/resolucion/2002/2719-2002-t0-r9#ann:i",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2719&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c3bpbe",
+ "proof_ids": []
+}

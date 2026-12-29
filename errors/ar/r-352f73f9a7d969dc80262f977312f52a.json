@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:352f73f9a7d969dc80262f977312f52a",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1999/1087-1999-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1087/1999 - CONSTITUYESE SERVIDUMBRE A FAVOR DE CAMUZZI GAS PAMPEANA S.A. - GASODUCTO A CNEL. SUAREZ.",
+ "provision": "acts/resolucion/1999/1087-1999-t0-r9#art:1",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1087&Ano=1999&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bvt595",
+ "proof_ids": []
+}

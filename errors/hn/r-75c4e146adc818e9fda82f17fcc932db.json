@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:75c4e146adc818e9fda82f17fcc932db",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/20241121-36695-p1-1",
+ "act_title": "Decreto 90-2024 (Congreso Nacional)",
+ "provision": "acts/decreto/2024/20241121-36695-p1-1#pre",
+ "quoted_words": "la\nla",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rcett0b",
+ "proof_ids": []
+}

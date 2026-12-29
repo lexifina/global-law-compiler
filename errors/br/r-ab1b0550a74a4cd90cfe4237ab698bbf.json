@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ab1b0550a74a4cd90cfe4237ab698bbf",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.723",
+ "act_title": "DECRETO Nº 3.723, \\\"APROVA DESMEMBRAMENTO DO IMÓVEL URBANO DE PROPRIEDADE DE FERNANDO FREDERICO, FRANCINE FREDERICO E JEFFERSON SANTOS GRUBBA, CONFORME CONSTA",
+ "provision": "acts/decreto/2026/3.723#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/0716936c-0fbd-4ae1-ae1c-29910897d074/resource/41869bb4-b7e6-4383-87c2-3001270084c1/download/cigadados_publicacoes_2026_09_25_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086tstfd",
+ "proof_ids": []
+}

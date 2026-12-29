@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:55ae6954768ad539b190f7992ed99658",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/a/1876/1876-05-12-n1",
+ "act_title": "Arrêté du 12 mai 1876 concernant la nomination d'une commission chargée de l'examen de la révision cadastrale.",
+ "provision": "acts/a/1876/1876-05-12-n1#art:2~2",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/a/1876/05/12/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "fr",
+ "provision_key": "p:01hmsnc68",
+ "proof_ids": []
+}

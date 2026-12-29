@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6043d3e3f76ae87884f0a1416e337479",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1993/law-1993-nwt-reg-034-93-4df6a71a",
+ "act_title": "Inuvialuit Settlement Region Paulatuk Hunters and Trappers Committee Regulations",
+ "provision": "acts/regulation/1993/law-1993-nwt-reg-034-93-4df6a71a#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aent8b4",
+ "proof_ids": []
+}

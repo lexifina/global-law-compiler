@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b639a72a0431c099add0ac7e4973f2c8",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/2890",
+ "act_title": "DECRETO N° 2890, DE 06.11.2019 - APROVA RETIFICAÇÃO E DESMEMBRAMENTO DE IMÓVEL URBANO",
+ "provision": "acts/decreto/2019/2890#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/45c5f32f-e772-4f06-a15e-02dbe6b6c842/resource/5690b17b-b07c-48e4-9976-44c4d83a1d9a/download/cigadados_publicacoes_2019_11_08.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086xsx53",
+ "proof_ids": []
+}

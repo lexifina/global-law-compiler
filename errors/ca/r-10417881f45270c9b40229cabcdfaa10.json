@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:10417881f45270c9b40229cabcdfaa10",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2020/law-2020-cqlr-c-r-15-1-r-4-01-069e8f60",
+ "act_title": "Regulation respecting measures related to supplemental pension plans to reduce the consequences of the public health emergency declared on 13 March 2020 due to the COVID-19 pandemic",
+ "provision": "acts/regulation/2020/law-2020-cqlr-c-r-15-1-r-4-01-069e8f60#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahhw390",
+ "proof_ids": []
+}

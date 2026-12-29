@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "b98f190724b988e08431230d8073",
+ "country": "ml",
+ "kind": "Numbers and dates",
+ "act": "ml/decrets/2003/2003-347-determinant-le-cadre-organique-de-la-cellule-des",
+ "act_title": "Décret n°03-347/P-RM du 7 août 2003 Déterminant le cadre organique de la Cellule des travaux routiers d’Urgence",
+ "provision": "decrets/2003/2003-347-determinant-le-cadre-organique-de-la-cellule-des#art:1",
+ "quoted_words": "Le cadre organique (structures et effectifs) de la Cellule des Travaux Routiers d’Urgence est défini et arrêté comme suit :\nCADRE ORGANIQUE DE LA CELLULE DES TRAVAUX D’URGENCE\nSTRUCTURE / EMPLOIS CADRE/CORPS CAT.\nEFFECTIF ANNEE I II III IV V DIRECTION Directeur Ing. Constr. Civiles A 1 1 1 1 1 Directeur Adjoint Ing. Constr.Civiles A 1 1 1 1 1 Chef Secrétariat Att. Adm/Secr. Adm B2/B1 1 1 1 1 1 Agents de Saisie Adjt Admt/Adj. Secrét.\nC 2 2 2 2 2 Régisseur Contr. Trés./Contr. Fin/Contr.\nServ. Eco./Contr. Impôts Contr.\nTrés./Adjoint Trés/Adj S. Fin/Adjt Imp/Adjt Serv. Eco.\nB2/B1/C 1 1 1 1 1 Comptable Contr. Trés/Contr. Fin/Contr.\nServ. Eco. Contr. Très./Adjoint Trés.Adjt Serv. Fin./Adjt Imp/Adj Serv. Eco.\nB2/B1/C 1 1 1 1 1 Planton Contractuel 1 1 1 1 1 1 Mécanicien Contractuel 3 3 3 3 3 3 Soudeurs Contractuel 2 2 2 2 2 2 Conducteurs Contractuel 5 5 5 5 5 5 Chauffeurs Contractuel 5 5 5 5 5 5 Gardiens Contractuel 2 2 2 2 2 2 DEPARTEMENT ETUDES ET TRVAUX :\nChef de département Ing. Constr. Civiles/Planif/Ing de la Statistique /Ing Serv. ECo.\nA 1 1 1 1 1 Chargés d’études et de suivi\nIng. Const. Civiles/Planif/Ing. de la Statistique/Insp. Serv.\nEco/Tech. Const.\nCiviles/Tech.Const.\nCiviles/TP/PS/PS/Contr.\nServ. Eco.\nA/B1/B2 2 2 2 2 2 DEPARTEMENT MATERIEL ET MAINTENANCE :\nChef de département Ing. Ind. et Mines/Ing. Constr.\nCiviles\nA 1 1 1 1 1 Chargés des Approvisionnements\nTech.Constr. Civiles/Tech. Ind. et des Mines/Contr. Fin/Contr. Serv.\nEco/Contr.Imp/Adjt Trés/Adjt.\nServ.Eco/Adjt Imp\nB2/B1/C 2 2 3 4 4 Chargés de la Maintenance Tech. Const. Civiles/Tech. Ind.\nMines/Agent Tech. Const. Const.\nCiviles/Agent Tech. Ind. Mines\nB2/B1/C 1 1 1 1 1 TOTAL 35 35 35 36 37",
+ "reason": "Year I adds up to 32: Direction 7 non-contractual plus 18 contractual = 25, Études et Travaux 3, Matériel et Maintenance 4. Only Approvisionnements varies (2 2 3 4 4), giving 32, 32, 33, 34, 34 against the stated \"TOTAL 35 35 35 36 37\". The gaps (3, 3, 2, 2, 3) are not constant, so no omitted fixed row explains them; the official grid is internally inconsistent.",
+ "official_url": "https://sgg-mali.ml/JO/2003/mali-jo-2003-24.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01k4bkb6f",
+ "proof_ids": []
+}

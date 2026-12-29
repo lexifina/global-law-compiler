@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e5a5d13e442835d7135ecf7e0c756c23",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2020/1.980",
+ "act_title": "LEI Nº 1.980",
+ "provision": "acts/lei/2020/1.980#art:3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/e72c93bb-8ade-4c7d-8dda-8b0e50e1b7ac/resource/496a6ae0-592f-4091-b45c-a75d713aba32/download/cigadados_publicacoes_2020_11_05.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007er8n8b",
+ "proof_ids": []
+}

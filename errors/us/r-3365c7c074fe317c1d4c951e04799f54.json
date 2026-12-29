@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3365c7c074fe317c1d4c951e04799f54",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/oac-rule-1501-31-15-03",
+ "act_title": "Ohio Administrative Code, Chapter 1501:31-15 | Hunting and Trapping, Rule 1501:31-15-03: Nuisance wild animal control.",
+ "provision": "code/oac-rule-1501-31-15-03#text",
+ "quoted_words": "from\nfrom",
+ "reason": "same token",
+ "official_url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-03",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026f5d883",
+ "proof_ids": []
+}

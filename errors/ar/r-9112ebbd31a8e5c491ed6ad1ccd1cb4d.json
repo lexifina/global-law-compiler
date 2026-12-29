@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9112ebbd31a8e5c491ed6ad1ccd1cb4d",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/1995/48-1995-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 48/1995 - COOP. DE SERV.PUBLICOS Y DE VIVIENDA SALLIQUELO Y OTROS C/DISTRIBUIDORA DE GAS PAMPEANA S.A.",
+ "provision": "acts/resolucion-mj/1995/48-1995-t1-r9#text",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=48&Ano=1995&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bsamcc",
+ "proof_ids": []
+}

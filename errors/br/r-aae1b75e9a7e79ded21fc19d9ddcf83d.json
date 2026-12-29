@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:aae1b75e9a7e79ded21fc19d9ddcf83d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/3.449",
+ "act_title": "DECRETO N.º 3.449/2019",
+ "provision": "acts/decreto/2019/3.449#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9a761aec-cf19-4072-8c83-bfdeefb859fd/resource/b98d2223-d6d0-417d-a4c0-c52110eefa4a/download/cigadados_publicacoes_2019_02_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006map680",
+ "proof_ids": []
+}

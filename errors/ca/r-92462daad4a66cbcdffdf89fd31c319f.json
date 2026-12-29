@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:92462daad4a66cbcdffdf89fd31c319f",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/bylaw/2000/778-2000",
+ "act_title": "To amend further City of Toronto By-law No. 574-2000, a by-law \\\"Respecting the licensing, regulating and governing of trades, businesses and occupations in the City of Toronto\\\".",
+ "provision": "acts/bylaw/2000/778-2000#text",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://www.toronto.ca/legdocs/bylaws/2000/law0778.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00ahxaq9c",
+ "proof_ids": []
+}

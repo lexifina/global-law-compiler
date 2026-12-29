@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:422f2731e7f501b82fcbf44c36aef2cb",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/alta-reg-99-2013-b3f0380d",
+ "act_title": "Alberta Energy Regulator Rules of Practice",
+ "provision": "acts/regulation/2026/alta-reg-99-2013-b3f0380d#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00a912z8a",
+ "proof_ids": []
+}

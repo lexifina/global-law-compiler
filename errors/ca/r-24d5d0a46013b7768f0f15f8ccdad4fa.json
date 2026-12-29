@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:24d5d0a46013b7768f0f15f8ccdad4fa",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2023/alta-reg-252-2005-b67c89cf",
+ "act_title": "Dental Assistants Profession Regulation",
+ "provision": "acts/regulation/2023/alta-reg-252-2005-b67c89cf#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00a915q3c",
+ "proof_ids": []
+}

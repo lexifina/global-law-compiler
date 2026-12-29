@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cfd6a4906ee5c0c6e96b9749df2c3259",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2024/2024-01-25",
+ "act_title": "LANDGROVE ZONING BYLAWS",
+ "provision": "acts/zoning-regulation/2024/2024-01-25#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Landgrove_Adopted_ZoningBylaw_January_2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274rvt16",
+ "proof_ids": []
+}

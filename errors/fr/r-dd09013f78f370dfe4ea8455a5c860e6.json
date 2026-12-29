@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:dd09013f78f370dfe4ea8455a5c860e6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/97408_PLU_20260625",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Possession",
+ "provision": "acts/reglement/2026/97408_PLU_20260625#title:iii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_97408/77244f114938a3230afb98948d9498bc/97408_reglement_20260625.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vc0q30",
+ "proof_ids": []
+}

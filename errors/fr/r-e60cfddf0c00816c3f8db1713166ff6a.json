@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e60cfddf0c00816c3f8db1713166ff6a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/deliberation/2023/20230622-ad-i-fp-5",
+ "act_title": "Budget départemental de l'exercice 2023 - Approbation du budget supplémentaire",
+ "provision": "acts/deliberation/2023/20230622-ad-i-fp-5#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://cga-prod-11.oxyd.net:8080/jsp/seance_agenda.jsp?date=22-06-2023&assembly=Assembl%C3%A9e%20d%C3%A9partementale&type=apres&role=usager",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ap07c80",
+ "proof_ids": []
+}

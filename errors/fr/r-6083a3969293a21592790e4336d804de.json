@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6083a3969293a21592790e4336d804de",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/42333_PLU_20260316",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Villers",
+ "provision": "acts/reglement/2026/42333_PLU_20260316#ann:4~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42333/9702e2a222ddddfa8e8a4bcbddc27a41/42333_reglement_20260316.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3ydc6e",
+ "proof_ids": []
+}

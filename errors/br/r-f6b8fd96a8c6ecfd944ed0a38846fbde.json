@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f6b8fd96a8c6ecfd944ed0a38846fbde",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/53",
+ "act_title": "DECRETO Nº 53/2016",
+ "provision": "acts/decreto/2016/53#art:23~3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f04ca839-15c1-4e5d-a6d2-bd519fb8b759/resource/9baf5398-38c5-4b43-bb1a-89880c3d0a88/download/cigadados_publicacoes_2016_05_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0099x5v3b",
+ "proof_ids": []
+}

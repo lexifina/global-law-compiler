@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e02a1aca8da1c148897817d1b14a6724",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/5349",
+ "act_title": "DECRETO Nº 5349/2025",
+ "provision": "acts/decreto/2025/5349#art:11",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a05386f9-18be-4f52-ab03-4986368a5687/resource/b7289cfa-c07b-4790-8b9f-40265e7b097a/download/cigadados_publicacoes_2025_09_10_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007e8kj41",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:859abd20208a3a170c7145267154b583",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/3979",
+ "act_title": "DECRETO Nº 3979/2022",
+ "provision": "acts/decreto/2022/3979#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2c11a1b0-4c9e-45a9-bb4c-8adb98a800ee/resource/ac94949d-6c37-468c-9518-2d71801ad5f6/download/cigadados_publicacoes_2022_12_06.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007eh73d5",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:74e82ad0e49fb12b993857192e4d5a6c",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2025/939-2025-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 939/2025 - RESUELVE: ARTÍCULO 1°: SANCIONAR A METROGAS S.A. CON UNA MULTA DE PESOS UN MILLON ($1.000.000.-) POR EL INCUMPLIMIENTO DEL REGLAMENTO DEL SERVICIO DE DISTRIBUCIÓN APROBADO POR DECRETO N° 2255/92 (T.O. POR RESOLUCIÓN ENARGAS N° I-4313/17) NUMERAL 11 INCISO C) ACÁPITE (I) E INCISO D) ACÁPITES (I) (III",
+ "provision": "acts/resolucion/2025/939-2025-t9-r9#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=939&Ano=2025&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dgjwb6",
+ "proof_ids": []
+}

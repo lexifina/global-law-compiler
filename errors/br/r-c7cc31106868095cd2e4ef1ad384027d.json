@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c7cc31106868095cd2e4ef1ad384027d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/085",
+ "act_title": "DECRETO Nº 085 DE 18 DE AGOSTO DE 2026",
+ "provision": "acts/decreto/2026/085#art:1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/201e1a88-3b01-4f2c-bac8-d50ee7a8646c/resource/8664ccc5-aff9-4ea8-b621-795305fd5eb6/download/cigadados_publicacoes_2026_08_18_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0090r048e",
+ "proof_ids": []
+}

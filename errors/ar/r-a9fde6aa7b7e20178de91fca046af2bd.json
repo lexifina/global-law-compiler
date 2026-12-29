@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a9fde6aa7b7e20178de91fca046af2bd",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3523-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3523/2006 - SE RESUELVE AUTORIZAR A REVCIL JUJUY (DE JORGE RUBEN BAREA) POR EL TERMINO DE DOS AÑOS A PARTIR DE LA NOTIFICACION DE LA NOTIFICACION DE LA PRESENTE RESOLUCION A OPERAR EN CARACTER DE CENTRO DE REVISION PERIODICA DE CILINDROS PARA GNC CONFORME LO ESTABLECIDO EN RESOL. 139/95 Y SUS MODIFICATORIAS. A",
+ "provision": "acts/resolucion/2006/3523-2006-t0-r9#pre",
+ "quoted_words": "para\npara",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3523&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c8rw06",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:efbf4064ef8babdd19d541431466474e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/3961",
+ "act_title": "DECRETO Nº 3.961, DE 1º DE OUTUBRO DE 2024",
+ "provision": "acts/decreto/2024/3961#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2024/dc_20241001_000003961.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007bfa5e3",
+ "proof_ids": []
+}

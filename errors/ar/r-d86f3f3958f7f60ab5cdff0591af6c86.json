@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d86f3f3958f7f60ab5cdff0591af6c86",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2486-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2486/2002 - RECHAZASE EL RECURSO DE RECONSIDERACION INCOADO POR GAS NEA S.A. CONTRA LA RESOL. ENARGAS N§ 2346",
+ "provision": "acts/resolucion/2002/2486-2002-t0-r9#doc:2/art:59",
+ "quoted_words": "el\nel",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2486&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c1hyfe",
+ "proof_ids": []
+}

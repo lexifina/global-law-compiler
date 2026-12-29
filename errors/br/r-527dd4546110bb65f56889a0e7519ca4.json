@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:527dd4546110bb65f56889a0e7519ca4",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2025/1.380",
+ "act_title": "LEI 1.380/2025",
+ "provision": "acts/lei/2025/1.380#art:36",
+ "quoted_words": "PARA PARA",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a53230b8-61c9-4d91-b1a3-9babed289ec7/resource/553507b3-6af0-4017-9f0d-93a81a479f7b/download/cigadados_publicacoes_2025_10_30_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0066p6x22",
+ "proof_ids": []
+}

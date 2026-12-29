@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:dae18f37c8cb3df1ec84b14ac61affb1",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2023/25-2023-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 25/2023 - ARTÍCULO 1°.- EXCLUIR DEL ORDEN DE MÉRITO LA OFERTA PRESENTADA POR LA FIRMA QUALITY CLEAN SOLUTIONS S.A. PARA LA CONTRATACIÓN DIRECTA IDENTIFICADA BAJO EL PROCEDIMIENTO N° 55-0047-CDI22 CUYO OBJETO ES LA CONTRATACIÓN DE UN SERVICIO ANUAL DE LIMPIEZA PARA LA DELEGACIÓN BARILOCHE DEL ENTE NACIONAL REG",
+ "provision": "acts/resolucion/2023/25-2023-t9-r9#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=25&Ano=2023&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dcp209",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3ddcf37b9d75238ffb4288003d602e18",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/12714",
+ "act_title": "DECRETO Nº 12.714, 11 de novembro de 2026. - “Dispõe sobre o cancelamento total dos",
+ "provision": "acts/decreto/2026/12714#art:1",
+ "quoted_words": "da da",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/3113909/2026-11-16/e63f4e65b1c881ae2ec92b8126f6e1965341affd.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006r2c8a9",
+ "proof_ids": []
+}

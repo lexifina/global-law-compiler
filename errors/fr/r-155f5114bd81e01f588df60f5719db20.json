@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:155f5114bd81e01f588df60f5719db20",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2025/arrete-2025-arvt-25-0431",
+ "act_title": "Arrêté municipal relatif au règlement du jardin, ouvert au public, du Petit Capitole",
+ "provision": "acts/arrete/2025/arrete-2025-arvt-25-0431#art:1~4",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://deliberations.toulouse.fr/data/archive/20250512_VILLE_ARRETE_ARVT-25-0431.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3dgp9f",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0160aa0eea4230d23b8fe88231e9948a",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2023/north-hero-2023-12-01",
+ "act_title": "Development Regulations",
+ "provision": "acts/zoning-regulation/2023/north-hero-2023-12-01#sec:6.2",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/NorthHero_Adopted_UnifiedDevelopmentBylaw_December_2023.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274sh8fc",
+ "proof_ids": []
+}

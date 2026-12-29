@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "f3c254cee8da794ad8f21d587d51",
+ "country": "dz",
+ "kind": "Numbers and dates",
+ "act": "dz/arrete/2013/01/17-fixant-le-nombre-de-postes-superieurs-des",
+ "act_title": "Arrêté interministériel du 5 Rabie El Aouel 1434 correspondant au 17 janvier 2013 fixant le nombre de postes supérieurs des ouvriers professionnels, des conducteurs d’automobiles et des appariteurs au titre de l’office national des œuvres universitaires",
+ "provision": "arrete/2013/01/17-fixant-le-nombre-de-postes-superieurs-des#art:2",
+ "quoted_words": "Les postes supérieurs à caractère fonctionnel des structures relevant de l’office national des œuvres universitaire, cités au tableau ci-dessus, sont répartis comme suit :\nAu titre de chef cuisinier :\n— un (1) poste supérieur pour chaque résidence universitaire à capacité théorique pour l’hébergement de 1000 lits au moins et deux (2) postes supérieurs pour chaque résidence universitaire à capacité théorique pour l’hébergement de plus de 1000 lits ;\n— un (1) poste pour chaque unité de restauration supplémentaire pour chaque résidence universitaire.\nAu titre de chef magasinier :\n— un (1) poste supérieur pour chaque direction des œuvres universitaires ;\n— un (1) poste supérieur pour chaque résidence universitaire.\nAu titre de responsable de service intérieur :\n— un (1) poste supérieur pour chaque direction des œuvres universitaires ;\n— un (1) poste supérieur pour chaque résidence universitaire ;\nAu titre de chef d’atelier :\n— un (1) poste supérieur pour chaque résidence universitaire.\nAu titre de chef de parc :\n— un (1) poste supérieur pour chaque direction des œuvres universitaires.",
+ "reason": "Art 2 gives \"un (1) poste supérieur pour chaque résidence universitaire\" for chef d'atelier, which fixes 388 residences, and one per \"direction des œuvres universitaires\" for chef de parc, which fixes 59 directorates. The same two one-each bullets for chef magasinier and responsable de service intérieur then require 447 posts each, but the table that Art 2 \"répartis\" fixes 445. The exhaustive distribution and the table cannot both hold, and no provision shown reconciles them.",
+ "official_url": "https://www.joradp.dz/FTP/jo-francais/2013/F2013029.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:00g9ykz4e",
+ "proof_ids": [
+  "pf-ce74f6706a84"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:755a9b5667cf16730d9efb73a6a15b6d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/48064_PLU_20200220",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fournels",
+ "provision": "acts/reglement/2020/48064_PLU_20200220#title:ii",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_48064/6ed4413025501cffa9a7728a228c9296/48064_reglement_20200220.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v8rz52",
+ "proof_ids": []
+}

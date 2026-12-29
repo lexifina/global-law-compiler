@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0383bf919339c1b575c5854cad574a52",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/orc-chapter-1751",
+ "act_title": "Ohio Revised Code, Title 17: Corporations-Partnerships, Chapter 1751: Health Insuring Corporation Law",
+ "provision": "code/orc-chapter-1751#sec:1751-72",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://codes.ohio.gov/ohio-revised-code/chapter-1751",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026ffbcbf",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ddc5d6bcedb3da83039b05e2dff26e4e",
+ "country": "sr",
+ "kind": "Repeated word",
+ "act": "wetboeken/wetboek-van-strafrecht",
+ "act_title": "Wetboek van Strafrecht",
+ "provision": "wetboeken/wetboek-van-strafrecht#art:499",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.sris.sr/wp-content/uploads/2017/10/23.S.B._2015_no._44_wet_van_30_mrt_15_wijz._wetboek_van_strafrecht.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "nl",
+ "provision_key": "p:02213xa85",
+ "proof_ids": []
+}

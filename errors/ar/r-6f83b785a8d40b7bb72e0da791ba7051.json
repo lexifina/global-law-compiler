@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6f83b785a8d40b7bb72e0da791ba7051",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/2005/673-2005-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 673/2005 - RECLAMO 2460/02 \\\"METROGAS S.A. C/LA NUEVA PIZZA S.R.L. S/RECURSO JERARQUICO C/RESOL. DEL FUNCIONARIO RESPONSABLE\\",
+ "provision": "acts/resolucion-mj/2005/673-2005-t1-r9#text",
+ "quoted_words": "la\nla",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=673&Ano=2005&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c7x37c",
+ "proof_ids": []
+}

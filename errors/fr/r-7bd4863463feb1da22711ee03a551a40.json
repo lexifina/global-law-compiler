@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7bd4863463feb1da22711ee03a551a40",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/31564_PLU_20250410",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Valcabrère",
+ "provision": "acts/reglement/2025/31564_PLU_20250410#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_31564/ccf8c30a2f204a25e05f71f38ee7005f/31564_reglement_20250410.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3mgmc4",
+ "proof_ids": []
+}

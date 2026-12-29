@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7807d04744202f41998fd70f9096fd72",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2022/33219_PLU_20221116",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Lande-de-Fronsac",
+ "provision": "acts/reglement/2022/33219_PLU_20221116#art:1au~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_33219/0d22336d64cec9ad669b07d5090b6f5e/33219_reglement_20221116.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jyc4g13",
+ "proof_ids": []
+}

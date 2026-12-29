@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c95dc37cae6892bd90c2b3036f6d63fb",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/85268_PLU_20260821",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Révérend",
+ "provision": "acts/reglement/2026/85268_PLU_20260821#chap:2~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_85268/97b19b05cb177d027882c7f5ae6a83db/85268_reglement_20260821.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6kgjfd",
+ "proof_ids": []
+}

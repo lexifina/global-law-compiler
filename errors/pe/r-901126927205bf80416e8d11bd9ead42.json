@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:901126927205bf80416e8d11bd9ead42",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2009/decreto-de-alcaldia-015",
+ "act_title": "Aprueban la Directiva N° 010-2009/MSI \\\"Disposiciones para el Sorteo VPSI - 2009\\",
+ "provision": "acts/decreto-de-alcaldia/2009/decreto-de-alcaldia-015#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/1JWVO8HMa5LAZUyZ2Zmfj0/*/421321-3.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqp1xc9",
+ "proof_ids": []
+}

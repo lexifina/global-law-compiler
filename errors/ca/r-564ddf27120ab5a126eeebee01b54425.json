@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:564ddf27120ab5a126eeebee01b54425",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1958/yco-1958-97-4478c56f",
+ "act_title": "Venereal Disease Regulations",
+ "provision": "acts/regulation/1958/yco-1958-97-4478c56f#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akptq8b",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ffbd1e32515dae71067c292bf87e0120",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1998/700-1998-t0-r9",
+ "act_title": "Resolución ENARGAS N° 700/1998 - CONSTITUIR SERVIDUMBRE A FAVOR DE CAMUZZI GAS DEL SUR S.A. - GASODUCTO CDRO. RIVADAVIA.",
+ "provision": "acts/resolucion/1998/700-1998-t0-r9#text",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=700&Ano=1998&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bv002e",
+ "proof_ids": []
+}

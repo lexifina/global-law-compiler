@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e888f2315bdff7055ed66c1f789d3fa4",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/act/1990/gb-environmental-protection-act-1990-29ff29",
+ "act_title": "The Environmental Protection Act 1990",
+ "provision": "acts/act/1990/gb-environmental-protection-act-1990-29ff29#sch:9",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://www.vertic.org/media/National%20Legislation/United_Kingdom/GB_Environmental_Protection_Act_1990.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00qs9rxc9",
+ "proof_ids": []
+}

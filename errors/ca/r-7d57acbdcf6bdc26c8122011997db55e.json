@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7d57acbdcf6bdc26c8122011997db55e",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1993/law-1993-nwt-reg-036-93-2829260c",
+ "act_title": "Inuvialuit Settlement Region Tuktoyaktuk Hunters and Trappers Committee Regulations",
+ "provision": "acts/regulation/1993/law-1993-nwt-reg-036-93-2829260c#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aep3t32",
+ "proof_ids": []
+}

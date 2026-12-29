@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cd4a93f13e7583f3f482b4ebd86cf4df",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2007/decreto-de-alcaldia-014-2007-mvmt",
+ "act_title": "Modifican y ratifican modificatorias del Texto Único de Procedimientos Administrativos de la Municipalidad",
+ "provision": "acts/decreto-de-alcaldia/2007/decreto-de-alcaldia-014-2007-mvmt#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/0WkGzFUxaOE9MNKr5Y50DD/*/166718-1.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01prc34a1",
+ "proof_ids": []
+}

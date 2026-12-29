@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:feeb25cee2b09cd960b58dec9e9df962",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/8.136",
+ "act_title": "DECRETO Nº 8.136",
+ "provision": "acts/decreto/2019/8.136#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/86374011-5395-4f94-8d9d-569f0e08d7d3/resource/34ee6d03-cb54-4f30-ad7b-1e481a925f30/download/cigadados_publicacoes_2019_05_03.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006jhyzed",
+ "proof_ids": []
+}

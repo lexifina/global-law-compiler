@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:260954180f7ebe1d14a31a130b07f409",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2625-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2625/2002 - SANCIONASE A LITORAL GAS S.A. CON UNA MULTA DE $ 10.000 EN RAZON DEL INCUMPLIMIENTO DE LO DISPUESTO EN EL ART. 28 DE LA LEY 24.076 EN ORDEN A QUE LA LICENCIATARIA OMITIO RESPONDER UNA SOLICITUD DE SERVICIO DE LA PLATA CEREAL S.A.",
+ "provision": "acts/resolucion/2002/2625-2002-t0-r9#doc:2/art:28",
+ "quoted_words": "una\nuna",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2625&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c2sp25",
+ "proof_ids": []
+}

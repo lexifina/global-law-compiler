@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc7cf78942ce51e8a9574bef5cc47d77",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/oac-rule-173-14-01",
+ "act_title": "Ohio Administrative Code, Chapter 173-14 | State Long Term Care Ombudsman, Rule 173-14-01: Definitions.",
+ "provision": "code/oac-rule-173-14-01#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://codes.ohio.gov/ohio-administrative-code/rule-173-14-01",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026f6dp36",
+ "proof_ids": []
+}

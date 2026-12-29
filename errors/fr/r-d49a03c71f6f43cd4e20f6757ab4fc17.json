@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d49a03c71f6f43cd4e20f6757ab4fc17",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/57480_PLU_20251126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montigny-lès-Metz",
+ "provision": "acts/reglement/2025/57480_PLU_20251126#chap:7~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57480/b4ef082f588188eba0eeda6fa433c6f3/57480_reglement_20251126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vfh74e",
+ "proof_ids": []
+}

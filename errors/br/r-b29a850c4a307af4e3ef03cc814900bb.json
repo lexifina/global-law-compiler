@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b29a850c4a307af4e3ef03cc814900bb",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2021/1483",
+ "act_title": "LEI 1483 2021 - SUBSTITUI LEI N 751 DE 2011",
+ "provision": "acts/lei/2021/1483#art:34",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c86c0eda-226d-4a01-a98a-0ff07e3fc226/resource/f0f3bf4b-d595-4937-8f63-43d9eaf8c14b/download/cigadados_publicacoes_2021_09_09.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007br34ea",
+ "proof_ids": []
+}

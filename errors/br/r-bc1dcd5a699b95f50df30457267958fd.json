@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc1dcd5a699b95f50df30457267958fd",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/74",
+ "act_title": "DECRETO Nº 74/2026",
+ "provision": "acts/decreto/2026/74#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/7d82ba47-4318-4ee8-8e55-1d8d294f87f8/resource/b5b74fcd-9cc9-4236-90ab-c384f0b6dc40/download/cigadados_publicacoes_2026_11_04_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0085ann2e",
+ "proof_ids": []
+}

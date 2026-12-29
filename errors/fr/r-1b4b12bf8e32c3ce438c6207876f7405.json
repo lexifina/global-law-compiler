@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1b4b12bf8e32c3ce438c6207876f7405",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/37243_PLU_20250512",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Savonnières",
+ "provision": "acts/reglement/2025/37243_PLU_20250512#art:14",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_37243/1ba565cdf319211d4fcfab610b63e8b3/37243_reglement_20160901.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2mxd7e",
+ "proof_ids": []
+}

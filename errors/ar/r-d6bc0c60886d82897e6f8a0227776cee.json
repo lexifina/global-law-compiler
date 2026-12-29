@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d6bc0c60886d82897e6f8a0227776cee",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2012/2178-2012-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2178/2012 - RESUELVE: APROBAR Y ADJUDICAR LA CONTRATACION DIRECTA N° 28/2012 A FAVOR DE LA EMPRESA INTEROP S.A. EN LOS TERMINOS DEL ARTICULO 25 INCISO D) PUNTO 3 DEL DECRETO 1023/2001. EL COSTO FINAL DE LA ADJUDICACION PARA LA RENOVACION ANUAL (PERIODO JUNIO DE 2012 A MAYO DE 2013) DEL SOPORTE Y MANTENIMIENTO D",
+ "provision": "acts/resolucion/2012/2178-2012-t0-r9#pre",
+ "quoted_words": "DE\nDE",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2178&Ano=2012&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cn3n99",
+ "proof_ids": []
+}

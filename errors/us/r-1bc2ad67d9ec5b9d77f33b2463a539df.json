@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1bc2ad67d9ec5b9d77f33b2463a539df",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2020/underhill-2020-03-03",
+ "act_title": "Unified Land Use & Development Regulations",
+ "provision": "acts/zoning-regulation/2020/underhill-2020-03-03#sec:5.4",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Underhill_Adopted_UnifiedLandUseDevelopmentRegulations_March_2020.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274v3w6c",
+ "proof_ids": []
+}

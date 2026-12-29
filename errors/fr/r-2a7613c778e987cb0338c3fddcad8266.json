@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2a7613c778e987cb0338c3fddcad8266",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/86204_PLU_20200220",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Quinçay",
+ "provision": "acts/reglement/2020/86204_PLU_20200220#title:2",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_86204/04f66d3a4e71ad99a03aca525fcfc5f0/86204_reglement_20200220.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6dgc1a",
+ "proof_ids": []
+}

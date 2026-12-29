@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bca6b99b3fb9f7c1ea1dc38cc7649d10",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1995/241-1995-t0-r9",
+ "act_title": "Resolución ENARGAS N° 241/1995 - ESTABLECESE EN FORMA PERMANENTE LA VIGENCIA DE FERIA DURANTE EL MES DE ENERO DE CADA AÑO. GCIA. DE REGIONES ATENDERA AL PUBLICO DE 9 A 15 HS. Y MESA DE ENTRADAS ATENDERA EN EL HORARIO DE 10 A 15 HS. LA FERIA NO AFECTARA LA RECEPCION DE ASUNTOS QUE POR SU URGENCIA NO ADMITAN DILACION DE NOTAS O PRESE",
+ "provision": "acts/resolucion/1995/241-1995-t0-r9#pre",
+ "quoted_words": "la\nla",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=241&Ano=1995&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bs4e5b",
+ "proof_ids": []
+}

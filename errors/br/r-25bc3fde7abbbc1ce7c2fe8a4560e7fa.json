@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:25bc3fde7abbbc1ce7c2fe8a4560e7fa",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2023/3111",
+ "act_title": "LEI Nº 3111/2023 - DE 14 DE DEZEMBRO DE 2023",
+ "provision": "acts/lei/2023/3111#art:2",
+ "quoted_words": "da da",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/52c443d6-c520-4283-b446-4ab02107915f/resource/58d711f8-c4eb-4c09-a436-0fc7c7cba512/download/cigadados_publicacoes_2023_12_14_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008ppn220",
+ "proof_ids": []
+}

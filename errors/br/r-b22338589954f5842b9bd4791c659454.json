@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b22338589954f5842b9bd4791c659454",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.729",
+ "act_title": "DECRETO Nº 3.729, \\\"APROVA O PARCELAMENTO POR DESDOBRO DE IMÓVEL URBANO DE PROPRIEDADE DE MARILENE SCHADECK FIORENTIN, CONFORME ESPECIFICADO",
+ "provision": "acts/decreto/2026/3.729#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f3842d47-d22e-4c2c-995a-46283d85168a/resource/9702d9b6-41fc-4ba6-8079-5e78f6a7b78b/download/cigadados_publicacoes_2026_10_16_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008740hd0",
+ "proof_ids": []
+}

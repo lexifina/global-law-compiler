@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ac0da466f38600ba0c5716423743d5d7",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3490-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3490/2006 - ADJUDICAR LA CONTRATACION DIRECTA N° 114/2005 PROMOVIDA PARA LA COMPRA DE EQUIPAMIENTO PARA CONTIGENCIAS DE SERVERS A LA FIRMA NETWAREZ S.R.L.",
+ "provision": "acts/resolucion/2006/3490-2006-t0-r9#art:80",
+ "quoted_words": "para\npara",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3490&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c8hs19",
+ "proof_ids": []
+}

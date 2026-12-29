@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5e73c707e26f6aad3f15fb0e00530076",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/2444",
+ "act_title": "DECRETO Nº 2.444, DE 18 DE MAIO DE 2023",
+ "provision": "acts/decreto/2023/2444#pre",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2023/dc_20230518_000002444.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007b9bp5d",
+ "proof_ids": []
+}

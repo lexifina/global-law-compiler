@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6d44318a3eeeecd29da9468e6d6839d2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200067106_PLUi_20261205_A",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CA du Pays Basque",
+ "provision": "acts/reglement/2026/200067106_PLUi_20261205_A#art:1.1~9",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200067106_A/1c25594514c5392d6bbfd1628bc55616/200067106_reglement_20261205.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvry4df",
+ "proof_ids": []
+}

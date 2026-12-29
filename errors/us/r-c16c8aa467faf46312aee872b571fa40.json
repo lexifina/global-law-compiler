@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c16c8aa467faf46312aee872b571fa40",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2024/highgate-2024-08-19",
+ "act_title": "Development Regulations",
+ "provision": "acts/zoning-regulation/2024/highgate-2024-08-19#sec:6.6",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Highgate_Adopted_ZoningBylaw_August_2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274rms58",
+ "proof_ids": []
+}

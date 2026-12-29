@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3dc973a847ec3cd2e75d676e93e03523",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2013/decreto-2013-176",
+ "act_title": "Decreto 176/2013 (Boletín Oficial 679)",
+ "provision": "acts/decretos/2013/decreto-2013-176#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_679.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g0v4c5f",
+ "proof_ids": []
+}

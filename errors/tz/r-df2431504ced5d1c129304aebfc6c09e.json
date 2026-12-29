@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:df2431504ced5d1c129304aebfc6c09e",
+ "country": "tz",
+ "kind": "Repeated word",
+ "act": "acts/1978/025-national-education-act",
+ "act_title": "The National Education Act, 1978 (No. 25 of 1978)",
+ "provision": "acts/1978/025-national-education-act#doc:2/sec:6",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://polis.bunge.go.tz/uploads/bills/acts/1566371476-The%20National%20Education%20Act%2C%201978.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:05jej575d",
+ "proof_ids": []
+}

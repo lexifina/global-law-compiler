@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e512d9b1df470cd395a73cf2c2752f5e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/portaria/2025/101",
+ "act_title": "PORTARIA N° 101/2025-SEFAZ",
+ "provision": "acts/portaria/2025/101#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/5edf9c5193c58088032567580038916b/4d44623b7be3644503258cde00703d9b?OpenDocument",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "pt",
+ "provision_key": "p:0081egs2b",
+ "proof_ids": []
+}

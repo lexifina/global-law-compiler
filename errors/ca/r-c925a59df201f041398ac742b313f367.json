@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c925a59df201f041398ac742b313f367",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1981/law-1981-bc-reg-220-81-6267432b",
+ "act_title": "Log Salvage Regulation for the Vancouver Log Salvage District",
+ "provision": "acts/regulation/1981/law-1981-bc-reg-220-81-6267432b#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aa4pn5e",
+ "proof_ids": []
+}

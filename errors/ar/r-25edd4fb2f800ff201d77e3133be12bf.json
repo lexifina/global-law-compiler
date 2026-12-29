@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:25edd4fb2f800ff201d77e3133be12bf",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2020/decreto-2020-2896",
+ "act_title": "Decreto 2896/2020 — Rectifica Anexo I del Decreto 2453.20 PROGRAMA DE ASISTENCIA ECONOMICA A ESPACIOS CULTURALES",
+ "provision": "acts/decretos/2020/decreto-2020-2896#art:1",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/86700",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:0021bmq6d",
+ "proof_ids": []
+}

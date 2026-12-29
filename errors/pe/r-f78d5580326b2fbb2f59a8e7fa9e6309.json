@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f78d5580326b2fbb2f59a8e7fa9e6309",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2013/acuerdo-de-concejo-244-2013-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 244-2013-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2013/acuerdo-de-concejo-244-2013-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2133044/am244-2013.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a80n054",
+ "proof_ids": []
+}

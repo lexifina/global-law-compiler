@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ca5d6dd4133c581581f2eedd9dfc497c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/200069953_PLUi_20251120_A",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC des Portes Euréliennes d'Ile de France",
+ "provision": "acts/reglement/2025/200069953_PLUi_20251120_A#doc:3/part:2~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200069953_A/30a53f6d04bb0ab6384c514eb4dc1c80/200069953_reglement_20251120_A.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mvt0f4",
+ "proof_ids": []
+}

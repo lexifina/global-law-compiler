@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fd50b3b0b361c285c8bcd22d474fe526",
+ "country": "hr",
+ "kind": "Repeated word",
+ "act": "acts/act/undated/hr-police-act-7ceff0",
+ "act_title": "Police Act",
+ "provision": "acts/act/undated/hr-police-act-7ceff0#art:45",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://www.vertic.org/media/National%20Legislation/Croatia/HR_Police_Act.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00s011f65",
+ "proof_ids": []
+}

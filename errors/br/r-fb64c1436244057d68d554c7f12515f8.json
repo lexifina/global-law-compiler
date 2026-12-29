@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fb64c1436244057d68d554c7f12515f8",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2019/3.475",
+ "act_title": "DECRETO N.º 3.475/2019",
+ "provision": "acts/decreto/2019/3.475#art:1~2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/43331feb-22a3-4600-970a-307326a3240d/resource/9e96a5f8-73bd-4d54-8ae5-9d7a28d5103c/download/cigadados_publicacoes_2019_04_05.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006m6s801",
+ "proof_ids": []
+}

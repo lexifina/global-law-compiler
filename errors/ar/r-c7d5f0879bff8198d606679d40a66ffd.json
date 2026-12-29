@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c7d5f0879bff8198d606679d40a66ffd",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2000/1830-2000-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1830/2000 - RECALIFICASE COMO RECLAMO IMPROPIO EL ENCUADRAMIENTO FORMAL DE LA VIA RECURSIVA INTENTADA POR ASOC. DE CONSUMIDORES IND. DE GAS DE LA R. A. ASOCIACION DE GRANDES USUARIOS DE ENERGIA ELECTRICA DE LA REP. ARGENTINA CENTRO DE INDUSTRIALES SIDERURGICOS ASOCIACION DE FABRICANTES DE CEMENTO PORTLAND UNION",
+ "provision": "acts/resolucion/2000/1830-2000-t0-r9#text",
+ "quoted_words": "DE\nDE",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1830&Ano=2000&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bz38f0",
+ "proof_ids": []
+}

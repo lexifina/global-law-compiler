@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:01971de6243e2f56f1d3ef171c322022",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2015/acuerdo-de-concejo-0019-2015-mpy",
+ "act_title": "Acuerdo de Concejo N.° 0019-2015-MPY",
+ "provision": "acts/acuerdo-de-concejo/2015/acuerdo-de-concejo-0019-2015-mpy#text",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3011338/ACC0019-2015.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01prfa769",
+ "proof_ids": []
+}

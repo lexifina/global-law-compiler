@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8e6194bb5eac303865d4d203b1496aab",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2012/yoic-2012-84-8c3a7ed0",
+ "act_title": "Wildlife Regulation",
+ "provision": "acts/regulation/2012/yoic-2012-84-8c3a7ed0#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akr1cfe",
+ "proof_ids": []
+}

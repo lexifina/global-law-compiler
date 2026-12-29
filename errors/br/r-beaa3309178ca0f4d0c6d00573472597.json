@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:beaa3309178ca0f4d0c6d00573472597",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/3.548",
+ "act_title": "DECRETO Nº 3.548, DE 15.05.2025. “APROVA A RETIFICAÇÂO DE IMÓVEL URBANO DE PROPRIEDADE DE LAURO ORATCH, CONFORME ESPECIFICADO",
+ "provision": "acts/decreto/2025/3.548#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6fb88011-fc0b-4d0d-bceb-ab59a3811bce/resource/529b25da-23bf-41fa-a448-4936838060e6/download/cigadados_publicacoes_2025_05_30_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00872dv81",
+ "proof_ids": []
+}

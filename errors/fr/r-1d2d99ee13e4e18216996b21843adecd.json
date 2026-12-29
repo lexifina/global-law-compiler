@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1d2d99ee13e4e18216996b21843adecd",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/42184_PLU_20260429",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Riorges",
+ "provision": "acts/reglement/2026/42184_PLU_20260429#part:d",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42184/d1d6c34a0e385d13d9e7cdda2f8c7edc/42184_reglement_20260429.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02abbk4d3",
+ "proof_ids": []
+}

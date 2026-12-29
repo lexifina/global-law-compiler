@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:09e79141ff040575c7fb4cd80bac2c07",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2006/4071",
+ "act_title": "SAN FERNANDO DEL VALLE DE CATAMARCA, 13 DE JULIO DE 2006.",
+ "provision": "acts/ordenanza/2006/4071#art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/4071.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05m3qknb9",
+ "proof_ids": []
+}

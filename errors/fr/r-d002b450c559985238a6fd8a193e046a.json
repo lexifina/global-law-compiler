@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d002b450c559985238a6fd8a193e046a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/89438_PLU_20250220",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Venoy",
+ "provision": "acts/reglement/2025/89438_PLU_20250220#doc:2/chap:i~4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_89438/5f2c736488d63161d5c0b8d6f51cf454/89438_reglement_20250220.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6rxd3a",
+ "proof_ids": []
+}

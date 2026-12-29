@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:21d549ce58a26cb0679824d4b4c0df58",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/54263_PLU_20260205",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Homécourt",
+ "provision": "acts/reglement/2026/54263_PLU_20260205#doc:5/art:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_54263/5fc0a0ebce2793fa2ee81c122b1a260b/54263_reglement_20260205.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jy0qtd8",
+ "proof_ids": []
+}

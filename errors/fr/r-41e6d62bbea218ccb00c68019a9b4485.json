@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:41e6d62bbea218ccb00c68019a9b4485",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/74083_PLU_20261015",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Combloux",
+ "provision": "acts/reglement/2026/74083_PLU_20261015#chap:1~2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_74083/afdc5e92f4e8108a89ea8aa601dc22b9/74083_reglement_20261015.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v5gq78",
+ "proof_ids": []
+}

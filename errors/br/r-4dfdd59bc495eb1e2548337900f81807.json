@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4dfdd59bc495eb1e2548337900f81807",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/132",
+ "act_title": "DECRETO Nº 132, DE 2026",
+ "provision": "acts/decreto/2026/132#text",
+ "quoted_words": "da da",
+ "reason": "same token",
+ "official_url": "https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2026/dc_20260804_000000132.html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007bkgkc9",
+ "proof_ids": []
+}

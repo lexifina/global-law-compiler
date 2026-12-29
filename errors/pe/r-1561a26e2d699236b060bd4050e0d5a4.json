@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1561a26e2d699236b060bd4050e0d5a4",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2026/acuerdo-de-concejo-008-2026-cpp",
+ "act_title": "Acuerdo de Concejo N.° 008-2026-CPP",
+ "provision": "acts/acuerdo-de-concejo/2026/acuerdo-de-concejo-008-2026-cpp#text",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/9495578/7773300-acuerdo-de-concejo-n-008-2026-cpp.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pq71z42",
+ "proof_ids": []
+}

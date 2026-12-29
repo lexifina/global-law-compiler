@@ -3,8 +3,8 @@ import DateFaults
 /-!
 # Printed dates that cannot be right
 
-Each theorem is about the date words of one act, given above it with the key of their error record (`key`), the country
-(`cc`) and the act. `NoSuchDate y m d n`: the month has `n` days and the printed day is not one of them.
+Each theorem is about the date words of one act. The comment above a theorem, where there is one, gives the key of the
+error record (`key`), the country (`cc`) and the act. `NoSuchDate y m d n`: the month has `n` days and the printed day is not one of them.
 `WrongWeekday y m d w r`: the date is real and falls on weekday `r`, not on the printed `w` (Monday = 0 … Sunday = 6).
 Both are in lib/DateFaults.lean, where the checkers are proved sound and complete against the Gregorian rules.
 Encoded: the printed numbers and weekday name. Not encoded: which part of the printed date is the slip.
@@ -757,7 +757,6 @@ theorem cal_371af0aa26eccbe3 : NoSuchDate 2015 6 31 30 := noSuchDate (by decide)
 theorem cal_39558401bf61feb2 : NoSuchDate 2016 6 31 30 := noSuchDate (by decide)
 -- key=060fa7edb8975bb8c8d0ac15d521 cc=fr act=2008/07/arrete-2008-07-21-246206 words="jeudi 27 septembre 2008"
 theorem wd_202758377047ec6a : WrongWeekday 2008 9 27 3 5 := wrongWeekday (by decide)
---
 theorem cal_40dc94b75c5110b3 : NoSuchDate 1978 2 29 28 := noSuchDate (by decide)
 -- key=df36034687c49c41db4495d3e8d9 cc=fr act=2016/04/reglement-2016-04-14-396574 words="mercredi 18 avril 2016"
 theorem wd_ff683de688116fcd : WrongWeekday 2016 4 18 2 0 := wrongWeekday (by decide)

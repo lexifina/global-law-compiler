@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8b745480ee52225653aadeaa23839f69",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2010/1459-2010-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1459/2010 - RESUELVE : SANCIONASE AL TDM GNC MARCOS DE LUIS MIGUEL MARCOS - EN LOS TERMINOS DE LA RESOLUCION ENRG. N° 139/95 ANEXO III PTO. 4.1 CON UNA MULTA DE PESOS MIL ($1.000) - ART. 2 : SANCIONESE AL REPRESENTANTE TECNICO DEL TDM GNC MARCOS DE LUIS MIGUEL MARCOS SR. HERNAN MARCELO MARCOS EN LOS TERMINOS DE",
+ "provision": "acts/resolucion/2010/1459-2010-t0-r9#pre",
+ "quoted_words": "que\nque",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1459&Ano=2010&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002ch2k9b",
+ "proof_ids": []
+}

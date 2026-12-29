@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bd414aeb510011070b9185ba606d4bde",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/5380",
+ "act_title": "DECRETO N° 5380 DE 09 DE FEVEREIRO DE 2026",
+ "provision": "acts/decreto/2026/5380#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2d5c3ef6-179c-4350-bb58-c55566979f68/resource/cb5691bd-f4f5-449d-9085-884ec4377e53/download/cigadados_publicacoes_2026_02_09_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006344x0e",
+ "proof_ids": []
+}

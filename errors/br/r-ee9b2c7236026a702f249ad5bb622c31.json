@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ee9b2c7236026a702f249ad5bb622c31",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2021/2.922",
+ "act_title": "LEI Nº 2.922/2021",
+ "provision": "acts/lei/2021/2.922#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/32152339-6082-46ca-825a-65ae176574f1/resource/f92df419-a9b5-430f-b7f5-d0e77bf69458/download/cigadados_publicacoes_2021_08_11.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0062cdd63",
+ "proof_ids": []
+}

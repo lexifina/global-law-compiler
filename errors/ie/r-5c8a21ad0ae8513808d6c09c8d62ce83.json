@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5c8a21ad0ae8513808d6c09c8d62ce83",
+ "country": "ie",
+ "kind": "Repeated word",
+ "act": "acts/1999/23-electricity-regulation-act-1999",
+ "act_title": "Electricity Regulation Act 1999",
+ "provision": "acts/1999/23-electricity-regulation-act-1999#sec:2",
+ "quoted_words": "in in",
+ "reason": "same token",
+ "official_url": "https://www.irishstatutebook.ie/eli/1999/act/23/enacted/en/html",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:00vtprm86",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:da6d374d95bcd61608652e6d95fd3d98",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2010/acuerdo-de-concejo-0060-2010-mpy",
+ "act_title": "Acuerdo de Concejo N.° 0060-2010-MPY",
+ "provision": "acts/acuerdo-de-concejo/2010/acuerdo-de-concejo-0060-2010-mpy#title:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3027498/ACC0060-2010.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a883119",
+ "proof_ids": []
+}

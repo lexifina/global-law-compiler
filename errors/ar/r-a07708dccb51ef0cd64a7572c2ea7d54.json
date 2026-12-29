@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a07708dccb51ef0cd64a7572c2ea7d54",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/1998/decreto-1998-2069",
+ "act_title": "Nombre Calles - Decreto 2069/98",
+ "provision": "acts/decretos/1998/decreto-1998-2069#text",
+ "quoted_words": "la la",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=8446",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g315pd9",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:484fb5af9eaafb0cd4c037d336819498",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2020/226",
+ "act_title": "DECRETO Nº 226/2020",
+ "provision": "acts/decreto/2020/226#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d21b1d7b-52ec-4b57-b846-0f2555dd7af4/resource/847a4470-ca90-43c1-a572-a02c9bfd53bf/download/cigadados_publicacoes_2020_06_30.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009154cf2",
+ "proof_ids": []
+}

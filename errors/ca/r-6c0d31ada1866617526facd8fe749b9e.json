@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6c0d31ada1866617526facd8fe749b9e",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/1994/law-1994-nwt-reg-094-94-6a8b21a3",
+ "act_title": "Northwest Territories Divorce Rules",
+ "provision": "acts/regulation/1994/law-1994-nwt-reg-094-94-6a8b21a3#text",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aep2t5a",
+ "proof_ids": []
+}

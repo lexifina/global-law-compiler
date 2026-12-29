@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5d592fdae55768a73eb59a9dde625a30",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2023/129-2023-t9-r9",
+ "act_title": "Resolución FS ENARGAS N° 129/2023 - ARTÍCULO 1°: SANCIONAR A COOPERATIVA DE PROVISIÓN DE AGUA POTABLE GAS NATURAL OBRAS Y SERVICIOS PÚBLICOS Y ASISTENCIALES DE RECREO LIMITADA CON UN APERCIBIMIENTO DE ACUERDO A LO ESTABLECIDO EN EL PUNTO 10.5 CAPÍTULO X DE LAS REGLAS BÁSICAS DE LA LICENCIA DE DISTRIBUCIÓN APROBADAS POR DECRETO N.º 225",
+ "provision": "acts/resolucion/2023/129-2023-t9-r9#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=9&Numero=129&Ano=2023&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002dce067",
+ "proof_ids": []
+}

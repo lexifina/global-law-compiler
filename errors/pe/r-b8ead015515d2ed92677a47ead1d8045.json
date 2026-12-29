@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b8ead015515d2ed92677a47ead1d8045",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/decreto-de-alcaldia/2008/decreto-de-alcaldia-008-2008-mdi",
+ "act_title": "Aprueban adecuación del Cronograma de Elecciones de los representantes de la Sociedad Civil ante el Consejo de Coordinación Local Distrital",
+ "provision": "acts/decreto-de-alcaldia/2008/decreto-de-alcaldia-008-2008-mdi#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://busquedas.elperuano.pe/api/archivo/file/9v44K542qnE8brTlS7YNyo/*/229420-2.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp8av48",
+ "proof_ids": []
+}

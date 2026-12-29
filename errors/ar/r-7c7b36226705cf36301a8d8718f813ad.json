@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7c7b36226705cf36301a8d8718f813ad",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1993/20-1993-t0-r9",
+ "act_title": "Resolución ENARGAS N° 20/1993 - APRUEBANSE LAS \\\" NORMAS ARGENTINAS MINIMAS DE SEGURIDAD PARA EL TRANSPORTE Y DISTRIBUCION DE GAS NATURAL Y OTROS GASES POR CA¥ERIAS- N.A.G.100\\\" LAS QUE SERAN DE APLICACION OBLIGATORIA A PARTIR DEL DIA SIGUIENTE DE LA PUBLICACION DE LA PRESENTE PARA TODAS LAS ACTIVIDADES DE TRANSPORTE Y DISTRIBUCION",
+ "provision": "acts/resolucion/1993/20-1993-t0-r9#doc:3/art:1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=20&Ano=1993&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bqw2f6",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3934eba50f1fec24129e3d106b3af3d4",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/code/1910/general-ordinances",
+ "act_title": "Charter and Ordinances of the City of Atlanta — Ordinances (Code of 1910)",
+ "provision": "acts/code/1910/general-ordinances#sec:670",
+ "quoted_words": "shall shall",
+ "reason": "same token",
+ "official_url": "https://archive.org/download/charterordinance00atla/charterordinance00atla.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0255bvdb3",
+ "proof_ids": []
+}

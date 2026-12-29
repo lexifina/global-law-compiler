@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3ad3576efe9506fe08e9b11a29160f84",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/05010_PLU_20181126",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Aspres-sur-Buëch",
+ "provision": "acts/reglement/2018/05010_PLU_20181126#art:24",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_05010/19c522a10a24e057af2fb24500857e58/05010_reglement_20180907.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jtzz0cb",
+ "proof_ids": []
+}

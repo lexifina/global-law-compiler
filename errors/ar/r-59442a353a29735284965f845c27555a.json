@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:59442a353a29735284965f845c27555a",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2008/243-2008-t0-r9",
+ "act_title": "Resolución ENARGAS N° 243/2008 - SE RESUELVE: ADJUDICAR EL CONCURSO PUBLICO Nº 03/2007 POR EL PLAZO DE 12 MESES A LA FIRMA SEGURIDAD INTELIGENTE S.A QUIEN RESULTO LA MEJOR OFERTA ECONOMICA Y SU COTIZACION HORA/HOMBRE RESULTA AJUSTADO A LOS VALORES ACTUALIZADOS QUE ESTABLECE LA CAMARA ARGENTINA DE EMPRESAS DE SEGURIDAD E INVESTIGACI",
+ "provision": "acts/resolucion/2008/243-2008-t0-r9#text",
+ "quoted_words": "que\nque",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=243&Ano=2008&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cat418",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6b657b6251b033c26ef5a557e59be446",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2016/60517_PLU_20161118",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Puiseux-le-Hauberger",
+ "provision": "acts/reglement/2016/60517_PLU_20161118#title:ii~2",
+ "quoted_words": "il il",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_60517/73fe27bb9039b3c703ffdf30018dbb30/60517_reglement_20161118.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6dar9f",
+ "proof_ids": []
+}

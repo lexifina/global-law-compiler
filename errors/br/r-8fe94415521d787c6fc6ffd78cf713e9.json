@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8fe94415521d787c6fc6ffd78cf713e9",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/1990/decreto-99226-1990-04-27",
+ "act_title": "Decreto nº 99.226, de 27 de Abril de 1990",
+ "provision": "acts/decreto/1990/decreto-99226-1990-04-27#text",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://bd-rest.camara.leg.br/server/api/core/bitstreams/a791f435-a6bd-44c6-8b6b-9b6bd8bf37bc/content",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:009qjvxf5",
+ "proof_ids": []
+}

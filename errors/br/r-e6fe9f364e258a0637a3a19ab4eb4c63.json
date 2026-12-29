@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e6fe9f364e258a0637a3a19ab4eb4c63",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/87",
+ "act_title": "DECRETO Nº 87/2024 DE 20 JUNHO DE 2024",
+ "provision": "acts/decreto/2024/87#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6317b737-4a69-4add-9194-bf7b6541d676/resource/9bdee3c2-4465-47ea-8980-43b91d0ce24c/download/cigadados_publicacoes_2024_06_20_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0080fys9a",
+ "proof_ids": []
+}

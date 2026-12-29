@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:66980ebc301d4d9053c810c4c0b38cd2",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2677-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2677/2002 - SANCIONASE A METROGAS S.A. CON UNA MULTA DE $ 20.000 POR EL INCUMPLIMIENTO DEL NIVEL DE REFERENCIA PREVISTO PARA EL INDICE GESTION DE FACTURACION Y CON UNA MULTA DE $ 20.000 POR EL INCUMPLIMIENTO DEL NIVEL DE REFERENCIA PREVISTO PARA EL INDICE GESTION DE PRESTACIONES.",
+ "provision": "acts/resolucion/2002/2677-2002-t0-r9#doc:2/art:2~2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2677&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c34ade",
+ "proof_ids": []
+}

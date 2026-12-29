@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:037125299ad5f057f31ea8952447f6f7",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/ucc",
+ "act_title": "Uniform Commercial Code (UCC)",
+ "provision": "code/ucc#sec:12~9",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026brg599",
+ "proof_ids": []
+}

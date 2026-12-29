@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "c12a1d31e66f8919c6010eaf7374",
+ "country": "be",
+ "kind": "Numbers and dates",
+ "act": "be/arrete/brussels-capital/2021/2021041847",
+ "act_title": "6 mai 2021. - Arrêté du Gouvernement de la Région de Bruxelles Capitale fixant la répartition des postes et des subventions en matière d'insertion professionnelle de jeunes issus de l'Alternance au sein des administrations communales pour l'année scolaire 2021-2022",
+ "provision": "arrete/brussels-capital/2021/2021041847#art:4",
+ "quoted_words": "Communes/Gemeenten\n\nNombre de postes Aantal betrekkingen\n\nMontant maximum octroyé Toegekend maximum bedrag\n\nAnderlecht\n\n9\n\n108 000,00€\n\nAuderghem/Oudergem\n\n7\n\n84 000,00€\n\nBerchem-Sainte-Agathe\n\n2\n\n24 000,00€\n\nBruxelles-Ville/Stad Brussel\n\n9\n\n108 000,00€\n\nEvere\n\n3\n\n36 000,00€\n\nForest/Vorst\n\n3\n\n36 000,00€\n\nGanshoren\n\n1\n\n12 000,00€\n\nIxelles/Elsene\n\n5\n\n60 000,00€\n\nJette\n\n9\n\n108 000,00€\n\nKoekelberg\n\n2\n\n24 000,00€\n\nMolenbeek-St-Jean/St-Jans-Molenbeek\n\n9\n\n108 000,00€\n\nSaint-Gilles/Sint-Gillis\n\n4\n\n48 000,00€\n\nSaint-Josse/Sint-Joost\n\n2\n\n24 000,00€\n\nSchaerbeek/Schaarbeek\n\n5\n\n60 000,00€\n\nWatermael-Boitsfort/Watermaal-Bosvoorde\n\n4\n\n48 000,00€\n\nWoluwe-Saint-Lambert/Sint-Lambrechts-Woluwe\n\n3\n\n36 000,00€\n\nWoluwe-Saint-Pierre/Sint-Pieters-Woluwe\n\n3\n\n36 000,00€\n\nTotal/Totaal\n\n83\n\n960 000,00€",
+ "reason": "The 17 commune post counts (9, 7, 2, 9, 3, 3, 1, 5, 9, 2, 9, 4, 2, 5, 4, 3, 3) sum to 80, yet the table states \"Total/Totaal 83\". The euro column (12,000 € per post) correctly sums to 960,000 €, which equals 80 posts and matches the art. 1 global amount. The stated post total is therefore an arithmetic fault in the published allocation table.",
+ "official_url": "https://etaamb.openjustice.be/fr/2021041847.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0055f4m02",
+ "proof_ids": []
+}

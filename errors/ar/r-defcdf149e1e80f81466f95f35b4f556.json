@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:defcdf149e1e80f81466f95f35b4f556",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/1998/221-1998-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 221/1998 - \\\" MUSSUTI MIGUEL ANGEL C/METROGAS S.A.\\\" CONFIRMA LAS SANCIONES DE SUSPENSION POR 2 A¥OS Y DE INHABILITACION POR 5 A¥OS QUE METROGAS LE APLICO AL INSTALADOR MATRICULADO.",
+ "provision": "acts/resolucion-mj/1998/221-1998-t1-r9#text",
+ "quoted_words": "las\nlas",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=221&Ano=1998&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002btpkd7",
+ "proof_ids": []
+}

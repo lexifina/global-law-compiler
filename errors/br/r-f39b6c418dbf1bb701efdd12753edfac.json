@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f39b6c418dbf1bb701efdd12753edfac",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/7.046",
+ "act_title": "DECRETO Nº 7.046, DE 24 DE JUNHO DE 2016",
+ "provision": "acts/decreto/2016/7.046#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/dbb8f97d-7834-4017-9962-ecbede528eec/resource/16369fe9-9b58-4240-b24b-41286832e496/download/cigadados_publicacoes_2016_06_29.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007a540b8",
+ "proof_ids": []
+}

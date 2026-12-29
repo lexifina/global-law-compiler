@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8720dfc8c7e919d3ec383df738e7103a",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/1025",
+ "act_title": "DECRETO N° 1025",
+ "provision": "acts/decreto/2016/1025#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/0b3d6698-ebec-42ad-9e75-7b90a398ff55/resource/04017758-fead-4253-a63f-8eadafafb501/download/cigadados_publicacoes_2016_02_24.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0098pv62a",
+ "proof_ids": []
+}

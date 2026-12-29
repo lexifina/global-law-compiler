@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:16c7b26c4a8157a1625d227eb0e5b31c",
+ "country": "br",
+ "kind": "Punctuation",
+ "act": "acts/decreto/2025/3.645",
+ "act_title": "DECRETO Nº 3.645/2025",
+ "provision": "acts/decreto/2025/3.645#par:1~4",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a53230b8-61c9-4d91-b1a3-9babed289ec7/resource/46f4d4ee-c1db-49f5-bd83-9ec9b1a49378/download/cigadados_publicacoes_2025_10_14_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006y10hf0",
+ "proof_ids": []
+}

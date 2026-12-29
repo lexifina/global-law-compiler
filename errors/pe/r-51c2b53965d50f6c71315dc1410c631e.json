@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:51c2b53965d50f6c71315dc1410c631e",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2024/acuerdo-de-concejo-136-2024-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 136-2024-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2024/acuerdo-de-concejo-136-2024-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/7097689/6101477-am136-2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqdyb00",
+ "proof_ids": []
+}

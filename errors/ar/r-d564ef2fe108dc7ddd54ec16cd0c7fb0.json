@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d564ef2fe108dc7ddd54ec16cd0c7fb0",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/1998/203-1998-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 203/1998 - RECLAMO DRCU N§ 362 \\\" DUMIT ALBERTO C/DISTRIBUIDORA DE GAS CUYANA S.A. S/RECLAMO POR COBRO DE CARGO INCORRECTO \\\". CONFIRMA PARCIALMENTE LO RESUELTO POR EL FUNCIONARIO INTERVINIENTE EN RELACION AL RECLAMO DE REF.. SE DEJA SIN EFECTO LO RESUELTO POR EL FUNCIONARIO INTERVINIENTE RESPECTO DEL REINTEGRO",
+ "provision": "acts/resolucion-mj/1998/203-1998-t1-r9#text",
+ "quoted_words": "en\nen",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=203&Ano=1998&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002btp125",
+ "proof_ids": []
+}

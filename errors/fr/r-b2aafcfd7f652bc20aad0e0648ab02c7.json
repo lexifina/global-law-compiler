@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b2aafcfd7f652bc20aad0e0648ab02c7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/21273_PLU_20260127",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Fleurey-sur-Ouche",
+ "provision": "acts/reglement/2026/21273_PLU_20260127#art:iv",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_21273/d2e3829be66b1e726c8d2a60556975fd/21273_reglement_20260127.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jxke7c4",
+ "proof_ids": []
+}

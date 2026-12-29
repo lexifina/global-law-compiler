@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a29a741c58ee635a1b78d000cbf5f201",
+ "country": "it",
+ "kind": "Repeated word",
+ "act": "acts/statuto/2009/statuto-2009-3e245cdb07bd",
+ "act_title": "Statuto comunale",
+ "provision": "acts/statuto/2009/statuto-2009-3e245cdb07bd#art:4",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://burp.regione.puglia.it/documents/20135/432191/COMUNE+DI+MOTTOLA+%28Taranto%29+%28id+5113568%29.pdf/1df48d8c-b628-763f-c35e-3e3fdf1f14ec?version=1.0&t=1622716268449",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "it",
+ "provision_key": "p:01bxxf8d1",
+ "proof_ids": []
+}

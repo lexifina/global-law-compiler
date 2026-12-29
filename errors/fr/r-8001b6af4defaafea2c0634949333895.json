@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8001b6af4defaafea2c0634949333895",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2018/42011_PLU_20181009",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Balbigny",
+ "provision": "acts/reglement/2018/42011_PLU_20181009#sec:i~7",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42011/1e43fd446c265faf27401134241db5aa/42011_reglement_20181009.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jv4pccf",
+ "proof_ids": []
+}

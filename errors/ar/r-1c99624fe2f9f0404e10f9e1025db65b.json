@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1c99624fe2f9f0404e10f9e1025db65b",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/boletines/2025/boletin-2025-1042",
+ "act_title": "Boletin Oficial 1042",
+ "provision": "acts/boletines/2025/boletin-2025-1042#pre",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/index.php?option=com_content&view=article&id=13423",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g288bdd",
+ "proof_ids": []
+}

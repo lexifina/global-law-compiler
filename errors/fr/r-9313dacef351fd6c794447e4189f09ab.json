@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9313dacef351fd6c794447e4189f09ab",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/85307_PLU_20210218",
+ "act_title": "Règlement écrit du plan local d’urbanisme de La Faute-Sur-Mer",
+ "provision": "acts/reglement/2021/85307_PLU_20210218#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_85307/5993168c4a7875f7ec7c406fdb8f7aeb/85307_reglement_20210218.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jya8207",
+ "proof_ids": []
+}

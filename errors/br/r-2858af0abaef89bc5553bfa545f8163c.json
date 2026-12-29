@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2858af0abaef89bc5553bfa545f8163c",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.665",
+ "act_title": "DECRETO Nº 3.665, \\\"APROVA DESMEMBRAMAENTO DO IMÓVEL URBANO DE PROPRIEDADE DE FERNANDO FREDERICO, FRANCINE FREDERICO E JEFFERSON SANTOS GRUBBA, CONFORME CONSTA",
+ "provision": "acts/decreto/2026/3.665#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/6e709d77-506e-4840-be7f-b0bfb9b9cce7/resource/1cf11ae7-5946-4413-9182-6dd3d141b2d2/download/cigadados_publicacoes_2026_04_28_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086w5tb6",
+ "proof_ids": []
+}

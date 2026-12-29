@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3c7edb3e60fdccd0c722c2abcfd6542b",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2025/yoic-2025-107-c3e50f50",
+ "act_title": "Regulation respecting plebiscites held in conjunction with a general election",
+ "provision": "acts/regulation/2025/yoic-2025-107-c3e50f50#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akpya9f",
+ "proof_ids": []
+}

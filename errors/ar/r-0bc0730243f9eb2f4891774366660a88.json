@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0bc0730243f9eb2f4891774366660a88",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3495-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3495/2006 - SE RESUELVE HACER LUGAR PARCIALMENTE AL RECURSO DE RECONSIDERACION INTERPUESTO POR YPF SA EN LOS TERMINOS DE LA PRESENTE.",
+ "provision": "acts/resolucion/2006/3495-2006-t0-r9#art:2~5",
+ "quoted_words": "del\ndel",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3495&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c8kc6d",
+ "proof_ids": []
+}

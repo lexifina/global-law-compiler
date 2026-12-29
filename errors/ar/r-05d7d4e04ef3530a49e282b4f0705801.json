@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:05d7d4e04ef3530a49e282b4f0705801",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2010/1271-2010-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1271/2010 - RESUELVE: ACLARAR QUE QUEDA COMPRENDIDA DENTRO DE LA INTERPRETACION DEL CONCEPTO DE ACTIVOS ESENCIALES ESTABLECIDA EN EL ART 1º DE LA RESOLUCION ENRG Nº I/1215 DE 05/06/2010 TODA AQUELLA INFORMACION CONTENIDA EN LAS BASES DE DATOS INFORMATICAS QUE RESULTAN IMPRESCINDIBLES Y VIGENTES PARA LA PRESTACI",
+ "provision": "acts/resolucion/2010/1271-2010-t0-r9#pre",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1271&Ano=2010&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cg9818",
+ "proof_ids": []
+}

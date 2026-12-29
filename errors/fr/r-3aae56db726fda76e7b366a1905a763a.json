@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3aae56db726fda76e7b366a1905a763a",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2023/01073_PLU_20231023",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Ceyzérieu",
+ "provision": "acts/reglement/2023/01073_PLU_20231023#ann:3",
+ "quoted_words": "des des",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_01073/9a3c493b2c5ff757eb07cda9b8cd27c1/01073_reglement_20231023.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwk5r33",
+ "proof_ids": []
+}

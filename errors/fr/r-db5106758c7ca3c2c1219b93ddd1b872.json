@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:db5106758c7ca3c2c1219b93ddd1b872",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/68066_PLU_20251208",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Colmar",
+ "provision": "acts/reglement/2025/68066_PLU_20251208#doc:14/art:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_68066/5663195ff53669e49574a283d40b3af8/68066_reglement_20251208.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwyq6a4",
+ "proof_ids": []
+}

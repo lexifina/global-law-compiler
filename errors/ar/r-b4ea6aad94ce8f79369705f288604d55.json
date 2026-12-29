@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b4ea6aad94ce8f79369705f288604d55",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2011/1753-2011-t0-r9",
+ "act_title": "Resolución ENARGAS N° 1753/2011 - RESUELVE: APROBAR LA CONVOCATORIA A CONCURSO PRIVADO Nº 06/2011 INICIADO PARA LA ADQUISICION DE ELEMENTOS DE ELECTRICIDAD SEGUN DETALLE CONTENIDO EN LAS ESPECIFICACIONES TECNICAS DEL PLIEGO DE BASES Y CONDICIONES PARTICULARES QUE REGIRA LA MISMA.",
+ "provision": "acts/resolucion/2011/1753-2011-t0-r9#art:4",
+ "quoted_words": "de\nDe",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=1753&Ano=2011&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cjpk4e",
+ "proof_ids": []
+}

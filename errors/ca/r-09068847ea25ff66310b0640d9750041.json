@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:09068847ea25ff66310b0640d9750041",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2000/ss-1999-c-l-3-01-f0d185f0",
+ "act_title": "The Land Information Services Facilitation Act",
+ "provision": "acts/statute/2000/ss-1999-c-l-3-01-f0d185f0#pre",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahs1gcb",
+ "proof_ids": []
+}

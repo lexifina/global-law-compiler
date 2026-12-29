@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a3686e7367a2a2ea1dd09fe9b5a112e7",
+ "country": "sb",
+ "kind": "Repeated word",
+ "act": "acts/act/1987/act-4-1987-en",
+ "act_title": "Public Trustee Act 1987",
+ "provision": "acts/act/1987/act-4-1987-en#text",
+ "quoted_words": "is is",
+ "reason": "same token",
+ "official_url": "https://parliament.gov.sb/business/acts/files/1987/THE%20PUBLIC%20TRUSTEE%20ACT%201987.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "en",
+ "provision_key": "p:0210dn898",
+ "proof_ids": []
+}

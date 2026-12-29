@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7be54149cbb7eed9b8c7ff8df979249d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/14987",
+ "act_title": "DECRETO Nº 14.987, DE 16 DE JANEIRO DE 2026 - Fixa normas referentes à execução",
+ "provision": "acts/decreto/2026/14987#art:101",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://data.queridodiario.ok.org.br/3534401/2026-01-19/59bc066825b6da74f1a86c53644463161aff395d.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:029m587da",
+ "proof_ids": []
+}

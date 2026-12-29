@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7d2c367017494049a3730476e846be55",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/322",
+ "act_title": "DECRETO Nº 322/2016",
+ "provision": "acts/decreto/2016/322#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/29b7f59f-2d3e-4b03-bc16-229f675324bb/resource/d4f4d052-d7c3-43ba-ba50-1bb8778cdccb/download/cigadados_publicacoes_2016_12_07.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00913zf81",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:95824126538569a8f9fa936bdfbf83df",
+ "country": "pt",
+ "kind": "Repeated word",
+ "act": "legislacao/decreto-governo/1985/32",
+ "act_title": "Decreto do Governo n.º 32/85",
+ "provision": "legislacao/decreto-governo/1985/32#chap:6~2",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-governo/32-1985-180417",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "pt",
+ "provision_key": "p:05j04gw58",
+ "proof_ids": []
+}

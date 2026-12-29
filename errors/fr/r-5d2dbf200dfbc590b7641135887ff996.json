@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5d2dbf200dfbc590b7641135887ff996",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/90093_PLU_20260622",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Sermamagny",
+ "provision": "acts/reglement/2026/90093_PLU_20260622#art:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_90093/52819fd7c9c3cabbf68415bb54ac7094/90093_reglement_20260622.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k2qkp9c",
+ "proof_ids": []
+}

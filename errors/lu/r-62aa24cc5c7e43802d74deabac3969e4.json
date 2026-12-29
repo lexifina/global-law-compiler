@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:62aa24cc5c7e43802d74deabac3969e4",
+ "country": "lu",
+ "kind": "Repeated word",
+ "act": "acts/rc/1961/1961-04-25-n1",
+ "act_title": "Règlement sur la conduite d'eau.",
+ "provision": "acts/rc/1961/1961-04-25-n1#art:14~2",
+ "quoted_words": "dans dans",
+ "reason": "same token",
+ "official_url": "http://data.legilux.public.lu/eli/etat/leg/rc/1961/04/25/n1/jo",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:01hv48ref",
+ "proof_ids": []
+}

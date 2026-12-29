@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0a961d9d0429285ac57cd57cfa3508e7",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1989/rsns-1989-c-93-c99a6ad0",
+ "act_title": "Consumer Reporting Act",
+ "provision": "acts/statute/1989/rsns-1989-c-93-c99a6ad0#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00aerd8a0",
+ "proof_ids": []
+}

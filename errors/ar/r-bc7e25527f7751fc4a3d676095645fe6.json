@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bc7e25527f7751fc4a3d676095645fe6",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3613-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3613/2006 - DECLARAR QUE LA FIRMA NOVADATA S.A. NO CUMPLIO CON LOS REQUISITOS FORMALES EXIGIDOS EN LA PRESENTE CONTRATACION AL NO DAR RESPUESTA A LO SOLICITADO MEDIANTE NOTA ENRG. N° 6229 CALIFICAR A SERVICIOS GLOBALES DE INFORMATICA S.A. COMO EMPRESA NO EXIGIBLE PARA PARTICIPAR EN EL PRESENTE PROCEDIMIENTO DE",
+ "provision": "acts/resolucion/2006/3613-2006-t0-r9#doc:2/art:1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3613&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c9a99e",
+ "proof_ids": []
+}

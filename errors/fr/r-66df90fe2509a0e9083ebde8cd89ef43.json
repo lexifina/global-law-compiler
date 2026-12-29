@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:66df90fe2509a0e9083ebde8cd89ef43",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/69285_PLU_20241104",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Pusignan",
+ "provision": "acts/reglement/2024/69285_PLU_20241104#title:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_69285/00570b5b70888e24229053be9a8d871c/69285_reglement_20241104.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6dbvd7",
+ "proof_ids": []
+}

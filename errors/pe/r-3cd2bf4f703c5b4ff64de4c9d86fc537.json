@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3cd2bf4f703c5b4ff64de4c9d86fc537",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2017/acuerdo-de-concejo-025-2017-mpc",
+ "act_title": "Acuerdo de Concejo N.° 025-2017-MPC",
+ "provision": "acts/acuerdo-de-concejo/2017/acuerdo-de-concejo-025-2017-mpc#pre",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2317858/Acuerdo%20de%20Concejo.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pnf3tf8",
+ "proof_ids": []
+}

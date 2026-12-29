@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7c190ea408abf623fde49220a91da412",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/89",
+ "act_title": "DECRETO N.º 89/22, DE 13 DE MAIO DE 2022",
+ "provision": "acts/decreto/2022/89#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/f22859c4-6c3a-48b6-a305-ddfd7d0e10c5/resource/7768a475-e4e5-4a2f-bc0e-21fe65377de8/download/cigadados_publicacoes_2022_05_19.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:009kw8s30",
+ "proof_ids": []
+}

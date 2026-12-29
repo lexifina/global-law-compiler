@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:75fe62bad2782e2dcc7a2ad5c2e05b1d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/51",
+ "act_title": "DECRETO 51/2016",
+ "provision": "acts/decreto/2016/51#art:2",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/0c7073ac-8ab6-4bc8-b75f-7db8cc25ed43/resource/cb3c917e-aa21-420c-90db-f78f4ec980cc/download/cigadados_publicacoes_2016_07_12.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006hm3b62",
+ "proof_ids": []
+}

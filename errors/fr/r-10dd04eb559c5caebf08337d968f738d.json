@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:10dd04eb559c5caebf08337d968f738d",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/73171_PLU_20210927",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montmélian",
+ "provision": "acts/reglement/2021/73171_PLU_20210927#chap:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_73171/0c562c5873c1c7eb8bc08e638f643eca/73171_reglement_20210927.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vfj663",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c37e0a9c27f113c3a76b532e2745c6bd",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1979/rss-1978-c-w-6-d4641da5",
+ "act_title": "The Water Power Act",
+ "provision": "acts/statute/1979/rss-1978-c-w-6-d4641da5#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahtakbc",
+ "proof_ids": []
+}

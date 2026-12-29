@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:28cd80fc79d65c4548ee44164c2e9155",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/6.544",
+ "act_title": "DECRETO Nº 6.544, DE 09 DE JULHO DE 2025",
+ "provision": "acts/decreto/2025/6.544#art:3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/b2ba0a71-d97a-47dc-92ad-db5ee1f508bd/resource/735e9caa-8102-4abc-abbc-78d6c7c9cbe0/download/cigadados_publicacoes_2025_07_09_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008jssz1e",
+ "proof_ids": []
+}

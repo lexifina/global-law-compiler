@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4db3daf71811efb37ed7529063680848",
+ "country": "br",
+ "kind": "Punctuation",
+ "act": "acts/decreto/2018/2.345",
+ "act_title": "DECRETO Nº 2.345, DE 13 DE ABRIL DE 2018.",
+ "provision": "acts/decreto/2018/2.345#art:1",
+ "quoted_words": ")",
+ "reason": "unmatched",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/13b93841-fae9-4ec2-8ca5-3ded7b5c6d40/resource/61af2370-92b2-4fbe-b502-57adef117615/download/cigadados_publicacoes_2018_04_17.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0085g6a97",
+ "proof_ids": []
+}

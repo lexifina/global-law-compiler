@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:95bd1f9d4a164ebe2ca129ac56b51428",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/3.574",
+ "act_title": "DECRETO Nº 3.574, DE 25.07.2025. “APROVA A RETIFICAÇÃO DE IMÓVEL URBANO DE PROPIEDADE DE ALZIRA LEMOS DE OLIVEIRA, CONFORME ESPECIFICADO",
+ "provision": "acts/decreto/2025/3.574#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/288d969f-1301-4d5f-b3d7-83e6e497320a/resource/4576c419-3c67-431d-90b1-80615d54d149/download/cigadados_publicacoes_2025_08_04_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008717885",
+ "proof_ids": []
+}

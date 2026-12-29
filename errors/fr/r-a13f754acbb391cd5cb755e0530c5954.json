@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a13f754acbb391cd5cb755e0530c5954",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/44038_PLU_20260303",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chauvé",
+ "provision": "acts/reglement/2026/44038_PLU_20260303#chap:i",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44038/8f4728bb4eecbbc25737cbc1e1fe9454/44038_reglement_20260303.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v4evf6",
+ "proof_ids": []
+}

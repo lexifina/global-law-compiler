@@ -3,8 +3,8 @@ import DateFaults
 /-!
 # Printed dates that cannot be right
 
-Each theorem is about the date words of one act, given above it with the key of their error record (`key`), the country
-(`cc`) and the act. `NoSuchDate y m d n`: the month has `n` days and the printed day is not one of them.
+Each theorem is about the date words of one act. The comment above a theorem, where there is one, gives the key of the
+error record (`key`), the country (`cc`) and the act. `NoSuchDate y m d n`: the month has `n` days and the printed day is not one of them.
 `WrongWeekday y m d w r`: the date is real and falls on weekday `r`, not on the printed `w` (Monday = 0 … Sunday = 6).
 Both are in lib/DateFaults.lean, where the checkers are proved sound and complete against the Gregorian rules.
 Encoded: the printed numbers and weekday name. Not encoded: which part of the printed date is the slip.
@@ -69,7 +69,6 @@ theorem wd_dea50fb4c23e4a0b : WrongWeekday 2022 3 16 0 2 := wrongWeekday (by dec
 theorem cal_0a0449c953730306 : NoSuchDate 2019 4 31 30 := noSuchDate (by decide)
 -- key=f2f95b0dc3097a098ea730f404b0 cc=fr act=2009/02/arrete-2009-02-10-301528 words="lundi 10 mars 2009"
 theorem wd_0b3855f01994f945 : WrongWeekday 2009 3 10 0 1 := wrongWeekday (by decide)
---
 theorem cal_b1cc976aa33e6c8d : NoSuchDate 1979 2 31 28 := noSuchDate (by decide)
 -- key=ad7713540ed0015fcc88eae69aab cc=fr act=2010/09/arrete-2010-09-23-862841 words="mercredi 28 septembre 2010"
 theorem wd_42304a7be1475e6c : WrongWeekday 2010 9 28 2 1 := wrongWeekday (by decide)
@@ -519,7 +518,6 @@ theorem wd_bbe8bacca68df7b6 : WrongWeekday 2015 4 2 1 3 := wrongWeekday (by deci
 theorem wd_5cda748b681cc87e : WrongWeekday 2010 11 24 0 2 := wrongWeekday (by decide)
 -- key=03f25c0310656ca8abcd9ad36930 cc=tg act=decisions/1938/554-fixant-la-valeur-des-index-entrant-dans-la-formule-de-reajus words="31 juin 1938"
 theorem cal_dddba207817528cc : NoSuchDate 1938 6 31 30 := noSuchDate (by decide)
---
 theorem cal_09a4d4d4712bd714 : NoSuchDate 1976 2 30 29 := noSuchDate (by decide)
 -- key=dd52c7be2824517e078ed4a5d073 cc=fr act=2022/08/arrete-2022-07-28-160794 words="lundi 16 février 2023"
 theorem wd_7f20caf143f7d914 : WrongWeekday 2023 2 16 0 3 := wrongWeekday (by decide)

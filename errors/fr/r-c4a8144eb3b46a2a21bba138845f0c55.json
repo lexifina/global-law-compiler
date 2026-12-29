@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c4a8144eb3b46a2a21bba138845f0c55",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2019/17056_PLU_20191112",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bougneau",
+ "provision": "acts/reglement/2019/17056_PLU_20191112#sec:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_17056/d7118b404ac97ed93ddc01d565ee7901/17056_reglement_20191112.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvhytf8",
+ "proof_ids": []
+}

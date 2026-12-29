@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c000076233e3a6b204a0b6224e144462",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2022/decreto-2022-73",
+ "act_title": "Decreto 73/2022 (Boletín Oficial 875)",
+ "provision": "acts/decretos/2022/decreto-2022-73#art:1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial_875.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g09kp73",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:0393d689e171c3921ee267330e30bddd",
+ "country": "au",
+ "kind": "Wording",
+ "act": "acts/C2007A00160",
+ "act_title": "Higher Education Endowment Fund Act 2007",
+ "provision": "acts/C2007A00160#sec:42",
+ "quoted_words": "as",
+ "reason": "missing",
+ "official_url": "https://api.prod.legislation.gov.au/v1/documents/find(titleId='C2007A00160',asAtSpecification='AsMade',type='Primary',format='Pdf',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "en",
+ "provision_key": "p:0033qs922",
+ "proof_ids": []
+}

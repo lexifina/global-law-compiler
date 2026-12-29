@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:cf4ab6a54a92fd9f9d58326fa28005d3",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/1998/706-1998-t0-r9",
+ "act_title": "Resolución ENARGAS N° 706/1998 - CONSTITUIR SERVIDUMBRE A FAVOR DE CAMUZZI GAS DEL SUR S.A. - GASODUCTO F.A.P.A",
+ "provision": "acts/resolucion/1998/706-1998-t0-r9#pre",
+ "quoted_words": "del\ndel",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=706&Ano=1998&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bv0g60",
+ "proof_ids": []
+}

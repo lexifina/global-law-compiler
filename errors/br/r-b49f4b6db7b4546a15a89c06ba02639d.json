@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b49f4b6db7b4546a15a89c06ba02639d",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/63369",
+ "act_title": "DECRETO Nº 63.369, DE 23 DE ABRIL DE 2024",
+ "provision": "acts/decreto/2024/63369#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://plpconsulta.saopaulo.sp.leg.br/Forms/MostrarArquivo?ID=20861&TipArq=1",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0094cbp15",
+ "proof_ids": []
+}

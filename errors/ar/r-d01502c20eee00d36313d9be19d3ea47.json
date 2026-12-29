@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d01502c20eee00d36313d9be19d3ea47",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2005/3302-2005-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3302/2005 - AUTORIZASE A GASNOR S.A. LA EJECUCION DE LA OBRA \\\" PROVISION DE GAS NATURAL A LA LOC. DE PURMAMARCA DEPTO. TUMBAYA PROV. JUJUY.",
+ "provision": "acts/resolucion/2005/3302-2005-t0-r9#art:2",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3302&Ano=2005&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c75kda",
+ "proof_ids": []
+}

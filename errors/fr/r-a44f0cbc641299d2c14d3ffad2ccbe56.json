@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a44f0cbc641299d2c14d3ffad2ccbe56",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200067650_PLUi_20260226",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC Houve - Pays Boulageois",
+ "provision": "acts/reglement/2026/200067650_PLUi_20260226#doc:17/sec:2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200067650/19efdb373fda51427178540e165f53e4/200067650_reglement_20260226.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jweew80",
+ "proof_ids": []
+}

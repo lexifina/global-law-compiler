@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f05737105f18b1bbe9f5217d9141f7c7",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2017/76385_PLU_20170529",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Limésy",
+ "provision": "acts/reglement/2017/76385_PLU_20170529#doc:2/title:2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_76385/415bcfeb0aa7adf7ad5c9b0bca6e6b70/76385_reglement_20170529.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vdxv27",
+ "proof_ids": []
+}

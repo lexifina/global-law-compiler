@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eec5cdfc6ac84b84e0bc1be41b6bccc8",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/57129_PLU_20260421",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Charly-Oradour",
+ "provision": "acts/reglement/2026/57129_PLU_20260421#art:16",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57129/23bdc04bedc354ffe5600849eaea8a98/57129_reglement_20260421.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jwp4677",
+ "proof_ids": []
+}

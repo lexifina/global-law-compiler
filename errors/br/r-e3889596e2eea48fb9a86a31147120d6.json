@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e3889596e2eea48fb9a86a31147120d6",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/7.935",
+ "act_title": "DECRETO Nº 7.935, DE 10 DE JANEIRO DE 2024",
+ "provision": "acts/decreto/2024/7.935#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a8bbeb6a-cba2-4eba-ac6b-a64fa92e7543/resource/fb824158-383d-4e63-93a0-7a62057d5ba3/download/cigadados_publicacoes_2024_01_16_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006tmy868",
+ "proof_ids": []
+}

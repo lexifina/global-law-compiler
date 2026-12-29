@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:a59d52d0f153cb3985c38c73bfa03dd2",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200023414_PLUi_20260504",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — Métropole Rouen Normandie",
+ "provision": "acts/reglement/2026/200023414_PLUi_20260504#doc:8/art:8",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200023414/3a1fe4666e83c4072810c3ad70251ffa/200023414_reglement_20260504.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzeds4a",
+ "proof_ids": []
+}

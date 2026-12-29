@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9ec11016628ef02295890f653f928a84",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/ordenanza/2026/8864",
+ "act_title": "SAN FERNANDO DEL VALLE DE CATAMARCA,9 de Abril de 2026.",
+ "provision": "acts/ordenanza/2026/8864#art:3",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8864.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05kgkr75c",
+ "proof_ids": []
+}

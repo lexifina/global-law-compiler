@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:27e467cdb39b8db4ecc11e9d4ae76c70",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/alta-reg-168-2000-f6db3802",
+ "act_title": "Condominium Property Regulation",
+ "provision": "acts/regulation/2026/alta-reg-168-2000-f6db3802#part:3.1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:029mdvh85",
+ "proof_ids": []
+}

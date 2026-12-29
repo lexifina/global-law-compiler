@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5ca08c27c8a70f60fc78dc17917ef3d0",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2017/20190903-35039-p113-3",
+ "act_title": "Decreto 74-2017 (Congreso Nacional)",
+ "provision": "acts/decreto/2017/20190903-35039-p113-3#art:1",
+ "quoted_words": "por por",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rc6825d",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2559def77f18e56852fd5e8f9db91084",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2021/20210608-35622-p1-1",
+ "act_title": "Decreto 33-2021 (Congreso Nacional)",
+ "provision": "acts/decreto/2021/20210608-35622-p1-1#art:1",
+ "quoted_words": "para para",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rcahyb0",
+ "proof_ids": []
+}

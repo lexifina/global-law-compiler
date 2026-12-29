@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b678fc6e62b84c0d6d6de174cc75e063",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/5.045",
+ "act_title": "DECRETO N.º 5.045/2026, DE 18 DE FEVEREIRO DE 2026",
+ "provision": "acts/decreto/2026/5.045#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/2d5c3ef6-179c-4350-bb58-c55566979f68/resource/01f42eb7-ace1-4566-a03c-f70c4265ca2a/download/cigadados_publicacoes_2026_02_23_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007jzcd9c",
+ "proof_ids": []
+}

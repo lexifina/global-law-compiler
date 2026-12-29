@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6c6234b9ea724d706c68d8027da22166",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2019/3.953",
+ "act_title": "LEI Nº 3.953, DE 14 DE FEVEREIRO DE 2019.",
+ "provision": "acts/lei/2019/3.953#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/9a761aec-cf19-4072-8c83-bfdeefb859fd/resource/bf0a7eed-5507-4a90-83a4-4ff223bbbb10/download/cigadados_publicacoes_2019_02_22.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007ak3de0",
+ "proof_ids": []
+}

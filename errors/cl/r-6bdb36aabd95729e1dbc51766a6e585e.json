@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6bdb36aabd95729e1dbc51766a6e585e",
+ "country": "cl",
+ "kind": "Repeated word",
+ "act": "acts/decreto alcaldicio/2018/arauco-7920-2018-10-29",
+ "act_title": "Decreto alcaldicio número 7.920, de 2018.- Aprueba enmienda al Plan Regulador",
+ "provision": "acts/decreto alcaldicio/2018/arauco-7920-2018-10-29#text",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2018/12/14/42229/01/1511310.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:00bk41h62",
+ "proof_ids": []
+}

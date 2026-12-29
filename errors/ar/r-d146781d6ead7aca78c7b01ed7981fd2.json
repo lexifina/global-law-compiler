@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d146781d6ead7aca78c7b01ed7981fd2",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2006/3437-2006-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3437/2006 - SE APRUEBA EL REGIMEN DE AUDITORIAS CONTROL Y PENALIDADES PARA LOS TDM PARA GNC.",
+ "provision": "acts/resolucion/2006/3437-2006-t0-r9#doc:3/art:3",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3437&Ano=2006&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c859bd",
+ "proof_ids": []
+}

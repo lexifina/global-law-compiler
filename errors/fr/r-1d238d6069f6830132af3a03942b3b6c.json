@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1d238d6069f6830132af3a03942b3b6c",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/arrete/2019/c79dbb80-fbc1-4d15-890b-2f68e2c764af",
+ "act_title": "arrêté ordonnant la destruction de pigeons",
+ "provision": "acts/arrete/2019/c79dbb80-fbc1-4d15-890b-2f68e2c764af#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "http://data.captieux.fr/OpenData/0_Actes_administratifs/2019/arrete_ordonnant_la_destruction_de_pigeons_tamponn_20220722104938341291.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:05far7s63",
+ "proof_ids": []
+}

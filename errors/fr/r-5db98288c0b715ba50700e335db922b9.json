@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5db98288c0b715ba50700e335db922b9",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/02408_PLU_20251215",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Laon",
+ "provision": "acts/reglement/2025/02408_PLU_20251215#chap:1~3",
+ "quoted_words": "un un",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_02408/67471fc2586a79da1329e7f6433a1f86/02408_reglement_20251215.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029vcfdf3",
+ "proof_ids": []
+}

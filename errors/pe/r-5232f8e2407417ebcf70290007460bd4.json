@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5232f8e2407417ebcf70290007460bd4",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2019/acuerdo-de-concejo-097-2019-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 097-2019-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2019/acuerdo-de-concejo-097-2019-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/1818273/am097-2019.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pqcwm59",
+ "proof_ids": []
+}

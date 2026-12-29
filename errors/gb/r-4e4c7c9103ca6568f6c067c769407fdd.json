@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4e4c7c9103ca6568f6c067c769407fdd",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/2003/gb-pdgov-conservation-area-document-6316800",
+ "act_title": "Conservation area area appraisal: Preston Candover Conservation Area Appraisal",
+ "provision": "acts/conservation_area_document/2003/gb-pdgov-conservation-area-document-6316800#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.basingstoke.gov.uk/content/page/33849/Preston%20Candover%20Conservation%20Area%20Appraisal.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:00ntek6bb",
+ "proof_ids": []
+}

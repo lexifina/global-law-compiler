@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:85cef84961e78a3ba51a92b3e86b54f9",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/local-law/2020/48",
+ "act_title": "To amend the administrative code of the city of New York, in relation to conforming the New York city energy conservation code to the New York state energy code with amendments unique to construction in the city and incorporate therein provisions of the NYStretch energy code-2020, and to repeal section 28-1001.2 of such administrative code relating to such conforming amendments",
+ "provision": "acts/local-law/2020/48#par:3",
+ "quoted_words": "to to",
+ "reason": "same token",
+ "official_url": "https://www.nyc.gov/assets/buildings/local_laws/ll48of2020.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0266f9qd1",
+ "proof_ids": []
+}

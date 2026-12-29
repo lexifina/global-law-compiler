@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f5f3df000e9d0ebc284e292b5d353746",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/89096_PLU_20210414",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Chemilly-sur-Yonne",
+ "provision": "acts/reglement/2021/89096_PLU_20210414#ann:2",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_89096/8bc2e6fe579c189ccf3324eedf988d84/89096_reglement_20210414.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jws2xbe",
+ "proof_ids": []
+}

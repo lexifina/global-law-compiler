@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fbc66772d9213fe296e0b27ad3013a9d",
+ "country": "gb",
+ "kind": "Repeated word",
+ "act": "acts/conservation_area_document/1988/gb-pdgov-conservation-area-document-6313205",
+ "act_title": "Conservation area area appraisal: Clapham Common",
+ "provision": "acts/conservation_area_document/1988/gb-pdgov-conservation-area-document-6313205#sec:i~2",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://www.wandsworth.gov.uk/media/1587/claphampluscommonplusappraisal.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:05gxdeg2e",
+ "proof_ids": []
+}

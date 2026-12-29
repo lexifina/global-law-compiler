@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e0763a427654335c2f0ec1f15159e72b",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2024/montpelier-2024-04-03",
+ "act_title": "Unified Development Regulations",
+ "provision": "acts/zoning-regulation/2024/montpelier-2024-04-03#chap:510",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Montpelier_Adopted_SubdivisionRegulations_April_2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:02ad37rca",
+ "proof_ids": []
+}

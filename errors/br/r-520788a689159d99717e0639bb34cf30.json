@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:520788a689159d99717e0639bb34cf30",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/3.756",
+ "act_title": "DECRETO Nº 3.756, “APROVA O PARCELAMENTO POR DESDOBRO DE IMÓVEL URBANO DE PROPRIEDADE DE EDISON MIGUEL ZADOROSNY E SUELI TEREZINHA HOSTERT ZADOROSNY, CONFORME ESPECIFICADO",
+ "provision": "acts/decreto/2026/3.756#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/7d82ba47-4318-4ee8-8e55-1d8d294f87f8/resource/d878a032-8043-460e-bc66-4325342846a1/download/cigadados_publicacoes_2026_11_17_1200_1559.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0086vtf67",
+ "proof_ids": []
+}

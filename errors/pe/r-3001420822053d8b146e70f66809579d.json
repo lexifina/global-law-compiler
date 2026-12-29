@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3001420822053d8b146e70f66809579d",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2010/acuerdo-de-concejo-0069-2010-mpy",
+ "act_title": "Acuerdo de Concejo N.° 0069-2010-MPY",
+ "provision": "acts/acuerdo-de-concejo/2010/acuerdo-de-concejo-0069-2010-mpy#art:194",
+ "quoted_words": "del del",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3027508/ACC0069-2010.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01prgpda5",
+ "proof_ids": []
+}

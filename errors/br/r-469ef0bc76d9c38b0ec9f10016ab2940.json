@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:469ef0bc76d9c38b0ec9f10016ab2940",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/lei/2016/5.964",
+ "act_title": "LEI Nº 5.964/2016",
+ "provision": "acts/lei/2016/5.964#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/5fa4f190-381a-477b-acbc-60e9d3c97b9e/resource/4016496d-7c5a-43b3-8cea-d02a0dca4f5c/download/cigadados_publicacoes_2017_01_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006pyyzee",
+ "proof_ids": []
+}

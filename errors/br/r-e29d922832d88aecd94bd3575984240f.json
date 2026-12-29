@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e29d922832d88aecd94bd3575984240f",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/2379",
+ "act_title": "DECRETO Nº 2379/2022, DE 04 DE FEVEREIRO DE 2022",
+ "provision": "acts/decreto/2022/2379#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/d9a8289c-6028-461f-9739-2bc2ea912a63/resource/d73ed3ee-2bd3-4c9e-93aa-1b05c135dddd/download/cigadados_publicacoes_2022_02_04.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006zt97c8",
+ "proof_ids": []
+}

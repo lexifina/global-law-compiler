@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:64abc62656648fc48b3312f5bab9bdc0",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/government-code",
+ "act_title": "Texas Government Code",
+ "provision": "code/government-code#sec:865-11~2",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026zwj625",
+ "proof_ids": []
+}

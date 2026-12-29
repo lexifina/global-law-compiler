@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:496c9be0f0b35515be7b712c0f9c7c57",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2017/20190510-34940-p1-1",
+ "act_title": "Decreto 130-2017 (Congreso Nacional)",
+ "provision": "acts/decreto/2017/20190510-34940-p1-1#art:209",
+ "quoted_words": "de\nde",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rck9289",
+ "proof_ids": []
+}

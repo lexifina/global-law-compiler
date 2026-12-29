@@ -30,14 +30,14 @@ The measured prototypes from the planning work left `main` on 17 December 2026 a
 <!-- downloads:begin -->
 ## Download the errors
 
-Every counted error outside tax acts (82,149 rows on 2026-12-29) as one table; refreshed at most daily. CC0. Columns, checksums, the files per country and how to cite: [docs/downloads.md](docs/downloads.md).
+Every counted error outside tax acts (82,244 rows on 2026-12-29) as one table; refreshed at most daily. CC0. Columns, checksums, the files per country and how to cite: [docs/downloads.md](docs/downloads.md).
 
 | Format | What it holds | Link |
 |---|---|---|
 | CSV | All columns, UTF-8 with BOM, comma separated; opens in Excel and LibreOffice | [current CSV files](https://lexifina.com/global-law/errors) (in the Download menu; split by country code) |
 | Excel (XLSX) | The same rows as a spreadsheet | [errors.xlsx](https://global-law.lexifina.com/errors/v1/downloads/errors.xlsx) (20.5 MB) |
 | Parquet | The same rows, typed, for pandas, R, Spark or DuckDB | [errors.parquet](https://global-law.lexifina.com/errors/v1/downloads/errors.parquet) (13.6 MB) |
-| DuckDB | Table `errors` (the rows) and table `meta` (build date, headline, counting rules) | [errors.duckdb](https://global-law.lexifina.com/errors/v1/downloads/errors.duckdb) (30.4 MB) |
+| DuckDB | Table `errors` (the rows) and table `meta` (build date, headline, counting rules) | [errors.duckdb](https://global-law.lexifina.com/errors/v1/downloads/errors.duckdb) (30.2 MB) |
 <!-- downloads:end -->
 
 ## Getting started

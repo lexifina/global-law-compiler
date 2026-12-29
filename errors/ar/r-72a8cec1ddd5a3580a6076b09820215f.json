@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:72a8cec1ddd5a3580a6076b09820215f",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2483-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2483/2002 - SANCIONASE A GAS NEA S.A. CON UNA MULTA DE $ 10.000 POR EL INCUMPLILMIENTO DE LA RESOL. ENARGAS N§ 1192.",
+ "provision": "acts/resolucion/2002/2483-2002-t0-r9#art:1",
+ "quoted_words": "una\nuna",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2483&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c1gvd7",
+ "proof_ids": []
+}

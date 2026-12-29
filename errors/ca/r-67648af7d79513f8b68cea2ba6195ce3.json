@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:67648af7d79513f8b68cea2ba6195ce3",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2025/law-2025-cqlr-c-s-4-2-r-5-2-0ac636cd",
+ "act_title": "Regulation respecting certain terms of employment applicable to senior administrators of agencies and of public health and social services institutions",
+ "provision": "acts/regulation/2025/law-2025-cqlr-c-s-4-2-r-5-2-0ac636cd#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahg2a19",
+ "proof_ids": []
+}

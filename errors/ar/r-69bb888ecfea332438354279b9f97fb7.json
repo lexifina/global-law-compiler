@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:69bb888ecfea332438354279b9f97fb7",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2002/2605-2002-t0-r9",
+ "act_title": "Resolución ENARGAS N° 2605/2002 - AUTORIZASE A LOS PRESTADORES DEL SERVICIO DE DISTRIB. Y SUBDISTRIB. DE GAS NATURAL A INCLUIR EN LAS RESPECTIVAS FACTURACIONES EL MONTO DEL RECARGO DESTINADO A CONSTITUIR EL FONDO FIDUCIARIO INCLUYENDO EN CADA FACTURA LA LEYENDA \\\"FONDO FIDUCIARIO PARA SUBSIDIOS DE CONSUMOS RESIDENCIALES DE GAS ART. 7",
+ "provision": "acts/resolucion/2002/2605-2002-t0-r9#doc:2/ann:11ii",
+ "quoted_words": "LAS\nLAS",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=2605&Ano=2002&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c2jk7e",
+ "proof_ids": []
+}

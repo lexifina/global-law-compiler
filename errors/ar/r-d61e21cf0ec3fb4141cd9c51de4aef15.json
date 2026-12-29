@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:d61e21cf0ec3fb4141cd9c51de4aef15",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2022/decreto-2022-291",
+ "act_title": "Decreto 291/2022 (Boletín Oficial 878)",
+ "provision": "acts/decretos/2022/decreto-2022-291#text",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "http://servicios.tigre.gov.ar/digesto/documentos/digestos-pdf/Boletin_Oficial878.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:05g0v6mee",
+ "proof_ids": []
+}

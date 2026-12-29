@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b86b1cca1602437cac837ee47212555e",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/1990/9.197",
+ "act_title": "DECRETO 9.197 INSTITUI O PONTO ELETRONICO E REGULAMENTA HORAS EXTRAS",
+ "provision": "acts/decreto/1990/9.197#art:34",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/35a77ce7-5272-4a57-98ab-ea3314c31512/resource/8ff5617d-c616-4a1f-97fa-51e7c5a101ae/download/cigadados_publicacoes_2019_10_31.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0093ba0fb",
+ "proof_ids": []
+}

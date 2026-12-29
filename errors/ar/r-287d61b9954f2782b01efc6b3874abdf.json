@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:287d61b9954f2782b01efc6b3874abdf",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion-mj/1999/253-1999-t1-r9",
+ "act_title": "Resolución MJ ENARGAS N° 253/1999 - EXPTE. 4462 \\\" CENTRAL PIEDRA BUENA S.A. C/CAMUZZI GAS PAMPEANA S.A. S/ART.66 DE LA LEY 24.076.\\\". IMPUTASE A CAMUZZI GAS PAMPEANA S.A. POR SU INCUMPLIMIENTO A LO DISPUESTO EN EL ARTICULO 16 DE LA LEY 24.076 Y A CANTRAL PIEDRA BUENA S.A. POR NO HABER REALIZADO LA OPERACION Y MANTENIMIENTO DE SU GASODU",
+ "provision": "acts/resolucion-mj/1999/253-1999-t1-r9#text",
+ "quoted_words": "por\npor",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=1&Numero=253&Ano=1999&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002bx9b62",
+ "proof_ids": []
+}

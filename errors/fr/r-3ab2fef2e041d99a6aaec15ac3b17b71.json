@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:3ab2fef2e041d99a6aaec15ac3b17b71",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/07260_PLU_20260120",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Lager-Bressac",
+ "provision": "acts/reglement/2026/07260_PLU_20260120#doc:2/art:3.2~6",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_07260/ec6a155c803a93c74886e3a3eb5895d0/07260_reglement_20260120.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k1z4q0f",
+ "proof_ids": []
+}

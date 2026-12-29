@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ad753b75913a5e2a750e68ca6ef946e6",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1979/rss-1978-c-p-23-0b159723",
+ "act_title": "The Prescription Drugs Act",
+ "provision": "acts/statute/1979/rss-1978-c-p-23-0b159723#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahscpd5",
+ "proof_ids": []
+}

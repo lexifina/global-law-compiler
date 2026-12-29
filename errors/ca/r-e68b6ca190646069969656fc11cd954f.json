@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e68b6ca190646069969656fc11cd954f",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/1997/ss-1997-c-d-4-1-2cca435b",
+ "act_title": "The Dental Disciplines Act",
+ "provision": "acts/statute/1997/ss-1997-c-d-4-1-2cca435b#text",
+ "quoted_words": "of of",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahrrc38",
+ "proof_ids": []
+}

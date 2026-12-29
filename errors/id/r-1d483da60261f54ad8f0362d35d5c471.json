@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:1d483da60261f54ad8f0362d35d5c471",
+ "country": "id",
+ "kind": "Repeated word",
+ "act": "peraturan-pemerintah/1991/034-tata-cara-permintaan-paten",
+ "act_title": "Peraturan Pemerintah Nomor 34 Tahun 1991 tentang Tata Cara Permintaan Paten",
+ "provision": "peraturan-pemerintah/1991/034-tata-cara-permintaan-paten#art:38",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://github.com/LawCodex/id",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "id",
+ "provision_key": "p:00v960wbb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:62a5aa594cd7afc186b8b71b55b4e3fe",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/zoning-regulation/2024/2024-01-17",
+ "act_title": "ZONING BYLAW — Town of Peru, Vermont",
+ "provision": "acts/zoning-regulation/2024/2024-01-17#text",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://stateplanningdata.vermont.gov/api/blob/getlegacyfile/Peru_Adopted_ZoningBylaw_January_2024.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:0274skt13",
+ "proof_ids": []
+}

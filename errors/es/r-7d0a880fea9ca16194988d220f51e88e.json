@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7d0a880fea9ca16194988d220f51e88e",
+ "country": "es",
+ "kind": "Repeated word",
+ "act": "estatal/real-decreto/2010/BOE-A-2010-14625",
+ "act_title": "Real Decreto 1133/2010, de 10 de septiembre, por el que se regula la provisión del servicio de información de vuelo de aeródromos (AFIS).",
+ "provision": "estatal/real-decreto/2010/BOE-A-2010-14625#datercera",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14625",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:00hrpqv0a",
+ "proof_ids": []
+}

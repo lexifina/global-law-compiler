@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:39cb6b22380ec185fa5b1350366701c5",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/34342_PLU_20250321",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Viols-en-Laval",
+ "provision": "acts/reglement/2025/34342_PLU_20250321#doc:4/ann:1~2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34342/2a57a74e4d1426e014ff9ead0d9051ce/34342_reglement_20250321.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00k3zfy46",
+ "proof_ids": []
+}

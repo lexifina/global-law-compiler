@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:4c3240ea8f10e24054cd3c7c51fdb857",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2013/acuerdo-de-concejo-0012-2013-mpi",
+ "act_title": "Acuerdo de Concejo N.° 0012-2013-MPI",
+ "provision": "acts/acuerdo-de-concejo/2013/acuerdo-de-concejo-0012-2013-mpi#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3088416/ACUERDO%20DE%20CONCEJO%20N%C2%B0%200012-2013-MPI.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp72t28",
+ "proof_ids": []
+}

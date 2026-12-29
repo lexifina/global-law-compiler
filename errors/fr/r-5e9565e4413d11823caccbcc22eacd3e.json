@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5e9565e4413d11823caccbcc22eacd3e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2021/83082_PLU_20211214",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Montferrat",
+ "provision": "acts/reglement/2021/83082_PLU_20211214#art:17",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_83082/1e7a9b8676c32582a079c1c3216a8488/83082_reglement_20211214.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzmff0c",
+ "proof_ids": []
+}

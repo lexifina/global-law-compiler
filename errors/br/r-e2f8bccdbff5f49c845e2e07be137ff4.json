@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e2f8bccdbff5f49c845e2e07be137ff4",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2016/333",
+ "act_title": "DECRETO 333",
+ "provision": "acts/decreto/2016/333#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/0c7073ac-8ab6-4bc8-b75f-7db8cc25ed43/resource/80ec0b24-e737-4012-ba18-0d639c359ec2/download/cigadados_publicacoes_2016_07_05.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008503y83",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2fb06c86c6e18b574316db8a691dce41",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/22211_PLU_20250801",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Ploubezre",
+ "provision": "acts/reglement/2025/22211_PLU_20250801#chap:1",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_22211/5cf2f405a2b247eac4e4632d0c37859b/22211_reglement_20250801.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6c7qac",
+ "proof_ids": []
+}

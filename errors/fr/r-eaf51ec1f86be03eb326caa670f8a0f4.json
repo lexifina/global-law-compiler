@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:eaf51ec1f86be03eb326caa670f8a0f4",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/82113_PLU_20250929",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Molières",
+ "provision": "acts/reglement/2025/82113_PLU_20250929#sec:3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_82113/0efd4910381bb1b0a6e6536525819081/82113_reglement_20250929.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jzgpac0",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:b806bc5cebe40e813e4038ed872c5823",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/transportation-code",
+ "act_title": "Texas Transportation Code",
+ "provision": "code/transportation-code#sec:623-74",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://statutes.capitol.texas.gov/Docs/TN/htm/TN.1.htm",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:02725j63a",
+ "proof_ids": []
+}

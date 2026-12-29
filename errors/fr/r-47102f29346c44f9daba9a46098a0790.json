@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:47102f29346c44f9daba9a46098a0790",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2013/21086_PLU_20170315",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Bligny-lès-Beaune",
+ "provision": "acts/reglement/2013/21086_PLU_20170315#art:2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_21086/794e4f7513d90ebcbc4ef36606a45d93/21086_reglement_20130409.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jvf76d1",
+ "proof_ids": []
+}

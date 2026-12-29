@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:220be625b793d4598184e68a9fa16935",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/200070852_PLUi_20260310_C",
+ "act_title": "Règlement écrit du plan local d’urbanisme intercommunal — CC Usses et Rhône",
+ "provision": "acts/reglement/2026/200070852_PLUi_20260310_C#chap:1~5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_200070852_C/f7908d1cbe7086a6a213a2a9c3de7607/200070852_reglement_20260310_C.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v36h4b",
+ "proof_ids": []
+}

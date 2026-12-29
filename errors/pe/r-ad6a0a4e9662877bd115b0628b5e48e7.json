@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ad6a0a4e9662877bd115b0628b5e48e7",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-040-2012-c-cpp",
+ "act_title": "Acuerdo Municipal N.° 040-2012-C/CPP",
+ "provision": "acts/acuerdo-de-concejo/2012/acuerdo-de-concejo-040-2012-c-cpp#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/2133149/am040-2012.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:02a80pzab",
+ "proof_ids": []
+}

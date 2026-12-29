@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:e346910ff7c56780b967de9367e4e17f",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2020/44007_PLU_20200305",
+ "act_title": "Règlement écrit du plan local d’urbanisme d’Avessac",
+ "provision": "acts/reglement/2020/44007_PLU_20200305#chap:3~3",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_44007/143195fbcd1693491c9b56ac594ee17b/44007_reglement_20200305.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mr7reb",
+ "proof_ids": []
+}

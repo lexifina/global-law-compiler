@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:728c6c54ddcc2b7641461c0a7fc4ef5d",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/statute/2007/sbc-2007-c-43-0644d298",
+ "act_title": "Maa-nulth First Nations Final Agreement Act",
+ "provision": "acts/statute/2007/sbc-2007-c-43-0644d298#chap:2",
+ "quoted_words": "be be",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:029mdyy89",
+ "proof_ids": []
+}

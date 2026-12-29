@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:961e2629799631d1b1cf8e2b7db0dcdd",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2014/55010",
+ "act_title": "DECRETO Nº 55.010, DE 9 DE ABRIL DE 2014",
+ "provision": "acts/decreto/2014/55010#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://www.saopaulo.sp.leg.br/iah/fulltext/decretos/D55010.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:00953328b",
+ "proof_ids": []
+}

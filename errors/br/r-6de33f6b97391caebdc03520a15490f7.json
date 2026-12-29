@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6de33f6b97391caebdc03520a15490f7",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/504",
+ "act_title": "DECRETO Nº 504/2024 DE 11 DE NOVEMBRO DE 2024",
+ "provision": "acts/decreto/2024/504#art:2",
+ "quoted_words": "DE DE",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/580782d8-5c0f-4004-8d0d-58247be13f5d/resource/6aaf3ef6-3451-47bf-8caa-051e31d87e09/download/cigadados_publicacoes_2024_11_11_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0083b7pb2",
+ "proof_ids": []
+}

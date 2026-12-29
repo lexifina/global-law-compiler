@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:791cf0190d6e82ab1d94cd8c38eeb28b",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2004/yoic-2004-158-cd19063d",
+ "act_title": "Oil and Gas Drilling and Production Regulations",
+ "provision": "acts/regulation/2004/yoic-2004-158-cd19063d#text",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akpy278",
+ "proof_ids": []
+}

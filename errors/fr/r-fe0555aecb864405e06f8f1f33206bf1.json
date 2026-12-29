@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:fe0555aecb864405e06f8f1f33206bf1",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2026/25265_PLU_20260403",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Geneuille",
+ "provision": "acts/reglement/2026/25265_PLU_20260403#doc:2/chap:5",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_25265/8587fb09ca4d7e0b67a90e3d09f54f12/25265_reglement_20260403.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029v91pb7",
+ "proof_ids": []
+}

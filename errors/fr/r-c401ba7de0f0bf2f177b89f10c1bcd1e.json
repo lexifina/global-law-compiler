@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c401ba7de0f0bf2f177b89f10c1bcd1e",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/42207_PLU_20240530",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Saint-Chamond",
+ "provision": "acts/reglement/2024/42207_PLU_20240530#chap:6",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_42207/555991dfc2eef75edc74fc80660ce508/42207_reglement_20240530.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02a6fpbe5",
+ "proof_ids": []
+}

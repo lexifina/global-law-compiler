@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:893c76ed0a73ee53c649cc63e9dd5f4c",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/education",
+ "act_title": "EDUCATION ACT",
+ "provision": "acts/education#sec:80",
+ "quoted_words": "under under",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00af3xs17",
+ "proof_ids": []
+}

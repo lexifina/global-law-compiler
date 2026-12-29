@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:07ad95b391b1ccb77b6f2ce01990f572",
+ "country": "pe",
+ "kind": "Repeated word",
+ "act": "acts/acuerdo-de-concejo/2005/acuerdo-de-concejo-0050-2005-mpi",
+ "act_title": "Acuerdo de Concejo N.° 0050-2005-MPI",
+ "provision": "acts/acuerdo-de-concejo/2005/acuerdo-de-concejo-0050-2005-mpi#text",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://cdn.www.gob.pe/uploads/document/file/3092401/ACUERDO%20DE%20CONCEJO%20N%C2%B0%200050-2005-MPI.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:01pp7ph03",
+ "proof_ids": []
+}

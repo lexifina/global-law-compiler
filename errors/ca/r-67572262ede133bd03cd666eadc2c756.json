@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:67572262ede133bd03cd666eadc2c756",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/undated/law-0-rrs-c-s-42-2-reg-3d-8f79afee",
+ "act_title": "Securities Commission (Adoption of National Instruments) Regulations - continued, S-42.2 Reg 3D",
+ "provision": "acts/regulation/undated/law-0-rrs-c-s-42-2-reg-3d-8f79afee#part:6~7",
+ "quoted_words": "or or",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:029megnd1",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:c0c0499da16533e3f2ae9e450b41fa15",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2022/20221029-36063-p1-1",
+ "act_title": "Decreto 72-2022 (Congreso Nacional)",
+ "provision": "acts/decreto/2022/20221029-36063-p1-1#art:16",
+ "quoted_words": "sobre sobre",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rbtsc34",
+ "proof_ids": []
+}

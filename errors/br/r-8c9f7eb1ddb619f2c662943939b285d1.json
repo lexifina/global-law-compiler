@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:8c9f7eb1ddb619f2c662943939b285d1",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto-legislativo/2026/2026-05-26-933",
+ "act_title": "DECRETO LEGISLATIVO nº 933, de 26 de maio de 2026",
+ "provision": "acts/decreto-legislativo/2026/2026-05-26-933#art:1",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://sapl.pelotas.rs.leg.br/media/sapl/public/normajuridica/2026/3975/dl_933_26_dispoe_sobre_a_aprovacao_de_contas_do_poder_executivo_municipal_de_pelotas-rs_referente_ao_exercicio_de_2020..pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:008ha5m1b",
+ "proof_ids": []
+}

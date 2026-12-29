@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:08634e39f046c345a501276b2118533f",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2026/law-2026-cqlr-c-c-61-01-r-76-8025d749",
+ "act_title": "Regulation respecting the Réserve de biodiversité Opasatica",
+ "provision": "acts/regulation/2026/law-2026-cqlr-c-c-61-01-r-76-8025d749#text",
+ "quoted_words": "",
+ "reason": "extra",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00ahgk648",
+ "proof_ids": []
+}

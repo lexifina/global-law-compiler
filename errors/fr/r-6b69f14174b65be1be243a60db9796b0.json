@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:6b69f14174b65be1be243a60db9796b0",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2007/82090_PLU_20070226",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Lamothe-Capdeville",
+ "provision": "acts/reglement/2007/82090_PLU_20070226#doc:3/title:ii",
+ "quoted_words": "en en",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_82090/f47231e8757c9998c1b5381d759ce0de/82090_reglement_20070226.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:02ab4hhac",
+ "proof_ids": []
+}

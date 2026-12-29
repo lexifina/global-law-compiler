@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:312a32a5c8017cb18cdecf35aa9bf55c",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2015/213",
+ "act_title": "DECRETO Nº 213/2015",
+ "provision": "acts/decreto/2015/213#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/423c5fba-0b5a-4782-bbf1-930530068cfa/resource/bfd2e7cb-0af5-497e-ad25-21eacb0a4e27/download/cigadados_publicacoes_2015_08_27.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006pxn284",
+ "proof_ids": []
+}

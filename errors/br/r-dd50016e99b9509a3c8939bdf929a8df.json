@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:dd50016e99b9509a3c8939bdf929a8df",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/3725",
+ "act_title": "DECRETO Nº 3725/2023",
+ "provision": "acts/decreto/2023/3725#art:3",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/52c443d6-c520-4283-b446-4ab02107915f/resource/fff80a12-63f3-4454-bb15-f24b8cb9927e/download/cigadados_publicacoes_2023_12_29_1600_2359.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0084e77d1",
+ "proof_ids": []
+}

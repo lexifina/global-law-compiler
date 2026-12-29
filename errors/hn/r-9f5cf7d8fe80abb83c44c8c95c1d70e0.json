@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:9f5cf7d8fe80abb83c44c8c95c1d70e0",
+ "country": "hn",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2025/20250218-36769-p1-1",
+ "act_title": "Decreto 2-2025 (Congreso Nacional)",
+ "provision": "acts/decreto/2025/20250218-36769-p1-1#doc:2/ann:i~2",
+ "quoted_words": "el el",
+ "reason": "same token",
+ "official_url": "https://www.enag.gob.hn/index.php/gaceta-digital",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "acts",
+ "language": "es",
+ "provision_key": "p:00rc5e92b",
+ "proof_ids": []
+}

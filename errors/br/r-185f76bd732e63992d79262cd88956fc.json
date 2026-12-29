@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:185f76bd732e63992d79262cd88956fc",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2023/404",
+ "act_title": "DECRETO Nº 404 DE 30 DE OUTUBRO DE 2023 - “DISPÕE SOBRE OS PROCEDIMENTOS",
+ "provision": "acts/decreto/2023/404#pre",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://doem.org.br/ba/inhambupe/arquivos/download/99bfeb8c95e2bef47e123a7ff3fb2429/5a8dfa36a09c4e714c58dcde08172269.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:007hk3k08",
+ "proof_ids": []
+}

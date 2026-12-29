@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "539157cebf596a3bfa9c6844d487",
+ "country": "be",
+ "kind": "Contradictions",
+ "act": "be/arrete/wallonia-service/2022/2022033187",
+ "act_title": "19 juillet 2022. - Arrêté du Gouvernement wallon fixant le cadre organique du personnel de l'Agence wallonne à l'Exportation et aux Investissements étrangers",
+ "provision": "arrete/wallonia-service/2022/2022033187#art:1",
+ "quoted_words": "§ 2. A la date d'entrée en vigueur du présent arrêté, sur les 26 emplois d'encadrement que compte le cadre organique du personnel de l'Agence wallonne à l'Exportation et aux Investissements étrangers comportant le réseau à l'étranger, 14 emplois sont affectés et identifiés au paragraphe 1er.\n\nLes 12 emplois sans affectation, non identifiés au paragraphe 1er, se répartissent comme suit : 1° Premier attaché (siège central) 12 : dont 7 sans affectation 2° Premier attaché (hors ****) 5 : dont 2 (**** et ****) sans affectation ;3° Premier Gradué (siège central) 5 : dont 1 sans affectation ;4° Premier assistant (siège central) 4 : dont 3 sans affectation.",
+ "reason": "Art. 1 §2 says the \"12 emplois sans affectation … se répartissent comme suit\", but the listed counts are \"dont 7\", \"dont 2\", \"dont 1\" and \"dont 3\", which total 13. The gross rows (12+5+5+4 = 26) and §1's six identified central Premier attaché posts imply 12−6 = 6 unassigned, not 7. That leaves an arithmetic contradiction within the official text that no savings or transitional rule resolves.",
+ "official_url": "https://etaamb.openjustice.be/fr/2022033187.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:0055sam37",
+ "proof_ids": [
+  "pf-36f19b55e09a"
+ ]
+}

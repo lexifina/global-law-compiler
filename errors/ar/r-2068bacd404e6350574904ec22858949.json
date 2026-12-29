@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:2068bacd404e6350574904ec22858949",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/decretos/2026/decreto-2026-6477",
+ "act_title": "Decreto 6477/2026",
+ "provision": "acts/decretos/2026/decreto-2026-6477#art:1",
+ "quoted_words": "que que",
+ "reason": "same token",
+ "official_url": "https://legislacion.vicentelopez.gov.ar/api/pdf/118945",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "es",
+ "provision_key": "p:001zzyd70",
+ "proof_ids": []
+}

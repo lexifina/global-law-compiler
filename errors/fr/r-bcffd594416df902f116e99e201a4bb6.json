@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bcffd594416df902f116e99e201a4bb6",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2025/57147_PLU_20251126",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Coin-sur-Seille",
+ "provision": "acts/reglement/2025/57147_PLU_20251126#chap:4",
+ "quoted_words": "de de",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_57147/bacb723f5efa9f031b48ee657d75f20f/57147_reglement_20251126.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:029mwt457",
+ "proof_ids": []
+}

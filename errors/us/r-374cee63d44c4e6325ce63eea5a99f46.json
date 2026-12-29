@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:374cee63d44c4e6325ce63eea5a99f46",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2024/20241854",
+ "act_title": "Tulsa County Zoning Regulations",
+ "provision": "acts/regulation/2024/20241854#sec:8.040~2",
+ "quoted_words": "that that",
+ "reason": "same token",
+ "official_url": "https://www2.tulsacounty.org/media/zwsp0pyt/tulsa-county-zoning-code.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "en",
+ "provision_key": "p:026k1fj4b",
+ "proof_ids": []
+}

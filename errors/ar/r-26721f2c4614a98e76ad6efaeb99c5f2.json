@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:26721f2c4614a98e76ad6efaeb99c5f2",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2005/3371-2005-t0-r9",
+ "act_title": "Resolución ENARGAS N° 3371/2005 - AUTORIZA A METANCIL DE OSCAR RUBEN MEIER POR EL ERMINO DE 2 AÑOS A OPERAR EN CARACTER DE CENTRO DE REVISION PERIODICA DE CILINDROS PARA GNC CONFORME A LO ESTABLECIDO EN LA RESOL. 139 Y SUS MODIFICATORIAS Y LA NORMATIVA VIGENTE.",
+ "provision": "acts/resolucion/2005/3371-2005-t0-r9#art:4",
+ "quoted_words": "se\nse",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=3371&Ano=2005&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002c7jp93",
+ "proof_ids": []
+}

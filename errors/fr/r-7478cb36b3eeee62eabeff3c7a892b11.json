@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:7478cb36b3eeee62eabeff3c7a892b11",
+ "country": "fr",
+ "kind": "Repeated word",
+ "act": "acts/reglement/2024/34066_PLU_20240320",
+ "act_title": "Règlement écrit du plan local d’urbanisme de Cazevieille",
+ "provision": "acts/reglement/2024/34066_PLU_20240320#doc:6/ann:1~2",
+ "quoted_words": "les les",
+ "reason": "same token",
+ "official_url": "https://data.geopf.fr/annexes/gpu/documents/DU_34066/c286dc512964560713386d3065b9d65a/34066_reglement_20240320.pdf",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "fr",
+ "provision_key": "p:00jw0qv3a",
+ "proof_ids": []
+}

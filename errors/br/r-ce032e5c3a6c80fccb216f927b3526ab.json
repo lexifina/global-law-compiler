@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:ce032e5c3a6c80fccb216f927b3526ab",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2017/7.324",
+ "act_title": "DECRETO Nº 7.324",
+ "provision": "acts/decreto/2017/7.324#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/a1e7f6c6-4c83-452b-b806-582b1567e545/resource/ff078e40-75ab-4f40-b62e-9d35024533bb/download/cigadados_publicacoes_2017_11_21.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006jvxh0c",
+ "proof_ids": []
+}

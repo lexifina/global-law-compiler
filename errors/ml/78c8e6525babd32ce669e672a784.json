@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "78c8e6525babd32ce669e672a784",
+ "country": "ml",
+ "kind": "Numbers and dates",
+ "act": "ml/decrets/2004/2004-046-determinant-le-cadre-organique-du-projet-d-appui",
+ "act_title": "Décret n°04-046/P-RM du 25 février 2004 Déterminant le cadre organique du projet d’Appui au Développement de l’Elevage au Nord-Est du Mali Phase II",
+ "provision": "decrets/2004/2004-046-determinant-le-cadre-organique-du-projet-d-appui#art:1",
+ "quoted_words": "Le cadre organique (structures et effectifs) du Projet d’Appui au Développement de l’Elevage au Nord-Est du Mali Phase II est défini et arrêté comme suit :\nCADRE ORGANIQUE DU PROJET D’APPUI AU DEVELOPPEMENT DE L’ELEVAGE AU NORD-EST DU MALI PHASE II\nSTRUCTURES / EMPLOIS CADRES / CORPS CAT EFFECTIFS / ANNEES I II III IV V VI DIRECTION Directeur Vét. Ing. Elev.\nA 1 1 1 1 1 1 Chef Secrétariat Att. d’Adm/Secr. d’Adm B2, B1 1 1 1 1 1 1 Secrétaires Att. d’Adm/Secr. d’Adm B2, B1 1 2 4 5 6 6 Planton Contractuel 1 1 1 1 1 1 Gardiens Contractuel 3 4 5 6 6 6 Chauffeurs Contractuel 6 6 6 6 6 6 SERVICE ADMINISTRATIF ET FINANCIER Chef de service Adm. Civil/Insp.\nFin./Impôt/Trésor/Cont.\nFin./Trésor/Impôt.\nA/B2 1 1 1 1 1 1 Comptable Cont. Fin./Impôt/Très.\nB2 1 1 1 1 1 1 SERVICE SUIVI EVALUATION Chef de Service Ing. Agr. Génie Civ/Vet. Ing.\nElev/Ing. Static\nA 1 1 1 1 1 1 Chargé des Statistiques Tech. Statistique/Tec. Elev.\nB2, B1 1 1 1 1 1 1 SERVICE FORMATION COMMUNICATION\nChef de Service Sociologue/Journal. Réalisateur/ Prof.\nA 1 1 1 1 1 1 Chefs Centres de Vulgarisat/Format.\nVét. Ing. Elev/Ing. Agr. Gén.\nCiv.\nA 3 3 3 3 3 3 Animateurs Tech. Elev/ Tech. Agri. Gén.\nCiv.\nB2 17 17 17 17 17 17 SERVICE PLANIFICATION PROGRAMMATION\nChef de Service Planificateur/ Insp.\nFin./Impôt/Trésor/Vet. Ing.\nElev.\nA 1 1 1 1 1 1 Chargé de Planification Tech. Travx. Planificat/Tech.\nStatistique\nB2 1 1 1 1 1 1 TOTAL 41 43 45 46 49 49",
+ "reason": "The rows as printed sum to 40, 42, 45, 47, 48, 48 for years I–VI: Direction 13 + SAF 2 + SSE 2 + SFC 21 + SPP 2 = 40 in year I, with only Secrétaires (1 2 4 5 6 6) and Gardiens (3 4 5 6 6 6) varying. The table states \"TOTAL 41 43 45 46 49 49\". The errors run in both directions (year IV is one below the rows, the others above), so no missing constant row or reading reconciles the grid that is \"défini et arrêté comme suit\".",
+ "official_url": "https://sgg-mali.ml/JO/2004/mali-jo-2004-07.pdf",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "",
+ "provision_key": "p:01k4mf123",
+ "proof_ids": []
+}

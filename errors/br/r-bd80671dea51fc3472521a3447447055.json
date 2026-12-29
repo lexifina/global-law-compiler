@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:bd80671dea51fc3472521a3447447055",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2024/30",
+ "act_title": "DECRETO Nº 30, DE 02 DE MAIO DE 2024",
+ "provision": "acts/decreto/2024/30#par:5~14",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/75890cd8-d1cb-4d93-bce4-d4234688b488/resource/c1523896-a662-4d18-b43a-513952b4f8a5/download/cigadados_publicacoes_2024_05_02_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:0090vsx55",
+ "proof_ids": []
+}

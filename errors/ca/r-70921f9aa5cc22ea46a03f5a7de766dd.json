@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:70921f9aa5cc22ea46a03f5a7de766dd",
+ "country": "ca",
+ "kind": "Repeated word",
+ "act": "acts/regulation/2019/sy-2019-c-8-sch-2-9e143f8a",
+ "act_title": "Carbon Price Rebate General Regulation",
+ "provision": "acts/regulation/2019/sy-2019-c-8-sch-2-9e143f8a#text",
+ "quoted_words": "",
+ "reason": "same token",
+ "official_url": "https://huggingface.co/datasets/a2aj/canadian-laws (revision 9110c15, updated 2026-11-28)",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:00akpv97e",
+ "proof_ids": []
+}

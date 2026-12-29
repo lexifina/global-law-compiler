@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:f404ad1a4114ad8381fd10063c5c1fb1",
+ "country": "br",
+ "kind": "Repeated word",
+ "act": "acts/decreto/2026/089",
+ "act_title": "DECRETO Nº 089/2026, DE 07 DE DEZEMBRO DE 2026",
+ "provision": "acts/decreto/2026/089#art:1",
+ "quoted_words": "se se",
+ "reason": "same token",
+ "official_url": "https://dados.ciga.sc.gov.br/dataset/c3524964-1a67-4a37-bb15-4ce0526fe0e9/resource/92e5261d-afa9-4c9e-9a45-115df3ae3a0a/download/cigadados_publicacoes_2026_12_10_0000_1159.zip",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "local",
+ "language": "pt",
+ "provision_key": "p:006hn71cb",
+ "proof_ids": []
+}

@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5a145fbf5cca44e9fdda9b9d50d6309c",
+ "country": "ar",
+ "kind": "Repeated word",
+ "act": "acts/resolucion/2008/490-2008-t0-r9",
+ "act_title": "Resolución ENARGAS N° 490/2008 - SE RESUELVE APROBAR LA CONTRATACION DIRECTA N°75/08 PARA LA ADQUISICION DE ARTICULOS DE LIBRERIA PARA SEDE CENTRAL Y ANEXO CALLE TUCUMAN 926 DE ESTE ORGANISMO DE ACUERDO AL DETALLE DE ARTIC. Y PRECIOS REFERENCIALES ADJ.AL PEDIDO DE SUMINISTRO N°84/08 (FS.791 A 793)- APROBAR EL PLIEGO DE BASES Y COND",
+ "provision": "acts/resolucion/2008/490-2008-t0-r9#pre",
+ "quoted_words": "DE\nDE",
+ "reason": "same token",
+ "official_url": "https://wss.enargas.gov.ar:9092/service.asmx/ObtenerArchivo?Tipo=0&Numero=490&Ano=2008&Reparticion=9",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "secondary",
+ "language": "es",
+ "provision_key": "p:002cbvk4e",
+ "proof_ids": []
+}

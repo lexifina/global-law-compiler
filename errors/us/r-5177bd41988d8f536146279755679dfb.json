@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "r:5177bd41988d8f536146279755679dfb",
+ "country": "us",
+ "kind": "Repeated word",
+ "act": "code/law-rpt",
+ "act_title": "",
+ "provision": "code/law-rpt#sec:1803a",
+ "quoted_words": "the the",
+ "reason": "same token",
+ "official_url": "",
+ "status": "confirmed_copy",
+ "confirmation_route": "",
+ "level": "subnational",
+ "language": "en",
+ "provision_key": "p:026dfdq44",
+ "proof_ids": []
+}
