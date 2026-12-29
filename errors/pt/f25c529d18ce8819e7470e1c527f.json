@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "f25c529d18ce8819e7470e1c527f",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/lei/1916/631",
+ "act_title": "Lei n.º 631",
+ "provision": "legislacao/lei/1916/631#art:6~2",
+ "quoted_words": "Fica revogada a legislação em contrário.\n\nO Ministro do Interior a faça imprimir, publicar e correr. Paços do Govêrno da República, 26 de Junho de 1916.— Bernardino Machado — Brás Mousinho de Albuquerque.",
+ "reason": "The number \"Art. 6\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/lei/631-1916-269860",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01za4nt3a",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_b7b1d24733d0"
+ ]
+}

@@ -551,6 +551,10 @@ def build_shard(scope, shard, run, threads=1):
     if bad:
         for x in em:
             x["sha_ok"] = False
+        b.manifest["verdicts"]["sha_ok"] = {str(v).lower(): sum(1 for x in em if x.get("sha_ok") is v)
+                                            for v in (True, False)}
+        with open(os.path.join(part, "manifest.json"), "w") as f:
+            json.dump(b.manifest, f, sort_keys=True, indent=1)
     with open(os.path.join(part, "stats.jsonl"), "w") as f:
         for x in stats:
             f.write(json.dumps(x, sort_keys=True, ensure_ascii=False) + "\n")

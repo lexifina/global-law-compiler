@@ -24,7 +24,7 @@ def _spec():
     d = os.path.dirname(os.path.abspath(__file__))
     f = lambda *n: [os.path.join(d, x) for x in n]
     shared = [os.path.join(os.path.dirname(d), "common", x + ".py")
-              for x in ("span_close", "heading_sets", "furniture")]
+              for x in ("span_close", "heading_sets", "furniture", "latin_ordinals")]
     own = f("adapter.py", "common.py", "cites.py", "resolve.py", "__init__.py")
     return idkeys.build_spec(own + shared, f("rules.py"), LABELS)
 

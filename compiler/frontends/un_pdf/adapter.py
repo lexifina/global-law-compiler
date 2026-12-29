@@ -853,7 +853,7 @@ def _impl_digest(here=None):
     h = hashlib.sha256()
     for name in ("__init__.py", "extract.py", "adapter.py", "b1.py", "run.py", "shards.py",
                  "../common/heading_sets.py", "../common/label_numbers.py",
-                 "../common/furniture.py", "../common/page_furniture.py", "../common/span_close.py",
+                 "../common/furniture.py", "../common/margin_captions.py", "../common/page_furniture.py", "../common/span_close.py",
                  "../common/marker_screen.py", "../common/marker_sets.py", "../common/enacted_spans.py",
                  "../pdffam/__init__.py", "../pdffam/adapter.py", "../pdffam/extract.py", "../pdffam/labels.py"):
         with open(os.path.join(here, name), "rb") as f:

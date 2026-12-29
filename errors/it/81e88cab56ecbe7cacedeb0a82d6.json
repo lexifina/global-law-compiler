@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "81e88cab56ecbe7cacedeb0a82d6",
+ "country": "it",
+ "kind": "List numbering",
+ "act": "it/normativa/dpr/1964/1124",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Parma.",
+ "provision": "normativa/dpr/1964/1124#art:1",
+ "quoted_words": "6) Elettrochimica;\n\n6) Chimica organica applicata;",
+ "reason": "The number 6 stands on two items.",
+ "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1964;1124@originale~art1",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "it",
+ "provision_key": "p:01cmm4417",
+ "proof_ids": [
+  "pf-6bae4d5da6de#par_repeat_9c7c3681030f"
+ ]
+}

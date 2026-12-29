@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "2fa15299df1117658b42c06f3db4",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/decreto-lei/1976/767",
+ "act_title": "Decreto-Lei n.º 767/76",
+ "provision": "legislacao/decreto-lei/1976/767#art:3~2",
+ "quoted_words": "Os encargos resultantes da execução do presente diploma no ano económico em curso serão suportados pelas disponibilidades do orçamento do Instituto Universitário dos Açores.",
+ "reason": "The number \"Art. 3\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/767-1976-409351",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01z30s0c1",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_4f595ff496ea"
+ ]
+}

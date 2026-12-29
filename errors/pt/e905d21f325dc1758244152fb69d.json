@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "e905d21f325dc1758244152fb69d",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/decreto-lei/1975/76-b",
+ "act_title": "Decreto-Lei n.º 76-B/75",
+ "provision": "legislacao/decreto-lei/1975/76-b#art:5~2",
+ "quoted_words": "Serão ainda punidos com prisão maior de dois a oito anos todos os que pratiquem actos que prejudiquem ou impeçam, de qualquer modo, a eficácia do estatuído no artigo 1.º do presente diploma.",
+ "reason": "The number \"Art. 5\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-b-1975-158011",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01z30gcdb",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_5936fecd28fd"
+ ]
+}

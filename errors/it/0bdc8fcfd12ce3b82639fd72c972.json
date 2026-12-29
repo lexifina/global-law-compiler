@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "0bdc8fcfd12ce3b82639fd72c972",
+ "country": "it",
+ "kind": "List numbering",
+ "act": "it/normativa/legge/2022/94",
+ "act_title": "Ratifica ed esecuzione dell'Accordo tra il Governo della Repubblica italiana e l'Organizzazione europea di diritto pubblico riguardante lo stabilimento di un Ufficio in Italia, con Allegato, fatto a Roma il 23 giugno 2021. (22G00102)",
+ "provision": "normativa/legge/2022/94#accordo-art:vi",
+ "quoted_words": "2. L'Ufficio non gode dell'immunita' giurisdizionale ed esecutiva nei seguenti casi specifici:\n\na. in relazione a una domanda riconvenzionale o domanda direttamente connessa a procedimenti giudiziari avviati dall'Ufficio;\n\nb. in relazione a una causa civile di terzi per danno derivante da un sinistro causato da un veicolo di proprieta' dell'Ufficio, o utilizzato per conto dell'Ufficio o in relazione a una violazione del codice della strada in cui il suddetto veicolo e' coinvolto.\n\n2. I beni dell'Ufficio e i suoi archivi sono immuni da perquisizione, sequestro, requisizione, confisca, espropriazione e ogni altra forma di ingerenza.",
+ "reason": "The number 2 stands on two items.",
+ "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022;94@originale",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "it",
+ "provision_key": "p:01cd0307b",
+ "proof_ids": [
+  "pf-6bae4d5da6de#par_repeat_654c974c9054"
+ ]
+}

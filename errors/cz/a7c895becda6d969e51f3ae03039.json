@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "a7c895becda6d969e51f3ae03039",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "cz/ul/1947/515",
+ "act_title": "Vyhláška ministra výživy o dávkách potravin na 27. přídělové období.",
+ "provision": "ul/1947/515#par:4",
+ "quoted_words": "(2) Dávky tuků ve 27. přídělovém období se v přehledu uvádějí v této tabulce:\n\n| Druh spotřebitele | Číslo lístku | Máslo | Sádlo | Umělé jedlé tuky |\n|---|---|---|---|---|\n| ústřižky | po g | celkem g | ústřižky | po g | celkem g | ústřižky | po g | celkem g |\n| děti do 6 let | 3a | ústřižek 3a | 650 | 650 | — | — | — | — | — | — |\n| děti od 6 do 12 let | 2b 3b | ústřižek „3b“ | 250 | 250 | ústřižek „sádlo“ | 240 | 240 | ústřižek „umělé jedlé tuky 2 b“ 10 ústřižků 10 ústřižků | 330 10 5 | 480 |\n| mladiství od 12 do 20 let | 2c 3c | ústřižek „3c“ | 200 | 200 | ústřižek „sádlo“ | 240 | 240 | ústřižek „umělé jedlé tuky 2 c“ 10 ústřižků 10 ústřižků | 330 10 5 | 480 |\n| dospělí nad 20 let | 2d 3d | ústřižek „3d“ | 60 | 60 | ústřižek „sádlo“ | 240 | 240 | ústřižek „umělé jedlé tuky 2d“ 10 ústřižků 10 ústřižků | 330 10 5 | 480 |\n| dodatkový lístek | P3/II | — | — | — | 2 ústřižky „vepřové sádlo“ | 30 | 60 | 16 ústřižků | 10 | 160 |\n| dodatkový lístek | T 4 | — | — | — | 4 ústřižky „vepřové sádlo“ | 150 | 600 | 12 ústřižků 12 ústřižků | 5 10 | 180 |\n\n(2) Na 50 g a 10 g ústřižky na máslo všech lístků na máslo a mléko se ve 27. přídělovém období máslo nevydává a prohlašují se za neplatné.",
+ "reason": "The number 2 stands on two items.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/ul1/1947/515",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "cs",
+ "provision_key": "p:00e0zxgb1",
+ "proof_ids": [
+  "pf-930d342b7ba2#par_repeat_262e8db2315c"
+ ]
+}

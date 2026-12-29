@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "97955f7747df2fb7dc2f374073bf",
+ "country": "cz",
+ "kind": "List numbering",
+ "act": "cz/sb/2012/467",
+ "act_title": "Vyhláška, kterou se mění vyhláška Ministerstva zdravotnictví č. 134/1998 Sb., kterou se vydává seznam zdravotních výkonů s bodovými hodnotami, ve znění pozdějších předpisů",
+ "provision": "sb/2012/467#art:i",
+ "quoted_words": "187. V příloze v Kapitole 708 – anesteziologie a intenzivní medicína výkony č. 78021, 78022, 78023 a 78880 znějí:\n\n„78021 KOMPLEXNÍ VYŠETŘENÍ ANESTEZIOLOGEM\n\nPouze pro příjem na ARO.\n\nKategorie: P – hrazen plně\n\nOF: 1/1 den\n\nOM: H - pouze při hospitalizaci\n\nčas výkonu: 30\n\nbody: 241\n\n| Nositel | INDX | Čas |\n|---|---|---|\n| L3 | 3 | 30 |\n\nZUM: ne\n\nZULP: ne\n\n78022 CÍLENÉ VYŠETŘENÍ ANESTEZIOLOGEM\n\nKategorie: P – hrazen plně\n\nOF: 1/1 den\n\nOM: bez omezení\n\nčas výkonu: 20\n\nbody: 163\n\n| Nositel | INDX | Čas |\n|---|---|---|\n| L3 | 3 | 20 |\n\nZUM: ne\n\nZULP: ne\n\n78023 KONTROLNÍ VYŠETŘENÍ ANESTEZIOLOGEM\n\nKategorie: P – hrazen plně\n\nOF: 1/1 den, 4/1 v den, operace\n\nOM: bez omezení\n\nčas výkonu: 10\n\nbody: 82\n\n| Nositel | INDX | Čas |\n|---|---|---|\n| L3 | 3 | 10 |\n\nZUM: ne\n\nZULP: ne\n\n78880 PÉČE O DÁRCE ORGÁNU, SPOLUPRÁCE S TRANSPLANTAČNÍM CENTREM Á 1 HOD.\n\nVykazuje se na rodné číslo dárce orgánu. Péče o možného zemřelého dárce orgánů (jedinec se stanovenými klinickými známkami smrti mozku včetně organizační činnosti umožňující odběr orgánu. Současně s tímto výkonem nelze vykazovat jiný výkon resuscitační péče. Výkon mohou vykazovat i ostatní jednotky intenzivní péče (iktová centra, trauma centra, koronární jednotky, atd).\n\nKategorie: P – hrazen plně\n\nOF: 24/1 den\n\nOM: H – pouze při hospitalizaci\n\nčas výkonu: 60\n\nbody: 904\n\n| Nositel | INDX | Čas |\n|---|---|---|\n| L3 | 3 | 20 |\n| L3 | 3 | 20 |\n\nZUM: ne\n\nZULP: ne“.\n\n187. V příloze Kapitola 728 zní: „Kapitola 728 – anesteziologie a intenzivní medicína – skupina 2“.",
+ "reason": "The number 187 stands on two items.",
+ "official_url": "https://www.e-sbirka.cz/eli/cz/sb/2012/467",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "cs",
+ "provision_key": "p:00dy0wp01",
+ "proof_ids": [
+  "pf-930d342b7ba2#par_repeat_9ed4c8559a4f"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "6740f5d3206e1d89ff65d616bec5",
+ "country": "fr",
+ "kind": "List numbering",
+ "act": "fr/textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:228-9-14quinquies",
+ "quoted_words": "2. Matériel installé en double - zone A1 et A2 : Outre le matériel prévu au paragraphe 1 ci-dessus :\n\n2.1. Soit une installation radioélectrique MF permettant, aux fins de la détresse et de la sécurité, d'émettre et de recevoir sur les fréquences :\n\n- 2187,5 KHz par ASN ;\n\n- 2182 KHz.\n\n2. Soit une station terrienne de navire INMARSAT A, B ou C.",
+ "reason": "The number 2 stands on two items.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "p:00njmkm2c",
+ "proof_ids": [
+  "pf-a8adc65b198a#par_repeat_a1208f0bc529"
+ ]
+}

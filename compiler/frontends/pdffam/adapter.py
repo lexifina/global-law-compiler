@@ -30,7 +30,8 @@ def _impl_digest():
     import os
     here = os.path.dirname(os.path.abspath(__file__))
     h = hashlib.sha256()
-    for name in ("__init__.py", "extract.py", "labels.py", "adapter.py", "../common/page_furniture.py"):
+    for name in ("__init__.py", "extract.py", "labels.py", "adapter.py", "../common/page_furniture.py",
+                 "../common/margin_captions.py", "../common/furniture.py"):
         with open(os.path.join(here, name), "rb") as f:
             b = f.read()
         h.update(name.encode() + b"\0" + str(len(b)).encode() + b"\0" + b)

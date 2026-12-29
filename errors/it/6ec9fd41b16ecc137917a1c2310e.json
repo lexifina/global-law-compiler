@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "6ec9fd41b16ecc137917a1c2310e",
+ "country": "it",
+ "kind": "List numbering",
+ "act": "it/normativa/legge/2019/91",
+ "act_title": "Ratifica ed esecuzione dei seguenti Trattati: a) Trattato di estradizione tra il Governo della Repubblica italiana ed il Governo della Repubblica del Kenya, fatto a Milano l'8 settembre 2015; b) Trattato di assistenza giudiziaria in materia penale tra il Governo della Repubblica italiana ed il Governo della Repubblica del Kenya, fatto a Milano l'8 settembre 2015. (19G00101)",
+ "provision": "normativa/legge/2019/91#trattato:di/art:3",
+ "quoted_words": "3. Prima di rifiutare una richiesta o di rinviarne l'esecuzione, lo Stato Richiesto ha la facolta' di valutare se l'assistenza possa essere concessa a determinate condizioni. A tal fine, le Autorita' Centrali di ciascuno Stato, designate ai sensi dell'Articolo 4 del presente Trattato, si consultano e, se lo Stato Richiedente accetta l'assistenza condizionata, la richiesta e' eseguita in conformita' alle modalita' convenute.\n\n3. Quando lo Stato Richiesto rifiuta o rinvia l'assistenza giudiziaria informa per iscritto lo Stato Richiedente delle ragioni del suo rifiuto o del rinvio.",
+ "reason": "The number 3 stands on two items.",
+ "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019;91@originale",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "it",
+ "provision_key": "p:01cddmgcc",
+ "proof_ids": [
+  "pf-6bae4d5da6de#par_repeat_229688a0c591"
+ ]
+}

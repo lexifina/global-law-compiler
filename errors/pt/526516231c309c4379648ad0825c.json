@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "526516231c309c4379648ad0825c",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/decreto/2006/25",
+ "act_title": "Decreto n.º 25/2006",
+ "provision": "legislacao/decreto/2006/25#art:2~2",
+ "quoted_words": "Direito de preferência",
+ "reason": "The number \"Artigo 2\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto/25-2006-545403",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01z5egy22",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_4457264cf06f"
+ ]
+}

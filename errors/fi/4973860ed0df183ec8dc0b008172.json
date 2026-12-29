@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "4973860ed0df183ec8dc0b008172",
+ "country": "fi",
+ "kind": "List numbering",
+ "act": "fi/saadoskokoelma/2012/0xxx/858",
+ "act_title": "858/2012 Valtioneuvoston asetus nestekaasulaitosten turvallisuusvaatimuksista",
+ "provision": "saadoskokoelma/2012/0xxx/858#par:4",
+ "quoted_words": "6) käyttölaitteistolla käyttölaitteiden, höyrystimien, putkiston ja sen varusteiden sekä säiliöiden muodostamaa kokonaisuutta;\n\n8) automaattisella vaihtoventtiilillä kahden paineensäätimen muodostamaa laitetta, joka on liitetty kahden nestekaasupullon tai pullopaketin höyrytilaan ja joka automaattisesti vaihtaa varalla olevan pullon tai pullopaketin käyttöön",
+ "reason": "In one list, item 6 is followed by item 8.",
+ "official_url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2012/858",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fi",
+ "provision_key": "p:00j8b323e",
+ "proof_ids": [
+  "pf-c8c3b6cae5a0#par_jump_7c646d6fe289"
+ ]
+}

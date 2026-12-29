@@ -6,7 +6,8 @@
 
 A Release is pinned to one sealed manifest: what it hands out never changes, whatever
 is promoted meanwhile. The one exception is a withdrawal: revocations are re-read on
-every call, and a unit built on a withdrawn source is refused from then on."""
+every call, and a unit built on a withdrawn source is refused from then on. So is a unit
+whose source list has been collected, once any withdrawal is in force: it cannot be checked."""
 from .errors import StoreError, Withdrawn
 
 
@@ -21,6 +22,7 @@ class Release:
         self.role = role                       # "current", "previous", "staging" or "retired"
         self._stamp = None
         self._gone = {}
+        self._unchecked = frozenset()          # units whose source list was not there to check
 
     def __repr__(self):
         return f"<Release {self.id} ({self.role})>"
@@ -34,14 +36,21 @@ class Release:
         """{unit: [tombstones]} of the units refused because a source was withdrawn."""
         stamp = self._store._revocation_stamp()
         if stamp != self._stamp:
-            self._gone = self._store._withdrawn_units(self.manifest, tolerant=True)
-            self._stamp = stamp
+            revoked = self._store.revocations()
+            missing = set()
+            self._gone = self._store._withdrawn_units(self.manifest, revoked=revoked, tolerant=True,
+                                                      unchecked=missing)
+            self._unchecked = frozenset(missing)
+            # An answer that could not be checked is never remembered: the list, and the
+            # text with it, may be written again.
+            self._stamp = None if missing else stamp
         return {unit: list(ts) for unit, ts in sorted(self._gone.items())}
 
     def units(self):
-        """Names of the readable units, sorted (withdrawn units are left out)."""
+        """Names of the readable units, sorted (withdrawn and uncheckable units are left out)."""
         gone = self.withdrawn()
-        return sorted(u for u in self.manifest["units"] if u not in gone)
+        return sorted(u for u in self.manifest["units"]
+                      if u not in gone and u not in self._unchecked)
 
     def unit(self, name):
         """The manifest record of one unit: tree, source_list, counts, licence, build."""
@@ -55,6 +64,9 @@ class Release:
                 f"release {self.id} unit {name}: withdrawn ({t['reason']}, "
                 f"{t.get('on') or 'date not published'}); it is no longer served",
                 unit=name, tombstones=gone)
+        if name in self._unchecked:
+            raise StoreError(f"release {self.id} unit {name}: its source list is no longer in the "
+                             "store, so it cannot be checked against the withdrawals in force")
         return dict(rec)
 
     def tree_key(self, unit):

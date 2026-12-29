@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "c670f0d112dd21d14fd6fff07f00",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/decreto-lei/1979/519-b",
+ "act_title": "Decreto-Lei n.º 519-B/79",
+ "provision": "legislacao/decreto-lei/1979/519-b#art:4~2",
+ "quoted_words": "O disposto no presente diploma produz efeitos desde 1 de Outubro de 1979.",
+ "reason": "The number \"Art. 4\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-b-1979-510043",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01z1zbd62",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_05fb37e6812e"
+ ]
+}

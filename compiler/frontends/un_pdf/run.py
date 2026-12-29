@@ -191,7 +191,7 @@ def run_record(code, elapsed, threads, errors, n):
         commit = subprocess.run(["git", "-C", ROOT, "rev-parse", "HEAD"], capture_output=True,
                                 timeout=20).stdout.decode().strip() or None
         dirty = bool(subprocess.run(["git", "-C", ROOT, "status", "--porcelain", "--", "compiler"],
-                                    capture_output=True, timeout=20).stdout.strip())
+                                    capture_output=True, timeout=20, check=True).stdout.strip())
     except Exception:
         commit, dirty = None, None
     given = os.environ.get("GLC_COMMIT")

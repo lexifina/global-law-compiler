@@ -1,0 +1,18 @@
+{
+ "record": "error",
+ "key": "4ec48d1f8d58ec4ef3c09458192e",
+ "country": "de",
+ "kind": "List numbering",
+ "act": "de/bund/gesetze/bpolg",
+ "act_title": "Gesetz über die Bundespolizei",
+ "provision": "bund/gesetze/bpolg#par:85",
+ "quoted_words": "8. bei Maßnahmen nach § 41 die Zielperson,\n8. bei Maßnahmen nach den §§ 50 und 51 die Zielperson einer Ausschreibung zur verdeckten Informationserhebung und die Personen, deren personenbezogene Daten gemeldet worden sind.",
+ "reason": "The number 8 stands on two items.",
+ "official_url": "https://www.gesetze-im-internet.de/bpolg/__85.html",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "de",
+ "provision_key": "p:00f10y191",
+ "proof_ids": []
+}

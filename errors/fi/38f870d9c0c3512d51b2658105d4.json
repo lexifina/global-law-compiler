@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "38f870d9c0c3512d51b2658105d4",
+ "country": "fi",
+ "kind": "List numbering",
+ "act": "fi/saadoskokoelma/1990/0xxx/485",
+ "act_title": "485/1990 Asetus ulkoasiainhallinnosta",
+ "provision": "saadoskokoelma/1990/0xxx/485#par:29",
+ "quoted_words": "4) ulkoasiainhallinnon maksettavaksi kuuluvia ja ulkoasiainhallinnon henkilöstöltä perittäviä vahingonkorvauksia;\n\n6) valtion virkaehtosopimuslaissa (664/70) tarkoitettua ministeriön neuvottelemaa tarkentavaa virkaehtosopimusta ja virkaehtosopimuksella sovittujen palkkausluokkatarkistusten kohdentamista;",
+ "reason": "In one list, item 4 is followed by item 6.",
+ "official_url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1990/485",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fi",
+ "provision_key": "p:00jdf1e8c",
+ "proof_ids": [
+  "pf-c8c3b6cae5a0#par_jump_5133c0bc7fcd"
+ ]
+}

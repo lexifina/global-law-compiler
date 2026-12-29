@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "cd79c52eecaa382fba4071888bad",
+ "country": "fi",
+ "kind": "List numbering",
+ "act": "fi/saadoskokoelma/1991/1xxx/1723",
+ "act_title": "1723/1991 Siviilipalveluslaki",
+ "provision": "saadoskokoelma/1991/1xxx/1723#par:45",
+ "quoted_words": "3) siviilipalvelusrikoksia ja täydennyspalvelusrikkomuksia koskeviin rikosilmoituksiin liittyvät asiakirjat;\n\n5) siviilipalvelusmiehen henkilökortti ja lääkärintarkastuskortti.",
+ "reason": "In one list, item 3 is followed by item 5.",
+ "official_url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/1991/1723",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fi",
+ "provision_key": "p:00jbypqee",
+ "proof_ids": [
+  "pf-c8c3b6cae5a0#par_jump_e231e0bcf29f"
+ ]
+}

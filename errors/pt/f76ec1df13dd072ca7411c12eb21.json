@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "f76ec1df13dd072ca7411c12eb21",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/decreto-lei/1978/289",
+ "act_title": "Decreto-Lei n.º 289/78",
+ "provision": "legislacao/decreto-lei/1978/289#art:25~2",
+ "quoted_words": "A partir da entrada em vigor deste diploma ficam revogados o Decreto-Lei n.º 383/74, de 24 de Agosto, e os respectivos diplomas regulamentares.",
+ "reason": "The number \"Art. 25\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-1978-329454",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01yy25v42",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_9b5a9a2f9315"
+ ]
+}

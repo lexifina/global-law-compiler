@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "cf9d0bfb8b63594019c683270158",
+ "country": "it",
+ "kind": "List numbering",
+ "act": "it/normativa/legge/1991/414",
+ "act_title": "Riforma della Cassa nazionale di previdenza e assistenza a favore",
+ "provision": "normativa/legge/1991/414#art:34",
+ "quoted_words": "4. La mancata opzione di cui al comma 1 comporta la cancellazione d'ufficio dalla Cassa e la restituzione d'ufficio dei contributi a norma dell'articolo 23, comma 1.\n\n4. Il reddito professionale denunciato ai fini dell'IRPEF si considera comunque interamente conseguito nell'esercizio della professione alla cui Cassa il ragioniere o il perito commerciale mantiene l'iscrizione.",
+ "reason": "The number 4 stands on two items.",
+ "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1991;414@originale~art34",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "it",
+ "provision_key": "p:01cgfp972",
+ "proof_ids": [
+  "pf-6bae4d5da6de#par_repeat_e06c07b0ab87"
+ ]
+}

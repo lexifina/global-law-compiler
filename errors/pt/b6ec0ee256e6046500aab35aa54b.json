@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "b6ec0ee256e6046500aab35aa54b",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/decreto-lei/1981/201",
+ "act_title": "Decreto-Lei n.º 201/81",
+ "provision": "legislacao/decreto-lei/1981/201#art:24~2",
+ "quoted_words": "Este diploma entra em vigor no primeiro dia do mês seguinte àquele em que for publicado.",
+ "reason": "The number \"Art. 24\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1981-580311",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01yw578c7",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_b1b0ef0b30bd"
+ ]
+}

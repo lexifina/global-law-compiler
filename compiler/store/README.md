@@ -1,8 +1,8 @@
 # The build store (`compiler/store`)
 
 A content-addressed store for syntax trees and other generated output. Trees never go
-into git; they go here. Status: accepted by the independent verifier at `9cbbe028` on synthetic
-fixtures (ACCEPTANCE.md); releases have been promoted in the live root since 18 December 2026.
+into git; they go here. Status: accepted by an independent check on synthetic
+fixtures; releases have been promoted in the live root since 18 December 2026.
 
 ## Where
 - Live root: `/data/lint/ast-store/glc-core-store` (made with `Store.init`). Its
@@ -75,3 +75,26 @@ store root of your own in an empty folder, stage there and read it by id.
   refused; make it again with `Store.init`.
 - The unit record has no field for dependency or context evidence (FLAG-30101, open).
 - Never run at scale: a generation of about 26 GB has not been written or collected.
+
+## Limits of a withdrawal
+
+A unit built on a withdrawn source is refused by every reader at once. When its text must go too,
+`revoke` removes it in the same call, and a call that was interrupted is completed by making it
+again. In these cases text is left to a later collection, once it is older than the grace:
+
+- text of a release that was staged and discarded, or that no release names;
+- text of a retired release whose source list was collected while a kept release needed the same
+  text, when that release is discarded afterwards;
+- tables of a unit of any release whose tree is damaged or missing, also when a build that wrote
+  the text again stopped before it wrote the tree;
+- after a power loss during the removal, tables whose tree is already gone: the order of removal is
+  not forced to disk.
+
+Until then no unit built on the withdrawn source is served. A unit built on other sources that
+happens to have the same text is not withdrawn: a reader already open on its release still serves it.
+
+A damaged tree of a retired release makes `revoke` end in `StoreError`, with the tombstone in force
+and nothing removed, for healthy units too: once that tree is collected or restored, make the call
+again. A retired manifest that is not the sealed one stops `revoke` in the same way, and all
+collection, until the sealed one is back. A file that a reader had already opened stays readable to
+it until it closes the file.

@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "e770e53b9a6a2c65207cd7237c40",
+ "country": "pt",
+ "kind": "List numbering",
+ "act": "pt/legislacao/lei/1919/876",
+ "act_title": "Lei n.º 876",
+ "provision": "legislacao/lei/1919/876#art:5~2",
+ "quoted_words": "Os processos e julgamentos das infracções disciplinares, delitos marítimos, crimes, transgressões aos regulamentos marítimos. fiscais, saúde e do pesca, serão organizados e regulados segundo o disposto no Código Penal o",
+ "reason": "The number \"Art. 5\" stands on two articles of the act.",
+ "official_url": "https://diariodarepublica.pt/dr/detalhe/lei/876-1919-359905",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "pt",
+ "provision_key": "p:01zaezxd6",
+ "proof_ids": [
+  "pf-f4759f7dd271#art_repeat_1f6cd872e5a3"
+ ]
+}

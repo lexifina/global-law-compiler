@@ -90,15 +90,18 @@ class RevokeMixin:
             raise StoreError(f"source list is not a JSON array of SHA-256 values: {key}")
         return sources
 
-    def _withdrawn_units(self, manifest, revoked=None, tolerant=False):
+    def _withdrawn_units(self, manifest, revoked=None, tolerant=False, unchecked=None):
         """{unit: [tombstones]} for each unit whose source list holds a revoked source.
-        tolerant=True skips a unit whose source list is no longer in the store."""
+        tolerant=True skips a unit whose source list is no longer in the store and adds
+        its name to the set `unchecked`, when one is given."""
         revoked = self.revocations() if revoked is None else revoked
         gone = {}
         if not revoked:
             return gone
         for unit, rec in manifest["units"].items():
             if tolerant and not self.has_object(rec["source_list"]):
+                if unchecked is not None:
+                    unchecked.add(unit)
                 continue
             hit = sorted(set(self._source_list(rec["source_list"])) & set(revoked))
             if hit:
@@ -124,12 +127,15 @@ class RevokeMixin:
         text_retained false means the text itself must go: the trees and tables of the
         affected units are removed from the store at once, in the current, previous,
         staging and retired releases, unless an unaffected unit needs the same object.
+        What this can not reach goes with a later collection (README, limits of a
+        withdrawal).
         A source once recorded with text_retained false can not be set back to true.
 
         The tombstone is written first and the removal is decided afterwards, from
         sealed manifests only. When a release's manifest is damaged the call ends in
         StoreError with the tombstone in force and nothing removed; once the sealed
-        manifest is back, the same call completes the removal.
+        manifest is back, the same call completes the removal. So it does when the
+        removal itself is interrupted: tables are removed first and trees last.
 
         Returns {"affected": {release: [units hit by this call]}, "purged": [keys]}."""
         self._need_writer()
@@ -153,7 +159,7 @@ class RevokeMixin:
             in_force = {**have, **new}
             pointer = self.pointer()
             live = [r for r in (pointer["current"], pointer["previous"], pointer["staging"]) if r]
-            affected, purge, keep = {}, set(), set()
+            affected, purge, keep, trees = {}, set(), set(), set()
             if pointer.get("registry"):
                 keep.add(pointer["registry"]["snapshot"])
             for record, tolerant in [(r, False) for r in live] + [(r, True) for r in pointer["retired"]]:
@@ -167,13 +173,19 @@ class RevokeMixin:
                         affected[record["release"]] = sorted(hit)
                 gone = self._withdrawn_units(manifest, revoked=in_force, tolerant=tolerant)
                 for unit, rec in manifest["units"].items():
+                    if tolerant and not self.has_object(rec["source_list"]):
+                        continue
                     keep.add(rec["source_list"])
                     objects = self._unit_objects(rec)
                     if any(t["text_retained"] is False for t in gone.get(unit, ())):
                         purge |= objects
+                        trees.add(rec["tree"])
                     else:
                         keep |= objects
-            purged = sorted(k for k in purge - keep if self._remove_object(k))
+            # Trees go last: a tree names its tables, so a removal that stops half-way
+            # still finds the remaining tables when the same call is made again.
+            order = sorted(purge - keep, key=lambda k: (k in trees, k))
+            purged = sorted(k for k in order if self._remove_object(k))
             if purged:
                 self._ledger("purge", objects=len(purged), releases=sorted(affected))
             return {"affected": affected, "purged": purged}

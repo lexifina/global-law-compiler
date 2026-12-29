@@ -172,7 +172,8 @@ def main():
     recs = sorted((r for r in recs if r.get("court_id") == a.court), key=lambda r: r["decision_id"])
     pin = json.load(open(a.pin, encoding="utf-8")) if a.pin else None
     commit = subprocess.run(["git", "-C", ROOT, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
-    dirty = bool(subprocess.run(["git", "-C", ROOT, "status", "--porcelain", "compiler"], capture_output=True, text=True).stdout.strip())
+    st = subprocess.run(["git", "-C", ROOT, "status", "--porcelain", "compiler"], capture_output=True, text=True)
+    dirty = st.returncode != 0 or bool(st.stdout.strip())   # not known to be clean when git cannot tell
     if not a.registry:
         ap.error("--registry is required: published keys need the shared binding store")
     minter = common.Minter(a.registry, frozen=a.frozen)

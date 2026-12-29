@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "a4757e97b0af5c9a8475efdac1ea",
+ "country": "fr",
+ "kind": "List numbering",
+ "act": "fr/textes/arrete/1987/arrete-1987-11-23-086401",
+ "act_title": "Arrêté du 23 novembre 1987 relatif à la sécurité des navires",
+ "provision": "textes/arrete/1987/arrete-1987-11-23-086401#art:241-1-9",
+ "quoted_words": "3. Sont exclus, pour la détermination du nombre de passagers pouvant être admis à bord :\n\na) Le dessus des chambres de flottabilité des navires pneumatiques et des navires semi-rigides.\n\n3. Cependant, pour les navires naviguant en 4e et 5e catégorie, dont la vitesse d'exploitation est inférieure à 12 nœuds, les dessus des chambres de flottabilité peuvent être prises en compte si les passagers portent un équipement",
+ "reason": "The number 3 stands on two items.",
+ "official_url": "",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "fr",
+ "provision_key": "p:00njn1c23",
+ "proof_ids": [
+  "pf-a8adc65b198a#par_repeat_d1d9856a2d34"
+ ]
+}

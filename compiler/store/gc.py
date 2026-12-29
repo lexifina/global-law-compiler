@@ -1,7 +1,9 @@
 """Garbage collection (decision D): only objects that no kept release needs are
 removed. Kept releases are the two complete generations (current, previous) and the
 release being staged. A retired release keeps its manifest for replay; its objects
-become collectable."""
+become collectable, the text of a unit before the source list that says what the text
+was built on, except where a kept release needs the same text (README, limits of a
+withdrawal)."""
 import time
 
 from .errors import StoreError
@@ -46,6 +48,34 @@ class GcMixin:
                 keep.update(t["sha256"] for t in self.read_tree(rec["tree"])["tables"].values())
         return keep
 
+    def _hold_until_text_is_gone(self, removed, spared):
+        """Move from `removed` to `spared` what a withdrawal still needs in order to find
+        text that stays: the tree of a unit of any release while one of its tables is spared,
+        and its source list while its tree is spared. Text a kept release needs is found
+        through that release's own source list. Returns the trees and the source lists of
+        all units. StoreError when a manifest is not the sealed one."""
+        trees, lists = set(), set()
+        pointer = self.pointer()
+        kept = [r for r in (pointer["current"], pointer["previous"], pointer["staging"]) if r]
+        units = [rec for record in kept + pointer["retired"]
+                 for rec in self._sealed_manifest(record)["units"].values()]
+        for rec in units:
+            trees.add(rec["tree"])
+            lists.add(rec["source_list"])
+        for tree in trees & removed:
+            try:
+                tables = {t["sha256"] for t in self.read_tree(tree)["tables"].values()}
+            except StoreError:
+                continue                        # a damaged tree names nothing: it can go
+            if tables & spared:
+                removed.discard(tree)
+                spared.add(tree)
+        for rec in units:
+            if rec["tree"] in spared and rec["source_list"] in removed:
+                removed.discard(rec["source_list"])
+                spared.add(rec["source_list"])
+        return trees, lists
+
     def gc(self, dry_run=False, grace_seconds=3600):
         """Remove the objects no kept release needs. Returns {"removed": [keys],
         "bytes": freed, "kept": count, "spared": count}; with dry_run nothing is
@@ -53,22 +83,27 @@ class GcMixin:
 
         Runs under the exclusive writer lock, so no object is added meanwhile. An
         unreferenced object younger than `grace_seconds` is spared: it may belong to
-        a build that has written its objects and not yet staged its manifest."""
+        a build that has written its objects and not yet staged its manifest. The source
+        list of a retired unit is spared as long as its text is spared, and goes after it;
+        it can go earlier when a kept release needs that text."""
         self._need_writer()
         with self.writer_lock():
             keep = self.reachable()
             limit = time.time() - grace_seconds
-            removed, freed, spared, kept = [], 0, 0, 0
+            removed, spared, size, kept = set(), set(), {}, 0
             for key, st in list(self._objects()):
                 if key in keep:
                     kept += 1
                 elif st.st_mtime > limit:
-                    spared += 1
+                    spared.add(key)
                 else:
-                    removed.append(key)
-                    freed += st.st_size
+                    removed.add(key)
+                    size[key] = st.st_size
+            trees, lists = self._hold_until_text_is_gone(removed, spared)
+            freed = sum(size[key] for key in removed)
             if not dry_run:
-                for key in removed:
+                # Tables, then trees, then source lists: a stop half-way loses no trace.
+                for key in sorted(removed, key=lambda k: (k in lists, k in trees, k)):
                     self._remove_object(key)
-                self._ledger("gc", removed=len(removed), bytes=freed, kept=kept, spared=spared)
-            return {"removed": sorted(removed), "bytes": freed, "kept": kept, "spared": spared}
+                self._ledger("gc", removed=len(removed), bytes=freed, kept=kept, spared=len(spared))
+            return {"removed": sorted(removed), "bytes": freed, "kept": kept, "spared": len(spared)}

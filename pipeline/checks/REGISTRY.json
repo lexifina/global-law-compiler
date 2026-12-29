@@ -2876,7 +2876,7 @@
    "method": "script",
    "source_function": "reg nc-06",
    "source_repo": "pipeline/checks/modules/text.py",
-   "version": "1.1"
+   "version": "1.0"
   },
   "nc-07": {
    "countries": [
@@ -5837,6 +5837,7 @@
     "ee",
     "es",
     "eu",
+    "fi",
     "fr",
     "ga",
     "hr",
@@ -5869,7 +5870,7 @@
    ],
    "description": "Fault found by reading the official text (input wlform-adjudicated/lean)",
    "kinds": [
-    "Numbers and dates"
+    "List numbering"
    ],
    "method": "reading",
    "source_function": "intake",

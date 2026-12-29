@@ -426,3 +426,40 @@ def test_shard_digest_covers_content_not_manifest(tmp_path):
     assert run.shard_digest(str(tmp_path)) == d0
     (tmp_path / "tables" / "a.jsonl").write_text("2")
     assert run.shard_digest(str(tmp_path)) != d0
+
+
+def _spoil_one_blob(monkeypatch, R):
+    """The shard is saved, then one saved blob no longer hashes to its name."""
+    save = R.Bundle.save
+
+    def spoiled(self, path):
+        save(self, path)
+        blobs = os.path.join(path, "blobs")
+        with open(os.path.join(blobs, min(n for n in os.listdir(blobs) if len(n) == 64)), "ab") as f:
+            f.write(b"x")
+    monkeypatch.setattr(R.Bundle, "save", spoiled)
+
+
+def test_failed_blob_hash_reaches_the_manifest(tmp_path, monkeypatch):
+    from compiler.frontends.repoact import run as R
+    root, scope = tmp_path / "corpus", tmp_path / "gen1"
+    root.mkdir()
+    scope.mkdir()
+    (root / "f.md").write_bytes(FI)
+    (root / "h.md").write_bytes(HU)
+    (scope / "UNITS.json").write_text(json.dumps({"units": [dict(unit="n:test", root=str(root), licence="CC0",
+                                                                  corpus_commit="c1")], "files_sha256": "x"}))
+    with gzip.open(scope / "FILES.tsv.gz", "wt") as f:
+        f.write("0\tn:test\tf\tf.md\t2\t\tLaki\n0\tn:test\th\th.md\t2\t\tT\u00f6rv\u00e9ny\n")
+    monkeypatch.setattr(R, "TAX_SHA", str(tmp_path / "none.tsv"))
+    monkeypatch.setattr(R, "CLAIM_FILES", ())
+    monkeypatch.setattr(R, "other_claims", lambda files=(): {})
+    _spoil_one_blob(monkeypatch, R)
+    R.build_shard(str(scope), 0, "t")
+    d = str(scope / "s00")
+    st = [json.loads(l) for l in open(os.path.join(d, "stats.jsonl"))]
+    em = [s for s in st if s["route"] == "emit"]
+    assert em and all(s["sha_ok"] is False for s in em)
+    man = json.load(open(os.path.join(d, "manifest.json")))
+    assert man["verdicts"]["sha_ok"] == {"true": 0, "false": len(em)}      # the manifest agrees with the stats
+    assert man["content_digest"] == R.shard_digest(d)

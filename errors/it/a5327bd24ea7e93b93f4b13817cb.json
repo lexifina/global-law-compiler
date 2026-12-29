@@ -1,0 +1,20 @@
+{
+ "record": "error",
+ "key": "a5327bd24ea7e93b93f4b13817cb",
+ "country": "it",
+ "kind": "List numbering",
+ "act": "it/normativa/dpr/1959/1388",
+ "act_title": "Modificazioni allo statuto dell'Universita' degli studi di Camerino.",
+ "provision": "normativa/dpr/1959/1388#art:27",
+ "quoted_words": "20) Fisica tecnica;\n\n20) Biochimica applicata;",
+ "reason": "The number 20 stands on two items.",
+ "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1959;1388@originale~art27",
+ "status": "confirmed_adjudicated",
+ "confirmation_route": "adjudicated_formal",
+ "level": "",
+ "language": "it",
+ "provision_key": "p:01ckn4pf0",
+ "proof_ids": [
+  "pf-6bae4d5da6de#par_repeat_29f41d9e450c"
+ ]
+}

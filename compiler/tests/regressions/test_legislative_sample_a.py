@@ -96,7 +96,8 @@ class LegislativeSamples(unittest.TestCase):
     def test_acquisition_basis(self):
         for env, folder in [('LAND', 'glc-f-land-prov/b1/sample/s02'),
                             ('LAND2', 'glc-f-land-prov-2/b1/sample/s00'),
-                            ('UN', 'glc-p8-pdf/b1/trees')]:
+                            # the old glc-p8-pdf/b1 stays as it is: a recorded verdict is pinned to it
+                            ('UN', 'glc-p8-pdf/b1-retrieval-times/trees')]:
             with self.subTest(folder=folder):
                 acquisitions = list(rows(os.getenv('GLC_' + env + '_SAMPLE', folder), 'acquisition'))
                 self.assertTrue(acquisitions)
